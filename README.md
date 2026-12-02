@@ -17,19 +17,11 @@ Baza obejmuje pisma od daty z `config/zakres.yml` (pole `od`). Start: **rok 2026
 | 3 | `2025-01-01` | 450 | ok. 10 € |
 | 4 | `2024-05-01` | 650 | ok. 15 € |
 
-Każdy krok idzie **trybem wsadowym** Mistrala (o połowę taniej, wyniki do doby później):
+Budżet: 25 € kredytów Mistrala miesięcznie (abonament). Automat tygodniowy zużywa ok. 2 € miesięcznie, więc na starsze lata zostaje ok. 20 € miesięcznie, czyli ok. 800 pism (ok. 2,3 centa na pismo). Plan: styczeń 2027 — rok 2025 (kroki 2–3, jeśli zmieszczą się w budżecie; inaczej krok 3 w lutym), luty 2027 — rok 2024 (krok 4).
 
-```powershell
-.venv\Scripts\python -m pipeline.run --no-ocr --no-llm      # po zmianie `od`: metadane nowych pism z BIP (bez kosztów)
-.venv\Scripts\python -m pipeline.wsad plan                  # bez kosztów: ile PDF-ów do OCR, ile pytań do modelu
-.venv\Scripts\python -m pipeline.wsad wyslij --max 300      # paczka OCR (odpowiedzi .docx czytane od razu, za darmo)
-.venv\Scripts\python -m pipeline.wsad odbierz               # po kilku godzinach: wyniki -> baza -> strona
-.venv\Scripts\python -m pipeline.wsad wyslij --max 300      # paczka pytań do modelu (kategorie, miejsca, streszczenia)
-.venv\Scripts\python -m pipeline.wsad odbierz
-```
+Każdy krok: zmień `od`, uruchom `python -m pipeline.run --plan` (bez kosztów), potem przebiegi `--max-process 100–250`, aż plan pokaże zero. Automat tygodniowy płaci tylko za pisma z ostatnich 60 dni (`--nowsze-niz-dni 60`), więc starszych lat sam nie ruszy.
 
-Tryb wsadowy wymaga włączonych płatności w konsoli Mistrala (Billing); na samych kredytach API zwraca HTTP 402. Automat tygodniowy płaci w trybie zwykłym tylko za pisma z ostatnich 60 dni (`--nowsze-niz-dni 60`) i pomija pisma z wysłanych paczek, więc nie zapłaci za starsze lata drugi raz.
-
+Moduł `pipeline/wsad.py` (tryb wsadowy Mistrala, o połowę taniej) jest gotowy, ale **nieużywany**: wymaga włączenia płatności kartą w konsoli Mistrala, a projekt korzysta wyłącznie z kredytów z abonamentu.
 ## Jak to działa
 
 ```

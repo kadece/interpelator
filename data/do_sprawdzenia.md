@@ -1,8 +1,8 @@
 # Do sprawdzenia (stan na 2026-12-02)
 
-Dokumentów: 748 · na mapie: 455 · bez miejsca: 237 · nierozpoznane: 56
+Dokumentów: 751 · na mapie: 456 · bez miejsca: 239 · nierozpoznane: 56
 
-Kluby: KO 203, Lewica 24, Lewica-WJ 223, PiS 293, inne 4, niezrzeszeni 4
+Kluby: KO 204, Lewica-MJN 251, PiS 295, inne 4
 
 Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `config/miejsca.yml`.
 
@@ -156,10 +156,10 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 
 ## Nierozpoznany klub (sprawdź config/kluby.yml)
 
-- [interpelacja-2221](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2221) — Diduszko-Zyglewska Agata
-- [interpelacja-2220](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2220) — Diduszko-Zyglewska Agata
-- [interpelacja-2219](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2219) — Diduszko-Zyglewska Agata
-- [interpelacja-2158](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2158) — Diduszko-Zyglewska Agata
+- [interpelacja-2103](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-2103) — Lech Paweł
+- [interpelacja-1884](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1884) — Lech Paweł
+- [interpelacja-1855](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1855) — Lech Paweł
+- [interpelacja-1729](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1729) — Lech Paweł
 
 ## Bez miejsca (pismo nie wymienia ulicy ani obiektu - do przejrzenia)
 
@@ -400,3 +400,5 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-1553](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1553) — odśnieżania chodników i dróg dla rowerów oraz likwidacji zwisających sopli na budynkach w Warszawie.
 - [interpelacja-1550](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1550) — mobilizacji zarządców nieruchomości do należytego usuwania śniegu i lodu z chodników.
 - [interpelacja-1547](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1547) — kradzieży samochodów na terenie m.st. Warszawy.
+- [interpelacja-1543](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1543) — sytuacji mieszkanki Wesołej.
+- [interpelacja-1542](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1542) — przeniesienia przystanku "Powązki 01" na Żoliborzu.
