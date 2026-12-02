@@ -1,6 +1,6 @@
 # Do sprawdzenia (stan na 2026-12-02)
 
-Dokumentów: 748 · na mapie: 0 · bez miejsca: 0 · nierozpoznane: 0
+Dokumentów: 748 · na mapie: 455 · bez miejsca: 237 · nierozpoznane: 56
 
 Kluby: KO 203, Lewica 24, Lewica-WJ 223, PiS 293, inne 4, niezrzeszeni 4
 
@@ -8,11 +8,151 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 
 ## Nierozpoznane miejsca
 
-_brak_
+- [interpelacja-2268](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2268) — odcięcia dostaw gazu w budynku. — nieznana ulica (spoza Warszawy?): Ruta Kozak
+- [interpelacja-2247](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-2247) — planowanej przebudowy ulic, placów i zieleńców w rejonie Mariensztatu. — nieznany obszar: Mariensztat
+- [interpelacja-2245](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-2245) — podejmowanych działań przez m.st. Warszawy z jednostkami mundurowymi dot. walki z nielegalnym graffiti. — nieznany obszar: Praga
+- [interpelacja-2242](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2242) — nieprawidłowości w naliczaniu i egzekwowaniu opłat za pobyt w mieszkaniach treningowych i wspomaganych oraz ochrony praw — nieznany obiekt: Centrum Wsparcia Społecznego „Na Przedwiośniu"
+- [interpelacja-2221](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2221) — funkcjonowania toalet publicznych na terenie m.st. Warszawy. — nieznany obszar: Starówka; nieznany obszar: Mariensztat
+- [interpelacja-2217](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2217) — bezpieczeństwa dzieci i młodzieży na Bulwarach Wiślanych. — nieznany obszar: Bulwary wiślane
+- [interpelacja-2216](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2216) — stanu technicznego i skuteczności monitoringu wizyjnego mostów warszawskich oraz terenów nadwiślańskich. — nieznany obszar: tereny nadwiślańskie; nieznany obszar: bulwary wiślane; nieznany obszar: ciągi pieszo-rowerowe nad Wisłą; nieznany obszar: mosty warszawskie
+- [interpelacja-2215](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2215) — organizacji, finansowania i skuteczności systemu bezpieczeństwa na terenach nadwiślańskich oraz przeprowadzenia kompleks — nieznany obszar: Tereny nadwiślańskie
+- [interpelacja-2214](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2214) — bezpieczeństwa terenów nadwiślańskich na prawym brzegu Wisły, infrastruktury oraz możliwości prowadzenia działań ratowni — nieznany obszar: prawy brzeg Wisły; nieznany obszar: Tereny nadwiślańskie na prawym brzegu Wisły
+- [interpelacja-2192](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-2192) — przywrócenia toalety przenośnej na przystanku Zielona. — nieznany obiekt: Przystanek Zielona
+- [interpelacja-2188](https://bip.warszawa.pl/web/rada-warszawy/-/frackowiak-filip-interpelacja-nr-2188) — złego stanu technicznego kamienic Mariensztatu. — nieznany obszar: Mariensztat
+- [interpelacja-2184](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2184) — ryzyka nadmiernego zużycia wody z warszawskich wodociągów przez centra danych w gminach podwarszawskich. — nieznany obszar: Michałowice
+- [zapytanie-2168](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2168) — audytu bezpieczeństwa warszawskich mostów oraz weryfikacji podmiotów i osób uczestniczących w jego przeprowadzeniu. — nieznany obszar: cała Warszawa; nieznany obiekt: warszawskie mosty
+- [interpelacja-2154](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2154) — okoliczności wnioskowania przez m.st. Warszawę o uchwałę Sejmiku Województwa Mazowieckiego dotyczącą nielimitowanej redu — 
+- [interpelacja-2150](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2150-1) — opracowania nowego standardu wiat przystankowych dostosowanego do zmian klimatycznych oraz wymogów ochrony przed hałasem — nieznany obszar: cała Warszawa; nieznany obszar: rejon ciągu komunikacyjnego przy tunelu Wisłostrady; nieznany obszar: wielopasmowe arterie
+- [interpelacja-2145](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2145) — możliwości wykorzystania kładki pieszo-rowerowej przez służby ratunkowe. — nieznany obiekt: Kładka pieszo-rowerowa przez Wisłę
+- [interpelacja-2139](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-2139) — ogradzania terenów Lasów Miejskich - Warszawa. — nieznany obszar: Mazowiecki Park Krajobrazowy; nieznany obszar: otulina Mazowieckiego Parku Krajobrazowego
+- [interpelacja-2120](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-2120) — MPZP Radiowo-Północ. — nieznany obszar: Radiowo-Północ
+- [interpelacja-2102](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2102) — drzewostanu na terenie Osiedla Przyjaźń. — nieznany obszar: Przyjaźń
+- [interpelacja-2066](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-switalska-joanna-interpelacja-nr-2066) — aktualnych informacji dotyczących przebudowy skrzyżowania ul. Regulskiej i Bodycha. — brak skrzyżowania Regulska / Bodycha
+- [interpelacja-2057](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2057) — audytu schronów oraz kryteriów lokalizacji nowych budowli ochronnych na terenie m.st. Warszawy. — 
+- [interpelacja-2010](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2010) — instalacji "Tęczy" na Placu Zbawiciela. — nieznany obiekt: Plac Zbawiciela
+- [zapytanie-1987](https://bip.warszawa.pl/web/rada-warszawy/-/frackowiak-filip-zapytanie-nr-1987) — spadającej szyby z biurowca Varso Tower. — nieznany obiekt: Varso Tower
+- [interpelacja-1980](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1980) — kursowania autobusów linii 163 oraz 180. — nieznany obiekt: przystanek Wiertnicza
+- [zapytanie-1974](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1974) — aktualnego harmonogramu realizacji inwestycji pn. "Modernizacja i rozbudowa Ośrodka Stegny". — nieznany obiekt: Ośrodek Stegny
+- [interpelacja-1953](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1953) — problemu mieszkaniowego mieszkanki. — nieznana ulica (spoza Warszawy?): Warszawy
+- [interpelacja-1930](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1930) — dostępu do "Ptasiego Zakątka". — nieznany obszar: Żoliborz Południowy; nieznany obiekt: Ptasiego Zakątka
+- [interpelacja-1926](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1926) — możliwości powstania w Warszawie stołówki/baru mlecznego ze zniżkami dla studentów i doktorantów oraz możliwość wygospod — nieznany obszar: centrum miasta
+- [interpelacja-1912](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1912) — planowanych zmian na Placu Trzech Krzyży. — nieznany obiekt: Plac Trzech Krzyży
+- [interpelacja-1882](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1882) — upamiętnienia gen. Tadeusza Rozwadowskiego. — nieznany obiekt: Pomnik gen. Tadeusza Rozwadowskiego
+- [interpelacja-1880](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1880) — zmiany organizacji ruchu związanej z inwestycją "tramwaj do Wilanowa". — nieznany obszar: Stegny Północ; nieznany obszar: Stegny Południe; wzmianka bez miejsca; wzmianka bez miejsca; wzmianka bez miejsca
+- [interpelacja-1878](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1878) — pomnika Bitwy Warszawskiej. — nieznany obiekt: Plac Na Rozdrożu
+- [interpelacja-1877](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1877) — pomnika gen. Józefa Hallera na Pl. Hallera. — nieznany obiekt: Plac Hallera
+- [interpelacja-1863](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1863) — placu zabaw na skwerze pomiędzy ulicami Małcużyńskiego o Żabińskiego, tzw. Sadku Natolińskim. — brak skrzyżowania Witolda Małcużyńskiego / Żabińskiego; nieznany obszar: Sad Natoliński
+- [interpelacja-1853](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1853) — rozbiórki budynków przy osiedlu Dudziarska. — nieznany obszar: Dudziarska
+- [interpelacja-1852](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1852) — zabezpieczeń przeciwpowodziowych w rejonie Potoku Służewieckiego. — nieznany obszar: rejon Potoku Służewieckiego
+- [interpelacja-1847](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1847) — zagospodarowania Placu Marszałka Józefa Piłsudskiego oraz odbudowy Pałacu Saskiego. — nieznany obiekt: Plac Marszałka Józefa Piłsudskiego; nieznany obiekt: Pałac Saski; nieznany obszar: Ogrodzie Saskim
+- [zapytanie-1845](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1845) — ewentualnego zawarcie ugody między Klubem Sportowym "Warszawianka" i m.st. Warszawy. — nieznany obiekt: Klub Sportowy "Warszawianka"
+- [interpelacja-1848](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1848) — możliwości "morsowania" w Wiśle w okresie letnim. — nieznany obiekt: Praska Plaża Miejska; nieznany obiekt: Plaża Saska
+- [interpelacja-1846](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1846) — możliwości utworzenia na terenie m.st. Warszawy pieszego szlaku edukacyjnego prowadzącego po skarpie warszawskiej. — nieznany obszar: Skarpie warszawskiej
+- [interpelacja-1843](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1843) — wglądu do protokołów zespołu ds.. Kompleksowego rozwiązania problemów związanych z użytkowaniem gruntu położonego przy u — nieznana ulica (spoza Warszawy?): Meriliego
+- [interpelacja-1815](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1815) — problemów mieszkaniowych mieszkańców Pragi. — nieznany obszar: Praga
+- [interpelacja-1814](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1814) — zagrożenia dla życia i zdrowia mieszkańców spowodowanego przez dziki. — nieznany obszar: osiedla mieszkaniowe; nieznany obszar: dzielnice mieszkaniowe
+- [interpelacja-1773](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1773) — polityki informacyjnej m.st. Warszawy wobec sytuacji Osiedla Jazdów. — nieznany obszar: Jazdów
+- [interpelacja-1689](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1689) — rozbudowy pętli autobusowej Olesin. — nieznany obiekt: pętla autobusowa Olesin
+- [interpelacja-1683](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1683) — budowy parkingu tymczasowego przy stacji PKP Płudy. — nieznany obiekt: stacja PKP Płudy
+- [interpelacja-1679](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1679) — zasad wyznaczania wysokości czynszu organizacjom działającym w domkach fińskich na Jazdowie. — nieznany obszar: Jazdów
+- [interpelacja-1653](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1653) — uruchomienia od kwietnia 2026 r. systemu monitoringu tablic rejestracyjnych w SCT w Warszawie. — nieznany obszar: Strefa Czystego Transportu
+- [interpelacja-1649](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1649) — narastających aktów wandalizmu w przestrzeni publicznej oraz działań Miasta w zakresie przeciwdziałania nielegalnemu gra — nieznany obszar: centrum Warszawy
+- [interpelacja-1639](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-1639) — modernizacji toru łyżwiarskiego Stegny. — nieznany obiekt: Toru łyżwiarski Stegny
+- [zapytanie-1633](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-zapytanie-nr-1633) — realizacji zaleceń pokontrolnych w DPS "Kombatant" i działań m.st. Warszawy w sprawach pracowniczych. — nieznany obiekt: DPS Kombatant
+- [interpelacja-1627](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1627) — harmonogramu modernizacji inwestycji Ośrodka Polonia Warszawa. — nieznany obiekt: Ośrodek Polonia Warszawa
+- [interpelacja-1601](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1601) — wycinki drzew na Cmentarzu Północnym. — nieznany obiekt: Cmentarz Północny
+- [interpelacja-1592](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1592) — organizacji pracy i opieki w Schronisku na Paluchu w okresie zimowym. — nieznany obiekt: Schronisko na Paluchu
+- [interpelacja-1567](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1567) — braku odpowiedzi na interpelację nr 1509 w zakresie działań pełnomocnika ds. dostępności ws. Uwięzienia w domach niepełn — nieznany obszar: cała Warszawa
+- [interpelacja-1549](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1549) — osób, które ze względu na stan higieniczny, zakłócają pasażerom korzystanie z linii metra M1. — nieznany obszar: Północny odcinek linii metra M1
 
 ## Na mapie, ale część wzmianek odrzucona
 
-_brak_
+- [interpelacja-2306](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2306) — brak skrzyżowania Targowa / Inżynierska
+- [interpelacja-2302](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-2302) — nieznany obiekt: Skwer Lacherta
+- [interpelacja-2287](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2287) — nieznany obszar: Olesin; nieznany obszar: Jarzębinowa; nieznany obszar: Mańki Zachodnie
+- [interpelacja-2279](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2279) — brak skrzyżowania Aleje Jerozolimskie / Rondo ONZ; brak skrzyżowania Aleje Jerozolimskie / Rondo Daszyńskiego
+- [interpelacja-2276](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2276) — nieznany obiekt: Błonia PGE Narodowego; nieznany obiekt: Las Bielański
+- [interpelacja-2274](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2274) — brak skrzyżowania Solec / ulica Kruczkowskiego
+- [interpelacja-2273](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2273) — nieznany obiekt: Plac Centralny
+- [interpelacja-2260](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2260) — nieznany obszar: Cypel Czerniakowski
+- [interpelacja-2254](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2254) — nieznany obiekt: Dworzec Centralny; nieznana ulica (spoza Warszawy?): Plac Defilad
+- [interpelacja-2252](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2252) — nieznany obiekt: Hala Koło
+- [interpelacja-2243](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2243) — nieznany obiekt: stacja metra Chrzanów; nieznany obiekt: stacja metra Lazurowa
+- [interpelacja-2220](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2220) — wzmianka bez miejsca; wzmianka bez miejsca; wzmianka bez miejsca
+- [interpelacja-2211](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-2211) — nieznany obszar: Białobrzegi
+- [zapytanie-2176](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2176) — nieznany obiekt: plac Hallera
+- [interpelacja-2159](https://bip.warszawa.pl/web/rada-warszawy/-/michalak-beata-interpelacja-nr-2159) — nieznany obiekt: Brama Bielańska
+- [interpelacja-2157](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-2157) — brak skrzyżowania Świętokrzyska / Aleje Jerozolimskie
+- [interpelacja-2152](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2152) — nieznany obiekt: Kampinoski Park Narodowy
+- [interpelacja-2148](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2148) — nieznany obszar: Strefa Czystego Transportu
+- [interpelacja-2137](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-2137) — nieznany obiekt: most nad rzeką Wilanówką; nieznany obiekt: most nad połączeniem jezior Powsinkowskiego i Wilanowskiego
+- [interpelacja-2123](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-2123) — nieznany obiekt: Pomnik Lotnika
+- [zapytanie-2113](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2113) — nieznany obiekt: stacja metra Centrum
+- [interpelacja-2106](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2106) — nieznany obiekt: kamienica Metodystów
+- [interpelacja-2092](https://bip.warszawa.pl/web/rada-warszawy/-/cieslikowski-jacek-interpelacja-nr-2092) — brak skrzyżowania Nowowiejska / Wawelska
+- [interpelacja-2055](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2055) — nieznany obiekt: Dworzec Centralny
+- [interpelacja-2048](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2048) — nieznany obiekt: stacja metra Chrzanów
+- [zapytanie-2034](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2034) — nieznany obszar: Żeranie Wschodnie
+- [interpelacja-2030](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-2030) — nieznany obiekt: przystanek autobusowy Adampolska
+- [interpelacja-2023](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-2023) — nieznana ulica (spoza Warszawy?): Plac Defilad
+- [interpelacja-2019](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2019) — nieznany obszar: Praga
+- [interpelacja-2017](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2017) — nieznany obiekt: Park Młociński
+- [interpelacja-1994](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1994) — nieznany obiekt: lotnisko Warszawa-Babice; nieznany obszar: Kampinoski Park Narodowy
+- [interpelacja-1991](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1991) — nieznany obszar: Jeziorki
+- [interpelacja-1976](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1976) — nieznany obszar: Służewiec Południowy
+- [interpelacja-1975](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1975) — brak skrzyżowania Szwedzka / Czynszowa
+- [interpelacja-1983](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1983) — nieznany obiekt: szalet publiczny w Ogrodzie Saskim; wzmianka bez miejsca
+- [interpelacja-1964](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1964) — nieznany obszar: Zatrasie; nieznany obszar: Żoliborz Południowy; nieznany obiekt: skwer im. Haliny Skibniewskiej
+- [interpelacja-1963](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1963) — nieznana ulica (spoza Warszawy?): Plac Defilad; nieznana ulica (spoza Warszawy?): Zgody; nieznany obiekt: Klub Studio
+- [interpelacja-1932](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1932) — nieznany obszar: Przyczółek Grochowski
+- [interpelacja-1928](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1928) — nieznany obiekt: Dworzec Wschodni
+- [interpelacja-1917](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1917) — nieznany obszar: Marszałkowska Dzielnica Mieszkaniowa
+- [interpelacja-1913](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1913) — nieznany obiekt: Plac Bankowy; nieznany obiekt: Urząd m.st. Warszawy
+- [interpelacja-1902](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-1902) — nieznany obszar: Mazowiecki Park Krajobrazowy
+- [interpelacja-1887](https://bip.warszawa.pl/web/rada-warszawy/-/frackowiak-filip-interpelacja-nr-1887) — nieznany obiekt: Park Wodny Warszawianka
+- [interpelacja-1884](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1884) — nieznany obiekt: Mazowiecki Park Krajobrazowy
+- [interpelacja-1881](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1881) — nieznany obiekt: Pomnik Powstania Warszawskiego
+- [interpelacja-1875](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1875) — nieznany obiekt: Schronisko na Paluchu
+- [interpelacja-1862](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1862) — nieznany obiekt: tunel Wisłostrady
+- [interpelacja-1859](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1859) — nieznany obiekt: Plaża Żoliborz; nieznany obiekt: Bulwary wiślane
+- [interpelacja-1858](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1858) — nieznany obiekt: Stacja metra Centrum; nieznany obiekt: Stacja metra Emilia Plater
+- [interpelacja-1855](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1855) — brak skrzyżowania Łazienkowska / Saska; brak skrzyżowania Łazienkowska / Paryska
+- [interpelacja-1849](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1849) — nieznany obszar: Gassy; nieznany obszar: Karczew
+- [interpelacja-1842](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1842) — nieznany obszar: Żoliborz Artystyczny
+- [interpelacja-1841](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1841) — nieznany obszar: Zatrasie; nieznany obszar: Żoliborz Południowy
+- [interpelacja-1840](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1840) — nieznany obszar: Dolinka Służewiecka; nieznany obszar: rów Wolickiego
+- [interpelacja-1838](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1838) — nieznany obiekt: mostek na Wilanówce
+- [interpelacja-1831](https://bip.warszawa.pl/web/rada-warszawy/-/niewitecka-renata-interpelacja-nr-1831) — nieznany obszar: Mory; nieznany obiekt: stacja metra Chrzanów; nieznany obiekt: stacja metra Karolin
+- [interpelacja-1806](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1806) — nieznany obiekt: Pomnik Poległych Niepokonanych
+- [interpelacja-1779](https://bip.warszawa.pl/web/rada-warszawy/-/binkowski-maciej-interpelacja-nr-1779) — nieznany obiekt: Stacja metra Muranów
+- [interpelacja-1777](https://bip.warszawa.pl/web/rada-warszawy/-/binkowski-maciej-interpelacja-nr-1777) — nieznany obszar: Lasek na Kole; nieznany obiekt: wiadukt trasy Prymasa Tysiąclecia
+- [interpelacja-1770](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-1770) — nieznany obszar: Józefów
+- [interpelacja-1765](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1765) — nieznany obiekt: Pasaż Wiecha
+- [interpelacja-1756](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1756) — nieznany obszar: Załuski część południowa
+- [interpelacja-1743](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1743) — nieznany obiekt: Szpital Inflancka; nieznany obiekt: Stadion Polonii Warszawa
+- [interpelacja-1741](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1741) — nieznany obiekt: Plac Grunwaldzki
+- [zapytanie-1737](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1737) — nieznana ulica (spoza Warszawy?): Brandysa
+- [interpelacja-1724](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1724) — nieznany obiekt: Kanał Żerański
+- [interpelacja-1716](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1716) — nieznany obiekt: Ośrodek Namysłowska
+- [interpelacja-1705](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1705) — nieznany obiekt: Dworzec Centralny
+- [interpelacja-1699](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1699) — nieznany obiekt: praski brzeg Wisły; nieznany obiekt: ścieżka pieszo-rowerowa na praskim brzegu Wisły (obszar Natura 2000)
+- [interpelacja-1697](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1697) — nieznany obiekt: rondo płk. Adameckiego
+- [interpelacja-1694](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1694) — nieznany obszar: Ruskowy Bród; nieznany obszar: Olesin
+- [interpelacja-1684](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1684) — nieznany obiekt: Warszawskie Centrum Sportów Wodnych z Portem Żerańskim
+- [interpelacja-1680](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1680) — nieznany obiekt: pętla autobusowa
+- [interpelacja-1669](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1669) — nieznany obiekt: rondo Jana Kazimierza; nieznany obiekt: Oczyszczalnia Ścieków Południe
+- [interpelacja-1625](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1625) — nieznany obiekt: Schronisko na Paluchu
+- [interpelacja-1623](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1623) — nieznany obszar: Michałów
+- [interpelacja-1607](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1607) — nieznany obszar: Kamionkowskie Błonia Elekcyjne; nieznany obszar: Park Skaryszewski
+- [interpelacja-1604](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-160) — wzmianka bez miejsca
+- [interpelacja-1591](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1591) — nieznany obszar: Białołęka Wschodnia
+- [interpelacja-1585](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1585) — nieznany obiekt: Klub Sportowy Warszawianka
+- [interpelacja-1584](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1584) — nieznany obiekt: rondo Radosława
+- [interpelacja-1579](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1579) — nieznany obszar: Białołęka Wschodnia
+- [interpelacja-1552](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1552) — brak skrzyżowania Thomasa Woodrowa Wilsona / Popiełuszki
+- [interpelacja-1546](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1546) — nieznany obiekt: stacja metra M1
+- [interpelacja-1545](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1545) — nieznany obiekt: stacja benzynowa
+- [interpelacja-1544](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1544) — brak skrzyżowania Zygmunta Krasińskiego / Wisłostrada
 
 ## Nierozpoznany klub (sprawdź config/kluby.yml)
 
@@ -23,4 +163,240 @@ _brak_
 
 ## Bez miejsca (pismo nie wymienia ulicy ani obiektu - do przejrzenia)
 
-_brak_
+- [interpelacja-2305](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2305) — możliwości umieszczenia na warszawskich koszach na śmieci nakładek umożliwiających oddzielne pozostawianie opakowań kauc
+- [interpelacja-2289](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2289) — utworzenia szkoły specjalnej na terenie Białołęki. — obszar z tekstu: Białołęka
+- [interpelacja-2284](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2284) — zasad kontroli niepublicznych przedszkoli, szkół i innych placówek oświatowych otrzymujących dotacje z budżetu m.st. War
+- [interpelacja-2283](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2283) — działalności lokali oraz doniesień dotyczących możliwych nieprawidłowości.
+- [interpelacja-2280](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2280) — badania statystyki mieszkańców z funkcjonalności warszawskich wiat przystankowych oraz opracowania założeń do ich modern — obszar z tekstu: Bemowo, Białołęka
+- [interpelacja-2278](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2278) — wdrożenia miejskich standardów i procedur kontroli nocnego hałasu z działalności gastronomiczno-rozrywkowej.
+- [interpelacja-2277](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2277) — nieangażowania środowisk łowieckich w miejskie przedsięwzięcia edukacyjne oraz poparcia dla uchwały nr 14/2026 Branżowej
+- [interpelacja-2262](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2262) — kontroli i prawidłowości wykorzystania dotacji przekazywanych przedszkolom "Świat Dziecka". — obszar z tekstu: Białołęka, Bielany
+- [interpelacja-2251](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-2251) — oznakowania defibrylatorów AED.
+- [interpelacja-2249](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-2249) — bramek w metrze.
+- [interpelacja-2248](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-2248) — informowania pasażerów ZTM o prawie kierowców do przerwy w pracy.
+- [interpelacja-2244](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-2244) — wniosku Prezydenta m.st. Warszawy do Ministerstwa Infrastruktury o zmianę prawa, żeby m.st. Warszawy nie egzekwowało nal
+- [interpelacja-2240](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2240) — skali zjawiska pustych, niewynajmowanych lokali usługowych z zasobu m.st. Warszawy.
+- [interpelacja-2239](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-2239) — aktualnego statusu prawnego lokalu komunalnego.
+- [interpelacja-2238](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2238) — podniesienia dodatku funkcyjnego za wychowawstwo dla nauczycieli zatrudnionych w warszawskich placówkach oświatowych.
+- [interpelacja-2236](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-2236) — corocznej weryfikacji realizacji obowiązkowych szczepień ochronnych dzieci uczęszczających do warszawskich żłobków.
+- [interpelacja-2234](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-2234) — potwierdzania wpływu wniosków o patronat Prezydenta m.st. Warszawy.
+- [interpelacja-2233](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-2233) — dostępności miejsc w szkołach na Białołęce oraz prognoz zapotrzebowania na infrastrukturę oświatową — obszar z tekstu: Białołęka
+- [interpelacja-2232](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-2232) — dostosowania infrastruktury Dzielnicy Białołęka do tempa rozwoju zabudowy mieszkaniowej. — obszar z tekstu: Białołęka
+- [interpelacja-2231](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-2231) — planowanej likwidacji linii autobusowej nr 171. — obszar z tekstu: Wola
+- [interpelacja-2230](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-2230) — rozszerzenia uprawnień do 50% ulgi na przejazdy komunikacją miejską dla młodzieży kontynuującej naukę po ukończeniu 21. 
+- [interpelacja-2219](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2219) — aktualizacji informacji dotyczących dostępu do pomocy psychologicznej.
+- [interpelacja-2212](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-2212) — kontynuacji bezpłatnych zajęć dla mieszkańców w Dzielnicy Włochy wspierających aktywność fizyczną. — obszar z tekstu: Włochy
+- [interpelacja-2209](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-2209) — aktualnego stanu przygotowania inwestycji tzw. "Małej Modlińskiej". — obszar z tekstu: Białołęka
+- [interpelacja-2208](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-2208) — wprowadzenie edukacji higieny cyfrowej najmłodszych do programu warszawskich szkół rodzenia.
+- [interpelacja-2206](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-2206) — mycia i dezynfekcji pojemników na odpady na terenie Białołęki. — obszar z tekstu: Białołęka
+- [zapytanie-2203](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2203) — finansowania organizacji pozarządowych przez spółki z udziałem m.st. Warszawy oraz spółki założone w latach 2024-2026.
+- [zapytanie-2202](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2202) — kompleksowego wykazu środków finansowych przekazanych organizacjom pozarządowym przez m.st. Warszawę i jego jednostki or
+- [zapytanie-2201](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2201) — centralnej ewidencji, koordynacji i nadzoru nad finansowaniem organizacji pozarządowych przez m.st. Warszawę i podmioty 
+- [zapytanie-2200](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2200) — kontroli wykorzystania środków publicznych oraz zasad przyznawania dotacji organizacjom pozarządowym w latach 2024-2026.
+- [zapytanie-2199](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2199) — udostępnienia organizacjom pozarządowym nieruchomości miejskich oraz udzielenia wsparcia rzeczowego w latach 2024-2026.
+- [interpelacja-2198](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2198) — planowanej likwidacji linii autobusowej nr 171 oraz zagrożenia pogorszeniem dostępności komunikacji publicznej dla miesz — obszar z tekstu: Bemowo, Śródmieście, Wola
+- [interpelacja-2196](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-2196) — rozszerzenia uprawnienia do bezpłatnych przejazdów komunikacją miejską dla osób bezrobotnych na dni rozmów kwalifikacyjn
+- [interpelacja-2189](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2189) — wzrostu liczby orzeczeń o potrzebie kształcenia specjalnego w warszawskich szkołach oraz nieprawidłowości w ich finansow
+- [interpelacja-2186](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-2186) — sytuacji mieszkanki oczekującej na przyznanie mieszkania komunalnego. — obszar z tekstu: Mokotów
+- [interpelacja-2185](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-2185) — niezrealizowanych projektów zgłoszonych w ramach budżetu obywatelskiego.
+- [interpelacja-2182](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-2182) — umów wykonawczych z miejskimi spółkami transportowymi.
+- [interpelacja-2181](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-2181) — zakazu ruchu hulajnóg elektrycznych w innych miastach w Polsce.
+- [interpelacja-2177](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2177) — przeciwdziałania suszy hydrologicznej oraz postulatu stworzenia miejskiego programu wykupu gruntów i odbudowy naturalnej — obszar z tekstu: Białołęka, Ursynów, Wawer, Wilanów
+- [interpelacja-2172](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-2172) — powtarzającego się problemu nielegalnego umieszczania plakatów reklamowych na wiatach przystankowych na terenie Warszawy
+- [zapytanie-2160](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-2160) — wyników rekrutacji do przedszkoli na terenie m.st. Warszawy oraz sytuacji kadrowej tych placówek.
+- [interpelacja-2158](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2158) — bezpłatnych przejazdów komunikacją miejską ZTM dla uczniów szkół ponadpodstawowych.
+- [interpelacja-2156](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-2156) — podejmowania działań przez m.st. Warszawa z Komendą Stołeczną Policji dot. walki z nielegalnym graffiti.
+- [interpelacja-2149](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2149) — wsparcia dzielnic w organizacji konsultacji społecznych przy inwestycjach oraz przeprowadzaniu konkursów architektoniczn
+- [interpelacja-2147](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2147) — sytuacji sekcji bokserskiej Legii Warszawa i spotkania z przedstawicielami klubu.
+- [interpelacja-2146](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2146) — efektów działalności Zespołu ds. dzikich zwierząt na terenie m.st. Warszawy.
+- [interpelacja-2141](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2141) — kosztów programu ciepłych posiłków w warszawskich szkołach podstawowych i przedszkolach.
+- [interpelacja-2140](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2140) — zasadności dalszego drukowania biletów parkingowych w warszawskiej SPPN.
+- [interpelacja-2136](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2136) — ochrony kasztanowców rosnących na ternie m.st. Warszawy.
+- [interpelacja-2135](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2135) — działania Straży Miejskiej dot. odholowywania pojazdów tzw. "wraków".
+- [interpelacja-2122](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2122) — wpływu sztucznej inteligencji, automatyzacji i cyfryzacji na zatrudnienie, koszty oraz strukturę organizacyjną m.st. War
+- [interpelacja-2117](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-2117) — hałasu generowanego przez tramwaje marki Konstal 116n przy hamowaniu.
+- [interpelacja-2116](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-2116) — rozbudowy istniejących parkingów "Parkuj i Jedź" (P+R) na terenie Warszawy.
+- [interpelacja-2112](https://bip.warszawa.pl/web/rada-warszawy/-/klus-marcin-interpelacja-nr-2112) — praktyki orzeczniczej Miejskiego Zespołu do Spraw Orzekania o Niepełnosprawności wobec dzieci z zespołem Pradera-Willieg
+- [interpelacja-2105](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-2105) — wysokości dodatku motywacyjnego dla nauczycieli zatrudnionych w warszawskich szkołach, przedszkolach i placówkach oświat — obszar z tekstu: Wola
+- [interpelacja-2104](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2104) — dramatycznej sytuacji związanej z obecnością dzików na terenie Warszawy oraz braku skutecznych działań ze strony władz m — obszar z tekstu: Białołęka
+- [interpelacja-2109](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-2109) — organizacji kampanii edukacyjnej dla użytkowników rowerów w celu złagodzenia napięć społecznych.
+- [interpelacja-2100](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2100) — obsługi prawnej m.st. Warszawy
+- [interpelacja-2099](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2099) — odmowy odbioru odpadów zielonych z pojemników wielorazowych przez operatora MPO Warszawa (oraz potencjalnie innych opera — obszar z tekstu: Bielany
+- [interpelacja-2093](https://bip.warszawa.pl/web/rada-warszawy/-/laniewska-elzbieta-interpelacja-nr-2093) — wprowadzenia bezpłatnych przejazdów komunikacją miejską dla nauczycieli i opiekunów organizujących wyjścia oraz wycieczk
+- [interpelacja-2087](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2087) — budynków spółdzielni mieszkaniowych na Żoliborzu. — obszar z tekstu: Żoliborz
+- [interpelacja-2086](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2086) — budynków spółdzielni mieszkaniowych na Woli. — obszar z tekstu: Wola
+- [interpelacja-2085](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2085) — budynków spółdzielni mieszkaniowych w Włochach. — obszar z tekstu: Włochy
+- [interpelacja-2084](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2084) — budynków spółdzielni mieszkaniowych w Wilanowie. — obszar z tekstu: Wilanów
+- [interpelacja-2083](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2083) — budynków spółdzielni mieszkaniowych w Wesołej. — obszar z tekstu: Wesoła
+- [interpelacja-2082](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2082) — budynków spółdzielni mieszkaniowych w Wawrze. — obszar z tekstu: Wawer
+- [interpelacja-2081](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2081) — budynków spółdzielni mieszkaniowych na Ursynowie. — obszar z tekstu: Ursynów
+- [interpelacja-2080](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2080) — budynków spółdzielni mieszkaniowych w Ursusie. — obszar z tekstu: Ursus
+- [interpelacja-2079](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2079) — budynków spółdzielni mieszkaniowych na Targówku. — obszar z tekstu: Targówek
+- [interpelacja-2078](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2078) — budynków spółdzielni mieszkaniowych w Śródmieściu. — obszar z tekstu: Śródmieście
+- [interpelacja-2077](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2077) — budynków spółdzielni mieszkaniowych w Rembertowie. — obszar z tekstu: Rembertów
+- [interpelacja-2076](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2076) — budynków spółdzielni mieszkaniowych na Pradze-Północ. — obszar z tekstu: Praga-Północ
+- [interpelacja-2075](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2075) — budynków spółdzielni mieszkaniowych na Pradze-Południe. — obszar z tekstu: Praga-Południe
+- [interpelacja-2074](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2074) — budynków spółdzielni mieszkaniowych na Ochocie. — obszar z tekstu: Ochota
+- [interpelacja-2073](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2073) — budynków spółdzielni mieszkaniowych na Mokotowie. — obszar z tekstu: Mokotów
+- [interpelacja-2072](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2072) — budynków spółdzielni mieszkaniowych na Bielanach. — obszar z tekstu: Bielany
+- [interpelacja-2071](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2071) — budynków spółdzielni mieszkaniowych na Białołęce. — obszar z tekstu: Białołęka
+- [interpelacja-2070](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-2070) — budynków spółdzielni mieszkaniowych na Bemowie. — obszar z tekstu: Bemowo
+- [interpelacja-2067](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-switalska-joanna-interpelacja-nr-2067) — uruchomienia kursowania linii autobusowej 401 również w soboty i niedziele. — obszar z tekstu: Mokotów, Ursus
+- [interpelacja-2091](https://bip.warszawa.pl/web/rada-warszawy/-/szymborska-michalina-interpelacja-nr-2091) — nowych zasad żywienia w szkołach i przedszkolach.
+- [interpelacja-2063](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2063) — wyposażenia domów pomocy społecznej w klimatyzację oraz konieczności dalszych inwestycji.
+- [interpelacja-2061](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2061) — funkcjonowania "Miejsc Chłodu" oraz możliwości utworzenia "Miejsc Ciepła" w Warszawie.
+- [interpelacja-2060](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2060) — wprowadzenia zakazu odtwarzania muzyki i innych treści dźwiękowych przez głośniki w warszawskiej komunikacji miejskiej.
+- [interpelacja-2059](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2059) — składów tramwajowych poruszających się po warszawskich torowiskach oraz ich masy.
+- [interpelacja-2056](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2056) — wydatków m.st. Warszawy na obronę cywilną i przygotowanie miasta na sytuacje kryzysowe.
+- [interpelacja-2049](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2049) — pilnego wzmocnienia obsady Wydziałów Obsługi Mieszkańców w związku z masowym zastrzeganiem numerów PESEL. — obszar z tekstu: Praga-Południe, Targówek, Wilanów
+- [interpelacja-2047](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-2047) — darmowego parkingu dla petentów/klientów Urzędu Dzielnicy Ursus w godzinach pracy urzędu oraz możliwości udostępnienia p — obszar z tekstu: Targówek, Ursus
+- [interpelacja-2045](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2045) — projektu uchwały krajobrazowej.
+- [interpelacja-2044](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2044) — dostępności pomocy psychologicznej dla ukraińskich dzieci.
+- [interpelacja-2043](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-2043) — wymagań ubioru kierowców obsługujących linie ZTM.
+- [interpelacja-2042](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-2042) — trybu głosowania nad Nagrodą m.st. Warszawy.
+- [interpelacja-2028](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2028) — reakcji na informacje o podejrzeniu mobbingu na Ursynowie — obszar z tekstu: Ursynów
+- [interpelacja-2018](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-interpelacja-nr-2018) — ilości zraszaczy wodnych i poidełek z wodą pitną na terenie m.st. Warszawy.
+- [zapytanie-2014](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2014) — odpowiedzi na interpelację nr 1918.
+- [interpelacja-2007](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2007) — wyników kontroli w Wydziale Zasobów Lokalowych dla Pragi-Południe. — obszar z tekstu: Praga-Południe
+- [interpelacja-2006](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2006) — zwiększenia bezpieczeństwa pracowników pedagogicznych i niepedagogicznych oraz uczniów w szkołach podstawowych i ponadpo
+- [interpelacja-2004](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2004) — lokalu dla organizacji udzielającej pomocy osobom w kryzysie bezdomności. — obszar z tekstu: Włochy
+- [interpelacja-2001](https://bip.warszawa.pl/web/rada-warszawy/-/szyszko-piotr-interpelacja-nr-2001) — MPZP rejonu ulic Praskiego Pułku, Mazowieckiej i Traktu Brzeskiego w Dzielnicy Wesoła. — obszar z tekstu: Wesoła
+- [interpelacja-1999](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1999) — podejmowania działań odwetowych wobec sygnalisty w Zarządzie Dróg Miejskich.
+- [interpelacja-1997](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1997) — stosowania jednolitych zasad wobec wszystkich podmiotów z udziałem m.st. Warszawy w kwestii obsady rad nadzorczych i zar
+- [interpelacja-1996](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1996) — wstrzymania prac koszeniowych w okresie fal upałów oraz optymalizacji zarządzania zielenią miejską. — obszar z tekstu: Żoliborz
+- [interpelacja-1995](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1995) — kwot i standardów wynagrodzeń pracowników ZGN.
+- [zapytanie-1989](https://bip.warszawa.pl/web/rada-warszawy/-/frackowiak-filip-zapytanie-nr-1989) — współpracy m.st. Warszawy z 18. Stołeczna Brygadą Wojsk Obrony Terytorialnej
+- [interpelacja-1984](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1984) — Pomnika Ofiar Rzezi Pragi. — obszar z tekstu: Praga-Północ
+- [interpelacja-1981](https://bip.warszawa.pl/web/rada-warszawy/-/michalec-beata-interpelacja-nr-1981) — wdrożenia systemowego programu ochrony, wsparcia psychologicznego i prawnego dla nauczycieli, dyrektorów oraz kadry peda
+- [interpelacja-1979](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1979) — stacji benzynowych w pobliżu zabudowań mieszkalnych w Warszawie.
+- [zapytanie-1968](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1968) — planowanej likwidacji, reorganizacji lub przekazania zadań Stołecznego Biura Turystki oraz sytuacji pracowników tej jedn
+- [zapytanie-1959](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-zapytanie-nr-1959) — współpracy m.st. Warszawy oraz podmiotów zależnych z firmą BFF Consulting Marta Cienkowska.
+- [interpelacja-1958](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1958) — problemu mieszkaniowego mieszkańca.
+- [interpelacja-1957](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1957) — problemu mieszkaniowego mieszkanki.
+- [interpelacja-1955](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1955) — roszczeń do budynku
+- [interpelacja-1954](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1954) — problemu mieszkaniowego mieszkańców.
+- [interpelacja-1952](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1952) — problemu mieszkaniowego mieszkanki.
+- [interpelacja-1951](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1951) — problemu mieszkaniowego mieszkanki.
+- [interpelacja-1950](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1950) — transkrypcji aktów małżeństwa dokonanych poza granicami Polski.
+- [interpelacja-1949](https://bip.warszawa.pl/web/rada-warszawy/-/binkowski-maciej-interpelacja-nr-1949) — sprzecznych informacji dot. pojemników na odpady zmieszane dla nieruchomości jednorodzinnych w m.st. Warszawie.
+- [interpelacja-1946](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1946) — obsługi osób ze szczególnymi potrzebami w Urzędzie Stanu Cywilnego.
+- [interpelacja-1945](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1945) — przeciwdziałania wysychania fosy w Forcie Bema. — obszar z tekstu: Bemowo
+- [interpelacja-1944](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1944) — zasad uruchamiania klimatyzacji w warszawskich autobusach.
+- [zapytanie-1931](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-zapytanie-nr-1931) — wykazu lokali użytkowych m.st. Warszawy wynajmowanych na rzecz organizacji pozarządowych (NGO).
+- [interpelacja-1938](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1938) — udostępnienia umów zawartych z firmą BFF Consulting Marta Cienkowska.
+- [interpelacja-1936](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1936) — ograniczania samorządności w Dzielnicy Praga-Południe. — obszar z tekstu: Praga-Południe
+- [interpelacja-1929](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1929) — nieprawidłowości działania Urzędu Dzielnicy Praga-Południe w procedurze udzielania bonifikaty przy przekształcaniu prawa — obszar z tekstu: Praga-Południe
+- [interpelacja-1925](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1925) — funkcjonowania ogródków gastronomicznych. — obszar z tekstu: Śródmieście
+- [zapytanie-1921](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-zapytanie-nr-1921) — 500-lecia przyłączenia Mazowsza do Królestwa Polskiego.
+- [interpelacja-1920](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1920) — zakłócania porządku w lokalach przeznaczonych na najem krótkoterminowy na terenie m.st. Warszawy.
+- [interpelacja-1919](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1919) — poprawy dostępu do toalet publicznych na terenie Bulwarów Wiślanych oraz praskiego brzegu Wisły. — obszar z tekstu: Praga-Północ, Śródmieście, Żoliborz
+- [interpelacja-1915](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1915) — powołania zespołu ds. Dzikich zwierząt na terenie m.st. Warszawy.
+- [zapytanie-1905](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-zapytanie-nr-1905) — harmonogramu procedowania uchwały krajobrazowej m.st. Warszawy .
+- [interpelacja-1909](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1909) — nocnego wydarzenia muzycznego na Placu Centralnym w dniu 23 maja oraz systemowego przeciwdziałania hałasowi. — obszar z tekstu: Śródmieście
+- [interpelacja-1907](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1907) — powołania oraz składu i zakresu prac zespołu ds. dzikich zwierząt w m.st. Warszawie.
+- [interpelacja-1901](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-1901) — powołania Pełnomocnika ds. Praw Pracowniczych.
+- [interpelacja-1896](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1896) — uprawnień dla osób bezrobotnych na gruncie uchwały Rady m.st. Warszawy nr XXXIII/828/2016 z 25.08.2016 roku w sprawie us
+- [interpelacja-1876](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-187) — dostępności parków i terenów zielonych dla osób niepełnosprawnych.
+- [interpelacja-1873](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1873) — zagrożeń dla mieszkańców związanych z chorobami przenoszonymi przez dzikie zwierzęta.
+- [interpelacja-1872](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1872) — opłat za parkowanie osób z niepełnosprawnością na terenie placówek ochrony zdrowia w Warszawie.
+- [interpelacja-1871](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1871) — likwidacji lokalnego handlu i usług w Warszawie.
+- [interpelacja-1870](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1870) — odpowiedzi na interpelację nr 1660.
+- [zapytanie-1865](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-1865) — wątpliwości trybu pracy pani Dyrektor Warszawskiego Obserwatorium Kultury Małgorzaty Bakalarz-Duverger.
+- [interpelacja-1860](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1860) — wprowadzenia oznakowania przerw na wyświetlaczach pojazdów, kampanii informacyjnej oraz pilnego przyspieszenia adaptacji
+- [interpelacja-1850](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1850) — szkoleń z zakresu obrony cywilnej dla mieszkanek i mieszkańców Warszawy.
+- [interpelacja-1918](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1918) — kontroli w Wydziale Zasobów Lokalowych dla Pragi-Południe /dot. int nr 1676/. — obszar z tekstu: Praga-Południe
+- [interpelacja-1837](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1837) — zakupu defibrylatorów AED oraz ich montażu w autobusach miejskich.
+- [interpelacja-1835](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1835) — wykonania wyroku NSA i TSUE w sprawie transkrypcji aktów małżeństwa tej samej płci.
+- [interpelacja-1828](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1828) — wysokości opłat za zezwolenia na organizację pogrzebów na warszawskich cmentarzach komunalnych.
+- [interpelacja-1824](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1824) — okoliczności zatrudnienia i doświadczenia zawodowego Pani Moniki Konrad.
+- [interpelacja-1823](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1823) — podróży służbowych dyrektorów Biura Architektury i Planowania Przestrzennego w latach 2020-2026.
+- [interpelacja-1822](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1822) — możliwych ulg dla kombatantów i działaczy opozycji antykomunistycznej.
+- [interpelacja-1821](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1821) — liczby pieszych patroli i systemu monitoringu w mieście.
+- [interpelacja-1820](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1820) — problemów spowodowanych przez obecność osób nieprzestrzegających zasad współżycia społecznego w komunikacji miejskiej.
+- [interpelacja-1818](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1818) — problemów i opóźnień w zakresie sprzątania chodników.
+- [interpelacja-1813](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1813) — procedur zapewnienia dostępności tymczasowych przejść w trakcie remontów dla osób niepełnosprawnych.
+- [interpelacja-1811](https://bip.warszawa.pl/web/rada-warszawy/-/miekwicz-agnieszka-interpelacja-nr-1811) — wprowadzenia w regulaminie i systemie elektronicznej rejestracji informacji oraz rozwiązań dla osób uprzywilejowanych, w
+- [interpelacja-1809](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-1809) — uznawania aplikacji "mObywatel" przy wydawaniu abonamentu mieszkańca na parkowanie.
+- [interpelacja-1808](https://bip.warszawa.pl/web/rada-warszawy/-/janczar-ewa-interpelacja-nr-1808) — zorganizowania bezpłatnych profilaktycznych badań przesiewowych u dzieci. — obszar z tekstu: Wawer
+- [zapytanie-1800](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-1800) — liczby niewynajętych lokali użytkowych na terenie m.st. Warszawy w roku 2025.
+- [interpelacja-1805](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1805) — niepokojącej sytuacji pracowników. — obszar z tekstu: Ursus
+- [interpelacja-1801](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1801) — możliwości komercyjnego najmu mieszkaniowego.
+- [interpelacja-1796](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1796) — dotacji uzyskanych przez Fundację Wawer z biur Urzędu m.st. Warszawy oraz działań kontrolnych prowadzonych wobec niej. — obszar z tekstu: Wawer
+- [interpelacja-1794](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1794) — finansowania odstrzału i odławiania dzików oraz badań nad metodami antykoncepcji.
+- [interpelacja-1791](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1791) — schronów i miejsc schronienia w m.st. Warszawie.
+- [interpelacja-1785](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1785) — wyników rekrutacji na rok 2026/2027 do przedszkoli publicznych w Warszawie.
+- [interpelacja-1784](https://bip.warszawa.pl/web/rada-warszawy/-/niewitecka-renata-interpelacja-nr-1784) — podniesienia kryterium dochodowego uprawniającego do Warszawskiej Pomocy Osłonowej, z uwzględnieniem aktualnych realiów 
+- [interpelacja-1776](https://bip.warszawa.pl/web/rada-warszawy/-/binkowski-maciej-interpelacja-nr-1776) — zmiany logotypu oraz całej identyfikacji wizualnej MPWiK.
+- [interpelacja-1775](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1775) — współpracy Warszawskiej Organizacji Turystycznej z operatorami portalu AirBnB.
+- [interpelacja-1774](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1774) — przeciwdziałania negatywnym skutkom omijania prawa przez podmioty oferujące najem mieszkań na platformach tzw. najmu kró
+- [interpelacja-1763](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1763) — wytycznych/sugestii/zarządzenia czy innych informacji dla dzielnicowych Wydziałów Architektury i Budownictwa m.st. Warsz — obszar z tekstu: Mokotów
+- [interpelacja-1759](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-1759) — przedstawienia planu prac remontowych i modernizacyjnych dróg w Dzielnicy Wola. — obszar z tekstu: Wola
+- [interpelacja-1758](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-1758) — nieodpłatnej pomocy prawnej dla mieszkańców.
+- [interpelacja-1754](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1754) — dzikich zwierząt na terenie m.st. Warszawy.
+- [interpelacja-1753](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1753) — wywozu gabarytów i elektrośmieci na terenie m.st. Warszawy.
+- [interpelacja-1752](https://bip.warszawa.pl/web/rada-warszawy/-/szyszko-piotr-interpelacja-nr-1752) — opłat za połączenia z numerem 19115
+- [interpelacja-1744](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1744) — rekomendacji m.st. Warszawy przekazanych w ramach konsultacji Narodowej Strategii Rozwoju Sportu 2040.
+- [interpelacja-1739](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1739) — sposobu dystrybucji środków KPO przeznaczonych dla Warszawy
+- [interpelacja-1735](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1735) — przestrzegania przez właścicieli psów obowiązku sprzątania nieczystości po swoich zwierzętach.
+- [interpelacja-1734](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1734) — publicznych Automatycznych Toalet Miejskich.
+- [interpelacja-1733](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1733) — zasad usytuowania na terenie m.st. Warszawy miejsc sprzedaży i podawania napojów alkoholowych.
+- [interpelacja-1730](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1730) — rozszerzenia funkcji aplikacji 19115 o możliwość zgłaszania nieprawidłowo zaparkowanych hulajnóg elektrycznych.
+- [interpelacja-1727](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1727) — funkcjonowania Strefy Czystego Transportu i pomiarów jakości powietrza. — obszar z tekstu: Ochota, Praga-Południe, Praga-Północ, Wola
+- [interpelacja-1726](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1726) — informacji w sprawie środków przeznaczonych na inwestycje wodno-kanalizacyjne. — obszar z tekstu: Rembertów, Wawer, Wesoła
+- [interpelacja-1725](https://bip.warszawa.pl/web/rada-warszawy/-/binkowski-maciej-interpelacja-nr-1725) — funkcjonowania Warszawskiego Roweru Publicznego Veturilo.
+- [interpelacja-1722](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1722) — problemu mieszkaniowego mieszkańca Pragi-Południe. — obszar z tekstu: Praga-Południe
+- [interpelacja-1721](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1721) — problemu mieszkaniowego mieszkanki Pragi-Północ. — obszar z tekstu: Praga-Północ
+- [interpelacja-1719](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1719) — zagrożeń stwarzanych przez rowery, hulajnogi i inne pojazdy elektryczne.
+- [interpelacja-1717](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1717) — słupkozy na Pradze-Północ. — obszar z tekstu: Praga-Północ
+- [interpelacja-1715](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1715) — problemu mieszkaniowego mieszkańców Pragi-Północ. — obszar z tekstu: Praga-Północ
+- [interpelacja-1714](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1714) — inicjatywy uchwałodawczej mieszkańców.
+- [interpelacja-1712](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1712) — sprzątania chodników po zimie.
+- [interpelacja-1711](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1711) — niedostępności przestrzeni publicznej miasta w kontekście problemów z windami.
+- [interpelacja-1708](https://bip.warszawa.pl/web/rada-warszawy/-/niewitecka-renata-interpelacja-nr-1708) — skali oraz przyczyn niepromowania uczniów w szkołach podstawowych prowadzonych przez m.st. Warszawę.
+- [interpelacja-1704](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1704) — algorytmu naliczania środków finansowych dla dzielnic m.st. Warszawy.
+- [zapytanie-1702](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1702) — informacji Urzędu m.st. Warszawy nt. realizacji programu remontów kamienic wyłączonych z użytkowania. — obszar z tekstu: Mokotów, Praga-Południe, Praga-Północ
+- [interpelacja-1700](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1700) — prędkości tramwajów na terenie m.st. Warszawy.
+- [interpelacja-1698](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1698) — stanu torowisk tramwajowych na terenie m.st. Warszawy.
+- [interpelacja-1696](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1696) — modernizacji obwałowania rzeki Długiej. — obszar z tekstu: Białołęka
+- [zapytanie-1677](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-zapytanie-nr-1677) — oceny zgodności z prawem uchwał podejmowanych przez zarządy dzielnic m.st. Warszawy.
+- [interpelacja-1676](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1676) — kontroli w Wydziale Zasobów Lokalowych dla Pragi-Południe. — obszar z tekstu: Praga-Południe
+- [zapytanie-1673](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1673) — sprzedaży nieruchomości zabudowanej w zasobie m.st. Warszawy.
+- [interpelacja-1662](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1662) — informacji na temat zarejestrowanych w Warszawie pojazdów osobowych.
+- [interpelacja-1660](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1660) — wprowadzenia piktogramów i świetlnych oznaczeń na przejściach dla pieszych.
+- [interpelacja-1658](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1658) — działań i harmonogramu bodowy parkingu przy stacji PKP Płudy. — obszar z tekstu: Białołęka
+- [interpelacja-1652](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1652) — funkcjonowania autobusów elektrycznych w warunkach niskich temperatur oraz wpływu eksploatacji zimowej na trwałość bater
+- [interpelacja-1650](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1650) — liczby przedszkoli publicznych i prywatnych w mieście oraz środków finansowych przeznaczonych na ich funkcjonowanie.
+- [interpelacja-1645](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-1645) — remontu lokali komunalnych na Woli. — obszar z tekstu: Wola
+- [interpelacja-1643](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-1643) — opieki nad pomnikami i miejscami pamięci na Woli. — obszar z tekstu: Wola
+- [interpelacja-1638](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-1638) — Zintegrowanego Systemu Zarządzania Ruchem (ZSZR).
+- [interpelacja-1634](https://bip.warszawa.pl/web/rada-warszawy/-/milewski-patryk-interpelacja-nr-1634) — przedstawienia harmonogramu zaplanowanych prac remontowych dróg w Dzielnicy Białołęka m.st. Warszawy na lata 2026-2028. — obszar z tekstu: Białołęka
+- [interpelacja-1631](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1631) — sytuacji mieszkaniowej mieszkanki. — obszar z tekstu: Praga-Północ
+- [interpelacja-1626](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1626) — realizacji programu Warszawskiej Bezpiecznej Nocy.
+- [interpelacja-1624](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1624) — kociarni na Wawrze. — obszar z tekstu: Wawer
+- [interpelacja-1630](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1630) — możliwości uruchomienia miejskiej usługi "randkowej" i wspomagającej więzi społeczne w celu przeciwdziałaniu samotności 
+- [interpelacja-1620](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1620) — skutecznej koordynacji odśnieżania ciągów komunikacyjnych - chodników, ulic, ddr - w Warszawie. — obszar z tekstu: Ochota
+- [zapytanie-1617](https://bip.warszawa.pl/web/rada-warszawy/-/niewitecka-renata-zapytanie-nr-1617) — danych dotyczących występowania przemocy domowej na terenie m.st. Warszawy.
+- [interpelacja-1616](https://bip.warszawa.pl/web/rada-warszawy/-/niewitecka-renata-interpelacja-nr-1616) — skali realizacji i zainteresowania zajęciami z edukacji zdrowotnej w szkołach prowadzonych przez m.st. Warszawę.
+- [interpelacja-1615](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1615) — działań miasta na rzecz zapobiegania próbom samobójczym wśród dzieci i młodzieży.
+- [interpelacja-1613](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1613) — wymijającej odpowiedzi dotyczącej mieszkań dla policjantów i nauczycieli.
+- [interpelacja-1612](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1612) — przygotowania miasta do wzmożonego ruchu nielegalnych rowerów elektrycznych w okresie wiosennym.
+- [interpelacja-1603](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1603) — braku systemu składowania odpadów w dzielnicach z zabudową zabytkową i śródmiejską. — obszar z tekstu: Mokotów, Praga-Północ, Śródmieście, Wola, Żoliborz
+- [interpelacja-1598](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1598) — kontroli e-motorowerów.
+- [interpelacja-1596](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1596) — zamknięcia ruchu kolejowego na linii otwockiej oraz utrudnień w komunikacji. — obszar z tekstu: Wawer
+- [zapytanie-1593](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1593) — interwencji Straży Miejskiej m.st. Warszawy związanych z hałasem urządzeń grzewczych w kontekście transformacji energety
+- [interpelacja-1588](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1588) — szybszej reakcji na zgłoszenia mieszkańców w aplikacji 19115 i dokonywanie zabezpieczenia miejsca zgłoszenia przed dokon
+- [interpelacja-1582](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1582) — powołania zespołu ekspertów ds. Ochrony dzikich zwierząt na terenie m.st. Warszawy.
+- [interpelacja-1577](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-interpelacja-nr-1577) — pomieszczeń socjalnych dla pracowników ZTM, zatrudnionych na stanowisku kierowcy.
+- [interpelacja-1574](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1574) — budynków ogrzewanych kotłami pozaklasowymi.
+- [interpelacja-1569](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1569) — kryzysu sanitarnego na terenie dzielnicy Białołęka w związku z zamknięciem zlewni nieczystości ciekłych. — obszar z tekstu: Białołęka
+- [interpelacja-1566](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1566) — kolejnych ogromnych problemów z odśnieżaniem miasta.
+- [interpelacja-1565](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1565) — działania systemu 19 115.
+- [interpelacja-1563](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1563) — zaniedbań w zakresie odśnieżania stanowiących zagrożenie dla życia i zdrowia mieszkańców.
+- [interpelacja-1560](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1560) — podróży służbowych Prezydenta m.st. Warszawy.
+- [interpelacja-1559](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1559) — mieszkań służbowych dla policji i nauczycieli.
+- [interpelacja-1558](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1558) — wymiany kopciuchów na terenie m.st. Warszawy.
+- [interpelacja-1555](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1555) — sytuacji w Bibliotekach Publicznych m.st. Warszawy. — obszar z tekstu: Praga-Południe, Wawer, Wola
+- [interpelacja-1554](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-1554) — liczby mandatów wystawionych w związku z funkcjonowaniem Strefy Czystego Transportu. — obszar z tekstu: Ochota, Praga-Południe, Praga-Północ, Śródmieście, Żoliborz
+- [interpelacja-1553](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1553) — odśnieżania chodników i dróg dla rowerów oraz likwidacji zwisających sopli na budynkach w Warszawie.
+- [interpelacja-1550](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1550) — mobilizacji zarządców nieruchomości do należytego usuwania śniegu i lodu z chodników.
+- [interpelacja-1547](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1547) — kradzieży samochodów na terenie m.st. Warszawy.
