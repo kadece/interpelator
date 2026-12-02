@@ -1578,6 +1578,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
+   "Śródmieście",
    "Wola"
   ],
   "podsumowanie_pismo": "Radna m.st. Warszawy pyta, czy działania dotyczące poprawy dostępności, bezpieczeństwa i komfortu pieszych w rejonie Ronda ONZ oraz Ronda Daszyńskiego wymagają zarezerwowania środków finansowych na 2027 rok oraz w Wieloletnim Planie Finansowym. Pyta, czy planowane są audyt i korekta programów sygnalizacji świetlnej na obu rondach, aby piesi mogli pokonać przejścia w jednym cyklu zielonego światła.",
@@ -1604,6 +1605,20 @@
   "lok_hash": "3bb675aec5e0",
   "lokalizacje": [
    {
+    "nazwa": "Rondo ONZ",
+    "lat": 52.233099,
+    "lon": 20.998273,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Rondo Ignacego Daszyńskiego",
+    "lat": 52.230327,
+    "lon": 20.984448,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Muzeum Powstania Warszawskiego",
     "lat": 52.232206,
     "lon": 20.981487,
@@ -1611,14 +1626,12 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "brak skrzyżowania Aleje Jerozolimskie / Rondo ONZ",
-   "brak skrzyżowania Aleje Jerozolimskie / Rondo Daszyńskiego"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
+   "Śródmieście",
    "Wola"
   ]
  },

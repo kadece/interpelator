@@ -578,6 +578,36 @@ class Gazetteer:
                 return item
         return None
 
+    def roundabout_center(self, name: str):
+        """Środek ronda jako punkt: rondo w OSM to pętla, a w słowniku ulica "Rondo ...".
+
+        Zwraca ((x, y), nazwa) albo None. Środek = środek prostokąta obejmującego
+        wszystkie linie ronda (działa też przy pętli podzielonej na segmenty).
+        """
+        key = normalize(name)
+        if not key.startswith("rondo"):
+            return None
+        rondo_keys = [k for k in self._street_keys if k.startswith("rondo")]
+        if key in rondo_keys:
+            street = key
+        else:
+            # "rondo daszynskiego" -> "rondo ignacego daszynskiego"; wszystkie słowa
+            # wzmianki muszą być w nazwie ronda (inaczej "jana kazimierza" złapie
+            # "kazimierza pelczara")
+            wanted = [t for t in key.split()[1:] if t]
+            if not wanted:
+                return None
+            matches = [k for k in rondo_keys if all(t in k.split() for t in wanted)]
+            if not matches:
+                return None
+            street = max(matches, key=lambda k: difflib.SequenceMatcher(None, key, k).ratio())
+        pts = [p for line in self.streets[street]["linie"] for p in line]
+        if len(pts) < 3:
+            return None
+        xs = [p[0] for p in pts]
+        ys = [p[1] for p in pts]
+        return ((min(xs) + max(xs)) / 2.0, (min(ys) + max(ys)) / 2.0), self.streets[street]["nazwa"]
+
 
 def load_places_cfg() -> dict:
     if not config.MIEJSCA_PATH.exists():
@@ -788,6 +818,12 @@ def _named_place_point(name, gaz, source):
         if item.get("xy") and gaz.allowed(item["xy"]):
             return _point(item["xy"], item["nazwa"], "obiekt", source)
         return None
+    rondo = gaz.roundabout_center(name)
+    if rondo is not None:
+        cxy, rlabel = rondo
+        if gaz.allowed(cxy):
+            return _point(cxy, rlabel, "obiekt", source)
+        return None
     area = gaz.match_area(name)
     if area is not None:
         if gaz.allowed(area["xy"]):
@@ -853,6 +889,14 @@ def resolve_mention(mention: dict, gaz: Gazetteer, source: str):
     if kind == "skrzyzowanie" and street and street2:
         xy = gaz.intersection(street, street2)
         if xy is None:
+            # rondo jest w OSM pętlą - osie się nie przecinają; bierzemy środek pętli
+            rondo = gaz.roundabout_center(mention.get("ulica2") or "")
+            if rondo is None:
+                rondo = gaz.roundabout_center(gaz.streets[street2]["nazwa"])
+            if rondo is not None:
+                cxy, rlabel = rondo
+                if gaz.allowed(cxy, (street, street2)):
+                    return _point(cxy, rlabel, "obiekt", source), None
             return None, "brak skrzyżowania %s / %s" % (label_street, mention.get("ulica2"))
         if not gaz.allowed(xy, (street, street2), gaz.crossing_tolerance(street, street2)):
             return None, "skrzyżowanie poza Warszawą"

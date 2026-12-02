@@ -292,3 +292,44 @@ def test_ulica_falls_back_to_manual_place():
 def test_vague_obszar_stays_flagged(gaz):
     point, problem = geo.resolve_mention({"rodzaj": "obszar", "nazwa": "cała Warszawa"}, gaz, "llm")
     assert point is None and problem == "nieznany obszar: cała Warszawa"
+
+
+def _mini_gaz_with_rondo():
+    # rondo jako zamknięta pętla; "Testowa" biegnie obok i NIE przecina pętli
+    data = dict(FAKE_MINI)
+    ring = [[20.89, 52.20], [20.90, 52.20], [20.90, 52.21], [20.89, 52.21], [20.89, 52.20]]
+    ring2 = [[20.88, 52.19], [20.885, 52.19], [20.885, 52.195], [20.88, 52.195], [20.88, 52.19]]
+    data["ulice"] = {
+        "Rondo ONZ": [ring],
+        "Rondo Kazimierza Pelczara": [ring2],
+        "Testowa": [[[20.86, 52.195], [20.93, 52.195]]],
+    }
+    return geo.Gazetteer(data, {})
+
+
+def test_rondo_jako_obiekt_ma_srodek_petli():
+    gaz = _mini_gaz_with_rondo()
+    point, problem = geo.resolve_mention({"rodzaj": "obiekt", "nazwa": "Rondo ONZ"}, gaz, "llm")
+    assert problem is None and point["nazwa"] == "Rondo ONZ"
+    assert abs(point["lat"] - 52.205) < 0.001 and abs(point["lon"] - 20.895) < 0.001
+
+
+def test_skrzyzowanie_z_rondem_daje_srodek_petli():
+    gaz = _mini_gaz_with_rondo()
+    point, problem = geo.resolve_mention(
+        {"rodzaj": "skrzyzowanie", "ulica": "Testowa", "ulica2": "Rondo ONZ"}, gaz, "llm")
+    assert problem is None and point["nazwa"] == "Rondo ONZ"
+    assert abs(point["lat"] - 52.205) < 0.001 and abs(point["lon"] - 20.895) < 0.001
+
+
+def test_rondo_ktore_nie_istnieje_nadal_bez_punktu():
+    gaz = _mini_gaz_with_rondo()
+    point, problem = geo.resolve_mention({"rodzaj": "obiekt", "nazwa": "Rondo Nieistniejące"}, gaz, "llm")
+    assert point is None and problem == "nieznany obiekt: Rondo Nieistniejące"
+
+
+def test_rondo_nie_lapie_innego_nazwiska():
+    # "rondo Jana Kazimierza" nie może spaść na "Rondo Kazimierza Pelczara"
+    gaz = _mini_gaz_with_rondo()
+    point, problem = geo.resolve_mention({"rodzaj": "obiekt", "nazwa": "Rondo Jana Kazimierza"}, gaz, "llm")
+    assert point is None and problem == "nieznany obiekt: Rondo Jana Kazimierza"

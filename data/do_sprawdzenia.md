@@ -41,7 +41,6 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 
 - [interpelacja-2306](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2306) — brak skrzyżowania Targowa / Inżynierska
 - [interpelacja-2287](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2287) — nieznany obszar: Mańki Zachodnie
-- [interpelacja-2279](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2279) — brak skrzyżowania Aleje Jerozolimskie / Rondo ONZ; brak skrzyżowania Aleje Jerozolimskie / Rondo Daszyńskiego
 - [interpelacja-2276](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2276) — nieznany obiekt: Błonia PGE Narodowego
 - [interpelacja-2274](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2274) — brak skrzyżowania Solec / ulica Kruczkowskiego
 - [interpelacja-2220](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2220) — wzmianka bez miejsca; wzmianka bez miejsca; wzmianka bez miejsca
