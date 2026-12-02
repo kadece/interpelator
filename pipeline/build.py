@@ -93,6 +93,15 @@ def map_filters(documents: list) -> dict:
     return {"msi": list(config.MSI_ORDER), "kategorie": topics}
 
 
+def _version(payload: dict) -> str:
+    """Skrót danych i plików strony: zmienia się przy każdej zmianie, więc omija pamięć podręczną."""
+    import hashlib
+    digest = hashlib.sha1(json.dumps(payload, ensure_ascii=False, sort_keys=True).encode("utf-8"))
+    for name in ("mapa.js", "mapa.css"):
+        digest.update((config.STATIC_DIR / name).read_bytes())
+    return digest.hexdigest()[:10]
+
+
 def build_map(documents: list, clubs_cfg: dict, gaz_data, env: Environment) -> None:
     config.MAP_DIR.mkdir(parents=True, exist_ok=True)
     dates = sorted(kluby.iso_date(d.get("data")) for d in documents if kluby.iso_date(d.get("data")))
@@ -119,7 +128,8 @@ def build_map(documents: list, clubs_cfg: dict, gaz_data, env: Environment) -> N
         typografia.html(env.get_template("mapa.html").render(
             kluby=payload["kluby"], kolejnosc=payload["kolejnosc"],
             msi=filters["msi"], kategorie=filters["kategorie"],
-            od=payload["od"], strona=(site.get("adres") or "").rstrip("/"))),
+            od=payload["od"], strona=(site.get("adres") or "").rstrip("/"),
+            wersja=_version(payload))),
         encoding="utf-8",
     )
     for name in ("mapa.js", "mapa.css", "favicon.svg"):

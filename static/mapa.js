@@ -1,6 +1,8 @@
 /* Mapa interpelacji Rady m.st. Warszawy - Leaflet + markercluster, bez frameworków. */
 "use strict";
 (function () {
+  // wersja danych z index.html: po aktualizacji przeglądarka nie bierze starej kopii z pamięci podręcznej
+  var VER = window.MAPA_WERSJA ? "?v=" + window.MAPA_WERSJA : "";
   var DATA = null;
   var CLUBS = {};
   var ORDER = [];
@@ -664,9 +666,9 @@
 
   function init() {
     Promise.all([
-      fetch("dane.json").then(function (r) { return r.json(); }),
-      fetch("granica.geojson").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-      fetch("msi.geojson").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      fetch("dane.json" + VER).then(function (r) { return r.json(); }),
+      fetch("granica.geojson" + VER).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+      fetch("msi.geojson" + VER).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
     ]).then(function (results) {
       DATA = results[0];
       CLUBS = DATA.kluby || {};

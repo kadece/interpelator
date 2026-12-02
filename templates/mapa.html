@@ -15,7 +15,7 @@
 {% endif %}
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
-<link rel="stylesheet" href="mapa.css">
+<link rel="stylesheet" href="mapa.css?v={{ wersja }}">
 </head>
 <body>
 <div class="app" id="app">
@@ -137,6 +137,7 @@
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
-<script src="mapa.js"></script>
+<script>window.MAPA_WERSJA = "{{ wersja }}";</script>
+<script src="mapa.js?v={{ wersja }}"></script>
 </body>
 </html>
