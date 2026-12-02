@@ -59,7 +59,7 @@
     return Math.max(0, Math.round((Date.now() - then.getTime()) / 86400000));
   }
   function clubColor(code) { return (CLUBS[code] || CLUBS.inne || { kolor: "#888" }).kolor; }
-  function clubLabel(code) { return code === "inne" ? "inni" : code; }
+  function clubLabel(code) { return code === "inne" ? "niezrzeszeni i inni" : code; }
   function typeOf(doc) { return TYPES.indexOf(doc.typ) >= 0 ? doc.typ : "interpelacja"; }
   function cap(text) { text = String(text || ""); return text.charAt(0).toUpperCase() + text.slice(1); }
   function answered(doc) { return doc.status === "udzielono"; }

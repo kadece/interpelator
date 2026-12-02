@@ -35,7 +35,7 @@
           <div class="chips" id="f-klub">
             {% for code in kolejnosc %}
             <button type="button" class="chip club-chip" data-value="{{ code }}" style="--c: {{ kluby[code].kolor }}" title="{{ kluby[code].nazwa }}">
-              <span class="dot"></span>{{ code if code != "inne" else "inni" }} <span class="n" data-count="{{ code }}"></span>
+              <span class="dot"></span>{{ code if code != "inne" else "niezrzeszeni i inni" }} <span class="n" data-count="{{ code }}"></span>
             </button>
             {% endfor %}
           </div>
@@ -126,7 +126,7 @@
   <main class="map-wrap">
     <div id="map" role="region" aria-label="Mapa Warszawy z interpelacjami"></div>
     <div class="legend" id="legend" aria-hidden="true">
-      {% for code in kolejnosc %}<span><i style="background: {{ kluby[code].kolor }}"></i>{{ code if code != "inne" else "inni" }}</span>{% endfor %}
+      {% for code in kolejnosc %}<span><i style="background: {{ kluby[code].kolor }}"></i>{{ code if code != "inne" else "niezrzeszeni i inni" }}</span>{% endfor %}
       <span class="sep"></span>
       <span><b class="shape s-circle"></b>interpelacja</span>
       <span><b class="shape s-square"></b>zapytanie</span>

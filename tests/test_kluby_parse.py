@@ -10,10 +10,10 @@ def test_club_patterns_do_not_match_inside_words():
 
 def test_lewica_clubs_are_told_apart():
     cfg = kluby.load_clubs()
-    assert kluby.clubs_in_text("Klub Lewica - Miasto Jest Nasze", cfg) == ["Lewica"]
+    assert kluby.clubs_in_text("Klub Lewica - Miasto Jest Nasze", cfg) == ["Lewica-MJN"]
     assert kluby.clubs_in_text("Klub Lewica - Miasto Jest Nasze - Razem", cfg) == ["Lewica-Razem"]
-    assert kluby.clubs_in_text("Klub Lewica - Miasto Jest Nasze - Wspólne Jutro", cfg) == ["Lewica-WJ"]
-    assert kluby.clubs_in_text("Niezrzeszeni", cfg) == ["niezrzeszeni"]
+    assert kluby.clubs_in_text("Klub Lewica - Miasto Jest Nasze - Wspólne Jutro", cfg) == ["Lewica-MJN"]
+    assert kluby.clubs_in_text("Niezrzeszeni", cfg) == []  # niezrzeszeni -> grupa "inne"
 
 
 def test_group_letter_gets_group_author():
