@@ -1,6 +1,6 @@
 # Do sprawdzenia (stan na 2026-12-02)
 
-Dokumentów: 751 · na mapie: 456 · bez miejsca: 239 · nierozpoznane: 56
+Dokumentów: 751 · na mapie: 488 · bez miejsca: 235 · nierozpoznane: 28
 
 Kluby: KO 204, Lewica-MJN 251, PiS 295, inne 4
 
@@ -9,16 +9,9 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 ## Nierozpoznane miejsca
 
 - [interpelacja-2268](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2268) — odcięcia dostaw gazu w budynku. — nieznana ulica (spoza Warszawy?): Ruta Kozak
-- [interpelacja-2247](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-2247) — planowanej przebudowy ulic, placów i zieleńców w rejonie Mariensztatu. — nieznany obszar: Mariensztat
-- [interpelacja-2245](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-2245) — podejmowanych działań przez m.st. Warszawy z jednostkami mundurowymi dot. walki z nielegalnym graffiti. — nieznany obszar: Praga
-- [interpelacja-2242](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2242) — nieprawidłowości w naliczaniu i egzekwowaniu opłat za pobyt w mieszkaniach treningowych i wspomaganych oraz ochrony praw — nieznany obiekt: Centrum Wsparcia Społecznego „Na Przedwiośniu"
-- [interpelacja-2221](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2221) — funkcjonowania toalet publicznych na terenie m.st. Warszawy. — nieznany obszar: Starówka; nieznany obszar: Mariensztat
-- [interpelacja-2217](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2217) — bezpieczeństwa dzieci i młodzieży na Bulwarach Wiślanych. — nieznany obszar: Bulwary wiślane
-- [interpelacja-2216](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2216) — stanu technicznego i skuteczności monitoringu wizyjnego mostów warszawskich oraz terenów nadwiślańskich. — nieznany obszar: tereny nadwiślańskie; nieznany obszar: bulwary wiślane; nieznany obszar: ciągi pieszo-rowerowe nad Wisłą; nieznany obszar: mosty warszawskie
 - [interpelacja-2215](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2215) — organizacji, finansowania i skuteczności systemu bezpieczeństwa na terenach nadwiślańskich oraz przeprowadzenia kompleks — nieznany obszar: Tereny nadwiślańskie
 - [interpelacja-2214](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2214) — bezpieczeństwa terenów nadwiślańskich na prawym brzegu Wisły, infrastruktury oraz możliwości prowadzenia działań ratowni — nieznany obszar: prawy brzeg Wisły; nieznany obszar: Tereny nadwiślańskie na prawym brzegu Wisły
 - [interpelacja-2192](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-2192) — przywrócenia toalety przenośnej na przystanku Zielona. — nieznany obiekt: Przystanek Zielona
-- [interpelacja-2188](https://bip.warszawa.pl/web/rada-warszawy/-/frackowiak-filip-interpelacja-nr-2188) — złego stanu technicznego kamienic Mariensztatu. — nieznany obszar: Mariensztat
 - [interpelacja-2184](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2184) — ryzyka nadmiernego zużycia wody z warszawskich wodociągów przez centra danych w gminach podwarszawskich. — nieznany obszar: Michałowice
 - [zapytanie-2168](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2168) — audytu bezpieczeństwa warszawskich mostów oraz weryfikacji podmiotów i osób uczestniczących w jego przeprowadzeniu. — nieznany obszar: cała Warszawa; nieznany obiekt: warszawskie mosty
 - [interpelacja-2154](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2154) — okoliczności wnioskowania przez m.st. Warszawę o uchwałę Sejmiku Województwa Mazowieckiego dotyczącą nielimitowanej redu — 
@@ -26,128 +19,72 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-2145](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2145) — możliwości wykorzystania kładki pieszo-rowerowej przez służby ratunkowe. — nieznany obiekt: Kładka pieszo-rowerowa przez Wisłę
 - [interpelacja-2139](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-2139) — ogradzania terenów Lasów Miejskich - Warszawa. — nieznany obszar: Mazowiecki Park Krajobrazowy; nieznany obszar: otulina Mazowieckiego Parku Krajobrazowego
 - [interpelacja-2120](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-2120) — MPZP Radiowo-Północ. — nieznany obszar: Radiowo-Północ
-- [interpelacja-2102](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2102) — drzewostanu na terenie Osiedla Przyjaźń. — nieznany obszar: Przyjaźń
 - [interpelacja-2066](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-switalska-joanna-interpelacja-nr-2066) — aktualnych informacji dotyczących przebudowy skrzyżowania ul. Regulskiej i Bodycha. — brak skrzyżowania Regulska / Bodycha
 - [interpelacja-2057](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2057) — audytu schronów oraz kryteriów lokalizacji nowych budowli ochronnych na terenie m.st. Warszawy. — 
-- [interpelacja-2010](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2010) — instalacji "Tęczy" na Placu Zbawiciela. — nieznany obiekt: Plac Zbawiciela
-- [zapytanie-1987](https://bip.warszawa.pl/web/rada-warszawy/-/frackowiak-filip-zapytanie-nr-1987) — spadającej szyby z biurowca Varso Tower. — nieznany obiekt: Varso Tower
 - [interpelacja-1980](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1980) — kursowania autobusów linii 163 oraz 180. — nieznany obiekt: przystanek Wiertnicza
-- [zapytanie-1974](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1974) — aktualnego harmonogramu realizacji inwestycji pn. "Modernizacja i rozbudowa Ośrodka Stegny". — nieznany obiekt: Ośrodek Stegny
 - [interpelacja-1953](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1953) — problemu mieszkaniowego mieszkanki. — nieznana ulica (spoza Warszawy?): Warszawy
-- [interpelacja-1930](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1930) — dostępu do "Ptasiego Zakątka". — nieznany obszar: Żoliborz Południowy; nieznany obiekt: Ptasiego Zakątka
 - [interpelacja-1926](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1926) — możliwości powstania w Warszawie stołówki/baru mlecznego ze zniżkami dla studentów i doktorantów oraz możliwość wygospod — nieznany obszar: centrum miasta
-- [interpelacja-1912](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1912) — planowanych zmian na Placu Trzech Krzyży. — nieznany obiekt: Plac Trzech Krzyży
-- [interpelacja-1882](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1882) — upamiętnienia gen. Tadeusza Rozwadowskiego. — nieznany obiekt: Pomnik gen. Tadeusza Rozwadowskiego
 - [interpelacja-1880](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1880) — zmiany organizacji ruchu związanej z inwestycją "tramwaj do Wilanowa". — nieznany obszar: Stegny Północ; nieznany obszar: Stegny Południe; wzmianka bez miejsca; wzmianka bez miejsca; wzmianka bez miejsca
-- [interpelacja-1878](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1878) — pomnika Bitwy Warszawskiej. — nieznany obiekt: Plac Na Rozdrożu
 - [interpelacja-1877](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1877) — pomnika gen. Józefa Hallera na Pl. Hallera. — nieznany obiekt: Plac Hallera
-- [interpelacja-1863](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1863) — placu zabaw na skwerze pomiędzy ulicami Małcużyńskiego o Żabińskiego, tzw. Sadku Natolińskim. — brak skrzyżowania Witolda Małcużyńskiego / Żabińskiego; nieznany obszar: Sad Natoliński
-- [interpelacja-1853](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1853) — rozbiórki budynków przy osiedlu Dudziarska. — nieznany obszar: Dudziarska
 - [interpelacja-1852](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1852) — zabezpieczeń przeciwpowodziowych w rejonie Potoku Służewieckiego. — nieznany obszar: rejon Potoku Służewieckiego
-- [interpelacja-1847](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1847) — zagospodarowania Placu Marszałka Józefa Piłsudskiego oraz odbudowy Pałacu Saskiego. — nieznany obiekt: Plac Marszałka Józefa Piłsudskiego; nieznany obiekt: Pałac Saski; nieznany obszar: Ogrodzie Saskim
-- [zapytanie-1845](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1845) — ewentualnego zawarcie ugody między Klubem Sportowym "Warszawianka" i m.st. Warszawy. — nieznany obiekt: Klub Sportowy "Warszawianka"
 - [interpelacja-1848](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1848) — możliwości "morsowania" w Wiśle w okresie letnim. — nieznany obiekt: Praska Plaża Miejska; nieznany obiekt: Plaża Saska
 - [interpelacja-1846](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1846) — możliwości utworzenia na terenie m.st. Warszawy pieszego szlaku edukacyjnego prowadzącego po skarpie warszawskiej. — nieznany obszar: Skarpie warszawskiej
 - [interpelacja-1843](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1843) — wglądu do protokołów zespołu ds.. Kompleksowego rozwiązania problemów związanych z użytkowaniem gruntu położonego przy u — nieznana ulica (spoza Warszawy?): Meriliego
-- [interpelacja-1815](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1815) — problemów mieszkaniowych mieszkańców Pragi. — nieznany obszar: Praga
 - [interpelacja-1814](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1814) — zagrożenia dla życia i zdrowia mieszkańców spowodowanego przez dziki. — nieznany obszar: osiedla mieszkaniowe; nieznany obszar: dzielnice mieszkaniowe
-- [interpelacja-1773](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1773) — polityki informacyjnej m.st. Warszawy wobec sytuacji Osiedla Jazdów. — nieznany obszar: Jazdów
-- [interpelacja-1689](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1689) — rozbudowy pętli autobusowej Olesin. — nieznany obiekt: pętla autobusowa Olesin
-- [interpelacja-1683](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1683) — budowy parkingu tymczasowego przy stacji PKP Płudy. — nieznany obiekt: stacja PKP Płudy
-- [interpelacja-1679](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1679) — zasad wyznaczania wysokości czynszu organizacjom działającym w domkach fińskich na Jazdowie. — nieznany obszar: Jazdów
 - [interpelacja-1653](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1653) — uruchomienia od kwietnia 2026 r. systemu monitoringu tablic rejestracyjnych w SCT w Warszawie. — nieznany obszar: Strefa Czystego Transportu
 - [interpelacja-1649](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1649) — narastających aktów wandalizmu w przestrzeni publicznej oraz działań Miasta w zakresie przeciwdziałania nielegalnemu gra — nieznany obszar: centrum Warszawy
-- [interpelacja-1639](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-1639) — modernizacji toru łyżwiarskiego Stegny. — nieznany obiekt: Toru łyżwiarski Stegny
-- [zapytanie-1633](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-zapytanie-nr-1633) — realizacji zaleceń pokontrolnych w DPS "Kombatant" i działań m.st. Warszawy w sprawach pracowniczych. — nieznany obiekt: DPS Kombatant
-- [interpelacja-1627](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1627) — harmonogramu modernizacji inwestycji Ośrodka Polonia Warszawa. — nieznany obiekt: Ośrodek Polonia Warszawa
 - [interpelacja-1601](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1601) — wycinki drzew na Cmentarzu Północnym. — nieznany obiekt: Cmentarz Północny
-- [interpelacja-1592](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1592) — organizacji pracy i opieki w Schronisku na Paluchu w okresie zimowym. — nieznany obiekt: Schronisko na Paluchu
 - [interpelacja-1567](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1567) — braku odpowiedzi na interpelację nr 1509 w zakresie działań pełnomocnika ds. dostępności ws. Uwięzienia w domach niepełn — nieznany obszar: cała Warszawa
 - [interpelacja-1549](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1549) — osób, które ze względu na stan higieniczny, zakłócają pasażerom korzystanie z linii metra M1. — nieznany obszar: Północny odcinek linii metra M1
 
 ## Na mapie, ale część wzmianek odrzucona
 
 - [interpelacja-2306](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2306) — brak skrzyżowania Targowa / Inżynierska
-- [interpelacja-2302](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-2302) — nieznany obiekt: Skwer Lacherta
-- [interpelacja-2287](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2287) — nieznany obszar: Olesin; nieznany obszar: Jarzębinowa; nieznany obszar: Mańki Zachodnie
+- [interpelacja-2287](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2287) — nieznany obszar: Mańki Zachodnie
 - [interpelacja-2279](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2279) — brak skrzyżowania Aleje Jerozolimskie / Rondo ONZ; brak skrzyżowania Aleje Jerozolimskie / Rondo Daszyńskiego
-- [interpelacja-2276](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2276) — nieznany obiekt: Błonia PGE Narodowego; nieznany obiekt: Las Bielański
+- [interpelacja-2276](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2276) — nieznany obiekt: Błonia PGE Narodowego
 - [interpelacja-2274](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2274) — brak skrzyżowania Solec / ulica Kruczkowskiego
-- [interpelacja-2273](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2273) — nieznany obiekt: Plac Centralny
-- [interpelacja-2260](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2260) — nieznany obszar: Cypel Czerniakowski
-- [interpelacja-2254](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2254) — nieznany obiekt: Dworzec Centralny; nieznana ulica (spoza Warszawy?): Plac Defilad
-- [interpelacja-2252](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2252) — nieznany obiekt: Hala Koło
-- [interpelacja-2243](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2243) — nieznany obiekt: stacja metra Chrzanów; nieznany obiekt: stacja metra Lazurowa
 - [interpelacja-2220](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2220) — wzmianka bez miejsca; wzmianka bez miejsca; wzmianka bez miejsca
-- [interpelacja-2211](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-2211) — nieznany obszar: Białobrzegi
+- [interpelacja-2216](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2216) — nieznany obszar: tereny nadwiślańskie; nieznany obszar: ciągi pieszo-rowerowe nad Wisłą; nieznany obszar: mosty warszawskie
 - [zapytanie-2176](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2176) — nieznany obiekt: plac Hallera
-- [interpelacja-2159](https://bip.warszawa.pl/web/rada-warszawy/-/michalak-beata-interpelacja-nr-2159) — nieznany obiekt: Brama Bielańska
 - [interpelacja-2157](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-2157) — brak skrzyżowania Świętokrzyska / Aleje Jerozolimskie
 - [interpelacja-2152](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2152) — nieznany obiekt: Kampinoski Park Narodowy
 - [interpelacja-2148](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2148) — nieznany obszar: Strefa Czystego Transportu
 - [interpelacja-2137](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-2137) — nieznany obiekt: most nad rzeką Wilanówką; nieznany obiekt: most nad połączeniem jezior Powsinkowskiego i Wilanowskiego
-- [interpelacja-2123](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-2123) — nieznany obiekt: Pomnik Lotnika
-- [zapytanie-2113](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2113) — nieznany obiekt: stacja metra Centrum
 - [interpelacja-2106](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2106) — nieznany obiekt: kamienica Metodystów
 - [interpelacja-2092](https://bip.warszawa.pl/web/rada-warszawy/-/cieslikowski-jacek-interpelacja-nr-2092) — brak skrzyżowania Nowowiejska / Wawelska
-- [interpelacja-2055](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2055) — nieznany obiekt: Dworzec Centralny
-- [interpelacja-2048](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2048) — nieznany obiekt: stacja metra Chrzanów
-- [zapytanie-2034](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2034) — nieznany obszar: Żeranie Wschodnie
 - [interpelacja-2030](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-2030) — nieznany obiekt: przystanek autobusowy Adampolska
-- [interpelacja-2023](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-2023) — nieznana ulica (spoza Warszawy?): Plac Defilad
-- [interpelacja-2019](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-2019) — nieznany obszar: Praga
-- [interpelacja-2017](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2017) — nieznany obiekt: Park Młociński
-- [interpelacja-1994](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1994) — nieznany obiekt: lotnisko Warszawa-Babice; nieznany obszar: Kampinoski Park Narodowy
-- [interpelacja-1991](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1991) — nieznany obszar: Jeziorki
-- [interpelacja-1976](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1976) — nieznany obszar: Służewiec Południowy
+- [interpelacja-1994](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1994) — nieznany obszar: Kampinoski Park Narodowy
 - [interpelacja-1975](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1975) — brak skrzyżowania Szwedzka / Czynszowa
 - [interpelacja-1983](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1983) — nieznany obiekt: szalet publiczny w Ogrodzie Saskim; wzmianka bez miejsca
-- [interpelacja-1964](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1964) — nieznany obszar: Zatrasie; nieznany obszar: Żoliborz Południowy; nieznany obiekt: skwer im. Haliny Skibniewskiej
-- [interpelacja-1963](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1963) — nieznana ulica (spoza Warszawy?): Plac Defilad; nieznana ulica (spoza Warszawy?): Zgody; nieznany obiekt: Klub Studio
-- [interpelacja-1932](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1932) — nieznany obszar: Przyczółek Grochowski
-- [interpelacja-1928](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1928) — nieznany obiekt: Dworzec Wschodni
+- [interpelacja-1963](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1963) — nieznana ulica (spoza Warszawy?): Zgody; nieznany obiekt: Klub Studio
+- [interpelacja-1930](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1930) — nieznany obiekt: Ptasiego Zakątka
 - [interpelacja-1917](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1917) — nieznany obszar: Marszałkowska Dzielnica Mieszkaniowa
-- [interpelacja-1913](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1913) — nieznany obiekt: Plac Bankowy; nieznany obiekt: Urząd m.st. Warszawy
+- [interpelacja-1919](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1919) — nieznany obszar: praski brzeg Wisły
+- [interpelacja-1913](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1913) — nieznany obiekt: Urząd m.st. Warszawy
 - [interpelacja-1902](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-1902) — nieznany obszar: Mazowiecki Park Krajobrazowy
-- [interpelacja-1887](https://bip.warszawa.pl/web/rada-warszawy/-/frackowiak-filip-interpelacja-nr-1887) — nieznany obiekt: Park Wodny Warszawianka
 - [interpelacja-1884](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1884) — nieznany obiekt: Mazowiecki Park Krajobrazowy
-- [interpelacja-1881](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1881) — nieznany obiekt: Pomnik Powstania Warszawskiego
-- [interpelacja-1875](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1875) — nieznany obiekt: Schronisko na Paluchu
-- [interpelacja-1862](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1862) — nieznany obiekt: tunel Wisłostrady
-- [interpelacja-1859](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1859) — nieznany obiekt: Plaża Żoliborz; nieznany obiekt: Bulwary wiślane
-- [interpelacja-1858](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1858) — nieznany obiekt: Stacja metra Centrum; nieznany obiekt: Stacja metra Emilia Plater
+- [interpelacja-1863](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1863) — brak skrzyżowania Witolda Małcużyńskiego / Żabińskiego
+- [interpelacja-1859](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1859) — nieznany obiekt: Plaża Żoliborz
+- [interpelacja-1858](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1858) — nieznany obiekt: Stacja metra Emilia Plater
 - [interpelacja-1855](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1855) — brak skrzyżowania Łazienkowska / Saska; brak skrzyżowania Łazienkowska / Paryska
-- [interpelacja-1849](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1849) — nieznany obszar: Gassy; nieznany obszar: Karczew
+- [interpelacja-1847](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1847) — nieznany obiekt: Pałac Saski; nieznany obszar: Ogrodzie Saskim
+- [interpelacja-1849](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1849) — nieznany obszar: Gassy
 - [interpelacja-1842](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1842) — nieznany obszar: Żoliborz Artystyczny
-- [interpelacja-1841](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1841) — nieznany obszar: Zatrasie; nieznany obszar: Żoliborz Południowy
-- [interpelacja-1840](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1840) — nieznany obszar: Dolinka Służewiecka; nieznany obszar: rów Wolickiego
+- [interpelacja-1840](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1840) — nieznany obszar: rów Wolickiego
 - [interpelacja-1838](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1838) — nieznany obiekt: mostek na Wilanówce
-- [interpelacja-1831](https://bip.warszawa.pl/web/rada-warszawy/-/niewitecka-renata-interpelacja-nr-1831) — nieznany obszar: Mory; nieznany obiekt: stacja metra Chrzanów; nieznany obiekt: stacja metra Karolin
 - [interpelacja-1806](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1806) — nieznany obiekt: Pomnik Poległych Niepokonanych
-- [interpelacja-1779](https://bip.warszawa.pl/web/rada-warszawy/-/binkowski-maciej-interpelacja-nr-1779) — nieznany obiekt: Stacja metra Muranów
-- [interpelacja-1777](https://bip.warszawa.pl/web/rada-warszawy/-/binkowski-maciej-interpelacja-nr-1777) — nieznany obszar: Lasek na Kole; nieznany obiekt: wiadukt trasy Prymasa Tysiąclecia
-- [interpelacja-1770](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-1770) — nieznany obszar: Józefów
+- [interpelacja-1777](https://bip.warszawa.pl/web/rada-warszawy/-/binkowski-maciej-interpelacja-nr-1777) — nieznany obiekt: wiadukt trasy Prymasa Tysiąclecia
 - [interpelacja-1765](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1765) — nieznany obiekt: Pasaż Wiecha
 - [interpelacja-1756](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1756) — nieznany obszar: Załuski część południowa
-- [interpelacja-1743](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1743) — nieznany obiekt: Szpital Inflancka; nieznany obiekt: Stadion Polonii Warszawa
-- [interpelacja-1741](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1741) — nieznany obiekt: Plac Grunwaldzki
 - [zapytanie-1737](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1737) — nieznana ulica (spoza Warszawy?): Brandysa
 - [interpelacja-1724](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1724) — nieznany obiekt: Kanał Żerański
-- [interpelacja-1716](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1716) — nieznany obiekt: Ośrodek Namysłowska
-- [interpelacja-1705](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1705) — nieznany obiekt: Dworzec Centralny
 - [interpelacja-1699](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1699) — nieznany obiekt: praski brzeg Wisły; nieznany obiekt: ścieżka pieszo-rowerowa na praskim brzegu Wisły (obszar Natura 2000)
-- [interpelacja-1697](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1697) — nieznany obiekt: rondo płk. Adameckiego
-- [interpelacja-1694](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1694) — nieznany obszar: Ruskowy Bród; nieznany obszar: Olesin
 - [interpelacja-1684](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1684) — nieznany obiekt: Warszawskie Centrum Sportów Wodnych z Portem Żerańskim
-- [interpelacja-1680](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1680) — nieznany obiekt: pętla autobusowa
 - [interpelacja-1669](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1669) — nieznany obiekt: rondo Jana Kazimierza; nieznany obiekt: Oczyszczalnia Ścieków Południe
-- [interpelacja-1625](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1625) — nieznany obiekt: Schronisko na Paluchu
 - [interpelacja-1623](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1623) — nieznany obszar: Michałów
-- [interpelacja-1607](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1607) — nieznany obszar: Kamionkowskie Błonia Elekcyjne; nieznany obszar: Park Skaryszewski
 - [interpelacja-1604](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-160) — wzmianka bez miejsca
 - [interpelacja-1591](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1591) — nieznany obszar: Białołęka Wschodnia
-- [interpelacja-1585](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1585) — nieznany obiekt: Klub Sportowy Warszawianka
-- [interpelacja-1584](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1584) — nieznany obiekt: rondo Radosława
 - [interpelacja-1579](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1579) — nieznany obszar: Białołęka Wschodnia
 - [interpelacja-1552](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1552) — brak skrzyżowania Thomasa Woodrowa Wilsona / Popiełuszki
 - [interpelacja-1546](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1546) — nieznany obiekt: stacja metra M1
@@ -273,7 +210,6 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-1950](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1950) — transkrypcji aktów małżeństwa dokonanych poza granicami Polski.
 - [interpelacja-1949](https://bip.warszawa.pl/web/rada-warszawy/-/binkowski-maciej-interpelacja-nr-1949) — sprzecznych informacji dot. pojemników na odpady zmieszane dla nieruchomości jednorodzinnych w m.st. Warszawie.
 - [interpelacja-1946](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1946) — obsługi osób ze szczególnymi potrzebami w Urzędzie Stanu Cywilnego.
-- [interpelacja-1945](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1945) — przeciwdziałania wysychania fosy w Forcie Bema. — obszar z tekstu: Bemowo
 - [interpelacja-1944](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1944) — zasad uruchamiania klimatyzacji w warszawskich autobusach.
 - [zapytanie-1931](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-zapytanie-nr-1931) — wykazu lokali użytkowych m.st. Warszawy wynajmowanych na rzecz organizacji pozarządowych (NGO).
 - [interpelacja-1938](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1938) — udostępnienia umów zawartych z firmą BFF Consulting Marta Cienkowska.
@@ -282,10 +218,8 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-1925](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1925) — funkcjonowania ogródków gastronomicznych. — obszar z tekstu: Śródmieście
 - [zapytanie-1921](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-zapytanie-nr-1921) — 500-lecia przyłączenia Mazowsza do Królestwa Polskiego.
 - [interpelacja-1920](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1920) — zakłócania porządku w lokalach przeznaczonych na najem krótkoterminowy na terenie m.st. Warszawy.
-- [interpelacja-1919](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1919) — poprawy dostępu do toalet publicznych na terenie Bulwarów Wiślanych oraz praskiego brzegu Wisły. — obszar z tekstu: Praga-Północ, Śródmieście, Żoliborz
 - [interpelacja-1915](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1915) — powołania zespołu ds. Dzikich zwierząt na terenie m.st. Warszawy.
 - [zapytanie-1905](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-zapytanie-nr-1905) — harmonogramu procedowania uchwały krajobrazowej m.st. Warszawy .
-- [interpelacja-1909](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1909) — nocnego wydarzenia muzycznego na Placu Centralnym w dniu 23 maja oraz systemowego przeciwdziałania hałasowi. — obszar z tekstu: Śródmieście
 - [interpelacja-1907](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1907) — powołania oraz składu i zakresu prac zespołu ds. dzikich zwierząt w m.st. Warszawie.
 - [interpelacja-1901](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-1901) — powołania Pełnomocnika ds. Praw Pracowniczych.
 - [interpelacja-1896](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1896) — uprawnień dla osób bezrobotnych na gruncie uchwały Rady m.st. Warszawy nr XXXIII/828/2016 z 25.08.2016 roku w sprawie us
@@ -356,7 +290,6 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [zapytanie-1673](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1673) — sprzedaży nieruchomości zabudowanej w zasobie m.st. Warszawy.
 - [interpelacja-1662](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1662) — informacji na temat zarejestrowanych w Warszawie pojazdów osobowych.
 - [interpelacja-1660](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1660) — wprowadzenia piktogramów i świetlnych oznaczeń na przejściach dla pieszych.
-- [interpelacja-1658](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1658) — działań i harmonogramu bodowy parkingu przy stacji PKP Płudy. — obszar z tekstu: Białołęka
 - [interpelacja-1652](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1652) — funkcjonowania autobusów elektrycznych w warunkach niskich temperatur oraz wpływu eksploatacji zimowej na trwałość bater
 - [interpelacja-1650](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1650) — liczby przedszkoli publicznych i prywatnych w mieście oraz środków finansowych przeznaczonych na ich funkcjonowanie.
 - [interpelacja-1645](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-1645) — remontu lokali komunalnych na Woli. — obszar z tekstu: Wola

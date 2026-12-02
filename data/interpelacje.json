@@ -360,6 +360,13 @@
   "lok_hash": "b6e5c76e4e4e",
   "lokalizacje": [
    {
+    "nazwa": "Skwer Lacherta",
+    "lat": 52.240524,
+    "lon": 20.988402,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Aleja „Solidarności” 86",
     "lat": 52.241206,
     "lon": 20.98974,
@@ -374,9 +381,7 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Skwer Lacherta"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -915,16 +920,21 @@
   "lok_hash": "d8bd066572de",
   "lokalizacje": [
    {
-    "nazwa": "Kobiałka",
-    "lat": 52.353289,
-    "lon": 21.056833,
-    "precyzja": "obszar",
+    "nazwa": "Olesin",
+    "lat": 52.355274,
+    "lon": 21.064935,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Jarzębinowa",
+    "lat": 52.346754,
+    "lon": 21.059362,
+    "precyzja": "ulica",
     "zrodlo": "llm"
    }
   ],
   "lokalizacja_problemy": [
-   "nieznany obszar: Olesin",
-   "nieznany obszar: Jarzębinowa",
    "nieznany obszar: Mańki Zachodnie"
   ],
   "dzielnice_tekst": [],
@@ -1812,8 +1822,7 @@
    }
   ],
   "lokalizacja_problemy": [
-   "nieznany obiekt: Błonia PGE Narodowego",
-   "nieznany obiekt: Las Bielański"
+   "nieznany obiekt: Błonia PGE Narodowego"
   ],
   "dzielnice_tekst": [
    "Bielany"
@@ -2089,6 +2098,13 @@
   "lok_hash": "b887115a19cb",
   "lokalizacje": [
    {
+    "nazwa": "Plac Centralny",
+    "lat": 52.232131,
+    "lon": 21.008037,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Pałac Kultury i Nauki",
     "lat": 52.231768,
     "lon": 21.006179,
@@ -2110,9 +2126,7 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Plac Centralny"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -3153,11 +3167,16 @@
     "lon": 21.045984,
     "precyzja": "obiekt",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Cypel Czerniakowski",
+    "lat": 52.229937,
+    "lon": 21.043464,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Cypel Czerniakowski"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -3636,12 +3655,23 @@
     "lon": 21.006179,
     "precyzja": "obiekt",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Dworzec Centralny",
+    "lat": 52.228821,
+    "lon": 21.00316,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Plac Defilad",
+    "lat": 52.231194,
+    "lon": 21.00927,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Dworzec Centralny",
-   "nieznana ulica (spoza Warszawy?): Plac Defilad"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Śródmieście"
   ],
@@ -3787,9 +3817,7 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Hala Koło"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -4062,7 +4090,9 @@
    "transport publiczny"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "podsumowanie_pismo": "Radny m.st. Warszawy pyta o szczegółowy harmonogram konkursu architektoniczno-urbanistycznego dotyczącego przebudowy ulic, placów i zieleńców w rejonie Mariensztatu, w tym planowanych lat realizacji inwestycji. Pyta również o liczbę złożonych wniosków o udział w konkursie oraz jego szacunkową wartość i planowane wydatki związane z konkursem.",
   "podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na to pytanie.",
   "podsumowanie_auto": true,
@@ -4074,14 +4104,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "21a29e5db12a",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Mariensztat"
+  "lokalizacje": [
+   {
+    "nazwa": "Mariensztat",
+    "lat": 52.246106,
+    "lon": 21.016556,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -4193,7 +4231,9 @@
    "bezpieczeństwo"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Praga-Północ"
+  ],
   "podsumowanie_pismo": "Radna pyta, czy Urząd m.st. Warszawy posiada wiedzę o działalności osoby publikującej materiały z nielegalnym graffiti na terenie Warszawy, w szczególności na Pradze. Pyta, czy miasto zamierza przekazać Policji materiały z profilu tej osoby w celu weryfikacji miejsc dewastacji. Interesuje się również, czy Straż Miejska podejmie działania kontrolne w miejscach, gdzie mogą być wykonywane nielegalne graffiti przez wskazaną osobę. Dodatkowo wnioskuje o podjęcie działań w celu usunięcia nielegalnych napisów i malunków z miejskich budynków oraz infrastruktury.",
   "podsumowanie_odpowiedz": "Urząd m.st. Warszawy przekazał zapytanie do odpowiednich jednostek organizacyjnych miasta oraz do Policji w celu podjęcia działań zgodnie z obowiązującymi procedurami. Straż Miejska została zobowiązana do zwiększenia kontroli w rejonach wskazanych w interpelacji. Usunięcie nielegalnych napisów i malunków z budynków oraz infrastruktury miejskiej odbywa się w ramach rutynowych działań.",
   "podsumowanie_auto": true,
@@ -4205,14 +4245,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "4a612e4e90c8",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Praga"
+  "lokalizacje": [
+   {
+    "nazwa": "Praga",
+    "lat": 52.255154,
+    "lon": 21.034191,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Praga-Północ"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -4333,17 +4381,21 @@
   "lok_hash": "e67265e6ace4",
   "lokalizacje": [
    {
-    "nazwa": "Chrzanów",
-    "lat": 52.224299,
-    "lon": 20.885635,
-    "precyzja": "obszar",
+    "nazwa": "Stacja metra Chrzanów",
+    "lat": 52.227995,
+    "lon": 20.889676,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Stacja metra Lazurowa",
+    "lat": 52.238541,
+    "lon": 20.898284,
+    "precyzja": "obiekt",
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: stacja metra Chrzanów",
-   "nieznany obiekt: stacja metra Lazurowa"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -4392,7 +4444,9 @@
    "administracja i spółki miejskie"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Wawer"
+  ],
   "podsumowanie_pismo": "Radny m.st. Warszawy pyta o skalę stosowania nowych zasad odpłatności za pobyt w mieszkaniach treningowych i wspomaganych, w tym liczbę funkcjonujących placówek, liczbę mieszkańców, liczbę osób z niepełnosprawnościami oraz liczbę wydanych decyzji ustalających opłaty. Pyta również o liczbę decyzji obciążających mieszkańców opłatami za okresy poprzedzające wydanie decyzji administracyjnych oraz o łączną kwotę takich należności.",
   "podsumowanie_odpowiedz": "Urzad nie udzielił odpowiedzi na pismo.",
   "podsumowanie_auto": true,
@@ -4404,14 +4458,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "a01e2a9438a9",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Centrum Wsparcia Społecznego „Na Przedwiośniu\""
+  "lokalizacje": [
+   {
+    "nazwa": "Centrum Wsparcia Społecznego Na Przedwiośniu",
+    "lat": 52.207449,
+    "lon": 21.196419,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Wawer"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -5840,7 +5902,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "podsumowanie_pismo": "Radna m.st. Warszawy pyta o liczbę funkcjonujących toalet publicznych na terenie miasta oraz o liczbę nowo oddanych do użytku w latach 2021–2025 i do 30 września 2026 roku. Pyta także o plany oddania nowych toalet do końca 2026 roku.",
   "podsumowanie_odpowiedz": "Urząd m.st. Warszawy przekazał, że aktualna liczba toalet publicznych wynosi 120, w tym 15 oddanych w 2021 roku, 12 w 2022, 10 w 2023, 8 w 2024, 5 w 2025 oraz 3 do 30 września 2026 roku. Planowane jest oddanie kolejnych 4 toalet do końca 2026 roku.",
   "podsumowanie_auto": true,
@@ -5856,15 +5920,29 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "2356f6471975",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Starówka",
-   "nieznany obszar: Mariensztat"
+  "lokalizacje": [
+   {
+    "nazwa": "Starówka",
+    "lat": 52.249793,
+    "lon": 21.012185,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Mariensztat",
+    "lat": 52.246106,
+    "lon": 21.016556,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -6118,7 +6196,9 @@
    "rowery i ruch pieszy"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "podsumowanie_pismo": "Radny pyta o liczbę interwencji Straży Miejskiej na bulwarach wiślanych i przyległych terenach w latach 2024–2026 w związku z zagrożeniami dla bezpieczeństwa, w tym spożywaniem alkoholu, używaniem substancji psychoaktywnych, zakłócaniem porządku publicznego, przemocą oraz liczbę interwencji dotyczących osób niepełnoletnich. Pyta również o organizację patroli Straży Miejskiej, w tym liczbę patroli, godziny funkcjonowania oraz zasady zwiększania obecności w okresach wzmożonej aktywności. Dodatkowo prosi o informację, czy miasto prowadzi analizy miejsc zagrożonych ryzykownymi zachowaniami wśród młodzieży, oraz o przedstawienie wyników tych analiz i podjętych działań. Na koniec pyta o konkretne przedsięwzięcia planowane na 2027 rok mające na celu poprawę bezpieczeństwa dzieci i młodzieży na bulwarach wiślanych.",
   "podsumowanie_odpowiedz": "",
   "podsumowanie_auto": true,
@@ -6130,14 +6210,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "793d72819a75",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Bulwary wiślane"
+  "lokalizacje": [
+   {
+    "nazwa": "Bulwary Wiślane",
+    "lat": 52.253209,
+    "lon": 21.014457,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -6178,7 +6266,9 @@
    "budżet i finanse"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "podsumowanie_pismo": "Radny m.st. Warszawy pyta o liczbę kamer monitoringu wizyjnego na mostach warszawskich, bulwarach wiślanych, ciągach pieszo-rowerowych oraz terenach przyległych, z podziałem na lokalizację, administratorów i podmioty odpowiedzialne za utrzymanie. Pyta również o parametry techniczne kamer, w tym rozdzielczość, możliwości rejestracji nocnej, zakres obserwacji i okres przechowywania nagrań.",
   "podsumowanie_odpowiedz": "",
   "podsumowanie_auto": true,
@@ -6202,17 +6292,26 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "62527614fbf1",
-  "lokalizacje": [],
+  "lokalizacje": [
+   {
+    "nazwa": "Bulwary Wiślane",
+    "lat": 52.253209,
+    "lon": 21.014457,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
+  ],
   "lokalizacja_problemy": [
    "nieznany obszar: tereny nadwiślańskie",
-   "nieznany obszar: bulwary wiślane",
    "nieznany obszar: ciągi pieszo-rowerowe nad Wisłą",
    "nieznany obszar: mosty warszawskie"
   ],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -6450,6 +6549,7 @@
   "tematy_zrodlo": "llm",
   "obszary": [
    "Białołęka",
+   "Ochota",
    "Wesoła"
   ],
   "podsumowanie_pismo": "Radna m.st. Warszawy zwraca się z interpelacją dotyczącą przygotowań do remontu ul. Konwaliowej na Białobrzegach po zakończeniu prac MPWiK. Pyta o wskazanie zadania przez Biuro Infrastruktury umożliwiającego rozpoczęcie prac projektowych, możliwość przygotowania dokumentacji remontowej w trakcie trwania prac MPWiK, zakres docelowego remontu (nawierzchnia, chodniki, bezpieczeństwo ruchu), koordynację prac MPWiK i ZDM oraz przewidywany termin zakończenia prac MPWiK i harmonogram przygotowania remontu.",
@@ -6474,16 +6574,22 @@
     "lon": 20.988499,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Białobrzeska",
+    "lat": 52.214287,
+    "lon": 20.974345,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Białobrzegi"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
    "Białołęka",
+   "Ochota",
    "Wesoła"
   ]
  },
@@ -8260,7 +8366,9 @@
    "porządek i odpady"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "tresc": "2188\n\nRADNY MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\nffrackowiak@radny.um.warszawa.pl, um.warszawa.pl, radawarszawy.um.warszawa.pl\n\nRPW/270422/2026-1\n\n![img-0.jpeg](img-0.jpeg)\n\nBZS RP UMTU\nAneta Bidorczuk-Czasko ACZ\n(RW-UD)\nData rejestracji: 2026-10-16\nData udźwu: 2026-10-16\n\nFilip Frąckowiak\nRadny m. st. Warszawy\n\nWS - bezpośredni Inst. własny\n15.10.2026.\n\nWarszawa, 15 października 2026\n\nPan\nRafał Trzaskowski\nPrezydent m. st. Warszawy\n\nSzanowny Panie Prezydencji, Slawomir Krzywicz\nWiceprzewodniczący\nRady m.st. Warszawy\n\nW związku z prezentacją przez Pana Prezydenta planu rewitalizacji „Historycznego Centrum Warszawy” chcę zwrócić Pana uwagę na bardzo zły stan techniczny kamienic Mariensztatu. Przyczyn takiego stanu jest wiele. Najważniejsze z nich to ruch Skarpy Wiślanej, drgania Wisłostrady i wieloletnie zaniedbania nieruchomości.\n\nWnioskuję aby w toku prac rewitalizujących Rynek Mariensztacki oraz jego okolice skierować część prac i budżetu na poprawę stanu kamienic Mariensztatu. Na możliwość wykonania takich prac ma bezpośredni wpływ stan właścicielski. Proszę więc o podjęcie działań, w przypadku własności miasta stołecznego Warszawy, a w warunkach własności prywatnej zwracam się z wnioskiem o przeprowadzenie konsultacji i promocji wśród mieszkańców dotacji miejskich do remontów lub refundacji przeprowadzonych prac.\n\nPlan estetyzacji Mariensztatu zaplanowany przez Pana Prezydenta jest dobrym i ważnym pomysłem, który jednak nie przyniesie w tym rejonie spodziewanego efektu jeśli nie zostaną przeprowadzone prace, które przywrócą właściwy stan techniczny kamienic Mariensztatu.\n\nZ poważaniem,\n\nFilip Frąckowiak",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.84,
@@ -8279,14 +8387,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "a9532767fccd",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Mariensztat"
+  "lokalizacje": [
+   {
+    "nazwa": "Mariensztat",
+    "lat": 52.246106,
+    "lon": 21.016556,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -10490,6 +10606,13 @@
     "zrodlo": "llm"
    },
    {
+    "nazwa": "Brama Bielańska",
+    "lat": 52.267261,
+    "lon": 21.000862,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Muzeum X Pawilonu Cytadeli",
     "lat": 52.266784,
     "lon": 21.000459,
@@ -10497,9 +10620,7 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Brama Bielańska"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -12778,7 +12899,7 @@
   "lok_hash": "0e32aa152bdb",
   "lokalizacje": [
    {
-    "nazwa": "Dom Pomocy Społecznej „Kombatant”",
+    "nazwa": "DPS Kombatant",
     "lat": 52.219612,
     "lon": 20.900562,
     "precyzja": "obiekt",
@@ -12920,7 +13041,7 @@
   "lok_hash": "fd68b0f048fe",
   "lokalizacje": [
    {
-    "nazwa": "Dom Pomocy Społecznej „Kombatant”",
+    "nazwa": "DPS Kombatant",
     "lat": 52.219612,
     "lon": 20.900562,
     "precyzja": "obiekt",
@@ -13249,11 +13370,16 @@
     "lon": 21.000014,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Pomnik Lotnika",
+    "lat": 52.216336,
+    "lon": 20.988332,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Pomnik Lotnika"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -13944,6 +14070,13 @@
   "lok_hash": "3b15a5eb4f91",
   "lokalizacje": [
    {
+    "nazwa": "Stacja metra Centrum",
+    "lat": 52.231007,
+    "lon": 21.010186,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Warszawa Śródmieście",
     "lat": 52.229402,
     "lon": 21.007588,
@@ -13951,9 +14084,7 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: stacja metra Centrum"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -14754,7 +14885,9 @@
    "kultura i zabytki"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Bemowo"
+  ],
   "tresc": "2102\n\nRADNA MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\nmgogol@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nRPM/18224/2020-18\n\nCZO RP UESTU\nZIP (PN-MD-GF)\nData rejestracji: 2020-09-02\nData wpływu: 2020-09-02\n\nWarszawa, 28 sierpnia 2026\n\nMagdalena Gogol\n\nJarosław Jóźwiak\n\nRadni m.st. Warszawy\n\nWS - Prezydent m.st. Warszawy\n03.09.2026\nZ UP. PRZEWODNICZĄCEJ\nRADY M.ST. WARSZAWY\nEwa\nWiceprezentacja\nRady m.st. Warszawy\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\n# INTERPELACJA\n\nSzanowny Panie Prezydencie,\n\nZwracamy się z Interpelacją w sprawie drzewostanu na terenie Osiedla Przyjaźń.\n\nW ostatnich tygodniach doszło do uszkodzenia zabytkowej tkanki Osiedla spowodowanej złamaniem drzewa w czasie wichury. W związku z tym, że na terenie Osiedla jest wiele drzew w stanie, który potencjalnie może powodować zagrożenie dla mienia, ale również dla zdrowia i życia mieszkańców, uprzejmie prosimy o przeprowadzenie analizy dendrologicznej.\n\nDodatkowo prosimy o informację jakie procedury są wymagane, aby usunąć drzewo, które stanowi zagrożenie na tym zabytkowym terenie – jakie jednostki miejskie wydają stosowne pozwolenia, ile trwa proces od zdefiniowania zagrożenia do usunięcia drzewa, lub jego części oraz czy planowane są nasadzenia uzupełniające.\n\nInterpelację w tej sprawie złożył również radny Dzielnicy Bemowo Maciej Bartosiak.\n\nZ wyrazami szacunku,",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.84,
@@ -14773,14 +14906,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "676964d755c1",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Przyjaźń"
+  "lokalizacje": [
+   {
+    "nazwa": "Osiedle Przyjaźń",
+    "lat": 52.237498,
+    "lon": 20.919018,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Bemowo"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -18092,6 +18233,13 @@
   "lok_hash": "e2113b7f0a66",
   "lokalizacje": [
    {
+    "nazwa": "Dworzec Centralny",
+    "lat": 52.228821,
+    "lon": 21.00316,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Aleje Jerozolimskie",
     "lat": 52.208129,
     "lon": 20.946597,
@@ -18106,9 +18254,7 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Dworzec Centralny"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -18811,6 +18957,13 @@
   "lok_hash": "a5d029e5fbd5",
   "lokalizacje": [
    {
+    "nazwa": "Stacja metra Chrzanów",
+    "lat": 52.227995,
+    "lon": 20.889676,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Tarczowa",
     "lat": 52.219739,
     "lon": 20.886538,
@@ -18818,9 +18971,7 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: stacja metra Chrzanów"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Bemowo"
   ],
@@ -19879,11 +20030,16 @@
     "lon": 21.017157,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Żeranie Wschodnie",
+    "lat": 52.319627,
+    "lon": 21.010498,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Żeranie Wschodnie"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Białołęka"
   ],
@@ -20879,11 +21035,16 @@
     "lon": 21.009004,
     "precyzja": "obiekt",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Plac Defilad",
+    "lat": 52.231194,
+    "lon": 21.00927,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznana ulica (spoza Warszawy?): Plac Defilad"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -21186,6 +21347,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
+   "Praga-Północ",
    "Śródmieście"
   ],
   "tresc": "RADNA MIASTA STOŁECZNEGO WARSZAWY\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 80\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: adiduszko@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/rada warszawy\n\n2018\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADY M.ST. WARSZAWY\nW PŁYNĘŁO\n\n15. 07. 2026\n\n1/24\n\nRN-KO/1855/26 M\n\nWarszawa, 14 lipca 2026 roku\n\nAgata Diduszko-Zyglewska\nRadna m. st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nSzanowny Pan Rafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nZa pośrednictwem\n\nSzanownej Pani Ewy Malinowskiej - Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\nInterpelacja\n\nw sprawie sposobu przyznawania dotacji na usuwanie graffiti\n\nSzanowny Panie Prezydencie,\n\n8 lipca na łamach „Gazety Stołecznej” ukazał się kolejny artykuł prasowy dotyczący szpeczących miejskie kamienice bazgrołów - graffiti („„Żelazko” to jedna z najpiękniejszych kamienic w Warszawie. A cała ginie w bazgrołach i za śmietnikami”) - dotyczył stanu zabytkowej kamienicy przy Marszałkowskiej 1:\n\n„Odremontowana zaledwie osiem lat temu kamienica dziś podupadła. Dwa lokale usługowe na parterze budynku są zamknięte co najmniej od 2024 r. Partery budynku są pobazgrane graffiti, których nikt nie usuwa. A wisienką na torcie jest to, że w najbardziej eksponowanym punkcie, przy szczycie budynku od strony placu Unii Lubelskiej, tam, gdzie można by się spodziewać ogródka gastronomicznego, ustawiono... kontenery na śmieci.”\n\nTen problem dotyczy wielu śródmiejskich kamienic, a jednak w pierwszej połowie 2026 wniosek o miejską dotację na usunięcie graffiti i zabezpieczenie ściany preparatem ułatwiającym usuwanie bazgrołów złożyła tylko jedna wspólnota.\n\nJak w tym samym artykule informuje były stołeczny konserwator Michał Krasucki:\n„największą przeszkodą, która zniechęca wspólnoty mieszkaniowe do aplikacji o dotacje na remont zabytków, jest po pierwsze konieczność wykonania dokumentacji - czyszczenie graffiti w obiektach rejestrowych to formalnie prace konserwatorskie i wymagają programu prac konserwatorskich - a po drugie - stosunkowo długi proces pozyskania i realizacji tej dotacji. Chodzi o to, że dziś pieniądze można dostać tylko jako refinansowanie już opłaconych faktur. Czyli wspólnota musi najpierw zebrać pieniądze z własnego funduszu remontowego - a remont fasady to często kwota rzędu kilkuset tysięcy złotych - a dopiero potem może odzyskać te pieniądze.”\n\nW związku z powyższymi informacjami zwracam się do Pana z prośbą o zmianę zasad dotyczących realizacji dotacji konserwatorskich na ten cel na podobne do obowiązujących w innych miejskich konkursach dotacyjnych, tak żeby wspólnoty mogły pozyskać pieniądze z dotacji bez zakładania własnych (bo to często niemożliwe) i następnie rozliczały wydatki.\n\nJestem pewna, że taka zmiana zasad w połączeniu ze skutecznym zakomunikowaniem jej wspólnotom sprawi, że program stanie się o wiele popularniejszy, a w efekcie o wiele więcej kamienic odzyska czyste fasady – co istotnie poprawi standardy estetyczne w Śródmieściu, na Pradze i w innych dzielnicach dysponujących zabytkowymi budynkami.\n\nZ wyrazami szacunku,\n\nAgata\n\nMartyna\n\nDiduszko-\n\nZyglewska\n\nElektronicznie\n\npodpisany przez\n\nAgata Martyna\n\nDiduszko-\n\nZyglewska\n\nData: 2026.07.14\n\n19:53:24 +02'00'\n\n2/2",
@@ -21244,17 +21406,23 @@
     "lon": 21.021746,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Praga",
+    "lat": 52.255154,
+    "lon": 21.034191,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Praga"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Śródmieście"
   ],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
+   "Praga-Północ",
    "Śródmieście"
   ]
  },
@@ -21389,11 +21557,16 @@
     "lon": 20.923556,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Park Młociński",
+    "lat": 52.314729,
+    "lon": 20.930734,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Park Młociński"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Bielany"
   ],
@@ -21678,10 +21851,10 @@
   "lok_hash": "4e9734ce727d",
   "lokalizacje": [
    {
-    "nazwa": "Paluch",
-    "lat": 52.156315,
-    "lon": 20.958746,
-    "precyzja": "ulica",
+    "nazwa": "Schronisko na Paluchu",
+    "lat": 52.157021,
+    "lon": 20.96218,
+    "precyzja": "obiekt",
     "zrodlo": "llm"
    }
   ],
@@ -21952,7 +22125,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "tresc": "RADNA MIASTA STOŁECZNEGO WARSZAWY\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 80\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: adiduszko@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n2010\n\nWarszawa, 6 lipca 2026 roku\n\nAgata Diduszko-Zyglewska\n\nRadna m. st. Warszawy\n\nSzanowny Pan Rafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nZa pośrednictwem\n\nSzanownej Pani Ewy Malinowskiej - Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\nEwa Malinowska-Grupińska\n\nInterpelacja\n\nw sprawie instalacji „Tęczy” na Placu Zbawiciela\n\nSzanowny Panie Prezydencie,\n\nw związku z niepokojącymi doniesieniami medialnymi dotyczącymi ponownego postawienia instalacji „Tęczy” na Placu Zbawiciela, wraz ze stowarzyszeniem Młoda Lewica Rzeczypospolitej Polskiej – Młoda Lewica, kieruję do Pana następujące pytania:\n\n1. Czy władze Miasta, zgodnie z wynikami głosowania w Budżecie Obywatelskim, planują postawić instalację „Tęczy” na Placu Zbawiciela?\n2. Jeśli tak, to kiedy jest planowane postawienie instalacji na Placu Zbawiciela?\n3. Jeśli nie, to jaki jest powód rezygnacji z postawienia instalacji „Tęczy” na Placu Zbawiciela? Dlaczego po raz kolejny Urząd m.st. Warszawy dopuszcza pod względem merytorycznym do głosowania projekt, który następnie po jego zwycięstwie w głosowaniu, zostaje uznany za niemożliwy do zrealizowania? Jaką funkcję pełni weryfikacja projektów dokonywana przed głosowaniem, skoro nie zapobiega ona dopuszczaniu do głosowania projektów niemożliwych do realizacji? Czy weryfikacja ta była rzetelna?\n4. Czy władze Miasta dostrzegają, że opisane powyżej praktyki, takie jak dopuszczanie do głosowania projektów, które następnie nie są realizowane, podważają zaufanie mieszkańców do Budżetu Obywatelskiego i mogą stanowić jedną z przyczyn malejącej frekwencji w kolejnych edycjach głosowania?\n5. Czy to prawda, że miasto planuje postawić tęczowy kwietnik, zamiast planowanej wcześniej instalacji „Tęczy”? Jeśli tak, to jaki jest powód podjęcia takiej decyzji?\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADY M.ST. WARSZAWY\nWPLYNĘŁO\n06. 07. 2026 1/25\nRS-KO/1791126 1/1\n\nZ wyrazami szacunku,",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.87,
@@ -21971,14 +22146,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "2c0b616c551e",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Plac Zbawiciela"
+  "lokalizacje": [
+   {
+    "nazwa": "Plac Zbawiciela",
+    "lat": 52.219846,
+    "lon": 21.018376,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -23029,6 +23212,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
+   "Bemowo",
    "Bielany",
    "Żoliborz"
   ],
@@ -23068,15 +23252,14 @@
   "lok_hash": "2bc2bb26bd6b",
   "lokalizacje": [
    {
-    "nazwa": "Las Bielański",
-    "lat": 52.293306,
-    "lon": 20.959753,
-    "precyzja": "obszar",
+    "nazwa": "Lotnisko Warszawa-Babice",
+    "lat": 52.264867,
+    "lon": 20.908234,
+    "precyzja": "obiekt",
     "zrodlo": "llm"
    }
   ],
   "lokalizacja_problemy": [
-   "nieznany obiekt: lotnisko Warszawa-Babice",
    "nieznany obszar: Kampinoski Park Narodowy"
   ],
   "dzielnice_tekst": [
@@ -23086,7 +23269,7 @@
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
-   "Bielany"
+   "Bemowo"
   ]
  },
  {
@@ -23347,11 +23530,16 @@
     "lon": 20.998612,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Jeziorki",
+    "lat": 52.1252,
+    "lon": 20.998,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Jeziorki"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Ursynów"
   ],
@@ -23567,7 +23755,9 @@
    "porządek i odpady"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Wola"
+  ],
   "tresc": "1987\n\nRADNY MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\nffrackowiak@radny.um.warszawa.pl, um.warszawa.pl, radawarszawy.um.warszawa.pl\n\nWarszawa, 25 czerwca 2026\n\nFilip Frąckowiak\n\nRadny m. st. Warszawy\n\n25.06.2026.\nZAPYTANIE\n\nSzanowny Panie Prezydencie,\n\nSławomir Polapowicz\nWicepreawodniczący\nRadny m.st. Warszawy\n\nPan\n\nRafał Trzaskowski\n\nPrezydent m. st. Warszawy\n\nW związku z dwukrotnym zdarzeniem spadającej szyby z biurowca Varso Tower, z ogromnych wysokości które uderzyły nocą w chodnik dla pieszych, zwracam się z zapytaniem, jakie działania podjął Urząd m. st. Warszawy wobec tych bardzo niebezpiecznych zajść.\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADY M.ST. WARSZAWY\nW P : Y N E Ł O\n25. 06. 2026 1/24\nRu-w/1680/26",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.7,
@@ -23586,14 +23776,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "fcbfa63a634c",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Varso Tower"
+  "lokalizacje": [
+   {
+    "nazwa": "Varso Tower",
+    "lat": 52.228829,
+    "lon": 21.000055,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Wola"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -24401,11 +24599,16 @@
     "lon": 21.005365,
     "precyzja": "adres",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Służewiec Południowy",
+    "lat": 52.174275,
+    "lon": 20.998196,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Służewiec Południowy"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -24525,7 +24728,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Mokotów"
+  ],
   "tresc": "RADNY MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\nwzablocki@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADNY M.ST. WARSZAWY\nWŁYNĘŁĆ\n22.06.2026 1/25\n\nWojciech Zabłocki\nRadny m.st. Warszawy\n\nWarszawa, 21 czerwca 2026 r.\n\nPRZEWODNICZĄCA\nRADY M.ST. WARSZAWY\nEwa Malinowska Grupińska\n\n1374\n\nPan Rafał Trzaskowski\nPrezydent m.st. Warszawy\n\nZapytanie w sprawie aktualnego harmonogramu realizacji inwestycji pn.\n\n„Modernizacja i rozbudowa Ośrodka Stegny”\n\nOśrodek Stegny jest jedną z najważniejszych inwestycji sportowych realizowanych przez m.st. Warszawę. Inwestycja ma kluczowe znaczenie zarówno dla rozwoju sportu wyczynowego, jak i dla dostępności nowoczesnej infrastruktury sportowej dla mieszkańców Warszawy.\n\nZakończono już etap konkursu architektonicznego oraz podpisano umowę na opracowanie dokumentacji projektowej wraz z uzyskaniem niezbędnych decyzji administracyjnych, w tym pozwolenia na budowę. Według dotychczas prezentowanych informacji zakończenie etapu projektowego planowane jest na drugą połowę 2027 roku.\n\nW związku z powyższym proszę o przedstawienie aktualnych informacji dotyczących realizacji inwestycji.\n\nProszę o odpowiedź na następujące pytania:\n\n1. Jaki jest aktualny stan realizacje inwestycji „Modernizacja i rozbudowa Ośrodka Stegny\"?\n2. Na jakim etapie znajduja sie obecnie prace Projektowe?\n3. Jaki procent dokumentaci Projektowej zostal dotychczas wykonany?\n4. Czy harmonogram prac Projektowych jest realizowy zgodnie z załozeniami?\n5. Czy wystapiy jakiekolwiek opóznienia względem harmonogramu przywidzianego w umowie z projektantem?\n6. Ježeli wystapiy opóznienia, jakie są ich przyczyny i jaki major wptyw na termin realizacje calej inwestycji?\n7. Kiedy planowane jest zakończenie opracowania dokumentaci Projektowej?\n8. Kiedy planowane jest uzyskanie pozwolenia na budow?\n9. Czy miasto dysponuje juiceswzystkimi wymaganymi uzgodnieniami branzowymi niedzbdnymi do uzyskania pozwolenia na budowe?\n10. Czy istnieje obecnie ryzyka mogace wptynac na termin uzyskania pozwolenia na budowe?\n11. Kiedy planowane jest ogloszenia przytetargu na wykonanie robot budowlanych?\n12. Czy miasto posiada aktualny harmonogram realizacje calęj inwestycji obejmujczy:\n\n- zakończenie projektowania,\n- uzyskanie pozwolenia na budowę,\n- wybór wykonawcy,\n- rozpoczęcie robót budowlanych,\n- zakończenie budowy,\n- uzyskanie pozwolenia na użytkowanie?\n\n13. Jaki jest obecnie zakładany termin rozpoczęcia robót budowlanych?\n\n14. Jaki jest obecnie zakładany termin zakończenia budowy pierwszego etapu inwestycji?\n15. Czy aktualne pozostajwczesniejsze załozenia dotyczace oddania obiektu do uzytkowania przyd koncem obecnej kadenci samorzadu?\n16. Jaki jest aktualny kosztorys inwestycji?\n17. Czy od momentu podpisania umowy projektowej nastapiłaactualizacja kosztow inwestycji?\n18. Czy zabezmieczono pehne finansowanie przyȩswziecia?\n19. Jaka jest obecna wysokość srodków wlasnych miasta przyznaczonych na realizacja inwestycji?\n20. Jaka jest aktualna wysokość dofinansowania zewétrznego dla projektu?\n21. Czy istnieje ryzyko utraty czeci srodkow zewnetrznych w przypadku przesunięcia harmonogramu inwestycji?\n22. Czy miasto przywiduje realizacja inwestycji w jedernym etapieczy w kilku etapach?\n23. Ktore elementy kompleksu zostana wykonane w pierwszej kolejnosci?\n24. Czy miasto przywiduje jakiekolwiek zmiany względem zwycieskiej koncepjni architektonicznej prezentowanej mieszkańcom?\n\nWnoszę również o przekazanie aktualnego harmonogramu rzeczowo-finansowego inwestycji wraz z informacją o stopniu realizacji poszczególnych kamieni milowych projektu.\n\nWojciech\n\nJakub Zabłocki\n\nElektronicznie podpisany\n\nprzez Wojciech Jakub\n\nZabłocki\n\nData: 2026.06.22 12:19:53\n\n+02'00'\n\n2/X",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.85,
@@ -24544,14 +24749,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "c78e604c3155",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Ośrodek Stegny"
+  "lokalizacje": [
+   {
+    "nazwa": "Ośrodek Stegny",
+    "lat": 52.186742,
+    "lon": 21.042918,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Mokotów"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -25233,13 +25446,30 @@
     "lon": 20.971929,
     "precyzja": "skrzyzowanie",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Zatrasie",
+    "lat": 52.264349,
+    "lon": 20.966747,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Żoliborz Południowy",
+    "lat": 52.26208,
+    "lon": 20.988964,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Skwer Haliny Skibniewskiej",
+    "lat": 52.265034,
+    "lon": 20.972092,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Zatrasie",
-   "nieznany obszar: Żoliborz Południowy",
-   "nieznany obiekt: skwer im. Haliny Skibniewskiej"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -25432,8 +25662,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
-   "Śródmieście",
-   "Wola"
+   "Śródmieście"
   ],
   "tresc": "1963\n\nRADNY MIASTA STOŁECZNEGO WARSZAWY\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: spotapowicz@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nWarszawa, dnia 16 czerwca 2026 r.\n\nSławomir Potapowicz\n\n![img-0.jpeg](img-0.jpeg)\n\nWiceprzewodniczący Rady m.st. Warszawy\n\nPan Rafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nza pośrednictwem\n\nEwy Malinowskiej-Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# INTERPELACJA\n\nDotyczy: zarządzenie w sprawie ograniczania możliwości korzystania z niektórych nieruchomości\n\nw celu ochrony przestrzeni publicznej m.st. Warszawy przed hałasem\n\nPragnę zwrócić uwagę pana prezydenta na problem hałasu w rejonie Placu Defilad / Placu\n\nCentralnego. Otóż mieszkańcy Śródmieścia, w szczególności z budynków przy ulicy Chmielnej, Złotej i Zgody zwrócili się do mnie z prośbą o interwencję w związku z nieustannym hałasem generowanym w godzinach nocnych przez Klub Studio oraz Samo Centrum.\n\nZgodnie z przekazanymi informacjami, właściciele obu podmiotów powołują się na Zarządzenie\n\nPrezydenta m.st. Warszawy nr 536/2015 z 24 kwietnia 2015 roku sprawie ograniczania możliwości korzystania z niektórych nieruchomości w celu ochrony przestrzeni publicznej m.st. Warszawy przed hałasem, na podstawie którego pl. Defilad jest przestrzenią wyłączoną z konieczności przestrzegania tzw. ciszy nocnej. Powyższa interpretacja przepisów przytoczonego zarządzenia pozwala więc na ciągłe realizowanie imprez/wydarzeń na pl. Defilad bez konieczności zachowania ciszy w porze nocnej. Dla okolicznych mieszkańców aktywności w obu wymienionych klubach są poważnym utrudnieniem i przeszkodą w realizacji podstawowego prawa do odpoczynku i snu.\n\nProszę zatem o wyjaśnienie czy rzeczywiście podmioty prywatne usytuowane na pl. Defilad mogą stale organizować różnego typu wydarzenia bez konieczności przestrzegania ciszy nocnej\n\n![img-1.jpeg](img-1.jpeg)\n\nJeśli powyższe okaże się prawdziwe proszę o informacje, czy możliwe jest dokonanie zmian w Zarządzeniu nr 536/2015 w taki sposób, aby realizacja całonocnych wydarzeń na pl. Defilad /Placu Centralnym była uzależniona od wydania przez właściwe służby/zarządcę terenu zgody na wydarzenie a nie wynikała wprost z Zarządzenia dając możliwość nieograniczonego korzystania z prawa do całonocnych zabaw.\n\n![img-2.jpeg](img-2.jpeg)\n\nDo wiadomości:\n\nAlekander Ferens – burmistrz Dzielnicy Warszawa-Śródmieście\n\nMichał Lejk – Pełnomocnik Prezydenta ds. NCW\n\nPiotr Zgutka – przewodniczący Rady Osiedla Centrum w Dzielnicy Warszawa-Śródmieście",
   "ocr_engine": "mistral-ocr",
@@ -25473,6 +25702,13 @@
   "lok_hash": "190f24665db0",
   "lokalizacje": [
    {
+    "nazwa": "Plac Defilad",
+    "lat": 52.231194,
+    "lon": 21.00927,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Chmielna",
     "lat": 52.229081,
     "lon": 20.999814,
@@ -25488,7 +25724,6 @@
    }
   ],
   "lokalizacja_problemy": [
-   "nieznana ulica (spoza Warszawy?): Plac Defilad",
    "nieznana ulica (spoza Warszawy?): Zgody",
    "nieznany obiekt: Klub Studio"
   ],
@@ -25496,8 +25731,7 @@
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
-   "Śródmieście",
-   "Wola"
+   "Śródmieście"
   ]
  },
  {
@@ -26663,16 +26897,24 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "f48616778999",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Fort Bema"
+  "lokalizacje": [
+   {
+    "nazwa": "Fort Bema",
+    "lat": 52.258623,
+    "lon": 20.939762,
+    "precyzja": "obszar",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Bemowo"
   ],
-  "lokalizacja_status": "brak",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Bemowo"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -27559,11 +27801,16 @@
     "lon": 21.074697,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Przyczółek Grochowski",
+    "lat": 52.232712,
+    "lon": 21.078103,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Przyczółek Grochowski"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -27608,7 +27855,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Żoliborz"
+  ],
   "tresc": "1930\n\nRADNA MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 80\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\nmartaszczepanska@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADNA M. ST. WARSZAWY\n09.06.2026 1/25\nR. K. 14.59.26 WAMM\n\nWarszawa, 08 czerwca 2026\n\nMarta Szczepańska\n\nRadna m.st. Warszawy\n\nPWS - Prezydent\n29.06.2026r.\nPRZEWODNICZĄCEJ\nRADY M.ST. WARSZAWY\nEwa Malinowska-Grupińskie\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nZa pośrednictwem\n\nSzanownej Pani\n\nEwy Malinowskiej-Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# INTERPELACJA\n\n# W sprawie dostępu do „Ptasiego Zakątka” zlokalizowanego\n\nSzanowny Panie Prezydencie,\n\nŻoliborz Południowy znajduje się obecnie w fazie formowania swojej ostatecznej tkanki urbanistycznej. Ostatnie wolne działki są trwale zabudowywane, co oznacza, że jako miasto stołeczne stoimy przed ostatnią szansą na zabezpieczenie przestrzeni niezbędnych do zdrowego życia lokalnej społeczności.\n\nTo, jak głęboki i krytyczny jest deficyt infrastruktury społecznej, miejsc integracji, terenów zielonych oraz przestrzeni dedykowanych dzieciom, młodzieży i seniorom w tym rejonie, wybrzmiało z pełną mocą podczas ostatnich debat publicznych i konsultacji towarzyszących wnioskom w trybie Lex Deweloper (m.in. przy ul. Powązkowskiej oraz ul. Przasnyskiej). Mieszkańcy Żoliborza Południowego wyrazili swój głos niezwykle jednoznacznie: dzielnica cierpi na drastyczny głód miejsc o charakterze publicznym, integracyjnym i rekreacyjnym.\n\nOdpowiedzią na te postulaty jest intencja dodania do realizowanej przez miasto inwestycji przy ul. Ficowskiego - kompleksu oświatowo-kulturalnego łączący funkcje żłobka, przedszkola, poradni oraz Miejsca Aktywności Lokalnej (MAL). Jako radna popieram konieczność zabezpieczenia funkcji społecznych, które są na Żoliborzu Południowym po prostu niezbędnym uzupełnieniem jednostki sąsiedzkiej.\n\nNiestety inwestycja żłobko - przedszkola budzi ogromny opór i negatywne skojarzenia wśród mieszkańców. Projekt ten rodził się w wadliwej formule przetargowej, co niestety znajduje\n\nodzwierciedlenie w architekturze bardzo niskiej próby. W opinii publicznej, którą w pełni podzielam, planowany obiekt jawi się jako rażąco przeskalowany i niedopasowany do otoczenia. Co więcej, realizacja tej niefortunnej pod względem estetycznym i przestrzennym bryły ma się odbyć kosztem resztek lokalnej zieleni. Mieszkańcy zostali postawieni w sytuacji niedopuszczalnego wyboru: „edukacja i kultura w przeskalowanym betonie albo drzewa”. Kluczem do zrozumienia tego konfliktu przestrzennego jest fakt, że mieszkańcy nie protestują przeciwko samej placówce, lecz desperacko bronią ostatnich skrawków lokalnej zieleni. Zostali postawieni w sytuacji niedopuszczalnego wyboru: „edukacja i kultura albo drzewa”.\n\nRozwiązaniem musi być natychmiastowa i aktywna polityka miasta w celu otwarcia nowych przestrzeni rekreacyjnych, które zrekompensują mieszkańcom straty. Ogromny, zablokowany dotąd potencjał tkwi w obszarze tzw. „Ptasiego Zakątka”.\n\nW obowiązującym Miejscowym Planie Zagospodarowania Przestrzennego tereny te zostały wprost przeznaczone pod zieleń publiczną oraz obszary sportu i rekreacji. Dochodzi tu jednak do rażącego paradoksu: choć lokalne prawo rezerwuje ten teren dla Warszawiaków, w rzeczywistości większość tego cennego przyrodniczo obszaru znajduje się za płotem, jako teren zamknięty w zarządzie instytucji wojskowych.\n\nW obliczu faktu, że Żoliborz Południowy ulega ostatecznemu dogęszczeniu, pozostawienie zapisów MPZP jako martwej litery na papierze jest błędem, na który miasto nie może sobie pozwolić. Otwarcie „Ptasiego Zakątka” – poprzez podjęcie twardych negocjacji z Ministerstwem Obrony Narodowej lub Agencją Mienia Wojskowego w sprawie komunalizacji, zamiany nieruchomości lub wytyczenia parku współdzielonego – pozwoli zrealizować cele planistyczne Warszawy, zaspokoi uzasadniony głód zieleni i przestrzeni wspólnych, a także pomoże zażegnać konflikt wokół inwestycji przy ul. Ficowskiego.\n\nCo niezwykle istotne, w obowiązującym Miejscowym Planie Zagospodarowania Przestrzennego tereny te zostały wprost przeznaczone pod zieleń publiczną oraz obszary sportu i rekreacji. Mamy do czynienia z rażącym paradoksem: formalnie miasto zabezpieczyło tam funkcje parkowo-rekreacyjne dla mieszkańców, jednak w praktyce większość tego cennego obszaru znajduje się za płotem, na terenach zamkniętych w zarządzie instytucji wojskowych, pozostając całkowicie niedostępna dla Warszawiaków.\n\nObecna sytuacja, w której zapisy lokalnego prawa planistycznego pozostają jedynie martwą literą na papierze, a mieszkańcy duszą się w betonie obok ogrodzonego, wojskowego lasu, wymaga pilnej interwencji na szczeblu Prezydenta Miasta. Podjęcie dialogu z Ministerstwem Obrony Narodowej lub Agencją Mienia Wojskowego w celu komunalizacji, zamiany nieruchomości lub wytyczenia ogólnodostępnego parku współdzielonego pozwoliłoby wreszcie zrealizować cele MPZP, zaspokoić głód zieleni i zdjąć napięcie społeczne z inwestycji przy ul. Ficowskiego.\n\nJakie konkretne działania podjęły podległe Panu Prezydentowi biura od momentu uchwalenia MPZP, aby zrealizować jego zapisy i przekształcić ogrodzone tereny wojskowe „Ptasiego Zakątka” w ogólnodostępną zieleń publiczną oraz strefę sportu i rekreacji?\n\nCzy w związku z krytycznym deficytem infrastruktury sportowej na Żoliborzu Południowym oraz trwającym remontem jedynego w dzielnicy OSiR-u przy ul. Potockiej, Pan Prezydent podejmie osobiste i pilne działania dyplomatyczne wobec Ministra Obrony Narodowej w celu wypracowania formuły otwarcia „Ptasiego Zakątka” dla warszawiaków, celem realizacji tam m.in. funkcji sportowo-rekreacyjnych przewidzianych w MPZP?\n\nCzy miasto rozważało lub rozważa mechanizm zamiany gruntów z Agencją Mienia Wojskowego, aby pozyskać teren „Ptasiego Zakątka” na rzecz zasobu m.st. Warszawy z przeznaczeniem na park dzielnicowy?\n\nJakie inne, alternatywne działania planuje podjąć Urząd m.st. Warszawy, aby w trybie pilnym zabezpieczyć i stworzyć nowe przestrzenie dla młodzieży, dzieci i seniorów (w tym rekreacji ruchowej) na Żoliborzu Południowym?\n\nCzy m. st. Warszawa podjęło działania na rzecz odzyskania terenu skweru Kaliny przekazanego MPWiK i przekształcenia go na cele zieleni publicznej zgodnie z oczekiwaniami społecznymi i nieuchwalonym studium Warszawy?\n\nZ wyrazami szacunku\n\nMarta Szczepańska\nRadna m.st. Warszawy\n\nMarta Ewa\nSzczepańska\n\nDziałanie podjętego przez\nMarta Ewa Szczepańska\nData: 2018.06.08 20:07:03 +02'00'\n\n1",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.88,
@@ -27631,15 +27880,24 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "1f4e8817bffb",
-  "lokalizacje": [],
+  "lokalizacje": [
+   {
+    "nazwa": "Żoliborz Południowy",
+    "lat": 52.26208,
+    "lon": 20.988964,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
+  ],
   "lokalizacja_problemy": [
-   "nieznany obszar: Żoliborz Południowy",
    "nieznany obiekt: Ptasiego Zakątka"
   ],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Żoliborz"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -27742,6 +28000,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
+   "Praga-Południe",
    "Praga-Północ"
   ],
   "tresc": "1928\n\nRADNY MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\npzulawski@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nPiotr Wertenstein-Żuławski\n\nRadny m.st. Warszawy\n\nKlub Radnych Koalicji Obywatelskiej\n\nWarszawa, dnia 7 czerwca 2026r.\n\nPrezydent m.st. Warszawy\n\n# INTERPELACJA\n\nSzanowny Panie Prezydencie,\n\nW wyniku działalności związanej z wykonywaniem mandatu radnego m.st. Warszawy przedkładam interpelację w sprawie:\n\n- dokończenia Trasy Świętokrzyskiej pomiędzy ul. Targową a Dworcem Wschodnim.\n\nWspierając stanowisko Rady Dzielnicy Praga Północ z dnia 7 kwietnia 2026r. uprzejmie proszę o analizę możliwości zaplanowania i wybudowania brakującego fragmentu Trasy Świętokrzyskiej, który połączyłby ul. Sokołą z ul. Kijowską przy Dworcu Wschodnim.\n\nObecnie szykowana jest przez PLK PKP modernizacja Dworca Wschodniego wraz z całą infrastrukturą. Miasto również przewidziało w związku z tym swój udział w inwestycjach w tym rejonie. Powstaje więc niepowtarzalna szansa, aby zaprojektować i wykonać brakujący odcinek Trasy Świętokrzyskiej, dzięki czemu ul. Sokola i Most Świętokrzyski byłyby bardziej wykorzystane, a co wpłynęłoby na zmniejszenie korków w innych miejscach.\n\n![img-0.jpeg](img-0.jpeg)\n\nElektroniczne podpisany przez:\n\nPiotr Jerzy Wertenstein-Żuławski\n\nData:\n\n2026-6-7 15:24:53\n\n![img-1.jpeg](img-1.jpeg)",
@@ -27801,6 +28060,13 @@
     "zrodlo": "llm"
    },
    {
+    "nazwa": "Dworzec Wschodni",
+    "lat": 52.251589,
+    "lon": 21.052368,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Most Świętokrzyski",
     "lat": 52.241946,
     "lon": 21.034394,
@@ -27808,13 +28074,12 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Dworzec Wschodni"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
+   "Praga-Południe",
    "Praga-Północ"
   ]
  },
@@ -28655,9 +28920,16 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "fe87ef888894",
-  "lokalizacje": [],
+  "lokalizacje": [
+   {
+    "nazwa": "Bulwary Wiślane",
+    "lat": 52.253209,
+    "lon": 21.014457,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
+  ],
   "lokalizacja_problemy": [
-   "nieznany obszar: Bulwary Wiślane",
    "nieznany obszar: praski brzeg Wisły"
   ],
   "dzielnice_tekst": [
@@ -28665,9 +28937,11 @@
    "Żoliborz",
    "Praga-Północ"
   ],
-  "lokalizacja_status": "brak",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Praga-Północ"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -28861,6 +29135,13 @@
   "lok_hash": "3126e7ddbd13",
   "lokalizacje": [
    {
+    "nazwa": "Plac Bankowy",
+    "lat": 52.243204,
+    "lon": 21.002208,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Ratusz-Arsenał",
     "lat": 52.245216,
     "lon": 21.000882,
@@ -28869,7 +29150,6 @@
    }
   ],
   "lokalizacja_problemy": [
-   "nieznany obiekt: Plac Bankowy",
    "nieznany obiekt: Urząd m.st. Warszawy"
   ],
   "dzielnice_tekst": [],
@@ -28913,7 +29193,9 @@
    "budżet i finanse"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "tresc": "1912\n\nRADNY MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\ndamian.kowalczyk@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nWarszawa, 26 maja 2026 r.\n\nDamian Kowalczyk\nRadny m.st. Warszawy\n\nZ up. PRZEWODNICZĄCEJ\nRADNY M. ST. WARSZAWY\n\nE. W. WARSZAWY\nWarszawa zwołogą\nRada Trzaskowski\n\nSzanowny\n\nRafał Trzaskowski\n\nPrezydent\n\nm. st. Warszawy\n\nMS Prezydent\n26.05.2026r\n\n# INTERPELACJA\n\nW sprawie: planowanych zmian na placu Trzech Krzyży.\n\nM. K.\n\nZ przekazywanych publicznie informacji wynika, że w rejonie placu Trzech Krzyży planowana jest przebudowa terenu przed ministerstwem, w wyniku której obecna przestrzeń parkingowa ma zostać przekształcona w ogólnodostępną zieloną przestrzeń.\n\nW związku z powyższym wnoszę o udzielenie informacji:\n\n1. Jaki jest całkowity koszt inwestycji polegającej na przekształceniu terenu przed ministerstwem w rejonie placu Trzech Krzyży w ogólnodostępną zieloną przestrzeń?\n2. Z jakich środków finansowana jest ta inwestycja i jaka jednostka odpowiada za jej realizację?\n3. Jaki jest harmonogram realizacji inwestycji, w tym planowany termin rozpoczęcia i zakończenia prac?\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADY M. ST. WARSZAWY\nW RŁYSZŁO\n26.05.2026 1/24\nRS-WO/1324/26\n\nZ poważaniem\nDamian Kowalczyk\nRadny m.st. Warszawy",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.76,
@@ -28932,14 +29214,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "cae9452aee93",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Plac Trzech Krzyży"
+  "lokalizacje": [
+   {
+    "nazwa": "Plac Trzech Krzyży",
+    "lat": 52.228585,
+    "lon": 21.022925,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -29362,16 +29652,24 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "02cdf6ffa17a",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Plac Centralny"
+  "lokalizacje": [
+   {
+    "nazwa": "Plac Centralny",
+    "lat": 52.232131,
+    "lon": 21.008037,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Śródmieście"
   ],
-  "lokalizacja_status": "brak",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -30701,6 +30999,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
+   "Mokotów",
    "Ochota"
   ],
   "tresc": "1887\n\nRADNY MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Aleje Jerozolimskie 48-00-024 Warszawa\n\nffrackowiak@radny.um.warszawa.pl, um.warszawa.pl, radawarszawy.um.warszawa.pl\n\nFilip Frąckowiak\n\nRadny m. st. Warszawy\n\nWarszawa, 14 maja 2026\n\nPan\n\nRafał Trzaskowski\n\nPrezydent m. st. Warszawy\n\nSzanowny Panie Prezydencie,\n\nWarszawa jest miastem, w którym ogromna liczba mieszkańców uprawia dyscypliny sportowe w celach zdrowotnych, rekreacyjnych i wyczynowych. Jest to duma naszego miasta. Po latach zapóźnień infrastrukturalnych w obszarze sportu i rekreacji jest nasycenie dzielnic obiektami sportowymi jest wciąż niewystarczające. Szczególnie widoczne jest to w liczbie basenów 50-metrowych.\n\nWarszawa dysponuje tylko trzema dużymi basenami: Ośrodek Inflancka (ul. Inflancka), Centrum Sportowo - Rehabilitacyjne WUM (ul. Księcia Trojdena), Park Wodny Warszawianka (ul. Merliniego). Tylko basen na Inflanckiej jest w gestii miasta stołecznego. (Basen powstał w 1967 roku. Po 1989 roku jego pływacka część była remontowana tylko raz. Stan basenu wymaga remontu i modernizacji.) Wszystkie te baseny są w pełni zajęte od pierwszych minut po otwarciu aż do zamknięcia. Jest praktycznie niemożliwe aby samodzielny nabywca biletu mógł odbyć własne zajęcia rehabilitacyjne, rekreacyjne lub sportowe w warunkach względnie komfortowych. Po zarezerwowaniu przez grupy większości torów, zwykle zostają trzy tory dostępne dla setek chętnych. Dlatego w godzinach rannych, popołudniowych i wieczornych na jednym torze jest nawet ponad 15 użytkowników.\n\nWobec powyższego zwracam się do Pana Prezydenta o zainicjowanie prac mających na celu powstanie nowego basenu 50-metorwego dla Warszawiaków. Miałby on służyć celom zdrowotnym, rehabilitacyjnym, rekreacyjnym i sportowym miasta stołecznego Warszawy. Liczba chętnych do pływania pokazuje jak bardzo potrzebny jest kolejny tego typu ośrodek.\n\nZ poważaniem,\n\nFilip Frąckowiak\n\n![img-0.jpeg](img-0.jpeg)",
@@ -30746,15 +31045,21 @@
     "lon": 20.98133,
     "precyzja": "obiekt",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Park Wodny Warszawianka",
+    "lat": 52.195041,
+    "lon": 21.026512,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Park Wodny Warszawianka"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
+   "Mokotów",
    "Ochota"
   ]
  },
@@ -31140,7 +31445,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "tresc": "1882\n\nRADNY MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\np.mazurek@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, 12 maja 2026 r.\n\nPiotr Mazurek\n\nRadny m.st. Warszawy\n\n![img-1.jpeg](img-1.jpeg)\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nZa pośrednictwem\n\nSzanownej Pani\n\nEwy Malinowskiej-Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# Interpelacja ws. upamiętnienia gen. Tadeusza Rozwadowskiego\n\nW związku z pytaniami mieszkańców uprzejmie proszę o udzielenie odpowiedzi na poniższe pytania:\n\n1. Na jakim etapie jest kwestia upamiętnienia w Warszawie gen. Tadeusza Rozwadowskiego poprzez wzniesienie pomnika?\n\nZ inicjatywą wzniesienia pomnika jednego z polskich Ojców Niepodległości, obrońcy Warszawy przed bolszewizmem gen. Tadeusza Rozwadowskiego wyszły już wiele lat temu środowiska obywatelskie. Mieszkańcy pisali w tej sprawie petycje do miasta. Poparcie dla tej inicjatywy – obok polityków PiS i Konfederacji - wyraźni także publicznie wicepremier obecnego rządu, prezes PSL Władysław Kosiniak-Kamysz.\n\n2. Jaki jest harmonogram działań w ww. sprawie i kiedy możemy się spodziewać odsłonięcia pomnika gen. Tadeusza Rozwadowskiego w Warszawie?\n\nZ wyrazami szacunku.",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.82,
@@ -31161,14 +31468,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "0fcaa3c9fde6",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Pomnik gen. Tadeusza Rozwadowskiego"
+  "lokalizacje": [
+   {
+    "nazwa": "Pomnik gen. Tadeusza Rozwadowskiego",
+    "lat": 52.225025,
+    "lon": 21.007467,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -31203,9 +31518,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
-   "Mokotów",
-   "Śródmieście",
-   "Ursynów"
+   "Śródmieście"
   ],
   "tresc": "1881\n\n**RADNY MIASTA STOŁECZNEGO WARSZAWY**\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\np.mazurek@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, 12 maja 2026 r.\n\nPiotr Mazurek\n\nRadny m.st. Warszawy\n\n![img-1.jpeg](img-1.jpeg)\n\n**Szanowny Pan**\n\n**Rafał Trzaskowski**\n\n**Prezydent m.st. Warszawy**\n\n**Za pośrednictwem**\n\n**Szanownej Pani**\n\n**Ewy Malinowskiej-Grupińskiej**\n\n**Przewodniczące Rady m.st. Warszawy**\n\n### **Interpelacja ws. upamiętnienia Narodowych Sił Zbrojnych**\n\nW związku z pytaniami mieszkańców uprzejmie proszę o udzielenie odpowiedzi na pytania dotyczące upamiętnienia w stolicy Narodowych Sił Zbrojnych – drugiej największej po Armii Krajowej formacji polskiego podziemia niepodległościowego, następnie scalonej z AK, która odegrała istotną rolę w Powstaniu Warszawskim i akcji „Burza”, a której żołnierze masowo byli mordowani i więzieni w okresie stalinowskim, a także poddawani represjom w całym okresie PRL:\n\n1. Czy jest rozważane upamiętnienie w Warszawie walki Narodowych Sił Zbrojnych o wolność Polski?\n2. Jakie formy może przybrać takie upamiętnienie?\n3. Kiedy możemy się spodziewać realizacji tego upamiętnienia?\n\nZ wyrazami szacunku,",
   "ocr_engine": "mistral-ocr",
@@ -31243,6 +31556,13 @@
   "lok_hash": "70c4722d38ed",
   "lokalizacje": [
    {
+    "nazwa": "Pomnik Powstania Warszawskiego",
+    "lat": 52.249373,
+    "lon": 21.005921,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Aleje Ujazdowskie",
     "lat": 52.221479,
     "lon": 21.024691,
@@ -31271,16 +31591,12 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Pomnik Powstania Warszawskiego"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
-   "Mokotów",
-   "Śródmieście",
-   "Ursynów"
+   "Śródmieście"
   ]
  },
  {
@@ -31471,7 +31787,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "tresc": "1878\n\n**RADNY MIASTA STOŁECZNEGO WARSZAWY**\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\np.mazurek@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, 12 maja 2026 r.\n\nPiotr Mazurek\n\nRadny m.st. Warszawy\n\n![img-1.jpeg](img-1.jpeg)\n\n**Szanowny Pan**\n\n**Rafał Trzaskowski**\n\n**Prezydent m.st. Warszawy**\n\n**Za pośrednictwem**\n\n**Szanownej Pani**\n\n**Ewy Malinowskiej-Grupińskiej**\n\n**Przewodniczącej Rady m.st. Warszawy**\n\n### **Interpelacja ws. pomnika Bitwy Warszawskiej**\n\nW związku z pytaniami mieszkańców uprzejmie proszę o udzielenie odpowiedzi na poniższe pytania:\n\n1. Na jakim etapie jest obecnie sprawa wzniesienia pomnika Bitwy Warszawskiej?\n\nZwracam uwagę, że sprawa ta od lat była przedmiotem starań licznych obywatelskich środowisk patriotycznych, a począwszy od 2019 roku była uzgadniania pomiędzy ówczesnym rządem a władzami miasta. Zostało wyznaczone miejsce oraz przeprowadzono konkurs architektoniczny, a plac Na Rozdrożu został poddany remontowi za środki budżetowe przyznane na ten cel przez ówczesny rząd Prawa i Sprawiedliwości. Remont się zakończył, ale pomnik nie został wzniesiony.\n\n2. Czy miasto planuje wzniesić pomnik Bitwy Warszawskiej na Placu Na Rozdrożu?\n3. Czy jeśli miasto nie planuje wzniesić pomnika na Placu Na Rozdrożu, są prowadzone działania odnośnie możliwego wzniesienia pomnika Bitwy Warszawskiej w innym miejscu?\n4. Jaki jest planowany harmonogram działań w ww. sprawie i kiedy możemy się spodziewać odsłonięcia pomnika Bitwy Warszawskiej?\n\nZ wyrazami szacunku.",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.86,
@@ -31490,14 +31808,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "9086bb0d3f60",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Plac Na Rozdrożu"
+  "lokalizacje": [
+   {
+    "nazwa": "Plac Na Rozdrożu",
+    "lat": 52.219882,
+    "lon": 21.025057,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -31677,16 +32003,14 @@
   "lok_hash": "1e0cbc318be5",
   "lokalizacje": [
    {
-    "nazwa": "Paluch",
-    "lat": 52.152518,
-    "lon": 20.967581,
-    "precyzja": "obszar",
+    "nazwa": "Schronisko na Paluchu",
+    "lat": 52.157021,
+    "lon": 20.96218,
+    "precyzja": "obiekt",
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Schronisko na Paluchu"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -32468,7 +32792,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Ursynów"
+  ],
   "tresc": "RADNA MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\nkziolo@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n1863\n\nURZĄD MIESZKAŃCÓW URSYNOWANIE\nBIURO RADY M.ST. WARSZAWY\nW PRZEDMIOTWEM\n11.05.2026 1/24\nRAI-KO/M40/26\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, 10.05.2026\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nza pośrednictwem\n\nSzanownej Pani\n\nEwy Malinowskiej- Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# Interpelacja ws. placu zabaw na skwerze pomiędzy ulicami Małcużyńskiego i Żabińskiego, tzw. Sadku Natolińskim.\n\nSzanowny Panie Prezydencie,\n\nZawiadomiona przez Mieszkanki i Mieszkańców Ursynowa zwracam się z prośbą o podjęcie działań mających na celu zawarcie porozumienia między Miastem a Spółdzielnią Mieszkaniową \"Wyżyny\", umożliwiającego zachowanie, renowację i dalsze funkcjonowanie placu zabaw na skwerze pomiędzy ulicami Małcużyńskiego i Żabińskiego, tzw. Sadku Natolińskim.\n\nTeren pozostaje w użytkowaniu wieczystym SM \"Wyżyny\", ale plac został zorganizowany i urządzony w ramach Budżetu Partycypacyjnego przez Dzielnicę. Trwająca obecnie wymiana pism stwarza zagrożenie likwidacji placu i nie służy, zdaniem Ursynowian, żadnemu konstruktywnemu rozwiązaniu.\n\nW szczególności liczę na odpowiedzi w następujących tematach:\n\n1. Czy odbyły się spotkania i rozmowy pomiędzy przedstawicielami Spółdzielni i jednostek Miasta, w szczególności Dzielnicy, w przedmiotowej sprawie? Jaki był ich przebieg i przyczyna braku porozumienia w kwestii dalszego funkcjonowania Placu Zabaw?\n\n2. Burmistrz Dzielnicy Ursynów w wystapieniu na sesji Rady Dzielnicy podkreślań chęc szybkiego i elastycznégo wydatkowania srodków przyznaczonych na ewentualny wykup dzialek - w jakim trybie mogłowby są to odbyć w odniesieniu do okreslonej dzialki?\n3. Na jaką wysokość Miasto szacuje koszt odnowenia wyposzazenia placu, krórego wyposzazenia, jak wskazuja Spóldzielnia i Mieszkańcy, uleglo znacznemu zdegradowaniu?\n4. W projekcie Planu Ogólneo dla M. St. Warszawy, wylożonego do konsultaci zakończonych w lutym 2026, przydmiotowa dzialka została objęta Strefa Zieleni 1124SN i jederoc三点nie Obszarem Uzupełnienia Zabudowy. Czy przy zachowaniu takich zapisów,;będzie moziwa jakakolwiek jabudowa kubaturowa na obszarze tej strefy, np. w trybie uchwalenia Zintegrowego Planu Inwestycjngo, a w szczególnosci jabudowa mieszkaniowa lub jakakolwiek inna jabudowa wielekondygnacyjna?\n\nZ wyrazami szacunku ,\n\nKarolina Zioło-Pużuk\n\nRadna Warszawy\n\nKarolina\n\nZioło-Pużuk\n\nElektronicznie podpisany\n\nprzez Karolina Zioło-Pużuk\n\nData: 2026.05.10 19:22:25\n\n+02'00'\n\n2/2",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.82,
@@ -32492,15 +32818,24 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "ae02d7ef1ccf",
-  "lokalizacje": [],
+  "lokalizacje": [
+   {
+    "nazwa": "Sadek Natoliński",
+    "lat": 52.137738,
+    "lon": 21.056148,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
+  ],
   "lokalizacja_problemy": [
-   "brak skrzyżowania Witolda Małcużyńskiego / Żabińskiego",
-   "nieznany obszar: Sad Natoliński"
+   "brak skrzyżowania Witolda Małcużyńskiego / Żabińskiego"
   ],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Ursynów"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -32572,10 +32907,17 @@
   "lok_hash": "d3ee5f04c566",
   "lokalizacje": [
    {
-    "nazwa": "Centrum Nauki Kopernik",
-    "lat": 52.241851,
-    "lon": 21.028642,
+    "nazwa": "Stacja metra Centrum",
+    "lat": 52.231007,
+    "lon": 21.010186,
     "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Tunel Wisłostrady",
+    "lat": 52.241393,
+    "lon": 21.029774,
+    "precyzja": "ulica",
     "zrodlo": "llm"
    },
    {
@@ -32586,9 +32928,7 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: tunel Wisłostrady"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -32777,9 +33117,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
-   "Bielany",
-   "Śródmieście",
-   "Żoliborz"
+   "Śródmieście"
   ],
   "tresc": "RADNY MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\npzulawski@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n1858\n\nPiotr Wertenstein-Żuławski\n\nRadny m.st. Warszawy\n\nKlub Radnych Koalicji Obywatelskiej\n\nWarszawa, dnia 10 maja 2026r.\n\nPrezydent m.st. Warszawy\n\n# INTERPELACJA\n\nSzanowny Panie Prezydencie,\n\nW wyniku działalności związanej z wykonywaniem mandatu radnego m.st. Warszawy przedkładam interpelację w sprawie:\n\n- naprawy alejki przy kortach górnych „Spójni”.\n\nPomiędzy dwoma kompleksami kortów tzw. Kortów Górnych SPÓJNIA na Żoliborzu wiedzie alejka od Wybrzeża Gdyńskiego, przez parking, do szlaku rowerowo-pieszego wzdłuż Wisły (północ-południe). Wielu mieszkańców korzysta z tej alejki, aby przedostać się od ul. Krasińskiego czy ul. Gwiaździstej, do Plaży Żoliborz i Bulwarów.\n\nNiestety, ostatnie 5 metrów alejki przed szlakiem wzdłuż Wisły, nie ma twardej nawierzchni: są dziury, żwir, a po deszczu – kałuże.\n\nProszę o ustalenie właściciela i zarządcy tej alejki i doprowadzenie do jej naprawy – czyli ujednolicenia nawierzchni całej alejki.\n\n![img-0.jpeg](img-0.jpeg)\n\nElektronicznie podpisany przez:\n\nPiotr Miasta Wiertenstein-Żuławski\n\nData:\n\n2026-6-10 21:48:28\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADNY M.ST. WARSZAWY\nW POLSCE\n11. 05. 2026 1/24\nRH-KO/1144/26",
   "ocr_engine": "mistral-ocr",
@@ -32836,19 +33174,23 @@
     "lon": 20.982247,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Bulwary Wiślane",
+    "lat": 52.253209,
+    "lon": 21.014457,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
   "lokalizacja_problemy": [
-   "nieznany obiekt: Plaża Żoliborz",
-   "nieznany obiekt: Bulwary wiślane"
+   "nieznany obiekt: Plaża Żoliborz"
   ],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
-   "Bielany",
-   "Śródmieście",
-   "Żoliborz"
+   "Śródmieście"
   ]
  },
  {
@@ -32946,10 +33288,16 @@
     "lon": 20.946597,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Stacja metra Centrum",
+    "lat": 52.231007,
+    "lon": 21.010186,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
   "lokalizacja_problemy": [
-   "nieznany obiekt: Stacja metra Centrum",
    "nieznany obiekt: Stacja metra Emilia Plater"
   ],
   "dzielnice_tekst": [],
@@ -33330,7 +33678,9 @@
    "budżet i finanse"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Praga-Południe"
+  ],
   "tresc": "**RADNY MIASTA STOŁECZNEGO WARSZAWY**\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\ndamian.kowalczyk@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, 5 maja 2026 r.\n\nDamian Kowalczyk\nRadny m.st. Warszawy\n\n1853\n\n05.05.2026\nPRZEMODNICZĄCA\nRADY M. ST. WARSZAWY\nEwa Mieliowska-Grupińska\nPRZEMODNICZĄCA\nRADY M. ST. WARSZAWY\nEwa Mieliowska-Grupińska\nPRZEMODNICZĄCA\nRADY M. ST. WARSZAWY\nEwa Mieliowska-Grupińska\nINTERPELACJA\n\nW sprawie: rozbiórki budynków przy osiedlu Dudziarska.\n\nOsiedle Dudziarska od wielu lat funkcjonuje w świadomości mieszkańców Warszawy jako przykład nieudanego eksperymentu społecznego i mieszkaniowego. Trzy bloki wybudowane w latach 90. miały być odpowiedzią na problem braku lokali dla osób po eksmisji oraz osób potrzebujących mieszkań socjalnych. W praktyce powstało osiedle odizolowane od miasta, położone w trudnym otoczeniu urbanistycznym, z ograniczonym dostępem do komunikacji publicznej i podstawowej infrastruktury. Ostatni mieszkańcy mieli opuścić osiedle pod koniec 2019 roku. Od tego czasu budynki pozostają puste.\n\nW związku z powyższym wnoszę o udzielenie odpowiedzi na następujące pytania:\n\n1. Dlaczego decyzja o rozbiórce została podjęta dopiero po około sześciu latach od wyprowadzenia ostatnich mieszkańców?\n2. Jaki był roczny koszt utrzymania pustych budynków przy osiedlu Dudziarska w latach 2020, 2021, 2022, 2023, 2024 i 2025? Wnoszę o podanie całkowitych kosztów dla każdego roku oddzielnie, z wyszczególnieniem kosztów utrzymania czystości, ochrony, zabezpieczenia obiektów, monitoringu, napraw, przeglądów\n\n1/2\n\ntechnicznych, mediów, podatków/opłat oraz innych stałych lub jednorazowych wydatków poniesionych przez miasto, dzielnicę, ZGN lub inne jednostki miejskie.\n\n3. Ile interwencji służb, w tym Policji, Państwowej Straży Pożarnej, Straży Miejskiej m.st. Warszawy oraz innych właściwych służb, było podejmowanych na terenie osiedla Dudziarska oraz w pustych budynkach w latach 2020, 2021, 2022, 2023, 2024 i 2025?\n4. Kiedy Zakład Gospodarowania Nieruchomościami planuje ogłosić przetarg na wykonawcę prac rozbiórkowych?\n5. Jaki jest szacowany całkowity koszt rozbiórki budynków przy osiedlu Dudziarska?\n6. Jakie jest przeznaczenie terenu po rozbiórce budynków\n\nZ poważaniem\n\nDamian Kowalczyk  \nRadny m.st. Warszawy\n\n2/2",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.81,
@@ -33349,14 +33699,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "0b85a8e78d46",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Dudziarska"
+  "lokalizacje": [
+   {
+    "nazwa": "Dudziarska",
+    "lat": 52.256406,
+    "lon": 21.105185,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Praga-Południe"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -33582,7 +33940,9 @@
    "zieleń i drzewa"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "tresc": "1847\n\nRADNA MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\nkziolo@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADA WARSZAWY\nWPROJEKT\n04. 05. 2026 1/25\nBr-kd/1084/26\n\n05 - Prezydent mat. w Warszawie\n04. 05. 2026\nZ UP. PREZYDENTNICZĄCEJ\nRADY M. ST. WARSZAWY\nKapitel w Warszawie\nWarszawa\n\nWarszawa, 02.05.2026\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nza pośrednictwem\n\nSzanownej Pani\n\nEwy Malinowskiej- Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# Interpelacja ws. zagospodarowania Placu Marszałka Józefa Piłsudskiego oraz odbudowy Pałacu Saskiego.\n\nSzanowny Panie Prezydencie,\n\nOd 2021 roku Plac Piłsudskiego, w związku z planowaną odbudową Placu Saskiego, jest w zasadzie placem budowy, który utrudnia codzienne funkcjonowanie mieszkańcom Warszawy, nie pełni funkcji reprezentacyjnej oraz negatywnie wpływa na przyrodę w Ogrodzie Saskim. Brak decyzji środowiskowej w sprawie odbudowy powoduje, że nie można ocenić wpływu samej odbudowy na przyrodę i otoczenie Placu. W związku z faktem, iż sama odbudowa i sposób procedowania specustawy budzą kontrowersje, chciałabym się zapytać, czy władze Warszawy uważają odbudowę Pałacu Saskiego jako właściwy sposób zagospodarowania Placu? Ponieważ sama odbudowa nie jest priorytetem dla MKIDN, czy istnieje szansa na przeprowadzenie konsultacji społecznych w Warszawie, które mogłyby wskazać, czy Warszawiacy i Warszawianki chcą odbudowy? Jak przeciągający się czas przygotowania odbudowy wpływa na organizację Miasta i jakie Miasto ponosi koszty?\n\nZ wyrazami szacunku,\n\nKarolina Zioło-Pużuk\n\nRadna Warszawy\n\nKarolina\n\nZioło-Pużuk\n\nElektronicznie\n\npodpisany przez\n\nKarolina Zioło-Pużuk\n\nData: 2026.05.02\n\n17:05:01 +02'00'",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.82,
@@ -33609,16 +33969,25 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "00d3abf30de3",
-  "lokalizacje": [],
+  "lokalizacje": [
+   {
+    "nazwa": "Plac marszałka Józefa Piłsudskiego",
+    "lat": 52.242059,
+    "lon": 21.013344,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   }
+  ],
   "lokalizacja_problemy": [
-   "nieznany obiekt: Plac Marszałka Józefa Piłsudskiego",
    "nieznany obiekt: Pałac Saski",
    "nieznany obszar: Ogrodzie Saskim"
   ],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "zapytanie",
@@ -33653,7 +34022,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Mokotów"
+  ],
   "tresc": "RADNA MIASTA STOŁECZNEGO WARSZAWY\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 80\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: m.luczak@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/wa\n\n1845\n\nURZĄD KULTURY WARSZAWY\nBUDO RZECZENIA WARSZAWY\n29.04.2026 1/25\n\nWarszawa, 28 kwietnia 2026\n\n![img-0.jpeg](img-0.jpeg)\n\nMelania Łuczak\n\nRadna m.st. Warszawy\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nZa pośrednictwem\n\nSzanownej Pani\n\nEwy Malinowskiej-Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# ZAPYTANIE\n\nw sprawie ewentualnego zawarcia ugody między\n\nKlubem Sportowym „Warszawianka” i m.st. Warszawy\n\nSzanowny Panie Prezydencie,\n\nna początku bieżącej kadencji (2024-2029) na komisji Sportu i Rekreacji Rady m.st. Warszawy podejmowany był temat terenów użytkowanych przez Klub Sportowy „Warszawianka” oraz sporu prawnego między podmiotami dzierżawiącymi część „Warszawianki” i m.st. Warszawy.\n\nWedług uzyskanych informacji (m.in. artykuł na portalu Wyborcza.pl – Warszawa z dn. 19.11.1025, aut. Michał Wojtczuk) prowadzone były rozmowy na temat zawarcia ugody między Klubem Sportowym „Warszawianka” i m.st. Warszawy.\n\nW związku z tym zwracam się do Pana Prezydenta oraz do Pana Dyrektora Biura Sportu i Turystyki m.st. Warszawy jako przewodniczącego specjalnego zespołu ds. Warszawianki powołanego Zarządzaniem nr 1082/2015 Prezydenta m.st. Warszawy z 29 lipca 2015 r.\n\nuprzejmie z pytaniem na jakim etapie zaawansowania są negocjacje dot. zawarcia ugody\ni jaki cel stawia sobie m.st. Warszawa w tych rozmowach.\n\nZ poważaniem\n\nMelania Łuczak\n\n**Radna m.st. Warszawy**",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.83,
@@ -33672,14 +34043,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "f3ade0350cc8",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Klub Sportowy \"Warszawianka\""
+  "lokalizacje": [
+   {
+    "nazwa": "Klub Sportowy Warszawianka",
+    "lat": 52.195955,
+    "lon": 21.028804,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Mokotów"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -33716,7 +34095,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
-   "Mokotów"
+   "Praga-Południe"
   ],
   "tresc": "1849\n\n**RADNY MIASTA STOŁECZNEGO WARSZAWY**\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 80\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\njmencwel@radny.um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nWS - Rejident bi st. Warszawy\n30.04.2026\nZ URS PRZEWODNICZĄCY\nRADY M. ST. WARSZAWY\nKamila A. Mikołajska\nKierunka\n\nSzanowny Pan\nRafał Trzaskowski\nPrezydent m.st. Warszawy\n\nZa pośrednictwem Szanownej Pani\nEwy Malinowskiej-Grupińskiej\nPrzewodniczącej Rady m.st. Warszawy\n\n# **INTERPELACJA**\n\nw sprawie możliwości wsparcia finansowego ze strony m. st. Warszawy na rzecz zapewnienia stabilnego funkcjonowania wiślanego promu Karczew-Gassy\n\nSzanowny Panie Prezydencie,\n\nPrzez ostanie lata popularnym celem wycieczek rowerowych mieszkanek i mieszkańców Warszawy stała się podwarszawska miejscowość Gassy, a to za sprawą trasy rowerowej prowadzącej w tamtym kierunku z Warszawy, z rejonu Siekierek, zapewniającej możliwość stosunkowo bezkolizyjnej jazdy rowerem po dobrej nawierzchni. Do tej pory mieszkańcy mogli w Gassach skorzystać z promu przez Wisłę, aby dostac się na wysokość Karczewia i stamtąd wrócić rowerem albo do Warszawy, albo w kierunku nieodległej linii Otwockiej. Niestety, w ubiegłym roku woj. Mazowieckie wycofało się z dofinansowania dla operatora promu, co postawiło pod znakiem zapytania jego dalsze funkcjonowanie. W chwili obecnej operator organizuje zrzutkę społecznościową w internecie, aby móc w ogóle wystartować z promem w sezonie letnim.\n\nUważam, że funkcjonowanie tej przeprawy promowej, pomimo iż nie leży bezpośrednio w granicach m. st. Warszawy (ale tuż za granicami miasta), leży w żywotnym interesie samorządu warszawskiego. Powinniśmy jako samorząd wspierać mieszkańców w aktywnych formach rekreacji oraz niskoemisyjnych środkach transportu. Dalsze funkcjonowanie promu stanowić będzie znacznie ułatwienie dla możliwości wycieczek rowerowych dla mieszkanek i mieszkańców Warszawy.\n\nW związku z tym zwracam się z prośbą o odpowiedź na następujące pytania:\n\n1) Czy istnieje formuła, w której m. st. Warszawa mogłoby współfinansować funkcjonowanie promu Gassy-Karczew, np. poprzez wsparcie finansowe w tym zakresie na rzecz sąsiadujących samorządów (gmin, powiatów lub woj. Mazowieckiego?)\n\n2) Czy Urząd m. st. Warszawy prowadzi obecnie dialog z innymi samorządami (gminy podwarszawskie, woj. Mazowieckie) na temat możliwości wspierania przez nie funkcjonowania tej przeprawy promowej? Jeżeli tak, proszę o wskazanie odpowiedniej jednostki Urzędu m. st. Warszawy, która odpowiada za ten obszar.\n\nZ poważaniem,\n\nJan Mencwel\nRadny m. st. Warszawy\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADNY M. ST. WARSZAWY\n29.04.2026 1/24\nRejident bi st. Warszawy",
   "ocr_engine": "mistral-ocr",
@@ -33746,22 +34125,21 @@
   "lok_hash": "0d666c3f71d8",
   "lokalizacje": [
    {
-    "nazwa": "Siekierki",
-    "lat": 52.210996,
-    "lon": 21.077119,
-    "precyzja": "obszar",
+    "nazwa": "Karczewska",
+    "lat": 52.241159,
+    "lon": 21.09447,
+    "precyzja": "ulica",
     "zrodlo": "llm"
    }
   ],
   "lokalizacja_problemy": [
-   "nieznany obszar: Gassy",
-   "nieznany obszar: Karczew"
+   "nieznany obszar: Gassy"
   ],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
-   "Mokotów"
+   "Praga-Południe"
   ]
  },
  {
@@ -34261,12 +34639,23 @@
     "lon": 20.971929,
     "precyzja": "skrzyzowanie",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Zatrasie",
+    "lat": 52.264349,
+    "lon": 20.966747,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Żoliborz Południowy",
+    "lat": 52.26208,
+    "lon": 20.988964,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Zatrasie",
-   "nieznany obszar: Żoliborz Południowy"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -34351,6 +34740,13 @@
   "lok_hash": "cdfb6f92d4c2",
   "lokalizacje": [
    {
+    "nazwa": "Dolinka Służewska",
+    "lat": 52.16924,
+    "lon": 21.02942,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Aleja Wilanowska",
     "lat": 52.174129,
     "lon": 21.048354,
@@ -34373,7 +34769,6 @@
    }
   ],
   "lokalizacja_problemy": [
-   "nieznany obszar: Dolinka Służewiecka",
    "nieznany obszar: rów Wolickiego"
   ],
   "dzielnice_tekst": [],
@@ -35096,18 +35491,28 @@
   "lok_hash": "522fab1c6c00",
   "lokalizacje": [
    {
-    "nazwa": "Chrzanów",
-    "lat": 52.224299,
-    "lon": 20.885635,
-    "precyzja": "obszar",
+    "nazwa": "Mory",
+    "lat": 52.213695,
+    "lon": 20.873396,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Stacja metra Chrzanów",
+    "lat": 52.227995,
+    "lon": 20.889676,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Stacja metra Karolin",
+    "lat": 52.217036,
+    "lon": 20.886218,
+    "precyzja": "obiekt",
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Mory",
-   "nieznany obiekt: stacja metra Chrzanów",
-   "nieznany obiekt: stacja metra Karolin"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -36232,7 +36637,9 @@
    "pomoc społeczna i seniorzy"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Praga-Północ"
+  ],
   "tresc": "RADNY MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\np.mazurek@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/wa/w/radawarszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, 13 kwietnia 2026 r.\n\nPiotr Mazurek\n\nRadny m.st. Warszawy\n\n![img-1.jpeg](img-1.jpeg)\n\nDane osobowe\npodlegające ochronie\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nZa pośrednictwem\n\nSzanownej Pani\n\nEwy Malinowskiej-Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# Interpelacja ws. problemów mieszkaniowych mieszkańców Pragi\n\nZwracam się z zapytaniem w sprawie Pani\n\nzamieszkałej przy ul.\n\nw Warszawie. Pani\n\nwraz z\n\nsą\n\nobjęci wyrokiem eksmisyjnym z prawem do lokalu socjalnego. Kiedy zostanie\nprzedstawiony lokal socjalny tym mieszkańcom?\n\nZ wyrazami szacunku,\n\nMazurek",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.82,
@@ -36251,14 +36658,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "441c219d62ea",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Praga"
+  "lokalizacje": [
+   {
+    "nazwa": "Praga",
+    "lat": 52.255154,
+    "lon": 21.034191,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Praga-Północ"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -39047,10 +39462,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
-   "Ochota",
-   "Śródmieście",
-   "Włochy",
-   "Wola"
+   "Śródmieście"
   ],
   "tresc": "RADNY\nMIASTA STOŁECZNEGO WARSZAWY\nMaciej Binkowski\n\npl. Defilad 1, 00-901 Warszawa\n\nBIURO RADY M.ST. WARSZAWY\nW PŁYNEGO\n31.03.2026 1/24\nRH-160/485/26\n\nWarszawa 23 stycznia 2026r.\n\n![img-0.jpeg](img-0.jpeg)\n\nPan\n\nRafał Trzaskowski\n\nPrezydent\n\nMiasta\n\nStołecznego\n\nWarszawy\n\nNa podstawie art. 18 ust. 1 ustawy o samorządzie gminnym, zwracam się z prośbą o udzielenie szczegółowych wyjaśnień dotyczących planowanej budowy stacji metra Muranów.\n\nInwestycja ta ma fundamentalne znaczenie dla domknięcia układu komunikacyjnego Śródmieścia. oraz dynamicznie rozwijających się punktach usługowych. Brak stacji w tym miejscu, przy jednoczesnym bardzo długim odcinku między przystankami Ratusz Arsenał a Dworzec Gdański, jest rażącym błędem planistycznym z lat dziewięćdziesiątych, który obecnie – zgodnie z wyborczymi deklaracjami pana prezydenta mamy szansę naprawić. Mieszkańcy od lat czekają na tę stację, która realnie poprawiłaby dostępność transportu szynowego w tej części miasta.\n\nW związku z powyższym, proszę o odpowiedź na następujące pytania:\n\n1. Jaki byt calkowity koszt wykonania dokumentaci technicznej oraz uzyskania niedbędnych pozwolen (w tym pozwolenia na budow) dla staci Muranów? Z publicznych doniesien winika, ze na prace projektowe wydano juz miliony złotych (szacunkowo ponad 7 mln zl na obie brakujace stace). Prosze o podanie dokladnych kwot wydatkowych przyez m.st. Warszawa na ten cel do dnia dzisiejszego.\n2. Jakie są konkretne przyczyny niedagwarantowania finansowania dla tej inwestycji w Wieloletniaj Prognozie Finansowej m.st. Warszawy? Dlaczego mimo posiadania gotowego projektu, prezydent decyduje są na odlozenia realizacje staci Muranów na blizej niedokreslona przyszlość, ryzykujac przyedawnienie są zgromadzonej dokumentaci oraz sąmiac kolejna obietnice?\n3. Czy planowane jest etapowanie budowy tak, aby stacja Muranów mogła powstać w pierwszej kolejnosci? Biorac pod uwage mniejsza liczbę kolizji infrastrukturalnych nig w przypadku Placu Konstytuci, realizacja tej staci wydaje są latwiejsza i niedzwykle potrzebna lokalnej społecznosci.\n4. W jak sposob Miasto zamierza zapobiec marnotrawstwuŚrodków publicznych wydanych na analizy, projet i pozyskanie decyzji administracyjnych?\n\nRezygnacja z budowy stacji Muranów w momencie, gdy posiadamy gotowy projekt oraz pozwolenie budowlane, jest decyzją niezrozumiałą z punktu widzenia efektywności transportu publicznego i\n\nzarządzania finansami miasta. Należy też podkreślić, że obecny układ I linii metra, w którym dzielnicy centralne mają gorszy dostęp do infrastruktury podziemnej kolejki niż np. słabiej zaludniona dzielnica Bielany przeczy wszelkim zasadom planowania i eksplantacji komunikacji publicznej.\n\nz poważaniem\n\nRadny m.st. Warszawy\n\nMaciej Binkowski",
   "ocr_engine": "mistral-ocr",
@@ -39088,6 +39500,13 @@
   "lok_hash": "6232e551cceb",
   "lokalizacje": [
    {
+    "nazwa": "Stacja metra Muranów",
+    "lat": 52.2493,
+    "lon": 20.9983,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Aleje Jerozolimskie",
     "lat": 52.208129,
     "lon": 20.946597,
@@ -39116,17 +39535,12 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Stacja metra Muranów"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
-   "Ochota",
-   "Śródmieście",
-   "Włochy",
-   "Wola"
+   "Śródmieście"
   ]
  },
  {
@@ -39278,6 +39692,13 @@
   "lok_hash": "72f13a9b3fbc",
   "lokalizacje": [
    {
+    "nazwa": "Lasek na Kole",
+    "lat": 52.251965,
+    "lon": 20.947745,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Aleja Prymasa Tysiąclecia",
     "lat": 52.232564,
     "lon": 20.955824,
@@ -39286,7 +39707,6 @@
    }
   ],
   "lokalizacja_problemy": [
-   "nieznany obszar: Lasek na Kole",
    "nieznany obiekt: wiadukt trasy Prymasa Tysiąclecia"
   ],
   "dzielnice_tekst": [],
@@ -39493,7 +39913,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "tresc": "RADNY MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 80\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\njmencwel@radny.um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radwarszawy\n\nUŻYTK NA ZDROWDACZĄCEJ\nBIURO RADY M.ST. WARSZAWY\nW RŁYMĘŁO\n31. 03. 2026 1/24\nRN-KO/482/26\n\n![img-0.jpeg](img-0.jpeg)\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nZa pośrednictwem Szanownej Pani\n\nEwy Malinowskiej-Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# INTERPELACJA\n\nw sprawie polityki informacyjnej m. st. Warszawy wobec sytuacji Osiedla Jazdów\n\nSzanowny Panie Prezydencie,\n\nW ostatnim czasie pojawiły się informacje dotyczące kryzysowej sytuacji organizacji pozarządowych działających od lat na Osiedlu Jazdów. Działające tam NGO poinformowały o dużych podwyżkach czynszu planowanych przez Urząd m. st. Warszawy oraz poddały w wątpliwość, czy faktycznie prowadzony jest dialog społeczny w sprawie przyszłości Jazdowa. Wkrótce potem w mediach ukazały się liczne materiały medialne, oznaczone jako materiały sponsorowane, w których przedstawiono perspektywę Urzędu m. st. Warszawy na sprawę Jazdowa.\n\nJestem przekonany, że zamawianie artykułów sponsorowanych w mediach nie jest dobrą praktyką dialogu społecznego, a przedstawianie swoich racji przez przedstawicieli Urzędu m. st. Warszawy powinno odbywać się w sposób otwarty i umożliwiający dialog bez wykorzystania publicznych środków.\n\nW związku z tym zwracam się z prośbą o następujące informacje:\n\n1) Jakie materiały sponsorowane w mediach, dotyczące osiedla Jazdów, zostały zamówione przez Urząd m.st. Warszawy w 2026 roku do dnia 30 marca 2026. włącznie? Proszę o podanie zestawienia zamówionych materiałów wraz z informacją o podmiocie, z którym zawarto transakcję, oraz informacją o kosztach każdej z transakcji.\n\n![img-1.jpeg](img-1.jpeg)\n\nElektrokoźnie podpłatny przez:\n\nJan Tomasz Mencwel\n\nData:\n\n2020-3-31 12:20:39\n\nZ poważaniem,\n\nJan Mencwel\n\nRadny m. st. Warszawy",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.8,
@@ -39512,14 +39934,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "f8ae2f00f985",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Jazdów"
+  "lokalizacje": [
+   {
+    "nazwa": "Jazdów",
+    "lat": 52.220614,
+    "lon": 21.029457,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -39753,6 +40183,7 @@
   "obszary": [
    "Bielany",
    "Praga-Północ",
+   "Targówek",
    "Wawer"
   ],
   "tresc": "RADNA MIASTA STOŁECZNEGO WARSZAWY\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: sspinkiewicz@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/wow/radawarszawy\n\n1740\n\nPOS - Prezydent\nul. St. Warszawy\n31.03.2026r\n\nWarszawa, 30.03.2026\n\nPan Rafał Trzaskowski\nPrezydent M. st. Warszawy\n\nza pośrednictwem\nPani Ewy Malinowskiej-Grupińskiej\nPrzewodniczącej Rady M. st. Warszawy\n\nEwa Malinowska-Grupińska INTERPELACJA\n\nDot. nasadzeń zastępczych na linii kolejowej nr 7\n\nUprzejmie proszę o zwrócenie się do PKP PLK o rozważenie możliwości nasadzeń zastępczych na rozbudowanym już fragmencie linii kolejowej nr 7.\n\nPKP PLK deklaruje chęć wykonania nasadzeń zastępczych w związku z rozbudową linii otwockiej na odcinku Wawer-Józefów.\n\nPrzyznaje jednak, iż do czasu zakończenia prac, nie będzie to możliwe ze względu na to, że nie wiadomo jeszcze którą będą przebiegały kable i niektóre instalacje.\n\nDlatego proszę o zaplanowanie takich nasadzeń wzdłuż gotowego już odcinka, gdzie przebieg instalacji jest już znany.\n\nW imieniu mieszkańców oraz własnym, z góry dziękuję za pozytywne rozpatrzenie mojej prośby.\n\nZ poważaniem,\n\nSandra Spinkiewicz\n\nPodpisany elektronicznie przez\nSandra Katarzyna Spinkiewicz\n30.03.2026\n15:38:41 +02'00'",
@@ -39799,11 +40230,16 @@
     "lon": 21.058172,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Józefowska",
+    "lat": 52.263622,
+    "lon": 21.06443,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Józefów"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Wawer"
   ],
@@ -39811,7 +40247,8 @@
   "lok_gazetteer": "2026-12-02",
   "msi": [
    "Bielany",
-   "Praga-Północ"
+   "Praga-Północ",
+   "Targówek"
   ]
  },
  {
@@ -41591,10 +42028,10 @@
   "lok_hash": "e7e0d742d5fb",
   "lokalizacje": [
    {
-    "nazwa": "Marszałkowska 126",
-    "lat": 52.234583,
-    "lon": 21.009392,
-    "precyzja": "adres",
+    "nazwa": "Stacja metra Centrum",
+    "lat": 52.231007,
+    "lon": 21.010186,
+    "precyzja": "obiekt",
     "zrodlo": "llm"
    }
   ],
@@ -41915,10 +42352,10 @@
     "zrodlo": "llm"
    },
    {
-    "nazwa": "Muranowska",
-    "lat": 52.253601,
-    "lon": 20.998525,
-    "precyzja": "ulica",
+    "nazwa": "Stacja metra Muranów",
+    "lat": 52.2493,
+    "lon": 20.9983,
+    "precyzja": "obiekt",
     "zrodlo": "llm"
    }
   ],
@@ -42065,12 +42502,23 @@
     "lon": 20.996966,
     "precyzja": "adres",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Szpital Inflancka",
+    "lat": 52.254875,
+    "lon": 20.991496,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Ośrodek Polonia Warszawa",
+    "lat": 52.255441,
+    "lon": 21.001537,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Szpital Inflancka",
-   "nieznany obiekt: Stadion Polonii Warszawa"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -42221,11 +42669,16 @@
     "lon": 20.979992,
     "precyzja": "adres",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Plac Grunwaldzki",
+    "lat": 52.262534,
+    "lon": 20.979843,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Plac Grunwaldzki"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -44037,6 +44490,13 @@
     "zrodlo": "llm"
    },
    {
+    "nazwa": "Ośrodek Namysłowska",
+    "lat": 52.266717,
+    "lon": 21.034108,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Stefana Starzyńskiego",
     "lat": 52.265276,
     "lon": 21.026035,
@@ -44051,9 +44511,7 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Ośrodek Namysłowska"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Praga-Północ"
   ],
@@ -44914,6 +45372,7 @@
   "tematy_zrodlo": "llm",
   "obszary": [
    "Praga-Południe",
+   "Śródmieście",
    "Wawer"
   ],
   "tresc": "**RADNY MIASTA STOŁECZNEGO WARSZAWY**\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\nspotapowicz@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n1705\n\nWarszawa, dnia 10 marca 2026 r.\n\n**Sławomir Potapowicz**\n\nWiceprzewodniczący Rady Warszawy\n\n10.03.2026  \nPRZEWODNICZĄCA  \nRADY M. ST. WARSZAWY  \nEwa Malinowska-Grupińska\n\n**Pan Rafał Trzaskowski**\n\nPrezydent m.st. Warszawy\n\nza pośrednictwem\n\n**Ewy Malinowskiej-Grupińskiej**\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# **INTERPELACJA**\n\n**dot.: skrócenia trasy linii 521**\n\nW związku z informacjami publicznymi dotyczącymi skrócenia trasy linii 521 (dotychczas autobus ten kursował z Falenicy do Dworca Centralnego) z Falenicy do Ronda Wiatraczna zwracam się z prośbą o wyjaśnienie podjętej decyzji.\n\nTrasa obejmująca przejazd z Wawra do centrum miasta pozwalała na szybkie i bezpośrednie połączenie z centrum Warszawy. Przy planowanej nowej trasie, będzie wymuszać przesiadkę i tym samym wydłużać podróż. W związku z tym proszę o ponowne rozważenie podjętej decyzji oraz odpowiedź na pytanie jak na wstępie.\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADY M. ST. WARSZAWY\nW RYŻEGO\n10. 03. 2026 1/24\nRUS-RO/583/26",
@@ -44953,18 +45412,24 @@
     "lon": 21.093069,
     "precyzja": "obiekt",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Dworzec Centralny",
+    "lat": 52.228821,
+    "lon": 21.00316,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Dworzec Centralny"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Wawer"
   ],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
-   "Praga-Południe"
+   "Praga-Południe",
+   "Śródmieście"
   ]
  },
  {
@@ -45522,11 +45987,16 @@
     "lon": 20.912267,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Rondo płk. Adameckiego",
+    "lat": 52.259037,
+    "lon": 20.897776,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: rondo płk. Adameckiego"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -45779,12 +46249,23 @@
     "lon": 21.044473,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Ruskowy Bród",
+    "lat": 52.350785,
+    "lon": 21.05366,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Olesin",
+    "lat": 52.355274,
+    "lon": 21.064935,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Ruskowy Bród",
-   "nieznany obszar: Olesin"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Białołęka"
   ],
@@ -46221,7 +46702,9 @@
    "mieszkania"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Białołęka"
+  ],
   "tresc": "**RADNA MIASTA STOŁECZNEGO WARSZAWY**\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: agnieszka.borowska@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nPoprawność nieznana\n\nDokument podpisów przez Agnieszka\n\nBorowska\n\nData: 2026.03.04 15:34:03 CET\n\nWarszawa 02.03.2026\n\nAgnieszka Borowska\n\nRadna m.st. Warszawy\n\nPan Rafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\n# **INTERPELACJA**\n\n**w sprawie: Rozbudowy pętli autobusowej Olesin**\n\nStawczaki Fotowityczki\nWspółprawiedliwych\nKierowników Olesin\n\nSzanowny Panie Prezydensie,\n\nUprzejmie proszę o informację odnośnie planów rozbudowy pętli autobusowej Olesin.\n\n1. Czy została już sporządzana dokumentacja projektowa lub powstała koncepcja?\n2. Jakie przewiduje się rozwiązania w zakresie ruchu rowerowego?\n3. Czy jest przewidziany parking dla elektrycznych hulajnóg oraz miejsce na stojaki rowerów publicznych Veturilo w Warszawie?\n4. Czy w inwestycji zakłada się zaprojektowanie miejsca na utworzenie budynku socjalnego dla kierowców?\n5. Jaki jest zakładany harmonogram realizacji inwestycji?\n\nWnoszę o ujęcie takich możliwości i etapowanie przedsięwzięcia, tak, aby pętla została rozbudowana w pierwszej kolejności.\n\nz poważaniem,\n\nAgnieszka Borowska",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.83,
@@ -46240,14 +46723,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "97df411c80be",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: pętla autobusowa Olesin"
+  "lokalizacje": [
+   {
+    "nazwa": "Pętla autobusowa Olesin",
+    "lat": 52.355274,
+    "lon": 21.064935,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Białołęka"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -46743,7 +47234,9 @@
    "transport publiczny"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Białołęka"
+  ],
   "tresc": "1683\n\nRADNA MIASTA STOŁECZNEGO WARSZAWY\n\nPłoc Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: agnieszka.borowska@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nPoprawność nieznana\n\nDokument podpisów przez Agnieszka\n\nBorowska\n\nData: 2026.03.04 15:53:55 CET\n\nAgnieszka Borowska\n\nRadna m.st. Warszawy\n\nWarszawa 02.03.2026\n\nPan Rafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nINTERPELACJA\n\nw sprawie budowy parkingu tymczasowego przy stacji PKP Płudy\n\naktywnie interweniowałam w sprawie poprawy infrastruktury wokół stacji PKP Płudy, w tym budowy parkingu P+R w poprzednich latach. Działania te wynikają z potrzeby zagospodarowania terenów kolejowych, co w kontekście modernizacji linii (czwarty tor) budziło niepokój mieszkańców, ale i nadzieję na lepszy dojazd.\n\nRealizacja parkingu P+R przy stacji PKP Płudy, ma na celu usprawnienie komunikacji dla mieszkańców. Już w chwili obecnej mieszkańcy parkują w okolicy „na dziko”. Temat otrzymał dodatkowy priorytet gdy PKP PLK planowała modernizację linii kolejowej na Białołęce, w tym budowę czwartego toru, co wpływa na dostępność terenów pod parkingi.\n\nW sprawie parkingu P+R przy PKP Płudy są zaangażowani są radni dzielnicy, w tym radny Filip Pelc, który wskazywał na potrzebę zwiększenia działań ze strony ZTM i konieczność poszukiwania alternatyw. Potrzebę budowy parkingu, podkreśla też Burmistrz Anna Majchrzak.\n\nZwracam się z uprzejmym zapytaniem, jak wygląda możliwość przygotowania tymczasowego parkingu, który ułatwi życie mieszkańcom, a dla pasażerów kolei będzie sygnałem, że PKP wychodzi naprzeciw zapewnieniu dostępności do usług i spełnieniu wymaganych standardów Polski i Unii Europejskiej?\n\nz poważaniem,\n\n![img-0.jpeg](img-0.jpeg)",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.87,
@@ -46762,14 +47255,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "f963d4f9cbac",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: stacja PKP Płudy"
+  "lokalizacje": [
+   {
+    "nazwa": "Stacja PKP Płudy",
+    "lat": 52.334032,
+    "lon": 20.985906,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Białołęka"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -46982,6 +47483,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
+   "Białołęka",
    "Śródmieście"
   ],
   "tresc": "RADNA MIASTA STOŁECZNEGO WARSZAWY\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 80\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: kziolo@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n1680\n\nWarszawa, 04.03.2026\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nza pośrednictwem\n\nSzanownej Pani\n\nEwy Malinowskiej- Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\nWS - Prezydent M. St. Warszawy\n05.03.2026,\nzup. PRZEWODNICZĄCEJ RACH M. ST. WARSZAWY\n\n# Interpelacja ws. wyposażenia autobusów miejskich w apteczki pierwszej pomocy\n\nSzanowny Panie Prezydencie,\n\nW związku z wydarzeniem (pasażer przewrócił się i rozciął sobie głowę), które miało miejsce 1 marca 2026 w godzinach porannych w autobusie linii 180 chciałabym złożyć na ręce Pana Prezydenta podziękowania dla kierowcy za wykazanie się wysokim profesjonalizmem w obliczu wypadku. Będę wdzięczna za przekazanie podziękowań kierowcy.\n\nNiestety, interwencja pasażerów ujawniła, że w autobusie nie było apteczki pierwszej pomocy, a jest to wyposażenie każdego pojazdu. Osoby udzielające pomocy poinformowano, że w warszawskich autobusach nie ma apteczek. Proszę więc o informację, czy to prawda lub jak często są one kontrolowane i wymieniane. Proszę też o informację ile zestawów AED jest na pętlach autobusowych lub w okolicach przystanków i gdzie znajduje się informacja dla mieszkańców na ten temat.\n\nZ wyrazami szacunku,\n\nKarolina Zioło – Pużuk\n\nZioło-Pużuk\nKarolina\n\nElektronicznie\npodpisany przez\nZioło-Pużuk Karolina\nData: 2026.03.04\n16:01:19 +01'00'",
@@ -47015,15 +47517,21 @@
     "lon": 21.010933,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Dawna pętla autobusowa",
+    "lat": 52.319952,
+    "lon": 20.940476,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: pętla autobusowa"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
+   "Białołęka",
    "Śródmieście"
   ]
  },
@@ -47063,7 +47571,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "tresc": "RADNA MIASTA STOŁECZNEGO WARSZAWY\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 80\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: adiduszko@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADY M.ST. WARSZAWY\nW ŁĄCIE\n05. 03. 2026 1/24\nRK-140/565/26\n\nWarszawa, 4 marca 2026 roku\n\nAgata Diduszko-Zyglewska\n\nRadna m. st. Warszawy\n\nZofia Smelka-Leszczyńska\n\nRadna m. st. Warszawy\n\nSzanowny Pan Rafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nZa pośrednictwem\n\nSzanownej Pani Ewy Malinowskiej - Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\nStanowinę Wspawicę\n\nMieczysławie Mierzy\n\nRady m.st. Warszawy\n\n# Interpelacja\n\nw sprawie zasad wyznaczania wysokości czynszu organizacjom działającym w domkach fińskich na Jazdowie\n\nSzanowny Panie Prezydencie,\n\nod kilku dni media alarmują, że podwyżki czynszów zaproponowane przez władze Dzielnicy Śródmieście organizacjom pozarządowym działającym w domkach fińskich na Jazdowie mogą doprowadzić do wymuszonego zakończenia prospołecznej i kulturalnej działalności części z nich. Z naszych informacji wynika, że z 17 organizacji nowe warunki zdecydowało się przyjąć tylko pięć, a pozostałe nie są w stanie sprostać podwyżkom, które w części wypadków wynoszą nawet 236 proc.\n\nDomki fińskie na Jazdowie to unikatowe miejsce w kontekście stołecznej historii, ale od wielu lat także ze względu na cenną i docenianą przez warszawianki i warszawiaków działalność społeczną prowadzoną przez zgromadzone w tym miejscu organizacje pozarządowe. To miejsce, które żyje i trwale wzbogaca warszawską kulturę. A jednak podobnie jak w wypadku Osiedla Przyjaźń czy Kwartału Społeczno-Kulturalnego przy Emilii Plater z Teatrem Komuna Warszawa, tworzący je społecznicy i artyści muszą walczyć o przetrwanie. Trudno zrozumieć takie podejście Władz Miasta do niematerialnych, ale kluczowych, wartości, których dostarczają tego rodzaju inicjatywy.\n\nZwracamy się do Pana z prośbą o interwencję w tej sprawie oraz następujące informacje:\n\n1. Ile spośród 17 organizacje dostano podwyźki czynszu? Czym były motywowane?\n2. Jak slyszymy niedtore organizacej dosta ly podwyzki, poniewaz w danym roku nie\n\notrzymały dotacji z Urzędu M. St. Warszawy, a zatem formalnie przestały współpracować z Miastem. To oznacza, że organizacje, które w dalszym ciągu prowadzą działalność wcześniej docenioną przez Miasto, ale w danym roku nie załapały się na dotację (z powodu zbyt małego budżetu na dotacje dla ngosów w kontekście rozwoju trzeciego sektora w Warszawie?) są dodatkowo karane podniesieniem ceny najmu lokalu? Czy tę zasadę można zmienić? Być może prawo do niższego czynszu powinno wygasać np. po 3 latach braku formalnej współpracy z Miastem?\n\n3. Czy w ramach dialogu z organizacjami działającymi w ramach Wolnego Jazdowa miasto przeprowadziło audyt ich działalności społecznej i kulturalnej oraz czy zleciło przedstawienie planów na kolejne lata - a jeśli tak, to według jakich kryteriów propozycje były ewaluowane?\n\n4. Jakie są plany Miasta wobec domków fińskich? Jak ma być zagospodarowana ta przestrzeń, jeżeli w efekcie podwyżek część z organizacji zrezygnuje z dalszego najmu domków i prowadzenia tam dotychczasowej działalności?\n\nZ wyrazami szacunku,\n\n2/2",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.83,
@@ -47082,14 +47592,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "594c4e341dff",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Jazdów"
+  "lokalizacje": [
+   {
+    "nazwa": "Jazdów",
+    "lat": 52.220614,
+    "lon": 21.029457,
+    "precyzja": "ulica",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "zapytanie",
@@ -48814,16 +49332,24 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "ab0053dc941c",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: stacja PKP Płudy"
+  "lokalizacje": [
+   {
+    "nazwa": "Stacja PKP Płudy",
+    "lat": 52.334032,
+    "lon": 20.985906,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [
    "Białołęka"
   ],
-  "lokalizacja_status": "brak",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Białołęka"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -50176,7 +50702,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Mokotów"
+  ],
   "tresc": "RADNY MIASTA STOŁECZNEGO WARSZAWY\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: mbudziszewski@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n1639\n\nWarszawa, dnia 18 lutego 2026 r.\n\nMariusz Budziszewski\n\nRadny m.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nPan Rafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nza pośrednictwem\n\nPani Ewy Malinowskiej-Grupińskiej\n\nPrzewodniczącej Rady m.st.\n\nWarszawy\n\nWS - Prezydent m.st. w Warszawie\n23.02.2026.\nRady M.st. Warszawy\nKartelka\nMiałowicka\n\n# INTERPELACJA\n\nw sprawie modernizacji toru łyżwiarskiego Stegny\n\nSzanowny Panie Prezydencie,\n\nw związku z planowaną modernizacją toru łyżwiarskiego Stegny, zwracam się z prośbą o przedstawienie aktualnych informacji dotyczących realizacji tej kluczowej dla warszawskiego sportu inwestycji.\n\nTeren inwestycji obejmuje istniejący tor łyżwiarski Stegny w Warszawie, który ma zostać poddany kompleksowej przebudowie i przekształcony w nowoczesny, całoroczny obiekt sportowy. 7 listopada 2025 r. została podpisana umowa na opracowanie dokumentacji projektowej ze zwycięzcą konkursu architektonicznego. Umowa o wartości 11 000 000 zł została zawarta na 540 dni, tj. do 1 maja 2027 r. Realizacja robót budowlanych przewidziana jest na lata 2027–2029. W związku z powyższym proszę o odpowiedź na następujące pytania:\n\n1) Na jakim etapie znajduje się obecnie realizacja inwestycji, w szczególności prace nad dokumentacją projektową?\n2) Czy harmonogram prac (zakończenie dokumentacji do 1 maja 2027 r., ogłoszenie przetargu w II połowie 2027 r., realizacja w latach 2027–2029) jest aktualny?\n3) Czy zabezpieczone środki finansowe są wystarczające?\n4) Czy Miasto przewiduje etapowanie inwestycji lub czasowe wyłączenie obiektu z użytkowania przed rozpoczęciem zasadniczych robót budowlanych?\n\nModernizacja toru Stegny to strategiczna inwestycja dla warszawskiego sportu, środowisk łyżwiarskich oraz mieszkańców stolicy. Dlatego kluczowe jest zapewnienie sprawnego procesu inwestycyjnego oraz bieżącej informacji o postępie prac.\n\nZ poważaniem,\n\n2/X",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.79,
@@ -50195,14 +50723,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "06ae6f139ad9",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Toru łyżwiarski Stegny"
+  "lokalizacje": [
+   {
+    "nazwa": "Tor łyżwiarski Stegny",
+    "lat": 52.186883,
+    "lon": 21.043451,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Mokotów"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -50574,7 +51110,9 @@
    "administracja i spółki miejskie"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Bemowo"
+  ],
   "tresc": "1633\n\nRADNA MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 90\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\nzsmelka@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nBIURO RADY M.ST. WARSZAWY\nSTOŁĘCĄD\n19. 02. 2026 1/25\n\nWarszawa, 19.02.2026\n\n![img-0.jpeg](img-0.jpeg)\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nza pośrednictwem\n\nSzanownej Pani\n\nEwy Malinowskiej-Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# Zapytanie\n\nw sprawie realizacji zaleceń pokontrolnych w DPS „Kombatant”\n\ni działań m. st. Warszawy w sprawach pracowniczych\n\nSzanowny Panie Prezydencie,\n\nKontrola doraźna przeprowadzona w dniach 5-28 sierpnia 2025 przez Warszawskie Centrum Pomocy Rodzinie w DPS „Kombatant” (sygnatura pisma: ZK.0812.318.2025.AWę) wykazała szereg nieprawidłowości. Potwierdzono w niej zarzuty dotyczące m.in.:\n\n- niewlasciwo go traktowania czeci pracowników przyze pracodawce\n- niewystarczajacej liczby personelu bezposrednio zajmujacego sie mieszkańcami\n- dyskryminaci okreslonych grup pracowników poprzej wykluczenia ich z moziwość sprawowania funkci czlonka Komisji Świadczén Socjalnych oraz braku wypłat z ZFSS w 2025 roku. Zgodnie z raportem „W ocenie kontrolujacych konieczna jestzmiana zaradzenia poprzej znieszuminium zapisów dyskryminujacych i wykluczajych oraz przyepamrowadzanie wyborów do Komisji Świadczén Socjalnych, w krójer wszyscy pracownikicy;będa mieli prawo zdecydowac, kto;będzie ich reprezentantem\".\n- nieprawidłowego przypegowadzenia naboru na stanowisko inspektora ds. kadr (w raporce pokontrolnym znajduje sie zapis o tresci „Problemy z pozyskaniem kandydatów do pracy nie stanowía uzasadnienia w zakresie odstapienia od obłowiazujacych przyepsów prawnych w postepowaniach o nabór pracowników\").\n\n# Stwierdzono także:\n\n- brak w wewnetrznej polityce antymobbingowej zapisu precyzujacego kwestie tego, dokad要去 zworcić sie pracownik doświadczajcy mobbingu, jesti sprawa dotyczy Dyrektora jegnostki\n- niedrealizowanie do lipca 2025 roku zalecen Pokontrolnych sformulowanych w 2024 roku\n- niedokonywanie ocen skroconych, ktore zgodnie z regulaminemwynagradzania w DPS „Kombatant\" są konieczne przy uzasadnieniu decyzji o przyznaniu lub nieprzyznaniu pracownikom dodatku motywacyjngo. W zwiazku z tym w raporce z kontrli w sierpniu 2025 uznano, ze „do lipca 2025 roku dodatki motywacyjne przyznawane byly niedzgodnie z obowiazujacym w Domu Regulaminem Wynagradzania - nie byly sporzadzane uproszczone oceny pracowników.\"\n\nW związku z powyższym zwracam się z prośbą o informację:\n\n1) jakie dzialania podjeo m. st. Warszawa w celu wyegzekwowania realizacje zalecenPokontrolnych z 2024 i 2025 roku, zwaszcza dotycznychzmian w regulaminie DPS,Kombatant\" polegajych na zniesieniu zapisow dyskryminujczyh i wykluczajychoraz przyepamadzeniu wyborow do Komisji Swiadczeni Socjalnych, w ktorej wszyscy pracownicy besteht mieli prawo zdecydowa, kto bedzie ich reprezentantem?\n2) Jakie dzialania podjeo m.st. Warszawa w celu wyegzekwowania dokonywania przyez DPS „Kombatant\" ocen skroconych, na podstawie ktorych podejmowane są decyzje o przyznaniu lub nieprzyznaniu pracownikom dodatku motywacyjngo?\n3) Jakie dzialania podjeo m. st. Warszawa w celu zapewnienia w DPS „Kombatant\" odpowiednej liczby pracowników bezposrednio zajmujacych sie mieszkańcami?\n4) Czy wobec istnienia zaradzenia 699/2025 z 2025-04-29 w sprawie wprovadzenia wewnetrznej procedury przyciwdzialania mobbingowy i dyskryminacje w Urzejdie Miasta Stołecznégo Warszawy Miasto Stołeczne Warszawa rozwȩzało wprovadzenia podobnych procedur obejmujacych kwestie mobbingu i dyskryminacje pracowników jegnostek organizacjanych m.st. Warszawy, w tym pracowników OPS i DPS?\n5) Do jakich organów m. st. Warszawy innych moga zworcić sie pracownikicy doświadczajcy dyskryminacje ze wźględu na zapisy w wewétrznych regulaminach jegnostek organizacjanych m. st. Warszawy?\n\nZ poważaniem\n\nZofia Smełka-Leszczyńska\nradna m.st. Warszawy\n\n![img-1.jpeg](img-1.jpeg)\n\n2/X",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.79,
@@ -50595,14 +51133,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "79357d0de496",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: DPS Kombatant"
+  "lokalizacje": [
+   {
+    "nazwa": "DPS Kombatant",
+    "lat": 52.219612,
+    "lon": 20.900562,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Bemowo"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -50949,16 +51495,14 @@
   "lok_hash": "7b549d2a9469",
   "lokalizacje": [
    {
-    "nazwa": "Paluch",
-    "lat": 52.152518,
-    "lon": 20.967581,
-    "precyzja": "obszar",
+    "nazwa": "Schronisko na Paluchu",
+    "lat": 52.157021,
+    "lon": 20.96218,
+    "precyzja": "obiekt",
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Schronisko na Paluchu"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -51268,7 +51812,9 @@
    "sport i rekreacja"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Śródmieście"
+  ],
   "tresc": "1627\n\nRADNA MIASTA STOŁECZNEGO WARSZAWY\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 80\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: adiduszko@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/wo/w/radawarszawy\n\nWarszawa, 12 lutego 2026 roku\n\nAgata Diduszko-Zyglewska\nRadna m. st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nSzanowny Pan Rafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nZa pośrednictwem\n\nSzanownej Pani Ewy Malinowskiej - Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# Interpelacja\n\nw sprawie harmonogramu inwestycji modernizacji Ośrodka Polonia Warszawa\n\nSzanowny Panie Prezydencie,\n\nzwracam się do Pana w związku z głosami zaniepokojonych mieszkańców miasta,\nktórzy tworzą społeczność kibiców najstarszego warszawskiego klubu piłkarskiego Polonia\nWarszawa, dotyczącymi zaplanowanego harmonogramu czasowego oceny ofert w\npostępowaniu na modernizację Ośrodka Polonia (nr ZP/LK/271/IV-92/22).\n\nTermin otwarcia ofert to 30 czerwca 2026. Według wiedzy kibiców niedługo po tej\ndacie wygasają terminy ważności pozwoleń na budowę. Jeżeli zwycięska oferta nie zostanie\nwybrana dostatecznie szybko, może to oznaczać konieczność powtarzania procedur\nadministracyjnych i kolejne opóźnienia w realizacji tej ważnej i wyczekiwanej od wielu lat\ninwestycji.\n\nBardzo proszę o informację czy osoby odpowiedzialne w Urzędzie Miasta za\nrealizację tej inwestycji mają świadomość tych faktów oraz czy zostaną podjęte odpowiednie\ndziałania związane z trybem pracy nad tym projektem, które pozwolą uniknąć sytuacji\nwygaśnięcia zgód przed podjęciem prac i wynikających z tego faktu opóźnień.\n\nJakie to będą działania?\n\nJaki jest obecny zaplanowany harmonogram realizacji poszczególnych etapów tej inwestycji?\n\nZ wyrazami szacunku,\n\n![img-1.jpeg](img-1.jpeg)\n\nAgata\n\nMartyna\n\nDiduszko-\n\nZyglewska\n\nElektronicznie\n\npodpisany przez\n\nAgata Martyna\n\nDiduszko-Zyglewska\n\nData: 2026.02.12\n\n15:35:17 +01'00'",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.86,
@@ -51287,14 +51833,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "6622dc91f31a",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Ośrodek Polonia Warszawa"
+  "lokalizacje": [
+   {
+    "nazwa": "Ośrodek Polonia Warszawa",
+    "lat": 52.255441,
+    "lon": 21.001537,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Śródmieście"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -52312,12 +52866,23 @@
     "lon": 21.064235,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Kamionkowskie Błonia Elekcyjne",
+    "lat": 52.243046,
+    "lon": 21.064629,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Park Skaryszewski",
+    "lat": 52.242258,
+    "lon": 21.055102,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obszar: Kamionkowskie Błonia Elekcyjne",
-   "nieznany obszar: Park Skaryszewski"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
@@ -53466,7 +54031,9 @@
    "planowanie i inwestycje"
   ],
   "tematy_zrodlo": "llm",
-  "obszary": [],
+  "obszary": [
+   "Włochy"
+  ],
   "tresc": "1592\n\nRADNA MIASTA STOŁECZNEGO WARSZAWY\n\npl. Defilad 1, 00-901 Warszawa, tel. 22 443 05 80\n\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\nmartoszczepanska@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/rodowarszawy\n\nWarszawa, 27 stycznia 2026 r.\n\nSzanowny Pan\n\nRafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nZa pośrednictwem\n\nSzanownej Pani\n\nEwy Malinowskiej-Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n## INTERPELACJA\n\nW sprawie organizacji pracy i opieki w Schronisku na Paluchu w okresie zimowym\n\nSzanowny Panie Prezydencie,\n\nPrzygotowanie Schroniska na Paluchu w sezonie zimowym i letnim od lat stanowi wyzwanie dla tej placówki. Otrzymałam niepokojące informacje od strony społecznej dotyczące niedociągnięć w opiece nad zwierzętami w okresie zimowym.\n\nW związku z tym kieruję następujące pytania i apele:\n\n1. Z jakiego powodu nie dokonano odbioru budynku geriatrii, inwestycji, która trwa od 2022 roku, a której obecność przy ataku zimy stanowiłaby nieocenione wsparcie przy opiece nad psami?\n2. Jak wygląda sytuacja kadrowa schroniska? Ilu opiekunów pracuje na stałe w schronisku? Ile osób wydaje jedzenie psom? Jeśli schronisko nie pozwala wolontariuszom na wydawanie psom jedzenia – czy rozważano, aby w tym najtrudniejszym okresie wesprzeć się pomocą Straży Miejskiej? Stołeczne media obiegły ujęcia ze zmrożoną psią karmą w stołecznych boksach dla psów. Konsumpcja zimnego jedzenia dla psa oznacza dodatkowe wychłodzenie organizmu.\n3. Kiedy dokładnie ustalono plan opieki na zimę, ulokowania zwierząt w odpowiednich boksach ze względu na wymagania atmosferyczne.\n4. Jak częste wizyty w Schronisku odbywają przedstawiciele Biura Ochrony Środowiska? Jak często schronisko na przestrzeni ostatnich tygodni odwiedził Powiatowy Inspektorat Weterynaryjny? Czy formułowane są protokoły z tych kontroli i wizyt. Jeśli tak, poproszę o załączenie ich kopii.\n\n5. Iloma nagrzewnicami dysponuje schronisko?\n6. Jak czesto w miskach wymieniana jest woda?\n7. Jak wytlumaczyc brak odpowiedniego okrycia wierzchniego dla psów bez podszerstka przybeywajczych w zewnetrznych boksach?\n8. Jak wyglada status pozyskania gruntu dla Schroniska na Paluchu? Warszawa pilnie potrzebuje inwestycji dla psów bezdomnych. Czemu miasta takie jak Łódźczy Katowice moga pochwalić sie obecnoscią w pełni ogrzewanych pawilonów a Warszawa korzysta z infrastruktury tymczasowej nie licujacej z budźeten jakim dysponuje schronisko i sama stolica?\n9. Czy dokonano odbioru dokumentaci Projektowej kociarni na Wawrze? Czy ma konieczne uzgodnienia? Czy moźemy spodziewać sie wkrótce przytetargu na budowej placłowki?\n10. Jakie wnioski wciągnięto z ostatnich mroźnych tygodni? Jakie aspekty opieki nad zwierȩstami i organizacje przyc zostana poprawione?\n\nZ poważaniem\n\nMarta Szczepańska\n\nRadna m.st. Warszawy\n\nMarta Ewa Szczepańska\nElektronicznie podpisany przez Marta Ewa Szczepańska\nData: 2026.01.27 10:10:53 +01'00'",
   "ocr_engine": "mistral-ocr",
   "ocr_quality": 0.85,
@@ -53485,14 +54052,22 @@
   ],
   "lok_wzmianki_zrodlo": "llm",
   "lok_hash": "d0eb4c78fa5b",
-  "lokalizacje": [],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Schronisko na Paluchu"
+  "lokalizacje": [
+   {
+    "nazwa": "Schronisko na Paluchu",
+    "lat": 52.157021,
+    "lon": 20.96218,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   }
   ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
-  "lokalizacja_status": "nierozpoznane",
+  "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
-  "msi": []
+  "msi": [
+   "Włochy"
+  ]
  },
  {
   "typ": "interpelacja",
@@ -54032,6 +54607,7 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
+   "Mokotów",
    "Ochota"
   ],
   "tresc": "**RADNY MIASTA STOŁECZNEGO WARSZAWY**\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: spotapowicz@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\n1585\n\nWarszawa, dnia 23 stycznia 2026 r.\n\n**Sławomir Potapowicz**\n\n**Wiceprzewodniczący Rady m.st. Warszawy**\n\nMS - Prezydent\nzł. st. Warszawy\n23.01.2026 r.\n\n**Pan Rafał Trzaskowski**\n\nPrezydent m.st. Warszawy\n\nza pośrednictwem\n\n**Ewy Malinowskiej-Grupińskiej**\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# **INTERPELACJA**\n\n**dot.: sytuacji klubu sportowego Warszawianka**\n\nW związku z wykonywaniem mandatu radnego zwracam się z uprzejmą prośbą o udzielenie informacji w sprawie aktualnego stanu sporu prawnego klubu Warszawianka z miastem stołecznym Warszawa.\n\nCzy klub sportowy podjął działania zmierzające do rozwiązania toczącego się z miastem od lat sporu prawnego, czyli doprowadzenia do ugody? Jeśli tak, to proszę, o ile to możliwe, o wskazanie i opisanie podjętych działań.\n\nJednocześnie z posiadanych przeze mnie informacji wynika, że na podstawie zawartej przed laty umowy pomiędzy klubem sportowym Warszawianka a firmą Platan Group na terenie warszawianki działa odrębny podmiot o nazwie Klub Tenisowy Warszawianka, w którym 1/3 udziałów ma klub a 2/3 firma Platan.\n\nW związku z powyższym proszę o informację czy klub Warszawianka zwracał się do władz miasta z prośbą o pomoc w rozwiązaniu umowy lub podejmował próby odzyskania pełni władztwa nad terenem wykorzystywanym przez Klub Tenisowy Warszawianka. Ewentualnie proszę o informację czy władze Warszawy widzą możliwość odzyskania terenu Warszawianki i przywrócenia ich kontroli społecznej w najbliższym czasie zgodnie z obowiązującym w Polsce prawem.",
@@ -54060,6 +54636,13 @@
   "lok_hash": "f7956264ab2c",
   "lokalizacje": [
    {
+    "nazwa": "Klub Sportowy Warszawianka",
+    "lat": 52.195955,
+    "lon": 21.028804,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
+   },
+   {
     "nazwa": "Wawelska 5",
     "lat": 52.213852,
     "lon": 20.992797,
@@ -54067,13 +54650,12 @@
     "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: Klub Sportowy Warszawianka"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
+   "Mokotów",
    "Ochota"
   ]
  },
@@ -54112,7 +54694,8 @@
   ],
   "tematy_zrodlo": "llm",
   "obszary": [
-   "Śródmieście"
+   "Śródmieście",
+   "Wola"
   ],
   "tresc": "1584\n\nURZĄD MIASTA STOLECZNEGO WARSZAWY\nBIURO RADY M. ST. WARSZAWY\nWARSZAWA\n23. 01. 2026 1/25\n\nRADNY MIASTA STOŁECZNEGO WARSZAWY\n\nPlac Defilad 1, 00-901 Warszawa, tel. 22 443 05 83\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\ne-mail: spotapowicz@um.warszawa.pl, um.warszawa.pl, um.warszawa.pl/waw/radawarszawy\n\nWarszawa, dnia 23 stycznia 2026 r.\n\nSławomir Potapowicz\n\nWiceprzewodniczący Rady m.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nPan Rafał Trzaskowski\n\nPrezydent m.st. Warszawy\n\nza pośrednictwem\n\nEwy Malinowskiej-Grupińskiej\n\nPrzewodniczącej Rady m.st. Warszawy\n\n# INTERPELACJA\n\ndot.: drogowego wykluczenia części mieszkańców miasta mieszkających w okolicy Dworca Gdańskiego\n\nProszę o informację na temat działań, jakie m.st. Warszawa zamierza podjąć, aby rozwiązać problem drogowego wykluczenia części mieszkańców naszego Miasta zamieszkujących w okolicy Dworca Gdańskiego.\n\nZwracają się do mnie mieszkańcy zamieszkujący w okolicy Dworca Gdańskiego, szczególnie z ul. Z. Słomińskiego, którzy mają swoje mieszkania naprzeciwko Dworca Gdańskiego, po drugiej stronie ul. Z. Słomińskiego (numery nieparzyste).\n\nMieszkańcy ci, poruszając się od strony Mostu Gdańskiego, aby dotrzeć do swoich mieszkań, korzystali dotychczas z zawrotki zlokalizowanej na skrzyżowaniu ul. Z. Słomińskiego i ul. Pamiętajcie o Ogrodach, przy CH Westfield Arkadia (wejście po południowo-wschodniej stronie).\n\nPo zakończeniu ostatnich prac remontowych, związanych z modernizacją torów tramwajowych na ul. Z. Słomińskiego, władze Miasta wprowadziły jednak zakaz skrętu w lewo i zawracania w tym miejscu.\n\nW efekcie tych zmian, mieszkańcy ci, aby dotrzeć do swoich domów, muszą jechać dalej, aż do ronda „Radosława”, prawie zawsze w dużym stopniu zakorkowanego.\n\nNiestety, jest to jedyna możliwość dotarcia do swoich mieszkań dla tych mieszkańców. Czują się bardzo rozgoryczeni tą zmianą, która znacznie pogorszyła ich warunki bytowe. I wcześniej sytuacja w tym rejonie nie przedstawiała się najlepiej, teraz zaś każe zadać pytania o sensowność i niemalże podstawową logikę wprowadzonej zmiany. Albowiem, aby dotrzeć do swoich mieszkań, mieszkańcy ci nie mogą – jak dotychczas – zawrócić we wspomnianym miejscu, ale muszą jechać dalej. W związku z tym wjeżdżają w miejsce, w którym zazwyczaj zaczynają się korki, muszą pokonać powstałe utrudnienia, korki i odstać w nich, aby w ogóle dojechać do ronda „Radosława”. Następnie zaś muszą się z niego wydostać, aby zawrócić przez rondo i powrócić, zazwyczaj również pokonując korki, do miejsca, w którym dawniej znajdowała się wspomniana zawrotka.\n\nRównież z punktu widzenia Miasta i ogólnych zasad organizacji ruchu, aktualne rozwiązanie powinno budzić poważne zastrzeżenia decydentów co do sensowności tych zmian: po co kierować dodatkowych uczestników ruchu do miejsca, w którym i tak zazwyczaj są bardzo duże korki? Przecież powiększa to już istniejące zatory w tej części Warszawy, a jest to wszak miejsce o istotnym znaczeniu, stanowiące również newralgiczny punkt komunikacyjny. Znajdują się tu: skrzyżowanie dróg wlotowych do kilku dzielnic m.st. Warszawy oraz skrzyżowanie wielu linii tramwajowych. Ponadto, to tutaj znajduje się jedna z największych galerii handlowych w Warszawie, a więc miejsce, w którym wielu mieszkańców Warszawy uzyskuje dostęp do towarów i usług o istotnym dla nich znaczeniu oraz spędza w nim swój wolny czas.\n\nW związku z powyższym, proszę o przedstawienie informacji na temat tego, jak w najbliższej przyszłości zostanie rozwiązany opisany wyżej problem drogowego wykluczenia tych mieszkańców, tak aby w drodze do swoich mieszkań nie byli zmuszani do kierowania się do tak zakorkowanych miejsc i niepotrzebnego stania w korkach, tj. do ronda „Radosława”, a następnie wydostawania się z tych korków w drodze powrotnej z tego ronda, a w szczególności, kiedy zostanie przywrócona możliwość zawracania na ul. Z. Słomińskiego, na wysokości jednego z wejść do CH Westfield Arkadiia i ul. Pamiętajcie o Ogrodach.\n\n2/X",
   "ocr_engine": "mistral-ocr",
@@ -54165,16 +54748,22 @@
     "lon": 20.994568,
     "precyzja": "ulica",
     "zrodlo": "llm"
+   },
+   {
+    "nazwa": "Rondo Radosława",
+    "lat": 52.254601,
+    "lon": 20.981966,
+    "precyzja": "obiekt",
+    "zrodlo": "llm"
    }
   ],
-  "lokalizacja_problemy": [
-   "nieznany obiekt: rondo Radosława"
-  ],
+  "lokalizacja_problemy": [],
   "dzielnice_tekst": [],
   "lokalizacja_status": "ok",
   "lok_gazetteer": "2026-12-02",
   "msi": [
-   "Śródmieście"
+   "Śródmieście",
+   "Wola"
   ]
  },
  {
@@ -54915,7 +55504,7 @@
   "lok_hash": "e89330b3a28a",
   "lokalizacje": [
    {
-    "nazwa": "Schronisko na Paluchu im. Jana Lityńskiego",
+    "nazwa": "Schronisko na Paluchu",
     "lat": 52.157021,
     "lon": 20.96218,
     "precyzja": "obiekt",

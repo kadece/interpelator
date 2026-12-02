@@ -770,6 +770,37 @@ def _point(xy, name, precision, source):
     return {"nazwa": name, "lat": round(lat, 6), "lon": round(lon, 6), "precyzja": precision, "zrodlo": source}
 
 
+def _named_place_point(name, gaz, source):
+    """Punkt dla nazwy, która nie pasuje do swojego rodzaju wzmianki.
+
+    Sprawdzamy kolejno: obiekt (config/miejsca.yml, OSM), osiedle, ulicę (tylko
+    ścisła nazwa). Używane, gdy model nazwał miejsce inaczej niż słownik:
+    "obszar: Cypel Czerniakowski" -> obiekt OSM; "obiekt: Las Bielański" -> osiedle;
+    "ulica: Plac Defilad" -> obiekt; "obiekt: Plac Zbawiciela" -> plac, który
+    w OSM jest ulicą.
+    """
+    if not name:
+        return None
+    item = gaz.match_object(name)
+    if item is not None:
+        if "lat" in item and "lon" in item and "xy" not in item:
+            item = dict(item, xy=to_xy(item["lon"], item["lat"]))
+        if item.get("xy") and gaz.allowed(item["xy"]):
+            return _point(item["xy"], item["nazwa"], "obiekt", source)
+        return None
+    area = gaz.match_area(name)
+    if area is not None:
+        if gaz.allowed(area["xy"]):
+            return _point(area["xy"], area["nazwa"], "obszar", source)
+        return None
+    street = gaz.match_street(name, strict=True)
+    if street:
+        xy = gaz.street_midpoint(street)
+        if xy is not None:
+            return _point(xy, gaz.streets[street]["nazwa"], "ulica", source)
+    return None
+
+
 def resolve_mention(mention: dict, gaz: Gazetteer, source: str):
     """Zwraca (punkt albo None, problem albo None)."""
     # model bywa niekonsekwentny: "skrzyżowanie"/"Skrzyzowanie" -> "skrzyzowanie"
@@ -783,12 +814,18 @@ def resolve_mention(mention: dict, gaz: Gazetteer, source: str):
         return None, None
 
     if kind == "obszar":
-        area = gaz.match_area(mention.get("nazwa") or mention.get("ulica") or "")
-        if area is None:
-            return None, "nieznany obszar: %s" % (mention.get("nazwa") or mention.get("ulica"))
-        if not gaz.allowed(area["xy"]):
-            return None, "obszar poza Warszawą: %s" % area["nazwa"]
-        return _point(area["xy"], area["nazwa"], "obszar", source), None
+        name = mention.get("nazwa") or mention.get("ulica") or ""
+        area = gaz.match_area(name)
+        if area is not None:
+            if not gaz.allowed(area["xy"]):
+                return None, "obszar poza Warszawą: %s" % area["nazwa"]
+            return _point(area["xy"], area["nazwa"], "obszar", source), None
+        # nie jest osiedlem w słowniku: może być obiektem ("Cypel Czerniakowski")
+        # albo ulicą ("Mariensztat", "Osiedle Przyjaźń")
+        point = _named_place_point(name, gaz, source)
+        if point is not None:
+            return point, None
+        return None, "nieznany obszar: %s" % name
 
     if kind == "obiekt" and mention.get("nazwa"):
         item = gaz.match_object(mention["nazwa"])
@@ -797,11 +834,20 @@ def resolve_mention(mention: dict, gaz: Gazetteer, source: str):
                 item = dict(item, xy=to_xy(item["lon"], item["lat"]))
             if item.get("xy") and gaz.allowed(item["xy"], (street_key(item.get("ulica") or ""), street)):
                 return _point(item["xy"], item["nazwa"], "obiekt", source), None
-        if not street:  # nie znamy obiektu i nie mamy ulicy -> nic
+        if not street:
+            # obiektu nie ma w słowniku: może być osiedlem ("Las Bielański")
+            # albo placem zapisanym w OSM jako ulica ("Plac Zbawiciela")
+            point = _named_place_point(mention["nazwa"], gaz, source)
+            if point is not None:
+                return point, None
             return None, "nieznany obiekt: %s" % mention["nazwa"]
         kind = "adres" if mention.get("numer") else "ulica"
 
     if mention.get("ulica") and not street:
+        # "ulica" z modelu bywa placem/obiektem ("Plac Defilad") albo osiedlem
+        point = _named_place_point(mention["ulica"], gaz, source)
+        if point is not None:
+            return point, None
         return None, "nieznana ulica (spoza Warszawy?): %s" % mention["ulica"]
 
     if kind == "skrzyzowanie" and street and street2:

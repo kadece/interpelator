@@ -256,3 +256,39 @@ def test_whole_district_mention_has_no_point_but_sets_filter(gaz):
 def test_district_names_with_inflection(gaz):
     assert gaz.msi_by_name("dzielnica Skorosze") == "Skorosze"
     assert gaz.msi_by_name("Nieznane") is None
+
+
+def test_obszar_falls_back_to_object_and_street(gaz):
+    # wzmianka "obszar", a nazwa to obiekt z OSM albo ulica (bez zgadywania - ścisła nazwa)
+    point, problem = geo.resolve_mention({"rodzaj": "obszar", "nazwa": "Szkoła Podstawowa nr 2"}, gaz, "llm")
+    assert problem is None and point["nazwa"].startswith("Szkoła Podstawowa nr 2")
+    assert point["precyzja"] == "obiekt"
+    point, problem = geo.resolve_mention({"rodzaj": "obszar", "nazwa": "Posag 7 Panien"}, gaz, "llm")
+    assert problem is None and point["nazwa"] == "Posag 7 Panien" and point["precyzja"] == "ulica"
+
+
+def test_obiekt_falls_back_to_area_and_street(gaz):
+    # wzmianka "obiekt", a nazwa to osiedle albo ulica ("Plac Zbawiciela" bywa ulicą w OSM)
+    point, problem = geo.resolve_mention({"rodzaj": "obiekt", "nazwa": "Gołąbki"}, gaz, "llm")
+    assert problem is None and point["nazwa"] == "Gołąbki" and point["precyzja"] == "obszar"
+    point, problem = geo.resolve_mention({"rodzaj": "obiekt", "nazwa": "Regulska"}, gaz, "llm")
+    assert problem is None and point["nazwa"] == "Regulska" and point["precyzja"] == "ulica"
+
+
+def test_ulica_falls_back_to_manual_place():
+    # "ulica" z modelu bywa miejscem z config/miejsca.yml ("Plac Defilad")
+    from tests.conftest import FAKE
+    places = {"miejsca": [{"nazwa": "Dom Kultury Portiernia", "aliasy": ["Portiernia"],
+                           "lat": 52.19, "lon": 20.87}], "pomijaj": []}
+    gaz = geo.Gazetteer(FAKE, places)
+    point, problem = geo.resolve_mention({"rodzaj": "ulica", "ulica": "Portiernia"}, gaz, "llm")
+    assert problem is None and point["nazwa"] == "Dom Kultury Portiernia"
+    assert point["precyzja"] == "obiekt"
+    # nieznana ulica nadal bez punktu - fallback nie zgaduje
+    point, problem = geo.resolve_mention({"rodzaj": "ulica", "ulica": "Nieznana Ulica"}, gaz, "llm")
+    assert point is None and problem.startswith("nieznana ulica")
+
+
+def test_vague_obszar_stays_flagged(gaz):
+    point, problem = geo.resolve_mention({"rodzaj": "obszar", "nazwa": "cała Warszawa"}, gaz, "llm")
+    assert point is None and problem == "nieznany obszar: cała Warszawa"

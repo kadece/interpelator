@@ -8,11 +8,194 @@
 #     lat: 52.0000
 #     lon: 20.0000
 miejsca:
-  # stacji nie ma w OSM jako railway=halt w granicach Ursusa; punkt "PKP Gołąbki" z OSM
-  - nazwa: Stacja Warszawa Gołąbki
-    aliasy: ["PKP Gołąbki", "Warszawa Gołąbki", "stacja Gołąbki", "stacji Gołąbki", "kładka PKP Gołąbki"]
-    lat: 52.208145
-    lon: 20.865049
+  # --- dworce i stacje (obiekt OSM pod inna nazwa) ---
+  - nazwa: Dworzec Centralny
+    aliasy: ["Dworca Centralnego", "Dworcu Centralnym"]
+    lat: 52.228821
+    lon: 21.003160
+  - nazwa: Dworzec Wschodni
+    aliasy: ["Dworca Wschodniego", "Dworcu Wschodnim", "stacja Warszawa Wschodnia"]
+    lat: 52.251589
+    lon: 21.052368
+  - nazwa: Stacja PKP Płudy
+    aliasy: ["PKP Płudy", "Warszawa Płudy", "stacja Płudy", "stacji PKP Płudy", "stacji Płudy"]
+    lat: 52.334032
+    lon: 20.985906
+
+  # --- stacje metra: OSM ma je dopiero jako railway=station/stop albo budowa ---
+  - nazwa: Stacja metra Centrum
+    aliasy: ["Metro Centrum", "stacja metra Centrum", "Stacja metra Centrum"]
+    lat: 52.231007
+    lon: 21.010186
+  - nazwa: Stacja metra Muranów
+    aliasy: ["Metro Muranów", "stacja metra Muranów", "Stacja metra Muranów"]
+    lat: 52.249300
+    lon: 20.998300
+  # budowane stacje II linii na Bemowie (w OSM jako railway=construction)
+  - nazwa: Stacja metra Chrzanów
+    aliasy: ["Metro Chrzanów", "stacja metra Chrzanów", "stacji metra Chrzanów", "Stacja metra Chrzanów"]
+    lat: 52.227995
+    lon: 20.889676
+  - nazwa: Stacja metra Lazurowa
+    aliasy: ["Metro Lazurowa", "stacja metra Lazurowa", "stacji metra Lazurowa", "Stacja metra Lazurowa"]
+    lat: 52.238541
+    lon: 20.898284
+  - nazwa: Stacja metra Karolin
+    aliasy: ["Metro Karolin", "stacja metra Karolin", "stacji metra Karolin"]
+    lat: 52.217036
+    lon: 20.886218
+
+  # --- ronda (w OSM sa petla, nie punktem; srodek z Overpass) ---
+  - nazwa: Rondo płk. Adameckiego
+    aliasy: ["rondo płk. Adameckiego", "Rondo Pułkownika Adameckiego", "rondo Adameckiego"]
+    lat: 52.259037
+    lon: 20.897776
+  - nazwa: Rondo Radosława
+    aliasy: ["rondo Radosława"]
+    lat: 52.254601
+    lon: 20.981966
+
+  # --- sport ---
+  - nazwa: Ośrodek Stegny
+    aliasy: ["Ośrodku Stegny", "Ośrodka Stegny", "Ośrodek Sportowy Stegny"]
+    lat: 52.186742
+    lon: 21.042918
+  - nazwa: Tor łyżwiarski Stegny
+    aliasy: ["Toru łyżwiarski Stegny", "torze łyżwiarskim Stegny", "Tor Stegny"]
+    lat: 52.186883
+    lon: 21.043451
+  - nazwa: Park Wodny Warszawianka
+    aliasy: ["Parku Wodnego Warszawianka", "Wodny Park Warszawianka"]
+    lat: 52.195041
+    lon: 21.026512
+  - nazwa: Klub Sportowy Warszawianka
+    aliasy: ["Klubu Sportowego Warszawianka"]
+    lat: 52.195955
+    lon: 21.028804
+  - nazwa: Ośrodek Polonia Warszawa
+    aliasy: ["Stadion Polonii Warszawa", "Stadion Polonii", "Ośrodku Polonia Warszawa"]
+    lat: 52.255441
+    lon: 21.001537
+  - nazwa: Hala Koło
+    aliasy: ["Hali Koło"]
+    lat: 52.248028
+    lon: 20.953863
+
+  # --- zartwia i uslugi publiczne ---
+  - nazwa: Schronisko na Paluchu
+    aliasy: ["schronisku na Paluchu", "na Paluchu", "schronisko Paluch"]
+    lat: 52.157021
+    lon: 20.962180
+  - nazwa: DPS Kombatant
+    aliasy: ["Dom Pomocy Społecznej Kombatant", "DPS „Kombatant”"]
+    lat: 52.219612
+    lon: 20.900562
+  - nazwa: Ośrodek Namysłowska
+    aliasy: ["Ośrodku Namysłowska", "Ośrodek sportowy Namysłowska"]
+    lat: 52.266717
+    lon: 21.034108
+  - nazwa: Szpital Inflancka
+    aliasy: ["Szpitalu Inflancka", "Szpitala Inflancka"]
+    lat: 52.254875
+    lon: 20.991496
+  - nazwa: Centrum Wsparcia Społecznego Na Przedwiośniu
+    aliasy: ["CWS Na Przedwiośniu", "Centrum Wsparcia Społecznego „Na Przedwiośniu”"]
+    lat: 52.207449
+    lon: 21.196419
+
+  # --- place, skwery, pomniki (w OSM bez tagow, ktore zbiera slownik) ---
+  - nazwa: Starówka
+    aliasy: ["Starówce", "na Starówce"]
+    lat: 52.249793
+    lon: 21.012185
+  - nazwa: Praga
+    aliasy: ["na Pradze", "Pradze", "Pragi"]
+    lat: 52.255154
+    lon: 21.034191
+  - nazwa: Bulwary Wiślane
+    aliasy: ["Bulwary wiślane", "bulwary wiślane", "bulwarach wiślanych", "Bulwarach Wiślanych"]
+    lat: 52.253209
+    lon: 21.014457
+  - nazwa: Skwer Lacherta
+    aliasy: ["Skwer Bohdana Lacherta", "Skwerze Lacherta"]
+    lat: 52.240524
+    lon: 20.988402
+  - nazwa: Skwer Haliny Skibniewskiej
+    aliasy: ["skwer im. Haliny Skibniewskiej", "skwerze im. Haliny Skibniewskiej"]
+    lat: 52.265034
+    lon: 20.972092
+  - nazwa: Plac Centralny
+    aliasy: ["Placu Centralnym"]
+    lat: 52.232131
+    lon: 21.008037
+  - nazwa: Brama Bielańska
+    aliasy: ["Bramie Bielańskiej"]
+    lat: 52.267261
+    lon: 21.000862
+  - nazwa: Varso Tower
+    aliasy: ["Varso"]
+    lat: 52.228829
+    lon: 21.000055
+  - nazwa: Pomnik Lotnika
+    aliasy: ["Pomniku Lotnika"]
+    lat: 52.216336
+    lon: 20.988332
+  - nazwa: Pomnik Powstania Warszawskiego
+    aliasy: ["Pomniku Powstania Warszawskiego", "Pomnika Powstania Warszawskiego"]
+    lat: 52.249373
+    lon: 21.005921
+  - nazwa: Pomnik gen. Tadeusza Rozwadowskiego
+    aliasy: ["Pomniku generała Tadeusza Rozwadowskiego", "Pomnik generała Tadeusza Rozwadowskiego"]
+    lat: 52.225025
+    lon: 21.007467
+
+  # --- parki, lasy, lotnisko ---
+  - nazwa: Park Młociński
+    aliasy: ["Parku Młociński", "Parku Młocińskim"]
+    lat: 52.314729
+    lon: 20.930734
+  - nazwa: Lasek na Kole
+    aliasy: ["Lasku na Kole"]
+    lat: 52.251965
+    lon: 20.947745
+  - nazwa: Lotnisko Warszawa-Babice
+    aliasy: ["lotnisko Babice", "Lotnisko sportowe Warszawa-Babice", "Lotniska Warszawa-Babice"]
+    lat: 52.264867
+    lon: 20.908234
+
+  # --- osiedla i rejonow, ktorych nie ma w slowniku osiedli ---
+  - nazwa: Jeziorki
+    aliasy: ["Jeziorkach"]
+    lat: 52.125200
+    lon: 20.998000
+  - nazwa: Przyczółek Grochowski
+    aliasy: ["Przyczółku Grochowskim"]
+    lat: 52.232712
+    lon: 21.078103
+  - nazwa: Osiedle Przyjaźń
+    aliasy: ["Przyjaźń", "na Osiedlu Przyjaźń"]
+    lat: 52.237498
+    lon: 20.919018
+  - nazwa: Zatrasie
+    aliasy: ["Zatrasiu"]
+    lat: 52.264349
+    lon: 20.966747
+  - nazwa: Żoliborz Południowy
+    aliasy: ["Żoliborzu Południowym"]
+    lat: 52.262080
+    lon: 20.988964
+  - nazwa: Żeranie Wschodnie
+    aliasy: ["Żeraniu Wschodnim"]
+    lat: 52.319627
+    lon: 21.010498
+  - nazwa: Służewiec Południowy
+    aliasy: ["Służewcu Południowym", "Osiedle Służewiec Południowy"]
+    lat: 52.174275
+    lon: 20.998196
+  - nazwa: Pętla autobusowa Olesin
+    aliasy: ["pętla Olesin", "pętli autobusowej Olesin", "pętla autobusowa Olesin"]
+    lat: 52.355274
+    lon: 21.064935
 
 # Adresy, ktore pojawiaja sie w naglowkach/stopkach pism i nie oznaczaja miejsca
 # sprawy (pomijane, chyba ze recznie wpiszesz punkt w overrides.yml).
