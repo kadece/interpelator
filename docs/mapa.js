@@ -33,6 +33,7 @@
   var LIST_STEP = 200;
   function popupWidth() { return Math.max(220, Math.min(340, window.innerWidth - 70)); }
   var listLimit = LIST_STEP;
+  var showAllRadni = false;
 
   var PREC = {
     adres: "adres",
@@ -75,7 +76,12 @@
     return Math.max(0, Math.round((Date.now() - then.getTime()) / 86400000));
   }
   function clubColor(code) { return (CLUBS[code] || CLUBS.inne || { kolor: "#888" }).kolor; }
-  function clubLabel(code) { return code === "inne" ? "niezrzeszeni i inni" : code; }
+  function clubLabel(code) { return code === "inne" ? "Niezrzeszeni" : code; }
+  function clubShort(code) {
+    if (code === "inne") return "Niezrzeszeni";
+    var meta = CLUBS[code] || {};
+    return meta.skrot || code;
+  }
   // klub radnego = klub, w ktorym podpisal najwiecej pism (na wypadek zmiany klubu w kadencji)
   var RADNY_CLUB = null;
   function radnyClubOf(name) {
@@ -92,7 +98,7 @@
     }
     return RADNY_CLUB[name] || "inne";
   }
-  function radnyClubLabel(code) { return code === "inne" ? "bez klubu" : code; }
+  function radnyClubLabel(code) { return code === "inne" ? "Niezrzeszeni" : "Klub " + clubShort(code); }
   function typeOf(doc) { return TYPES.indexOf(doc.typ) >= 0 ? doc.typ : "interpelacja"; }
   function cap(text) { text = String(text || ""); return text.charAt(0).toUpperCase() + text.slice(1); }
   function answered(doc) { return doc.status === "udzielono"; }
@@ -292,7 +298,13 @@
     var hasKat = docs.some(function (d) { return (d.tem || []).length; });
     document.getElementById("chart-kat-box").hidden = !hasKat;
     if (hasKat) barChart("chart-kat", "kat", filtered, 10);
-    barChart("chart-radny", "radny", filtered, 10);
+    barChart("chart-radny", "radny", filtered, showAllRadni ? 0 : 10);
+    var nRadnych = {};
+    filtered.forEach(function (d) { (d.radni || []).forEach(function (r) { nRadnych[r] = 1; }); });
+    var radnyAll = document.getElementById("radny-all");
+    radnyAll.hidden = Object.keys(nRadnych).length <= 10;
+    radnyAll.textContent = showAllRadni ? "Pokaż tylko 10 najaktywniejszych" : "Pokaż wszystkich radnych";
+    document.getElementById("radny-sub").textContent = showAllRadni ? "· wszyscy radni" : "· 10 najaktywniejszych";
     barChart("chart-miejsca", "miejsca", filtered, 10);
   }
 
@@ -331,6 +343,10 @@
         if (i >= 0) state[key].splice(i, 1); else state[key].push(value);
       }
       listLimit = LIST_STEP;
+      render();
+    });
+    document.getElementById("radny-all").addEventListener("click", function () {
+      showAllRadni = !showAllRadni;
       render();
     });
     function show(x, y, html) {
@@ -412,8 +428,11 @@
       var tally = {};
       docs.forEach(function (d) {
         if (!matches(d, pair[0])) return;
+        var values = d[pair[1]] || [];
+        // "Ogólne" = pisma bez dzielnicy (zbiorczy znacznik przy pl. Bankowym)
+        if (pair[0] === "msi" && !values.length) values = ["Ogólne"];
         var seen = {};
-        (d[pair[1]] || []).forEach(function (v) { if (!seen[v]) { seen[v] = 1; tally[v] = (tally[v] || 0) + 1; } });
+        values.forEach(function (v) { if (!seen[v]) { seen[v] = 1; tally[v] = (tally[v] || 0) + 1; } });
       });
       Array.prototype.forEach.call(document.querySelectorAll("[data-count-" + pair[0] + "]"), function (el) {
         el.textContent = tally[el.getAttribute("data-count-" + pair[0])] || 0;

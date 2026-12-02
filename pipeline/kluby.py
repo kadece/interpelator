@@ -119,8 +119,10 @@ def assign(document: dict, clubs_cfg: dict, radni_cfg: list) -> None:
 
 
 def club_meta(clubs_cfg: dict) -> dict:
-    meta = {code: {"nazwa": c.get("nazwa", code), "kolor": c.get("kolor", "#888")}
+    meta = {code: {"nazwa": c.get("nazwa", code), "kolor": c.get("kolor", "#888"),
+                   "skrot": c.get("skrot", code)}
             for code, c in (clubs_cfg.get("kluby") or {}).items()}
     other = clubs_cfg.get("inne") or {}
-    meta["inne"] = {"nazwa": other.get("nazwa", "inne"), "kolor": other.get("kolor", "#8A8F98")}
+    meta["inne"] = {"nazwa": other.get("nazwa", "inne"), "kolor": other.get("kolor", "#8A8F98"),
+                    "skrot": other.get("skrot", "Niezrzeszeni")}
     return meta

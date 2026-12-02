@@ -9,28 +9,33 @@
 kluby:
   KO:
     nazwa: Klub Koalicja Obywatelska
+    skrot: "KO"
     kolor: "#D7263D"
     wzorce: ["koalicj", "platforma obywatelska", "ko"]
     bip_id: 47476
   PiS:
+    skrot: "PiS"
     nazwa: Klub Prawo i Sprawiedliwość
     kolor: "#1F5FBF"
     wzorce: ["prawo i sprawiedliwosc", "pis"]
     bip_id: 47479
   Lewica-MJN:
+    skrot: "MJN-Lewica"
     nazwa: Klub Lewica – Miasto Jest Nasze (w BIP także „– Wspólne Jutro”)
     kolor: "#E6B800"
     wzorce: ["lewica"]
     wyklucz: ["razem"]
     bip_id: 84041332
   Lewica-Razem:
+    skrot: "Lewica-Razem"
     nazwa: Klub Lewica – Miasto Jest Nasze – Razem
     kolor: "#B0185E"
     wzorce: ["razem"]
     bip_id: 1638969
 # Niezrzeszeni oraz radni bez klubu w BIP ("-") - jedna grupa na mapie
 inne:
-  nazwa: Niezrzeszeni i radni bez klubu w BIP
+  nazwa: Niezrzeszeni
+  skrot: "Niezrzeszeni"
   kolor: "#8A8F98"
 
 # Sposob pobierania z BIP:

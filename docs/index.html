@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://kadece.github.io/interpelator/">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
-<link rel="stylesheet" href="mapa.css?v=9a9eb184b4">
+<link rel="stylesheet" href="mapa.css?v=576655907f">
 </head>
 <body>
 <div class="app" id="app">
@@ -40,7 +40,7 @@
             <button type="button" class="chip club-chip" data-value="Lewica-MJN" style="--c: #E6B800" title="Klub Lewica – Miasto Jest Nasze (w BIP także „– Wspólne Jutro”)">
               <span class="dot"></span>Lewica-MJN <span class="n" data-count="Lewica-MJN"></span>
             </button>
-            <button type="button" class="chip club-chip" data-value="inne" style="--c: #8A8F98" title="Niezrzeszeni i radni bez klubu w BIP">
+            <button type="button" class="chip club-chip" data-value="inne" style="--c: #8A8F98" title="Niezrzeszeni">
               <span class="dot"></span>niezrzeszeni i inni <span class="n" data-count="inne"></span>
             </button>
           </div>
@@ -137,7 +137,7 @@
           <figure class="chart"><figcaption>Klub</figcaption><div class="bars" id="chart-klub"></div></figure>
           <figure class="chart"><figcaption>Dzielnica</figcaption><div class="bars" id="chart-msi"></div></figure>
           <figure class="chart" id="chart-kat-box"><figcaption>Kategoria <span class="sub">· 10 najczęstszych</span></figcaption><div class="bars" id="chart-kat"></div></figure>
-          <figure class="chart"><figcaption>Radny <span class="sub">· 10 najaktywniejszych</span></figcaption><div class="bars" id="chart-radny"></div></figure>
+          <figure class="chart"><figcaption>Radny <span class="sub" id="radny-sub">· 10 najaktywniejszych</span></figcaption><div class="bars" id="chart-radny"></div><button type="button" class="link" id="radny-all">Pokaż wszystkich radnych</button></figure>
           <figure class="chart"><figcaption>Najczęstsze miejsca</figcaption><div class="bars" id="chart-miejsca"></div></figure>
           <div class="tip" id="tip" role="tooltip" hidden></div>
         </div>
@@ -171,7 +171,7 @@
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
-<script>window.MAPA_WERSJA = "9a9eb184b4";</script>
-<script src="mapa.js?v=9a9eb184b4"></script>
+<script>window.MAPA_WERSJA = "576655907f";</script>
+<script src="mapa.js?v=576655907f"></script>
 </body>
 </html>

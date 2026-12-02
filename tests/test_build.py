@@ -35,3 +35,6 @@ def test_build_site_zawiera_chip_ogolne(tmp_path, monkeypatch):
     # dane do JS: pismo bez dzielnicy nadal w dokumentach
     dane = json.loads((tmp_path / "dane.json").read_text(encoding="utf-8"))
     assert len(dane["dokumenty"]) == 2
+    # krótkie etykiety klubów (Klub PiS, Klub KO, Klub MJN-Lewica) w danych do wykresu radnych
+    assert dane["kluby"]["PiS"].get("skrot") == "PiS"
+    assert dane["kluby"]["inne"].get("skrot") == "Niezrzeszeni"
