@@ -1,0 +1,11 @@
+# Zakres bazy: pisma z datą od tego dnia (kadencja 2024-2029).
+# Starsze pisma nie są pobierane ani wysyłane do OCR/modelu.
+#
+# Plan przenoszenia lat poprzednich (partiami, żeby rozłożyć koszt Mistrala):
+#   1. 2026-01-01  - rok 2026 (start)
+#   2. 2025-07-01  - II półrocze 2025
+#   3. 2025-01-01  - I półrocze 2025
+#   4. 2024-05-01  - początek kadencji (ślubowanie rady: maj 2024)
+# Po zmianie daty: python -m pipeline.run --plan  (ile pism i PDF-ów dojdzie), potem
+# przebiegi z --max-process N, aż plan pokaże zero.
+od: "2026-01-01"

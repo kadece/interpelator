@@ -1,0 +1,8 @@
+# Publiczny adres serwisu (linki og:image, kanoniczny adres strony).
+# Na razie GitHub Pages; po podpięciu domeny wpisz np. https://interpelacje.example.pl
+adres: ""
+
+# Własna domena dla GitHub Pages. Gdy ustawiona, budowa zapisuje docs/CNAME
+# (GitHub czyta z niego domenę przy publikacji z folderu /docs). Pusta = adres *.github.io.
+# Przykład: domena: "interpelacje.example.pl"
+domena: ""

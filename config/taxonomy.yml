@@ -1,0 +1,51 @@
+# Taksonomia: dzielnice i kategorie tematyczne.
+#
+# Dzielnicę wyznacza się automatycznie z położenia punktów pisma na mapie (granice
+# dzielnic z OpenStreetMap) oraz z dzielnic, które model wskazał w piśmie wprost.
+# "ulice" poniżej to tylko zapas bez modelu: nazwa dzielnicy wprost w treści.
+#
+# Kategorie: przy MISTRAL_API_KEY wybiera je model z treści pisma (OCR), zawsze
+# tylko z kluczy "tematy"; bez modelu działa słownik słów kluczowych (fragmenty słów,
+# bez polskich znaków). Listy możesz edytować; ręczne korekty per dokument: overrides.yml.
+
+ulice:
+  Bemowo: [Bemow]
+  Białołęka: [Białołęk, Bialolek]
+  Bielany: [Bielan]
+  Mokotów: [Mokotow, Mokotów]
+  Ochota: [Ochot]
+  Praga-Południe: [Praga-Połu, Pradze-Połu, Praga Połu, Praga-Polu, Praga Polu]
+  Praga-Północ: [Praga-Półn, Pradze-Półn, Praga Półn, Praga-Poln, Praga Poln]
+  Rembertów: [Rembertow, Rembertów]
+  Śródmieście: [Śródmie, Srodmie]
+  Targówek: [Targówk, Targowk, Targówek, Targowek]
+  Ursus: [Ursus]
+  Ursynów: [Ursynow, Ursynów]
+  Wawer: [Wawer, Wawrze]
+  Wesoła: [Wesoł, Wesol]
+  Wilanów: [Wilanow, Wilanów]
+  Włochy: [Włoch, Wloch]
+  Wola: [Woli , Wola ]
+  Żoliborz: [Żoliborz, Zoliborz]
+
+tematy:
+  drogi i chodniki: [ulic, jezdni, chodnik, asfalt, przejsci, rondo, skrzyzowa, nawierzchni, kraweznik, jezdnie, ztp, zdm]
+  parkowanie: [parking, parkowan, sppn, strefa platnego, miejsc postojow]
+  transport publiczny: [autobus, ztm, metro, przystan, rozklad, tramwaj, kolej, pociag, wkd, skm, linii, linia]
+  rowery i ruch pieszy: [rower, veturilo, sciezk rowerow, droga dla rowerow, pieszych]
+  zieleń i drzewa: [drzew, park, skwer, traw, zielen, krzew, sadz, laka, trawnik, wycink]
+  środowisko i klimat: [powietrz, smog, halas, klimat, ekolog, wod opadow, retencj, upal, piec, kopciuch]
+  zwierzęta: [zwierz, psy, psow, kot, schronisk, na paluchu, ptak]
+  bezpieczeństwo: [bezpieczen, oswietleni, monitoring, policj, straz miejsk, wypadk, predkosc, patrol]
+  oświata: [szkol, szkoln, przedszkol, uczni, zlob, placowk, nauczyc, edukac]
+  sport i rekreacja: [boisk, orlik, silowni, plywalni, basen, sport, rekreac]
+  kultura i zabytki: [bibliotek, dom kultury, koncert, wystaw, kulturaln, teatr, muze, zabyt, konserwator]
+  porządek i odpady: [smiec, odpad, czystosc, graffiti, porzadek, wysypisk, mpo, segregac]
+  mieszkania: [mieszkan, czynsz, wspolnot, komunaln, zgn, tbs, lokal]
+  sprawy komunalne: [kanalizacj, wodociag, mpwik, hydrant, ciepl, veolia, instalacj, sieci]
+  zdrowie: [przychodni, szpital, zdrowi, nfz, szczepi, lekarz]
+  pomoc społeczna i seniorzy: [ops, pomoc spoleczn, senior, niepelnospraw, bezdomn, opiek]
+  planowanie i inwestycje: [plan miejscow, mpzp, studium, inwestycj, przetarg, budow, deweloper, warunki zabudowy]
+  budżet i finanse: [budzet, finans, wydatk, dotacj, budzet obywatelsk, podatk, oplat]
+  administracja i spółki miejskie: [urzad, urzednik, spolk, zatrudni, wynagrodz, kontrol, procedur, regulamin]
+  inne: []

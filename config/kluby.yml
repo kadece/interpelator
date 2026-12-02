@@ -1,0 +1,50 @@
+# Kluby radnych Rady m.st. Warszawy, kadencja 2024-2029.
+# "wzorce" - poczatki slow z nazwy klubu w polu "Klub" w BIP (bez polskich znakow;
+# wzorce do 4 znakow musza byc calym slowem, np. "ko", "pis";
+# male/wielkie litery bez znaczenia). Kolor = kolor znacznika na mapie.
+# "wyklucz" - klub NIE jest przypisany, gdy pole "Klub" zawiera ktorys z tych wzorcow
+#   (nazwy klubow Lewicy zawieraja sie jedna w drugiej).
+# "bip_id" - ID kategorii klubu w wyszukiwarce BIP (python -m pipeline.run --probe-kluby).
+
+kluby:
+  KO:
+    nazwa: Klub Koalicja Obywatelska
+    kolor: "#D7263D"
+    wzorce: ["koalicj", "platforma obywatelska", "ko"]
+    bip_id: 47476
+  PiS:
+    nazwa: Klub Prawo i Sprawiedliwość
+    kolor: "#1F5FBF"
+    wzorce: ["prawo i sprawiedliwosc", "pis"]
+    bip_id: 47479
+  Lewica:
+    nazwa: Klub Lewica – Miasto Jest Nasze
+    kolor: "#8E44AD"
+    wzorce: ["lewica"]
+    wyklucz: ["razem", "wspolne jutro"]
+    bip_id: 71372200
+  Lewica-Razem:
+    nazwa: Klub Lewica – Miasto Jest Nasze – Razem
+    kolor: "#B0185E"
+    wzorce: ["razem"]
+    bip_id: 1638969
+  Lewica-WJ:
+    nazwa: Klub Lewica – Miasto Jest Nasze – Wspólne Jutro
+    kolor: "#0E8C7F"
+    wzorce: ["wspolne jutro"]
+    bip_id: 84041332
+  niezrzeszeni:
+    nazwa: Radni niezrzeszeni
+    kolor: "#8A8F98"
+    wzorce: ["niezrzesz"]
+    bip_id: 47482
+
+# Radni z nierozpoznanym klubem (blad parsowania albo brak pola w BIP)
+inne:
+  nazwa: Klub nierozpoznany
+  kolor: "#C9CDD3"
+
+# Sposob pobierania z BIP:
+#   wszystkie - jedno przejscie wyszukiwarki bez filtra klubu (domyslnie),
+#   per_klub  - osobne przejscie dla kazdego klubu z ustawionym bip_id.
+pobieranie: wszystkie
