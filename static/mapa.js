@@ -62,6 +62,23 @@
   }
   function clubColor(code) { return (CLUBS[code] || CLUBS.inne || { kolor: "#888" }).kolor; }
   function clubLabel(code) { return code === "inne" ? "niezrzeszeni i inni" : code; }
+  // klub radnego = klub, w ktorym podpisal najwiecej pism (na wypadek zmiany klubu w kadencji)
+  var RADNY_CLUB = null;
+  function radnyClubOf(name) {
+    if (!RADNY_CLUB) {
+      RADNY_CLUB = {};
+      var votes = {};
+      docs.forEach(function (d) {
+        var code = (d.kluby || ["inne"])[0];
+        (d.radni || []).forEach(function (n) { (votes[n] = votes[n] || {})[code] = (votes[n][code] || 0) + 1; });
+      });
+      Object.keys(votes).forEach(function (n) {
+        RADNY_CLUB[n] = Object.keys(votes[n]).sort(function (a, b) { return votes[n][b] - votes[n][a]; })[0] || "inne";
+      });
+    }
+    return RADNY_CLUB[name] || "inne";
+  }
+  function radnyClubLabel(code) { return code === "inne" ? "bez klubu" : code; }
   function typeOf(doc) { return TYPES.indexOf(doc.typ) >= 0 ? doc.typ : "interpelacja"; }
   function cap(text) { text = String(text || ""); return text.charAt(0).toUpperCase() + text.slice(1); }
   function answered(doc) { return doc.status === "udzielono"; }
@@ -168,7 +185,7 @@
 
   function statValues(doc, key) {
     if (key === "klub") return doc.kluby;
-    if (key === "msi") return doc.msi || [];
+    if (key === "msi") return (doc.msi && doc.msi.length) ? doc.msi : ["Ogólne"];
     if (key === "kat") return doc.tem || [];
     if (key === "radny") return doc.radni || [];
     if (key === "miejsca") {
@@ -196,8 +213,18 @@
     box.innerHTML = entries.map(function (entry) {
       var label = key === "klub" ? clubLabel(entry[0]) : entry[0];
       var share = Math.round(100 * entry[1] / total);
-      var color = key === "klub" ? ' style="--bar:' + clubColor(entry[0]) + '"' : "";
-      var full = key === "klub" && CLUBS[entry[0]] ? CLUBS[entry[0]].nazwa : label;
+      var color = "";
+      var full = label;
+      if (key === "klub") {
+        color = ' style="--bar:' + clubColor(entry[0]) + '"';
+        full = CLUBS[entry[0]] ? CLUBS[entry[0]].nazwa : label;
+      }
+      if (key === "radny") {
+        var rc = radnyClubOf(entry[0]);
+        label = entry[0] + " (" + radnyClubLabel(rc) + ")";
+        color = ' style="--bar:' + clubColor(rc) + '"';
+        full = entry[0] + " — " + (CLUBS[rc] ? CLUBS[rc].nazwa : rc);
+      }
       return '<button type="button" class="bar-row" data-key="' + key + '" data-value="' + esc(entry[0]) + '"' +
         (key !== "miejsca" ? ' aria-pressed="' + isActive(key, entry[0]) + '"' : "") +
         ' aria-label="' + esc(full + ": " + entry[1] + " pism (" + share + "%)") + '"' +
@@ -312,7 +339,11 @@
 
   function matches(doc, skip) {
     if (skip !== "klub" && state.klub.length && !doc.kluby.some(function (c) { return state.klub.indexOf(c) >= 0; })) return false;
-    if (skip !== "msi" && state.msi.length && !(doc.msi || []).some(function (m) { return state.msi.indexOf(m) >= 0; })) return false;
+    if (skip !== "msi" && state.msi.length) {
+      var docMsi = doc.msi || [];
+      // "Ogólne" = pisma bez dzielnicy (zbiorczy znacznik przy pl. Bankowym)
+      if (!state.msi.some(function (m) { return m === "Ogólne" ? docMsi.length === 0 : docMsi.indexOf(m) >= 0; })) return false;
+    }
     if (skip !== "kat" && state.kat.length && !(doc.tem || []).some(function (k) { return state.kat.indexOf(k) >= 0; })) return false;
     if (state.typ.length && state.typ.indexOf(typeOf(doc)) < 0) return false;
     if (state.status.length) {
@@ -576,9 +607,11 @@
     var collator = new Intl.Collator("pl", { sensitivity: "base" });
     var select = document.getElementById("f-radny");
     Object.keys(counts).sort(collator.compare).forEach(function (name) {
+      var club = radnyClubOf(name);
       var option = document.createElement("option");
       option.value = name;
-      option.textContent = name + " (" + counts[name] + ")";
+      option.textContent = name + " (" + radnyClubLabel(club) + ", " + counts[name] + ")";
+      option.style.color = clubColor(club);
       select.appendChild(option);
     });
   }
