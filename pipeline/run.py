@@ -79,16 +79,16 @@ def _needs_ocr_odpowiedz(document: dict) -> bool:
                 and document.get("pdf_odpowiedz_url"))
 
 
-def _needs_paid_work(document: dict) -> bool:
-    """Czy pismo czeka na płatny etap (OCR albo model)."""
+def _needs_paid_work(document: dict, with_geo: bool = True) -> bool:
+    """Czy pismo czeka na płatny etap (OCR albo model). with_geo=False: bez etapu miejsc."""
     return (_needs_ocr_pismo(document) or _needs_ocr_odpowiedz(document)
             or not document.get("tematy_llm_proba")
-            or document.get("lok_wzmianki_zrodlo") != "llm"
+            or (with_geo and document.get("lok_wzmianki_zrodlo") != "llm")
             or document.get("podsumowanie_pismo") is None
             or (document.get("status") == "udzielono" and not document.get("podsumowanie_odpowiedz")))
 
 
-def select_paid(documents: list, scope_ids=None, max_process=None) -> set:
+def select_paid(documents: list, scope_ids=None, max_process=None, with_geo: bool = True) -> set:
     """ID pism, dla których w tym przebiegu wolno wołać OCR i model (płatne).
 
     scope_ids  - tylko te pisma (np. próbka z --max-docs); None = cała baza,
@@ -98,18 +98,18 @@ def select_paid(documents: list, scope_ids=None, max_process=None) -> set:
     candidates = [d for d in documents if scope_ids is None or d["id"] in scope_ids]
     candidates.sort(key=lambda d: (kluby.iso_date(d.get("data")) or "", d.get("id") or ""), reverse=True)
     if max_process is not None:
-        candidates = [d for d in candidates if _needs_paid_work(d)][:max_process]
+        candidates = [d for d in candidates if _needs_paid_work(d, with_geo)][:max_process]
     return {d["id"] for d in candidates}
 
 
-def paid_plan(documents: list, paid_ids: set) -> dict:
+def paid_plan(documents: list, paid_ids: set, with_geo: bool = True) -> dict:
     """Szacunek płatnej pracy: liczba PDF-ów do OCR i pism do modelu."""
     chosen = [d for d in documents if d["id"] in paid_ids]
     return {
         "pisma": len(chosen),
         "ocr_pism": sum(1 for d in chosen if _needs_ocr_pismo(d)),
         "ocr_odpowiedzi": sum(1 for d in chosen if _needs_ocr_odpowiedz(d)),
-        "do_modelu": sum(1 for d in chosen if _needs_paid_work(d)),
+        "do_modelu": sum(1 for d in chosen if _needs_paid_work(d, with_geo)),
     }
 
 
@@ -262,6 +262,8 @@ def _main() -> None:
     parser.add_argument("--build-only", action="store_true", help="tylko przebudowa stron (bez BIP)")
     parser.add_argument("--relocate", action="store_true", help="bez BIP: ponowna lokalizacja i przebudowa stron")
     parser.add_argument("--refresh-geo", action="store_true", help="pobierz na nowo granice/ulice/adresy z OSM")
+    parser.add_argument("--no-geo", action="store_true",
+                        help="bez slownika OSM i lokalizacji (np. gdy Overpass nie dziala); miejsca w kolejnym przebiegu")
     parser.add_argument("--probe-kluby", action="store_true", help="wypisz ID kategorii klubow z wyszukiwarki BIP")
     args = parser.parse_args()
     config.load_secrets()
@@ -281,7 +283,8 @@ def _main() -> None:
 
     if args.refresh_geo:
         gazetteer.refresh()
-    gaz_data = gazetteer.load(refresh_if_stale=not (args.build_only or args.relocate or args.plan))
+    gaz_data = None if args.no_geo else gazetteer.load(
+        refresh_if_stale=not (args.build_only or args.relocate or args.plan))
     gaz = geo.Gazetteer(gaz_data, geo.load_places_cfg()) if gaz_data else None
 
     if args.build_only or args.relocate:
@@ -315,7 +318,7 @@ def _main() -> None:
     if args.plan:
         known = list(catalog.values())
         new = [e for e in listing if e["id"] not in catalog]
-        plan = paid_plan(known, select_paid(known, scope_ids, args.max_process))
+        plan = paid_plan(known, select_paid(known, scope_ids, args.max_process, not args.no_geo), not args.no_geo)
         print("PLAN (bez kosztow): nowych pism z BIP: %d (ich PDF-y dojda do OCR)" % len(new))
         print("  z bazy: pism z platnym etapem: %(pisma)d, OCR pism: %(ocr_pism)d, "
               "OCR odpowiedzi: %(ocr_odpowiedzi)d, do modelu: %(do_modelu)d" % plan)
@@ -355,8 +358,8 @@ def _main() -> None:
     for document in documents:
         kluby.assign(document, clubs_cfg, radni_cfg)
 
-    paid_ids = select_paid(documents, scope_ids, args.max_process)
-    plan = paid_plan(documents, paid_ids)
+    paid_ids = select_paid(documents, scope_ids, args.max_process, not args.no_geo)
+    plan = paid_plan(documents, paid_ids, not args.no_geo)
     print("Platny etap: %(pisma)d pism, OCR pism: %(ocr_pism)d, OCR odpowiedzi: %(ocr_odpowiedzi)d, "
           "do modelu: %(do_modelu)d" % plan, flush=True)
 

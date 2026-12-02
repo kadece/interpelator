@@ -25,7 +25,7 @@ TOPICS = [
 def main(target: str) -> None:
     out = Path(target)
     config.SITE_DIR = out
-    config.MAP_DIR = out / "mapa"
+    config.MAP_DIR = out
     gaz = geo.Gazetteer(FAKE, {"pomijaj": [{"ulica": "Plac Czerwca 1976 r.", "numer": "1"}]})
     random.seed(4)
     # nazwiska celowo zmyślone - dane demo nie mogą udawać prawdziwych pism
@@ -51,7 +51,7 @@ def main(target: str) -> None:
         kluby.assign(document, clubs_cfg, [])
         geo.locate(document, gaz, use_llm=False)
         documents.append(document)
-    build.build_site(documents, [], clubs_cfg, FAKE)
+    build.build_site(documents, clubs_cfg, FAKE)
     print("Zbudowano %d dokumentow w %s (na mapie: %d)" % (
         len(documents), out, sum(1 for d in documents if d["lokalizacje"])))
 

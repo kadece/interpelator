@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa interpelacji — Rada m.st. Warszawy 2024–2029</title>
+<meta name="description" content="Interpelacje i zapytania radnych Rady m.st. Warszawy (kadencja 2024–2029) na mapie: autor, klub, dzielnica, data, streszczenie pytania i odpowiedzi, link do BIP.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mapa interpelacji — Rada m.st. Warszawy">
+<meta property="og:description" content="Interpelacje i zapytania radnych Rady m.st. Warszawy (kadencja 2024–2029) na mapie, z filtrami i statystykami.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
+<link rel="stylesheet" href="mapa.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="panel" id="panel">
+    <header class="panel-head">
+      <h1>Interpelacje na mapie</h1>
+      <p class="sub">Rada m.st. Warszawy · kadencja 2024–2029 · pisma od 07.01.2026 · <span id="stan">…</span></p>
+      <button class="panel-toggle" id="panel-toggle" type="button" aria-expanded="true" aria-controls="panel-body">Ukryj panel</button>
+    </header>
+
+    <div class="panel-body" id="panel-body">
+      <section class="filters" aria-label="Filtry">
+        <input id="q" type="search" placeholder="Szukaj: ulica, temat, kategoria, radny…" aria-label="Szukaj">
+
+        <fieldset class="group">
+          <legend>Klub</legend>
+          <div class="chips" id="f-klub">
+            <button type="button" class="chip club-chip" data-value="KO" style="--c: #D7263D" title="Klub Koalicja Obywatelska">
+              <span class="dot"></span>KO <span class="n" data-count="KO"></span>
+            </button>
+            <button type="button" class="chip club-chip" data-value="PiS" style="--c: #1F5FBF" title="Klub Prawo i Sprawiedliwość">
+              <span class="dot"></span>PiS <span class="n" data-count="PiS"></span>
+            </button>
+            <button type="button" class="chip club-chip" data-value="Lewica" style="--c: #8E44AD" title="Klub Lewica – Miasto Jest Nasze">
+              <span class="dot"></span>Lewica <span class="n" data-count="Lewica"></span>
+            </button>
+            <button type="button" class="chip club-chip" data-value="Lewica-WJ" style="--c: #0E8C7F" title="Klub Lewica – Miasto Jest Nasze – Wspólne Jutro">
+              <span class="dot"></span>Lewica-WJ <span class="n" data-count="Lewica-WJ"></span>
+            </button>
+            <button type="button" class="chip club-chip" data-value="niezrzeszeni" style="--c: #8A8F98" title="Radni niezrzeszeni">
+              <span class="dot"></span>niezrzeszeni <span class="n" data-count="niezrzeszeni"></span>
+            </button>
+            <button type="button" class="chip club-chip" data-value="inne" style="--c: #C9CDD3" title="Klub nierozpoznany">
+              <span class="dot"></span>inni <span class="n" data-count="inne"></span>
+            </button>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>Dzielnica</legend>
+          <div class="chips chips-small" id="f-msi">
+            <button type="button" class="chip" data-value="Bemowo">Bemowo <span class="n" data-count-msi="Bemowo"></span></button>
+            <button type="button" class="chip" data-value="Białołęka">Białołęka <span class="n" data-count-msi="Białołęka"></span></button>
+            <button type="button" class="chip" data-value="Bielany">Bielany <span class="n" data-count-msi="Bielany"></span></button>
+            <button type="button" class="chip" data-value="Mokotów">Mokotów <span class="n" data-count-msi="Mokotów"></span></button>
+            <button type="button" class="chip" data-value="Ochota">Ochota <span class="n" data-count-msi="Ochota"></span></button>
+            <button type="button" class="chip" data-value="Praga-Południe">Praga-Południe <span class="n" data-count-msi="Praga-Południe"></span></button>
+            <button type="button" class="chip" data-value="Praga-Północ">Praga-Północ <span class="n" data-count-msi="Praga-Północ"></span></button>
+            <button type="button" class="chip" data-value="Rembertów">Rembertów <span class="n" data-count-msi="Rembertów"></span></button>
+            <button type="button" class="chip" data-value="Śródmieście">Śródmieście <span class="n" data-count-msi="Śródmieście"></span></button>
+            <button type="button" class="chip" data-value="Targówek">Targówek <span class="n" data-count-msi="Targówek"></span></button>
+            <button type="button" class="chip" data-value="Ursus">Ursus <span class="n" data-count-msi="Ursus"></span></button>
+            <button type="button" class="chip" data-value="Ursynów">Ursynów <span class="n" data-count-msi="Ursynów"></span></button>
+            <button type="button" class="chip" data-value="Wawer">Wawer <span class="n" data-count-msi="Wawer"></span></button>
+            <button type="button" class="chip" data-value="Wesoła">Wesoła <span class="n" data-count-msi="Wesoła"></span></button>
+            <button type="button" class="chip" data-value="Wilanów">Wilanów <span class="n" data-count-msi="Wilanów"></span></button>
+            <button type="button" class="chip" data-value="Włochy">Włochy <span class="n" data-count-msi="Włochy"></span></button>
+            <button type="button" class="chip" data-value="Wola">Wola <span class="n" data-count-msi="Wola"></span></button>
+            <button type="button" class="chip" data-value="Żoliborz">Żoliborz <span class="n" data-count-msi="Żoliborz"></span></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>Kategoria</legend>
+          <div class="chips chips-small" id="f-kat">
+            <button type="button" class="chip" data-value="drogi i chodniki">drogi i chodniki <span class="n" data-count-kat="drogi i chodniki"></span></button>
+            <button type="button" class="chip" data-value="parkowanie">parkowanie <span class="n" data-count-kat="parkowanie"></span></button>
+            <button type="button" class="chip" data-value="transport publiczny">transport publiczny <span class="n" data-count-kat="transport publiczny"></span></button>
+            <button type="button" class="chip" data-value="rowery i ruch pieszy">rowery i ruch pieszy <span class="n" data-count-kat="rowery i ruch pieszy"></span></button>
+            <button type="button" class="chip" data-value="zieleń i drzewa">zieleń i drzewa <span class="n" data-count-kat="zieleń i drzewa"></span></button>
+            <button type="button" class="chip" data-value="środowisko i klimat">środowisko i klimat <span class="n" data-count-kat="środowisko i klimat"></span></button>
+            <button type="button" class="chip" data-value="zwierzęta">zwierzęta <span class="n" data-count-kat="zwierzęta"></span></button>
+            <button type="button" class="chip" data-value="bezpieczeństwo">bezpieczeństwo <span class="n" data-count-kat="bezpieczeństwo"></span></button>
+            <button type="button" class="chip" data-value="oświata">oświata <span class="n" data-count-kat="oświata"></span></button>
+            <button type="button" class="chip" data-value="sport i rekreacja">sport i rekreacja <span class="n" data-count-kat="sport i rekreacja"></span></button>
+            <button type="button" class="chip" data-value="kultura i zabytki">kultura i zabytki <span class="n" data-count-kat="kultura i zabytki"></span></button>
+            <button type="button" class="chip" data-value="porządek i odpady">porządek i odpady <span class="n" data-count-kat="porządek i odpady"></span></button>
+            <button type="button" class="chip" data-value="mieszkania">mieszkania <span class="n" data-count-kat="mieszkania"></span></button>
+            <button type="button" class="chip" data-value="sprawy komunalne">sprawy komunalne <span class="n" data-count-kat="sprawy komunalne"></span></button>
+            <button type="button" class="chip" data-value="zdrowie">zdrowie <span class="n" data-count-kat="zdrowie"></span></button>
+            <button type="button" class="chip" data-value="pomoc społeczna i seniorzy">pomoc społeczna i seniorzy <span class="n" data-count-kat="pomoc społeczna i seniorzy"></span></button>
+            <button type="button" class="chip" data-value="planowanie i inwestycje">planowanie i inwestycje <span class="n" data-count-kat="planowanie i inwestycje"></span></button>
+            <button type="button" class="chip" data-value="budżet i finanse">budżet i finanse <span class="n" data-count-kat="budżet i finanse"></span></button>
+            <button type="button" class="chip" data-value="administracja i spółki miejskie">administracja i spółki miejskie <span class="n" data-count-kat="administracja i spółki miejskie"></span></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>Rodzaj</legend>
+          <div class="chips" id="f-typ">
+            <button type="button" class="chip" data-value="interpelacja"><span class="shape s-circle"></span>interpelacja</button>
+            <button type="button" class="chip" data-value="zapytanie"><span class="shape s-square"></span>zapytanie</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="group">
+          <legend>Odpowiedź</legend>
+          <div class="chips" id="f-status">
+            <button type="button" class="chip" data-value="udzielono">udzielona</button>
+            <button type="button" class="chip" data-value="brak">bez odpowiedzi</button>
+          </div>
+        </fieldset>
+
+        <div class="row">
+          <label class="field">Radny
+            <select id="f-radny"><option value="">wszyscy</option></select>
+          </label>
+        </div>
+        <div class="row">
+          <label class="field">Od <input type="month" id="f-od"></label>
+          <label class="field">Do <input type="month" id="f-do"></label>
+        </div>
+        <label class="check"><input type="checkbox" id="f-bez"> pokaż na liście także pisma bez miejsca</label>
+        <button type="button" class="link" id="clear">Wyczyść filtry</button>
+      </section>
+
+      <details class="stats" id="stats">
+        <summary>Statystyki <span class="stats-sum" id="stats-sum"></span></summary>
+        <div class="stats-body" id="stats-body">
+          <p class="stats-note">Liczone dla pism pasujących do filtrów (także tych bez miejsca na mapie). Kliknij słupek, aby zawęzić filtr.</p>
+          <figure class="chart">
+            <figcaption>Pisma w czasie <span class="sub">· miesięcznie</span></figcaption>
+            <div class="cols" id="chart-time"></div>
+            <div class="cols-axis" id="chart-time-axis"></div>
+          </figure>
+          <figure class="chart"><figcaption>Klub</figcaption><div class="bars" id="chart-klub"></div></figure>
+          <figure class="chart"><figcaption>Dzielnica</figcaption><div class="bars" id="chart-msi"></div></figure>
+          <figure class="chart" id="chart-kat-box"><figcaption>Kategoria <span class="sub">· 10 najczęstszych</span></figcaption><div class="bars" id="chart-kat"></div></figure>
+          <figure class="chart"><figcaption>Radny <span class="sub">· 10 najaktywniejszych</span></figcaption><div class="bars" id="chart-radny"></div></figure>
+          <figure class="chart"><figcaption>Najczęstsze miejsca</figcaption><div class="bars" id="chart-miejsca"></div></figure>
+          <div class="tip" id="tip" role="tooltip" hidden></div>
+        </div>
+      </details>
+
+      <p class="count" id="count" aria-live="polite">Wczytywanie…</p>
+      <p class="only-bez" id="only-bez" hidden>Lista: tylko pisma bez wskazanego miejsca (przy pl. Bankowym). <button type="button" class="link" id="only-bez-off">Pokaż wszystkie</button></p>
+      <ol class="list" id="list"></ol>
+      <footer class="panel-foot">
+        Serwis nieoficjalny. Dane z <a href="https://bip.warszawa.pl/web/rada-warszawy/interpelacje-zapytania-rada-warszawy" rel="noopener" target="_blank">BIP m.st. Warszawy</a>, aktualizowane co tydzień. Mapa: © autorzy <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a>.
+        Streszczenia generuje automatycznie model językowy, a położenie punktów jest wyznaczane automatycznie z treści pism.
+        W obu przypadkach rozstrzyga dokument w BIP.
+        Pisma bez wskazanego miejsca (sprawy całego miasta albo całej dzielnicy) są zebrane w jednym znaczniku przy siedzibie Rady, pl. Bankowy. Gdy podana jest sama ulica, punkt stoi w połowie jej długości.
+        Dzielnica wynika z położenia punktu albo z treści pisma; pismo o samej ulicy należy do dzielnic, przez które ta ulica biegnie.
+        Kategorie przypisuje automatycznie model językowy na podstawie treści pisma.
+      </footer>
+    </div>
+
+  </aside>
+
+  <main class="map-wrap">
+    <div id="map" role="region" aria-label="Mapa Warszawy z interpelacjami"></div>
+    <div class="legend" id="legend" aria-hidden="true">
+<span><i style="background: #D7263D"></i>KO</span><span><i style="background: #1F5FBF"></i>PiS</span><span><i style="background: #8E44AD"></i>Lewica</span><span><i style="background: #0E8C7F"></i>Lewica-WJ</span><span><i style="background: #8A8F98"></i>niezrzeszeni</span><span><i style="background: #C9CDD3"></i>inni</span>      <span class="sep"></span>
+      <span><b class="shape s-circle"></b>interpelacja</span>
+      <span><b class="shape s-square"></b>zapytanie</span>
+      <span><b class="shape s-circle approx"></b>orientacyjnie</span>
+      <span><b class="urzad-key"></b>bez miejsca (zbiorczo przy pl. Bankowym)</span>
+    </div>
+  </main>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
+<script src="mapa.js"></script>
+</body>
+</html>
