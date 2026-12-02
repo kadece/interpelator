@@ -12,10 +12,10 @@ Baza obejmuje pisma od daty z `config/zakres.yml` (pole `od`). Start: **rok 2026
 
 | krok | `od` | pism (ok.) | koszt Mistrala (ok.) |
 |---|---|---|---|
-| 1 | `2026-01-01` | 740 | 10–15 € |
-| 2 | `2025-07-01` | 450 | 6–9 € |
-| 3 | `2025-01-01` | 450 | 6–9 € |
-| 4 | `2024-05-01` | 650 | 9–13 € |
+| 1 | `2026-01-01` | 748 | ok. 17 € (faktycznie, XII 2026) |
+| 2 | `2025-07-01` | 450 | ok. 10 € |
+| 3 | `2025-01-01` | 450 | ok. 10 € |
+| 4 | `2024-05-01` | 650 | ok. 15 € |
 
 Każdy krok: zmień `od`, uruchom `python -m pipeline.run --plan` (bez kosztów), potem przebiegi `--max-process 100`, aż plan pokaże zero. Automat tygodniowy (`--max-process 60`) dokończy resztę sam, po 60 pism na tydzień.
 
