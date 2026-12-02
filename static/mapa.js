@@ -16,6 +16,20 @@
   var state = emptyState();
   var msiLayers = {};
   var map, cluster, markers = {};
+  // jedna interpelacja może mieć wiele punktów - przy fokusie podświetlamy wszystkie
+  var highlighted = null;
+  function setHighlight(id) {
+    if (highlighted === id) return;
+    if (highlighted) (markers[highlighted] || []).forEach(function (m) {
+      var el = m.getElement && m.getElement();
+      if (el) el.classList.remove("mk-hl");
+    });
+    highlighted = id || null;
+    if (highlighted) (markers[highlighted] || []).forEach(function (m) {
+      var el = m.getElement && m.getElement();
+      if (el) el.classList.add("mk-hl");
+    });
+  }
   var LIST_STEP = 200;
   function popupWidth() { return Math.max(220, Math.min(340, window.innerWidth - 70)); }
   var listLimit = LIST_STEP;
@@ -185,7 +199,12 @@
 
   function statValues(doc, key) {
     if (key === "klub") return doc.kluby;
-    if (key === "msi") return (doc.msi && doc.msi.length) ? doc.msi : ["Ogólne"];
+    if (key === "msi") {
+      // jedno pismo = jedna dzielnica w statystyce, nawet gdy ma tam wiele punktów
+      var seen = {}, out = [];
+      (doc.msi || []).forEach(function (m) { if (!seen[m]) { seen[m] = 1; out.push(m); } });
+      return out.length ? out : ["Ogólne"];
+    }
     if (key === "kat") return doc.tem || [];
     if (key === "radny") return doc.radni || [];
     if (key === "miejsca") {
@@ -375,6 +394,7 @@
     var onMap = filtered.filter(function (d) { return d.pts.length; });
 
     cluster.clearLayers();
+    setHighlight(null);
     var layers = [];
     onMap.forEach(function (doc) { layers = layers.concat(markers[doc.id] || []); });
     cluster.addLayers(layers);
@@ -392,7 +412,8 @@
       var tally = {};
       docs.forEach(function (d) {
         if (!matches(d, pair[0])) return;
-        (d[pair[1]] || []).forEach(function (v) { tally[v] = (tally[v] || 0) + 1; });
+        var seen = {};
+        (d[pair[1]] || []).forEach(function (v) { if (!seen[v]) { seen[v] = 1; tally[v] = (tally[v] || 0) + 1; } });
       });
       Array.prototype.forEach.call(document.querySelectorAll("[data-count-" + pair[0] + "]"), function (el) {
         el.textContent = tally[el.getAttribute("data-count-" + pair[0])] || 0;
@@ -448,7 +469,7 @@
     return L.divIcon({
       className: "urzad",
       html: '<div class="urzad-pin" title="Pisma bez wskazanego miejsca"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">' +
-        '<path d="M12 2 2 7v2h20V7L12 2Zm-7 9v7H3v3h18v-3h-2v-7h-3v7h-2.5v-7h-3v7H8v-7H5Z" fill="currentColor"/></svg>' +
+        '<path d="M12 2.2a2.5 2.5 0 0 0-2.5 2.5A2.5 2.5 0 0 0 12 7.2a2.5 2.5 0 0 0 2.5-2.5A2.5 2.5 0 0 0 12 2.2Zm-1.3 5.9h2.6c.5 1.8 1.6 3.1 3.2 3.9l-.8 1.8a7.9 7.9 0 0 1-2.3-2 7.9 7.9 0 0 1-2.3 2l-.8-1.8c1.6-.8 2.7-2.1 3.2-3.9ZM12 14.6c-1.1 1.4-2.6 2.4-4.6 2.8l.6 1.9c2.3-.5 4.1-1.8 5-3.7h-1Zm0 0h1c.9 1.9 2.7 3.2 5 3.7l.6-1.9c-2-.4-3.5-1.4-4.6-2.8Z" fill="currentColor"/></svg>' +
         '<span class="urzad-n">' + n + "</span></div>",
       iconSize: [44, 44], iconAnchor: [22, 22], popupAnchor: [0, -20]
     });
@@ -489,6 +510,7 @@
   function focusDoc(id, fromHash) {
     var doc = byId[id];
     if (!doc) return;
+    setHighlight(id);
     var layer = (markers[id] || [])[0];
     if (!layer) {
       // pismo bez miejsca: okienko przy urzędzie
@@ -627,6 +649,7 @@
         });
         marker.bindPopup(function () { return popupHtml(doc, index); }, { maxWidth: popupWidth(), autoPanPadding: [12, 12] });
         marker.on("popupopen", function () {
+          setHighlight(doc.id);
           var item = document.querySelector('.item[data-id="' + doc.id + '"]');
           Array.prototype.forEach.call(document.querySelectorAll(".item.focus"), function (el) { el.classList.remove("focus"); });
           if (item) { item.classList.add("focus"); item.scrollIntoView({ block: "nearest" }); }

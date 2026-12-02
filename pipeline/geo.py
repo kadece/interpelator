@@ -176,6 +176,12 @@ def _closest_points(a, b, c, d):
 
 # -------------------------------------------------------------- indeks ------
 
+# Wesoła ma wiele ulic o nazwach takich samych jak w innych dzielnicach (Kościuszki,
+# Cierlicka, Regulska...). Reguła: jeśli pismo nie wspomina wprost o Wesołej, ulica
+# nie jest w Wesołej - bierzemy odcinki spoza tej dzielnicy.
+AMBIGUOUS_DUPLICATE_MSI = ("Wesoła",)
+
+
 class Gazetteer:
     def __init__(self, data: dict, places_cfg: dict = None):
         self.version = data.get("wersja", "?")
@@ -267,15 +273,17 @@ class Gazetteer:
             for r in item[1] for i in range(len(r) - 1)))
         return best[0]
 
-    def msi_for_street(self, key: str) -> list:
+    def msi_for_street(self, key: str, exclude_msi=()) -> list:
         """Dzielnice, przez które biegnie ulica (wg udziału długości w mieście)."""
-        if key not in self._msi_street_cache:
-            self._msi_street_cache[key] = self._msi_for_street(key)
-        return list(self._msi_street_cache[key])
 
-    def _msi_for_street(self, key: str) -> list:
+        cache_key = (key, tuple(exclude_msi))
+        if cache_key not in self._msi_street_cache:
+            self._msi_street_cache[cache_key] = self._msi_for_street(key, exclude_msi)
+        return list(self._msi_street_cache[cache_key])
+
+    def _msi_for_street(self, key: str, exclude_msi=()) -> list:
         shares = {}
-        for a, b in self.relevant_segments(key):
+        for a, b in self.relevant_segments(key, exclude_msi=exclude_msi):
             name = self.msi_at(((a[0] + b[0]) / 2, (a[1] + b[1]) / 2))
             if name:
                 shares[name] = shares.get(name, 0.0) + math.hypot(b[0] - a[0], b[1] - a[1])
@@ -327,7 +335,7 @@ class Gazetteer:
                 found.append(name)
         return found
 
-    def msi_for_points(self, points: list, hints=()) -> list:
+    def msi_for_points(self, points: list, hints=(), exclude_msi=()) -> list:
         found = []
         # gdy pismo wskazuje konkretne miejsce (obiekt, adres, skrzyżowanie), obszar wynika
         # z niego; sama ulica ("od strony ul. X") nie dokłada obszarów, przez które biegnie
@@ -338,7 +346,7 @@ class Gazetteer:
                 continue
             if point.get("precyzja") == "ulica":
                 key = self.match_street(point.get("nazwa") or "")
-                names = self.msi_for_street(key) if key else []
+                names = self.msi_for_street(key, exclude_msi=exclude_msi) if key else []
             elif point.get("precyzja") == "obszar":
                 names = [self.msi_by_name(point.get("nazwa") or "")]
             elif point.get("precyzja") == "skrzyzowanie":
@@ -442,28 +450,34 @@ class Gazetteer:
             return scored[0][1]
         return None
 
-    def relevant_segments(self, key: str, tolerance=None) -> list:
+    def relevant_segments(self, key: str, tolerance=None, exclude_msi=()) -> list:
         """Odcinki ulicy w Warszawie (dla wyjątków: także tuż za granicą)."""
-        cache_key = (key, tolerance)
+        cache_key = (key, tolerance, tuple(exclude_msi))
         if cache_key not in self._segments_cache:
-            self._segments_cache[cache_key] = self._relevant_segments(key, tolerance)
+            self._segments_cache[cache_key] = self._relevant_segments(key, tolerance, exclude_msi)
         return self._segments_cache[cache_key]
 
-    def _relevant_segments(self, key: str, tolerance=None) -> list:
+    def _relevant_segments(self, key: str, tolerance=None, exclude_msi=()) -> list:
         segments = []
         for line in self.streets.get(key, {}).get("linie", []):
             for index in range(len(line) - 1):
                 a, b = line[index], line[index + 1]
                 middle = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
-                if self.allowed(middle, (key,), tolerance):
-                    segments.append((a, b))
+                if not self.allowed(middle, (key,), tolerance):
+                    continue
+                # reguła dzielnic z duplikatami nazw ulic (Wesoła): bez wzmianki w piśmie
+                # odcinki w tej dzielnicy nie biorą udziału w wyborze punktu
+                if exclude_msi and self.msi_at(middle) in exclude_msi:
+                    continue
+                segments.append((a, b))
         return segments
 
-    def street_midpoint(self, key: str):
+    def street_midpoint(self, key: str, exclude_msi=()):
         """Punkt w połowie długości ulicy (na jej osi)."""
-        if key in self._midpoints:
-            return self._midpoints[key]
-        segments = self.relevant_segments(key)
+        cache_key = (key, tuple(exclude_msi))
+        if cache_key in self._midpoints:
+            return self._midpoints[cache_key]
+        segments = self.relevant_segments(key, exclude_msi=exclude_msi)
         result = None
         if segments:
             # porządkujemy odcinki wzdłuż głównego kierunku ulicy
@@ -486,12 +500,13 @@ class Gazetteer:
                 walked += length
             if result is None:
                 result = ordered[-1][1]
-        self._midpoints[key] = result
+        self._midpoints[cache_key] = result
         return result
 
-    def intersection(self, key1: str, key2: str):
+    def intersection(self, key1: str, key2: str, exclude_msi=()):
         tolerance = self.crossing_tolerance(key1, key2)
-        first, second = self.relevant_segments(key1, tolerance), self.relevant_segments(key2, tolerance)
+        first, second = (self.relevant_segments(key1, tolerance, exclude_msi),
+                         self.relevant_segments(key2, tolerance, exclude_msi))
         best = None
         for a, b in first:
             for c, d in second:
@@ -505,15 +520,17 @@ class Gazetteer:
             return best[1]
         return None
 
-    def address(self, key: str, number: str):
+    def address(self, key: str, number: str, exclude_msi=()):
         """(punkt, dokladny?) dla ulicy i numeru."""
         exact = self.addresses.get((key, number_key(number)))
-        if exact:
+        if exact and not (exclude_msi and self.msi_at(exact) in exclude_msi):
             return exact, True
         value = _number_int(number)
         if value is None:
             return None, False
-        same_parity = [n for n in self.numbers.get(key, []) if n[0] % 2 == value % 2]
+        same_parity = [n for n in self.numbers.get(key, [])
+                       if n[0] % 2 == value % 2
+                       and not (exclude_msi and self.msi_at(n[2]) in exclude_msi)]
         if not same_parity:
             return None, False
         nearest = min(same_parity, key=lambda n: abs(n[0] - value))
@@ -618,6 +635,57 @@ def load_places_cfg() -> dict:
 
 # ------------------------------------------------------- wzmianki z tekstu ---
 
+# Nagłówek każdego pisma radnego zawiera adres do korespondencji (Al. Jerozolimskie 44)
+# i siedzibę (pl. Defilad 1, pl. Bankowy 3/5, ul. Senatorska) - model potrafi to wziąć
+# za miejsce sprawy. Te linijki usuwamy z tekstu przed wysyłką do modelu, a przy
+# rozwiązywaniu wzmianek odrzucamy wzmianki bez oparcia w treści poza nagłówkiem.
+_LETTERHEAD_LINE = re.compile(
+    r"adres do korespondencji|jerozolimskie\s*44|defilad\s*1\b|bankowy\s*3\s*/?\s*5|"
+    r"senatorska\s*\d|00-024\s*warszawa|00-901\s*warszawa",
+    re.IGNORECASE,
+)
+
+
+def strip_letterhead(text: str) -> str:
+    return "\n".join(line for line in (text or "").splitlines() if not _LETTERHEAD_LINE.search(line))
+
+
+def _tokens_in(text: str, tokens: set) -> bool:
+    return all(any(_stem_match(token, word) for word in tokens) for token in text.split())
+
+
+def filter_letterhead_mentions(document: dict, mentions: list) -> list:
+    """Odrzuca wzmianki, których nazwa występuje w piśmie tylko w linijkach nagłówka.
+
+    Nagłówek każdego pisma zawiera adres do korespondencji (Al. Jerozolimskie 44) -
+    model potrafi go wziąć za miejsce sprawy. Wzmianka bez śladu w pełnym tekście
+    zostaje (model mógł sparafrazować); wzmianka oparta tylko o nagłówek znika.
+    """
+
+    raw = set(normalize((document.get("temat") or "") + "\n" + (document.get("tresc") or "")).split())
+    stripped = set(normalize((document.get("temat") or "") + "\n"
+                            + strip_letterhead(document.get("tresc") or "")).split())
+    kept = []
+    for mention in mentions:
+        kind = normalize(mention.get("rodzaj") or "")
+        if kind in ("ulica", "adres", "skrzyzowanie"):
+            # ulica musi mieć choć jeden człon nazwy w treści poza nagłówkiem;
+            # sama obecność w nagłówku (lub w przykładzie w promptcie) nie wystarczy
+            streets = [street_key(mention.get(field) or "") for field in ("ulica", "ulica2") if mention.get(field)]
+            supported = any(any(any(_stem_match(token, word) for word in stripped)
+                                for token in street.split()) for street in streets)
+            if streets and not supported:
+                continue
+        else:
+            names = [normalize(mention.get(field) or "") for field in ("nazwa", "ulica") if mention.get(field)]
+            artifact = (any(_tokens_in(name, raw) for name in names)
+                        and not any(_tokens_in(name, stripped) for name in names))
+            if artifact:
+                continue
+        kept.append(mention)
+    return kept
+
+
 _LLM_PROMPT = """Jesteś asystentem, który zaznacza na mapie sprawy z pism radnych Rady m.st. Warszawy.
 Wypisz miejsca w Warszawie, KTÓRYCH DOTYCZY SPRAWA opisana w piśmie.
 
@@ -645,7 +713,7 @@ TREŚĆ (OCR):
 
 
 def mentions_prompt(document: dict) -> str:
-    return _LLM_PROMPT % (document.get("temat") or "", (document.get("tresc") or "")[:7000])
+    return _LLM_PROMPT % (document.get("temat") or "", strip_letterhead(document.get("tresc") or "")[:7000])
 
 
 def _mentions_llm(document: dict) -> list:
@@ -800,7 +868,7 @@ def _point(xy, name, precision, source):
     return {"nazwa": name, "lat": round(lat, 6), "lon": round(lon, 6), "precyzja": precision, "zrodlo": source}
 
 
-def _named_place_point(name, gaz, source):
+def _named_place_point(name, gaz, source, exclude_msi=()):
     """Punkt dla nazwy, która nie pasuje do swojego rodzaju wzmianki.
 
     Sprawdzamy kolejno: obiekt (config/miejsca.yml, OSM), osiedle, ulicę (tylko
@@ -831,13 +899,13 @@ def _named_place_point(name, gaz, source):
         return None
     street = gaz.match_street(name, strict=True)
     if street:
-        xy = gaz.street_midpoint(street)
+        xy = gaz.street_midpoint(street, exclude_msi=exclude_msi)
         if xy is not None:
             return _point(xy, gaz.streets[street]["nazwa"], "ulica", source)
     return None
 
 
-def resolve_mention(mention: dict, gaz: Gazetteer, source: str):
+def resolve_mention(mention: dict, gaz: Gazetteer, source: str, exclude_msi=()):
     """Zwraca (punkt albo None, problem albo None)."""
     # model bywa niekonsekwentny: "skrzyżowanie"/"Skrzyzowanie" -> "skrzyzowanie"
     kind = normalize(mention.get("rodzaj") or "") or ("adres" if mention.get("numer") else "ulica")
@@ -858,7 +926,7 @@ def resolve_mention(mention: dict, gaz: Gazetteer, source: str):
             return _point(area["xy"], area["nazwa"], "obszar", source), None
         # nie jest osiedlem w słowniku: może być obiektem ("Cypel Czerniakowski")
         # albo ulicą ("Mariensztat", "Osiedle Przyjaźń")
-        point = _named_place_point(name, gaz, source)
+        point = _named_place_point(name, gaz, source, exclude_msi)
         if point is not None:
             return point, None
         return None, "nieznany obszar: %s" % name
@@ -873,7 +941,7 @@ def resolve_mention(mention: dict, gaz: Gazetteer, source: str):
         if not street:
             # obiektu nie ma w słowniku: może być osiedlem ("Las Bielański")
             # albo placem zapisanym w OSM jako ulica ("Plac Zbawiciela")
-            point = _named_place_point(mention["nazwa"], gaz, source)
+            point = _named_place_point(mention["nazwa"], gaz, source, exclude_msi)
             if point is not None:
                 return point, None
             return None, "nieznany obiekt: %s" % mention["nazwa"]
@@ -881,13 +949,13 @@ def resolve_mention(mention: dict, gaz: Gazetteer, source: str):
 
     if mention.get("ulica") and not street:
         # "ulica" z modelu bywa placem/obiektem ("Plac Defilad") albo osiedlem
-        point = _named_place_point(mention["ulica"], gaz, source)
+        point = _named_place_point(mention["ulica"], gaz, source, exclude_msi)
         if point is not None:
             return point, None
         return None, "nieznana ulica (spoza Warszawy?): %s" % mention["ulica"]
 
     if kind == "skrzyzowanie" and street and street2:
-        xy = gaz.intersection(street, street2)
+        xy = gaz.intersection(street, street2, exclude_msi=exclude_msi)
         if xy is None:
             # rondo jest w OSM pętlą - osie się nie przecinają; bierzemy środek pętli
             rondo = gaz.roundabout_center(mention.get("ulica2") or "")
@@ -906,7 +974,7 @@ def resolve_mention(mention: dict, gaz: Gazetteer, source: str):
     if street and mention.get("numer"):
         if gaz.is_skipped(street, mention["numer"]):
             return None, "pominięty adres (nagłówek/urząd): %s %s" % (label_street, mention["numer"])
-        xy, exact = gaz.address(street, mention["numer"])
+        xy, exact = gaz.address(street, mention["numer"], exclude_msi=exclude_msi)
         if xy is not None:
             if not gaz.allowed(xy, (street,)):
                 return None, "adres poza Warszawą: %s %s" % (label_street, mention["numer"])
@@ -915,7 +983,7 @@ def resolve_mention(mention: dict, gaz: Gazetteer, source: str):
         kind = "ulica"  # numer nieznany -> połowa ulicy
 
     if street:
-        xy = gaz.street_midpoint(street)
+        xy = gaz.street_midpoint(street, exclude_msi=exclude_msi)
         if xy is None:
             return None, "ulica %s nie leży w Warszawie" % label_street
         return _point(xy, label_street, "ulica", source), None
@@ -946,13 +1014,24 @@ def locate(document: dict, gaz: Gazetteer, *, use_llm: bool) -> None:
         document["lok_hash"] = current
     points, problems = [], []
     districts = []
-    for mention in document.get("lok_wzmianki") or []:
+    # wzmianki bez oparcia w treści poza nagłówkiem (np. "Aleje Jerozolimskie" z adresu
+    # do korespondencji w każdym piśmie) odrzucamy deterministycznie
+    text = (document.get("temat") or "") + "\n" + (document.get("tresc") or "")
+    mentions = filter_letterhead_mentions(document, document.get("lok_wzmianki") or [])
+    # reguła Wesoła: ulice o nazwach zdublowanych w Wesołej są w Wesołej tylko wtedy,
+    # gdy pismo wprost o niej wspomina
+    hinted = set(document.get("obszary_tekst") or []) | set(gaz.msi_names_in(text))
+    if re.search(r"\bweso", normalize(text)):
+        hinted.add("Wesoła")
+    exclude_msi = tuple(m for m in AMBIGUOUS_DUPLICATE_MSI if m not in hinted)
+    for mention in mentions:
         kind = normalize(mention.get("rodzaj") or "")
         if kind in ("dzielnica", "obszar"):
             district = gaz.msi_by_name(mention.get("nazwa") or mention.get("ulica") or "")
             if district and district not in districts:
                 districts.append(district)
-        point, problem = resolve_mention(mention, gaz, document.get("lok_wzmianki_zrodlo", "?"))
+        point, problem = resolve_mention(mention, gaz, document.get("lok_wzmianki_zrodlo", "?"),
+                                         exclude_msi=exclude_msi)
         if problem:
             problems.append(problem)
         if point is None:
@@ -967,12 +1046,12 @@ def locate(document: dict, gaz: Gazetteer, *, use_llm: bool) -> None:
     document["dzielnice_tekst"] = districts
     if document["lokalizacje"]:
         document["lokalizacja_status"] = "ok"
-    elif document.get("lok_wzmianki") and not districts:
+    elif mentions and not districts:
         document["lokalizacja_status"] = "nierozpoznane"
     else:
         document["lokalizacja_status"] = "brak"
     document["lok_gazetteer"] = gaz.version
-    document["msi"] = gaz.msi_for_points(document["lokalizacje"], districts)
+    document["msi"] = gaz.msi_for_points(document["lokalizacje"], districts, exclude_msi=exclude_msi)
     # dzielnica do filtrów: z położenia punktów oraz dzielnice wskazane w piśmie wprost
     document["obszary"] = _merge_names(document["msi"], districts)
 

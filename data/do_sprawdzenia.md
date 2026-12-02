@@ -1,6 +1,6 @@
 # Do sprawdzenia (stan na 2026-12-02)
 
-Dokumentów: 751 · na mapie: 488 · bez miejsca: 235 · nierozpoznane: 28
+Dokumentów: 751 · na mapie: 487 · bez miejsca: 236 · nierozpoznane: 28
 
 Kluby: KO 204, Lewica-MJN 251, PiS 295, inne 4
 
@@ -65,7 +65,7 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-1884](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1884) — nieznany obiekt: Mazowiecki Park Krajobrazowy
 - [interpelacja-1863](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1863) — brak skrzyżowania Witolda Małcużyńskiego / Żabińskiego
 - [interpelacja-1859](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1859) — nieznany obiekt: Plaża Żoliborz
-- [interpelacja-1858](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1858) — nieznany obiekt: Stacja metra Emilia Plater
+- [interpelacja-1858](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1858) — pominięty adres (nagłówek/urząd): Aleje Jerozolimskie 44; nieznany obiekt: Stacja metra Emilia Plater
 - [interpelacja-1855](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1855) — brak skrzyżowania Łazienkowska / Saska; brak skrzyżowania Łazienkowska / Paryska
 - [interpelacja-1847](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1847) — nieznany obiekt: Pałac Saski; nieznany obszar: Ogrodzie Saskim
 - [interpelacja-1849](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1849) — nieznany obszar: Gassy
@@ -190,6 +190,7 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-2006](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2006) — zwiększenia bezpieczeństwa pracowników pedagogicznych i niepedagogicznych oraz uczniów w szkołach podstawowych i ponadpo
 - [interpelacja-2004](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2004) — lokalu dla organizacji udzielającej pomocy osobom w kryzysie bezdomności. — obszar z tekstu: Włochy
 - [interpelacja-2001](https://bip.warszawa.pl/web/rada-warszawy/-/szyszko-piotr-interpelacja-nr-2001) — MPZP rejonu ulic Praskiego Pułku, Mazowieckiej i Traktu Brzeskiego w Dzielnicy Wesoła. — obszar z tekstu: Wesoła
+- [zapytanie-2000](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2000) — realizacji obowiązków m.st. Warszawy wobec wychowanków pieczy zastępczej oraz sytuacji mieszkaniowej mieszkańca.
 - [interpelacja-1999](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1999) — podejmowania działań odwetowych wobec sygnalisty w Zarządzie Dróg Miejskich.
 - [interpelacja-1997](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1997) — stosowania jednolitych zasad wobec wszystkich podmiotów z udziałem m.st. Warszawy w kwestii obsady rad nadzorczych i zar
 - [interpelacja-1996](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1996) — wstrzymania prac koszeniowych w okresie fal upałów oraz optymalizacji zarządzania zielenią miejską. — obszar z tekstu: Żoliborz

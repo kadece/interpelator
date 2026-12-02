@@ -201,3 +201,5 @@ miejsca:
 # sprawy (pomijane, chyba ze recznie wpiszesz punkt w overrides.yml).
 pomijaj:
   - {ulica: "Plac Czerwca 1976 r.", numer: "1"}
+  # adres do korespondencji z nagłówka każdego pisma radnego (Biuro Rady / UM)
+  - {ulica: "Aleje Jerozolimskie", numer: "44"}

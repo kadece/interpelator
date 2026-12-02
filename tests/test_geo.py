@@ -93,7 +93,7 @@ def test_llm_style_mentions_resolve(gaz):
 
 
 def test_area_only_used_when_nothing_more_precise(gaz):
-    document = {"id": "y", "temat": "t", "lok_hash": None}
+    document = {"id": "y", "temat": "t", "tresc": "Proszę o remont ul. Regulska.", "lok_hash": None}
     document["lok_hash"] = geo.text_hash(document)
     document["lok_wzmianki"] = [{"rodzaj": "obszar", "nazwa": "Gołąbki"},
                                 {"rodzaj": "ulica", "ulica": "Regulska"}]
@@ -333,3 +333,78 @@ def test_rondo_nie_lapie_innego_nazwiska():
     gaz = _mini_gaz_with_rondo()
     point, problem = geo.resolve_mention({"rodzaj": "obiekt", "nazwa": "Rondo Jana Kazimierza"}, gaz, "llm")
     assert point is None and problem == "nieznany obiekt: Rondo Jana Kazimierza"
+
+def _wesola_gaz():
+    # sztuczna mapa: "Gołąbki" na zachód od lon 20.89, "Wesoła" na wschód;
+    # ul. Tadeusza Kościuszki biegnie przez obie dzielnice (jak w realnej Wesołej duplikaty)
+    import copy
+    from tests.conftest import FAKE
+    data = copy.deepcopy(FAKE)
+    data["msi"] = {
+        "Gołąbki": [[[20.86, 52.18], [20.89, 52.18], [20.89, 52.21], [20.86, 52.21], [20.86, 52.18]]],
+        "Wesoła": [[[20.89, 52.18], [20.92, 52.18], [20.92, 52.21], [20.89, 52.21], [20.89, 52.18]]],
+    }
+    data["ulice"]["Tadeusza Kościuszki"] = [[[20.87, 52.20], [20.89, 52.20]], [[20.89, 52.20], [20.91, 52.20]]]
+    return geo.Gazetteer(data, {})
+
+
+def test_wesola_rule_street_avoids_wesola_without_mention():
+    gaz = _wesola_gaz()
+    key = gaz.match_street("Tadeusza Kościuszki")
+    assert key == "tadeusza kosciuszki"
+    # bez wykluczenia ulica biegnie przez obie dzielnice
+    assert set(gaz.msi_for_street(key)) == {"Gołąbki", "Wesoła"}
+    # reguła Wesoła: bez wzmianki o Wesołej bierzemy tylko odcinki spoza niej
+    assert gaz.msi_for_street(key, exclude_msi=("Wesoła",)) == ["Gołąbki"]
+    lon, lat = geo.to_lonlat(*gaz.street_midpoint(key, exclude_msi=("Wesoła",)))
+    assert lon < 20.89
+
+
+def test_wesola_rule_via_locate_text():
+    gaz = _wesola_gaz()
+    tresc = ("RADNY MIASTA STOŁECZNEGO WARSZAWY\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\n"
+             "Proszę o trasę rowerową wzdłuż ul. T. Kościuszki.")
+    doc = {"id": "t", "temat": "ścieżki rowerowe", "tresc": tresc, "lok_wzmianki_zrodlo": "llm",
+           "lok_wzmianki": [{"rodzaj": "ulica", "ulica": "Tadeusza Kościuszki"}]}
+    doc["lok_hash"] = geo.text_hash(doc)
+    geo.locate(doc, gaz, use_llm=False)
+    assert doc["lokalizacje"] and doc["lokalizacje"][0]["lon"] < 20.89
+    assert doc["msi"] == ["Gołąbki"]
+    # gdy pismo wprost wspomina o Wesołej - wolno tam wejść
+    doc2 = dict(doc, tresc=tresc + " Dotyczy odcinka w Wesołej.")
+    doc2["lok_hash"] = geo.text_hash(doc2)
+    geo.locate(doc2, gaz, use_llm=False)
+    assert "Wesoła" in doc2["msi"]
+
+
+def test_strip_letterhead_removes_council_addresses():
+    text = ("RADNY MIASTA STOŁECZNEGO WARSZAWY\npl. Defilad 1, 00-901 Warszawa\n"
+            "adres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\nW sprawie Dworca Centralnego.")
+    stripped = geo.strip_letterhead(text)
+    assert "jerozolimskie" not in stripped.lower()
+    assert "defilad" not in stripped.lower()
+    assert "Dworca Centralnego" in stripped
+
+
+def test_letterhead_mentions_are_dropped_but_real_places_stay():
+    doc = {"temat": "postoje taxi przy Dworcu Centralnym",
+           "tresc": ("pl. Defilad 1, 00-901 Warszawa\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\n"
+                     "Problem mafii taksówkowej w rejonie Dworca Centralnego.")}
+    mentions = [
+        {"rodzaj": "obiekt", "nazwa": "Dworzec Centralny"},
+        {"rodzaj": "ulica", "ulica": "Aleje Jerozolimskie"},
+        {"rodzaj": "skrzyzowanie", "ulica": "Aleje Jerozolimskie", "ulica2": "Emilii Plater"},
+    ]
+    kept = geo.filter_letterhead_mentions(doc, mentions)
+    assert kept == [{"rodzaj": "obiekt", "nazwa": "Dworzec Centralny"}]
+
+
+def test_locate_drops_letterhead_only_mentions(gaz):
+    doc = {"id": "t", "temat": "budżet miasta",
+           "tresc": "adres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa\n\nUchwała budżetowa.",
+           "lok_wzmianki_zrodlo": "llm",
+           "lok_wzmianki": [{"rodzaj": "ulica", "ulica": "Aleje Jerozolimskie"}]}
+    doc["lok_hash"] = geo.text_hash(doc)
+    geo.locate(doc, gaz, use_llm=False)
+    assert doc["lokalizacje"] == []
+    assert doc["lokalizacja_status"] == "brak"
