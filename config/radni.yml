@@ -1,2 +1,11 @@
-﻿# Zapasowe przypisanie radny -> klub, gdy BIP nie poda klubu (format jak w repo Ursusa).
-radni: []
+# Zapasowe przypisanie radny -> klub, gdy BIP nie poda klubu (format jak w repo Ursusa).
+# Brak dat "od"/"do" = cala kadencja.
+#
+# Diduszko-Zyglewska Agata: BIP przy 4 pismach (nr 2158, 2219-2221) podaje w polu
+# "Klub" "-" zamiast nazwy; jej pozostale pisma maja "Klub Lewica - Miasto Jest
+# Nasze - Wspolne Jutro" (do 26.10.2026 wlacznie) lub "Klub Lewica - Miasto Jest
+# Nasze". Przewodniczaca klubu od maja 2024 (RDC/TVN24). Decyzja uzytkownika
+# 2026-12-02: Lewica-MJN, spojnie z pozostalymi pismami w BIP.
+
+radni:
+  - {nazwa: Agata Diduszko-Zyglewska, kluby: [{klub: Lewica-MJN}]}

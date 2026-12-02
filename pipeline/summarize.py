@@ -54,20 +54,28 @@ def summarize(document: dict) -> None:
     """Uzupelnia document o podsumowanie_pismo / podsumowanie_odpowiedz (auto)."""
     if not llm.available():
         return
-    prompt = (
+    try:
+        parsed = llm.chat_json(summary_prompt(document), timeout=120)
+    except Exception as error:  # noqa: BLE001 - podsumowanie nie moze zepsuc update'u
+        print("  ! podsumowanie %s nie powiodlo sie: %s" % (document.get("id"), error))
+        if document.get("podsumowanie_odpowiedz") is None:
+            document["podsumowanie_odpowiedz"] = ""
+        return
+    apply_summary(document, parsed)
+
+
+def summary_prompt(document: dict) -> str:
+    return (
         PROMPT
         + "AUTORZY (BIP): " + (", ".join(document.get("radni") or []) or "nieznani") + "\n"
         + "TEMAT: " + (document.get("temat") or "") + "\n\n"
         + "PISMO (OCR):\n" + (document.get("tresc") or "")[:8000] + "\n\n"
         + "ODPOWIEDZ (OCR):\n" + (document.get("tresc_odpowiedzi") or "")[:8000]
     )
-    try:
-        parsed = llm.chat_json(prompt, timeout=120)
-    except Exception as error:  # noqa: BLE001 - podsumowanie nie moze zepsuc update'u
-        print("  ! podsumowanie %s nie powiodlo sie: %s" % (document.get("id"), error))
-        if document.get("podsumowanie_odpowiedz") is None:
-            document["podsumowanie_odpowiedz"] = ""
-        return
+
+
+def apply_summary(document: dict, parsed: dict) -> None:
+    parsed = parsed or {}
     if not document.get("podsumowanie_pismo"):
         document["podsumowanie_pismo"] = clean_summary(_as_text(parsed.get("pismo"))) or None
     if not document.get("podsumowanie_odpowiedz"):

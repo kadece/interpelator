@@ -17,7 +17,18 @@ Baza obejmuje pisma od daty z `config/zakres.yml` (pole `od`). Start: **rok 2026
 | 3 | `2025-01-01` | 450 | ok. 10 € |
 | 4 | `2024-05-01` | 650 | ok. 15 € |
 
-Każdy krok: zmień `od`, uruchom `python -m pipeline.run --plan` (bez kosztów), potem przebiegi `--max-process 100`, aż plan pokaże zero. Automat tygodniowy (`--max-process 60`) dokończy resztę sam, po 60 pism na tydzień.
+Każdy krok idzie **trybem wsadowym** Mistrala (o połowę taniej, wyniki do doby później):
+
+```powershell
+.venv\Scripts\python -m pipeline.run --no-ocr --no-llm      # po zmianie `od`: metadane nowych pism z BIP (bez kosztów)
+.venv\Scripts\python -m pipeline.wsad plan                  # bez kosztów: ile PDF-ów do OCR, ile pytań do modelu
+.venv\Scripts\python -m pipeline.wsad wyslij --max 300      # paczka OCR (odpowiedzi .docx czytane od razu, za darmo)
+.venv\Scripts\python -m pipeline.wsad odbierz               # po kilku godzinach: wyniki -> baza -> strona
+.venv\Scripts\python -m pipeline.wsad wyslij --max 300      # paczka pytań do modelu (kategorie, miejsca, streszczenia)
+.venv\Scripts\python -m pipeline.wsad odbierz
+```
+
+Tryb wsadowy wymaga włączonych płatności w konsoli Mistrala (Billing); na samych kredytach API zwraca HTTP 402. Automat tygodniowy płaci w trybie zwykłym tylko za pisma z ostatnich 60 dni (`--nowsze-niz-dni 60`) i pomija pisma z wysłanych paczek, więc nie zapłaci za starsze lata drugi raz.
 
 ## Jak to działa
 

@@ -97,3 +97,36 @@ def test_new_pdf_resets_llm_category_flag():
     existing = {"pdf_pismo_url": "old", "tresc": "t", "tematy_llm_proba": True}
     run._merge(existing, {"pdf_pismo_url": "new"}, "2026-12-01")
     assert existing["tresc"] is None and existing["tematy_llm_proba"] is False
+
+
+def test_batch_results_are_applied_and_failures_skipped(monkeypatch, tmp_path):
+    from pipeline import config, wsad
+    taxonomy = {"tematy": {"oświata": ["szkol"], "inne": []}}
+    catalog = {"interpelacja-1": {"id": "interpelacja-1", "temat": "szkoła", "tresc": "tekst o szkole",
+                                   "status": "nie udzielono"}}
+    ocr_line = {"custom_id": "interpelacja-1|odpowiedz", "error": None, "response": {
+        "status_code": 200, "body": {"pages": [{"markdown": "Odpowiedź urzędu"}]}}}
+    chat = lambda content: {"status_code": 200, "body": {"choices": [{"message": {"content": content}}]}}
+    assert wsad.apply_result(catalog, ocr_line, taxonomy)
+    assert catalog["interpelacja-1"]["tresc_odpowiedzi"] == "Odpowiedź urzędu"
+    assert wsad.apply_result(catalog, {"custom_id": "interpelacja-1|tematy", "response": chat('{"kategorie": ["oświata"]}')}, taxonomy)
+    assert catalog["interpelacja-1"]["tematy"] == ["oświata"] and catalog["interpelacja-1"]["tematy_llm_proba"]
+    assert wsad.apply_result(catalog, {"custom_id": "interpelacja-1|miejsca",
+                                       "response": chat('{"miejsca": [{"rodzaj": "ulica", "ulica": "Marszałkowska"}]}')}, taxonomy)
+    assert catalog["interpelacja-1"]["lok_wzmianki_zrodlo"] == "llm"
+    assert wsad.apply_result(catalog, {"custom_id": "interpelacja-1|streszczenie",
+                                       "response": chat('{"pismo": "Radny pyta o szkołę.", "odpowiedz": ""}')}, taxonomy)
+    assert catalog["interpelacja-1"]["podsumowanie_pismo"] == "Radny pyta o szkołę."
+    assert not wsad.apply_result(catalog, {"custom_id": "interpelacja-1|tematy", "error": {"message": "x"},
+                                           "response": None}, taxonomy)
+    assert not wsad.apply_result(catalog, {"custom_id": "nieznane-9|tematy", "response": chat("{}")}, taxonomy)
+
+
+def test_pending_batch_and_old_documents_skip_paid_stage(monkeypatch, tmp_path):
+    from pipeline import run, wsad
+    monkeypatch.setattr(wsad, "STATE_PATH", tmp_path / "wsad.json")
+    wsad.save_state({"paczki": [{"id": "j1", "pisma": ["a"]}, {"id": "j2", "pisma": ["b"], "odebrano": "x"}]})
+    docs = [{"id": i, "data": d, "pdf_pismo_url": "u"} for i, d in
+            (("a", "2026-11-01"), ("b", "2026-11-02"), ("c", "2025-03-01"))]
+    assert run.select_paid(docs, max_process=10) == {"b", "c"}
+    assert run.select_paid(docs, max_process=10, since="2026-01-01") == {"b"}

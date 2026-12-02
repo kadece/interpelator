@@ -68,7 +68,8 @@ try {
 
     $env:PYTHONIOENCODING = "utf-8"
     $env:PYTHONUNBUFFERED = "1"
-    $code = Invoke-Logged $Py @("-m", "pipeline.run", "--max-process", "$MaxProcess")
+    # platny etap tylko dla pism z ostatnich 60 dni; starsze lata idą trybem wsadowym (pipeline.wsad)
+    $code = Invoke-Logged $Py @("-m", "pipeline.run", "--max-process", "$MaxProcess", "--nowsze-niz-dni", "60")
     if ($code -ne 0) { throw "pipeline.run zakonczyl sie kodem $code (stan zapisany - kolejny przebieg dokonczy)" }
 
     Invoke-Logged $Git @("add", "data", "docs") | Out-Null

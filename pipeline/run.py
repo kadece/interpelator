@@ -88,14 +88,20 @@ def _needs_paid_work(document: dict, with_geo: bool = True) -> bool:
             or (document.get("status") == "udzielono" and not document.get("podsumowanie_odpowiedz")))
 
 
-def select_paid(documents: list, scope_ids=None, max_process=None, with_geo: bool = True) -> set:
+def select_paid(documents: list, scope_ids=None, max_process=None, with_geo: bool = True,
+                since: str = None) -> set:
     """ID pism, dla których w tym przebiegu wolno wołać OCR i model (płatne).
 
     scope_ids  - tylko te pisma (np. próbka z --max-docs); None = cała baza,
-    max_process - najwyżej tyle pism (najnowsze najpierw) spośród czekających na płatny etap.
+    max_process - najwyżej tyle pism (najnowsze najpierw) spośród czekających na płatny etap,
+    since      - tylko pisma z datą od tego dnia (automat: nowe pisma; stare idą trybem wsadowym).
+    Pisma z wysłanych, nieodebranych paczek trybu wsadowego są pomijane (już opłacone).
     Pozostałe pisma przechodzą tylko darmowe etapy (słowniki, przeliczenie punktów).
     """
-    candidates = [d for d in documents if scope_ids is None or d["id"] in scope_ids]
+    from . import wsad  # lokalnie: wsad importuje run
+    busy = wsad.pending_ids()
+    candidates = [d for d in documents if (scope_ids is None or d["id"] in scope_ids) and d["id"] not in busy
+                  and (not since or (kluby.iso_date(d.get("data")) or "9999") >= since)]
     candidates.sort(key=lambda d: (kluby.iso_date(d.get("data")) or "", d.get("id") or ""), reverse=True)
     if max_process is not None:
         candidates = [d for d in candidates if _needs_paid_work(d, with_geo)][:max_process]
@@ -262,12 +268,16 @@ def _main() -> None:
     parser.add_argument("--build-only", action="store_true", help="tylko przebudowa stron (bez BIP)")
     parser.add_argument("--relocate", action="store_true", help="bez BIP: ponowna lokalizacja i przebudowa stron")
     parser.add_argument("--refresh-geo", action="store_true", help="pobierz na nowo granice/ulice/adresy z OSM")
+    parser.add_argument("--nowsze-niz-dni", type=int, default=None,
+                        help="platny etap tylko dla pism z ostatnich N dni (automat; starsze lata: tryb wsadowy)")
     parser.add_argument("--no-geo", action="store_true",
                         help="bez slownika OSM i lokalizacji (np. gdy Overpass nie dziala); miejsca w kolejnym przebiegu")
     parser.add_argument("--probe-kluby", action="store_true", help="wypisz ID kategorii klubow z wyszukiwarki BIP")
     args = parser.parse_args()
     config.load_secrets()
     today = dt.date.today().isoformat()
+    since = ((dt.date.today() - dt.timedelta(days=args.nowsze_niz_dni)).isoformat()
+             if args.nowsze_niz_dni else None)
 
     if args.probe_kluby:
         for category_id, label in fetch.probe_club_categories():
@@ -318,7 +328,7 @@ def _main() -> None:
     if args.plan:
         known = list(catalog.values())
         new = [e for e in listing if e["id"] not in catalog]
-        plan = paid_plan(known, select_paid(known, scope_ids, args.max_process, not args.no_geo), not args.no_geo)
+        plan = paid_plan(known, select_paid(known, scope_ids, args.max_process, not args.no_geo, since), not args.no_geo)
         print("PLAN (bez kosztow): nowych pism z BIP: %d (ich PDF-y dojda do OCR)" % len(new))
         print("  z bazy: pism z platnym etapem: %(pisma)d, OCR pism: %(ocr_pism)d, "
               "OCR odpowiedzi: %(ocr_odpowiedzi)d, do modelu: %(do_modelu)d" % plan)
@@ -358,7 +368,7 @@ def _main() -> None:
     for document in documents:
         kluby.assign(document, clubs_cfg, radni_cfg)
 
-    paid_ids = select_paid(documents, scope_ids, args.max_process, not args.no_geo)
+    paid_ids = select_paid(documents, scope_ids, args.max_process, not args.no_geo, since)
     plan = paid_plan(documents, paid_ids, not args.no_geo)
     print("Platny etap: %(pisma)d pism, OCR pism: %(ocr_pism)d, OCR odpowiedzi: %(ocr_odpowiedzi)d, "
           "do modelu: %(do_modelu)d" % plan, flush=True)

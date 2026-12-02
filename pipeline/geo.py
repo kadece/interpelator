@@ -614,11 +614,24 @@ TREŚĆ (OCR):
 """
 
 
+def mentions_prompt(document: dict) -> str:
+    return _LLM_PROMPT % (document.get("temat") or "", (document.get("tresc") or "")[:7000])
+
+
 def _mentions_llm(document: dict) -> list:
-    prompt = _LLM_PROMPT % (document.get("temat") or "", (document.get("tresc") or "")[:7000])
-    parsed = llm.chat_json(prompt, timeout=150)
+    return mentions_from_reply(llm.chat_json(mentions_prompt(document), timeout=150))
+
+
+def apply_mentions(document: dict, parsed: dict) -> None:
+    """Wzmianki z odpowiedzi modelu (tryb wsadowy); punkty liczy potem locate() bez modelu."""
+    document["lok_wzmianki"] = mentions_from_reply(parsed)
+    document["lok_wzmianki_zrodlo"] = "llm"
+    document["lok_hash"] = text_hash(document)
+
+
+def mentions_from_reply(parsed: dict) -> list:
     mentions = []
-    for item in parsed.get("miejsca") or []:
+    for item in (parsed or {}).get("miejsca") or []:
         if not isinstance(item, dict):
             continue
         clean = {k: str(item.get(k) or "").strip() for k in ("rodzaj", "ulica", "numer", "ulica2", "nazwa")}

@@ -58,26 +58,50 @@ def _llm_labels(text: str, allowed: list, kind: str) -> list:
         return []
 
 
-def _llm_topics(document: dict, allowed: list) -> list:
+def topics_prompt(document: dict, allowed: list) -> str:
     text = "TYTUL: " + (document.get("temat") or "") + "\n\nTRESC PISMA (OCR):\n" + (document.get("tresc") or "")
-    prompt = (
+    return (
         "Ponizej pismo radnego Rady m.st. Warszawy. Przypisz mu od 1 do 3 kategorii tematycznych "
         "WYLACZNIE z listy: " + json.dumps(allowed, ensure_ascii=False) + ". Kieruj sie tym, czego sprawa "
         "naprawde dotyczy (nie pojedynczymi slowami). Pierwsza kategoria = glowna. "
         'Odpowiedz TYLKO JSON-em: {"kategorie": ["..."]}\n\n' + text[:8000]
     )
-    try:
-        parsed = llm.chat_json(prompt, timeout=120)
-    except Exception as error:  # noqa: BLE001 - bledy klasyfikacji nie blokuja pipeline'u
-        # None = model nie odpowiedział (np. limit zapytań) -> ponowimy w następnym przebiegu
-        print("  ! kategorie LLM %s: %s" % (document.get("id"), str(error)[:120]))
-        return None
-    labels = parsed.get("kategorie") or parsed.get("etykiety") or []
+
+
+def allowed_topics(taxonomy: dict) -> list:
+    return [t for t in (taxonomy.get("tematy") or {}).keys() if t != "inne"]
+
+
+def apply_topics(document: dict, parsed: dict, taxonomy: dict) -> None:
+    """Kategorie z odpowiedzi modelu (tryb wsadowy); pusta odpowiedź -> słownik."""
+    text = " ".join(part for part in (document.get("temat"), document.get("tresc")) if part)
+    document["obszary_tekst"] = sorted(set(_match_labels(text, taxonomy.get("ulice", {}))))
+    topics = topics_from_reply(parsed, allowed_topics(taxonomy))
+    document["tematy_llm_proba"] = True
+    source = "llm" if topics else "slownik"
+    if not topics:
+        topics = sorted(set(_match_labels(text, taxonomy.get("tematy", {}))))[:3]
+    document["tematy"] = topics if topics else (["inne"] if document.get("temat") else [])
+    document["tematy_zrodlo"] = source
+
+
+def topics_from_reply(parsed: dict, allowed: list) -> list:
+    labels = (parsed or {}).get("kategorie") or (parsed or {}).get("etykiety") or []
     result = []
     for label in labels if isinstance(labels, list) else []:
         if label in allowed and label not in result:
             result.append(label)
     return result[:3]
+
+
+def _llm_topics(document: dict, allowed: list) -> list:
+    try:
+        parsed = llm.chat_json(topics_prompt(document, allowed), timeout=120)
+    except Exception as error:  # noqa: BLE001 - bledy klasyfikacji nie blokuja pipeline'u
+        # None = model nie odpowiedział (np. limit zapytań) -> ponowimy w następnym przebiegu
+        print("  ! kategorie LLM %s: %s" % (document.get("id"), str(error)[:120]))
+        return None
+    return topics_from_reply(parsed, allowed)
 
 
 def classify(document: dict, taxonomy: dict, *, use_llm: bool = True) -> None:
