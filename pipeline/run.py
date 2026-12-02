@@ -231,7 +231,12 @@ def write_review(documents: list, today: str, failed: list = None) -> str:
         lines += ["", "## Nie udało się pobrać strony pisma (ponowienie w następnym przebiegu)", ""]
         for entry, reason in failed:
             lines.append("- [%s](%s) — %s" % (entry["id"], entry.get("url_bip", ""), reason))
-    unknown_club = [d for d in documents if "inne" in (d.get("kluby") or ["inne"])]
+    # "Niezrzeszeni" to poprawna wartość pola „Klub” w BIP (grupa „inne” na mapie),
+    # więc nie trafia do sekcji „Nierozpoznany klub” — tam mają być tylko pisma,
+    # których klubu nie da się rozpoznać z BIP ani z config/radni.yml.
+    unknown_club = [d for d in documents
+                    if "inne" in (d.get("kluby") or ["inne"])
+                    and "niezrzesz" not in kluby.normalize(d.get("klub") or "")]
     if unknown_club:
         lines += ["", "## Nierozpoznany klub (sprawdź config/kluby.yml)", ""]
         for document in unknown_club:

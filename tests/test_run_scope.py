@@ -130,3 +130,17 @@ def test_pending_batch_and_old_documents_skip_paid_stage(monkeypatch, tmp_path):
             (("a", "2026-11-01"), ("b", "2026-11-02"), ("c", "2025-03-01"))]
     assert run.select_paid(docs, max_process=10) == {"b", "c"}
     assert run.select_paid(docs, max_process=10, since="2026-01-01") == {"b"}
+
+
+def test_review_flags_unknown_club_but_not_niezrzeszeni(monkeypatch, tmp_path):
+    from pipeline import config
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    documents = [
+        {"id": "interpelacja-a", "klub": "-", "kluby": ["inne"], "radni": ["Kowalska Anna"]},
+        {"id": "interpelacja-b", "klub": "Niezrzeszeni", "kluby": ["inne"], "radni": ["Lech Paweł"]},
+    ]
+    text = run.write_review(documents, "2026-12-02")
+    assert "Nierozpoznany klub" in text
+    assert "interpelacja-a" in text          # klub "-" nierozpoznany -> sekcja do sprawdzenia
+    assert "interpelacja-b" not in text       # "Niezrzeszeni" to poprawna wartość BIP
+    assert (tmp_path / "do_sprawdzenia.md").exists()

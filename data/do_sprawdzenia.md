@@ -154,13 +154,6 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-1545](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1545) — nieznany obiekt: stacja benzynowa
 - [interpelacja-1544](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1544) — brak skrzyżowania Zygmunta Krasińskiego / Wisłostrada
 
-## Nierozpoznany klub (sprawdź config/kluby.yml)
-
-- [interpelacja-2103](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-2103) — Lech Paweł
-- [interpelacja-1884](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1884) — Lech Paweł
-- [interpelacja-1855](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1855) — Lech Paweł
-- [interpelacja-1729](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1729) — Lech Paweł
-
 ## Bez miejsca (pismo nie wymienia ulicy ani obiektu - do przejrzenia)
 
 - [interpelacja-2305](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2305) — możliwości umieszczenia na warszawskich koszach na śmieci nakładek umożliwiających oddzielne pozostawianie opakowań kauc
