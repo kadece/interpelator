@@ -1,8 +1,8 @@
 # Do sprawdzenia (stan na 2026-12-02)
 
-Dokumentów: 743 · na mapie: 0 · bez miejsca: 0 · nierozpoznane: 0
+Dokumentów: 748 · na mapie: 0 · bez miejsca: 0 · nierozpoznane: 0
 
-Kluby: KO 203, Lewica 24, Lewica-WJ 218, PiS 293, inne 4, niezrzeszeni 4
+Kluby: KO 203, Lewica 24, Lewica-WJ 223, PiS 293, inne 4, niezrzeszeni 4
 
 Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `config/miejsca.yml`.
 
