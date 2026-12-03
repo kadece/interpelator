@@ -68,7 +68,19 @@ def split_names(raw: str) -> list:
     if not raw:
         return []
     parts = re.split(r"\s*(?:[,;\n]|\boraz\b)\s*", raw)
+    # BIP dopisuje klub w nawiasie do nazwiska ("Mazurek Piotr (pis)") - nie jest częścią nazwiska
+    parts = [re.sub(r"\s*\([^)]*\)\s*$", "", part) for part in parts]
     return [" ".join(part.split()) for part in parts if part and part.strip()]
+
+
+def canonical_name(name: str, radni_cfg: list) -> str:
+    """Wariant nazwiska z BIP (literówka) -> nazwa kanoniczna z config/radni.yml."""
+    key = _name_key(name)
+    for radny in radni_cfg:
+        names = [radny.get("nazwa", "")] + list(radny.get("aliasy") or [])
+        if any(_name_key(alias) == key for alias in names if alias):
+            return radny.get("nazwa") or name
+    return name
 
 
 def _name_key(name: str) -> frozenset:
@@ -106,7 +118,7 @@ def assign(document: dict, clubs_cfg: dict, radni_cfg: list) -> None:
     if not document.get("radny") and (document.get("slug") or "").startswith("grupa-radnych"):
         # BIP nie podaje nazwisk przy pismach grupy radnych (są tylko w PDF-ie)
         document["radny"] = GROUP_AUTHOR
-    names = split_names(document.get("radny") or "")
+    names = [canonical_name(name, radni_cfg) for name in split_names(document.get("radny") or "")]
     codes = clubs_in_text(document.get("klub") or "", clubs_cfg)
     if len(codes) < max(1, len(names)):
         date = iso_date(document.get("data"))

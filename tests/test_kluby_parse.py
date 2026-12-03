@@ -119,3 +119,24 @@ def test_real_answer_wins_and_text_version_is_found():
     assert fields["status"] == "udzielono"
     assert fields["pdf_odpowiedz_nazwa"] == "2214_odp_30_11_2026_Zablocki.pdf"
     assert fields["docx_odpowiedz_url"].endswith("Zablocki_wersja_tekstowa.docx/uuid?t=1")
+
+def test_split_names_strips_club_in_parentheses():
+    # BIP dopisuje klub do nazwiska: "Mazurek Piotr (pis)"
+    assert kluby.split_names("Mazurek Piotr (pis)") == ["Mazurek Piotr"]
+    assert kluby.split_names("Kowalczyk Damian, Zabłocki Wojciech (PiS)") == ["Kowalczyk Damian", "Zabłocki Wojciech"]
+
+
+def test_canonical_name_maps_bip_typo_via_aliases():
+    cfg = [{"nazwa": "Beata Michalak", "aliasy": ["Beata Michalec"]}]
+    assert kluby.canonical_name("Michalec Beata", cfg) == "Beata Michalak"
+    assert kluby.canonical_name("Beata Michalak", cfg) == "Beata Michalak"
+    assert kluby.canonical_name("Kowalczyk Damian", cfg) == "Kowalczyk Damian"
+
+
+def test_assign_uses_canonical_names():
+    doc = {"radny": "Michalec Beata", "klub": "Klub Koalicja Obywatelska", "data": "2026-06-25"}
+    kluby.assign(doc, kluby.load_clubs(), kluby.load_radni())
+    assert doc["radni"] == ["Beata Michalak"]
+    doc2 = {"radny": "Mazurek Piotr (pis)", "klub": "Klub Prawo i Sprawiedliwość", "data": "2026-08-25"}
+    kluby.assign(doc2, kluby.load_clubs(), kluby.load_radni())
+    assert doc2["radni"] == ["Mazurek Piotr"]

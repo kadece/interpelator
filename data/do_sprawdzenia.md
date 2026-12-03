@@ -1,4 +1,4 @@
-# Do sprawdzenia (stan na 2026-12-02)
+# Do sprawdzenia (stan na 2026-12-03)
 
 Dokumentów: 751 · na mapie: 487 · bez miejsca: 236 · nierozpoznane: 28
 

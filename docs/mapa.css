@@ -160,7 +160,7 @@ a { color: #1d4ed8; }
   background: #fff; color: #1e2430; border: 2px solid #1e2430; font-size: 11px; font-weight: 700;
   display: flex; align-items: center; justify-content: center; font-variant-numeric: tabular-nums;
 }
-.legend .urzad-key { width: 11px; height: 11px; border-radius: 3px; background: #1e2430; display: inline-block; }
+.legend .urzad-key { width: 11px; height: 11px; border-radius: 3px; background: #1e2430 url("syrenka.jpg") center/cover no-repeat; display: inline-block; }
 .pop-nomap { font-size: 11.5px; color: #fff; background: #1e2430; border-radius: 5px; padding: 2px 7px; margin-bottom: 6px; display: inline-block; }
 .pop-list { margin: 4px 0 6px; padding-left: 18px; font-size: 12.5px; }
 .pop-list li { margin: 2px 0; }

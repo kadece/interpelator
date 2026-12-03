@@ -487,8 +487,7 @@
   function urzadIcon(n) {
     return L.divIcon({
       className: "urzad",
-      html: '<div class="urzad-pin" title="Pisma bez wskazanego miejsca"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">' +
-        '<path d="M12 2.2a2.5 2.5 0 0 0-2.5 2.5A2.5 2.5 0 0 0 12 7.2a2.5 2.5 0 0 0 2.5-2.5A2.5 2.5 0 0 0 12 2.2Zm-1.3 5.9h2.6c.5 1.8 1.6 3.1 3.2 3.9l-.8 1.8a7.9 7.9 0 0 1-2.3-2 7.9 7.9 0 0 1-2.3 2l-.8-1.8c1.6-.8 2.7-2.1 3.2-3.9ZM12 14.6c-1.1 1.4-2.6 2.4-4.6 2.8l.6 1.9c2.3-.5 4.1-1.8 5-3.7h-1Zm0 0h1c.9 1.9 2.7 3.2 5 3.7l.6-1.9c-2-.4-3.5-1.4-4.6-2.8Z" fill="currentColor"/></svg>' +
+      html: '<div class="urzad-pin" title="Pisma bez wskazanego miejsca"><img src="syrenka.jpg' + VER + '" width="18" height="18" alt="syrenka warszawska">' +
         '<span class="urzad-n">' + n + "</span></div>",
       iconSize: [44, 44], iconAnchor: [22, 22], popupAnchor: [0, -20]
     });
