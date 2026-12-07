@@ -1,8 +1,8 @@
-# Do sprawdzenia (stan na 2026-12-03)
+# Do sprawdzenia (stan na 2026-12-07)
 
-Dokumentów: 751 · na mapie: 487 · bez miejsca: 236 · nierozpoznane: 28
+Dokumentów: 761 · na mapie: 491 · bez miejsca: 242 · nierozpoznane: 28
 
-Kluby: KO 204, Lewica-MJN 251, PiS 295, inne 4
+Kluby: KO 207, Lewica-MJN 254, PiS 299, inne 4
 
 Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `config/miejsca.yml`.
 
@@ -92,6 +92,12 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 
 ## Bez miejsca (pismo nie wymienia ulicy ani obiektu - do przejrzenia)
 
+- [zapytanie-2322](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2322) — finansowania, zasad zlecania, realizacji i kontroli usług opiekuńczych na terenie m.st. Warszawy, ze szczególnym uwzględ
+- [interpelacja-2321](https://bip.warszawa.pl/web/rada-warszawy/-/szymborska-michalina-interpelacja-nr-2321) — praktyk selekcyjnych oraz przeprowadzania testów rekrutacyjnych wobec dzieci w wieku przedszkolnym przez niepubliczne sz
+- [interpelacja-2317](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2317) — możliwości wdrożenia w m.st. Warszawie systemu całodobowego odbioru dokumentów urzędowych za pośrednictwem urzędomatów.
+- [interpelacja-2316](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2316) — środków na sfinansowanie systemu automatycznego rozpoznawania tablic (ANPR).
+- [interpelacja-2315](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-2315) — komfortu Powstańców Warszawskich podczas wydarzeń.
+- [interpelacja-2313](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-2313) — listy adresów budynków, które nie są zamieszkane ani w żaden inny sposób wykorzystywane (tzw. pustostanów). — obszar z tekstu: Praga-Południe
 - [interpelacja-2305](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2305) — możliwości umieszczenia na warszawskich koszach na śmieci nakładek umożliwiających oddzielne pozostawianie opakowań kauc
 - [interpelacja-2289](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2289) — utworzenia szkoły specjalnej na terenie Białołęki. — obszar z tekstu: Białołęka
 - [interpelacja-2284](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2284) — zasad kontroli niepublicznych przedszkoli, szkół i innych placówek oświatowych otrzymujących dotacje z budżetu m.st. War
