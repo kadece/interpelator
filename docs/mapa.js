@@ -679,6 +679,12 @@
 
   function initMap(boundary, msi) {
     map = L.map("map", { zoomControl: true, preferCanvas: false }).setView([52.23, 21.01], 11);
+    // legenda leży nad warstwą okienek - chowamy ją, gdy okienko jest otwarte (nie zasłoni linku do BIP)
+    var legendEl = document.getElementById("legend");
+    if (legendEl) {
+      map.on("popupopen", function () { legendEl.classList.add("legend-hidden"); });
+      map.on("popupclose", function () { if (!map._popup || !map.hasLayer(map._popup)) legendEl.classList.remove("legend-hidden"); });
+    }
     // Podkłady bez klucza API. Domyślnie OSM wyciszony filtrem CSS (kolory klubów są czytelne);
     // jeśli serwer kafelków odmówi (np. polityka Referer), przechodzimy na kolejny.
     var osmAttribution = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';

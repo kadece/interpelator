@@ -99,6 +99,8 @@ a { color: #1d4ed8; }
 .legend i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
 .legend .shape { color: #6b7280; }
 .legend .sep { width: 1px; height: 12px; background: var(--line); }
+.legend { transition: opacity 0.15s; }
+.legend.legend-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
 
 /* znaczniki */
 .mk { background: none; border: 0; }
