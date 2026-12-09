@@ -683,7 +683,10 @@
     var legendEl = document.getElementById("legend");
     if (legendEl) {
       map.on("popupopen", function () { legendEl.classList.add("legend-hidden"); });
-      map.on("popupclose", function () { if (!map._popup || !map.hasLayer(map._popup)) legendEl.classList.remove("legend-hidden"); });
+      map.on("popupclose", function () {
+        // po zakończeniu zamykania; przy przełączeniu na inne okienko legenda zostaje schowana
+        setTimeout(function () { if (!map._popup || !map.hasLayer(map._popup)) legendEl.classList.remove("legend-hidden"); }, 0);
+      });
     }
     // Podkłady bez klucza API. Domyślnie OSM wyciszony filtrem CSS (kolory klubów są czytelne);
     // jeśli serwer kafelków odmówi (np. polityka Referer), przechodzimy na kolejny.
