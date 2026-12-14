@@ -1,8 +1,8 @@
-# Do sprawdzenia (stan na 2026-12-07)
+# Do sprawdzenia (stan na 2026-12-14)
 
-Dokumentów: 761 · na mapie: 491 · bez miejsca: 242 · nierozpoznane: 28
+Dokumentów: 781 · na mapie: 508 · bez miejsca: 245 · nierozpoznane: 28
 
-Kluby: KO 207, Lewica-MJN 254, PiS 299, inne 4
+Kluby: KO 222, Lewica-MJN 258, PiS 300, inne 4
 
 Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `config/miejsca.yml`.
 
@@ -40,6 +40,8 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 ## Na mapie, ale część wzmianek odrzucona
 
 - [interpelacja-2306](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2306) — brak skrzyżowania Targowa / Inżynierska
+- [interpelacja-2299](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2299) — nieznany obszar: Zielona Białołęka
+- [interpelacja-2296](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2296) — nieznany obiekt: Bociani Zakątek
 - [interpelacja-2287](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2287) — nieznany obszar: Mańki Zachodnie
 - [interpelacja-2276](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2276) — nieznany obiekt: Błonia PGE Narodowego
 - [interpelacja-2274](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2274) — brak skrzyżowania Solec / ulica Kruczkowskiego
@@ -92,7 +94,10 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 
 ## Bez miejsca (pismo nie wymienia ulicy ani obiektu - do przejrzenia)
 
+- [interpelacja-2327](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-2327) — stanu prawnego gruntów, na których zlokalizowane są budynki spółdzielni mieszkaniowych
 - [zapytanie-2322](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2322) — finansowania, zasad zlecania, realizacji i kontroli usług opiekuńczych na terenie m.st. Warszawy, ze szczególnym uwzględ
+- [interpelacja-2324](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2324) — skali zagrożenia dla zdrowia i bezpieczeństwa Warszawy w związku z wystąpieniem gołoledzi w dniu 3 grudnia 2026.
+- [interpelacja-2323](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2323) — postępów w realizacji obietnicy prezydenta Rafała Trzaskowskiego dotyczącej odpartyjnienia spółek miejskich.
 - [interpelacja-2321](https://bip.warszawa.pl/web/rada-warszawy/-/szymborska-michalina-interpelacja-nr-2321) — praktyk selekcyjnych oraz przeprowadzania testów rekrutacyjnych wobec dzieci w wieku przedszkolnym przez niepubliczne sz
 - [interpelacja-2317](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2317) — możliwości wdrożenia w m.st. Warszawie systemu całodobowego odbioru dokumentów urzędowych za pośrednictwem urzędomatów.
 - [interpelacja-2316](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-2316) — środków na sfinansowanie systemu automatycznego rozpoznawania tablic (ANPR).
