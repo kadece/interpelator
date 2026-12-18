@@ -8,11 +8,15 @@ dokumentu jak w data/interpelacje.json, z polami z listy BIP: numer, data,
 temat, radny, klub, status, url_bip; kolejne etapy dokładają pdf/OCR/geo).
 
 Uzycie:
-  python -m pipeline.dzielnice meta [--dzielnica SLUG] [--full]
+  python -m pipeline.dzielnice meta [--dzielnica SLUG] [--full] [--od RRRR-MM-DD]
   python -m pipeline.dzielnice plan
   python -m pipeline.dzielnice process --max-process 50 [--dzielnica SLUG]
   python -m pipeline.dzielnice build
-"""
+
+Id dokumentu to slug z adresu BIP — numeracja w dzielnicach bywa restartowana
+w trakcie kadencji (Bielany: XII 2025 nr 436, XII 2026 nr 406), wiec "typ-numer"
+nie jest unikalny. Zbieranie idzie oknami dat (miesiace, z dzieleniem przy luce),
+bo stronicowanie BIP po samej dacie jest niestabilne przy masowych publikacjach."""
 import argparse
 import contextlib
 import datetime as dt
@@ -105,8 +109,11 @@ def parse_list_page_full(html: str, detail_prefix: str):
         if not number:
             continue
         typ = types[-1] if types else "interpelacja"
+        # UWAGA: numeracja w dzielnicach bywa restartowana w trakcie kadencji
+        # (np. Bielany: XII 2025 ma nr 436, XII 2026 nr 406), wiec "typ-numer"
+        # NIE jest unikalny — id to slug z adresu BIP (unikalny per wpis).
         document = {
-            "id": "%s-%s" % (typ, number),
+            "id": slug,
             "typ": typ,
             "numer": int(number),
             "data": fields.get("Data") or "",
@@ -126,35 +133,105 @@ def parse_list_page_full(html: str, detail_prefix: str):
     return total, documents
 
 
-def collect_meta(slug: str, nazwa: str, *, full: bool = False, max_pages: int = 400) -> int:
-    """Zbiera metadane z list BIP (strony wynikow, najnowsze najpierw).
-    Inkrementalnie: konczy, gdy strona nie daje nowych pism; --full skanuje wszystko."""
-    existing = {} if full else {d["id"]: d for d in load_documents(slug)}
-    documents = dict(existing)
-    with source(slug):
-        portlet = fetch.discover_portlet()
-        page, new_count = 1, 0
-        while page <= max_pages:
-            html = http.get_text(fetch.list_page_url(portlet, page))
-            total, fresh_docs = parse_list_page_full(html, config.DETAIL_PREFIX)
-            fresh = [d for d in fresh_docs if d["id"] not in documents]
-            if page == 1:
-                print("  %s: BIP podaje %s pism w kadencji (w bazie: %d)" % (
-                    nazwa, "?" if total is None else total, len(documents)), flush=True)
-            if not fresh:
+def _month_windows(start: dt.date, end: dt.date) -> list:
+    """Okna kalendarzowe (miesiące) [start, end]; sąsiadujące okna zachodzą na
+    siebie o jeden dzień (granica bywa wyłączna w BIP, a deduplikacja po id
+    załatwia powtórki)."""
+    windows = []
+    cur = start.replace(day=1)
+    while cur <= end:
+        nxt = (cur.replace(day=28) + dt.timedelta(days=7)).replace(day=1)
+        windows.append((cur.isoformat(), min(nxt, end).isoformat()))
+        cur = nxt
+    return windows
+
+
+def _split_window(dfrom: str, dto: str, parts: int = 4) -> list:
+    """Podział okna na ~równe części z jednodniowym zakładem na granicach."""
+    a, b = dt.date.fromisoformat(dfrom), dt.date.fromisoformat(dto)
+    step = max(1, ((b - a).days + 1) // parts)
+    out, cur = [], a
+    while cur <= b:
+        w_end = min(cur + dt.timedelta(days=step), b)  # +1 dzień zakładu
+        out.append((cur.isoformat(), w_end.isoformat()))
+        cur = w_end  # następna część zaczyna się w dniu zakładu
+        if w_end >= b:
+            break
+    return out
+
+
+def _fetch_window(portlet: str, nazwa: str, documents: dict, dfrom: str, dto: str,
+                  max_pages: int = 60) -> tuple:
+    """Pobiera jedno okno dat. Zwraca (total, ids_w_oknie).
+
+    Stronicowanie BIP jest niestabilne (sortowanie po samej dacie przy masowych
+    datach publikacji przesuwa okna między żądaniami), więc pobieramy strony
+    z zapasem (expected+5) i przerywamy dopiero gdy okno jest kompletne
+    (len(seen) >= total) albo zapas się wyczerpie."""
+    seen = set()
+    page, empty, total = 1, 0, None
+    while page <= max_pages:
+        url = fetch.list_page_url(portlet, page)
+        url += "&%s_fromDate=%s&%s_toDate=%s" % (portlet, dfrom, portlet, dto)
+        html = http.get_text(url)
+        total, docs = parse_list_page_full(html, config.DETAIL_PREFIX)
+        if not docs:
+            empty += 1
+            if empty >= 2:
                 break
-            now = dt.datetime.now().isoformat(timespec="seconds")
-            for document in fresh:
+            time.sleep(3)
+            continue
+        empty = 0
+        now = dt.datetime.now().isoformat(timespec="seconds")
+        for document in docs:
+            seen.add(document["id"])
+            if document["id"] not in documents:
                 document["dzielnica"] = nazwa
                 document["updated"] = now
                 documents[document["id"]] = document
-            new_count += len(fresh)
+        if total is not None and len(seen) >= total:
+            break
+        expected = -(-total // 10) if total else page
+        if page >= expected + 5:
+            break
+        page += 1
+    return total, seen
+
+
+def _collect_window(portlet: str, nazwa: str, documents: dict, dfrom: str, dto: str,
+                    depth: int = 0) -> None:
+    """Okno dat z automatycznym dzieleniem przy luce w pokryciu."""
+    total, seen = _fetch_window(portlet, nazwa, documents, dfrom, dto)
+    gap = (total or 0) - len(seen)
+    if total and gap > max(5, int(0.10 * total)) and depth < 3 and dfrom != dto:
+        print("    ! %s: okno %s..%s luka %d/%d — dzielę" % (
+            nazwa, dfrom, dto, gap, total), flush=True)
+        for f, t in _split_window(dfrom, dto):
+            if f == t and depth >= 2:
+                _fetch_window(portlet, nazwa, documents, f, t)
+            else:
+                _collect_window(portlet, nazwa, documents, f, t, depth + 1)
+
+
+def collect_meta(slug: str, nazwa: str, *, full: bool = False, od: str = None,
+                 max_pages: int = 400) -> int:
+    """Zbiera metadane z list BIP w oknach dat (od `od` albo od początku kadencji
+    do dziś). Scalanie po id: ponowne uruchomienie uzupełnia luki, nie dubluje.
+    --full czyści bazę dzielnicy przed zbieraniem."""
+    if full:
+        documents = {}
+    else:
+        documents = {d["id"]: d for d in load_documents(slug)}
+    start = dt.date.fromisoformat(od) if od else dt.date(2024, 1, 1)
+    end = dt.date.today()
+    with source(slug):
+        portlet = fetch.discover_portlet()
+        before = len(documents)
+        for dfrom, dto in _month_windows(start, end):
+            _collect_window(portlet, nazwa, documents, dfrom, dto)
             save_documents(slug, list(documents.values()))
-            if total is not None and len(documents) >= total:
-                break
-            page += 1
         save_documents(slug, list(documents.values()))
-    print("  %s: +%d nowych, razem %d" % (nazwa, new_count, len(documents)), flush=True)
+    print("  %s: +%d nowych, razem %d" % (nazwa, len(documents) - before, len(documents)), flush=True)
     return len(documents)
 
 
@@ -166,7 +243,7 @@ def cmd_meta(args) -> None:
             raise SystemExit("Nieznana dzielnica: %s" % args.dzielnica)
     for d in dzielnice:
         try:
-            collect_meta(d["slug"], d["nazwa"], full=args.full, max_pages=args.max_pages)
+            collect_meta(d["slug"], d["nazwa"], full=args.full, od=args.od)
         except Exception as error:
             print("  %s: BLAD %s" % (d["nazwa"], str(error)[:300]), flush=True)
         time.sleep(2)
@@ -370,10 +447,10 @@ def main(argv=None) -> None:
     parser = argparse.ArgumentParser(description="Interpelacje rad dzielnic (BIP)")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p_meta = sub.add_parser("meta", help="zbieranie metadanych z list BIP")
+    p_meta = sub.add_parser("meta", help="zbieranie metadanych z list BIP (okna dat)")
     p_meta.add_argument("--dzielnica", help="tylko jedna dzielnica (slug)")
-    p_meta.add_argument("--full", action="store_true", help="pelny reskan (nadpisuje baze)")
-    p_meta.add_argument("--max-pages", type=int, default=400)
+    p_meta.add_argument("--full", action="store_true", help="wyczysc baze dzielnicy przed zbieraniem")
+    p_meta.add_argument("--od", help="zbieraj tylko od daty RRRR-MM-DD (domyslnie cala kadencja)")
     p_meta.set_defaults(func=cmd_meta)
 
     p_plan = sub.add_parser("plan", help="ile pism czeka na OCR")

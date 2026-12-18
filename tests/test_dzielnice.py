@@ -41,7 +41,8 @@ def test_parse_list_page_full_pola():
     total, docs = dzielnice.parse_list_page_full(LIST_HTML, "/web/test/-/")
     assert len(docs) == 2
     first = docs[0]
-    assert first["id"] == "interpelacja-12"
+    # id to slug z adresu BIP (numeracja dzielnic bywa restartowana — "typ-numer" kolizyjny)
+    assert first["id"] == "jan-kowalski-interpelacja-nr-12"
     assert first["typ"] == "interpelacja"
     assert first["numer"] == 12
     assert first["data"] == "2026-12-01"
@@ -52,7 +53,7 @@ def test_parse_list_page_full_pola():
     assert first["data_udostepnienia"] == "2026-12-03"
     assert first["url_bip"] == "https://bip.warszawa.pl/web/test/-/jan-kowalski-interpelacja-nr-12"
     second = docs[1]
-    assert second["id"] == "zapytanie-7"
+    assert second["id"] == "anna-nowak-zapytanie-nr-7"
     assert second["typ"] == "zapytanie"
     assert second["status"] == "udzielono"
 
@@ -66,7 +67,8 @@ def test_parse_list_page_full_pomija_obce_linki():
 def test_payload_zawsze_ma_pts_i_pomija_puste(tmp_path, monkeypatch):
     monkeypatch.setattr(dzielnice, "DATA_DIR", tmp_path)
     docs = [{
-        "id": "interpelacja-1", "typ": "interpelacja", "numer": 1, "data": "2026-12-01",
+        "id": "jan-kowalski-interpelacja-nr-1", "slug": "jan-kowalski-interpelacja-nr-1",
+        "typ": "interpelacja", "numer": 1, "data": "2026-12-01",
         "temat": "t", "radny": "r", "klub": "", "status": "", "url_bip": "https://x",
         "lokalizacje": [{"lat": 52.1, "lon": 21.0}, {"lat": None}],
     }]
@@ -78,5 +80,5 @@ def test_payload_zawsze_ma_pts_i_pomija_puste(tmp_path, monkeypatch):
     # roundtrip zapisu/odczytu
     dzielnice.save_documents("test", docs)
     loaded = dzielnice.load_documents("test")
-    assert loaded[0]["id"] == "interpelacja-1"
+    assert loaded[0]["id"] == "jan-kowalski-interpelacja-nr-1"
     assert json.loads((tmp_path / "test.json").read_text(encoding="utf-8"))[0]["numer"] == 1

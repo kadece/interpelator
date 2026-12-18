@@ -20,6 +20,10 @@ pod `bip.warszawa.pl/web/<slug>/interpelacje-zapytania-szukaj` — ten sam silni
 wyszukiwarki i kategoria kadencji 2024–2029 co Rada m.st. Warszawy, więc
 pipeline miasta działa na nich bez zmian (lista slugów: `config/dzielnice.yml`).
 Dane trzymane są osobno od miasta: `data/dzielnice/<slug>.json`.
+Uwaga na id: to slug z adresu BIP, bo numeracja pism w dzielnicach bywa
+restartowana w trakcie kadencji (wtedy „typ-numer” koliduje między latami).
+Zbieranie idzie oknami dat (miesiące + automatyczne dzielenie przy luce), bo
+stronicowanie wyszukiwarki BIP po samej dacie gubi pisma przy masowych publikacjach.
 
 ```powershell
 python -m pipeline.dzielnice meta                      # metadane z list BIP (darmowe, inkrementalne)
