@@ -287,6 +287,58 @@ def cmd_plan(args) -> None:
     print("RAZEM pism: %d, do OCR: %d" % (total_docs, total_todo))
 
 
+def _year_stats(documents: list) -> dict:
+    """{rok: [razem, z_ocr]} dla listy dokumentow."""
+    stats = {}
+    for d in documents:
+        year = (d.get("data") or "?")[:4]
+        slot = stats.setdefault(year, [0, 0])
+        slot[0] += 1
+        if d.get("tresc"):
+            slot[1] += 1
+    return stats
+
+
+def cmd_harmonogram(args) -> None:
+    """Stan obu rad wg lat + ETA przy zadanym tempie (pism/miesiac)."""
+    temp = args.temp or 850
+    print("Tempo zalozone: %d pism/miesiac (budzet ~%.0f EUR/mies. przy 2,3 centa/pismo)" % (
+        temp, temp * 0.023))
+    print()
+    # miasto
+    city_path = config.DATA_DIR / "interpelacje.json"
+    city = json.load(open(city_path, encoding="utf-8")) if city_path.exists() else []
+    city_stats = _year_stats(city)
+    print("MIASTO (Rada m.st. Warszawy) — zakres od: %s" % config.date_from())
+    _print_stats(city_stats, temp)
+    print()
+    # dzielnice
+    dist_stats = {}
+    for d in load_dzielnice():
+        for year, (razem, z_ocr) in _year_stats(load_documents(d["slug"])).items():
+            slot = dist_stats.setdefault(year, [0, 0])
+            slot[0] += razem
+            slot[1] += z_ocr
+    print("DZIELNICE (18 rad)")
+    _print_stats(dist_stats, temp)
+    print()
+    razem_todo = sum(r - o for r, o in list(city_stats.values()) + list(dist_stats.values()))
+    print("RAZEM do przetworzenia: %d pism -> ~%.1f miesiecy przy %d/mies."
+          % (razem_todo, razem_todo / temp, temp))
+
+
+def _print_stats(stats: dict, temp: int) -> None:
+    todo_sum = 0
+    for year in sorted(stats):
+        razem, z_ocr = stats[year]
+        todo = razem - z_ocr
+        todo_sum += todo
+        print("  %s: %5d pism, z OCR: %5d, do zrobienia: %5d%s" % (
+            year, razem, z_ocr, todo,
+            "" if not todo else "  (%.1f mies.)" % (todo / temp)))
+    print("  RAZEM do zrobienia: %d (%.1f mies.)" % (todo_sum, todo_sum / temp))
+
+
 def _district_prompt(base: str) -> str:
     """Prompt streszczen miastowy -> wersja dla rad dzielnic."""
     return (base
@@ -360,8 +412,14 @@ def cmd_process(args) -> None:
     queue = []  # (data, id, slug) — najnowsze najpierw
     for d in dzielnice:
         for doc in load_documents(d["slug"]):
-            if not doc.get("tresc") and (not args.since or (doc.get("data") or "") >= args.since):
-                queue.append((doc.get("data") or "", doc["id"], d["slug"]))
+            data = doc.get("data") or ""
+            if doc.get("tresc"):
+                continue
+            if args.since and data < args.since:
+                continue
+            if args.do and data > args.do:
+                continue
+            queue.append((data, doc["id"], d["slug"]))
     queue.sort(reverse=True)
     limit = args.max_process if args.max_process is not None else 50
     chosen = queue[:limit]
@@ -490,7 +548,12 @@ def main(argv=None) -> None:
                            help="najwyzej tyle pism w partii (najnowsze najpierw; domyslnie 50)")
     p_process.add_argument("--dzielnica", help="tylko jedna dzielnica (slug)")
     p_process.add_argument("--since", help="tylko pisma od daty RRRR-MM-DD")
+    p_process.add_argument("--do", help="tylko pisma do daty RRRR-MM-DD (wlacznie)")
     p_process.set_defaults(func=cmd_process)
+
+    p_harm = sub.add_parser("harmonogram", help="stan obu rad wg lat + ETA przy zadanym tempie")
+    p_harm.add_argument("--temp", type=int, default=None, help="zalozona liczba pism na miesiac")
+    p_harm.set_defaults(func=cmd_harmonogram)
 
     args = parser.parse_args(argv)
     config.load_secrets()
