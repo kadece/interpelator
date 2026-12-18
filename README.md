@@ -107,6 +107,19 @@ Pierwsza partia po wpisaniu `MISTRAL_API_KEY` do `secrets.env`: mała próbka
 miesięczne partie wg tabeli. Automat tygodniowy miasta (`--nowsze-niz-dni 60`)
 działa niezależnie i nie rusza starych lat.
 
+**Wersja z OCR = mapa obowiązkowa.** Od pierwszej partii OCR strony dzielnic
+dostają mapę (Leaflet) **obok listy** — nie zamiast niej. Punkty biorą się
+z `geo.locate` (pole `lokalizacje` w `data/dzielnice/`), payload
+`docs/dzielnice/<slug>/dane.json` już je przenosi (`pts`), a build dorzuci
+`granica.geojson` dzielnicy z gazetteera (obszary MSI = granice dzielnic).
+Implementacja mapy to osobny krok fazy OCR — przed publikacją pierwszych
+punktów na żywo.
+
+Partie miesięczne może odpalać zadanie Windows:
+`deploy\windows\register-task-dzielnice.ps1` (skrypt `scripts\update-dzielnice.ps1`;
+fazę ustawia się parametrami `-Since`/`-Do`/`-MaxProcess` zgodnie z tabelą wyżej).
+Przenosiny automatu na inną maszynę: **`deploy\windows\MIGRACJA.md`**.
+
 ## Uruchomienie (Windows)
 
 ```powershell
