@@ -2,6 +2,29 @@
 "dzielnica": "Włochy",
 "slug": "wlochy",
 "stan": "2026-12-18T03:43:58",
+"radni_meta": {
+"Bauer Magdalena": "KO",
+"Berłowska Halina Teresa": "KO",
+"Bulwan Szymon": "WMW",
+"Chwiałkowska Iwona": "KO",
+"Ciekańska Sylwia Barbara": "niez.",
+"Czapla Mariusz": "KO",
+"Dziewulska Katarzyna": "KO",
+"Hausman Michał": "KO",
+"Ignatowska Olga": "WMW",
+"Jarosz Łukasz": "PiS",
+"Kowaliszyn Jerzy": "niez.",
+"Piliński Sebastian Piotr": "WMW",
+"Pisarek Tomasz": "WMW",
+"Siddique-Olesiejuk Mahbub": "KO",
+"Siek Adam": "PiS",
+"Sosnowski Radosław Tadeusz": "WMW",
+"Tarka Hanna": "KO",
+"Tomaszewski Mateusz": "KO",
+"Wojdalski Janusz Andrzej": "PiS",
+"Załęski Mateusz": "KO",
+"Zgagowska Małgorzata": "PiS"
+},
 "dokumenty": [
 {
 "id": "hausman-michal-interpelacja-nr-509",
@@ -9,7 +32,9 @@
 "numer": 509,
 "data": "2026-12-08",
 "temat": "utrzymania częstotliwości i wydłużenia trasy linii autobusowej 228, korekty sygnalizacji świetlnej na ciągach poprzecznych od ul. Grójeckiej i al. Krakowskiej oraz statusu przystanku \"Novotel\"",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-509",
@@ -21,7 +46,9 @@
 "numer": 508,
 "data": "2026-12-04",
 "temat": "możliwości udziału włochowskich szkół w programie Warszawskiego Towarzystwa Wioślarskiego \"Wioślarski Tytan Pracy\"",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-508",
@@ -33,7 +60,9 @@
 "numer": 507,
 "data": "2026-12-03",
 "temat": "współpracy z PKP w związku z koordynacją działań inwestycyjnych na gruntach będących w zarządzie PKP na terenie Dzielnicy Włochy",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-507",
@@ -45,7 +74,9 @@
 "numer": 506,
 "data": "2026-12-03",
 "temat": "objęcia SP Nr 94 planem termomodernizacji placówek oświatowych",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-506",
@@ -57,7 +88,9 @@
 "numer": 505,
 "data": "2026-12-03",
 "temat": "objęcia Przedszkola nr 78 planem termomodernizacji placówek oświatowych",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-505",
@@ -69,7 +102,9 @@
 "numer": 504,
 "data": "2026-12-03",
 "temat": "objęcia Przedszkola nr 313 planem termomodernizacji placówek oświatowych",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-504",
@@ -81,7 +116,9 @@
 "numer": 503,
 "data": "2026-12-03",
 "temat": "aktualnego stanu inwestycji mieszkaniowo-handlowej i wyburzenia starych pawilonów przy ul. Radarowej 4B",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-503",
@@ -93,7 +130,9 @@
 "numer": 502,
 "data": "2026-12-03",
 "temat": "montażu monitoringu miejskiego na terenie Parku Kotańskiego oraz w rejonie kładki przy ul. 1 Sierpnia 28, a także podjęcia działań na rzecz instalacji monitoringu budynkowego przez ZGN i Zarząd WM",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-502",
@@ -105,7 +144,9 @@
 "numer": 501,
 "data": "2026-11-30",
 "temat": "poprawienia i zmiany ustawienia słupków ze znakami drogowymi na wysokości wjazdów w drogę wewnętrzną pomiędzy blokami przy ul. 1 Sierpnia 24-30 na skrzyżowaniach drogi wewnętrznej z ul. Sulmierzycką i ul. Solińską",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-501",
@@ -117,7 +158,9 @@
 "numer": 500,
 "data": "2026-11-25",
 "temat": "zapewnienia środków finansowych na organizację bezpłatnych, całorocznych zajęć sportowych i rekreacyjnych dla młodzieży oraz dorosłych mieszkańców Dzielnicy Włochy w 2027 r.",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-500",
@@ -129,7 +172,10 @@
 "numer": 499,
 "data": "2026-11-24",
 "temat": "w sprawie sprzedaży oraz sposobu zagospodarowania i wykorzystywania nieruchomości przy ul. ks. J. Chrościckiego 87, 87A i ul. Pola Karolińskie 2,2A,2B",
-"radny": "Ignatowska Olga Bulwan Szymon",
+"radni": [
+"Ignatowska Olga",
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-499",
@@ -141,7 +187,9 @@
 "numer": 498,
 "data": "2026-11-24",
 "temat": "realizacji bezpłatnych zajęć sportowych dla mieszkańców Dzielnicy Włochy w 2027 r.",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-498",
@@ -153,7 +201,9 @@
 "numer": 497,
 "data": "2026-11-16",
 "temat": "remontu budynku przy ul. Popularnej 64",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-497",
@@ -165,7 +215,9 @@
 "numer": 496,
 "data": "2026-11-15",
 "temat": "komunikacji autobusowej i wyznaczenia trasy linii na odcinku połączenia ul. Równoległej do ul. Łopuszańskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-496",
@@ -177,7 +229,9 @@
 "numer": 495,
 "data": "2026-11-15",
 "temat": "możliwości oraz planowanych terminów budowy sieci kanalizacji sanitarnej w ul. Jutrzenki i ul. Scholastyków na os. Salomea",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-495",
@@ -189,7 +243,9 @@
 "numer": 494,
 "data": "2026-11-13",
 "temat": "zagospodarowania terenu przy ul. Muszkieterów 43",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-494",
@@ -201,7 +257,9 @@
 "numer": 493,
 "data": "2026-11-13",
 "temat": "montażu przycisków bezpieczeństwa SOS we włochowskich placówkach oświatowych",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-493",
@@ -213,7 +271,9 @@
 "numer": 492,
 "data": "2026-11-03",
 "temat": "zabezpieczenia działek w rejonie kładki dla pieszych przez tory na linii radomskiej, na terenie dawnej fabryki \"Warsowin\" oraz teren Parku Kotańskiego",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-492",
@@ -225,7 +285,9 @@
 "numer": 491,
 "data": "2026-11-03",
 "temat": "pilnego zabezpieczenia terenu dawnej fabryki \"Warsowin\" przy ul. 1 Sierpnia 30B oraz informacji o interwencjach służb w latach 2025-2026",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-491",
@@ -237,7 +299,9 @@
 "numer": 490,
 "data": "2026-11-03",
 "temat": "opracowania i wdrożenia nowej organizacji ruchu na terenie objętym Regulaminem wjazdu i postoju przy ul. 1 Sierpnia 26-30",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-490",
@@ -249,7 +313,9 @@
 "numer": 489,
 "data": "2026-11-03",
 "temat": "informacji o realizacji projektu terenu sportowo-rekreacyjnego przy ul. Muszkieterów oraz udostępnienia materiałów projektowych i wizualizacji",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-489",
@@ -261,7 +327,9 @@
 "numer": 488,
 "data": "2026-10-29",
 "temat": "ekspertyzy bezpieczeństwa",
-"radny": "Zgagowska Małgorzata",
+"radni": [
+"Zgagowska Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zgagowska-malgorzata-interpelacja-nr-488",
@@ -273,7 +341,9 @@
 "numer": 484,
 "data": "2026-10-27",
 "temat": "podjęcia rozmów na temat pozyskania środków i realizacji kolejnych etapów przebudowy ul. Szybkiej (odc. od ul. Wschodu Słońca do ul. Równoległej)",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-484",
@@ -285,7 +355,9 @@
 "numer": 483,
 "data": "2026-10-27",
 "temat": "aktualizacji informacji w spr. nadania nazwy Parku/Skweru Tytusa de Zoo oraz harmonogramu połączenia ulic Romka i A'Tomka z ul. Jabłonowską",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-483",
@@ -297,7 +369,9 @@
 "numer": 487,
 "data": "2026-10-26",
 "temat": "podjęcia działań w kwestiach zgłoszonych przez Mieszkańca dot. ul. 1 Sierpnia",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-487",
@@ -309,7 +383,9 @@
 "numer": 481,
 "data": "2026-10-23",
 "temat": "poprawy monitoringu na mostach w Warszawie oraz aktualizacji tabliczek informacyjnych dot. pomocy osobom w kryzysie zdrowia psychicznego",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-481",
@@ -321,7 +397,9 @@
 "numer": 480,
 "data": "2026-10-23",
 "temat": "plagi szczurów w dzielnicach Ochota, Włochy i Ursynów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-480",
@@ -333,7 +411,9 @@
 "numer": 486,
 "data": "2026-10-22",
 "temat": "nieprawidłowego parkowania pojazdów przed bramami wjazdowymi do prywatnych nieruchomości w rej. ul. Jutrzenki, w sąsiedztwie Uczelni Techniczno-Handlowej im. Heleny Chodkowskiej",
-"radny": "Tomaszewski Mateusz",
+"radni": [
+"Tomaszewski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/tomaszewski-mateusz-interpelacja-nr-486",
@@ -345,7 +425,9 @@
 "numer": 485,
 "data": "2026-10-22",
 "temat": "zapewnienia ciągłości funkcjonowania toalety przenośnej przy Forcie V Włochy",
-"radny": "Tomaszewski Mateusz",
+"radni": [
+"Tomaszewski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/tomaszewski-mateusz-interpelacja-nr-485",
@@ -357,7 +439,9 @@
 "numer": 482,
 "data": "2026-10-22",
 "temat": "inżynierii ruchu, pilnej poprawy układu komunikacyjnego, weryfikacji możliwości dojazdu służb ratunkowych oraz zapewnienia bezpieczeństwa mieszkańcom rej. ulic Trzcinowej, Parowcowej i Redaktorskiej",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-482",
@@ -369,7 +453,9 @@
 "numer": 479,
 "data": "2026-10-21",
 "temat": "remontu boisk i placu zabaw",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-479",
@@ -381,7 +467,9 @@
 "numer": 478,
 "data": "2026-10-21",
 "temat": "bezpiecznych, skutecznych i zgodnych z prawem metod odstraszania ptaków w dzielnicach Ochota, Praga-Południe, Włochy i Ursynów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-478",
@@ -393,7 +481,9 @@
 "numer": 477,
 "data": "2026-10-09",
 "temat": "zapewnienia środków na realizację najpilniejszych prac remontowych i modernizacyjnych w ZS im. Bohaterów Narwiku w celu poprawy bezpieczeństwa w tej placówce",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-477",
@@ -405,7 +495,9 @@
 "numer": 476,
 "data": "2026-10-05",
 "temat": "statusu osób przebywających w domach przy ul. Pianistów",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-476",
@@ -417,7 +509,9 @@
 "numer": 475,
 "data": "2026-10-05",
 "temat": "budowli przy skrzyżowaniu ulic: Chrobrego, Ryżowej, Kleszczowej, Solipskiej",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-475",
@@ -429,7 +523,9 @@
 "numer": 474,
 "data": "2026-10-02",
 "temat": "dewastacji zieleni i chodnika przy ul. Świerszcza",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-474",
@@ -441,7 +537,9 @@
 "numer": 473,
 "data": "2026-10-02",
 "temat": "nieprawidłowości w parkowaniu przy ul. Rybnickiej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-473",
@@ -453,7 +551,9 @@
 "numer": 472,
 "data": "2026-10-02",
 "temat": "uporządkowania terenu zieleni wzdłuż ul. Pola Karolińskie",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-472",
@@ -465,7 +565,9 @@
 "numer": 471,
 "data": "2026-10-02",
 "temat": "poprawy bezpieczeństwa na skrzyżowaniu ul. Fasolowej i Batalionu AK \"Włochy\"",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-471",
@@ -477,7 +579,9 @@
 "numer": 470,
 "data": "2026-10-02",
 "temat": "pielęgnacji drzew przy ul. Rybnickiej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-470",
@@ -489,7 +593,9 @@
 "numer": 469,
 "data": "2026-10-02",
 "temat": "nieprawidłowych zachowań kierowców przy ul. Świerszcza",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-469",
@@ -501,7 +607,9 @@
 "numer": 468,
 "data": "2026-10-02",
 "temat": "rewitalizacji terenu rekreacyjnego na Placu Wolności",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-468",
@@ -513,7 +621,9 @@
 "numer": 445,
 "data": "2026-09-28",
 "temat": "budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Włochy znajdujących się na tzw. \"nieuregulowanych gruntach\" oraz na prawie użytkowania wieczystego i dzierżawy",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-445",
@@ -525,7 +635,9 @@
 "numer": 466,
 "data": "2026-09-27",
 "temat": "zmniejszenia oddziaływania inwestycji przy ul. Promienistej 12A na okoliczne domy, budynki mieszkalne",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-466",
@@ -537,7 +649,10 @@
 "numer": 467,
 "data": "2026-09-24",
 "temat": "pikników organizowanych w placówkach oświatowych w Dzielnicy Włochy",
-"radny": "Ignatowska Olga Bulwan Szymon",
+"radni": [
+"Ignatowska Olga",
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-467",
@@ -549,7 +664,9 @@
 "numer": 465,
 "data": "2026-09-23",
 "temat": "udostępnienia harmonogramu eliminacji dzielnicowych zawodów sportowych w ramach WOM w roku szk. 2026/2027",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-zapytanie-nr-465",
@@ -561,7 +678,9 @@
 "numer": 464,
 "data": "2026-09-23",
 "temat": "montażu wiat przystankowych",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-464",
@@ -573,7 +692,9 @@
 "numer": 463,
 "data": "2026-09-23",
 "temat": "opieki zdrowotnej nad uczniami w Dzielnicy Włochy",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-463",
@@ -585,7 +706,9 @@
 "numer": 462,
 "data": "2026-09-18",
 "temat": "kompleksowego remontu budynku mieszkalnego wielorodzinnego przy ul. Rybnickiej 28",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-462",
@@ -597,7 +720,9 @@
 "numer": 461,
 "data": "2026-09-09",
 "temat": "zabezpieczenia przed wjazdem pojazdów i podjęcia działań porządkowych na nieutwardzonym fragmencie ul. Szybkiej w rejonie nowego ronda",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-461",
@@ -609,7 +734,9 @@
 "numer": 460,
 "data": "2026-09-09",
 "temat": "wymiany wyschniętych drzew oraz wykonania nowych nasadzeń wzdłuż ul. Chrościckiego",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-460",
@@ -621,7 +748,9 @@
 "numer": 459,
 "data": "2026-09-09",
 "temat": "wymiany nawierzchni chodników przy ul. Wszemirowskiej oraz ul. Uśmiech",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-459",
@@ -633,7 +762,9 @@
 "numer": 458,
 "data": "2026-09-09",
 "temat": "założenia lampy oświetleniowej na ul. Składowej",
-"radny": "Tarka Hanna",
+"radni": [
+"Tarka Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/tarka-hanna-interpelacja-nr-458",
@@ -645,7 +776,9 @@
 "numer": 457,
 "data": "2026-09-09",
 "temat": "wymiany nawierzchni chodników na ulicach: Drukarzy i Owalnej",
-"radny": "Tarka Hanna",
+"radni": [
+"Tarka Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/tarka-hanna-interpelacja-nr-457",
@@ -657,7 +790,9 @@
 "numer": 456,
 "data": "2026-09-08",
 "temat": "pilnej naprawy i wymiany nawierzchni chodników na terenie Okęcia oraz zabezpieczenia zapadniętej nawierzchni chodnika przy ul. Lechickiej 29",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-456",
@@ -669,7 +804,9 @@
 "numer": 455,
 "data": "2026-09-07",
 "temat": "remontu nawierzchni chodnika w ciągu ul. Bakalarskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-455",
@@ -681,7 +818,9 @@
 "numer": 454,
 "data": "2026-09-04",
 "temat": "aktualizacji stanu prawnego i działań w sprawie działek w rejonie ul. Rakowskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-454",
@@ -693,7 +832,9 @@
 "numer": 453,
 "data": "2026-09-04",
 "temat": "zapewnienia bezpieczeństwa na obszarze pomiędzy stacją PKP Włochy, a ul. Chrobrego",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-453",
@@ -705,7 +846,13 @@
 "numer": 452,
 "data": "2026-09-04",
 "temat": "streamingu i retransmisji obrad rady Dzielnicy Włochy",
-"radny": "Ignatowska Olga Pisarek Tomasz Bulwan Szymon Sosnowski Radosław Tadeusz Piliński Sebastian Piotr",
+"radni": [
+"Ignatowska Olga",
+"Sosnowski Radosław Tadeusz",
+"Bulwan Szymon",
+"Piliński Sebastian Piotr",
+"Pisarek Tomasz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-452",
@@ -717,7 +864,9 @@
 "numer": 451,
 "data": "2026-09-03",
 "temat": "oświetlenia i projektu oświetleniowego w rejonie ul. Instalatorów i pętli autobusowej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-451",
@@ -729,7 +878,9 @@
 "numer": 450,
 "data": "2026-09-03",
 "temat": "naprawy lub odtworzenia uszkodzonego systemu melioracyjnego przy ul. Szybkiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-450",
@@ -741,7 +892,9 @@
 "numer": 449,
 "data": "2026-09-03",
 "temat": "progów zwalniających w ciągu ul. Równoległej (w kierunku ul. Łopuszańskiej)",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-449",
@@ -753,7 +906,9 @@
 "numer": 448,
 "data": "2026-09-02",
 "temat": "remontu nawierzchni ul. Wałowickiej",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-448",
@@ -765,7 +920,9 @@
 "numer": 447,
 "data": "2026-09-02",
 "temat": "remontu klatki schodowej budynku przy ul. Rybnickiej 28",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-447",
@@ -777,7 +934,9 @@
 "numer": 446,
 "data": "2026-09-02",
 "temat": "zagospodarowania Glinianek Załuskich",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-446",
@@ -789,7 +948,9 @@
 "numer": 444,
 "data": "2026-08-25",
 "temat": "opracowania i wdrożenia nowej organizacji ruchu wraz z oznakowaniem oraz wyznaczeniem przejść dla pieszych oraz miejsc parkingowych na terenie objętym Regulaminem wjazdu i postoju przy ul. 1 Sierpnia 30B-44",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-444",
@@ -801,7 +962,9 @@
 "numer": 443,
 "data": "2026-08-25",
 "temat": "usunięcia uschłego drzewostanu w nasadzenie kilku nowych drzew przy ul. Kleszczowej",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-443",
@@ -813,7 +976,9 @@
 "numer": 442,
 "data": "2026-08-25",
 "temat": "uporządkowania i poprawy bezpieczeństwa terenu Parka Kotańskiego",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-442",
@@ -825,7 +990,9 @@
 "numer": 441,
 "data": "2026-08-25",
 "temat": "dostępności szkolnych obiektów sportowych w Dzielnicy Włochy",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-441",
@@ -837,7 +1004,9 @@
 "numer": 440,
 "data": "2026-08-25",
 "temat": "wymiany uschniętych drzew posadzonych wzdłuż Al. 4 Czerwca 1989 r. (za ekranami akustycznymi)",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-440",
@@ -849,7 +1018,9 @@
 "numer": 439,
 "data": "2026-08-17",
 "temat": "podjęcia interwencji w sprawie bezpieczeństwa mieszkańców w rejonie ul. Łopuszańskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-439",
@@ -861,7 +1032,9 @@
 "numer": 438,
 "data": "2026-08-17",
 "temat": "podjęcia interwencji oraz skierowania pism do właściwych organów w sprawie zagrożeń bezpieczeństwa i weryfikacji działalności przy ul. Pianistów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-438",
@@ -873,7 +1046,9 @@
 "numer": 437,
 "data": "2026-08-17",
 "temat": "otwarcia wyremontowanej ścieżki rowerowej na odc. od wiaduktu PKP przy Al. Jerozolimskich do ul. Śmigłowca",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-437",
@@ -885,7 +1060,9 @@
 "numer": 436,
 "data": "2026-08-17",
 "temat": "systemu smarowania torowiska na łuku linii WKD przy ul. Szybkiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-436",
@@ -897,7 +1074,9 @@
 "numer": 435,
 "data": "2026-08-04",
 "temat": "ogrodzenia pustostanu przy ul. Rejonowej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-435",
@@ -909,7 +1088,9 @@
 "numer": 434,
 "data": "2026-08-04",
 "temat": "budowy stacji ładowania pojazdów elektrycznych na parkingu przy UD Włochy",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-434",
@@ -921,7 +1102,9 @@
 "numer": 433,
 "data": "2026-07-27",
 "temat": "instalacji butelkomatów w rejonie sklepów spożywczych w rejonie ul. Astronautów",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-433",
@@ -933,7 +1116,9 @@
 "numer": 432,
 "data": "2026-07-27",
 "temat": "zmiany organizacji ruchu poprzez wprowadzenie zakazu postoju dla pojazdów osób, które nie mieszkają w rejonie ul. Drzewieckiego 3",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-432",
@@ -945,7 +1130,9 @@
 "numer": 431,
 "data": "2026-07-27",
 "temat": "montażu stojaków na rowery przy ul. KOR 46",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-431",
@@ -957,7 +1144,9 @@
 "numer": 430,
 "data": "2026-07-27",
 "temat": "naprawy oraz poszerzenia drogi dojazdowej do altany śmietnikowej obsługującej nieruchomości przy ul. KOR 44 i 46",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-430",
@@ -969,7 +1158,9 @@
 "numer": 429,
 "data": "2026-07-27",
 "temat": "montażu koszy na psie odchody wzdłuż ciągu pieszego między ul. KOR a ul. Astronautów",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-429",
@@ -981,7 +1172,9 @@
 "numer": 428,
 "data": "2026-07-27",
 "temat": "starego drzewostanu w Parku Kombatantów mogącego nieść zagrożenie dla mieszkańców",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-interpelacja-nr-428",
@@ -993,7 +1186,9 @@
 "numer": 427,
 "data": "2026-07-23",
 "temat": "usunięcia kontenerów na odzież w rejonie ronda przy ul. Wschodu Słońca i zagrożenia bezpieczeństwa ruchu drogowego",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-427",
@@ -1005,7 +1200,9 @@
 "numer": 426,
 "data": "2026-07-20",
 "temat": "realizacji inwestycji \"Zwiększenie bezpieczeństwa i dostępności przystanku kolejowego Warszawa Raków\"",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-426",
@@ -1017,7 +1214,9 @@
 "numer": 425,
 "data": "2026-07-20",
 "temat": "zabezpieczenia terenu zieleni przy ul. Borsuczej od str. Al. Krakowskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-425",
@@ -1029,7 +1228,9 @@
 "numer": 424,
 "data": "2026-07-06",
 "temat": "drzew posadzonych przy ul. Tynkarskiej blisko skrzyżowania z ul. Łamaną",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-interpelacja-nr-424",
@@ -1041,7 +1242,9 @@
 "numer": 423,
 "data": "2026-07-06",
 "temat": "montażu dodatkowych ławek na osiedlu Jadwisin",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-423",
@@ -1053,7 +1256,9 @@
 "numer": 422,
 "data": "2026-07-03",
 "temat": "rozwiązań komunikacyjnych ulic: Dźwigowa, Parowcowa, Globusowa, Chrobrego, Tynkarska",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-422",
@@ -1065,7 +1270,9 @@
 "numer": 421,
 "data": "2026-07-02",
 "temat": "przeglądu i wymiany zniszczonych urządzeń na wybiegu dla psów przy ul. Tynkarskiej",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-421",
@@ -1077,7 +1284,9 @@
 "numer": 420,
 "data": "2026-06-30",
 "temat": "zakłócania porządku publicznego przy ul. Flagowej",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-420",
@@ -1089,7 +1298,9 @@
 "numer": 419,
 "data": "2026-06-30",
 "temat": "remontu kanalizacji deszczowej na osiedlu Denarowa - Karatowa",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-419",
@@ -1101,7 +1312,9 @@
 "numer": 418,
 "data": "2026-06-30",
 "temat": "nielegalnego parkowania na ul. Płomyka i ul. Konewki",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-418",
@@ -1113,7 +1326,9 @@
 "numer": 417,
 "data": "2026-06-29",
 "temat": "utrzymania kursowania linii 414 w okresie wakacyjnym",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-417",
@@ -1125,7 +1340,9 @@
 "numer": 416,
 "data": "2026-06-29",
 "temat": "weryfikacji głośności sygnalizacji dźwiękowej na skrzyżowaniu al. Krakowskiej z ul. Lechicką i Bakalarską",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-416",
@@ -1137,7 +1354,9 @@
 "numer": 415,
 "data": "2026-06-24",
 "temat": "\"doinwestowania\" i przeprowadzenia prac modernizacyjnych w budynku wielofunkcyjnym przy przy ul. 1 Sierpnia 36A",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-415",
@@ -1149,7 +1368,9 @@
 "numer": 414,
 "data": "2026-06-23",
 "temat": "statusu prawnego i zagospodarowania terenu działki nr 72 obręb 20502",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-414",
@@ -1161,7 +1382,9 @@
 "numer": 413,
 "data": "2026-06-23",
 "temat": "wykonania dodatkowych nasadzeń na skwerze przy pętli autobusowej Nowe Włochy przy ul. Chrościckiego",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-413",
@@ -1173,7 +1396,9 @@
 "numer": 412,
 "data": "2026-06-23",
 "temat": "nasadzeń drzew w miejsce wyciętych przy ul. Wszemirowskiej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-412",
@@ -1185,7 +1410,9 @@
 "numer": 411,
 "data": "2026-06-23",
 "temat": "etapu realizacji projektów zmian organizacji ruchu",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-411",
@@ -1197,7 +1424,9 @@
 "numer": 410,
 "data": "2026-06-22",
 "temat": "dostępności basenu OSiR dla mieszkańców",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-410",
@@ -1209,7 +1438,9 @@
 "numer": 409,
 "data": "2026-06-22",
 "temat": "poprawy bezpieczeństwa oraz aktualizacji regulaminów na terenie placów zabaw i parków",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-409",
@@ -1221,7 +1452,9 @@
 "numer": 408,
 "data": "2026-06-22",
 "temat": "przeprowadzenia pomiarów hałasu w rejonie osiedla Moja Ochota 2",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-408",
@@ -1233,7 +1466,9 @@
 "numer": 407,
 "data": "2026-06-22",
 "temat": "poprawy bezpieczeństwa pieszych i rozszerzenia działań w zakresie zmian w organizacji ruchu na ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-407",
@@ -1245,7 +1480,9 @@
 "numer": 406,
 "data": "2026-06-19",
 "temat": "skutecznego zabezpieczenia możliwości wejścia na teren dawnej fabryki Warsowin dla osób postronnych",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-406",
@@ -1257,7 +1494,9 @@
 "numer": 405,
 "data": "2026-06-14",
 "temat": "interwencji w sprawie nielegalnego składowiska opon",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-405",
@@ -1269,7 +1508,9 @@
 "numer": 404,
 "data": "2026-06-12",
 "temat": "wynajmu lokalu dla zakładu fryzjerskiego przy ul. Bolesława Chrobrego 14",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-404",
@@ -1281,7 +1522,9 @@
 "numer": 403,
 "data": "2026-06-10",
 "temat": "przekazania 500 kamizelek odblaskowych",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-zapytanie-nr-403",
@@ -1293,7 +1536,9 @@
 "numer": 402,
 "data": "2026-06-09",
 "temat": "poprawy bezpieczeństwa i dostępności dla pieszych w rejonie wiaduktu przy stacji PKP WKD Al. Jerozolimskie.",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-402",
@@ -1305,7 +1550,9 @@
 "numer": 401,
 "data": "2026-06-08",
 "temat": "wykonanych w 2026 r. oraz planowanych w okresie najbliższych wakacji remontów placówek oświatowych w Dzielnicy Włochy",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-401",
@@ -1317,7 +1564,9 @@
 "numer": 400,
 "data": "2026-06-08",
 "temat": "uciążliwości zapachowych i hałasu w rejonie ul. Klinkierowej 8 i 10",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-400",
@@ -1329,7 +1578,9 @@
 "numer": 399,
 "data": "2026-06-03",
 "temat": "kontynuacji działań dot. poprawy odwodnienia ulic: Rybnickiej, Łuki Wielkie oraz Plastycznej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-399",
@@ -1341,7 +1592,9 @@
 "numer": 398,
 "data": "2026-06-03",
 "temat": "utworzenia PSZOK na terenie Dzielnicy Włochy",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-398",
@@ -1353,7 +1606,9 @@
 "numer": 397,
 "data": "2026-06-03",
 "temat": "uzupełnienia infrastruktury pieszej przy ul. Borsuczej oraz wykonania progów zwalniających",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-397",
@@ -1365,7 +1620,9 @@
 "numer": 396,
 "data": "2026-06-03",
 "temat": "wymiany nawierzchni ulic: Techników i Cegielnianej w Dzielnicy Włochy",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-396",
@@ -1377,7 +1634,9 @@
 "numer": 395,
 "data": "2026-06-03",
 "temat": "pilnego remontu nawierzchni jezdni przy przystankach autobusowych \"Wałowicka 02\" i \"Wałowicka 01\" przy ul. Globusowej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-395",
@@ -1389,7 +1648,9 @@
 "numer": 394,
 "data": "2026-06-01",
 "temat": "nieruchomości przy ul. Łobeskiej 1",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-394",
@@ -1401,7 +1662,9 @@
 "numer": 393,
 "data": "2026-05-26",
 "temat": "naprawy chodnika przy ul. 1 Sierpnia 36A oraz przy przystanku autobusowym na wysokości ul. 1 Sierpnia 38",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-393",
@@ -1413,7 +1676,9 @@
 "numer": 392,
 "data": "2026-05-26",
 "temat": "rozpatrzenia możliwości utworzenia apteki w budynku po dawnej studni oligoceńskiej przy Al. Dwudziestolatków 9",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-392",
@@ -1425,7 +1690,9 @@
 "numer": 391,
 "data": "2026-05-26",
 "temat": "zwiększenia patroli Straży Miejskiej, zabezpieczenia skarp przy Parku Kotańskiego oraz przywrócenia pełnej dostępności chodnika wzdłuż Al. Krakowskiej",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-391",
@@ -1437,7 +1704,9 @@
 "numer": 390,
 "data": "2026-05-24",
 "temat": "poprawy parametrów ciągu pieszego i rowerowego w rejonie wiaduktu oraz skrzyżowania ul. Łopuszańskiej z al. Krakowską",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-390",
@@ -1449,7 +1718,9 @@
 "numer": 389,
 "data": "2026-05-24",
 "temat": "weryfikacji i korekty programu sygnalizacji świetlnej w rejonie ronda Reagana",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-389",
@@ -1461,7 +1732,9 @@
 "numer": 388,
 "data": "2026-05-24",
 "temat": "zabezpieczenia pustostanu zlokalizowanego za skwerem przy ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-388",
@@ -1473,7 +1746,9 @@
 "numer": 387,
 "data": "2026-05-21",
 "temat": "realizowanej inwestycji budowlanej przy ul. Trzcinowej 20",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-387",
@@ -1485,7 +1760,9 @@
 "numer": 386,
 "data": "2026-05-21",
 "temat": "przejazdu ciężarówek ulicą Notecką na terenie Nowych Włoch",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-386",
@@ -1497,7 +1774,9 @@
 "numer": 385,
 "data": "2026-05-18",
 "temat": "finansowania remontów w publicznych placówkach oświatowych we Włochach w 2026 r.",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-385",
@@ -1509,7 +1788,9 @@
 "numer": 384,
 "data": "2026-05-17",
 "temat": "organizacji kolejnych wyprzedaży garażowych przy UD Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-384",
@@ -1521,7 +1802,9 @@
 "numer": 383,
 "data": "2026-05-14",
 "temat": "zasad korzystania z terenu Fortu Włochy oraz Parku Cietrzewia",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-383",
@@ -1533,7 +1816,9 @@
 "numer": 382,
 "data": "2026-05-13",
 "temat": "Przychodni przy ul. Cegielnianej",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-382",
@@ -1545,7 +1830,9 @@
 "numer": 381,
 "data": "2026-05-12",
 "temat": "kontynuacji działań dotyczących wymiany nawierzchni ul. Chrościckiego",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-381",
@@ -1557,7 +1844,9 @@
 "numer": 380,
 "data": "2026-05-12",
 "temat": "wprowadzenia zakazu parkowania po jednej stronie ul. Składowej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-380",
@@ -1569,7 +1858,9 @@
 "numer": 379,
 "data": "2026-05-12",
 "temat": "wprowadzenia pilotażowego programu przejść dla pieszych w technologii 3D na terenie Dzielnicy Włochy",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-379",
@@ -1581,7 +1872,9 @@
 "numer": 378,
 "data": "2026-05-12",
 "temat": "wprowadzenia zakazu zatrzymywania się po jednej stronie ul. Solipskiej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-378",
@@ -1593,7 +1886,9 @@
 "numer": 377,
 "data": "2026-05-12",
 "temat": "budowy odwodnienia ulic Starych Włoch",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-377",
@@ -1605,7 +1900,9 @@
 "numer": 376,
 "data": "2026-05-12",
 "temat": "przebudowy przystanku kolejowego WKD Warszawa Raków",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-376",
@@ -1617,7 +1914,9 @@
 "numer": 375,
 "data": "2026-05-04",
 "temat": "rozpoczęcia działań w sprawie realizacji kładki pieszo-rowerowej przy ul. Instalatorów/Rakowskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-375",
@@ -1629,7 +1928,9 @@
 "numer": 374,
 "data": "2026-05-04",
 "temat": "przeznaczenia dodatkowych środków na naukę jazdy na łyżwach dla dzieci",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-374",
@@ -1641,7 +1942,9 @@
 "numer": 373,
 "data": "2026-04-17",
 "temat": "zabezpieczenia pasa zieleni na skrzyżowaniu ulic Hynka i Łopuszańskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-373",
@@ -1653,7 +1956,9 @@
 "numer": 372,
 "data": "2026-04-14",
 "temat": "korekty trasy linii 154 po uruchomieniu połączenia tramwajowego na ul. Bitwy Warszawskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-372",
@@ -1665,7 +1970,9 @@
 "numer": 371,
 "data": "2026-04-14",
 "temat": "wprowadzenia w regulaminie i systemie elektronicznej rejestracji informacji oraz rozwiązań dla osób uprzywilejowanych, w tym kobiet w ciąży",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-371",
@@ -1677,7 +1984,9 @@
 "numer": 370,
 "data": "2026-04-02",
 "temat": "nieprawidłowego zabezpieczenia odpadów budowlanych inwestycji przy ul. Wschodu Słońca 6",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-370",
@@ -1689,7 +1998,9 @@
 "numer": 369,
 "data": "2026-04-02",
 "temat": "przywrócenia zieleni na trawniku przy Al. Krakowskiej 291 po likwidacji tymczasowego przystanku",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-369",
@@ -1701,7 +2012,9 @@
 "numer": 368,
 "data": "2026-04-02",
 "temat": "wydzielenia miejsc parkingowych dla poradni przy ul. Hejnałowej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-368",
@@ -1713,7 +2026,9 @@
 "numer": 367,
 "data": "2026-04-02",
 "temat": "uzupełnienia kadry w poradni przy ul. Hejnałowej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-367",
@@ -1725,7 +2040,9 @@
 "numer": 366,
 "data": "2026-04-02",
 "temat": "odtworzenia nawierzchni ul. Potrzebnej po pracach kanalizacyjnych",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-366",
@@ -1737,7 +2054,9 @@
 "numer": 365,
 "data": "2026-04-02",
 "temat": "wyłączenia z przetargu odcinka ul. Bakalarskiej pomiędzy ul. Równoległą a ul. Opackiego",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-365",
@@ -1749,7 +2068,9 @@
 "numer": 364,
 "data": "2026-04-02",
 "temat": "ustawienia koszy na śmieci w rejonie ulic Fajansowej i Bakalarskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-364",
@@ -1761,7 +2082,9 @@
 "numer": 363,
 "data": "2026-04-02",
 "temat": "poprawy bezpieczeństwa na przejściu dla pieszych przy skrzyżowaniu ulic Łopuszańskiej i Czereśniowej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-363",
@@ -1773,7 +2096,9 @@
 "numer": 362,
 "data": "2026-04-02",
 "temat": "zamontowania lustra drogowego",
-"radny": "Zgagowska Małgorzata",
+"radni": [
+"Zgagowska Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zgagowska-malgorzata-interpelacja-nr-362",
@@ -1785,7 +2110,9 @@
 "numer": 361,
 "data": "2026-04-01",
 "temat": "zamontowania znaku drogowego",
-"radny": "Zgagowska Małgorzata",
+"radni": [
+"Zgagowska Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zgagowska-malgorzata-interpelacja-nr-361",
@@ -1797,7 +2124,9 @@
 "numer": 360,
 "data": "2026-04-01",
 "temat": "zamontowania znaku drogowego i tabliczek uzupełniających",
-"radny": "Zgagowska Małgorzata",
+"radni": [
+"Zgagowska Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zgagowska-malgorzata-interpelacja-nr-360",
@@ -1809,7 +2138,9 @@
 "numer": 359,
 "data": "2026-03-31",
 "temat": "zapewnienia środków finansowych na wymianę sprzętu na placu zabaw w Przedszkolu Nr 314",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-359",
@@ -1821,7 +2152,9 @@
 "numer": 358,
 "data": "2026-03-31",
 "temat": "usunięcia porzuconego pojazdu przy Al. Krakowskiej 274",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-358",
@@ -1833,7 +2166,9 @@
 "numer": 357,
 "data": "2026-03-27",
 "temat": "planowanych terminów konkursów na kandydatów na stanowisko dyrektorów przedszkoli, szkół i placówek prowadzonych przez m. st. Warszawa w Dzielnicy Włochy",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-zapytanie-nr-357",
@@ -1845,7 +2180,9 @@
 "numer": 356,
 "data": "2026-03-19",
 "temat": "nowej sygnalizacji świetlnej na skrzyżowaniu ulic: Instalatorów i Rakowskiej",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-356",
@@ -1857,7 +2194,9 @@
 "numer": 355,
 "data": "2026-03-17",
 "temat": "organizacaji ruchu na skrzyżowaniu Al. Krakowska/Łopuszańska",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-355",
@@ -1869,7 +2208,9 @@
 "numer": 354,
 "data": "2026-03-17",
 "temat": "organizacji przejazdów pojazdów ciężarowych na Nowych Włochach",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-354",
@@ -1881,7 +2222,9 @@
 "numer": 353,
 "data": "2026-03-11",
 "temat": "przywrócenie odpowiedniego stanu infrastruktury w parku M. Kotańskiego",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-353",
@@ -1893,7 +2236,9 @@
 "numer": 352,
 "data": "2026-03-06",
 "temat": "adaptacji pomieszczeń strychowych w SP Nr 94 w celu powiększenia jadalni szkolnej",
-"radny": "Chwiałkowska Iwona",
+"radni": [
+"Chwiałkowska Iwona"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-352",
@@ -1905,7 +2250,9 @@
 "numer": 351,
 "data": "2026-02-20",
 "temat": "budowy parkingu wielopoziomowego z funkcją schronu w rejonie ul. 1 Sierpnia",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-351",
@@ -1917,7 +2264,9 @@
 "numer": 350,
 "data": "2026-02-09",
 "temat": "realizacji budowy stałej toalety publicznej w Parku przy ul. Borsuczej.",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-350",
@@ -1929,7 +2278,9 @@
 "numer": 349,
 "data": "2026-02-09",
 "temat": "wysokich standardów jakości żywienia w publicznych przedszkolach w Dzielnicy Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-349",
@@ -1941,7 +2292,9 @@
 "numer": 348,
 "data": "2026-02-09",
 "temat": "wyznaczenia miejsc krótkotrwałego postoju przy Przedszkolu nr 77 przy ul. Potrzebnej 16",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-348",
@@ -1953,7 +2306,9 @@
 "numer": 347,
 "data": "2026-02-05",
 "temat": "zamontowania wiaty na przystanku autobusowym przy ul. Techników",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-347",
@@ -1965,7 +2320,9 @@
 "numer": 346,
 "data": "2026-01-28",
 "temat": "częstotliwości kursowania komunikacji miejskiej w ferie i wakacje",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-346",
@@ -1977,7 +2334,9 @@
 "numer": 345,
 "data": "2026-01-27",
 "temat": "opóźnienia prac przebudowy sygnalizacji świetlnej na skrzyżowaniu Bakalarska-Lechicka-Aleja Krakowska",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-345",
@@ -1989,7 +2348,9 @@
 "numer": 344,
 "data": "2026-01-22",
 "temat": "montażu dwóch latarni ulicznych na ul. Składowej",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-344",
@@ -2001,7 +2362,9 @@
 "numer": 343,
 "data": "2026-01-22",
 "temat": "zmiany organizacji ruchu na ul. Składowej przez wprowadzenie jednostronnego zakazu zatrzymywania się lub postoju",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-343",
@@ -2013,7 +2376,9 @@
 "numer": 342,
 "data": "2026-01-22",
 "temat": "włączenia przystanku \"Astronautów 01\" do stałej obsługi przez linię autobusową 401",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-342",
@@ -2025,7 +2390,9 @@
 "numer": 341,
 "data": "2026-01-22",
 "temat": "remontu schodków łączących ul. Drukarzy z ul. Cegielnianą oraz montażu poręczy ochronnych",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-341",
@@ -2037,7 +2404,9 @@
 "numer": 340,
 "data": "2026-01-21",
 "temat": "nocnej pomocy medycznej na terenie Włoch",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-340",
@@ -2049,7 +2418,9 @@
 "numer": 339,
 "data": "2026-01-20",
 "temat": "zwiększenia ilości miejsc parkingowych na terenie Okęcia i Rakowa w kontekście objęcia tego obszaru SPP oraz modernizacji Portu Lotniczego",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-339",
@@ -2061,7 +2432,9 @@
 "numer": 338,
 "data": "2026-01-08",
 "temat": "poprawy bezpieczeństwa na ul. Budki Szczęśliwickie",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-338",
@@ -2073,7 +2446,9 @@
 "numer": 337,
 "data": "2026-01-07",
 "temat": "zgodności inwestycji przy ul. Bakalarskiej z ustaleniami mpzp",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-337",
@@ -2085,7 +2460,9 @@
 "numer": 336,
 "data": "2026-01-07",
 "temat": "sposobu wykorzystania działki 107/7 przy ul. Borsuczej praz \"prywatyzacji\" miejsc parkingowych w pasie drogowym",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-336",
@@ -2097,7 +2474,9 @@
 "numer": 335,
 "data": "2025-12-23",
 "temat": "poprawy obsługi komunikacyjnej Rakowa w kierunku Alej Jerozolimskich oraz Ochoty - linia 228, 414 i skomunikowanie z WKD Aleje Jerozolimskie",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-335",
@@ -2109,7 +2488,9 @@
 "numer": 334,
 "data": "2025-12-23",
 "temat": "zmiany trasy i częstotliwości kursowania linii nocnych N88 i N38 w rejonie Rakowa",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-334",
@@ -2121,7 +2502,9 @@
 "numer": 333,
 "data": "2025-12-19",
 "temat": "inwentaryzacji progów zwalniających na terenie Starych Włoch",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-333",
@@ -2133,7 +2516,9 @@
 "numer": 332,
 "data": "2025-12-15",
 "temat": "zaostrzenia przepisów dot. odpowiedzialności cudzoziemców za wielokrotne naruszenie przepisów w zakresie obrotu towarami akcyzowymi",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-zapytanie-nr-332",
@@ -2145,7 +2530,9 @@
 "numer": 331,
 "data": "2025-12-15",
 "temat": "drzew wzdłuż pasa zieleni przy ul. Instalatorów po str. Dzielnicy Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-331",
@@ -2157,7 +2544,9 @@
 "numer": 330,
 "data": "2025-12-12",
 "temat": "refinansowania umowy o studia MBA",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-zapytanie-nr-330",
@@ -2169,7 +2558,9 @@
 "numer": 329,
 "data": "2025-12-10",
 "temat": "remontu budynku przy ul. Konewki 1",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-329",
@@ -2181,7 +2572,9 @@
 "numer": 328,
 "data": "2025-12-09",
 "temat": "poprawy odwodnienia ul. Rybnickiej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-328",
@@ -2193,7 +2586,9 @@
 "numer": 327,
 "data": "2025-12-09",
 "temat": "ustawienia znaku zakazu postoju po jednej str. jezdni przy ul. Składowej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-327",
@@ -2205,7 +2600,9 @@
 "numer": 326,
 "data": "2025-12-09",
 "temat": "instalacji latarni przyulicznych przy ul. Plastycznej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-326",
@@ -2217,7 +2614,9 @@
 "numer": 325,
 "data": "2025-12-09",
 "temat": "uzupełnienia ekranów akustycznych wzdłuż Al. Jerozolimskich przy Osiedlu Przy Alejach",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-325",
@@ -2229,7 +2628,9 @@
 "numer": 324,
 "data": "2025-12-09",
 "temat": "uzyskania informacji o niezagospodarowanych działkach należących do Dzielnicy w rejonie Nowych i Starych Włoch",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-324",
@@ -2241,7 +2642,9 @@
 "numer": 323,
 "data": "2025-12-09",
 "temat": "przeprowadzenia analizy możliwości kompleksowej przebudowy ulic Dekarskiej i Szuberta",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-323",
@@ -2253,7 +2656,9 @@
 "numer": 322,
 "data": "2025-12-09",
 "temat": "przywrócenia nocnej i świątecznej opieki zdrowotnej na terenie Dzielnicy Włochy",
-"radny": "Chwiałkowska Iwona",
+"radni": [
+"Chwiałkowska Iwona"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/chwialkowska-iwona-interpelacja-nr-322",
@@ -2265,7 +2670,9 @@
 "numer": 321,
 "data": "2025-12-09",
 "temat": "prac remontowych budynku przy ul. Konewki 1",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-nr-321",
@@ -2277,7 +2684,9 @@
 "numer": 320,
 "data": "2025-12-09",
 "temat": "etapu realizacji projektu w ramach B.O. nr 1607 na rok 2025 pn. \"Nauka pierwszej pomocy dla dzieci\".",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-320",
@@ -2289,7 +2698,9 @@
 "numer": 319,
 "data": "2025-12-08",
 "temat": "przyszłości przychodni przy ul. Szybowcowej 4",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-319",
@@ -2301,7 +2712,9 @@
 "numer": 318,
 "data": "2025-12-04",
 "temat": "infrastruktury drogowej i komunikacji w rejonie inwestycji przy ul. Łopuszańskiej 36",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-318",
@@ -2313,7 +2726,9 @@
 "numer": 317,
 "data": "2025-12-04",
 "temat": "wycinki drzewa przy ul. Składowej.",
-"radny": "Siek Adam",
+"radni": [
+"Siek Adam"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siek-adam-interpelacja-nr-317",
@@ -2325,7 +2740,9 @@
 "numer": 316,
 "data": "2025-12-01",
 "temat": "możliwości przejęcia przez m. st. Warszawa nieruchomości zajętej pod ul. Rakowską",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-316",
@@ -2337,7 +2754,9 @@
 "numer": 315,
 "data": "2025-12-01",
 "temat": "podjęcia działań wyjaśniających stan wody z wodociągów miejskich, dochodzącej do dzielnicy Włochy",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-interpelacja-nr-315",
@@ -2349,7 +2768,9 @@
 "numer": 314,
 "data": "2025-11-27",
 "temat": "ponowienia wniosku o utworzenie bezpiecznych przejść dla pieszych na skrzyżowaniu ul. Tumskiej i ul. Michałowskiego oraz w okolicy Parku Kombatantów",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-314",
@@ -2361,7 +2782,9 @@
 "numer": 312,
 "data": "2025-11-25",
 "temat": "weryfikacji nowej organizacji ruchu na ul. Jutrzenki",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-312",
@@ -2373,7 +2796,10 @@
 "numer": 313,
 "data": "2025-11-24",
 "temat": "próby wprowadzenia dzierżawy miejsc parkingowych w przestrzeni wspólnej posesji przy ul. Centralnej 24",
-"radny": "Jarosz Łukasz Siek Adam",
+"radni": [
+"Siek Adam",
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-313",
@@ -2385,7 +2811,9 @@
 "numer": 311,
 "data": "2025-11-20",
 "temat": "udziału włochowskich szkół w programie MEN. pn. \"Wyjście z klasą\"",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-311",
@@ -2397,7 +2825,9 @@
 "numer": 310,
 "data": "2025-11-20",
 "temat": "nielegalnego parkowania na ul. Działkowej przy WKD Raków oraz blokowania ulicy przez pojazdy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-310",
@@ -2409,7 +2839,9 @@
 "numer": 309,
 "data": "2025-11-20",
 "temat": "montażu ekranów akustycznych wzdłuż ul. Łopuszańskiej w rejonie zabudowy mieszkaniowej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-309",
@@ -2421,7 +2853,9 @@
 "numer": 308,
 "data": "2025-11-20",
 "temat": "aktualnego stanu prawnego nieruchomości położonych w rejonie Starych Włoch",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-308",
@@ -2433,7 +2867,9 @@
 "numer": 307,
 "data": "2025-11-17",
 "temat": "remontu nawierzchni i oświetlenia w skateparku w Parku Marka Kotańskiego w 2024 r.",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-zapytanie-nr-307",
@@ -2445,7 +2881,9 @@
 "numer": 306,
 "data": "2025-11-14",
 "temat": "uchylenia części uchwały rocznego Planu Kontroli Komisji Rewizyjnej",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-zapytanie-nr-306",
@@ -2457,7 +2895,9 @@
 "numer": 304,
 "data": "2025-11-12",
 "temat": "budżetu OSiR",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-interpelacja-nr-304",
@@ -2469,7 +2909,9 @@
 "numer": 305,
 "data": "2025-11-07",
 "temat": "skrzyżowania ulic Popularnej i Stawy",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-interpelacja-nr-305",
@@ -2481,7 +2923,9 @@
 "numer": 303,
 "data": "2025-11-07",
 "temat": "budowy drogi rowerowej w okolicy ul. 1 Sierpnia z wykorzystaniem alternatywnych tras",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-303",
@@ -2493,7 +2937,9 @@
 "numer": 302,
 "data": "2025-11-07",
 "temat": "postępu prac w rejonie stacji PKP Rakowiec oraz budowy tymczasowej kładki/pochylni dla osób z niepełnosprawnościami.",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-302",
@@ -2505,7 +2951,9 @@
 "numer": 301,
 "data": "2025-11-07",
 "temat": "uporządkowania poboczy wzdłuż ul. Świerszcza oraz modernizacji chodnika na odc. Rybnicka-Chrościckiego",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-301",
@@ -2517,7 +2965,9 @@
 "numer": 300,
 "data": "2025-11-06",
 "temat": "usunięcia awarii pomp odprowadzających wody deszczowe w Szkole Podstawowej nr 94",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-300",
@@ -2529,7 +2979,9 @@
 "numer": 299,
 "data": "2025-11-06",
 "temat": "pustostanu przy ul. Rejonowej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-299",
@@ -2541,7 +2993,9 @@
 "numer": 298,
 "data": "2025-11-06",
 "temat": "kontynuacji symbolicznych nasadzeń drzew pt. Dąb Seniora",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-298",
@@ -2553,7 +3007,9 @@
 "numer": 297,
 "data": "2025-11-06",
 "temat": "poprawy odwodnienia ulic Łuki Wielkie i Plastyczna",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-297",
@@ -2565,7 +3021,9 @@
 "numer": 296,
 "data": "2025-11-06",
 "temat": "zadaszenia placów zabaw",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-296",
@@ -2577,7 +3035,9 @@
 "numer": 295,
 "data": "2025-11-06",
 "temat": "wystąpienia do ZDM w sprawie wykonywanych prac przy Al. Krakowskiej",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-295",
@@ -2589,7 +3049,9 @@
 "numer": 294,
 "data": "2025-11-05",
 "temat": "poprawy bezpieczeństwa ruchu drogowego w rejonie placówek oświatowych na terenie Dzielnicy Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-294",
@@ -2601,7 +3063,9 @@
 "numer": 293,
 "data": "2025-11-05",
 "temat": "dodatkowego przejścia dla pieszych na ul. Borsuczej przy wejściu na teren rekreacyjny",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-293",
@@ -2613,7 +3077,9 @@
 "numer": 292,
 "data": "2025-11-04",
 "temat": "udostępnienia harmonogramu eliminacji dzielnicowych zawodów sportowych w ramach WOM w roku szkolnym 2025/2026",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-zapytanie-nr-292",
@@ -2625,7 +3091,9 @@
 "numer": 291,
 "data": "2025-11-04",
 "temat": "usunięcia problemu zalewania chodnika i jezdni przy ul. Piątkowskiej",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-291",
@@ -2637,7 +3105,9 @@
 "numer": 290,
 "data": "2025-11-04",
 "temat": "pilnego zabezpieczenia pasa zieleni oraz przeciwdziałania nielegalnemu wjazdowi pojazdów na chodnik przy ul. Świerszcza",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-290",
@@ -2649,7 +3119,9 @@
 "numer": 289,
 "data": "2025-11-04",
 "temat": "podjętych działań dotyczących metra po stanowiskach Rady Dzielnicy Włochy",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-zapytanie-nr-289",
@@ -2661,7 +3133,9 @@
 "numer": 287,
 "data": "2025-11-03",
 "temat": "zorganizowania spotkania z Mieszkańcami w sprawie rewitalizacji podwórek na odc. ul. 1 Sierpnia 32A-44A",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-287",
@@ -2673,7 +3147,9 @@
 "numer": 288,
 "data": "2025-10-30",
 "temat": "nie zaproszenia przedstawiciela wnioskodawcy na posiedzenia Komisji Kultury, Polityki Społecznej i Zdrowotnej opiniującej \"uchwałę alkoholową\"",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-zapytanie-nr-288",
@@ -2685,7 +3161,9 @@
 "numer": 286,
 "data": "2025-10-29",
 "temat": "przeglądu i zabezpieczenia drzew przy ul. 1 Sierpnia",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-286",
@@ -2697,7 +3175,9 @@
 "numer": 285,
 "data": "2025-10-28",
 "temat": "działań w sprawie sklepu sprzedającego alkohol 24 h/dobę przy ul. Sabały",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-zapytanie-nr-285",
@@ -2709,7 +3189,9 @@
 "numer": 284,
 "data": "2025-10-24",
 "temat": "blokowania komentarzy na profilu FB Dzielnicy Włochy",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-artur-zapytanie-nr-284",
@@ -2721,7 +3203,9 @@
 "numer": 283,
 "data": "2025-10-22",
 "temat": "placówki POZ przy ul. Szybowcowej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-283",
@@ -2733,7 +3217,9 @@
 "numer": 282,
 "data": "2025-10-22",
 "temat": "budowy ścieżki rowerowej wzdłuż ul. Hynka - po stronie ogródków działkowych",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-282",
@@ -2745,7 +3231,9 @@
 "numer": 281,
 "data": "2025-10-22",
 "temat": "modernizacji stacji Warszawa Rakowiec i montażu elektronicznych tablic informacyjnych przez PKP PLK",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-281",
@@ -2757,7 +3245,9 @@
 "numer": 280,
 "data": "2025-10-22",
 "temat": "wydłużenia czasu zielonego światła dla relacji lewoskrętnej z ul. Instalatorów w ul. Grójecką",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-280",
@@ -2769,7 +3259,9 @@
 "numer": 279,
 "data": "2025-10-22",
 "temat": "trudności z przejazdem, parkowaniem i koniecznością poprawy bezpieczeństwa komunikacyjnego w otoczeniu SP Nr 66",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-279",
@@ -2781,7 +3273,9 @@
 "numer": 278,
 "data": "2025-10-21",
 "temat": "potrzeby ponownego przeanalizowania możliwości wykorzystania działki nr 66, obręb 2-04-04 przy ul. 1 Sierpnia 11",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-278",
@@ -2793,7 +3287,9 @@
 "numer": 277,
 "data": "2025-10-20",
 "temat": "wykonania budżetu inwestycyjnego w Dzielnicy Włochy na dzień 20.10.2025 r.",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/sosnowski-radoslaw-tadeusz-zapytanie-nr-277",
@@ -2805,7 +3301,9 @@
 "numer": 276,
 "data": "2025-10-20",
 "temat": "niebezpiecznego parkowania przy przejściu dla pieszych na ul. Składowej",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-276",
@@ -2817,7 +3315,9 @@
 "numer": 275,
 "data": "2025-10-17",
 "temat": "poprawy bezpieczeństwa na ul. Husarskiej w rejonie SP nr 94",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-275",
@@ -2829,7 +3329,9 @@
 "numer": 274,
 "data": "2025-10-17",
 "temat": "ustawienia przenośnych toalet na terenie zieleni miejskiej przy ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-274",
@@ -2841,7 +3343,9 @@
 "numer": 267,
 "data": "2025-10-16",
 "temat": "utworzenia MAL na Okęciu we współpracy z WSM Ochota",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-267",
@@ -2853,7 +3357,9 @@
 "numer": 273,
 "data": "2025-10-15",
 "temat": "wymiany chodnika wzdłuż ul. Solipskiej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-273",
@@ -2865,7 +3371,9 @@
 "numer": 272,
 "data": "2025-10-15",
 "temat": "wymiany nawierzchni dróg gminnych na terenie Nowych Włoch",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-272",
@@ -2877,7 +3385,9 @@
 "numer": 271,
 "data": "2025-10-15",
 "temat": "pawilonów handlowych przy ul. Radarowej 4B",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-271",
@@ -2889,7 +3399,9 @@
 "numer": 270,
 "data": "2025-10-15",
 "temat": "utworzenia miejsc postojowych wzdłuż nowopowstałego odc. ul. Popularnej i ul. Wschodu Słońca oraz nasadzeń drzew przyulicznych",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-270",
@@ -2901,7 +3413,9 @@
 "numer": 269,
 "data": "2025-10-15",
 "temat": "Modernizacji ul. Drukarzy i ul. Owalnej oraz utworzenia ścieżki pieszo-rowerowej na odc. ul. Drukarzy do ul. Gryczanej (wzdłuż torów)",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-269",
@@ -2913,7 +3427,9 @@
 "numer": 268,
 "data": "2025-10-15",
 "temat": "likwidacji kontenerów na odzież na terenie Nowych Włoch",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-268",
@@ -2925,7 +3441,10 @@
 "numer": 266,
 "data": "2025-10-07",
 "temat": "Podjęcia działań mających na celu poprawę sytuacji Stawu Koziorożca",
-"radny": "Ignatowska Olga Bulwan Szymon",
+"radni": [
+"Ignatowska Olga",
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-266",
@@ -2937,7 +3456,9 @@
 "numer": 265,
 "data": "2025-10-07",
 "temat": "utworzenia POP WTP/ZTM na terenie Dzielnicy Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-265",
@@ -2949,7 +3470,9 @@
 "numer": 264,
 "data": "2025-10-07",
 "temat": "zapewnienia lepszej obsługi komunikacyjnej osiedli Raków i Jadwisin",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-264",
@@ -2961,7 +3484,9 @@
 "numer": 263,
 "data": "2025-09-26",
 "temat": "zakłócania porządku publicznego na osiedlu Denarowa-Karatowa",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-263",
@@ -2973,7 +3498,9 @@
 "numer": 262,
 "data": "2025-09-25",
 "temat": "możliwości wprowadzenia w Dzielnicy Włochy samoobsługowego urządzenia typu \"Dzielnicomat\" do odbioru dokumentów urzędowych",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-262",
@@ -2985,7 +3512,9 @@
 "numer": 261,
 "data": "2025-09-19",
 "temat": "uwzględnienia budowy schronu w projektowanym kompleksie sportowo- rekreacyjnym przy ul. Muszkieterów",
-"radny": "Chwiałkowska Iwona",
+"radni": [
+"Chwiałkowska Iwona"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/chwialkowska-iwona-interpelacja-nr-261",
@@ -2997,7 +3526,9 @@
 "numer": 260,
 "data": "2025-09-19",
 "temat": "możliwości wykorzystania na potrzeby mieszkańców terenów objętych ochroną konserwatora zabytków",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-260",
@@ -3009,7 +3540,9 @@
 "numer": 259,
 "data": "2025-09-19",
 "temat": "możliwości wykorzystania na potrzeby mieszkańców terenów przy ul. Instalatorów objętych planem miejscowym",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-259",
@@ -3021,7 +3554,9 @@
 "numer": 258,
 "data": "2025-09-19",
 "temat": "zapewnienia połączenia autobusowego z przystankiem WKD Al. Jerozolimskie",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-258",
@@ -3033,7 +3568,9 @@
 "numer": 257,
 "data": "2025-09-15",
 "temat": "przedłużenia planowanej trasy rowerowej wzdłuż linii WKD do rejonu WKD Raków i połączenie jej z siecią Warszawy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-257",
@@ -3045,7 +3582,9 @@
 "numer": 255,
 "data": "2025-09-12",
 "temat": "uciążliwego hałasu generowanego przez pociągi WKD w rejonie ul. Jutrzenki 92",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-255",
@@ -3057,7 +3596,9 @@
 "numer": 254,
 "data": "2025-09-12",
 "temat": "wykonania przeglądu i naprawy podestów drewnianych na terenie zorganizowanej zieleni miejskiej przy ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-254",
@@ -3069,7 +3610,9 @@
 "numer": 256,
 "data": "2025-09-11",
 "temat": "możliwości wykorzystania niskiego poziomu Wisły do przeprowadzenia prac porządkowych na dnie rzeki",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-256",
@@ -3081,7 +3624,9 @@
 "numer": 253,
 "data": "2025-09-11",
 "temat": "klimatyzacji w budynku Przychodni przy ul. Cegielnianej",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-253",
@@ -3093,7 +3638,9 @@
 "numer": 252,
 "data": "2025-09-11",
 "temat": "szlabanu przy ul. Cegielnianej",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-252",
@@ -3105,7 +3652,9 @@
 "numer": 251,
 "data": "2025-09-11",
 "temat": "wysokoś.ci środków finansowych przeznaczonych na remont placu zabaw przy SP Nr 94",
-"radny": "Chwiałkowska Iwona",
+"radni": [
+"Chwiałkowska Iwona"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/chwialkowska-iwona-interpelacja-nr-251",
@@ -3117,7 +3666,9 @@
 "numer": 250,
 "data": "2025-09-09",
 "temat": "uporządkowania trawnika przy ul. Świerszcza",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-250",
@@ -3129,7 +3680,9 @@
 "numer": 249,
 "data": "2025-09-09",
 "temat": "rozwoju stacji Veturilo na terenie Dzielnicy Włochy",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-249",
@@ -3141,7 +3694,9 @@
 "numer": 248,
 "data": "2025-09-09",
 "temat": "zakupu worków nawadniających do drzew",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-248",
@@ -3153,7 +3708,9 @@
 "numer": 247,
 "data": "2025-09-03",
 "temat": "przywrócenia kursowania linii 228 po otwarciu ronda u zbiegu ul. Szybkiej i ul. Równoległej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-247",
@@ -3165,7 +3722,9 @@
 "numer": 246,
 "data": "2025-09-03",
 "temat": "montażu przez ZTM wiat przystankowych",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-246",
@@ -3177,7 +3736,9 @@
 "numer": 245,
 "data": "2025-08-27",
 "temat": "objęcia monitoringiem miejskim okolicy sklepu z alkoholem przy ul. Sabały 26 oraz kontroli korzystania z zezwolenia na sprzedaż napojów alkoholowych",
-"radny": "Siek Adam",
+"radni": [
+"Siek Adam"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siek-adam-interpelacja-nr-245",
@@ -3189,7 +3750,9 @@
 "numer": 244,
 "data": "2025-08-27",
 "temat": "ścieżki rowerowej wzdłuż ul. Instalatorów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-244",
@@ -3201,7 +3764,9 @@
 "numer": 243,
 "data": "2025-08-26",
 "temat": "podjęcia aktywnych działań ograniczających spożywanie alkoholu w miejscach publicznych na terenie Dzielnicy Włochy",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-243",
@@ -3213,7 +3778,9 @@
 "numer": 242,
 "data": "2025-08-20",
 "temat": "poprawy komunikacji nocnej wzdłuż ul. Instalatorów i na os. Raków",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-242",
@@ -3225,7 +3792,9 @@
 "numer": 241,
 "data": "2025-08-12",
 "temat": "informacji o terminie zakończenia prac wzdłuż Al. Krakowskiej od wysokości Parku Kotańskiego",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-241",
@@ -3237,7 +3806,9 @@
 "numer": 240,
 "data": "2025-08-12",
 "temat": "naprawy nawierzchni z kostki brukowej przy przystanku autobusowym przy ul. 1 Sierpnia.",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-240",
@@ -3249,7 +3820,9 @@
 "numer": 238,
 "data": "2025-08-06",
 "temat": "bezpieczeństwa w Parku Kotańskiego",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-238",
@@ -3261,7 +3834,9 @@
 "numer": 237,
 "data": "2025-08-06",
 "temat": "zagospodarowania terenu przy ul. 1 Sierpnia 30B-44A",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-237",
@@ -3273,7 +3848,9 @@
 "numer": 236,
 "data": "2025-08-06",
 "temat": "uprzątnięcia toalet przenośnych- skate park przy Parku Kotańskiego",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-236",
@@ -3285,7 +3862,9 @@
 "numer": 235,
 "data": "2025-08-06",
 "temat": "poprawy bezpieczeństwa przy SP nr 88 przy ul. Radarowej",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-235",
@@ -3297,7 +3876,9 @@
 "numer": 234,
 "data": "2025-08-06",
 "temat": "synchronizacji sygnalizacji świetlnej na ulicy Łopuszańskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-234",
@@ -3309,7 +3890,9 @@
 "numer": 233,
 "data": "2025-08-06",
 "temat": "realizacji inwestycji odwodnienia w rejonie ulic: Płomyka, Husarska, Karatowa",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-233",
@@ -3321,7 +3904,9 @@
 "numer": 232,
 "data": "2025-08-01",
 "temat": "utworzenia dodatkowej Poradni Psychologiczno-Pedagogicznej w Dzielnicy Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-232",
@@ -3333,7 +3918,9 @@
 "numer": 231,
 "data": "2025-07-29",
 "temat": "utworzenia parku na obszarze zwanym Polami Karolińskimi",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-231",
@@ -3345,7 +3932,9 @@
 "numer": 230,
 "data": "2025-07-29",
 "temat": "umowy dzierżawy terenu dla WORD we Włochach",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-230",
@@ -3357,7 +3946,9 @@
 "numer": 229,
 "data": "2025-07-16",
 "temat": "problemów Najemców budynku komunalnego przy ul. Poziomkowej związanych z rozliczeniem kosztów ogrzewania za lata 2022-2024",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-229",
@@ -3369,7 +3960,9 @@
 "numer": 228,
 "data": "2025-07-10",
 "temat": "aktualnego stanu prac przygotowawczych związanych z przebudową ul. Szybkiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-228",
@@ -3381,7 +3974,9 @@
 "numer": 227,
 "data": "2025-07-10",
 "temat": "kładki pieszo-rowerowej i przystanku osobowego przy ul. Instalatorów/ul. Rakowskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-227",
@@ -3393,7 +3988,9 @@
 "numer": 226,
 "data": "2025-07-10",
 "temat": "projektu organizacji ruchu ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-226",
@@ -3405,7 +4002,9 @@
 "numer": 225,
 "data": "2025-07-01",
 "temat": "wymiany nawierzchni na przejeździe tramwajowym przez Al. Krakowską",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-225",
@@ -3417,7 +4016,9 @@
 "numer": 224,
 "data": "2025-07-01",
 "temat": "modernizacji i rozwoju sieci ścieżek rowerowych w Dzielnicy Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-224",
@@ -3429,7 +4030,9 @@
 "numer": 223,
 "data": "2025-07-01",
 "temat": "utrzymania linii autobusowej Z14 jako stałej w relacji Instalatorów-Pl. Narutowicza",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-223",
@@ -3441,7 +4044,9 @@
 "numer": 222,
 "data": "2025-06-20",
 "temat": "planowanych przez WKD inwestycjach na terenie Dzielnicy Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-222",
@@ -3453,7 +4058,9 @@
 "numer": 221,
 "data": "2025-06-20",
 "temat": "funkcjonowania siłowni plenerowej przy ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-221",
@@ -3465,7 +4072,9 @@
 "numer": 220,
 "data": "2025-05-22",
 "temat": "terminu zakończenia przez ZDM budowy chodnika wzdłuż ul. Świerszcza",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-220",
@@ -3477,7 +4086,9 @@
 "numer": 219,
 "data": "2025-05-15",
 "temat": "udostępnienia projektu czasowej organizacji ruchu w zw. z planowaną budową ronda",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-219",
@@ -3489,7 +4100,9 @@
 "numer": 218,
 "data": "2025-05-15",
 "temat": "wykorzystania środków przeznaczonych na prace przygotowawcze zw. z budową zespołu szkolno-przedszkolnego przy ul. Instalatorów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-218",
@@ -3501,7 +4114,9 @@
 "numer": 217,
 "data": "2025-05-15",
 "temat": "zadaszenia balkonów w budynku przy ul. Krańcowej 53",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-217",
@@ -3513,7 +4128,9 @@
 "numer": 216,
 "data": "2025-05-09",
 "temat": "prac w rejonie stacji PKP Rakowiec oraz dostępności",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-216",
@@ -3525,7 +4142,9 @@
 "numer": 215,
 "data": "2025-05-06",
 "temat": "budowy przejścia naziemnego i ścieżki rowerowej przy przystanku WKD Raków przy ul. Łopuszańskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-215",
@@ -3537,7 +4156,9 @@
 "numer": 214,
 "data": "2025-05-06",
 "temat": "uschniętych drzew w rejonie ul. Drukarzy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-214",
@@ -3549,7 +4170,9 @@
 "numer": 213,
 "data": "2025-05-06",
 "temat": "przystanku autobusowego INSTALATORÓW-KAM 02 oraz drzew przeznaczonych do wycinki",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-213",
@@ -3561,7 +4184,9 @@
 "numer": 212,
 "data": "2025-05-05",
 "temat": "schodów do fosy Fortu V Włochy od strony ulicy Na Krańcu oraz bezpieczeństwa na terenie fortu",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-212",
@@ -3573,7 +4198,9 @@
 "numer": 211,
 "data": "2025-04-24",
 "temat": "stanu nawierzchni ul. Globusowej",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-211",
@@ -3585,7 +4212,9 @@
 "numer": 210,
 "data": "2025-04-24",
 "temat": "utworzenia bezpiecznego przejścia dla pieszych na skrzyżowaniu ul. Tumskiej i ul. Piotra Michałowskiego",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-210",
@@ -3597,7 +4226,9 @@
 "numer": 209,
 "data": "2025-04-24",
 "temat": "utworzenia bezpiecznego przejścia dla pieszych w okolicy Parku Kombatantów",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-209",
@@ -3609,7 +4240,9 @@
 "numer": 208,
 "data": "2025-04-10",
 "temat": "postępów w realizacji kompleksowego remontu ul. Krakowiaków",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-208",
@@ -3621,7 +4254,9 @@
 "numer": 207,
 "data": "2025-04-10",
 "temat": "przebudowy ul. Krakowiaków",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-207",
@@ -3633,7 +4268,9 @@
 "numer": 206,
 "data": "2025-04-10",
 "temat": "zawartych umów między UD Włochy a inwestorem zgodnie z art. 16 ustawy o drogach publicznych",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-206",
@@ -3645,7 +4282,9 @@
 "numer": 205,
 "data": "2025-04-10",
 "temat": "planu remontów dróg gminnych na terenie Dzielnicy Włochy - nakładki",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-205",
@@ -3657,7 +4296,9 @@
 "numer": 204,
 "data": "2025-04-09",
 "temat": "wyposażenia każdej szkoły w Dzielnicy Włochy w defibrylator i przyciski S.O.S.",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-204",
@@ -3669,7 +4310,9 @@
 "numer": 203,
 "data": "2025-04-09",
 "temat": "planowanych w okresie wakacji 2025 remontów placówek oświatowych w Dzielnicy Włochy",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-203",
@@ -3681,7 +4324,9 @@
 "numer": 202,
 "data": "2025-04-07",
 "temat": "likwidacji kontrapasów rowerowych przy ul. Krańcowej, Zarankiewicza i Milanowskiej",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-202",
@@ -3693,7 +4338,9 @@
 "numer": 201,
 "data": "2025-04-07",
 "temat": "organizacji giełdy szkół",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-201",
@@ -3705,7 +4352,9 @@
 "numer": 200,
 "data": "2025-04-07",
 "temat": "integracji sensorycznej w przedszkolu nr 449 przy ul. Krakowiaków",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-200",
@@ -3717,7 +4366,9 @@
 "numer": 199,
 "data": "2025-04-07",
 "temat": "zamontowania kamery w celu poprawy bezpieczeństwa przy ul. Krańcowej",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-199",
@@ -3729,7 +4380,9 @@
 "numer": 198,
 "data": "2025-04-07",
 "temat": "dofinansowań do konkursów międzyszkolnych, dzielnicowych i miejskich realizowanych przez publiczne placówki oświatowe we Włochach w 2025 r.",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-198",
@@ -3741,7 +4394,9 @@
 "numer": 197,
 "data": "2025-04-07",
 "temat": "finansowania remontów w publicznych placówkach oświatowych we Włochach w 2025 r.",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-197",
@@ -3753,7 +4408,9 @@
 "numer": 196,
 "data": "2025-04-07",
 "temat": "statusu przedszkola nr 449 przy ul. Krakowiaków",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-196",
@@ -3765,7 +4422,9 @@
 "numer": 195,
 "data": "2025-04-02",
 "temat": "poprawy bezpieczeństwa pieszych na ul. Wiktoryn",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-195",
@@ -3777,7 +4436,9 @@
 "numer": 194,
 "data": "2025-04-02",
 "temat": "braku oświetlenia ulicznego na ul. Instalatorów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-194",
@@ -3789,7 +4450,9 @@
 "numer": 193,
 "data": "2025-04-02",
 "temat": "nowej inwestycji między ul. Instalatorów 5a a parkiem przy ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-193",
@@ -3801,7 +4464,9 @@
 "numer": 192,
 "data": "2025-04-02",
 "temat": "montażu lustra drogowego na skrzyżowaniu ul. Borsuczej i ul. Podborskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-192",
@@ -3813,7 +4478,9 @@
 "numer": 191,
 "data": "2025-04-02",
 "temat": "braku warunkowej strzałki do skrętu w prawo z Al. Krakowskiej w ul. Instalatorów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-191",
@@ -3825,7 +4492,9 @@
 "numer": 190,
 "data": "2025-04-02",
 "temat": "poprawy bezpieczeństwa na ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-190",
@@ -3837,7 +4506,9 @@
 "numer": 189,
 "data": "2025-04-02",
 "temat": "zniszczenia Zielonej Alei przy przystanku Instalatorów-KAM 02",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-189",
@@ -3849,7 +4520,9 @@
 "numer": 188,
 "data": "2025-03-26",
 "temat": "negatywnej opinii BZRD dot. projektu do B.O. pt. \" Usprawnienie ruchu - lewoskręt z Krańcowej na Popularną\".",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-188",
@@ -3861,7 +4534,9 @@
 "numer": 187,
 "data": "2025-03-26",
 "temat": "montażu progu zwalniającego na ulicy od strony boiska do koszykówki przy Parku Kotańskiego",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-187",
@@ -3873,7 +4548,9 @@
 "numer": 186,
 "data": "2025-03-20",
 "temat": "budynku przy ul. Ryżowej, róg Solipskiej",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-186",
@@ -3885,7 +4562,9 @@
 "numer": 185,
 "data": "2025-03-20",
 "temat": "działkowców z Rodzinnych Ogrodów Działkowych \"Paluch Miejski\"",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-185",
@@ -3897,7 +4576,9 @@
 "numer": 184,
 "data": "2025-03-18",
 "temat": "modernizacji placu zabaw przy SP Nr 94",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-184",
@@ -3909,7 +4590,9 @@
 "numer": 183,
 "data": "2025-03-13",
 "temat": "analizy treści pisma mieszkanki os. Załuski",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-183",
@@ -3921,7 +4604,13 @@
 "numer": 182,
 "data": "2025-03-11",
 "temat": "zmiany terenu PKP Włochy oraz przebudowy skrzyżowania Chrobrego/Popularna",
-"radny": "Ignatowska Olga Pisarek Tomasz Bulwan Szymon Sosnowski Radosław Tadeusz Piliński Sebastian Piotr",
+"radni": [
+"Ignatowska Olga",
+"Sosnowski Radosław Tadeusz",
+"Bulwan Szymon",
+"Piliński Sebastian Piotr",
+"Pisarek Tomasz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-182",
@@ -3933,7 +4622,13 @@
 "numer": 181,
 "data": "2025-03-11",
 "temat": "braku odp. Zastępcy Prezydenta m. st. Warszawy na pismo Burmistrza w spr. utworzenia terenu zielonego przy ul. Chrościckiego",
-"radny": "Ignatowska Olga Pisarek Tomasz Bulwan Szymon Sosnowski Radosław Tadeusz Piliński Sebastian Piotr",
+"radni": [
+"Ignatowska Olga",
+"Sosnowski Radosław Tadeusz",
+"Bulwan Szymon",
+"Piliński Sebastian Piotr",
+"Pisarek Tomasz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-181",
@@ -3945,7 +4640,9 @@
 "numer": 180,
 "data": "2025-03-11",
 "temat": "remontu nawierzchni ulic na Okęciu",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-180",
@@ -3957,7 +4654,9 @@
 "numer": 179,
 "data": "2025-03-11",
 "temat": "Urzędu Pocztowego Warszawa 119 przy Al. Dwudziestolatków 3",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-179",
@@ -3969,7 +4668,9 @@
 "numer": 178,
 "data": "2025-03-11",
 "temat": "pozyskania i zagospodarowania działek na potrzeby terenów rekreacyjnych i zielonych",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-178",
@@ -3981,7 +4682,9 @@
 "numer": 177,
 "data": "2025-03-10",
 "temat": "montażu wiat na przystankach autobusowych: Szuberta 02, Sympatyczna 01 i 02",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-177",
@@ -3993,7 +4696,9 @@
 "numer": 176,
 "data": "2025-03-10",
 "temat": "naprawy wskazanego miejsca na ul. Na Krańcu",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-176",
@@ -4005,7 +4710,9 @@
 "numer": 175,
 "data": "2025-03-10",
 "temat": "budowy chodnika oraz ścieżki rowerowej",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-175",
@@ -4017,7 +4724,9 @@
 "numer": 174,
 "data": "2025-03-07",
 "temat": "realizacji zgłaszanych postulatów",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-174",
@@ -4029,7 +4738,9 @@
 "numer": 173,
 "data": "2025-03-04",
 "temat": "montażu elektronicznych tablic info. na przystanku PKP Rakowiec",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-173",
@@ -4041,7 +4752,9 @@
 "numer": 172,
 "data": "2025-03-04",
 "temat": "konieczności remontu i uporządkowania chodnika wzdłuż zachodniej części ul. Budki Szczęśliwickie",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-172",
@@ -4053,7 +4766,9 @@
 "numer": 171,
 "data": "2025-03-03",
 "temat": "prac na ternie posesji u zbiegu ul. Techników i ul. Popularnej",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-171",
@@ -4065,7 +4780,9 @@
 "numer": 170,
 "data": "2025-02-26",
 "temat": "nasadzenia krzewów wzdłuż ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-170",
@@ -4077,7 +4794,9 @@
 "numer": 169,
 "data": "2025-02-26",
 "temat": "działki na skrzyżowaniu ul. Szybkiej i ul. Równoległej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-169",
@@ -4089,7 +4808,9 @@
 "numer": 168,
 "data": "2025-02-26",
 "temat": "poprawy funkcjonowanie komunikacji miejskiej na os. Raków",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-168",
@@ -4101,7 +4822,9 @@
 "numer": 167,
 "data": "2025-02-25",
 "temat": "dzielnicowych środków inwestycyjnych zabezpieczonych w budżecie na 2025 r.",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-167",
@@ -4113,7 +4836,9 @@
 "numer": 166,
 "data": "2025-02-25",
 "temat": "remontów nawierzchni dróg gminnych oraz chodników planowanych w 2025 r.",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-166",
@@ -4125,7 +4850,9 @@
 "numer": 165,
 "data": "2025-02-25",
 "temat": "budowy zespołu budynków komunalnych przy ul. 1 Sierpnia 30B",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-165",
@@ -4137,7 +4864,9 @@
 "numer": 164,
 "data": "2025-02-25",
 "temat": "remontu i odpowiedniego doświetlenia chodnika na odc. od. ul. Sobótki do ul. Konewki",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-164",
@@ -4149,7 +4878,9 @@
 "numer": 163,
 "data": "2025-02-25",
 "temat": "kosztu najmu trzech samochodów przeznaczonych do dyspozycji członków Zarządu Dzielnicy Włochy",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-163",
@@ -4161,7 +4892,9 @@
 "numer": 162,
 "data": "2025-02-19",
 "temat": "działalności Mazowieckiego Centrum Recyklingu przy ul. Parowcowej 32",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-162",
@@ -4173,7 +4906,9 @@
 "numer": 161,
 "data": "2025-02-19",
 "temat": "zagospodarowania lub uporządkowania na wskazanych terenach",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-161",
@@ -4185,7 +4920,9 @@
 "numer": 160,
 "data": "2025-02-17",
 "temat": "uporządkowania sprawy parkowania przy przychodni na ul. Cegielnianej 8",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-160",
@@ -4197,7 +4934,9 @@
 "numer": 159,
 "data": "2025-02-12",
 "temat": "poprawy bezpieczeństwa pieszych na ul. Równoległej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-159",
@@ -4209,7 +4948,9 @@
 "numer": 158,
 "data": "2025-02-12",
 "temat": "zapewnienia bezpieczeństwa pieszym na ul. Bakalarskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-158",
@@ -4221,7 +4962,9 @@
 "numer": 157,
 "data": "2025-02-12",
 "temat": "ul. Jutrzenki i poprawy bezpieczeństwa przy przejeździe WKD Salomea",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-157",
@@ -4233,7 +4976,9 @@
 "numer": 154,
 "data": "2025-01-31",
 "temat": "częstotliwości czyszczenia i dezynfekcji siedzeń w komunikacji miejskiej- Włochy, Ochota, Śródmieście",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zapytanie-nr-154",
@@ -4245,7 +4990,9 @@
 "numer": 153,
 "data": "2025-01-31",
 "temat": "sygnalizacji świetlnej na skrzyżowaniu ulic Szyszkowej/Dzwonkowa",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-153",
@@ -4257,7 +5004,9 @@
 "numer": 152,
 "data": "2025-01-31",
 "temat": "uporządkowania fragmentu działki przy ul. Globusowej 30",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-152",
@@ -4269,7 +5018,9 @@
 "numer": 151,
 "data": "2025-01-31",
 "temat": "problemu uciążliwego zapachu w rejonie ul. Potrzebnej oraz okolic os. Camelia",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-151",
@@ -4281,7 +5032,9 @@
 "numer": 150,
 "data": "2025-01-31",
 "temat": "projektu organizacji ruchu oraz zagospodarowania terenu przy ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-150",
@@ -4293,7 +5046,9 @@
 "numer": 149,
 "data": "2025-01-31",
 "temat": "nocnych hałasów związanych z ruchem pojazdów na parkingu Centrum ul. Łopuszańska 22",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-149",
@@ -4305,7 +5060,9 @@
 "numer": 156,
 "data": "2025-01-30",
 "temat": "przeglądu statutów szkół publicznych -Włochy, Ochota, Śródmieście",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-zapytanie-nr-156",
@@ -4317,7 +5074,9 @@
 "numer": 155,
 "data": "2025-01-30",
 "temat": "konsultacji zielonych torowisk z pogotowiem ratunkowym na terenie m.st. Warszawy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-zapytanie-nr-155",
@@ -4329,7 +5088,9 @@
 "numer": 148,
 "data": "2025-01-29",
 "temat": "poprawy czystości na ul. Jutrzenki i w rejonie WKD Raków",
-"radny": "Tomaszewski Mateusz",
+"radni": [
+"Tomaszewski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/tomaszewski-mateusz-interpelacja-nr-148",
@@ -4341,7 +5102,9 @@
 "numer": 147,
 "data": "2025-01-28",
 "temat": "awarii c.o. oraz modernizacji starego budynku SP Nr 66",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-147",
@@ -4353,7 +5116,9 @@
 "numer": 146,
 "data": "2025-01-27",
 "temat": "rozważenia możliwości zatrzymywania się autobusów linii 401 na przystanku Astronautów",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-146",
@@ -4365,7 +5130,9 @@
 "numer": 145,
 "data": "2025-01-21",
 "temat": "rozbudowy ścieżki rowerowej po południowej stronie ul. Hynka na odc. od. ul. Żwirki i Wigury do Al. Krakowskiej",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-145",
@@ -4377,7 +5144,9 @@
 "numer": 144,
 "data": "2025-01-17",
 "temat": "utworzenia nowego połączenia autobusowego obsługującego ul. Wschodu Słońca oraz poprawy komunikacji os. Raków",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-144",
@@ -4389,7 +5158,9 @@
 "numer": 143,
 "data": "2025-01-17",
 "temat": "postępu prac nad koncepcją przebudowy ul. Szybkiej oraz dalsze działania w zakresie realizacji i finansowania inwestycji",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-143",
@@ -4401,7 +5172,9 @@
 "numer": 142,
 "data": "2025-01-16",
 "temat": "modernizacji ul. Chrościckiego",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-142",
@@ -4413,7 +5186,9 @@
 "numer": 141,
 "data": "2025-01-16",
 "temat": "rewitalizacji terenów wokół Stawu Koziorożca",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-141",
@@ -4425,7 +5200,9 @@
 "numer": 140,
 "data": "2025-01-16",
 "temat": "utworzenia skweru miejskiego przy ul. Hynka",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-140",
@@ -4437,7 +5214,9 @@
 "numer": 139,
 "data": "2025-01-16",
 "temat": "uporządkowania terenu wzdłuż ul. Pola Karolińskie",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-139",
@@ -4449,7 +5228,9 @@
 "numer": 138,
 "data": "2025-01-16",
 "temat": "modernizacji okolic PKP Włochy",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-138",
@@ -4461,7 +5242,9 @@
 "numer": 137,
 "data": "2025-01-16",
 "temat": "rewitalizacji Glinianek przy ul. Cegielnianej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-137",
@@ -4473,7 +5256,9 @@
 "numer": 136,
 "data": "2025-01-16",
 "temat": "modernizacji schodów przy ul. Drukarzy",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-136",
@@ -4485,7 +5270,9 @@
 "numer": 135,
 "data": "2025-01-16",
 "temat": "modernizacji chodnika przy ul. Chrościckiego i ul. Popularnej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-135",
@@ -4497,7 +5284,9 @@
 "numer": 134,
 "data": "2025-01-16",
 "temat": "dalszej modernizacji ul. Tynkarskiej oraz nowych nasadzeń drzew i krzewów",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-134",
@@ -4509,7 +5298,9 @@
 "numer": 133,
 "data": "2025-01-16",
 "temat": "utworzenia skweru miejskiego przy ul. Tynkarskiej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-133",
@@ -4521,7 +5312,9 @@
 "numer": 132,
 "data": "2025-01-16",
 "temat": "kontynuacji rewitalizacji Parku Kombatantów",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-132",
@@ -4533,7 +5326,9 @@
 "numer": 131,
 "data": "2025-01-16",
 "temat": "modernizacji ul. Obywatelskiej",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-131",
@@ -4545,7 +5340,9 @@
 "numer": 130,
 "data": "2025-01-16",
 "temat": "utworzenia programu dzielnicowego pt. Skwery miejskie w Dzielnicy Włochy",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-130",
@@ -4557,7 +5354,9 @@
 "numer": 129,
 "data": "2025-01-16",
 "temat": "wymiany chodnika przy ul. Świerszcza na odc. od ul. Rybnickiej do ul. Chrościckiego",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-129",
@@ -4569,7 +5368,9 @@
 "numer": 128,
 "data": "2025-01-16",
 "temat": "wymiany nawierzchni drogowych ulic: Fasolowej, Solipskiej i Batalionu AK Włochy",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-128",
@@ -4581,7 +5382,9 @@
 "numer": 127,
 "data": "2025-01-16",
 "temat": "doświetlenia Skweru 16 września 1944 r.",
-"radny": "Załęski Mateusz",
+"radni": [
+"Załęski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/zaleski-mateusz-interpelacja-nr-127",
@@ -4593,7 +5396,9 @@
 "numer": 126,
 "data": "2025-01-14",
 "temat": "montażu wiaty na przystanku autobusowym \"Mikołajska 03\" przy ul. Popularnej",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-126",
@@ -4605,7 +5410,9 @@
 "numer": 125,
 "data": "2025-01-14",
 "temat": "przyjęcia dzieci do Przedszkola Nr 449 przy ul. Krakowiaków",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-zapytanie-nr-125",
@@ -4617,7 +5424,9 @@
 "numer": 124,
 "data": "2025-01-13",
 "temat": "zbadania jakości powietrza na terenie Rakowa",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-124",
@@ -4629,7 +5438,9 @@
 "numer": 123,
 "data": "2025-01-13",
 "temat": "budowy chodnika na terenie przy zajezdni autobusowej przy ul. Kleszczowej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-123",
@@ -4641,7 +5452,9 @@
 "numer": 122,
 "data": "2025-01-11",
 "temat": "wprowadzenia ruchu jednokierunkowego na ul. Światowej oraz zwiększenia kontroli policyjnych",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-122",
@@ -4653,7 +5466,9 @@
 "numer": 121,
 "data": "2025-01-10",
 "temat": "zapewnienia bezpieczeństwa uczestników ruchu, w szczególności dzieci i młodzieży w drodze do SP Nr 66",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-121",
@@ -4665,7 +5480,9 @@
 "numer": 120,
 "data": "2025-01-09",
 "temat": "przeznaczenia działek 35/3, 35/2, 25/1 z obrębu 20401 w Dzielnicy Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-120",
@@ -4677,7 +5494,9 @@
 "numer": 119,
 "data": "2025-01-08",
 "temat": "poprawy bezpieczeństwa na ul. Obywatelskiej",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-119",
@@ -4689,7 +5508,9 @@
 "numer": 118,
 "data": "2025-01-02",
 "temat": "Wsparcia postulatów Mieszkańców Osiedla Załuski.",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-118",
@@ -4701,7 +5522,9 @@
 "numer": 117,
 "data": "2025-01-02",
 "temat": "realizacji postulatów zgłaszanych podczas posiedzeń Komisji",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-117",
@@ -4713,7 +5536,9 @@
 "numer": 114,
 "data": "2024-12-31",
 "temat": "realizacji postulatów zgłaszanych podczas posiedzeń Komisji",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-andrzej-interpelacja-nr-114",
@@ -4725,7 +5550,9 @@
 "numer": 116,
 "data": "2024-12-30",
 "temat": "podjęcia działań zachęcających nowych mieszkańców do zameldowania się na terenie Dzielnicy Włochy i płacenia podatków w Warszawie",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-116",
@@ -4737,7 +5564,9 @@
 "numer": 115,
 "data": "2024-12-30",
 "temat": "luki płacowej między kobietami a mężczyznami w Dzielnicy Ochota, Włochy i Śródmieście",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-115",
@@ -4749,7 +5578,9 @@
 "numer": 113,
 "data": "2024-12-24",
 "temat": "zabezpieczenia ul. Instalatorów oraz ustalenia harmonogramu zakończenia prac budowlanych",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-113",
@@ -4761,7 +5592,9 @@
 "numer": 112,
 "data": "2024-12-24",
 "temat": "udostępnienia szczegółów projektu przebudowy skrzyżowania ul. Bakalarskiej oraz harmonogramu realizacji",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-112",
@@ -4773,7 +5606,9 @@
 "numer": 111,
 "data": "2024-12-12",
 "temat": "zajęć wychowania fizycznego dla uczniów włochowskich szkół podstawowych realizowanych na basenie",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-111",
@@ -4785,7 +5620,9 @@
 "numer": 110,
 "data": "2024-12-12",
 "temat": "realizacji budowy chodnika wzdłuż ul. Świerszcza",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-110",
@@ -4797,7 +5634,9 @@
 "numer": 109,
 "data": "2024-12-11",
 "temat": "kosztów za wykonanie czeków informujących o środkach finansowych na zakup sprzętu sportowego dla dzieci i młodzieży z włochowskich szkół podstawowych",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-108-1",
@@ -4809,7 +5648,9 @@
 "numer": 108,
 "data": "2024-12-11",
 "temat": "projektów realizowanych ze środków europejskich w ramach perspektywy finansowej na lata 2021-2027",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-108",
@@ -4821,7 +5662,9 @@
 "numer": 107,
 "data": "2024-12-10",
 "temat": "możliwości rewitalizacji podwórek przy budynkach Wspólnot Mieszkaniowych wzdłuż ul. 1 Sierpnia",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-107",
@@ -4833,7 +5676,9 @@
 "numer": 106,
 "data": "2024-12-05",
 "temat": "inwestycji na ul. Fasolowej",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-106",
@@ -4845,7 +5690,9 @@
 "numer": 105,
 "data": "2024-11-26",
 "temat": "ustawienia lustra przy Przedszkolu nr 419",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-105",
@@ -4857,7 +5704,9 @@
 "numer": 104,
 "data": "2024-11-21",
 "temat": "utworzenia w Dzielnicy Włochy placówki zwanej Ogniskiem Pracy Pozaszkolnej",
-"radny": "Chwiałkowska Iwona",
+"radni": [
+"Chwiałkowska Iwona"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/chwialkowska-iwona-interpelacja-nr-104",
@@ -4869,7 +5718,9 @@
 "numer": 103,
 "data": "2024-11-21",
 "temat": "stanu prawnego \"Targowiska Bakalarska\"",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-interpelacja-nr-109",
@@ -4881,7 +5732,9 @@
 "numer": 102,
 "data": "2024-11-14",
 "temat": "utworzenia OPP na terenie Dzielnicy Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-102",
@@ -4893,7 +5746,9 @@
 "numer": 101,
 "data": "2024-11-14",
 "temat": "poprawy organizacji ruchu na skrzyżowaniu Al. Krakowskiej z ul. Hynka",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-101",
@@ -4905,7 +5760,9 @@
 "numer": 100,
 "data": "2024-11-12",
 "temat": "możliwości doświetlenia północnej strony ul. 1 Sierpnia na odcinku od ul. Sulmierzyckiej do al. Krakowskiej",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-100",
@@ -4917,7 +5774,9 @@
 "numer": 99,
 "data": "2024-11-08",
 "temat": "nasadzeń roślinnych oraz likwidacji niskiego ogrodzenia z siatki przy budynkach: ul. KOR 46 i ul. Astronautów 15",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-99",
@@ -4929,7 +5788,9 @@
 "numer": 98,
 "data": "2024-11-08",
 "temat": "ustawienia stojaków na rowery przy ul. KOR 44 i 46",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-98",
@@ -4941,7 +5802,9 @@
 "numer": 97,
 "data": "2024-11-08",
 "temat": "sprawdzenia i ewentualnej naprawy latarni ulicznych na ulicy Drzewieckiego",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-97",
@@ -4953,7 +5816,9 @@
 "numer": 96,
 "data": "2024-11-08",
 "temat": "zainstalowania oświetlenia na ul. Szybowcowej",
-"radny": "Bauer Magdalena",
+"radni": [
+"Bauer Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bauer-magdalena-interpelacja-nr-96",
@@ -4965,7 +5830,9 @@
 "numer": 95,
 "data": "2024-11-08",
 "temat": "przejścia przez tory na przystanku Warszawa Raków",
-"radny": "Tomaszewski Mateusz",
+"radni": [
+"Tomaszewski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/tomaszewski-mateusz-interpelacja-nr-95",
@@ -4977,7 +5844,9 @@
 "numer": 94,
 "data": "2024-11-06",
 "temat": "postulatów zgłoszonych przez mieszkańców osiedli Załuski, Opacz i Paluch",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-interpelacja-nr-94",
@@ -4989,7 +5858,11 @@
 "numer": 93,
 "data": "2024-11-06",
 "temat": "wymiany piłkochwytów na boiskach w Parku M. Kotańskiego",
-"radny": "Dziewulska Katarzyna Bauer Magdalena Siddique-Olesiejuk Mahbub",
+"radni": [
+"Dziewulska Katarzyna",
+"Bauer Magdalena",
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-93",
@@ -5001,7 +5874,9 @@
 "numer": 92,
 "data": "2024-11-06",
 "temat": "rewitalizacji i zazielenienia terenów zarządzanych przez ZGN Włochy przy ul. 1 Sierpnia",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-92",
@@ -5013,7 +5888,9 @@
 "numer": 91,
 "data": "2024-11-06",
 "temat": "zmniejszenia uciążliwości hałasu związanego z remontem pasa startowego na lotnisku",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-91",
@@ -5025,7 +5902,9 @@
 "numer": 90,
 "data": "2024-11-04",
 "temat": "realizacji projektu pt. \"Ratujmy pszczoły. Nasadzenia krzewów miododajnych\" w ramach Budżetu Obywatelskiego",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-90",
@@ -5037,7 +5916,9 @@
 "numer": 89,
 "data": "2024-11-04",
 "temat": "profilaktyki raka szyjki macicy we Włochach",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-89",
@@ -5049,7 +5930,9 @@
 "numer": 88,
 "data": "2024-11-04",
 "temat": "poprawy bezpieczeństwa na przejściach dla pieszych w pobliżu włochowskich szkół",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-88",
@@ -5061,7 +5944,9 @@
 "numer": 87,
 "data": "2024-10-30",
 "temat": "terminu włochowskiej gali wolontariatu",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-87",
@@ -5073,7 +5958,9 @@
 "numer": 86,
 "data": "2024-10-30",
 "temat": "planu działań dotyczących przeciwdziałania zakażeniom HIV i działań na rzecz osób seropozytywnych na lata 2022-2024 w m.st. Warszawie",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-86",
@@ -5085,7 +5972,9 @@
 "numer": 85,
 "data": "2024-10-30",
 "temat": "światowego dnia walki z AIDS",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-85",
@@ -5097,7 +5986,9 @@
 "numer": 84,
 "data": "2024-10-30",
 "temat": "pozyskania środków na inwestycje związane z realizacją celów publicznych w oparciu o mpzp Rakowa",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-84",
@@ -5109,7 +6000,9 @@
 "numer": 83,
 "data": "2024-10-30",
 "temat": "zaplanowania miejsc postojowych i zagospodarowania terenu pod wiaduktem przy ul. Łopuszańskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-83",
@@ -5121,7 +6014,9 @@
 "numer": 82,
 "data": "2024-10-30",
 "temat": "zwiększenia częstotliwości kursowania autobusów na trasie Popularna-WKD Raków",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-82",
@@ -5133,7 +6028,9 @@
 "numer": 81,
 "data": "2024-10-30",
 "temat": "oznakowania wyjazdu z posesji przy ul. Rejonowej 6/8",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-81",
@@ -5145,7 +6042,9 @@
 "numer": 80,
 "data": "2024-10-30",
 "temat": "statusu prawnego ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-80",
@@ -5157,7 +6056,9 @@
 "numer": 79,
 "data": "2024-10-30",
 "temat": "postępów projektowanej nowej stacji WKD Wschodu Słońca oraz planowanego przejścia naziemnego",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-79",
@@ -5169,7 +6070,9 @@
 "numer": 78,
 "data": "2024-10-30",
 "temat": "uwzględnienia w projekcie \"Dobudowa torów aglomeracyjnych na odcinku Warszawa Al. Jerozolimskie - Piaseczno wraz z połączeniem do Konstancina\"",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-78",
@@ -5181,7 +6084,9 @@
 "numer": 77,
 "data": "2024-10-25",
 "temat": "remontu nawierzchni chodników i ciągów pieszo-jezdnych pozostających w zarządzie ZGN Włochy w lokalizacji ul. 1 Sierpnia",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-77",
@@ -5193,7 +6098,9 @@
 "numer": 76,
 "data": "2024-10-23",
 "temat": "możliwie największego wykorzystania przez Dzielnicę Włochy m.st. Warszawy środków z komponentu Zielona energia i zmniejszenie energochłonności KPO, alokowanych w inwestycjach B1.1.3 oraz B1.1.4",
-"radny": "Tomaszewski Mateusz",
+"radni": [
+"Tomaszewski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/tomaszewski-mateusz-interpelacja-nr-76",
@@ -5205,7 +6112,9 @@
 "numer": 75,
 "data": "2024-10-18",
 "temat": "remontu nawierzchni ulic na Okęciu",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-75",
@@ -5217,7 +6126,9 @@
 "numer": 74,
 "data": "2024-10-18",
 "temat": "budowy nowej placówki oświatowej w rejonie ulicy Instalatorów",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-74",
@@ -5229,7 +6140,9 @@
 "numer": 73,
 "data": "2024-10-15",
 "temat": "udostepnienia protokołu w sprawie usunięcia krzyża z sali konferencyjnej UD Włochy",
-"radny": "Wojdalski Janusz Andrzej",
+"radni": [
+"Wojdalski Janusz Andrzej"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/wojdalski-janusz-interpelacja-nr-73",
@@ -5241,7 +6154,9 @@
 "numer": 72,
 "data": "2024-10-15",
 "temat": "rezygnacji przez Urząd Dzielnicy Włochy m. st. Warszawy z informowania Mieszkańców o planowanych terminach Komisji Rady Dzielnicy Włochy",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-72",
@@ -5253,7 +6168,9 @@
 "numer": 71,
 "data": "2024-10-11",
 "temat": "działań podejmowanych przez Zespół Spraw Społecznych w celu utworzenia magazynu żywności we Włochach",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-zapytanie-nr-71",
@@ -5265,7 +6182,9 @@
 "numer": 70,
 "data": "2024-10-11",
 "temat": "programów profilaktycznych realizowanych we włochowskich publicznych placówkach oświatowych",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-70",
@@ -5277,7 +6196,9 @@
 "numer": 69,
 "data": "2024-10-07",
 "temat": "działki w obrębie Fortu V Włochy",
-"radny": "Tomaszewski Mateusz",
+"radni": [
+"Tomaszewski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/tomaszewski-mateusz-interpelacja-nr-69",
@@ -5289,7 +6210,9 @@
 "numer": 68,
 "data": "2024-10-07",
 "temat": "wyznaczenia i zabezpieczenia dojazdu dla służb do budynku 1 Sierpnia 41/Dwudziestolatków 6 oraz 1 Sierpnia 37/Dwudziestolatków 4",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-68",
@@ -5301,7 +6224,9 @@
 "numer": 67,
 "data": "2024-10-03",
 "temat": "niepunktualnego kursowania autobusów linii 154",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-67",
@@ -5313,7 +6238,9 @@
 "numer": 66,
 "data": "2024-10-03",
 "temat": "zwiększenia patroli Straży Miejskiej w Dzielnicy Włochy oraz utworzenia odrębnego Oddziału Terenowego Straży Miejskiej dla dzielnicy Włochy",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-66",
@@ -5325,7 +6252,9 @@
 "numer": 65,
 "data": "2024-10-03",
 "temat": "ustalenia i zabezpieczenia terenu miejskiego w Dzielnicy Włochy na budowę nowego Urzędu Dzielnicy Włochy",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-65",
@@ -5337,7 +6266,12 @@
 "numer": 64,
 "data": "2024-09-30",
 "temat": "realizacji zarządzenia Prezydenta m.st. Warszawy nr 822/2024 z dnia 8 maja 2024 r.",
-"radny": "Jarosz Łukasz Siek Adam Zgagowska Małgorzata Wojdalski Janusz Andrzej",
+"radni": [
+"Jarosz Łukasz",
+"Zgagowska Małgorzata",
+"Wojdalski Janusz Andrzej",
+"Siek Adam"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-64",
@@ -5349,7 +6283,9 @@
 "numer": 63,
 "data": "2024-09-27",
 "temat": "nielegalnego parkowania na ul. Borsuczej oraz zmiany organizacji ruchu",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-63",
@@ -5361,7 +6297,9 @@
 "numer": 62,
 "data": "2024-09-25",
 "temat": "szkoły przy ul. Instalatorów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-62",
@@ -5373,7 +6311,9 @@
 "numer": 61,
 "data": "2024-09-25",
 "temat": "poprawy bezpieczeństwa na ul. Jutrzenki",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-61",
@@ -5385,7 +6325,9 @@
 "numer": 60,
 "data": "2024-09-25",
 "temat": "zabezpieczenia dostępu do terenu przy ul. Muszkieterów 43 dla osób postronnych",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-60",
@@ -5397,7 +6339,9 @@
 "numer": 59,
 "data": "2024-09-23",
 "temat": "wykonania chodnika wzdłuż ul. Piątkowskiej",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-59",
@@ -5409,7 +6353,9 @@
 "numer": 58,
 "data": "2024-09-19",
 "temat": "Kontroli zakazu przejazdu ciężarówek w godz. wieczornych/nocnych ul. Potrzebną",
-"radny": "Ciekańska Sylwia Barbara",
+"radni": [
+"Ciekańska Sylwia Barbara"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/ciekanska-sylwia-zapytanie-nr-58",
@@ -5421,7 +6367,9 @@
 "numer": 57,
 "data": "2024-09-13",
 "temat": "uporządkowania drzew ul. Tynkarskiej",
-"radny": "Berłowska Halina Teresa",
+"radni": [
+"Berłowska Halina Teresa"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/berlowska-halina-teresa-interpelacja-nr-57",
@@ -5433,7 +6381,9 @@
 "numer": 56,
 "data": "2024-09-12",
 "temat": "drzew wzdłuż pasa zieleni przy ul. Instalatorów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-56",
@@ -5445,7 +6395,9 @@
 "numer": 55,
 "data": "2024-09-12",
 "temat": "poprawy bezpieczeństwa na ul. Potrzebnej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-55",
@@ -5457,7 +6409,9 @@
 "numer": 54,
 "data": "2024-09-12",
 "temat": "nowej stacji Veturilo przy nowym terenie zieleni miejskiej przy ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-54",
@@ -5469,7 +6423,9 @@
 "numer": 53,
 "data": "2024-09-06",
 "temat": "poprawy bezpieczeństwa na przejściu dla pieszych na ul. Popularnej",
-"radny": "Chwiałkowska Iwona",
+"radni": [
+"Chwiałkowska Iwona"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/chwialkowska-iwona-interpelacja-nr-53",
@@ -5481,7 +6437,9 @@
 "numer": 52,
 "data": "2024-09-06",
 "temat": "odmalowania skateparku w Parku Marka Kotańskiego",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-52",
@@ -5493,7 +6451,9 @@
 "numer": 51,
 "data": "2024-09-06",
 "temat": "ograniczenia dostępu do części Parku Marka Kotańskiego",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-51",
@@ -5505,7 +6465,9 @@
 "numer": 50,
 "data": "2024-08-30",
 "temat": "projektu układu drogowego i przebudowy ul. Łopuszańskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-50",
@@ -5517,7 +6479,9 @@
 "numer": 49,
 "data": "2024-08-30",
 "temat": "zbiorników na deszczówkę w budynkach należących do ZGN",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-49",
@@ -5529,7 +6493,9 @@
 "numer": 48,
 "data": "2024-08-30",
 "temat": "poprawy bezpieczeństwa ruchu drogowego przy osiedlach Budki Szczęśliwickie 35 i 37",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-48",
@@ -5541,7 +6507,9 @@
 "numer": 47,
 "data": "2024-08-30",
 "temat": "częstotliwości kursowania autobusów na trasie osiedle Raków - WKD Jerozolimskie",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-47",
@@ -5553,7 +6521,9 @@
 "numer": 46,
 "data": "2024-08-30",
 "temat": "projektu układu drogowego ul. Równoległej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-46",
@@ -5565,7 +6535,9 @@
 "numer": 45,
 "data": "2024-08-23",
 "temat": "remontu boiska do piłki koszykowej w SP nr 94",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-45",
@@ -5577,7 +6549,9 @@
 "numer": 44,
 "data": "2024-08-23",
 "temat": "doświetlenia przejść dla pieszych w latach 2019-2024 w Dzielnicy Włochy",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-44",
@@ -5589,7 +6563,9 @@
 "numer": 43,
 "data": "2024-08-19",
 "temat": "umiejscowienia magazynu żywności we Włochach",
-"radny": "Czapla Mariusz",
+"radni": [
+"Czapla Mariusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/czapla-mariusz-interpelacja-nr-43",
@@ -5601,7 +6577,9 @@
 "numer": 42,
 "data": "2024-08-05",
 "temat": "wstawienia opłatomatu w UD Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-42",
@@ -5613,7 +6591,9 @@
 "numer": 41,
 "data": "2024-08-05",
 "temat": "rewitalizacji boiska do siatkówki plażowej w parku Marka Kotańskiego",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-41",
@@ -5625,7 +6605,9 @@
 "numer": 40,
 "data": "2024-08-05",
 "temat": "nielegalnie parkujących samochodów przy ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-40",
@@ -5637,7 +6619,9 @@
 "numer": 39,
 "data": "2024-08-05",
 "temat": "poprawy ciągu pieszego na pętli Instalatorów w stronę ul. Szybkiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-39",
@@ -5649,7 +6633,9 @@
 "numer": 38,
 "data": "2024-08-05",
 "temat": "naprawy nawierzchni ul. Kolneńskiej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-38",
@@ -5661,7 +6647,9 @@
 "numer": 37,
 "data": "2024-08-05",
 "temat": "zaśmiecania ścieżki przy ul. Instalatorów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-37",
@@ -5673,7 +6661,9 @@
 "numer": 36,
 "data": "2024-08-01",
 "temat": "organizacji miesiąca bezpieczeństwa dla mieszkańców Dzielnicy Włochy",
-"radny": "Dziewulska Katarzyna",
+"radni": [
+"Dziewulska Katarzyna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/dziewulska-katarzyna-interpelacja-nr-36",
@@ -5685,7 +6675,9 @@
 "numer": 35,
 "data": "2024-07-30",
 "temat": "aktualizacji planu postępowań o udzielenie zamówień (do których stosuje się przepisy ustawy Prawo zamówień publicznych) z dnia 18 lipca 2024 r.",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-35",
@@ -5697,7 +6689,9 @@
 "numer": 34,
 "data": "2024-07-25",
 "temat": "zmiany organizacji ruchu poprzez wprowadzenie jednostronnego ruchu drogowego na ul. Wilczyckiej",
-"radny": "Ciekańska Sylwia Barbara",
+"radni": [
+"Ciekańska Sylwia Barbara"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/ciekanska-sylwia-zapytanie-nr-34",
@@ -5709,7 +6703,9 @@
 "numer": 33,
 "data": "2024-07-25",
 "temat": "utworzenia wiaty przystankowej na przystanki Ryżowa 02",
-"radny": "Ciekańska Sylwia Barbara",
+"radni": [
+"Ciekańska Sylwia Barbara"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/ciekanska-sylwia-interpelacja-nr-33",
@@ -5721,7 +6717,9 @@
 "numer": 32,
 "data": "2024-07-25",
 "temat": "doświetlenia przejść dla pieszych na skrzyżowaniu ulic Dźwigowej i Parowcowej",
-"radny": "Ciekańska Sylwia Barbara",
+"radni": [
+"Ciekańska Sylwia Barbara"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/ciekanska-sylwia-interpelacja-nr-32",
@@ -5733,7 +6731,9 @@
 "numer": 31,
 "data": "2024-07-24",
 "temat": "informacji z WSM Ochota w sprawie inwestycji przy ul. Radarowej, budowy parkingu, spotkania z mieszkańcami",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-31",
@@ -5745,7 +6745,9 @@
 "numer": 30,
 "data": "2024-07-24",
 "temat": "wyznaczenia i budowy drogi rowerowej w okolicy ul. 1-go Sierpnia i Radarowej",
-"radny": "Siddique-Olesiejuk Mahbub",
+"radni": [
+"Siddique-Olesiejuk Mahbub"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/siddique-olesiejuk-mahbub-interpelacja-nr-30",
@@ -5757,7 +6759,9 @@
 "numer": 29,
 "data": "2024-07-22",
 "temat": "usunięcia dwóch pawilonów handlowych znajdujących się w Parku Kombatantów",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-29",
@@ -5769,7 +6773,9 @@
 "numer": 28,
 "data": "2024-07-12",
 "temat": "hałasu generowanego przez pociągi WKD",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-28",
@@ -5781,7 +6787,9 @@
 "numer": 27,
 "data": "2024-07-12",
 "temat": "konsultacji ZTM",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-27",
@@ -5793,7 +6801,9 @@
 "numer": 26,
 "data": "2024-07-12",
 "temat": "zmiany rozkładów jazdy linii 228 i 414 oraz poprawy komunikacji w osiedlu Raków",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-26",
@@ -5805,7 +6815,9 @@
 "numer": 25,
 "data": "2024-07-12",
 "temat": "hałasu generowanego przez autokary przy ul. Instalatorów 23",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-25",
@@ -5817,7 +6829,9 @@
 "numer": 24,
 "data": "2024-07-11",
 "temat": "montażu dodatkowych ławek wzdłuż ul. Popularnej",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-24",
@@ -5829,7 +6843,9 @@
 "numer": 23,
 "data": "2024-07-10",
 "temat": "planowanych w okresie wakacji remontów placówek oświatowych w Dzielnicy Włochy",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-23",
@@ -5841,7 +6857,9 @@
 "numer": 22,
 "data": "2024-07-05",
 "temat": "poprawy standardów nawierzchni drogowej na ulicy Dojazdowej",
-"radny": "Tomaszewski Mateusz",
+"radni": [
+"Tomaszewski Mateusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/tomaszewski-mateusz-interpelacja-nr-22",
@@ -5853,7 +6871,9 @@
 "numer": 21,
 "data": "2024-06-26",
 "temat": "możliwości likwidacji słupków w pasie drogowym na wysokości ul. Popularnej 46",
-"radny": "Jarosz Łukasz",
+"radni": [
+"Jarosz Łukasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/jarosz-lukasz-interpelacja-nr-21",
@@ -5865,7 +6885,9 @@
 "numer": 20,
 "data": "2024-06-20",
 "temat": "ułatwienia dostępu w Urzędzie Dzielnicy dla osób o różnym stopniu sprawności m.in. z wadami wzroku",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-20",
@@ -5877,7 +6899,9 @@
 "numer": 19,
 "data": "2024-06-20",
 "temat": "doprowadzenia ul. Szybkiej do standardów drogi publicznej z uwzględnieniem połączenia ciągów rowerowych",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-19",
@@ -5889,7 +6913,9 @@
 "numer": 18,
 "data": "2024-06-20",
 "temat": "problemu z dostępnością wiaduktu przy PKP Aleje Jerozolimskie",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-18",
@@ -5901,7 +6927,9 @@
 "numer": 17,
 "data": "2024-06-20",
 "temat": "niewystarczającego oświetlenia ul. Instalatorów",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-17",
@@ -5913,7 +6941,9 @@
 "numer": 16,
 "data": "2024-06-04",
 "temat": "wymiany nawierzchni ciągów pieszych przy budynkach 1-go Sierpnia 32A, 34, 34A, 36, 44,44A",
-"radny": "Kowaliszyn Jerzy",
+"radni": [
+"Kowaliszyn Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/kowaliszyn-jerzy-interpelacja-nr-16",
@@ -5925,7 +6955,9 @@
 "numer": 15,
 "data": "2024-06-04",
 "temat": "rozbudowy i modernizacji Przedszkola Nr 60 przy ul. Rybnickiej 42/44",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-15",
@@ -5937,7 +6969,9 @@
 "numer": 14,
 "data": "2024-06-04",
 "temat": "rozbudowy i modernizacji Szkoły Podstawowej Nr 66 im. Ks. J. Chrościckiego",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/bulwan-szymon-interpelacja-nr-14",
@@ -5949,7 +6983,10 @@
 "numer": 13,
 "data": "2024-06-04",
 "temat": "utworzenia parku przy ul. Ks. J. Chrościckiego",
-"radny": "Ignatowska Olga Bulwan Szymon",
+"radni": [
+"Ignatowska Olga",
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/grupa-radnych-interpelacja-nr-13",
@@ -5961,7 +6998,9 @@
 "numer": 12,
 "data": "2024-06-04",
 "temat": "napraw bieżących i bezpieczeństwa na terenie Fortu V Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-12",
@@ -5973,7 +7012,9 @@
 "numer": 11,
 "data": "2024-06-04",
 "temat": "poprawy bezpieczeństwa, przestrzegania przepisów i uporządkowania ruchu przy ul. Bakalarskiej i ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-11",
@@ -5985,7 +7026,9 @@
 "numer": 10,
 "data": "2024-06-04",
 "temat": "Zazieleniania torów we Włochach",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-10",
@@ -5997,7 +7040,9 @@
 "numer": 9,
 "data": "2024-05-14",
 "temat": "poprawy bezpieczeństwa na skrzyżowaniu Al. Krakowskiej z ul. Bakalarska i ul. Lechicką",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-9",
@@ -6009,7 +7054,9 @@
 "numer": 8,
 "data": "2024-05-14",
 "temat": "dostępu do wody pitnej dla uczniów szkoły przy ul. Malowniczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-8",
@@ -6021,7 +7068,9 @@
 "numer": 7,
 "data": "2024-05-14",
 "temat": "studium wykonalności i analiz związanych z budową nowego przystanku \"Wschodu Słońca\"",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-7",
@@ -6033,7 +7082,9 @@
 "numer": 6,
 "data": "2024-05-14",
 "temat": "frezowania ulic na terenie Dzielnicy Włochy",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-6",
@@ -6045,7 +7096,9 @@
 "numer": 5,
 "data": "2024-05-14",
 "temat": "progów zwalniających na ul. Borsuczej",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-5",
@@ -6057,7 +7110,12 @@
 "numer": 4,
 "data": "2024-05-07",
 "temat": "transmitowania, nagrywania i publikacji w BIP posiedzeń Komisji Rady Dzielnicy Włochy m. st. Warszawy",
-"radny": "Ignatowska Olga Pisarek Tomasz Bulwan Szymon Sosnowski Radosław Tadeusz",
+"radni": [
+"Ignatowska Olga",
+"Sosnowski Radosław Tadeusz",
+"Pisarek Tomasz",
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-4",
@@ -6069,7 +7127,9 @@
 "numer": 3,
 "data": "2024-05-07",
 "temat": "modernizacji i koncepcji rozbudowy Zespołu Szkół Nr 17 w Warszawie",
-"radny": "Ignatowska Olga",
+"radni": [
+"Ignatowska Olga"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-3",
@@ -6081,7 +7141,9 @@
 "numer": 2,
 "data": "2024-05-07",
 "temat": "otwarcia przejścia na poziomie gruntu przy przystanku WKD Warszawa Raków",
-"radny": "Sosnowski Radosław Tadeusz",
+"radni": [
+"Sosnowski Radosław Tadeusz"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-2",
@@ -6093,7 +7155,9 @@
 "numer": 1,
 "data": "2024-05-07",
 "temat": "przebudowy drogi powiatowej nr 5537 (ul. Świerszcza) na odc. od ul. Rybnickiej do ul. Traktorzystów w Dzielnicy Włochy m. st. Warszawy",
-"radny": "Bulwan Szymon",
+"radni": [
+"Bulwan Szymon"
+],
 "klub": "Wspólnota Mieszkańców Dzielnicy Włochy",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/interpelacja-nr-1",
@@ -6104,7 +7168,9 @@
 "typ": "interpelacja",
 "numer": 239,
 "temat": "błąd w numeracji",
-"radny": "Hausman Michał",
+"radni": [
+"Hausman Michał"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wlochy/-/hausman-michal-interpelacja-nr-239",
