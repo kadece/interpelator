@@ -120,6 +120,30 @@ Partie miesięczne może odpalać zadanie Windows:
 fazę ustawia się parametrami `-Since`/`-Do`/`-MaxProcess` zgodnie z tabelą wyżej).
 Przenosiny automatu na inną maszynę: **`deploy\windows\MIGRACJA.md`**.
 
+## Ujednolicenie klubów (dzielnice)
+
+BIP zapisuje nazwy klubów rad dzielnic niechlujnie — warianty zapisu tego
+samego klubu, literówki („Prawo I Sprawiedliwość", „Kolalicyjny") i zmiany
+nazw w trakcie kadencji (np. Praga-Północ: „Porozumienie dla Pragi/Nowa
+Lewica[/Lewica Razem][/Miasto Jest Nasze]" — ten sam klub, nazwa skracana
+dwukrotnie). Mapowanie **dokładny zapis z BIP → nazwa kanoniczna** żyje w
+`config/kluby-dzielnice.yml`; kanonikalizację robi `pipeline/kluby_dzielnice.py`
+przy budowie strony (`_payload`), więc surowe dane w `data/dzielnice/*.json`
+zostają nietknięte, a proces OCR zawsze operuje na surowych wartościach.
+To osobny moduł od `pipeline/kluby.py` (kluby Rady m.st. Warszawy).
+
+- Wpisy wieloklubowe („Klub A, Klub B") są dzielone po `", "` i mapowane
+  częściami; wartość z przecinkiem wewnątrz nazwy ma wpis w całości.
+- Puste pole klubu pokazuje się jako „Nie podano" (nie utożsamiamy
+  automatycznie z niezrzeszonymi).
+- Świadomie NIEscalone wartości (osobne kluby, rzeczy do weryfikacji)
+  są w sekcji `pozostawione:` tego samego pliku — m.in. BiZU vs Stowarzyszenie
+  Obywatelskie w Ursusie, Razem dla Wawra vs Razem dla Wesołej, „Koalicyjny
+  Klub Radnych" (Wesoła), koniec klubu „Żoliborz Ma Głos!" (VIII 2025).
+- Raport scaleni i wartości do zmapowania: `python -m pipeline.kluby_dzielnice raport`.
+  Test `test_pokrycie_wszystkich_wartosci_z_danych` wyłapuje nowe, nieznane
+  warianty po każdym dobieraniu danych z BIP.
+
 ## Uruchomienie (Windows)
 
 ```powershell

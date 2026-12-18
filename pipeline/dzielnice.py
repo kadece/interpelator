@@ -24,7 +24,7 @@ import json
 import re
 import time
 
-from . import config, fetch, http, typografia
+from . import config, fetch, http, kluby_dzielnice, typografia
 
 DZIELNICE_PATH = config.REPO_ROOT / "config" / "dzielnice.yml"
 DATA_DIR = config.DATA_DIR / "dzielnice"
@@ -472,7 +472,7 @@ def _payload(nazwa: str, slug: str, documents: list) -> dict:
         record = {
             "id": d.get("id"), "typ": d.get("typ"), "numer": d.get("numer"),
             "data": d.get("data"), "temat": d.get("temat"), "radny": d.get("radny"),
-            "klub": d.get("klub"), "status": d.get("status"), "url": d.get("url_bip"),
+            "klub": kluby_dzielnice.canonical(d.get("klub")), "status": d.get("status"), "url": d.get("url_bip"),
             "pyt": d.get("podsumowanie_pismo"), "odp": d.get("podsumowanie_odpowiedz") or None,
             "pts": points,
         }

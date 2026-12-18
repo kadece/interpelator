@@ -1,0 +1,110 @@
+# Ujednolicenie nazw klubow rad dzielnic (kadencja 2024-2029).
+#
+# BIP zapisuje nazwy klubow niechlujnie: warianty zapisu tego samego klubu,
+# literowki ("Prawo I Sprawiedliwosc", "Kolalicyjny"), zmiany nazw w trakcie
+# kadencji. Klucz = DOKLADNY zapis z BIP, wartosc = nazwa kanoniczna
+# pokazywana na stronie. Surowe dane w data/dzielnice/*.json zostaja
+# nietkniete; kanonikalizacja następuje przy budowie strony
+# (pipeline/kluby.py, wywolywana z _payload w pipeline/dzielnice.py).
+#
+# Wpisy wieloklubowe ("Klub A, Klub B") sa dzielone po ", " i kazda czesc
+# mapowana osobno — nie wymagaja wlasnych wpisow. Wyjatek: wartosc z
+# przecinkiem WEWNATRZ nazwy musi miec wpis w calosci (patrz nizej).
+#
+# Nowy, nieznany wariant przechodzi bez zmian i wypada w raporcie
+# (python -m pipeline.kluby raport) jako "DO ZMAPOWANIA".
+
+mapowania:
+  # --- Koalicja Obywatelska (warianty zapisu + literowki) ---
+  'Klub radnych "Koalicja Obywatelska"': 'Koalicja Obywatelska'
+  'Klub Radnych "Koalicja Obywatelska"': 'Koalicja Obywatelska'
+  'Klub Radnych "Koalicja Obywatelska" (KO)': 'Koalicja Obywatelska'
+  'Klub Radnych "Koalicji Obywatelskiej"': 'Koalicja Obywatelska'
+  'Klub Radnych Koalicji Obywatelskiej': 'Koalicja Obywatelska'
+  'Klub Radnych Koalicja Obywatelska': 'Koalicja Obywatelska'
+  'Koalicja Obywatelska': 'Koalicja Obywatelska'
+  'Klub Radnych „Koalicji Obywatelskiej” (KO)': 'Koalicja Obywatelska'
+  'Klub Radnych „Koalicja Obywatelska”': 'Koalicja Obywatelska'
+  'Klub Radnych Koalicji Obywatelskiej Dzielnicy Ochota': 'Koalicja Obywatelska'
+  'Klub Radnych Koalicja Obywatelska Rembertów': 'Koalicja Obywatelska'
+  'Klub Radnych Koalicji Obywatelskiej Rembertów': 'Koalicja Obywatelska'
+  'Klub Radnych - Platforma. Nowoczesna. Koalicja Obywatelska': 'Koalicja Obywatelska'
+  'Klub Radnych „Koalicja Obywatelska Platforma.Nowoczesna"': 'Koalicja Obywatelska'
+  'Klub Radnych "Platforma.Nowoczesna Koalicja Obywatelska"': 'Koalicja Obywatelska'
+
+  # --- Prawo i Sprawiedliwość (warianty + literowka "I") ---
+  'Klub radnych "Prawo i Sprawiedliwość"': 'Prawo i Sprawiedliwość'
+  'Klub Radnych "Prawo i Sprawiedliwość"': 'Prawo i Sprawiedliwość'
+  'Klub Radnych "Prawo i Sprawiedliwość" (PiS)': 'Prawo i Sprawiedliwość'
+  'Klub Radnych "Prawa i Sprawiedliwości" (PiS)': 'Prawo i Sprawiedliwość'
+  'Klub Radnych Prawo i Sprawiedliwość': 'Prawo i Sprawiedliwość'
+  'Klub Radnych Prawa i Sprawiedliwości': 'Prawo i Sprawiedliwość'
+  'Klub Radnych - Prawo i Sprawiedliwość': 'Prawo i Sprawiedliwość'
+  'Prawo i Sprawiedliwość': 'Prawo i Sprawiedliwość'
+  'Prawo I Sprawiedliwość': 'Prawo i Sprawiedliwość'
+  'Klub Radnych „Prawo i Sprawiedliwość”': 'Prawo i Sprawiedliwość'
+  'Klub Radnych „Prawa i Sprawiedliwości” (PIS)': 'Prawo i Sprawiedliwość'
+  'Klub Radnych „Prawo i Sprawiedliwość"': 'Prawo i Sprawiedliwość'
+
+  # --- Niezrzeszeni ---
+  'niezrzeszony': 'Niezrzeszeni'
+  'Radni niezrzeszeni': 'Niezrzeszeni'
+  'Radni Niezrzeszeni': 'Niezrzeszeni'
+  'Radny Niezrzeszony': 'Niezrzeszeni'
+  'Radny niezrzeszony': 'Niezrzeszeni'
+
+  # --- Miasto Jest Nasze (Mokotow, Zoliborz) ---
+  'Klub Radnych "Miasto Jest Nasze"': 'Miasto Jest Nasze'
+  'Klub Radnych Miasto Jest Nasze': 'Miasto Jest Nasze'
+  'Miasto Jest Nasze': 'Miasto Jest Nasze'
+
+  # --- Zmiany nazw w trakcie kadencji (wierne sekwencje dat) ---
+  # Praga-Polnoc: ten sam klub, nazwa skracana dwukrotnie:
+  #   do 2024-11-18: PdP/Nowa Lewica/Lewica Razem/MJN
+  #   2024-11-26..2025-09-18: PdP/Nowa Lewica/MJN
+  #   od 2025-10-08: PdP/Nowa Lewica
+  'Porozumienie dla Pragi/Nowa Lewica/Lewica Razem/Miasto Jest Nasze': 'Porozumienie dla Pragi / Nowa Lewica / Miasto Jest Nasze'
+  'Porozumienie dla Pragi/Nowa Lewica/Miasto Jest Nasze': 'Porozumienie dla Pragi / Nowa Lewica / Miasto Jest Nasze'
+  'Porozumienie dla Pragi/Nowa Lewica': 'Porozumienie dla Pragi / Nowa Lewica / Miasto Jest Nasze'
+  # Praga-Poludnie: 'Lewica MJN' (do 2025-02-26) -> 'Razem MJN' (od 2025-02-25)
+  'Klub Radnych Lewica Miasto Jest Nasze': 'Lewica / Razem / Miasto Jest Nasze'
+  'Razem Miasto Jest Nasze': 'Lewica / Razem / Miasto Jest Nasze'
+  # Ochota: 'Razem i MJN' (do 2025-03-31) -> 'Wspolne Jutro i MJN' (od 2025-04-14)
+  'Klub Radnych Razem i Miasto Jest Nasze': 'Razem / Wspólne Jutro / Miasto Jest Nasze'
+  'Klub Radnych Wspólne Jutro i Miasto Jest Nasze': 'Razem / Wspólne Jutro / Miasto Jest Nasze'
+  # Srodmiescie: 'Razem i MJN' (do 2026-02-05) -> 'Razem, MJN i Wspolne Jutro' (od 2026-02-25)
+  # (wpis w calosci — przecinek wewnatrz nazwy, nie dzieli sie po ", ")
+  'Klub Radnych Razem i Miasto jest Nasze': 'Razem / Miasto Jest Nasze / Wspólne Jutro'
+  'Klub Radnych "Razem, Miasto Jest Nasze i Wspólne Jutro"': 'Razem / Miasto Jest Nasze / Wspólne Jutro'
+
+  # --- Kluby lokalne (warianty zapisu) ---
+  'Klub radnych "Wybieramy Bemowo"': 'Wybieramy Bemowo'
+  'Klub Radnych Stowarzyszenie Razem dla Białołęki': 'Razem dla Białołęki'
+  'Klub Radnych Razem dla Białołęki': 'Razem dla Białołęki'
+  'Klub Radnych Stowarzyszenia „Razem dla Bielan”': 'Razem dla Bielan'
+  'Razem dla Bielan': 'Razem dla Bielan'
+  'Klub Radnych - Zawsze z Ochotą': 'Zawsze z Ochotą'
+  'Klub Radnych "Kocham Pragę"': 'Kocham Pragę'
+  'Kocham Pragę': 'Kocham Pragę'
+  'Klub Radnych Rembertów Bezpośrednio': 'Rembertów Bezpośrednio'
+  'Klub Radnych "Bezpieczny i Zielony Ursus"': 'Bezpieczny i Zielony Ursus'
+  'Klub Radnych „Projekt Ursynów”': 'Projekt Ursynów'
+  'Klub Radnych Razem dla Wawra': 'Razem dla Wawra'
+  'Razem dla Wawra': 'Razem dla Wawra'
+  'Klub Radnych - Razem dla Wesołej': 'Razem dla Wesołej'
+  'Kolalicyjny Klub Radnych': 'Koalicyjny Klub Radnych'
+  'Klub Radnych "Wspólnota Mieszkańców Dzielnicy Włochy"': 'Wspólnota Mieszkańców Dzielnicy Włochy'
+
+# Wartosci swiadomie NIEscalane — zostaja dokladnie jak w BIP.
+# Klucz = surowy zapis, wartosc = komentarz / powod (widoczny w raporcie).
+# Czesc to decyzje do weryfikacji przez opiekuna projektu.
+pozostawione:
+  'Platforma Obywatelska': 'Bialoleka (4 pisma, VIII 2026) i Ursus (4, XII 2025) — wyglada na niechlujny zapis klubu KO; scalic z KO na slowo opiekuna'
+  'Nieprzypisane': 'Ochota, 1 pismo (2024-11-05) + 1 w wpisie wieloklubowym — niezrzeszony czy brak danych?'
+  'Radni niezrzeszeni w klubach': 'Wlochy, 7 pism — niejasna etykieta BIP'
+  'Radni Niezależni': 'Zoliborz, 4 pisma (IX 2025) — pojawiaja sie po koncu klubu Zoliborz Ma Glos! (VIII 2025)'
+  'Żoliborz Ma Głos!': 'Zoliborz — klub konczy sie 2025-08-21, a "niezrzeszony" zaczyna 2025-09-08; mozliwe rozwiazanie klubu, NIE scalac automatycznie'
+  'Koalicyjny Klub Radnych': 'Wesola, 8 pism (2024-06..2025-09) — nie wiadomo, która koalicja; czeka na info od opiekuna'
+  'Klub Radnych Forum dla Rembertów': 'Rembertow, 1 pismo (2025-11-26) — osobny klub czy zmiana nazwy Rembertow Bezposrednio?'
+  'Stowarzyszenie Obywatelskie w Ursusie': 'Ursus — OSOBNY klub od Bezpiecznego i Zielonego Ursusu, nie scalac'
+  '': 'Puste pole klubu -> na stronie jako "Nie podano" (NIE utozsamiac z niezrzeszonymi; Wilanow 229 pism, Bialoleka wczesne pisma)'

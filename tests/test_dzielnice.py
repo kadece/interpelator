@@ -75,7 +75,8 @@ def test_payload_zawsze_ma_pts_i_pomija_puste(tmp_path, monkeypatch):
     payload = dzielnice._payload("Test", "test", docs)
     record = payload["dokumenty"][0]
     assert record["pts"] == [[52.1, 21.0]]
-    assert "klub" not in record and "status" not in record
+    # puste klub -> jawne "Nie podano" (chip filtra); status pusty pomijany
+    assert record["klub"] == "Nie podano" and "status" not in record
     assert payload["dzielnica"] == "Test"
     # roundtrip zapisu/odczytu
     dzielnice.save_documents("test", docs)
