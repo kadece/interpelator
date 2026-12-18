@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interpelator — Rady Dzielnic</title>
+<meta name="description" content="Interpelacje i zapytania radnych rad dzielnic Warszawy na mapie. Dane w przygotowaniu.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Interpelator — Rady Dzielnic">
+<meta property="og:description" content="Interpelacje i zapytania radnych 18 rad dzielnic Warszawy na mapie. Dane w przygotowaniu.">
+{% if strona %}
+<link rel="canonical" href="{{ strona }}/dzielnice.html">
+<meta property="og:url" content="{{ strona }}/dzielnice.html">
+{% endif %}
+<link rel="stylesheet" href="mapa.css?v={{ wersja }}">
+</head>
+<body class="static-body">
+<div class="static-page">
+  <header class="static-head">
+    <h1>Interpelator</h1>
+    <nav class="site-nav" aria-label="Wybór rady">
+      <a class="site-nav-btn" href="index.html">Rada Warszawy</a>
+      <a class="site-nav-btn active" href="dzielnice.html" aria-current="page">Rady Dzielnic</a>
+    </nav>
+  </header>
+
+  <main class="static-card">
+    <h2>Rady Dzielnic</h2>
+    <p>Ta część serwisu będzie pokazywać na mapie interpelacje i zapytania radnych
+    <strong>18 rad dzielnic</strong> Warszawy — analogicznie do pism Rady m.st. Warszawy.</p>
+    <p><strong>Dane są w trakcie pobierania.</strong> Materiały źródłowe z stron i BIP-ów
+    rad dzielnic nie zostały jeszcze zebrane, więc ten widok jest w przygotowaniu.</p>
+    <p>W międzyczasie zapraszamy do przeglądania pism Rady m.st. Warszawy:
+    <a href="index.html">Rada Warszawy →</a></p>
+    {% if msi %}
+    <p class="static-label">Dzielnice, które pojawią się w serwisie:</p>
+    <div class="static-districts">
+      {% for name in msi %}<span class="chip">{{ name }}</span>{% endfor %}
+    </div>
+    {% endif %}
+  </main>
+
+  <footer class="static-foot">
+    Serwis nieoficjalny. Dane z BIP m.st. Warszawy i stron rad dzielnic.
+    Mapa: © autorzy <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a>.
+  </footer>
+</div>
+</body>
+</html>

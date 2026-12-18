@@ -138,6 +138,16 @@ def build_map(documents: list, clubs_cfg: dict, gaz_data, env: Environment) -> N
             (config.MAP_DIR / name).write_bytes(source.read_bytes())
 
 
+def build_districts_page(env: Environment) -> None:
+    """Strona „Rady Dzielnic”: na razie placeholder — dane rad dzielnic nie są jeszcze pobrane."""
+    site = config.load_site()
+    html = env.get_template("dzielnice.html").render(
+        msi=list(config.MSI_ORDER),
+        strona=(site.get("adres") or "").rstrip("/"),
+        wersja=_version({}))
+    (config.MAP_DIR / "dzielnice.html").write_text(typografia.html(html), encoding="utf-8")
+
+
 def build_site(documents: list, clubs_cfg: dict = None, gaz_data=None) -> None:
     clubs_cfg = clubs_cfg if clubs_cfg is not None else kluby.load_clubs()
     env = _env()
@@ -152,3 +162,4 @@ def build_site(documents: list, clubs_cfg: dict = None, gaz_data=None) -> None:
     elif cname.exists():
         cname.unlink()
     build_map(documents, clubs_cfg, gaz_data, env)
+    build_districts_page(env)

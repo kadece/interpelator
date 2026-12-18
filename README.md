@@ -4,6 +4,16 @@ Nieoficjalny, automatycznie aktualizowany serwis z interpelacjami i zapytaniami 
 
 Silnik to kopia silnika mapy Rady Dzielnicy Ursus ([kadece/interpelacje-bizu](https://github.com/kadece/interpelacje-bizu)), przestawiona na całe miasto.
 
+## Dwa widoki: Rada Warszawy i Rady Dzielnic
+
+Nagłówek „Interpelator” ma dwa przyciski:
+
+- **Rada Warszawy** (`index.html`) — obecna mapa interpelacji Rady m.st. Warszawy,
+- **Rady Dzielnic** (`dzielnice.html`) — na razie placeholder: materiały rad dzielnic
+  nie są jeszcze pobrane ani zescrapowane. Stronę renderuje `build.build_districts_page()`
+  z szablonu `templates/dzielnice.html`; gdy dane dzielnic będą gotowe, placeholder
+  zastąpi mapa zbudowana na wzór obecnej.
+
 Dane pochodzą w całości z [BIP m.st. Warszawy](https://bip.warszawa.pl/web/rada-warszawy/interpelacje-zapytania-rada-warszawy). Mapa korzysta z danych © autorów OpenStreetMap (ODbL).
 
 ## Zakres i przenoszenie lat poprzednich

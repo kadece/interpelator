@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mapa interpelacji — Rada m.st. Warszawy 2024–2029</title>
+<title>Interpelator — Rada m.st. Warszawy 2024–2029</title>
 <meta name="description" content="Interpelacje i zapytania radnych Rady m.st. Warszawy (kadencja 2024–2029) na mapie: autor, klub, dzielnica, data, streszczenie pytania i odpowiedzi, link do BIP.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Mapa interpelacji — Rada m.st. Warszawy">
+<meta property="og:title" content="Interpelator — Rada m.st. Warszawy">
 <meta property="og:description" content="Interpelacje i zapytania radnych Rady m.st. Warszawy (kadencja 2024–2029) na mapie, z filtrami i statystykami.">
 {% if strona %}
 <link rel="canonical" href="{{ strona }}/">
@@ -21,7 +21,11 @@
 <div class="app" id="app">
   <aside class="panel" id="panel">
     <header class="panel-head">
-      <h1>Interpelacje na mapie</h1>
+      <h1>Interpelator</h1>
+      <nav class="site-nav" aria-label="Wybór rady">
+        <a class="site-nav-btn active" href="index.html" aria-current="page">Rada Warszawy</a>
+        <a class="site-nav-btn" href="dzielnice.html">Rady Dzielnic</a>
+      </nav>
       <p class="sub">Rada m.st. Warszawy · kadencja 2024–2029{% if od %} · pisma od {{ od[8:10] }}.{{ od[5:7] }}.{{ od[0:4] }}{% endif %} · <span id="stan">…</span></p>
       <button class="panel-toggle" id="panel-toggle" type="button" aria-expanded="true" aria-controls="panel-body">Ukryj panel</button>
     </header>

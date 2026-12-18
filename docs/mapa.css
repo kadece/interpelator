@@ -221,3 +221,29 @@ a { color: #1d4ed8; }
 .msi-label::before { display: none; }
 .pop-tags { margin: 4px 0; display: flex; flex-wrap: wrap; gap: 4px; }
 .pop-tags span { font-size: 0.72rem; background: #eef2f7; color: #334155; border-radius: 10px; padding: 1px 7px; }
+
+/* nawigacja między radami (nagłówek „Interpelator”) */
+.site-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.site-nav-btn {
+  display: inline-flex; align-items: center;
+  border: 1px solid var(--line); background: #fff; border-radius: 999px;
+  padding: 5px 14px; font-size: 0.85rem; font-weight: 600; color: var(--ink);
+  text-decoration: none; cursor: pointer;
+}
+.site-nav-btn:hover { border-color: #9aa3af; }
+.site-nav-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* proste strony statyczne (np. Rady Dzielnic) */
+.static-body { background: var(--bg); }
+.static-page { max-width: 720px; margin: 0 auto; padding: 32px 20px 24px; }
+.static-head h1 { margin: 0; font-size: 1.5rem; letter-spacing: -0.01em; }
+.static-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 20px 22px; margin-top: 18px;
+}
+.static-card h2 { margin: 0 0 10px; font-size: 1.15rem; }
+.static-card p { margin: 8px 0; }
+.static-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-top: 16px; }
+.static-districts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.static-districts .chip { cursor: default; color: var(--muted); background: var(--bg); }
+.static-foot { margin-top: 18px; font-size: 0.75rem; color: var(--muted); }
