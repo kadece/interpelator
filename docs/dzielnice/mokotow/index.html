@@ -11,7 +11,8 @@
 <meta property="og:description" content="Interpelacje i zapytania radnych Rady Dzielnicy Mokotów (kadencja 2024–2029).">
 <link rel="canonical" href="https://interpelator.daukszu.pl/dzielnice/mokotow/">
 <meta property="og:url" content="https://interpelator.daukszu.pl/dzielnice/mokotow/">
-<link rel="stylesheet" href="../../mapa.css?v=c52d0870b0">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="../../mapa.css?v=c8c638ffa8">
 </head>
 <body class="static-body">
 <div class="static-page dz-page">
@@ -77,9 +78,17 @@
       </div>
     </details>
 
-    <p class="count" id="count" aria-live="polite">Wczytywanie…</p>
-    <ol class="list" id="list"></ol>
-    <p class="dz-note">Punkty na mapie pojawią się po przetworzeniu skanów (OCR) — trwa to partiami.
+    <div class="dz-cols">
+      <div class="dz-col-list">
+        <p class="count" id="count" aria-live="polite">Wczytywanie…</p>
+        <ol class="list" id="list"></ol>
+      </div>
+      <div class="dz-map-wrap">
+        <div id="dz-map" role="region" aria-label="Mapa interpelacji dzielnicy"></div>
+      </div>
+    </div>
+    <p class="dz-note">Mapa pokazuje granicę dzielnicy i punkty pism pasujących do filtrów.
+    Punkty pojawiają się partiami po przetworzeniu skanów (OCR).
     Każde pismo linkuje do oryginału w BIP, który jest rozstrzygający.</p>
   </main>
 
@@ -87,7 +96,9 @@
     Serwis nieoficjalny. Dane z <a href="https://bip.warszawa.pl" rel="noopener" target="_blank">BIP m.st. Warszawy</a>, aktualizowane automatycznie.
   </footer>
 </div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>window.DZIELNICA_SLUG = "mokotow";</script>
-<script src="../../dzielnice.js?v=c52d0870b0"></script>
+<script src="../../dzielnice.js?v=c8c638ffa8"></script>
+<script src="../../dzielnica-mapa.js?v=c8c638ffa8"></script>
 </body>
 </html>

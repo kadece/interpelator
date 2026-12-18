@@ -1,7 +1,8 @@
 /* Przeglądarka pism rady dzielnicy: filtry + lista + statystyki (dane z dane.json).
    Statystyki jak w widoku Rady Warszawy (mapa.js): pisma w czasie, klub, radny —
    liczone dla pism pasujących do filtrów, klik w słupek zawęża filtr.
-   Punkty na mapie i wykresy miejsc/kategorii dojdą później (po OCR). */
+   Mapa dzielnicy to osobny modul (dzielnica-mapa.js); render() przekazuje mu
+   przefiltrowana liste przez window.DZMap.update, gdy modul jest obecny. */
 (function () {
   "use strict";
 
@@ -129,6 +130,7 @@
         shown.length + " — zawęź filtry.</p></li>";
     }
     renderStats(shown);
+    if (window.DZMap && window.DZMap.update) { window.DZMap.update(shown); } // mapa dzielnicy (opcjonalna)
   }
 
   // -------------------------------------------------------------- statystyki

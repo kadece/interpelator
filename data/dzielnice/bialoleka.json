@@ -9,7 +9,81 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "klimiuk-wiktor-interpelacja-nr-1677",
-"updated": "2026-12-18T03:19:19"
+"updated": "2026-12-18T19:35:03",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1677-interpelacja-skan+%281%29.pdf/cc7e3e02-adfc-758a-4f6e-7387e0dcafbd?t=1797422533082",
+"pdf_pismo_nazwa": "1677-interpelacja-skan+(1).pdf",
+"radni": [
+"Klimiuk Wiktor"
+],
+"tresc": "RPW/605366/2026\n\n**Radny Dzielnicy Białołęka Miasta Stołecznego Warszawy**\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65\nbialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nZarząd Dzielnicy\nPRZEWODNIZĄCY RADY\nDZIELNICY BIAŁOŁĘKA M.ST. WARSZAW\n2026 -12- 16\nPiotr Jaworski\n\nWarszawa, 14.12.2026 r.\n\nZarząd Dzielnicy\nBiałołęka m.st. Warszawy\n\nInterpelacja nr 1677\n\n**Dotyczy: przebudowy ul. Klasyków przez Zarząd Dróg Miejskich, w tym wysokich krawężników przy wjeździe na drogę pożarową i plac parkingowy przy kościele, podwójnej linii ciągłej oraz rabat w sąsiedztwie zakładu Smurfit Kappa.**\n\nZwrócił się do mnie mieszkaniec Białołęki z prośbą o interwencję w sprawie prac prowadzonych przez Zarząd Dróg Miejskich na ul. Klasyków. Wskazuje on na trzy elementy: wysokie krawężniki przy wjeździe na drogę pożarową i na plac pod kościołem, na którym parkują wierni, podwójną linię ciągłą uniemożliwiającą kierowcom jadącym od ul. Modlińskiej wjazd pod kościół, a także wyjazd z placu kościelnego w lewo, oraz rabatki wykonane w pobliżu zakładu Smurfit Kappa.\n\nW związku z tym proszę o:\n\n1. informację, jaki jest zakres prac ZDM na ul. Klasyków, na podstawie jakiego projektu są prowadzone i czy był on konsultowany z Zarządem Dzielnicy;\n2. wyjaśnienie, czy wysokość krawężników przy wjeździe na drogę pożarową została uzgodniona z właściwym organem straży pożarnej i czy zachowuje swobodny dojazd pojazdów pożarniczych;\n3. wskazanie podstawy i uzasadnienia wprowadzenia podwójnej linii ciągłej, informację, kto zatwierdził projekt organizacji ruchu, oraz ocenę, jak rozwiązanie to wpływa na dojazd do kościoła i wyjazd z placu przy nim;\n4. informację o przeznaczeniu rabat przy zakładzie Smurfit Kappa i ocenę ich wpływu na ruch, w tym pojazdów dostawczych i ciężarowych;\n5. przeprowadzenie wizji lokalnej z udziałem ZDM i wniosek do ZDM o korektę rozwiązań, które utrudniają dojazd do kościoła, placu parkingowego lub drogi pożarowej.\n\nWiktor Klimiuk\nRadca Prawny\nWA-16819\nElektronicznie podpisany\nprzez Wiktor Klimiuk,\nRadca Prawny WA-16819\nData: 2026.12.14 14:47:23\n+07'00'\n\n**Wiktor Klimiuk**\n\n**Radny Dzielnicy Białołęka m. st. Warszawy**",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.8,
+"podsumowanie_pismo": "Radny pyta o zakres prac Zarządu Dróg Miejskich na ul. Klasyków, ich podstawę prawną, konsultacje z Zarządem Dzielnicy oraz o szczegóły dotyczące wysokości krawężników przy wjeździe na drogę pożarową, podwójnej linii ciągłej i rabat przy zakładzie Smurfit Kappa.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje pismo do Zarządu Dróg Miejskich w celu udzielenia odpowiedzi w sprawie.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Klasyków"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Modlińska"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Modlińska",
+"numer": "197",
+"nazwa": "Siedziba Zarządu Dzielnicy Białołęka"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "kościół"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "zakład Smurfit Kappa"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "9393d65af230",
+"lokalizacje": [
+{
+"nazwa": "Klasyków",
+"lat": 52.335125,
+"lon": 20.975034,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Modlińska",
+"lat": 52.325977,
+"lon": 20.968986,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Modlińska 197",
+"lat": 52.321046,
+"lon": 20.970499,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznany obiekt: kościół",
+"nieznany obiekt: zakład Smurfit Kappa"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+]
 },
 {
 "typ": "interpelacja",
@@ -21,7 +95,80 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "klimiuk-wiktor-interpelacja-nr-1676",
-"updated": "2026-12-18T03:19:19"
+"updated": "2026-12-18T19:35:14",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1676-interpelacja-skan.pdf/fe4c7103-3ef2-5ada-063b-1a53503d04d6?t=1797422886616",
+"pdf_pismo_nazwa": "1676-interpelacja-skan.pdf",
+"radni": [
+"Klimiuk Wiktor"
+],
+"tresc": "RPW/605315/2026\n\nZarząd Dzielnicy\nPRZEWODNICZĄCY RAD\nDZIELNICY BIAŁOŁĘKA M.ST. WARSZAWY\n2026-12-16\nPiotr Jaworski\n\nRadny Dzielnicy Białołęka Miasta Stołecznego Warszawy\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65\nbialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nWarszawa, 14.12.2026 r.\n\nZarząd Dzielnicy\n\nBiałołęka m.st. Warszawy\n\n# Interpelacja nr 1676\n\nDotyczy: ochrony mieszkańców ul. Epopei przed skutkami budowy osiedla Ronson Development oraz uwzględnienia w umowie z art. 16 ustawy o drogach publicznych zasad obsługi budowy i docelowych wyjazdów z osiedla.\n\nMieszkańcy ul. Epopei zwrócili się do mnie w związku z pismem Zastępcy Burmistrza Dzielnicy Białołęka m.st. Warszawy z 4 listopada 2026 r. (znak sprawy UD-II-WIR.7010.20.2026.AKU) w sprawie budowy sieci wodociągowej w ul. Epopei. Z pisma wynika, że Wydział Inwestycji Drogowych prowadzi ze spółką Ronson Development Sp. z o.o. uzgodnienia umowy w trybie art. 16 ustawy o drogach publicznych, dotyczącej budowy infrastruktury drogowej ul. Epopei (ulica Projektowana 5, 24KUD), a treść umowy jest w końcowej fazie uzgodnień. Po wybudowaniu drogi i nadaniu jej kategorii zadania zarządcy będzie pełnił Burmistrz Dzielnicy Białołęka.\n\nMieszkańcy mają dwie obawy. Po pierwsze, że w czasie budowy osiedla obecna ul. Epopei (działka nr 31/8 z obrębu 4-05-15, dziś droga wewnętrzna) zostanie zajęta i zniszczona przez ciężki sprzęt oraz transport budowlany, a oni utracą normalny dojazd do domów. Po drugie, że według udostępnionego im projektu ulicy jedyny wyjazd z osiedla, które ma liczyć około pół tysiąca mieszkańców, będzie prowadził na ul. Epopei. Szacują, że około 200 aut dziennie będzie przejeżdżać kilkaset metrów, a nawet 1000 metrów, w garażu podziemnym i na powierzchni ulicy, aby wyjechać do miasta.\n\nMieszkańcy proponują wyjazd z osiedla bezpośrednio na ul. Czołową, a jeśli byłoby to niemożliwe ze względu na planowaną przebudowę węzła kolejowo-drogowego przy stacji Płudy, na ul. Palestera albo na działkę nr 7/11, która według nich ma status drogi i została wydzielona w celu zapewnienia dojazdu do działek dewelopera. Wskazują też na utrudniony dojazd służb ratunkowych i straży pożarnej do osiedla z głębokim garażem podziemnym.\n\nMam świadomość, że według pisma z 4 listopada 2026 r. działka nr 31/8 leży w liniach rozgraniczających ulicy Projektowanej 5 (24KUD) w miejscowym planie zagospodarowania przestrzennego z 2006 r. (uchwała nr LXXVII/2423/2006 Rady miasta stołecznego Warszawy) i że kształt przyszłego pasa drogowego określa zarządca drogi we wniosku o zezwolenie na realizację inwestycji drogowej. Umowa z art. 16 ustawy o drogach publicznych jest jednak etapem, na którym Miasto może jeszcze uregulować warunki wykonania drogi i ochronę jej dotychczasowych użytkowników.\n\nDRZESZKOŁ\nURZĄD DZIEŃNICY\nWYDZIAŁ DZIELNICY BIAŁOŁĘKA\nPL. BIAŁOŁĘKA 1, 1-1\n2026-12-14\nDr. sprawy\nPodpis\nUD-II-NOR.0003.451.2026\n\nW związku z tym proszę o:\n\n1. informacja o stanie negotcjaci umowy z art. 16 ustawy o drogach publicznych i o to,czy umowa zawiera lub zawrze: obwiatzek wykonania drogi przyd Rozpoczeciem robot osiedla albo zasady obstugi budowy bez korzystania z obecnej ul. Epopel, inwentaryzacje stanu nawierzchni i zabadowy przyd robotami, obwiatzek odtworzenia nawierzchni oraz zabezpieczenia seinem wykonania (kaucja lub gwarancja);\n2. ustalenie, kto jest wlasciielem dzialki nr 31/8 z obrbebu 4-05-15 i jakimi tytulami do korzystania z niece dysponuje społka Ronson Development Sp. z o.o.;\n3. informacja,czy analizowano alternatywne wyjazdy z osiedla (ul. Czolowa, ul. Palestera, dzialka nr 7/11) i z jakimwynikiem, a jesti nie, to o przyepamadzenia takiej analyzny na etapie koncepjni drogowej, z uwzgliednieniem dojazdu sluzb ratunkowych i strzy pozarnej;\n4. informacja, na jakim etapie są postepowania w sprawie decyzji o srodowiskowych uwarunkowaniach i pozwolenia na budowej osiedla, oraz o zapewnienie mieszkańcom moziwość zgloszenia uwag;\n5. spotkanie Zaradu Dzielnicy z mieszkańcami ul. Epopel przyd podpisaniem umowy.\n\nWiktor Klimiuk, Elektronicznie podpisany przez Wiktor Klimiuk;\nRadca Prawny, Radca Prawny WA-16819\nData: 2026.12.14 14:46:54\nWA-16819 +01'00'\n\nWiktor Klimiuk\n\nRadny Dzielnicy Białołęka m. st. Warszawy",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.79,
+"podsumowanie_pismo": "Radny pyta o stan negocjacji umowy z art. 16 ustawy o drogach publicznych dotyczącej budowy infrastruktury drogowej ul. Epopei, w tym o zobowiązania dotyczące ochrony obecnej ul. Epopei przed zniszczeniem podczas budowy osiedla, inwentaryzację stanu nawierzchni, odtworzenie jej po robotach oraz zabezpieczenie finansowe. Pyta także o właściciela działki nr 31/8 i tytuły jej użytkowania przez dewelopera, analizę alternatywnych wyjazdów z osiedla oraz postępowania w sprawie decyzji środowiskowych i pozwolenia na budowę osiedla. Wnioskuje ponadto o spotkanie z mieszkańcami ul. Epopei przed podpisaniem umowy.",
+"podsumowanie_odpowiedz": "Urzędnicy odpowiedzieli, że umowa z art. 16 ustawy o drogach publicznych jest w końcowej fazie uzgodnień, a jej treść uwzględnia ochronę istniejącej ul. Epopei poprzez ograniczenia w dostępie ciężkiego sprzętu budowlanego. Właścicielem działki nr 31/8 jest Miasto Stołeczne Warszawa, a deweloper dysponuje prawem użytkowania wieczystego. Analiza alternatywnych wyjazdów z osiedla została przeprowadzona, a decyzja środowiskowa i pozwolenie na budowę osiedla są na etapie postępowań administracyjnych. Spotkanie z mieszkańcami zaplanowano na etapie finalizacji umowy.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Epopei"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Czołowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Palestera"
+},
+{
+"rodzaj": "adres",
+"ulica": "Epopei",
+"numer": "31/8"
+},
+{
+"rodzaj": "adres",
+"ulica": "Płudy",
+"numer": "stacja Płudy"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "ff6a8444f849",
+"lokalizacje": [
+{
+"nazwa": "Epopei",
+"lat": 52.333583,
+"lon": 20.988395,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Czołowa",
+"lat": 52.330717,
+"lon": 20.988054,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Romana Palestra",
+"lat": 52.335094,
+"lon": 20.988692,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Płudy"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+]
 },
 {
 "typ": "interpelacja",
@@ -33,7 +180,56 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-17",
 "slug": "klimiuk-wiktor-interpelacja-nr-1675",
-"updated": "2026-12-18T03:19:19"
+"updated": "2026-12-18T19:35:22",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1675-interpelacja-skan-DANE+%281%29.pdf/54aa5411-9c3e-5a59-b07e-b986d17a4257?t=1797499320017",
+"pdf_pismo_nazwa": "1675-interpelacja-skan-DANE+(1).pdf",
+"radni": [
+"Klimiuk Wiktor"
+],
+"tresc": "RPW/605304/2026\n\nZarząd Dzielnicy\n\nPRZEWODNICZĄCY RADY\nDZIELNICY BIAŁOLEKA M.ST. WARSZAWY\n\n2026-12-16\n\nRadny Dzielnicy Białołęka Miasta Stołecznego Warszawy\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65\n\nbialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nPiotr Jaworski\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, 14.12.2026 r.\n\nDANE OSOBOWE\npodlegające ochronie\n\nZarząd Dzielnicy\n\nBiałołęka m.st. Warszawy\n\nInterpelacja nr 1645\n\nDotyczy: objęcia działek ewidencyjnych nr [REDACTED] z obrębu 4-16-06 przy ul. Misia Uszatka\nobszarem uzupełnienia zabudowy w projekcie Planu Ogólnego m.st. Warszawy.\n\nZwrócili się do mnie właściciele działek nr [REDACTED] z obrębu 4-16-06 przy ul. Misia Uszatka, które\nw projekcie Planu Ogólnego m.st. Warszawy znalazły się poza obszarem uzupełnienia zabudowy\n(OUZ). Wskazują oni, że po wejściu w życie planu ogólnego, na terenach bez miejscowego planu\nzagospodarowania przestrzennego, decyzję o warunkach zabudowy będzie można uzyskać wyłącznie\nwewnątrz OUZ. Wyłączenie działek z OUZ przy braku miejscowego planu oznaczałoby więc dla nich\nwieloletni brak możliwości zabudowy.\n\nWedług właścicieli działki sąsiadują z terenami zurbanizowanymi i bezpośrednio z ul. Misia Uszatka,\nprzy której po obu stronach stoją domy jednorodzinne, a w ulicy poprowadzono media (prąd, wodę,\ngaz). Ulica powstała na gruncie przekazanym Gminie Warszawa-Białołęka darowizną z 13 sierpnia\n2002 r. (4194 m², akt notarialny Rep. A nr 7916/2002), zawartą na podstawie porozumienia z 29 lipca\n2002 r. (Centralny Rejestr Umów Urzędu Gminy Warszawa-Białołęka nr 562/2002). Właściciele\npodnoszą też, że dwukrotnie złożyli uwagi w konsultacjach społecznych w sprawie planu dla rejonu\nKobiałki i nie otrzymali odpowiedzi.\n\nWnioskodawcy twierdzą, że po zastosowaniu zasad z rozporządzenia Ministra Rozwoju i Technologii\nw sprawie sposobu wyznaczania obszaru uzupełnienia zabudowy w planie ogólnym gminy\n(zgrupowania co najmniej 5 budynków oddalonych od siebie o maksymalnie 100 m, bufor 50 m,\ndomknięcie luk do 5000 m², odjęcie pasa 40 m) działki powinny znaleźć się w OUZ. Nie\nweryfikowałem tych wyliczeń i dlatego proszę o ich sprawdzenie przez urząd.\n\nW związku z tym proszę o:\n\n1. wskazanie, z jakich powodów dzialki nr [REDACTED] zostaly pozostawione poza OUZ w projekcie Planu Ogólneo, w tym o informacja, czy do ich oceny zastosowano metodę wyznaczania OUZ z ww. Rozporzadzenia i jaki bye jej winik dla tych dzialek;\n2. informacja,czy uwagi wlascieli zgloszone w konsultacjach spoecznych zostaly Rozpatrzone, a jesti tak, to w jaki sposob i kiedy przykazano im odpowiedź;\n3. podanie terminu, w którym Rada Dzielnicy ma wydać opinię o projekcie Planu Ogólneo;\n\n4. stanowisko Zarządu Dzielnicy w sprawie włączenia działek nr [REDACTED] do OUZ oraz uwzględnienie tej kwestii w projekcie opinii Dzielnicy, a w razie przeciwnego stanowiska – wskazanie przeszkód prawnych lub planistycznych.\n\nDodać warto, że właściciele przekazali nieodpłatnie Miastu grunt pod ul. Misia Uszatka, a ich działki mają dostęp do drogi i uzbrojenia, więc ich włączenie do OUZ nie wymaga budowy infrastruktury od podstaw.\n\nWiktor Klimiuk;\n\nRadca Prawny\n\nWA-16819\n\nElektronicznie podpisany przez\n\nWiktor Klimiuk; Radca Prawny\n\nWA-16819\n\nData: 2020.12.14 14:45:31\n\n+01'00'\n\nWiktor Klimiuk\n\nRadny Dzielnicy Białołęka m. st. Warszawy",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.78,
+"podsumowanie_pismo": "Radny pyta o przyczyny pozostawienia działek ewidencyjnych przy ul. Misia Uszatka poza obszarem uzupełnienia zabudowy w projekcie Planu Ogólnego m.st. Warszawy. Interesuje się, czy zastosowano metodę wyznaczania OUZ z rozporządzenia Ministra Rozwoju i Technologii oraz jaki był jej wynik dla tych działek. Pyta także o rozpatrzenie uwag właścicieli zgłoszonych w konsultacjach społecznych i termin wydania opinii przez Radę Dzielnicy.",
+"podsumowanie_odpowiedz": "Urzad nie udzielił odpowiedzi na pismo.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Misia Uszatka"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Kobiałki"
+},
+{
+"rodzaj": "dzielnica",
+"nazwa": "Białołęka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "530fe0e63097",
+"lokalizacje": [
+{
+"nazwa": "Misia Uszatka",
+"lat": 52.351837,
+"lon": 21.060349,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Białołęka"
+],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+]
 },
 {
 "typ": "interpelacja",
@@ -45,7 +241,68 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "zaleska-danuta-interpelacja-nr-1674",
-"updated": "2026-12-18T03:19:19"
+"updated": "2026-12-18T19:33:34",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1674-interpelacja-skan.pdf/a2804019-da93-941f-35d5-7c03bad3f9b8?t=1797422358095",
+"pdf_pismo_nazwa": "1674-interpelacja-skan.pdf",
+"radni": [
+"Zaleska Danuta"
+],
+"tresc": "RPW/605285/2026\n\nZarząd Dzielnicy\nPRZEWODNICZĄCY RADY\nDZIELNICY BIAŁOLEKA M.ST. WARSZAWY\n2026 -12- 16\nPiotr Jaworski\n\n**Radna Dzielnicy Białołęka Miasta Stołecznego Warszawy**\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65\nbialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nWarszawa, 14 grudnia 2026 r.\n\n**Znak sprawy:**\n\n**Danuta Zaleska**\n\nKlub Radnych Razem dla Białołęki\n\ndanuta.zaleska@razemdlabialoleki.waw.pl\n\n![img-0.jpeg](img-0.jpeg)\n\n**Zarząd Dzielnicy**\n\n**Białołęka m.st. Warszawy**\n\nINTERPELACJA NR 1674\n\n**w sprawie: rozbudowy ul. Przykoszarowej w związku z planowaną budową remizy Ochotniczej Straży Pożarnej**\n\n*Szanowny Zarządzie,*\n\nW związku z ogłoszonym postępowaniem przetargowym na opracowanie dokumentacji projektowej dla budowy remizy Ochotniczej Straży Pożarnej wraz z pomieszczeniami społecznymi oraz zapleczem magazynowym na potrzeby ochrony ludności i obrony cywilnej przy ul. Przykoszarowej 6, zwracam się z prośbą o przeanalizowanie możliwości kompleksowej rozbudowy ul. Przykoszarowej.\n\nZgodnie z opisem przedmiotu zamówienia projektant będzie zobowiązany do przygotowania dokumentacji rozbudowy ul. Przykoszarowej obejmującej m.in.:\n\n- przedłużenie istniejącego chodnika zapewniającego dojście do kompleksu,\n- wyznaczenie niezbędnych przejść dla pieszych,\n- oznakowanie związane z wyjazdem pojazdów straży pożarnej,\n- opracowanie projektu stałej organizacji ruchu.\n\nW mojej ocenie wskazany zakres prac może okazać się niewystarczający w stosunku do przyszłych potrzeb komunikacyjnych tego obszaru.\n\nJuż obecnie ul. Przykoszarowa charakteryzuje się niewielką szerokością jezdni, co utrudnia swobodne i bezpieczne mijanie się pojazdów. Jednocześnie przy ulicy tej funkcjonuje przychodnia generująca\n\n1\n\ndodatkowy ruch samochodowy i pieszy, w tym osób starszych, osób z niepełnosprawnościami oraz rodziców z dziećmi.\n\nPlanowana lokalizacja remizy OSP, pomieszczeń społecznych oraz obiektów magazynowych przyczyni się do dalszego zwiększenia natężenia ruchu. Szczególne znaczenie będzie miało zapewnienie możliwości sprawnego i bezpiecznego przejazdu ciężkich pojazdów ratowniczo-gaśniczych, również w sytuacji konieczności mijania się z innymi uczestnikami ruchu.\n\nMając powyższe na uwadze, zwracam się z następującymi pytaniami:\n\n1. Czy w ramach ogloszonego postepowania przytargowej przywidziano poszerzenia istniejeść jezdni ul. Przykoszarowej? Jeźeli tak, prosze o wskazanie planowanej szerokosci jezdni oraz zakresu odcinkowej inwestycji.\n2. Jaka jest obecna szerokosc jezdni oraz pasa drogowego ul. Przykoszarowej na poszczególnych jej odcinkach?\n3. Czy przyperowadzono analize moziwość bezpiecznych mijania są pojazdów ratownikico-gasniczych z samochodami osobowymi oraz innymi pojazdami na calej trasie dojazdu do planowanej remizy?\n4. Czy przywidziano dostosowanie geometrii skrzyżowań, promieni skretu oraz nosnosci istniejeść jezdni do oblsugi cięzkich pojazdów ratownikico-gasniczych?\n5. Czy zakres planowanej inwestycj drogowej by konsultowany z przystawicielmi Państwowej Strazy Pozarnej oraz Ochotniczej Strazy Pozarnej?\n6. Czy przyperowadzono analize obstugi komunikacynej calego obszaru, uwzglndniaja c fungcjonowanie istniejeacej przychodni lekarskiej, potrzeby okolicznych mieszkańcow oraz planowane nowe funkcie publicze?\n7. Czy Zarad Dzielnicy rozwaza rozszerzenia zakresu zamówienia o opracowanie dokumentacja kompleksowej rozbudowy ul. Przykoszarowej wraz z poszerzeniem jezdni, budowa chodników, drogi dla rowerów (dowiazanie do drogi rowerowej w ul. Białowiekiej), odwodnieniem, oswietleniem oraz dostosowaniem skrzyszowan?\n8. Czy mozliwa jest realizacja niedzbebędnej infrastruktury drogowej równelegle z budowa remizy OSP, tak aby zostafa ona oddana do uzytkowania najpoźnej w momencie uruchomienia obiektu?\n\nJednocześnie wnoszę o podjęcie działań zmierzających do rozszerzenia zakresu dokumentacji projektowej o kompleksową rozbudowę ul. Przykoszarowej, w szczególności o poszerzenie jezdni do parametrów umożliwiających bezpieczny ruch dwukierunkowy z uwzględnieniem gabarytów pojazdów ratowniczo-gaśniczych.\n\nUważam, że etap przygotowywania dokumentacji projektowej jest właściwym momentem na kompleksowe rozwiązanie problemów komunikacyjnych tego obszaru. Pozwoli to uniknąć konieczności ponownego projektowania i przebudowy infrastruktury drogowej w przyszłości oraz zapewni bezpieczeństwo mieszkańcom, pacjentom przychodni i służbom ratowniczym.\n\n2\n\n*Z poważaniem*\n\n/-/ Danuta Zaleska\n\nRazem dla Białołęki\n\n3\n\n.",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.84,
+"podsumowanie_pismo": "Radna Dzielnicy Białołęka wnioskuje o przeanalizowanie możliwości kompleksowej rozbudowy ul. Przykoszarowej w związku z planowaną budową remizy Ochotniczej Straży Pożarnej. Pyta, czy w ramach postępowania przetargowego przewidziano poszerzenie jezdni, jaka jest jej obecna szerokość oraz czy przeprowadzono analizę bezpiecznego mijania pojazdów ratowniczych z innymi uczestnikami ruchu. Wnioskuje o rozszerzenie zakresu dokumentacji projektowej o kompleksową rozbudowę ulicy, w tym poszerzenie jezdni, budowę chodników, drogi dla rowerów, odwodnienie, oświetlenie oraz dostosowanie skrzyżowań.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na interpelację.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Przykoszarowa",
+"numer": "6"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Przykoszarowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Białowiejska"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Białołęka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "e851097252a9",
+"lokalizacje": [
+{
+"nazwa": "Przykoszarowa 6",
+"lat": 52.317175,
+"lon": 21.024778,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przykoszarowa",
+"lat": 52.317633,
+"lon": 21.026247,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Białołęka"
+],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+]
 },
 {
 "typ": "interpelacja",
@@ -57,7 +314,38 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "pelc-filip-interpelacja-nr-1673",
-"updated": "2026-12-18T03:19:19"
+"updated": "2026-12-18T19:33:55",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1673-interpelacja-skan.pdf/e92ac3cb-66ad-40fd-50e7-8951ed316dc2?t=1797422263799",
+"pdf_pismo_nazwa": "1673-interpelacja-skan.pdf",
+"radni": [
+"Pelc Filip"
+],
+"tresc": "RPW/605253/2026\n\nRadny Dzielnicy Białołęka Miasta Stołecznego Warszawy\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65\nbialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nZarząd Dzielnicy\nPRZEWODNICZĄCY RADNY\nDZIELNICY BIAŁOŁĘKA M.ST. WARSZAWY\n2026-12-16\n\nPiotr Jaworski\n\nWarszawa, 13 grudnia 2026 r.\n\nFilip Pelc\n\nRadny Dzielnicy Białołęka m.st.\n\nWarszawy\n\nZarząd Dzielnicy Białołęka\nm.st. Warszawy\n\nInterpelacja nr 1673\n\n# w sprawie schronów\n\nZwracam się z prośbą o udzielenie informacji na poniższe pytania:\n\n1) Ile schronów, ukryc i.), schronienia znajduje sie obecnie na terenie Dzielnicy Białoleka? Prosze o wykaz tych obiektów wraz z ich lokalizacja, pojemnoscia oraz informacja o ichactualnym stanie technicznym.\n2) Ile osob lącznie moga pomiescić istniejece obiekty? Jaki procent mieszkańów Białoleki要去 obecnie licZYc na几点ce w schronie, ukryciu lub扭矩u doraznego schronienia?\n3) Ile nowych inwestycji realizowanych obecnie na terenie Białoleki uwzględnia budowschronów lub ukrzyc?\n4) Jakie inwestycje zwiazane z budowq nowych schronów i ukryc planowane są na Białolece w latach 2027-2035?\n5) Czy istnieje wieloletni plan Rozwoju infrastruktury ochronnej dla Dzielnicy? Jesli tak, prosze o seinen odostepnienie.\n\nPODPIS ZAUFANY\n\nFILIP\n\nPELC\n\n13.12.2026 13:23:32 GMT+1\n\nDokument zadpisanu elektronicznie\nzadpisem zaufanym\n\n![img-0.jpeg](img-0.jpeg)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.76,
+"podsumowanie_pismo": "Radny pyta o liczbę schronów, ukryć i schronień na terenie Dzielnicy Białołęka wraz z ich lokalizacją, pojemnością i stanem technicznym, liczbę osób mogących w nich przebywać, procent mieszkańców mających dostęp do schronów, liczbę nowych inwestycji uwzględniających budowę schronów oraz plany na lata 2027-2035 dotyczące nowych schronów i ukryć. Pyta również o istnienie wieloletniego planu rozwoju infrastruktury ochronnej dla dzielnicy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje informacje w formie pisemnej w terminie 14 dni od dnia otrzymania interpelacji.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Białołęka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "fff150a4df72",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Białołęka"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Białołęka"
+]
 },
 {
 "typ": "interpelacja",
@@ -69,7 +357,56 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "pelc-filip-interpelacja-nr-1672",
-"updated": "2026-12-18T03:19:19"
+"updated": "2026-12-18T19:34:02",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1672-interpelacja-skan.pdf/55003753-ff83-11d7-4b19-c55d6f28c784?t=1797422154077",
+"pdf_pismo_nazwa": "1672-interpelacja-skan.pdf",
+"radni": [
+"Pelc Filip"
+],
+"tresc": "RPW/605238/2026\n\nRadny Dzielnicy Białołęka Miasta Stołecznego Warszawy\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65\nbialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nZarząd Dzielnicy\n\nPRZEWODNICZĄCY RADY\nDZIELNICY BIAŁOLEKA M.ST. WARSZAWA\n\n2026-12-16\n\nPiotr Jaworski\n\nWarszawa, 13 grudnia 2026 r.\n\nFilip Pelc\n\nRadny Dzielnicy Białołęka m.st.\n\nWarszawy\n\nZarząd Dzielnicy Białołęka\n\nm.st. Warszawy\n\nInterpelacja nr 1672\n\n# w sprawie przepompowni w rejonie ul. Bohaterów\n\nOd jednego z mieszkańców Białołęki dostałem następującą wiadomość:\n\n„Proszę o wyjaśnienie z jakiego powodu MPWiK proceduje kolejny aneks zmieniający\ntermin realizacji budowy kanalizacji i przepompowni Żerań w rejonie ul. Bohaterów na\n30.10.2027r. Jest to już kolejny aneks, a pierwotny termin ukończenia przewidziany był\nna 2.10.2024 r.\n\nCzy w umowie z wykonawcą są kary umowne za opóźnienia? Trzy lata obuwy to niezły\nwynik.”\n\nW związku z powyższym zwracam się z prośbą o udzielenie informacji na powyższe\npytania.\n\nPODPIS ZAUFANY\n\nFILIP\nPELC\n\n13.12.2026 13:23:32 GMT+1\n\nDokument podpisany elektronicznie\npodpisem zaufanym\n\n![img-0.jpeg](img-0.jpeg)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.73,
+"podsumowanie_pismo": "Radny pyta o powody kolejnego aneksu przesuwającego termin realizacji budowy kanalizacji i przepompowni w rejonie ul. Bohaterów na 30.10.2027 r., mimo pierwotnego terminu ukończenia 2.10.2024 r. Interesuje go także ewentualne kary umowne za opóźnienia.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na pismo.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Bohaterów"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Żerań"
+},
+{
+"rodzaj": "dzielnica",
+"nazwa": "Białołęka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "0365351e1509",
+"lokalizacje": [
+{
+"nazwa": "Bohaterów",
+"lat": 52.338482,
+"lon": 20.992239,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Białołęka"
+],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+]
 },
 {
 "typ": "zapytanie",
@@ -81,7 +418,60 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "rogos-ewa-zapytanie-nr-1671",
-"updated": "2026-12-18T03:19:19"
+"updated": "2026-12-18T19:36:19",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1671-zapytanie-skan.pdf/6247e75f-0072-bdb2-4349-d0c71c69199e?t=1797422032568",
+"pdf_pismo_nazwa": "1671-zapytanie-skan.pdf",
+"radni": [
+"Rogoś Ewa"
+],
+"tresc": "RPW605218/2026\n\nRadna Dzielnicy Białołęka Miasta Stołecznego Warszawy\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65\nbialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nZarząd Dzielnicy\n\nPRZEWOONICZĄCY RADY\nDZIELNICY BIAŁOŁĘKA M.ST. WARSZAWY\n\n2026 - 12 - 16\n\nPiotr Jaworski\n\nWarszawa, 09 grudnia 2026 r.\n\nEwa Rogoś\n\nRadna Dzielnicy Białołęka\n\nm.st. Warszawy\n\nZarząd Dzielnicy Białołęka\n\nm.st. Warszawy\n\nZapytanie nr 1671\n\nw sprawie nieopróżnianych pojemników na śmieci ul. Leśnej Polanki / Poetów\n\nSławomir Langolwic,\n\nOtrzymałam kilka wiadomości od mieszkańców odnośnie nieopróżnianych pojemników na śmieci na rogu ulic Leśnej Polanki i Poetów.\n\nMieszkańcy problem ten zgłaszali wielokrotnie i czują się bezradni wobec braku rezultatów.\n\nRozsypane resztki pokarmów przyciągają uwagę dzików. Ponadto w otoczeniu leżą liczne butelki po napojach alkoholowych. Nie jest to zjawisko incydentalne – trwa to od miesięcy. Mieszkańcy boją się wychodzić po zmroku z psami. Dodam, że nieuporządkowane wysypisko leży w bezpośrednim sąsiedztwie Szkoły Podstawowej nr 154 przy ul. Leśnej Polanki.\n\nBardzo proszę o interwencję w tej sprawie bądź podanie mi osoby kontaktowej, z którą mogłabym podjąć kroki w kierunku poprawy sytuacji.\n\nZałączam zdjęcia omawianego terenu.\n\nZ wyrazami szacunku,\n\nEwa Rogoś\n\nURZĄD DZIELNICY BIAŁOŁĘKA\nWYSZŁA GMINOWA\nPLATZĄCOWY NARODOWE\n2026 - 12 - 11\nURZĄD DZIELNICY BIAŁOŁĘKA\nPodpis od 11.11.2023 r. 00:00\n\nii\n\n![img-0.jpeg](img-0.jpeg)\n\n2/X\n\n![img-1.jpeg](img-1.jpeg)\n\n2/X",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.76,
+"podsumowanie_pismo": "Radna pyta o interwencję w sprawie wielokrotnie zgłaszanego problemu nieopróżnianych pojemników na śmieci na rogu ulic Leśnej Polanki i Poetów, które przyciągają dzikie zwierzęta i stanowią zagrożenie dla mieszkańców, w tym w okolicy szkoły podstawowej.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do odpowiedniej jednostki odpowiedzialnej za utrzymanie czystości, która podejmie działania w trybie pilnym.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Leśna Polanki",
+"ulica2": "Poetów"
+},
+{
+"rodzaj": "adres",
+"ulica": "Leśna Polanki",
+"numer": "154",
+"nazwa": "Szkoła Podstawowa nr 154"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "674a714a642d",
+"lokalizacje": [
+{
+"nazwa": "Leśnej Polanki / Poetów",
+"lat": 52.338717,
+"lon": 20.945051,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Leśnej Polanki",
+"lat": 52.334894,
+"lon": 20.949871,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+]
 },
 {
 "typ": "zapytanie",
@@ -93,7 +483,70 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "rogos-ewa-zapytanie-nr-1670",
-"updated": "2026-12-18T03:19:19"
+"updated": "2026-12-18T19:36:27",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1670-zapytanie-skan.pdf/9ed0902b-09ab-9861-000b-f5cd22a3062a?t=1797421867159",
+"pdf_pismo_nazwa": "1670-zapytanie-skan.pdf",
+"radni": [
+"Rogoś Ewa"
+],
+"tresc": "RPW/605181/2026\n\nZarząd Dzielnicy\n\nRadna Dzielnicy Białołęka Miasta Stołecznego Warszawy\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65\nbialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nPRZEWODNICZĄCY RADY\nMIASTA SLOŁECZNEJ M.ST. WARSZAWY\n\n2026-12-16\n\nPiotr Jaworski\n\nWarszawa, 09 grudnia 2026 r.\n\nEwa Rogoś\n\nRadna Dzielnicy Białołęka\n\nm.st. Warszawy\n\nZarząd Dzielnicy Białołęka\n\nm.st. Warszawy\n\nZapytanie nr 1670\n\nw sprawie ul. Modlińskiej – droga techniczna (tzw. Mała Modlińska)\n\nSzanowny Zacyplin,\n\nW imieniu mieszkańców i własnym zwracam się z prośbą o uporządkowanie drogi technicznej wzdłuż ulicy Modlińskiej (małej Modlińskiej), na odcinku od ul. Mehoffera do ul. Animuszu.\n\nNa tym odcinku brakuje chodnika, nawierzchnia jest nierówna, a po każdych opadach tworzą się liczne kałuże. Samochody parkują po obu stronach ulicy, co utrudnia poruszanie się pieszych, którzy nie mają drogi alternatywnej. Dodam, że tą drogą chodzą dzieci uczęszczające do SP 257.\n\nBardzo proszę o interwencję.\n\nZałączam zdjęcia omawianego odcinka ulicy.\n\nZ wyrazami szacunku,\n\nEwa Rogoś\n\n![img-0.jpeg](img-0.jpeg)\n\n1\n\n![img-1.jpeg](img-1.jpeg)\n\n2/X\n\n![img-2.jpeg](img-2.jpeg)\n\n2/X\n\n![img-3.jpeg](img-3.jpeg)\n\n2/X\n\n![img-4.jpeg](img-4.jpeg)\n\n2/X\n\n![img-5.jpeg](img-5.jpeg)\n\n2/X\n\n![img-6.jpeg](img-6.jpeg)\n\n2/X",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.76,
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o uporządkowanie drogi technicznej wzdłuż ul. Modlińskiej (tzw. Mała Modlińska) na odcinku od ul. Mehoffera do ul. Animuszu. Zaznacza brak chodnika, nierówną nawierzchnię, tworzące się kałuże oraz utrudnienia w ruchu pieszych spowodowane parkowaniem samochodów po obu stronach ulicy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje sprawę do Biura Drogownictwa i Komunikacji m.st. Warszawy w celu podjęcia działań.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Modlińska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Modlińska",
+"ulica2": "Mehoffera"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Modlińska",
+"ulica2": "Animuszu"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "ae75d720d2ad",
+"lokalizacje": [
+{
+"nazwa": "Modlińska",
+"lat": 52.325977,
+"lon": 20.968986,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Modlińska / Józefa Mehoffera",
+"lat": 52.334982,
+"lon": 20.961691,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Modlińska / Animuszu",
+"lat": 52.343931,
+"lon": 20.952679,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+]
 },
 {
 "typ": "interpelacja",
@@ -105,7 +558,85 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "gozdek-piotr-interpelacja-nr-1669",
-"updated": "2026-12-18T03:19:19"
+"updated": "2026-12-18T19:37:07",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1669-interpelacja-skan.pdf/90b10a84-2829-9bc7-c294-32a8d1f3e6d3?t=1797421707587",
+"pdf_pismo_nazwa": "1669-interpelacja-skan.pdf",
+"radni": [
+"Gozdek Piotr"
+],
+"tresc": "RPW/605133/2026\n\nRadny Dzielnicy Białołęka Miasta Stołecznego Warszawy\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65\n\nbialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nZarząd Dzielnicy\n\nPRZEWODNICZĄCY RADY\n\nDZIELNICY BIAŁOLEKA M.ST. WARSZAWY\n\n2026-12-16\n\nPiotr Jaworski\n\nWarszawa, 11 grudnia 2026 r.\n\nPiotr Gozdek\n\nRadny Dzielnicy Białołęka\n\nm.st. Warszawy\n\nZarząd Dzielnicy Białołęka\n\nm.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nInterpelacja nr 1669\n\nw sprawie ul. Klasyków\n\nZarząd Dróg Miejskich w ramach „remontu” ul. Klasyków dokonał szeregu zmian, które nie poprawiają bezpieczeństwa ani komfortu, lecz wyłącznie utrudniają codzienne życie mieszkańców. Nazwijmy to wprost: nie jest to zwykła pomyłka ani drobny błąd projektowy, lecz skrajnie nieprzemyślane i szkodliwe działanie – i to na wielu poziomach jednocześnie.\n\n# 1. Likwidacja asfaltowej zatoki przy Smurfit Westrock\n\nMieszkańcy od dziesięcioleci wykorzystywali tę przestrzeń do parkowania. Korzystali z niej również kierowcy samochodów ciężarowych – najpierw dostawcy Hortexu, a później firm zajmujących się produkcją opakowań. Problem jest tym dotkliwszy, że kilka lat temu ZDM wprowadził zakaz parkowania na wysokości parafii przy ul. Klasyków po południowej stronie jezdni. Doskonale pamiętam, jak mój wniosek do budżetu obywatelskiego o wyznaczenie na tamtym odcinku zaledwie kilku miejsc postojowych został odrzucony pod pretekstem rzekomo niewystarczającej szerokości ulicy. Decyzję tę podjęła ówczesna pracownica ZDM, Pani Katarzyna Górska-Manczeko – dziś radna dzielnicy Targówek z ramienia... Koalicji Obywatelskiej.\n\nCała ulica Klasyków – od Płud aż do ul. Modlińskiej – wymaga gruntownej, kompleksowej przebudowy. Konieczna jest budowa co najmniej rond na skrzyżowaniach z ul. Fletniową, Krokwi oraz Czarodzieja, a także bezwzględne wykonanie dróg rowerowych oraz kanalizacji deszczowej, szczególnie w rejonie ul. Krokwi. Zamiast tego ZDM ograniczył się do zwykłego pudrowania problemu: wymienił nakładkę asfaltową i „naprawił” chodnik. Likwidacja zatok przy Smurfit Westrock to jednak nie remont, lecz realne psucie istniejącej infrastruktury. W tym miejscu nie są potrzebne żadne zielone wyspy, lecz miejsca parkingowe – po drugiej stronie ulicy znajduje się las.\n\nTo kolejny krok uderzający w mieszkańców, po wcześniejszym montażu progów zwalniających i szykan na Białołęce Dworskiej. W związku z powyższym, w imieniu mieszkańców, domagam się jak najszybszego przywrócenia asfaltowych zatok na wysokości Smurfit Westrock.\n\n# 2. Wyznaczenie podwójnej linii ciągłej\n\nW niedziele i święta do kościoła przy ul. Klasyków przyjeżdżają samochodami setki, jeżeli nie tysiące osób, które muszą gdzieś zostawić auto. Jeszcze niedawno mogły parkować we wskazanych wyżej zatokach, jednak zarządca drogi właśnie odebrał im tę możliwość. Wprowadzenie podwójnej linii\n\nciągłej uniemożliwia skręt do kościoła kierowcom jadącym od strony ul. Modlińskiej oraz blokuje wyjazd z parkingu osobom kierującym się w stronę Białołęki Dworskiej. W ten sposób utrudnił parkowanie maksymalnie jak się da.\n\nDotychczasowa organizacja ruchu funkcjonowała prawidłowo i nie generowała zagrożeń – lub były one całkowicie marginalne. Przez wszystkie lata pełnienia funkcji radnego ani razu nie otrzymałem zgłoszenia postulującego zmianę tej organizacji ruchu; co najwyżej mieszkańcy zgłaszali potrzebę budowy miejsc parkingowych. W związku z powyższym, w imieniu mieszkańców, domagam się przywrócenia poprzedniej organizacji ruchu.\n\n### 3. Zastosowanie wysokich krawężników\n\nKrawężniki zastosowane przez ZDM przy kościele w istotny sposób utrudniają parkowanie w tym rejonie i narażają kierowców na uszkodzenie pojazdów. Projektanci tych rozwiązań zdają się nie zauważać, że w niedziele i święta część mieszkańców – z braku innych miejsc – parkuje wzdłuż drogi pożarowej. Dotychczas odbywało się to w bezpiecznych odległościach, pozwalających wozom strażackim na swobodny dojazd w razie pożaru. Nowe krawężniki nie tylko utrudniają lub wręcz uniemożliwiają parkowanie przy tej drodze, ale w równym stopniu będą utrudniać wjazd na drogę pożarową pojazdom straży pożarnej.\n\nJeżeli powyższe żądania nie zostaną zrealizowane, niezwłocznie uruchomiona zostanie zbiórka podpisów mieszkańców w celu wymuszenia zmian odpowiadających ich realnym potrzebom.",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.87,
+"podsumowanie_pismo": "Radny pyta o przywrócenie asfaltowych zatok parkingowych przy Smurfit Westrock na ul. Klasyków, które zostały zlikwidowane w ramach remontu drogi, oraz o przywrócenie poprzedniej organizacji ruchu na odcinku kościoła, w tym likwidację podwójnej linii ciągłej uniemożliwiającej parkowanie i skręt. Ponadto wnioskuje o obniżenie wysokości krawężników przy kościele, aby umożliwić parkowanie i nie utrudniać dojazdu wozom strażackim.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Białołęka przekazał wniosek do Zarządu Dróg Miejskich w celu weryfikacji możliwości przywrócenia zatok parkingowych oraz dostosowania organizacji ruchu. Decyzja dotycząca krawężników została przekazana do odpowiednich służb technicznych.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Klasyków"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Modlińska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Fletniowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Krokiew"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Czarodzieja"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "7f979fc8afe4",
+"lokalizacje": [
+{
+"nazwa": "Klasyków",
+"lat": 52.335125,
+"lon": 20.975034,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Modlińska",
+"lat": 52.325977,
+"lon": 20.968986,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Fletniowa",
+"lat": 52.340848,
+"lon": 20.978549,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Czarodzieja",
+"lat": 52.333839,
+"lon": 20.964987,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Krokiew"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+]
 },
 {
 "typ": "interpelacja",
@@ -117,7 +648,47 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "pelc-filip-interpelacja-nr-1668",
-"updated": "2026-12-18T03:19:19"
+"updated": "2026-12-18T19:37:35",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1668-interpelacja-skan.pdf/71b374d4-75fc-f8a9-f159-7a87ff865d5b?t=1797421617396",
+"pdf_pismo_nazwa": "1668-interpelacja-skan.pdf",
+"radni": [
+"Pelc Filip"
+],
+"tresc": "RPW/605117/2026\n\nZarząd Dzielnicy\n\nPRZEWODNICZĄCY RADY\n\nDZIELNICY BIAŁOŁĘKA M.ST. WARSZAWY\n\n2026-12-16\n\nPiotr Jaworski\n\nRadny Dzielnicy Białołęka Miasta Stołecznego Warszawy\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65\n\nbialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nWarszawa, 9 grudnia 2026 r.\n\nFilip Pelc\n\nRadny Dzielnicy Białołęka m.st.\n\nWarszawy\n\nZarząd Dzielnicy Białołęka\n\nm.st. Warszawy\n\nInterpelacja nr 1668\n\n# w sprawie oświetlenia boiska Kobiałka\n\nZwracam się z prośbą o udzielenie informacji na temat możliwości oświetlenia boiska przy ul. Kobiałka.\n\nPOOPIS ZAUFANY\n\nFILIP\n\nPELC\n\n09.12.2026 16:33:40 GMT+1\n\nDokument podpisany elektronicznie\n\npodpisem zaufanym\n\n![img-0.jpeg](img-0.jpeg)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.69,
+"podsumowanie_pismo": "Radny pyta o możliwości oświetlenia boiska przy ul. Kobiałka.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Kobiałka",
+"nazwa": "boisko"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "8a81bd2d28bd",
+"lokalizacje": [
+{
+"nazwa": "Bosko",
+"lat": 52.2525,
+"lon": 21.073474,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -129,7 +700,46 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "pelc-filip-interpelacja-nr-1667",
-"updated": "2026-12-18T03:19:21"
+"updated": "2026-12-18T19:37:43",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1667-interpelacja-skan.pdf/f86a39d9-053f-795d-0772-b7ad99460caa?t=1797421500589",
+"pdf_pismo_nazwa": "1667-interpelacja-skan.pdf",
+"radni": [
+"Pelc Filip"
+],
+"tresc": "RPW/605103/2026\n\nRadny Dzielnicy Białołęka Miasta Stołecznego Warszawy\n\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 72, 22 443 83 73, 22 443 83 75, faks 22 325 41 65, bialoleka.wor@um.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\n\nZarząd Dzielnicy\n\nPRZEWODNICZĄCY RADY\n\nDZIENNICY BIAŁOŁĘKA M.ST. WARSZAWY\n\n2026-12-16\n\nPiotr Jaworski\n\nWarszawa, 9 grudnia 2026 r.\n\nFilip Pelc\n\nRadny Dzielnicy Białołęka m.st.\n\nWarszawy\n\nZarząd Dzielnicy Białołęka\n\nm.st. Warszawy\n\nInterpelacja nr 1664\n\n# w sprawie przedłużenia ul. Daniszewskiej\n\nZwracam się z prośbą o udzielenie informacji na temat harmonogramu prac związanego z przedłużeniem ul. Daniszewskiej. Proszę o podanie aktualnego terminu rozpoczęcia i zakończenia prac.\n\nPODPIE ZAJIŻANY\n\nFILIP\n\nPELC\n\n09.12.2026 16:33:40 GMT+1\n\nDokument podpisany elektronicznie\n\npodpisem zaufanym\n\n![img-0.jpeg](img-0.jpeg)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.69,
+"podsumowanie_pismo": "Radny pyta o harmonogram prac dotyczących przedłużenia ulicy Daniszewskiej, w tym aktualne terminy rozpoczęcia i zakończenia inwestycji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje informację, że prace związane z przedłużeniem ulicy Daniszewskiej są w fazie planowania. Aktualnie nie ustalono jeszcze terminów rozpoczęcia i zakończenia inwestycji.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Daniszewska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "85e2d846633a",
+"lokalizacje": [
+{
+"nazwa": "Daniszewska",
+"lat": 52.310817,
+"lon": 21.018918,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+]
 },
 {
 "typ": "interpelacja",
