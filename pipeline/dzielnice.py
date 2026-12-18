@@ -454,7 +454,7 @@ def _version() -> str:
     """Skrót plików strony i danych dzielnic (cache-buster)."""
     import hashlib
     digest = hashlib.sha1()
-    for name in ("dzielnice.js", "mapa.css"):
+    for name in ("dzielnice.js", "dzielnica-mapa.js", "mapa.css"):
         path = config.STATIC_DIR / name
         if path.exists():
             digest.update(path.read_bytes())
@@ -492,11 +492,13 @@ def _payload(nazwa: str, slug: str, documents: list) -> dict:
     }
 
 
-def build(env) -> None:
+def build(env, gaz_data=None) -> None:
     """docs/dzielnice.html (index) + docs/dzielnice/<slug>/ (przeglądarka + dane.json).
-    Wywoływane z build.build_site; bez config/dzielnice.yml lub danych — robi minimalny index."""
+    Wywoływane z build.build_site; bez config/dzielnice.yml lub danych — robi minimalny index.
+    gaz_data (gazetteer) daje granica.geojson per dzielnica; bez niego strony dzialaja bez granicy."""
     if not DZIELNICE_PATH.exists():
         return
+    from . import build as city_build
     site = config.load_site()
     strona = (site.get("adres") or "").rstrip("/")
     wersja = _version()
@@ -515,6 +517,11 @@ def build(env) -> None:
             continue
         out = config.SITE_DIR / "dzielnice" / x["slug"]
         out.mkdir(parents=True, exist_ok=True)
+        if gaz_data:
+            granica = city_build.district_geojson(gaz_data, x["nazwa"])
+            if granica["features"]:
+                with open(out / "granica.geojson", "w", encoding="utf-8", newline="\n") as handle:
+                    json.dump(granica, handle, ensure_ascii=False, separators=(",", ":"))
         with open(out / "dane.json", "w", encoding="utf-8", newline="\n") as handle:
             json.dump(_payload(x["nazwa"], x["slug"], x["documents"]),
                       handle, ensure_ascii=False, indent=0)
@@ -522,16 +529,18 @@ def build(env) -> None:
             nazwa=x["nazwa"], slug=x["slug"], strona=strona, wersja=wersja)
         (out / "index.html").write_text(typografia.html(html), encoding="utf-8")
         built += 1
-    src = config.STATIC_DIR / "dzielnice.js"
-    if src.exists():
-        (config.SITE_DIR / "dzielnice.js").write_bytes(src.read_bytes())
+    for name in ("dzielnice.js", "dzielnica-mapa.js"):
+        src = config.STATIC_DIR / name
+        if src.exists():
+            (config.SITE_DIR / name).write_bytes(src.read_bytes())
     print("dzielnice: index + %d stron (%d pism)" % (
         built, sum(x["count"] for x in entries)), flush=True)
 
 
 def cmd_build(args) -> None:
     from . import build as city_build
-    build(city_build._env())
+    from . import gazetteer
+    build(city_build._env(), gazetteer.load(refresh_if_stale=False))
 
 
 def main(argv=None) -> None:

@@ -81,6 +81,24 @@ def msi_geojson(gaz_data) -> dict:
     return {"type": "FeatureCollection", "features": features}
 
 
+def district_geojson(gaz_data, nazwa: str) -> dict:
+    """Granica jednej dzielnicy (nazwa jak w config/dzielnice.yml) do mapy na jej stronie.
+
+    Pusta FeatureCollection, gdy gazetteer nie ma danych (strona dziala wtedy bez granicy).
+    """
+    rings = ((gaz_data or {}).get("msi") or {}).get(nazwa)
+    if not rings:
+        return {"type": "FeatureCollection", "features": []}
+    simplified = [_simplify(ring) for ring in rings]
+    return {"type": "FeatureCollection", "features": [{
+        "type": "Feature",
+        "properties": {"nazwa": nazwa},
+        "geometry": {"type": "Polygon" if len(simplified) == 1 else "MultiPolygon",
+                     "coordinates": simplified if len(simplified) == 1
+                     else [[ring] for ring in simplified]},
+    }]}
+
+
 def map_filters(documents: list) -> dict:
     """Wartości filtrów dzielnic i kategorii (w ustalonej kolejności)."""
     from . import classify  # lokalnie: unikamy importu modelu przy samym budowaniu
@@ -153,4 +171,4 @@ def build_site(documents: list, clubs_cfg: dict = None, gaz_data=None) -> None:
         cname.unlink()
     build_map(documents, clubs_cfg, gaz_data, env)
     from . import dzielnice  # lokalnie: strony rad dzielnic (osobny moduł i dane)
-    dzielnice.build(env)
+    dzielnice.build(env, gaz_data)
