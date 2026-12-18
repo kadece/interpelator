@@ -2,6 +2,27 @@
 "dzielnica": "Wawer",
 "slug": "wawer",
 "stan": "2026-12-18T03:40:57",
+"radni_meta": {
+"Buczyńska Joanna Małgorzata": "KO",
+"Czerwonka Rafał": "RdW",
+"Godlewski Dariusz": "niez.",
+"Grzegorczyk Piotr": "RdW",
+"Gójski Zdzisław": "niez.",
+"Jeziorski Łukasz": "KO",
+"Konarska Monika": "KO",
+"Kroszczyńska-Gorbatowska Helena": "KO",
+"Kurpios Marcin": "PiS",
+"Nałęcz Tomasz": "KO",
+"Nożykowska Magdalena": "KO",
+"Pasierbska Olga": "RdW",
+"Popiołek Jerzy": "PiS",
+"Wasiewicz Mikołaj": "KO",
+"Wojda Paweł": "KO",
+"Wolf-Jedynak Izabella": "niez.",
+"Wróblewska Kornelia": "KO",
+"Wójcik Agnieszka": "KO",
+"Żebrowski Michał Tomasz": "KO"
+},
 "dokumenty": [
 {
 "id": "kurpios-marcin-zapytanie-nr-207",
@@ -9,7 +30,9 @@
 "numer": 207,
 "data": "2026-12-16",
 "temat": "utrzymania zieleni i boiska do piłki siatkowej przy Plaży Romantycznej.",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-zapytanie-nr-207",
@@ -21,7 +44,9 @@
 "numer": 206,
 "data": "2026-12-09",
 "temat": "rozszerzenia zakresu uchwały nr 712/2016 Zarządu Dzielnicy Wawer z 23 lutego 2016 r.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-206",
@@ -33,7 +58,9 @@
 "numer": 335,
 "data": "2026-12-04",
 "temat": "możliwości przebudowy ul. Zielonej Łąki oraz poprawy bezpieczeństwa",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-335",
@@ -45,7 +72,9 @@
 "numer": 205,
 "data": "2026-12-04",
 "temat": "używania sygnałów dźwiękowych przez pojazdy MPO podczas odbioru odpadów",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-205",
@@ -57,7 +86,9 @@
 "numer": 204,
 "data": "2026-12-04",
 "temat": "przebudowy ulicy Lucerny",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-204",
@@ -69,7 +100,9 @@
 "numer": 203,
 "data": "2026-12-04",
 "temat": "zakupu telefonów komórkowych",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-203",
@@ -81,7 +114,9 @@
 "numer": 202,
 "data": "2026-12-04",
 "temat": "analizy ruchowej dla planowanej ulicy Nowo-Bora-Komorowskiego",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-202",
@@ -93,7 +128,9 @@
 "numer": 334,
 "data": "2026-12-03",
 "temat": "remontu ulicy Wygodnej w osiedlu Anin",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-334",
@@ -105,7 +142,9 @@
 "numer": 333,
 "data": "2026-12-01",
 "temat": "Zorganizowania na terenie Dzielnicy Wawer zbiórki gazet na potrzeby Ptasiego Azylu w warszawskim ZOO.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-333",
@@ -117,7 +156,9 @@
 "numer": 332,
 "data": "2026-11-25",
 "temat": "utworzenia miejsc parkingowych przy lokalu gastronomicznym w Marysinie Wawerskim",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-332",
@@ -129,7 +170,9 @@
 "numer": 201,
 "data": "2026-11-23",
 "temat": "uciążliwości hałasowych związanych z prowadzonymi pracami w rej. ul. Kadetów",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-201",
@@ -141,7 +184,9 @@
 "numer": 200,
 "data": "2026-11-23",
 "temat": "użytkowania nieruchomości pod adresem Klimontowska 94",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-200",
@@ -153,7 +198,9 @@
 "numer": 331,
 "data": "2026-11-20",
 "temat": "braku realizacji zapowiadanej instalacji kamer monitoringu na skrzyżowaniach ulic Wał Miedzeszyński/Trakt Lubelski oraz Lucerny /Trakt Lubelski",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-331",
@@ -165,7 +212,9 @@
 "numer": 199,
 "data": "2026-11-20",
 "temat": "remontu dachu Wawerskiego Centrum Kultury - filia Falenica przy ul. Walcowniczej 2",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-199",
@@ -177,7 +226,9 @@
 "numer": 198,
 "data": "2026-11-20",
 "temat": "budowy kanalizacji w sięgaczach od ul. Wiązanej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-198",
@@ -189,7 +240,9 @@
 "numer": 197,
 "data": "2026-11-20",
 "temat": "koordynacji rozbudowy drogi wojewódzkiej nr 801 z rozbudową sieci wodociągowej i kanalizacyjnej na terenie dzielnicy Wawer",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-197",
@@ -201,7 +254,9 @@
 "numer": 196,
 "data": "2026-11-20",
 "temat": "realizacji ul. Chodzieskiej wraz z infrastrukturą wodno-kanalizacyjną",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-196",
@@ -213,7 +268,9 @@
 "numer": 195,
 "data": "2026-11-20",
 "temat": "linii rozgraniczających w ul. Chodzieskiej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-195",
@@ -225,7 +282,9 @@
 "numer": 194,
 "data": "2026-11-20",
 "temat": "odtworzenia chodnika w ul. Borków",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-194",
@@ -237,7 +296,9 @@
 "numer": 330,
 "data": "2026-11-17",
 "temat": "awarii obu wind przy kładce nad ul. Płowiecką w rejonie ul. Trakt Lubelski",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-330",
@@ -249,7 +310,9 @@
 "numer": 329,
 "data": "2026-11-16",
 "temat": "punktowych napraw nawierzchni chodników na terenie Dzielnicy Wawer",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-329",
@@ -261,7 +324,9 @@
 "numer": 328,
 "data": "2026-11-13",
 "temat": "upamiętnienia śp. Margaret Thatcher, byłej premier Wielkiej Brytanii, poprzez nadanie jej imienia przestrzeni publicznej na terenie m.st. Warszawy",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-328",
@@ -273,7 +338,9 @@
 "numer": 327,
 "data": "2026-11-12",
 "temat": "Modernizacji budynków Urzędu Dzielnicy Wawer i Wawerskiego Centrum Kultury.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-327",
@@ -285,7 +352,9 @@
 "numer": 326,
 "data": "2026-11-12",
 "temat": "Poprawy stanu nawierzchni ulic Tomaszowskiej i Strzegomskiej oraz uporządkowania organizacji ruchu.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-326",
@@ -297,7 +366,9 @@
 "numer": 325,
 "data": "2026-11-09",
 "temat": "Konieczności przeprowadzenia kontroli przez właściwe służby i instytucje w związku z powtarzającymi się imprezami organizowanymi w nieruchomości przy ul. Rzeźbiarskiej 70 na osiedlu Anin",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-325",
@@ -309,7 +380,9 @@
 "numer": 324,
 "data": "2026-11-05",
 "temat": "Realizacji projektu nr 1098 „Budowa boiska wielofunkcyjnego przy Szkole Podstawowej nr 218 im. Michała Kajki” w ramach Budżetu Obywatelskiego na 2026 rok.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-324",
@@ -321,7 +394,9 @@
 "numer": 323,
 "data": "2026-11-05",
 "temat": "stanu utrzymania małej architektury, umocowań brzegowych i zieleni na terenie \"Plaży Romantycznej\" oraz zakresu umów o jej utrzymanie w świetle uchwały nr 297/2019 Zarządu Dzielnicy Wawer",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-323",
@@ -333,7 +408,9 @@
 "numer": 322,
 "data": "2026-11-05",
 "temat": "przeznaczenia budynku po przychodni przy ul. Korkowej 87",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-322",
@@ -345,7 +422,9 @@
 "numer": 321,
 "data": "2026-10-22",
 "temat": "rozpatrzenia uwagi mieszkanki do projektu planu ogólnego m.st. Warszawy dotyczącej działek ewidencyjnych nr 34/1, 34/2 i 34/3 przy ul. Romantycznej 2A",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-321",
@@ -357,7 +436,9 @@
 "numer": 320,
 "data": "2026-10-20",
 "temat": "wniosku o pozwolenie na budowę tablicy reklamowej i parkingu przy ul. Kosmatki 63 (EDOR/168460/26)",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-320",
@@ -369,7 +450,10 @@
 "numer": 319,
 "data": "2026-10-20",
 "temat": "Uporządkowania i utwardzenia brakującego odcinka ul. Ślazowej w osiedlu Międzylesie.",
-"radny": "Popiołek Jerzy Wróblewska Kornelia",
+"radni": [
+"Wróblewska Kornelia",
+"Popiołek Jerzy"
+],
 "klub": "Koalicja Obywatelska, Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grupa-radnych-interpelacja-nr-319",
@@ -381,7 +465,9 @@
 "numer": 193,
 "data": "2026-10-20",
 "temat": "zmiany miejsca koncertu zespołu Pectus",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-193",
@@ -393,7 +479,9 @@
 "numer": 192,
 "data": "2026-10-20",
 "temat": "sprostowanie do zapytania Radnej",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-192",
@@ -405,7 +493,9 @@
 "numer": 318,
 "data": "2026-10-19",
 "temat": "Utworzenia odrębnego przejścia na terenie Liceum Ogólnokształcącego im. Juliana Tuwima przy ul. Alpejskiej 16 w osiedlu Anin.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-318",
@@ -417,7 +507,9 @@
 "numer": 317,
 "data": "2026-10-19",
 "temat": "Uruchomienia dodatkowych postojów mobilnego Punktu Selektywnej Zbiórki Odpadów Komunalnych (MPSZOK) na terenie dzielnicy Wawer.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-317",
@@ -429,7 +521,9 @@
 "numer": 191,
 "data": "2026-10-15",
 "temat": "poprawy bezpieczeństwa i porządku publicznego na terenie pumptracka przy ul. Paczkowskiej na osiedlu Sadul",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-191",
@@ -441,7 +535,9 @@
 "numer": 316,
 "data": "2026-10-08",
 "temat": "przywrócenia oświetlenia na łączniku ulic Łasaka i Sęczkowej",
-"radny": "Buczyńska Joanna Małgorzata",
+"radni": [
+"Buczyńska Joanna Małgorzata"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/buczynska-joanna-malgorzata-interpelacja-nr-316",
@@ -453,7 +549,11 @@
 "numer": 190,
 "data": "2026-09-25",
 "temat": "publikacją w Kurierze Wawerskim Nr 17/449",
-"radny": "Czerwonka Rafał Grzegorczyk Piotr Pasierbska Olga",
+"radni": [
+"Czerwonka Rafał",
+"Pasierbska Olga",
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grupa-radnych-zapytanie-nr-190",
@@ -465,7 +565,9 @@
 "numer": 315,
 "data": "2026-09-18",
 "temat": "wykonania oświetlenia ul. Świergotka na odcinku od ul. Podkowy do ul. ks. Szulczyka",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-315",
@@ -477,7 +579,9 @@
 "numer": 314,
 "data": "2026-09-14",
 "temat": "kontynuacja interpelacji nr 293 z dn. 3 sierpnia 2026 r. dot. wdrożenia programu ograniczania konfliktów pomiędzy mieszkańcami a dzikami, opartego na działaniach prewencyjnych, informacyjnych i odstraszających",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-314",
@@ -489,7 +593,9 @@
 "numer": 313,
 "data": "2026-09-14",
 "temat": "możliwości wsparcia finansowego prywatnych właścicieli zabytkowych budynków",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-313",
@@ -501,7 +607,9 @@
 "numer": 189,
 "data": "2026-09-11",
 "temat": "obłożenia publicznych szkół podstawowych na terenie dzielnicy Wawer",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-189",
@@ -513,7 +621,9 @@
 "numer": 312,
 "data": "2026-09-10",
 "temat": "objęcia szczególnym nadzorem służb placu zabaw przy ul. Izbickiej 3 w Osiedlu Radość",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-312",
@@ -525,7 +635,9 @@
 "numer": 188,
 "data": "2026-09-10",
 "temat": "realizacji programu Wawerski Inkubator Przedsiębiorczości",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-188",
@@ -537,7 +649,9 @@
 "numer": 311,
 "data": "2026-09-04",
 "temat": "uprzątnięcia terenów zielonych/ leśnych z zalegających śmieci",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-311",
@@ -549,7 +663,9 @@
 "numer": 310,
 "data": "2026-09-04",
 "temat": "montażu kosza na śmieci przy ul. Derkaczy",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-310",
@@ -561,7 +677,9 @@
 "numer": 309,
 "data": "2026-09-01",
 "temat": "Poprawy warunków koncertów w amfiteatrze w Centrum Kultury w osiedlu Anin przy ul. V Poprzecznej 13.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-309",
@@ -573,7 +691,9 @@
 "numer": 187,
 "data": "2026-08-27",
 "temat": "wywiązywania się MPO z zapisów umowy",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-187",
@@ -585,7 +705,9 @@
 "numer": 186,
 "data": "2026-08-27",
 "temat": "wzrostu budżetu Dzielnicy Wawer o 5.174.817 zł w okresie 20.07-18.08.2026 r.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-186",
@@ -597,7 +719,9 @@
 "numer": 185,
 "data": "2026-08-27",
 "temat": "budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Wawer m.st. Warszawa, które znajdują się na tzw. „nieuregulowanych gruntach” oraz na prawie użytkowania wieczystego i dzierżawy.",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-zapytanie-nr-185",
@@ -609,7 +733,9 @@
 "numer": 308,
 "data": "2026-08-25",
 "temat": "Naprawy alejki oraz wykonania oświetlenia na cmentarzu wojskowym w Aleksandrowie.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-308",
@@ -621,7 +747,9 @@
 "numer": 307,
 "data": "2026-08-25",
 "temat": "Przywrócenia ruchu w obu kierunkach na ul. Limby w osiedlu Radość.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-307",
@@ -633,7 +761,9 @@
 "numer": 306,
 "data": "2026-08-25",
 "temat": "Poprawy bezpieczeństwa dzieci w rejonie Szkoły Podstawowej nr 140 przy ul. Wilgi 19 w osiedlu Radość.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-306",
@@ -645,7 +775,9 @@
 "numer": 305,
 "data": "2026-08-25",
 "temat": "Koordynacji godzin wydarzeń muzycznych organizowanych w placówkach kultury na terenie Dzielnicy Wawer",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-305",
@@ -657,7 +789,9 @@
 "numer": 304,
 "data": "2026-08-25",
 "temat": "Poprawy stanu nawierzchni ul. Lipkowskiej w osiedlu Radość",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-304",
@@ -669,7 +803,9 @@
 "numer": 303,
 "data": "2026-08-25",
 "temat": "Poprawy bezpieczeństwa na ulicy Goździków w osiedlu Marysin Wawerski",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-303",
@@ -681,7 +817,9 @@
 "numer": 302,
 "data": "2026-08-25",
 "temat": "uzupełnienia infrastruktury wodnego placu zabaw przy ul. Starego Doktora 1 (OSiR \"Syrenka\") o ogólnodostępne stanowisko natryskowe w strefie wejściowej - w celu poprawy warunków higienicznych korzystania z obiektu",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-302",
@@ -693,7 +831,9 @@
 "numer": 184,
 "data": "2026-08-25",
 "temat": "wydatkowania środków w kwocie 1 200 000 zł przekazanych do budżetu Dzielnicy Wawer",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-184",
@@ -705,7 +845,9 @@
 "numer": 183,
 "data": "2026-08-25",
 "temat": "podstaw prawnych, oceny oddziaływania na środowisko oraz badań hałasu w związku z imprezami rozrywkowymi organizowanymi na terenie Natura 2000 PLB140004 \"Dolina Środkowej Wisły\" na tzw. Plaży Romantycznej",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-183",
@@ -717,7 +859,9 @@
 "numer": 301,
 "data": "2026-08-24",
 "temat": "upamiętnienia śp. Wandy Traczyk-Stawskiej poprzez wystąpienie o wpisanie jej nazwiska do Banku nazw m.st. Warszawy oraz jej zastrzeżenia dla Dzielnicy Wawer",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-301",
@@ -729,7 +873,9 @@
 "numer": 300,
 "data": "2026-08-24",
 "temat": "sytuacji planistycznej w okresie przejściowym przed przyjęciem Planu Ogólnego dla m.st. Warszawy",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-300",
@@ -741,7 +887,9 @@
 "numer": 299,
 "data": "2026-08-20",
 "temat": "usunięcia kontenerów na odzież używaną z rejonu skrzyżowania Strusia i Akwarelowej.",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-299",
@@ -753,7 +901,9 @@
 "numer": 298,
 "data": "2026-08-20",
 "temat": "pilnego przywrócenia progu zwalniającego na ul. Potockich na wysokości bloku Potockich 112.",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-298",
@@ -765,7 +915,9 @@
 "numer": 297,
 "data": "2026-08-20",
 "temat": "pilnego uporządkowania terenu wokół Krzyża Powstańczego przy ul. Płowieckiej.",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-297",
@@ -777,7 +929,9 @@
 "numer": 296,
 "data": "2026-08-20",
 "temat": "Skali kradzieży rowerów na terenie Warszawy oraz możliwości zwiększenia szans na ich odzyskanie.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-296",
@@ -789,7 +943,9 @@
 "numer": 295,
 "data": "2026-08-18",
 "temat": "budowy kanalizacji na ul. Ligustrowej.",
-"radny": "Żebrowski Michał Tomasz",
+"radni": [
+"Żebrowski Michał Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zebrowski-michal-tomasz-interpelacja-nr-295",
@@ -801,7 +957,9 @@
 "numer": 294,
 "data": "2026-08-10",
 "temat": "rozwiązań ograniczających hałas na linii kolejowej w obszarze dzielnicy Wawer",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-294",
@@ -813,7 +971,9 @@
 "numer": 293,
 "data": "2026-08-03",
 "temat": "Wdrożenia programu ograniczania konfliktów pomiędzy mieszkańcami a dzikami, opartego na działaniach prewencyjnych, informacyjnych i odstraszających.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-293",
@@ -825,7 +985,9 @@
 "numer": 292,
 "data": "2026-07-30",
 "temat": "ekranów akustycznych w ciągu drogi ekspresowej S2 w obrębie węzła Wał Miedzeszyński",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-292",
@@ -837,7 +999,9 @@
 "numer": 291,
 "data": "2026-07-30",
 "temat": "kosza na śmieci przy Rezerwacie Przyrody Wyspy Zawadowskie",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-291",
@@ -849,7 +1013,9 @@
 "numer": 290,
 "data": "2026-07-30",
 "temat": "ustawienia znaku B-23 („zakaz zawracania”) oraz zwiększenia liczby patroli Wydziału Ruchu Drogowego na skrzyżowaniu ul. Wał Miedzeszyński w okolicy ul. Czarnuszki",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-290",
@@ -861,7 +1027,9 @@
 "numer": 289,
 "data": "2026-07-29",
 "temat": "ochrony wiekowych drzew na działce przy ul. Czarnołęckiej 10 w osiedlu Międzylesie",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-289",
@@ -873,7 +1041,9 @@
 "numer": 288,
 "data": "2026-07-24",
 "temat": "zniszczonej przez deweloperów nawierzchni ul. Poprawnej",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-288",
@@ -885,7 +1055,9 @@
 "numer": 287,
 "data": "2026-07-24",
 "temat": "kontroli legalności usunięcia zieleni, zgodności zagospodarowania nieruchomości z miejscowym planem zagospodarowania przestrzennego oraz legalności zespołu magazynów samoobsługowych przy ul. Mirtowej 1R w Warszawie",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-287",
@@ -897,7 +1069,9 @@
 "numer": 182,
 "data": "2026-07-24",
 "temat": "procedur wyłaniania organizatorów i wykonawców projektów, imprez oraz infrastruktury komercyjnej na terenie Plaży Romantycznej (okolice ul. Rychnowskiej)",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-182",
@@ -909,7 +1083,9 @@
 "numer": 286,
 "data": "2026-07-17",
 "temat": "niedziałającej klimatyzacji w autobusach komunikacji miejskiej",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-286",
@@ -921,7 +1097,9 @@
 "numer": 285,
 "data": "2026-07-13",
 "temat": "stanu drogi rowerowej i chodnika wzdłuż Wału Miedzeszyńskiego",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-285",
@@ -933,7 +1111,9 @@
 "numer": 284,
 "data": "2026-07-07",
 "temat": "budowy chodnika w ulicy Poprawnej od numeru 149 do 153 w ramach umowy z art.16 ustawy o drogach publicznych",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-284",
@@ -945,7 +1125,9 @@
 "numer": 181,
 "data": "2026-07-07",
 "temat": "planowanej inwestycji obiektu sportowego w Miedzeszynie",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-181",
@@ -957,7 +1139,9 @@
 "numer": 283,
 "data": "2026-07-02",
 "temat": "różnej wysokości opłat za podgrzanie wody w roku 2025 w budynkach administrowanych przez ZGN.",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-283",
@@ -969,7 +1153,9 @@
 "numer": 282,
 "data": "2026-06-30",
 "temat": "Rozważenia możliwości pozyskania nieruchomości przy ul. Nenufarów z przeznaczeniem na potrzeby oświatowe Dzielnicy Wawer.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-282",
@@ -981,7 +1167,9 @@
 "numer": 180,
 "data": "2026-06-30",
 "temat": "publikacji umów z art. 16 ustawy o drogach publicznych",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-180",
@@ -993,7 +1181,9 @@
 "numer": 281,
 "data": "2026-06-29",
 "temat": "uporządkowania chodnika przy ul. Borków",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-281",
@@ -1005,7 +1195,9 @@
 "numer": 280,
 "data": "2026-06-26",
 "temat": "ustawienia ławki z oparciem przy ul. Króla Maciusia 9 w osiedlu Marysin Wawerski",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-280",
@@ -1017,7 +1209,9 @@
 "numer": 279,
 "data": "2026-06-22",
 "temat": "ważnej korekty koncepcji Centrum sportu w Miedzeszynie.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-279",
@@ -1029,7 +1223,9 @@
 "numer": 278,
 "data": "2026-06-18",
 "temat": "ustawienia słupa ogłoszeniowego przy skrzyżowaniu ulic Potockich i Skrzyneckiego.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-278",
@@ -1041,7 +1237,9 @@
 "numer": 277,
 "data": "2026-06-12",
 "temat": "Uzupełnienie interpelacji nr 269 z dnia 29 maja 2026 r. dotyczącej zainstalowania lampy ulicznej przy skrzyżowaniu ulic Bychowskiej i Sezam.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-277",
@@ -1053,7 +1251,9 @@
 "numer": 276,
 "data": "2026-06-10",
 "temat": "ustawienia słupa ogłoszeniowego przy przychodni zdrowia przy ul. Strusia",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-276",
@@ -1065,7 +1265,9 @@
 "numer": 275,
 "data": "2026-06-09",
 "temat": "zachowania prawa do odbioru odpadów zielonych dla mieszkańców posiadających ulgi na kompostowniki przydomowe",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-275",
@@ -1077,7 +1279,9 @@
 "numer": 274,
 "data": "2026-06-09",
 "temat": "publikowania w BIP umów z art. 16 ustawy o drogach publicznych oraz wyjaśnienia podstaw prawnych umów zawieranych z inwestorami inwestycji niedrogowych w szczególności z art.16 ustawy o drogach publicznych w Dzielnicy Wawer",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-274",
@@ -1089,7 +1293,9 @@
 "numer": 273,
 "data": "2026-06-09",
 "temat": "wyjaśnienia decyzji prowadzących do niezawierania umów z art.16 ustawy o drogach publicznych w Dzielnicy Wawer",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-273",
@@ -1101,7 +1307,9 @@
 "numer": 179,
 "data": "2026-06-09",
 "temat": "ochrony danych osobowych mieszkańców w ramach realizacji umowy na odbiór odpadów komunalnych przez MPO Sp.z.o.o.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-179",
@@ -1113,7 +1321,9 @@
 "numer": 272,
 "data": "2026-06-03",
 "temat": "konieczności poprawy jakości worków na odpady segregowane.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-272",
@@ -1125,7 +1335,9 @@
 "numer": 271,
 "data": "2026-05-29",
 "temat": "ustawienia tablicy informacyjnej w osiedlu Marysin Wawerski na skrzyżowaniu ulic Potockich i Karpackiej",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-271",
@@ -1137,7 +1349,9 @@
 "numer": 270,
 "data": "2026-05-29",
 "temat": "ustawienia trzech ławek przy ul. Bychowskiej na odcinku od ul. Potockich do ul. Kościuszkowców w osiedlu Marysin Wawerski",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-270",
@@ -1149,7 +1363,9 @@
 "numer": 269,
 "data": "2026-05-29",
 "temat": "zainstalowania lampy ulicznej na słupie elektroenergetycznym przy skrzyżowaniu ulic Bychowskiej i Sezam",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-269",
@@ -1161,7 +1377,9 @@
 "numer": 268,
 "data": "2026-05-27",
 "temat": "organizacji ruchu w rejonie ulic Wilgi, Otawskiej, Limby i Izbickiej w osiedlu Radość",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-268",
@@ -1173,7 +1391,9 @@
 "numer": 267,
 "data": "2026-05-26",
 "temat": "infrastruktury kanalizacyjnej oraz planów przebudowy ul. Cylichowskiej na odcinku od Kanału Zagóździańskiego do ul. Mrówczej.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-267",
@@ -1185,7 +1405,9 @@
 "numer": 178,
 "data": "2026-05-20",
 "temat": "zamkniętego przejścia przez tory przy ul. Pomologicznej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-178",
@@ -1197,7 +1419,9 @@
 "numer": 177,
 "data": "2026-05-18",
 "temat": "nasadzeń zieleni przy linii kolejowej nr 7",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-177",
@@ -1209,7 +1433,9 @@
 "numer": 176,
 "data": "2026-05-18",
 "temat": "poszerzenia mostka i drogi dla rowerów w ul. Lucerny",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-176",
@@ -1221,7 +1447,9 @@
 "numer": 175,
 "data": "2026-05-18",
 "temat": "kosza na śmieci przy ul. Mirtowej 4",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-175",
@@ -1233,7 +1461,9 @@
 "numer": 174,
 "data": "2026-05-18",
 "temat": "potencjalnego konfliktu interesów w jednym z postępowań przetargowych",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-174",
@@ -1245,7 +1475,9 @@
 "numer": 266,
 "data": "2026-05-14",
 "temat": "stanu terenu tzw. „Morskiego Oka” w Aleksandrowie",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-266",
@@ -1257,7 +1489,9 @@
 "numer": 265,
 "data": "2026-05-12",
 "temat": "renowacji boiska do koszykówki w SP 128 oraz pilnej kontroli stanu boiska pod względem BHP",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-265",
@@ -1269,7 +1503,9 @@
 "numer": 264,
 "data": "2026-05-07",
 "temat": "wyznaczenia kontrapasa dla rowerów w ul. Wilgi oraz sposobu posadowienia znaków drogowych",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-264",
@@ -1281,7 +1517,9 @@
 "numer": 263,
 "data": "2026-05-05",
 "temat": "organizacji Dnia Dziecka na terenie obiektu sportowego OSiR Syrenka II w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-263",
@@ -1293,7 +1531,9 @@
 "numer": 173,
 "data": "2026-05-05",
 "temat": "podpisania umowy z inwestorem na podstawie art. 16 na terenie Dzielnicy Wawer",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-173",
@@ -1305,7 +1545,9 @@
 "numer": 172,
 "data": "2026-05-05",
 "temat": "przetargu inwestycyjnego na budowę ekranów akustycznych na odcinku od stacji PKP Gocławek do stacji PKP Wawer",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-172",
@@ -1317,7 +1559,9 @@
 "numer": 262,
 "data": "2026-04-30",
 "temat": "Usprawnienia kursowania linii autobusowej nr 229.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-262",
@@ -1329,7 +1573,9 @@
 "numer": 261,
 "data": "2026-04-24",
 "temat": "działań organu prowadzącego – Urzędu Dzielnicy Wawer w związku z uznaniem skargi na dyrektora szkoły SP 86 za zasadną przez Radę Dzielnicy",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-261",
@@ -1341,7 +1587,9 @@
 "numer": 260,
 "data": "2026-04-24",
 "temat": "działań Urzędu Dzielnicy Wawer po uznaniu przez Radę Dzielnicy Wawer skargi za zasadną w kwestii naruszenia procedur w Przedszkolu nr 107 „Bajkowe Przedszkole”",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-260",
@@ -1353,7 +1601,9 @@
 "numer": 259,
 "data": "2026-04-23",
 "temat": "w niedziałającego neonu na budynku Urzędu Dzielnicy Wawer",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-259",
@@ -1365,7 +1615,9 @@
 "numer": 171,
 "data": "2026-04-22",
 "temat": "Ponownego ustawienia fotoradaru na skrzyżowaniu ulic Kajki i Czecha.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-171",
@@ -1377,7 +1629,9 @@
 "numer": 258,
 "data": "2026-04-21",
 "temat": "instalacji lustra drogowego na ul. Wiązanej.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-258",
@@ -1389,7 +1643,9 @@
 "numer": 257,
 "data": "2026-04-16",
 "temat": "interwencji Rady Osiedla Las dotyczącej braku zobowiązań inwestorów z art. 16 ustawy o drogach do budowy infrastruktury drogowej w końcowym odcinku ul. Poprawnej oraz zawężania drogi publicznej.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-257",
@@ -1401,7 +1657,9 @@
 "numer": 256,
 "data": "2026-04-16",
 "temat": "wyjaśnienia problemów z odbiorem śmieci komunalnych przez MPO na terenie dzielnicy Wawer.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-256",
@@ -1413,7 +1671,9 @@
 "numer": 170,
 "data": "2026-04-16",
 "temat": "liczby ludności Wawra z podziałem na osiedla dotyczy odpowiedzi na Zapytanie Radnego nr 156 UD-XIII-WOR.0003.17.2026.PPS",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-170",
@@ -1425,7 +1685,9 @@
 "numer": 169,
 "data": "2026-04-13",
 "temat": "statystyk zdarzeń z udziałem dzików na ternie Dzielnicy Wawer oraz m.st. Warszawy.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-zapytanie-nr-169",
@@ -1437,7 +1699,9 @@
 "numer": 255,
 "data": "2026-04-01",
 "temat": "ustawienia lustra drogowego na ul. Skrzyneckiego w celu poprawy bezpieczeństwa",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-255",
@@ -1449,7 +1713,9 @@
 "numer": 168,
 "data": "2026-04-01",
 "temat": "przetargu inwestycyjnego na budowę ekranów akustycznych na odcinku PKP Gocławek do stacji PKP Wawer.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-168",
@@ -1461,7 +1727,9 @@
 "numer": 167,
 "data": "2026-04-01",
 "temat": "podpisania umowy z inwestorem inwestycji niedrogowej na podstawie art. 16 przy ul.Begonii",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-167",
@@ -1473,7 +1741,9 @@
 "numer": 166,
 "data": "2026-04-01",
 "temat": "Interpelacja ws. działań dewelopera na miejskich działkach nr 54/8, 54/9 i 54/11 oraz działce osób fizycznych nr 53 z obrębu 3-13-01 w osiedlu Las.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-166",
@@ -1485,7 +1755,9 @@
 "numer": 254,
 "data": "2026-03-30",
 "temat": "w sprawie pilnej zmiany harmonogramu odbioru odpadów komunalnych oraz organizacji systemu pojemników.",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-254",
@@ -1497,7 +1769,9 @@
 "numer": 165,
 "data": "2026-03-27",
 "temat": "podejrzewanych planów wycinek drzewostanów wzdłuż północnego odcinka ul. Podkowy w osiedlu Aleksandrów.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-zapytanie-nr-165",
@@ -1509,7 +1783,9 @@
 "numer": 253,
 "data": "2026-03-26",
 "temat": "zieleni w rejonie ul. Arniki",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-interpelacja-nr-253",
@@ -1521,7 +1797,9 @@
 "numer": 252,
 "data": "2026-03-26",
 "temat": "skandalicznej wycinki drzew w pasie pomiędzy jezdniami ul. Patriotów",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-interpelacja-nr-252",
@@ -1533,7 +1811,9 @@
 "numer": 164,
 "data": "2026-03-18",
 "temat": "przebiegu kontroli w Szkole Podstawowej nr 86 w latach szkolnych 2024/2025 oraz 2025/2026.",
-"radny": "Konarska Monika",
+"radni": [
+"Konarska Monika"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/konarska-monika-zapytanie-nr-164",
@@ -1545,7 +1825,9 @@
 "numer": 163,
 "data": "2026-03-11",
 "temat": "bezumownego korzystania przez m.st. Warszawa z nieruchomościami przy ul. Bachusa 15",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-163",
@@ -1557,7 +1839,9 @@
 "numer": 162,
 "data": "2026-03-11",
 "temat": "montażu i demontażu słupków w ul. Biegunowej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-162",
@@ -1569,7 +1853,9 @@
 "numer": 251,
 "data": "2026-03-10",
 "temat": "remontu boiska przy ZSP nr.9 w Os.Las",
-"radny": "Buczyńska Joanna Małgorzata",
+"radni": [
+"Buczyńska Joanna Małgorzata"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/buczynska-joanna-malgorzata-interpelacja-nr-251",
@@ -1581,7 +1867,9 @@
 "numer": 161,
 "data": "2026-03-10",
 "temat": "Wymiany koszy na śmieci . MAMY ŚMIETNISKA WOKÓŁ ŚMIETNIKÓW",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-161",
@@ -1593,7 +1881,9 @@
 "numer": 250,
 "data": "2026-03-09",
 "temat": "Zapewnienia możliwości kursowania linii autobusowej nr 521 po dotychczasowej trasie.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-250",
@@ -1605,7 +1895,9 @@
 "numer": 249,
 "data": "2026-03-09",
 "temat": "interwencji zapobiegającej bezczeszczeniu miejsca pamięci „Zbrodni Wawerskiej” przy ul. 27 Grudnia w Wawrze.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-249",
@@ -1617,7 +1909,9 @@
 "numer": 160,
 "data": "2026-03-09",
 "temat": "upublicznienia informacji na temat wykształcenia członków Zarządu Dzielnicy Wawer: Pawła Michalca, Leszka Baraniewskiego oraz Łukasza Jeziorskiego.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-zapytanie-nr-160",
@@ -1629,7 +1923,9 @@
 "numer": 248,
 "data": "2026-03-05",
 "temat": "Odstąpienia od odstrzału dzików na terenie Dzielnicy Wawer oraz wdrożenia humanitarnych metod ograniczania konfliktów z dziką fauną.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-248",
@@ -1641,7 +1937,9 @@
 "numer": 247,
 "data": "2026-03-05",
 "temat": "Możliwości relokacji dzików z terenów miejskich - kontynuacja interpelacji dotyczącej problemu dzików w dzielnicy Wawer.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-247",
@@ -1653,7 +1951,9 @@
 "numer": 246,
 "data": "2026-03-05",
 "temat": "Możliwości relokacji dzików z terenów miejskich w kontekście zarządzania populacją dzików w Polsce.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-246",
@@ -1665,7 +1965,9 @@
 "numer": 245,
 "data": "2026-03-05",
 "temat": "Możliwości relokacji dzików z terenów miejskich w kontekście przepisów dotyczących ASF.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-245",
@@ -1677,7 +1979,9 @@
 "numer": 244,
 "data": "2026-02-27",
 "temat": "podpisania umowy z art.16 ustawy o drogach publicznych z inwestorem w os.Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-244",
@@ -1689,7 +1993,9 @@
 "numer": 243,
 "data": "2026-02-27",
 "temat": "oświetlenia oraz ułożenia chodnika przy ul. Tytoniowej - ul.Kresowej przy dojściu do PKP Gocławek.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-243",
@@ -1701,7 +2007,9 @@
 "numer": 242,
 "data": "2026-02-27",
 "temat": "możliwości wprowadzenia zmiany do projektu kanalizacji w ul.Poprawnej/Papierowej",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-242",
@@ -1713,7 +2021,9 @@
 "numer": 241,
 "data": "2026-02-27",
 "temat": "renowacji boiska w SP 128 oraz jego stanu pod względem przepisów BHP",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-241",
@@ -1725,7 +2035,9 @@
 "numer": 240,
 "data": "2026-02-27",
 "temat": "naprawy chodnika przy ul. Związkowej w Marsysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-240",
@@ -1737,7 +2049,9 @@
 "numer": 239,
 "data": "2026-02-27",
 "temat": "ustawienie dodatkowej tablicy informacyjnej dla mieszkańców oraz Rady Osiedla Marysina Wawerskiego Południe",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-239",
@@ -1749,7 +2063,9 @@
 "numer": 238,
 "data": "2026-02-27",
 "temat": "Zabezpieczenia chodnika przed wejściem do przedszkola w osiedlu Anin.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-238",
@@ -1761,7 +2077,9 @@
 "numer": 159,
 "data": "2026-02-27",
 "temat": "projektów kulturalnych realizowanych przez firmy zewnętrzne w dzielnicy Wawer",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-159",
@@ -1773,7 +2091,9 @@
 "numer": 158,
 "data": "2026-02-27",
 "temat": "zasad wynajmu i funkcjonowania Spotu młodzieżowego prowadzonego przez Centrum Wspierania Rodzin w lokalu przy ul.Korkowej 119/123",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-158",
@@ -1785,7 +2105,9 @@
 "numer": 157,
 "data": "2026-02-27",
 "temat": "w sprawie przebudowy przychodni przy ul.Strusia 4/6",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-157",
@@ -1797,7 +2119,9 @@
 "numer": 156,
 "data": "2026-02-27",
 "temat": "liczby ludności Wawra z podziałem na osiedla",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-156",
@@ -1809,7 +2133,9 @@
 "numer": 155,
 "data": "2026-02-27",
 "temat": "podpisania umowy z inwestorem na podstawie art. 16",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-155",
@@ -1821,7 +2147,9 @@
 "numer": 237,
 "data": "2026-02-23",
 "temat": "wycinki drzew i likwidacji ogrodu przy Kinokawiarni Stacja Falenica w związku z przebudową linii kolejowej Warszawa Wawer – Otwock",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-237",
@@ -1833,7 +2161,9 @@
 "numer": 236,
 "data": "2026-02-13",
 "temat": "rosnącej liczby obiektów typu: magazyny kontenerowe, boksy samoobsługowe, garaże kontenerowe pod wynajem",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-236",
@@ -1845,7 +2175,9 @@
 "numer": 235,
 "data": "2026-02-11",
 "temat": "remontu ulicy Motylkowej.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-235",
@@ -1857,7 +2189,11 @@
 "numer": 234,
 "data": "2026-02-02",
 "temat": "zwiększenia częstotliwości kursowania autobusów komunikacji miejskiej w czasie przebudowy linii kolejowej nr 7.",
-"radny": "Czerwonka Rafał Grzegorczyk Piotr Pasierbska Olga",
+"radni": [
+"Czerwonka Rafał",
+"Pasierbska Olga",
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grupa-radnych-interpelacja-nr-234",
@@ -1869,7 +2205,10 @@
 "numer": 154,
 "data": "2026-02-02",
 "temat": "Poprawy bezpieczeństwa na przejściu dla pieszych na ulicy Korkowej w osiedlu Marysin Wawerski.",
-"radny": "Kurpios Marcin Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy",
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grupa-radnych-zapytanie-nr-154",
@@ -1881,7 +2220,9 @@
 "numer": 233,
 "data": "2026-01-29",
 "temat": "niezabezpieczonej przebudowy zjazdu przy ul. Stoczniowców 16 w osiedlu Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-233",
@@ -1893,7 +2234,9 @@
 "numer": 232,
 "data": "2026-01-20",
 "temat": "etapu prac nad MPZP rejonu Borkowa część II (osiedle Radość)",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-232",
@@ -1905,7 +2248,9 @@
 "numer": 231,
 "data": "2026-01-14",
 "temat": "Instalacji kamery monitoringu oraz budowy ogrodzenia na placu zabaw w osiedlu Radość.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-231",
@@ -1917,7 +2262,9 @@
 "numer": 153,
 "data": "2026-01-14",
 "temat": "Budowy parkingu podziemnego pod istniejącym parkingiem przy Urzędzie Dzielnicy Wawer.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-153",
@@ -1929,7 +2276,9 @@
 "numer": 152,
 "data": "2026-01-14",
 "temat": "Pozyskania niewielkiego parku zalesionego w osiedlu Radość na cele publiczne.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-152",
@@ -1941,7 +2290,9 @@
 "numer": 151,
 "data": "2026-01-09",
 "temat": "braku odpowiedzi na zapytanie ZD-138 z dnia 14 października 2025 r. oraz nowego spowalniacza ruchu drogowego przy ul. Mrówczej 88/90",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-151",
@@ -1953,7 +2304,9 @@
 "numer": 230,
 "data": "2026-01-07",
 "temat": "Transparentności posiedzeń Rad Osiedli w Dzielnicy Wawer m.st. Warszawy w 2025r",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-230",
@@ -1965,7 +2318,9 @@
 "numer": 229,
 "data": "2025-12-30",
 "temat": "zwiększenia dostępności oraz poprawy bezpieczeństwa mieszkańców korzystających z dróg dla pieszych w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-229",
@@ -1977,7 +2332,9 @@
 "numer": 228,
 "data": "2025-12-30",
 "temat": "poprawy bezpieczeństwa mieszkańców na przejściach dla pieszych w okolicy szkoły SP 128 w osiedlu Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-228",
@@ -1989,7 +2346,9 @@
 "numer": 227,
 "data": "2025-12-30",
 "temat": "zwiększenia dostępności oraz poprawy bezpieczeństwa mieszkańców korzystających z drogi dla pieszych przy ul. Kościuszkowców w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-227",
@@ -2001,7 +2360,9 @@
 "numer": 150,
 "data": "2025-12-30",
 "temat": "modernizacji ul. Podkowy",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-150",
@@ -2013,7 +2374,9 @@
 "numer": 149,
 "data": "2025-12-30",
 "temat": "ogłoszenia przetargu na dokończenie projektu drogi rowerowej na ul. Korkowej",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-149",
@@ -2025,7 +2388,9 @@
 "numer": 148,
 "data": "2025-12-30",
 "temat": "opracowania projektu drogowego w celu utworzenia miejsc postojowych przy ul. Kościuszkowców 80/101 w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-148",
@@ -2037,7 +2402,9 @@
 "numer": 147,
 "data": "2025-12-30",
 "temat": "postępów w realizacji inwestycji wodno-kanalizacyjnej prowadzonej z MPWIK na ul. Poprawna/Papierowa w os. Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-147",
@@ -2049,7 +2416,9 @@
 "numer": 146,
 "data": "2025-12-30",
 "temat": "możliwości wykupu mieszkań komunalnych przez mieszkańców",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-146",
@@ -2061,7 +2430,9 @@
 "numer": 226,
 "data": "2025-12-09",
 "temat": "złego stanu technicznego i estetycznego pumptracka zlokalizowanego przy ul. Skalnicowej.",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-226",
@@ -2073,7 +2444,9 @@
 "numer": 225,
 "data": "2025-12-09",
 "temat": "wymiany i naprawy włazów studzienek kanalizacyjnych / odwodnieniowych na ul. Bysławskiej (od ul. Walcowniczej do ul. Ochoczej)",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-225",
@@ -2085,7 +2458,9 @@
 "numer": 224,
 "data": "2025-12-09",
 "temat": "utworzenia nowego przystanku autobusowego dla linii 142 przy ul. Celulozy, w kierunku Rondo Wiatraczna.",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-224",
@@ -2097,7 +2472,9 @@
 "numer": 223,
 "data": "2025-12-09",
 "temat": "rozszerzenia zakresu odcinkowego pomiaru prędkości na Południowej Obwodnicy Warszawy oraz wprowadzenia oznakowania informującego o celu kontroli prędkości",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-223",
@@ -2109,7 +2486,9 @@
 "numer": 222,
 "data": "2025-12-09",
 "temat": "pilnej potrzeby prawnego uregulowania możliwości dojazdu mieszkańców oraz planów inwestycyjnych dla drogi dojazdowej do ul. Zagórzańskiej",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-222",
@@ -2121,7 +2500,9 @@
 "numer": 221,
 "data": "2025-12-08",
 "temat": "utwardzenia drogi serwisowej ul. Widocznej.",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-221",
@@ -2133,7 +2514,9 @@
 "numer": 145,
 "data": "2025-12-08",
 "temat": "Wpisania na listę obiektów przeznaczonych do wykonania oświetlenia na terenie dzielnicy Wawer.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-145",
@@ -2145,7 +2528,9 @@
 "numer": 220,
 "data": "2025-11-28",
 "temat": "Uzupełnienie interpelacji z dn. 29 czerwca 2025 r., nr 182. dot. pilnych potrzeb infrastrukturalnych na ulicy Chodzieskiej w osiedlu Zerzeń.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-220",
@@ -2157,7 +2542,9 @@
 "numer": 219,
 "data": "2025-11-19",
 "temat": "powtarzających się interwencjach mieszkańców ws. przepełnionych śmietników.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-219",
@@ -2169,7 +2556,9 @@
 "numer": 218,
 "data": "2025-11-19",
 "temat": "Zmiany organizacji ruchu na Rondzie Mościckiego (Marsa-Płowiecka)",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-218",
@@ -2181,7 +2570,9 @@
 "numer": 144,
 "data": "2025-11-12",
 "temat": "naprawy nawierzchni na ulicy Rzeźbiarskiej w rejonie posesji nr 65/65A w osiedlu Anin.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-144",
@@ -2193,7 +2584,9 @@
 "numer": 143,
 "data": "2025-10-31",
 "temat": "Realizacji inwestycji sieci wodociągowej i kanalizacyjnej w obrębie ul. Hafciarskiej",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-143",
@@ -2205,7 +2598,9 @@
 "numer": 217,
 "data": "2025-10-29",
 "temat": "Planowanych zmian w Kurierze Wawerskim oraz zwiększenia środków finansowych na jego realizację",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-217",
@@ -2217,7 +2612,9 @@
 "numer": 142,
 "data": "2025-10-29",
 "temat": "kontroli dotacji Urzędu Dzielnicy Wawer dla Fundacji Wawer",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-142",
@@ -2229,7 +2626,9 @@
 "numer": 216,
 "data": "2025-10-27",
 "temat": "wyznaczenia przejść dla pieszych umożliwiających dojście do Cmentarza Parafialnego w Radości.",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-216",
@@ -2241,7 +2640,9 @@
 "numer": 215,
 "data": "2025-10-23",
 "temat": "poprawy bezpieczeństwa na drodze do szkoły SP 195 w Marysinie Wawerskim oraz możliwości zgłoszenia do projektu ZDM „Droga na Szóstkę”",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-215",
@@ -2253,7 +2654,9 @@
 "numer": 214,
 "data": "2025-10-23",
 "temat": "kierunków rozwoju i podniesienia atrakcyjności „Kuriera Wawerskiego”.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-214",
@@ -2265,7 +2668,9 @@
 "numer": 213,
 "data": "2025-10-22",
 "temat": "zagospodarowania czasu wolnego dzieci i młodzieży poprzez zorganizowanie bezpłatnej oferty zajęć w Marysinie",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-213",
@@ -2277,7 +2682,9 @@
 "numer": 212,
 "data": "2025-10-22",
 "temat": "renowacji komunalnego palcu zabaw przy ul. Króla Maciusia 13 w Marysinie Wawerskim oraz poprawy bezpieczeństwa wokół placu",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-212",
@@ -2289,7 +2696,9 @@
 "numer": 211,
 "data": "2025-10-22",
 "temat": "zniszczenia naturalnego zbiornika wodnego przy ul. Poprawnej 149a w os. Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-211",
@@ -2301,7 +2710,9 @@
 "numer": 210,
 "data": "2025-10-20",
 "temat": "terminu zakończenia prac wymiany nawierzchni boiska przy Szkole Podstawowej nr 404 przy ul. Cyklamenów 28 oraz realizacji budowy chodnika i oświetlenia w ul. Cyklamenów",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-210",
@@ -2313,7 +2724,10 @@
 "numer": 209,
 "data": "2025-10-20",
 "temat": "ograniczenia wydawania zgód na zgromadzenia publiczne prezentujące treści drastyczne",
-"radny": "Nożykowska Magdalena Żebrowski Michał Tomasz",
+"radni": [
+"Żebrowski Michał Tomasz",
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grupa-radnych-interpelacja-nr-209",
@@ -2325,7 +2739,10 @@
 "numer": 208,
 "data": "2025-10-17",
 "temat": "przeprowadzenie prac remontowych na ul. Naddnieprzańskiej",
-"radny": "Nałęcz Tomasz Buczyńska Joanna Małgorzata",
+"radni": [
+"Buczyńska Joanna Małgorzata",
+"Nałęcz Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grupa-radnych-interpelacja-nr-208",
@@ -2337,7 +2754,9 @@
 "numer": 207,
 "data": "2025-10-16",
 "temat": "poprawy bezpieczeństwa na przejściu dla pieszych przy ul. Kaczeńca",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-207",
@@ -2349,7 +2768,9 @@
 "numer": 141,
 "data": "2025-10-16",
 "temat": "wydatkowania przekazanych 200 tyś. zł na projekty realizowane w budynku Murowanka w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-141",
@@ -2361,7 +2782,9 @@
 "numer": 206,
 "data": "2025-10-14",
 "temat": "poprawy bezpieczeństwa drogi do szkoły SP 128 w os. Las oraz możliwości zgłoszenia do projektu ZDM „Droga na Szóstkę”",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-206",
@@ -2373,7 +2796,9 @@
 "numer": 140,
 "data": "2025-10-14",
 "temat": "podjętych działań w związku z realizacją ustawy o wychowaniu w trzeźwości w Dzielnicy Wawer.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-140",
@@ -2385,7 +2810,9 @@
 "numer": 139,
 "data": "2025-10-14",
 "temat": "postępu prac naprawczych i przewidywanego terminu otwarcia studni oligoceńskiej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-139",
@@ -2397,7 +2824,9 @@
 "numer": 138,
 "data": "2025-10-14",
 "temat": "Wymiany progów zwalniających na ul. Kajki w osiedlu Anin",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-138",
@@ -2409,7 +2838,9 @@
 "numer": 205,
 "data": "2025-10-13",
 "temat": "Ustawienia fotoradaru w rejonie skrzyżowania ulic Kajki i IX Poprzecznej w osiedlu Anin.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-205",
@@ -2421,7 +2852,9 @@
 "numer": 204,
 "data": "2025-10-10",
 "temat": "stanu prac nad miejscowym planem zagospodarowania przestrzennego dla terenu planowanego cmentarza parafialnego w Zerzniu",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-204",
@@ -2433,7 +2866,9 @@
 "numer": 203,
 "data": "2025-10-07",
 "temat": "Ponownego ustawienia bankomatu przy sklepie BOROWIK zlokalizowanym przy ul. Kajki 69 w osiedlu Anin.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-203",
@@ -2445,7 +2880,9 @@
 "numer": 202,
 "data": "2025-10-07",
 "temat": "Wykaszania trawy i roślinności na terenach przyległych do cieków wodnych oraz na pozostałych terenach należących do Dzielnicy Wawer i m.st. Warszawy.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-202",
@@ -2457,7 +2894,9 @@
 "numer": 201,
 "data": "2025-10-01",
 "temat": "W sprawie uczestnictwa uczniów w przedmiocie Edukacja Zdrowotna w placówkach oświatowych Dzielnicy Wawer.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-201",
@@ -2469,7 +2908,9 @@
 "numer": 200,
 "data": "2025-10-01",
 "temat": "Dziki w Wawrze - czas na realne i trwałe działania zapewniające bezpieczeństwo mieszkańców przy jednoczesnym poszanowaniu ochrony przyrody. Pogódźmy troskę o ludzi i naturę.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-200",
@@ -2481,7 +2922,9 @@
 "numer": 199,
 "data": "2025-09-23",
 "temat": "wydrukowania mapy schronów",
-"radny": "Wolf-Jedynak Izabella",
+"radni": [
+"Wolf-Jedynak Izabella"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wolf-jedynak-izabella-interpelacja-nr-199",
@@ -2493,7 +2936,9 @@
 "numer": 198,
 "data": "2025-09-11",
 "temat": "stanu toalet w Szkole Podstawowej nr 195 przy ul. Króla Maciusia",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-198",
@@ -2505,7 +2950,9 @@
 "numer": 197,
 "data": "2025-09-11",
 "temat": "udostępnienia projektu ścieżki rowerowej projektowanej przy ul. Korkowej w Marysinie Wawerskim do publicznego wglądu",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-197",
@@ -2517,7 +2964,9 @@
 "numer": 196,
 "data": "2025-09-11",
 "temat": "poprawy bezpieczeństwa rowerzystów na skrzyżowaniu ulic Henryka Łasaka - Stoczniowców oraz Wieniawy - Długoszewskiego",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-196",
@@ -2529,7 +2978,9 @@
 "numer": 137,
 "data": "2025-09-11",
 "temat": "parkowania samochodów w obrębie posesji Korkowa 89-91 w Wawrze.",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-zapytanie-nr-137",
@@ -2541,7 +2992,9 @@
 "numer": 136,
 "data": "2025-09-11",
 "temat": "stawienia tablicy informacyjnej Rady Osiedla Marysina Północnego oraz Południowego dla mieszkańców",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-136",
@@ -2553,7 +3006,9 @@
 "numer": 135,
 "data": "2025-09-11",
 "temat": "modernizacji budynku WCK filia Marysin",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-135",
@@ -2565,7 +3020,9 @@
 "numer": 134,
 "data": "2025-09-11",
 "temat": "podjętych działań w związku z realizacją ustawy o wychowaniu w trzeźwości w 2025 r. w Dzielnicy Wawer",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-134",
@@ -2577,7 +3034,9 @@
 "numer": 133,
 "data": "2025-09-11",
 "temat": "funkcjonowania budynku Murowanka w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-133",
@@ -2589,7 +3048,9 @@
 "numer": 195,
 "data": "2025-08-27",
 "temat": "udzielenia odpowiedzi na prośby zawarte w piśmie Rady Osiedla Las z dnia 31.08.2024r skierowanym do burmistrza Pawła Michalca, a pozostającym do dnia dzisiejszego bez odpowiedzi. Ponadto podjęcia wskazanych w piśmie działań w celu doprowadzenia do podpisania umów i aneksów do umów z inwestorami i dokonania poniżej wymienionych zmian w inwestycjach.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-195",
@@ -2601,7 +3062,9 @@
 "numer": 194,
 "data": "2025-08-27",
 "temat": "budowy drogi oznaczonej z Miejscowym Planie Zagospodarowania Przestrzennego Obszaru Las jako 18 KDD pomiędzy ulicami Poprawną, a Henryka Łasaka w ramach art. 16 ustawy o drogach publicznych.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-nr-194",
@@ -2613,7 +3076,9 @@
 "numer": 193,
 "data": "2025-08-18",
 "temat": "Budowy toalety na placu zabaw przy ul. V Poprzecznej 22",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-193",
@@ -2625,7 +3090,9 @@
 "numer": 192,
 "data": "2025-08-12",
 "temat": "doposażenia OSIR Syrenka II w Marysinie Wawerskim w nowe zabawki, uzupełnienia wymienionych sprzętów w celu poprawy funkcjonalności i bezpieczeństwa na terenie ośrodka, ponieważ wszystkie urządzenia zużywają się w trakcie użytkowania oraz z upływem czasu.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-192",
@@ -2637,7 +3104,9 @@
 "numer": 132,
 "data": "2025-08-12",
 "temat": "okresowej kontroli technicznej urządzeń na OSIR Syrenka II w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-132",
@@ -2649,7 +3118,9 @@
 "numer": 131,
 "data": "2025-08-12",
 "temat": "odpłatności za bajki w WCK filia Marysin",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-131",
@@ -2661,7 +3132,9 @@
 "numer": 130,
 "data": "2025-08-01",
 "temat": "legalności zlokalizowania 4-ech paczkomatów na rogu ulic IX Poprzecznej i Pożaryskiego w osiedlu Anin.",
-"radny": "Piotr Grzegorczyk",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zapytanie-nr-130",
@@ -2673,7 +3146,9 @@
 "numer": 129,
 "data": "2025-07-31",
 "temat": "wyjaśnienia powodów wycinki w dniu 29 lipca b.r. dębu szypułkowego o obwodzie 298 cm rosnącego na terenie nieruchomości dz nr ew. 70/3 obr. 3-11-07 przy ul. Odrodzenia w osiedlu Anin.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-zapytanie-nr-129",
@@ -2685,7 +3160,9 @@
 "numer": 191,
 "data": "2025-07-30",
 "temat": "Poprawy czytelności liter na tablicy upamiętniającej Zbrodnię Wawerską 1939 roku przy ul. Widocznej 85 w osiedlu Wawer w Warszawie.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-191",
@@ -2697,7 +3174,9 @@
 "numer": 128,
 "data": "2025-07-30",
 "temat": "Budowy progów zwalniających dla samochodów na ul. Szczytnowskiej w osiedlu Radość.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-128",
@@ -2709,7 +3188,9 @@
 "numer": 190,
 "data": "2025-07-21",
 "temat": "utworzenia nowej, przyspieszonej linii autobusowej łączącej Falenicę oraz Metro Imielin.",
-"radny": "Wojda Paweł",
+"radni": [
+"Wojda Paweł"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojda-pawel-interpelacja-nr-190",
@@ -2721,7 +3202,9 @@
 "numer": 189,
 "data": "2025-07-17",
 "temat": "budowy kanalizacji w ul. Poprawnej 61 -63",
-"radny": "Buczyńska Joanna Małgorzata",
+"radni": [
+"Buczyńska Joanna Małgorzata"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/buczynska-joanna-malgorzata-interpelacja-nr-189",
@@ -2733,7 +3216,9 @@
 "numer": 188,
 "data": "2025-07-14",
 "temat": "Odpowiedzi na interpelację nr 101 z dn. 24 listopada 2024 r., dot. propozycji nadania imienia Juliana Tuwima placowi zabaw w osiedlu Anin.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-188",
@@ -2745,7 +3230,9 @@
 "numer": 187,
 "data": "2025-07-14",
 "temat": "Ustawienia ławeczek przy przychodni rejonowej w Falenicy przy ul. Patriotów.",
-"radny": "Kroszczyńska-Gorbatowska Helena",
+"radni": [
+"Kroszczyńska-Gorbatowska Helena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kroszczynska-gorbatowska-helena-interpelacja-nr-187",
@@ -2757,7 +3244,9 @@
 "numer": 186,
 "data": "2025-07-09",
 "temat": "poprawy bezpieczeństwa na ul. Króla Maciusia/ul. Begonii w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-186",
@@ -2769,7 +3258,9 @@
 "numer": 185,
 "data": "2025-07-09",
 "temat": "poprawy bezpieczeństwa na ul. Płowieckiej 77 w okolicy Murowanki w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-185",
@@ -2781,7 +3272,9 @@
 "numer": 184,
 "data": "2025-07-07",
 "temat": "poprawy sytuacji z dostępem do miejsc parkingowych dla pacjentów przychodni przy ul. J.Strusia w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-184",
@@ -2793,7 +3286,9 @@
 "numer": 183,
 "data": "2025-07-07",
 "temat": "ułatwienia dostępności do usług przychodni przy ul.Strusia dla seniorów z Marysina",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-183",
@@ -2805,7 +3300,9 @@
 "numer": 127,
 "data": "2025-07-07",
 "temat": "udzielenia odpowiedzi na interpelację nr 170 w sprawie przywrócenia zasad bezpieczeństwa w ruchu drogowym i pieszym na ul. Stoczniowców 27 oraz ulicy Poprawnej",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-127",
@@ -2817,7 +3314,9 @@
 "numer": 126,
 "data": "2025-07-07",
 "temat": "udzielenie odpowiedzi na pytania z interpelacji nr 169 dotyczące planów legalizacji samowoli budowlanej w zakresie budowy drogi wewnętrznej poprzez wydzierżawienie działki miejskiej nr 54/9 z obrębu 3-13-01",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-126",
@@ -2829,7 +3328,9 @@
 "numer": 125,
 "data": "2025-07-07",
 "temat": "Braku udzielenia odpowiedzi na interpelację nr 173 z dnia 14 maja 2025r",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-125",
@@ -2841,7 +3342,9 @@
 "numer": 124,
 "data": "2025-07-07",
 "temat": "Braku precyzyjnej odpowiedzi na interpelację nr 114 w sprawie realizacji zadań publicznych w os. Las z artykułu 16 ustawy o drogach publicznych",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-124",
@@ -2853,7 +3356,9 @@
 "numer": 123,
 "data": "2025-07-07",
 "temat": "nieczynnego wodnego placu zabaw na OSIR Syrenka II",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-123",
@@ -2865,7 +3370,9 @@
 "numer": 122,
 "data": "2025-07-07",
 "temat": "wykonania stacji Warszawskiego Roweru Publicznego w Osiedlu Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-122",
@@ -2877,7 +3384,9 @@
 "numer": 182,
 "data": "2025-06-30",
 "temat": "Dramatycznego stanu ul. Chodzieskiej. Tam prawdziwie straszy!",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-182",
@@ -2889,7 +3398,9 @@
 "numer": 181,
 "data": "2025-06-20",
 "temat": "Zmiany kursowania autobusu linii 115 oraz trasy nowej linii 215 (uzupełnienie interpelacji nr 84 z dnia 6 listopada 2024 r.)",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-181",
@@ -2901,7 +3412,9 @@
 "numer": 180,
 "data": "2025-06-17",
 "temat": "Kompleksowej przebudowy ul. Czecha na odcinku ul. Potockich - ul. Kajki/Kościuszkowców.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-180",
@@ -2913,7 +3426,9 @@
 "numer": 179,
 "data": "2025-06-13",
 "temat": "kontroli legalności ogrodzeń na działkach zalesionych przy ul. Ezopa, Osterwy, Węglarskiej i w Rezerwacie Przyrody Wyspy Zawadowskie",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-179",
@@ -2925,7 +3440,9 @@
 "numer": 178,
 "data": "2025-06-11",
 "temat": "powołania drużyny piłki nożnej złożonej z urzędników i radnych Dzielnicy Wawer",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-178",
@@ -2937,7 +3454,9 @@
 "numer": 121,
 "data": "2025-06-11",
 "temat": "naprawy uszkodzonego chodnika oraz nawierzchni drogi przy ul. Rzeźbiarskiej",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-121",
@@ -2949,7 +3468,9 @@
 "numer": 177,
 "data": "2025-06-10",
 "temat": "konieczności wzmocnienia działań prewencyjnych w zakresie bezpieczeństwa dzieci w rejonie szkół podstawowych na terenie osiedla Radość.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-177",
@@ -2961,7 +3482,9 @@
 "numer": 176,
 "data": "2025-06-05",
 "temat": "rozpoczęcia zadania przebudowy chodnika przy ul.Stepowej w Marysinie Wawerskim oraz wpisania do Wieloletniej Prognozy Finansowej",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-176",
@@ -2973,7 +3496,9 @@
 "numer": 120,
 "data": "2025-05-30",
 "temat": "Budowy progów zwalniających na ulicy Słotnej w osiedlu Radość.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zapytanie-nr-120",
@@ -2985,7 +3510,9 @@
 "numer": 175,
 "data": "2025-05-28",
 "temat": "wymiany maty na wodnym, edukacyjnym placu zabaw",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-175",
@@ -2997,7 +3524,9 @@
 "numer": 174,
 "data": "2025-05-28",
 "temat": "przeprowadzenia stałego monitoringu mikrobiologicznego tężni solankowych w Wawrze",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-174",
@@ -3009,7 +3538,9 @@
 "numer": 119,
 "data": "2025-05-28",
 "temat": "możliwości oznaczenia chodnika dla rowerów poruszających się w obie strony na ul. Strusia w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-119",
@@ -3021,7 +3552,9 @@
 "numer": 118,
 "data": "2025-05-28",
 "temat": "możliwości wyznaczenia przejścia dla pieszych po przejściu przez tory przy ul. Skrzyneckiego, co poprawi bezpieczeństwo mieszkańców",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-118",
@@ -3033,7 +3566,9 @@
 "numer": 117,
 "data": "2025-05-28",
 "temat": "możliwości wyznaczenia przejścia dla pieszych przez ul. B. Czecha (od skrzyżowania z ul. Kościuszkowców/Kajki), pomiędzy Wawrem a Starą Miłosną",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-117",
@@ -3045,7 +3580,9 @@
 "numer": 173,
 "data": "2025-05-14",
 "temat": "ochrony środowiska w osiedlu Las i legalności zmiany rzędnych terenu na działkach 63 i 64 z obrębu 3-13-01, ul.Poprawna 166",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-173",
@@ -3057,7 +3594,9 @@
 "numer": 172,
 "data": "2025-05-14",
 "temat": "wybudowania urządzenia odwodnienia miejscowego na ul.Skokowa/Haronistów w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-172",
@@ -3069,7 +3608,9 @@
 "numer": 171,
 "data": "2025-05-14",
 "temat": "ochrony środowiska w osiedlu Las - nielegalnego nawiezienia odpadów budowlanych na działki 7/2 oraz 52 z obrębu 3-13-01.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-171",
@@ -3081,7 +3622,9 @@
 "numer": 170,
 "data": "2025-05-14",
 "temat": "przywrócenia zasad bezpieczeństwa w ruchu drogowym i pieszych na ul. Stoczniowców 27 oraz ul. Poprawnej.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-170",
@@ -3093,7 +3636,9 @@
 "numer": 169,
 "data": "2025-05-14",
 "temat": "działań dewelopera w zakresie miejskich działek nr 54/8, 54/9 i 54/11 z obrębu 3-13-01, działki nr. 53, będącej własnością osób fizycznych, położonych przy ul. Poprawnej 172, a tworzących drogi publiczne oznaczone w MPZP osiedla Las jako 2 KDL i 2 KDD.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-169",
@@ -3105,7 +3650,9 @@
 "numer": 168,
 "data": "2025-05-12",
 "temat": "doprowadzenia do korekty przebiegu rozjazdu z ulicy Izbickiej przy projektowanym tunelu, na wysokości Domu Parafialnego „Caritas”, celem uratowania przed wycinką dwóch okazałych dębów.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-168",
@@ -3117,7 +3664,9 @@
 "numer": 116,
 "data": "2025-05-12",
 "temat": "uzupełnienia zapytania nr 110 z dnia 27 kwietnia 2025 dot. uporządkowania przestrzeni publicznej wzdłuż ul. Kościuszkowców na Osiedlu Marysin Wawerski",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-116",
@@ -3129,7 +3678,9 @@
 "numer": 167,
 "data": "2025-05-09",
 "temat": "ustawienia/montażu lustra drogowego/sferycznego przy wyjeździe z parkingu przy ul. Żegańskiej 11 w Osiedlu Międzylesie",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-167",
@@ -3141,7 +3692,9 @@
 "numer": 166,
 "data": "2025-05-08",
 "temat": "poprawy bezpieczeństwa pieszych na ul.Stepowej pomiędzy ul.Goździków a ul. Korkową",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-166",
@@ -3153,7 +3706,9 @@
 "numer": 165,
 "data": "2025-05-08",
 "temat": "poprawy bezpieczeństwa na ul. Króla Maciusia /ul. Begonii 5-9",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-165",
@@ -3165,7 +3720,9 @@
 "numer": 115,
 "data": "2025-05-08",
 "temat": "realizacji zadań publicznych w os. Las ul. Poprawna",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-115",
@@ -3177,7 +3734,9 @@
 "numer": 114,
 "data": "2025-05-08",
 "temat": "realizacji zadań publicznych w os. Las z artykułu 16 ustawy o drogach publicznych",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-114",
@@ -3189,7 +3748,9 @@
 "numer": 164,
 "data": "2025-05-06",
 "temat": "nielegalnego parkowania pojazdów na pasie zieleni przy ul. Patriotów 234.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-164",
@@ -3201,7 +3762,9 @@
 "numer": 163,
 "data": "2025-05-05",
 "temat": "zgłoszenia podejrzenia prowadzenia nielegalnych gier hazardowych na terenie Dzielnicy Wawer",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-163",
@@ -3213,7 +3776,9 @@
 "numer": 113,
 "data": "2025-05-05",
 "temat": "planowanej przebudowy ulicy Bursztynowej w osiedlu Międzylesie",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-113",
@@ -3225,7 +3790,9 @@
 "numer": 112,
 "data": "2025-05-05",
 "temat": "nasadzenia zieleni na zaniedbanej wysepce przy ul. Alpejskiej 42, przy Narodowym Instytucie Kardiologii im. Stefana kardynała Wyszyńskiego w osiedlu Anin",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-112",
@@ -3237,7 +3804,9 @@
 "numer": 162,
 "data": "2025-04-28",
 "temat": "budowy chodnika i instalacji oświetlenia drogowego wzdłuż ul. Bielika",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-162",
@@ -3249,7 +3818,9 @@
 "numer": 111,
 "data": "2025-04-28",
 "temat": "naprawy nawierzchni oraz budowy progów zwalniających na ul. Hertza na odcinku I Poprzecznej - II Poprzecznej",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-111",
@@ -3261,7 +3832,9 @@
 "numer": 110,
 "data": "2025-04-28",
 "temat": "usunięcia kamieni ustawionych wzdłuż ul. Kościuszkowców oraz racjonalnego zagospodarowania pobocza w sposób estetyczny, bezpieczny i funkcjonalny",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-110",
@@ -3273,7 +3846,10 @@
 "numer": 161,
 "data": "2025-04-23",
 "temat": "remontu ulicy Czarnoleskiej oraz chodnika",
-"radny": "Nałęcz Tomasz Buczyńska Joanna Małgorzata",
+"radni": [
+"Buczyńska Joanna Małgorzata",
+"Nałęcz Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grupa-radnych-interpelacja-nr-161",
@@ -3285,7 +3861,9 @@
 "numer": 109,
 "data": "2025-04-22",
 "temat": "podstawy prawnej nadania adresatów porządkowych przy Ogórkowej 17 i 19",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-109",
@@ -3297,7 +3875,9 @@
 "numer": 108,
 "data": "2025-04-22",
 "temat": "gospodarki leśnej na działkach nr 58 i 59 z obrębu 3-14-36",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zapytanie-nr-108",
@@ -3309,7 +3889,9 @@
 "numer": 107,
 "data": "2025-04-22",
 "temat": "budynku wielofunkcyjnego w Marysinie Wawerskim",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-107",
@@ -3321,7 +3903,9 @@
 "numer": 106,
 "data": "2025-04-22",
 "temat": "dotacji dla organizacji pozarządowych",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-106",
@@ -3333,7 +3917,9 @@
 "numer": 105,
 "data": "2025-04-22",
 "temat": "uzupełnienia wyjaśnień odnośnie utwardzenia fragmentu ul. Północnej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-105",
@@ -3345,7 +3931,9 @@
 "numer": 160,
 "data": "2025-04-10",
 "temat": "rozbudowy infrastruktury rekreacyjnej w rejonie \" Morskiego Oka\" w Osiedlu Aleksandrów",
-"radny": "Wojda Paweł",
+"radni": [
+"Wojda Paweł"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojda-pawel-interpelacja-nr-160",
@@ -3357,7 +3945,9 @@
 "numer": 159,
 "data": "2025-04-10",
 "temat": "dostępności infrastruktury sanitarnej na targowisku Falenica",
-"radny": "Wojda Paweł",
+"radni": [
+"Wojda Paweł"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojda-pawel-interpelacja-nr-159",
@@ -3369,7 +3959,9 @@
 "numer": 158,
 "data": "2025-04-10",
 "temat": "zakłóceń porządku publicznego i spożywania alkoholu przy siłowni plenerowej w rejonie ulic Wisełki – Ostrewy – Wilgi.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-158",
@@ -3381,7 +3973,9 @@
 "numer": 104,
 "data": "2025-04-08",
 "temat": "Ustawienia znaków drogowych przed Przychodnią Zdrowia przy ul. Strusia na osiedlu Marysin Wawerski.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-104",
@@ -3393,7 +3987,9 @@
 "numer": 103,
 "data": "2025-04-08",
 "temat": "Planowanej przebudowy ul. Lucerny na osiedlu Sadul.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-103",
@@ -3405,7 +4001,9 @@
 "numer": 157,
 "data": "2025-04-07",
 "temat": "naprawy usterki źródełka warszawskiej kranówki przy SP 128",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-157",
@@ -3417,7 +4015,9 @@
 "numer": 156,
 "data": "2025-04-07",
 "temat": "automatycznych defibrylatorów zewnętrznych AED",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-156",
@@ -3429,7 +4029,9 @@
 "numer": 155,
 "data": "2025-04-03",
 "temat": "wstrzymania prac budowlanych na działce przy ul. Poprawnej 166 w osiedlu Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-155",
@@ -3441,7 +4043,9 @@
 "numer": 154,
 "data": "2025-04-03",
 "temat": "budowy osiedla wielorodzinnego oraz planowanej wycinki drzew w rejonie ul. Bysławskiej, Ogórkowej i Wał Miedzeszyński",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-154",
@@ -3453,7 +4057,9 @@
 "numer": 153,
 "data": "2025-04-03",
 "temat": "kontroli na działkach rekreacyjnych przy ul. Ogórkowej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-153-1",
@@ -3465,7 +4071,9 @@
 "numer": 102,
 "data": "2025-04-03",
 "temat": "kosztów utrzymania WCK filia Marysin w 2024 roku",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-102",
@@ -3477,7 +4085,9 @@
 "numer": 152,
 "data": "2025-03-26",
 "temat": "realizacji zadań publicznych w os.Las na ul. Poprawnej",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-152",
@@ -3489,7 +4099,9 @@
 "numer": 101,
 "data": "2025-03-26",
 "temat": "zakresu prac oraz wydatków modernizacji budynku ul. Korkowa 119/123 w WCK filia Marysin.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-101",
@@ -3501,7 +4113,9 @@
 "numer": 100,
 "data": "2025-03-26",
 "temat": "lokalizacji budynku wielofunkcyjnego w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-100",
@@ -3513,7 +4127,9 @@
 "numer": 151,
 "data": "2025-03-14",
 "temat": "możliwości pociągnięcia wodociągu i kanalizacji do budynków znajdujących się przy ul. Bielszowickiej po drugiej stronie Kanału Wawerskiego",
-"radny": "Wróblewska Kornelia",
+"radni": [
+"Wróblewska Kornelia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wroblewska-kornelia-interpelacja-nr-151",
@@ -3525,7 +4141,9 @@
 "numer": 150,
 "data": "2025-03-14",
 "temat": "dokończenia pracy budowy ul. Bielszowickiej",
-"radny": "Wróblewska Kornelia",
+"radni": [
+"Wróblewska Kornelia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wroblewska-kornelia-interpelacja-nr-150",
@@ -3537,7 +4155,9 @@
 "numer": 149,
 "data": "2025-03-14",
 "temat": "wycinki drzew przy ul. Bielszowickiej",
-"radny": "Wróblewska Kornelia",
+"radni": [
+"Wróblewska Kornelia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wroblewska-kornelia-interpelacja-nr-149",
@@ -3549,7 +4169,9 @@
 "numer": 148,
 "data": "2025-03-14",
 "temat": "oświetlenia ścieżki rowerowej wzdłuż Południowej Obwodnicy Warszawy",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-148",
@@ -3561,7 +4183,9 @@
 "numer": 147,
 "data": "2025-03-12",
 "temat": "usunięcia kamieni na ul. Kościuszkowców w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-147",
@@ -3573,7 +4197,9 @@
 "numer": 146,
 "data": "2025-03-12",
 "temat": "ustawienia ekranów dźwiękochłonnych na OSIR Syrenka II w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-146",
@@ -3585,7 +4211,9 @@
 "numer": 99,
 "data": "2025-03-07",
 "temat": "budowy drogi na terenie przeznaczonym pod zieleń urządzoną",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-99",
@@ -3597,7 +4225,9 @@
 "numer": 98,
 "data": "2025-03-07",
 "temat": "zanieczyszczenia i ochrony Jeziora Spornego",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-98",
@@ -3609,7 +4239,9 @@
 "numer": 97,
 "data": "2025-03-07",
 "temat": "wycinki lasu przy. ul Zagajnikowej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-97",
@@ -3621,7 +4253,9 @@
 "numer": 96,
 "data": "2025-03-07",
 "temat": "stanu przygotowań do budowy kanalizacji w ul. Żmigrodzkiej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-96",
@@ -3633,7 +4267,9 @@
 "numer": 95,
 "data": "2025-03-07",
 "temat": "rozwoju sieci wodociągowej i kanalizacyjnej w osiedlu Nadwiśle",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-95",
@@ -3645,7 +4281,9 @@
 "numer": 94,
 "data": "2025-03-07",
 "temat": "budowy kładek dla pieszych na Kanale Nowe Ujście i Kanale Zagóździańskim",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-94",
@@ -3657,7 +4295,9 @@
 "numer": 93,
 "data": "2025-03-07",
 "temat": "modernizacji ul. Węglarskiej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-93",
@@ -3669,7 +4309,9 @@
 "numer": 92,
 "data": "2025-03-07",
 "temat": "wiaty przystankowej Kombajnistów 02",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-92",
@@ -3681,7 +4323,9 @@
 "numer": 91,
 "data": "2025-03-07",
 "temat": "budowy ul. Cylichowskiej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-91",
@@ -3693,7 +4337,9 @@
 "numer": 90,
 "data": "2025-03-05",
 "temat": "budowy kanalizacji w sięgaczach od ul. Cylichowskiej.",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-90",
@@ -3705,7 +4351,9 @@
 "numer": 89,
 "data": "2025-02-27",
 "temat": "Niszczenia infrastruktury drogowej na ul. Jeziorowej przez ciężarówki obsługujące pobliskie budowy.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-89",
@@ -3717,7 +4365,9 @@
 "numer": 88,
 "data": "2025-02-27",
 "temat": "istniejącego zadrzewienia na działkach przy ul. Zbójnogórskiej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-88",
@@ -3729,7 +4379,9 @@
 "numer": 145,
 "data": "2025-02-26",
 "temat": "utwardzenia drogi na ul. Szymbarskiej w osiedlu Falenica",
-"radny": "Wojda Paweł",
+"radni": [
+"Wojda Paweł"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojda-pawel-nr-145",
@@ -3741,7 +4393,9 @@
 "numer": 144,
 "data": "2025-02-26",
 "temat": "umieszczenia znaków ostrzegających kierowców o obecności jeży w pasie drogowym",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-144",
@@ -3753,7 +4407,9 @@
 "numer": 143,
 "data": "2025-02-24",
 "temat": "Stanowiska Zarządu Dzielnicy Wawer dot. przejęcia na własność od PKP S.A. zabytkowej rampy kolejowej oraz budynku dawnej stacji kolejowej w Falenicy",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-143",
@@ -3765,7 +4421,9 @@
 "numer": 142,
 "data": "2025-02-21",
 "temat": "instalacji kamer monitoringu na skrzyżowaniach ulic Wał Miedzeszyński/Trakt Lubelski; Wał Miedzeszyński Bysławska; Lucerny/Trakt Lubelski",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-142",
@@ -3777,7 +4435,9 @@
 "numer": 87,
 "data": "2025-02-21",
 "temat": "słupka drogowego ustawionego na chodniku przy ul. Korkowej na Osiedlu Marysin Wawerski",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-87",
@@ -3789,7 +4449,9 @@
 "numer": 86,
 "data": "2025-02-21",
 "temat": "uzyskania zgody na wykorzystanie logotypu Dzielnicy Wawer oraz wizerunku ścianki promocyjnej",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-86",
@@ -3801,7 +4463,10 @@
 "numer": 141,
 "data": "2025-02-18",
 "temat": "modernizacji ścieżki rowerowej biegnącej przy ZSP nr 9 w Os. Las",
-"radny": "Nałęcz Tomasz Buczyńska Joanna Małgorzata",
+"radni": [
+"Buczyńska Joanna Małgorzata",
+"Nałęcz Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grupa-radnych-interpelacja-nr-141",
@@ -3813,7 +4478,9 @@
 "numer": 140,
 "data": "2025-02-13",
 "temat": "W sprawie: poprawy bezpieczeństwa na przejściu dla pieszych przy skrzyżowaniu ul. Naddnieprzańskiej/ Korkowej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-140",
@@ -3825,7 +4492,9 @@
 "numer": 85,
 "data": "2025-02-13",
 "temat": "aktualnego zagospodarowania działki nr 47/3 z obrębu 30726 położonej przy ul. Łysakowskiej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-85",
@@ -3837,7 +4506,9 @@
 "numer": 84,
 "data": "2025-02-13",
 "temat": "remontu studni oligoceńskiej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-84",
@@ -3849,7 +4520,9 @@
 "numer": 83,
 "data": "2025-02-13",
 "temat": "zagospodarowania działek nr 19/1 oraz 21/3 z obrębu 31336 położonych przy ul.Trakt Lubelski 145",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-83",
@@ -3861,7 +4534,9 @@
 "numer": 139,
 "data": "2025-02-12",
 "temat": "remontu WCK Filia Marysin",
-"radny": "Nałęcz Tomasz",
+"radni": [
+"Nałęcz Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nalecz-tomasz-interpelacja-nr-139",
@@ -3873,7 +4548,10 @@
 "numer": 138,
 "data": "2025-02-12",
 "temat": "remontu chodnika na ul. Kościuszkowców",
-"radny": "Nałęcz Tomasz Buczyńska Joanna Małgorzata",
+"radni": [
+"Buczyńska Joanna Małgorzata",
+"Nałęcz Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grupa-radnych-interpelacja-nr-138",
@@ -3885,7 +4563,10 @@
 "numer": 137,
 "data": "2025-02-05",
 "temat": "wątpliwości i obaw mieszkańców w związku z wszczęciem postępowania dotyczącego ustalenia warunków zabudowy dla inwestycji przy ul. Jagienki w Wawrze.",
-"radny": "Wasiewicz Mikołaj Nożykowska Magdalena",
+"radni": [
+"Wasiewicz Mikołaj",
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grupa-radnych-interpelacja-nr-137",
@@ -3897,7 +4578,9 @@
 "numer": 136,
 "data": "2025-02-03",
 "temat": "dostępności zajęć fitness na OSiR Wawer ul.V Poprzeczna 22",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-136",
@@ -3909,7 +4592,9 @@
 "numer": 135,
 "data": "2025-02-03",
 "temat": "ustawienia dodatkowych koszy na śmieci w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-135",
@@ -3921,7 +4606,9 @@
 "numer": 82,
 "data": "2025-02-03",
 "temat": "sposobów realizowania ustawy o wychowaniu w trzeźwości przez władze Dzielnicy Wawer w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-82",
@@ -3933,7 +4620,9 @@
 "numer": 81,
 "data": "2025-02-03",
 "temat": "opłaty za przedstawienia dla dzieci w WCK filia Marysin",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-81",
@@ -3945,7 +4634,9 @@
 "numer": 80,
 "data": "2025-02-03",
 "temat": "przeznaczenia działki przy ul. Kresowej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-80",
@@ -3957,7 +4648,9 @@
 "numer": 79,
 "data": "2025-02-03",
 "temat": "przeprowadzenia konsultacji społecznych na wniosek Rady Osiedla",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-79",
@@ -3969,7 +4662,9 @@
 "numer": 134,
 "data": "2025-01-31",
 "temat": "uprzątnięcia terenu w rejonie skrzyżowania ul. Południowej i Skalnicowej oraz zabezpieczenie terenu budowy przy ul. Południowej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-134",
@@ -3981,7 +4676,9 @@
 "numer": 133,
 "data": "2025-01-31",
 "temat": "odbioru od mieszkańców lub zorganizowania miejsca do zdawania odzieży nie nadającej się do użytku",
-"radny": "Żebrowski Michał Tomasz",
+"radni": [
+"Żebrowski Michał Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zebrowski-michal-tomasz-interpelacja-nr-133",
@@ -3993,7 +4690,9 @@
 "numer": 132,
 "data": "2025-01-31",
 "temat": "nielegalnego parkowania i niszczenia infrastruktury pieszo-rowerowej na ul. Mrówczej",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-132",
@@ -4005,7 +4704,9 @@
 "numer": 131,
 "data": "2025-01-29",
 "temat": "powodu przerwania utwardzenia ul. Bielszowickiej i terminu możliwego wznowienia prac",
-"radny": "Wróblewska Kornelia",
+"radni": [
+"Wróblewska Kornelia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wroblewska-kornelia-interpelacja-nr-131",
@@ -4017,7 +4718,9 @@
 "numer": 130,
 "data": "2025-01-29",
 "temat": "możliwości wytyczenia drogi publicznej do posesji zlokalizowanych pod numerami: 37a, 37b, 37c, 37d, 37e i 37f oraz sąsiadujących z nimi działek",
-"radny": "Wróblewska Kornelia",
+"radni": [
+"Wróblewska Kornelia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wroblewska-kornelia-interpelacja-nr-130",
@@ -4029,7 +4732,9 @@
 "numer": 129,
 "data": "2025-01-29",
 "temat": "propozycje gadżetów promujących Dzielnice Wawer",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-129",
@@ -4041,7 +4746,9 @@
 "numer": 128,
 "data": "2025-01-29",
 "temat": "Zorganizowania spotkania z Komendantem Komisariatu Policji Warszawa Wawer w celu omówienia kwestii bezpieczeństwa w Dzielnicy Wawer oraz zwiększenia liczebności funkcjonariuszy.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-128",
@@ -4053,7 +4760,9 @@
 "numer": 127,
 "data": "2025-01-29",
 "temat": "problematyki dot. schronów oraz zasobów ludzkich na wypadek klęski żywiołowej, zagrożenia wojną lub innego kataklizmu na terenie Dzielnicy Wawer",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-127",
@@ -4065,7 +4774,9 @@
 "numer": 78,
 "data": "2025-01-29",
 "temat": "naprawy uszkodzenia Krzyża Powstańczego z 1919 roku znajdującego się na terenie Zajazdu Napoleońskiego w miejscu dawnej Austerii Wawerskiej",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-78",
@@ -4077,7 +4788,9 @@
 "numer": 126,
 "data": "2025-01-28",
 "temat": "lepszego skorelowania linii 147 z S1 w Międzylesiu",
-"radny": "Żebrowski Michał Tomasz",
+"radni": [
+"Żebrowski Michał Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zebrowski-michal-tomasz-interpelacja-nr-126",
@@ -4089,7 +4802,9 @@
 "numer": 125,
 "data": "2025-01-28",
 "temat": "poprawy bezpieczeństwa w rejonie Szkoły Podstawowej nr 140 przy ul. Wilgi 19",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-125",
@@ -4101,7 +4816,9 @@
 "numer": 124,
 "data": "2025-01-27",
 "temat": "instalacji oświetlenia drogowego oraz progów zwalniających w ul. Bysławskiej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-124",
@@ -4113,7 +4830,9 @@
 "numer": 123,
 "data": "2025-01-27",
 "temat": "Miejsca Aktywności Lokalnej w Nadwiślu",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-123",
@@ -4125,7 +4844,9 @@
 "numer": 77,
 "data": "2025-01-27",
 "temat": "zasad korzystania ze ścieżek i szlaków leśnych",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-zapytanie-nr-77",
@@ -4137,7 +4858,9 @@
 "numer": 76,
 "data": "2025-01-22",
 "temat": "Pozwolenia na budowę 555/WAW/PB/2024 z dnia 2024-10-31 zatwierdzającej projekt i udzielająca pozwolenia na budowę trzech budynków mieszkalnych jednorodzinnych w zabudowie szeregowej (dwóch dwulokalowych oraz jednego jednolokalowego) na dz.ew. nr 2/13 obręb 3-13-18, ul. Kadetów 68 w osiedlu Las.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-76",
@@ -4149,7 +4872,9 @@
 "numer": 75,
 "data": "2025-01-22",
 "temat": "działki nr 19 z obrębu 30 730 położonej przy ul.Tęczowej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-75",
@@ -4161,7 +4886,9 @@
 "numer": 74,
 "data": "2025-01-22",
 "temat": "przeznaczenia działki przy ul. Strusia 11 w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-74",
@@ -4173,7 +4900,9 @@
 "numer": 73,
 "data": "2025-01-22",
 "temat": "przeznaczenia działki przy ul.Kresowej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-73",
@@ -4185,7 +4914,9 @@
 "numer": 72,
 "data": "2025-01-22",
 "temat": "podjętych działań w zakresie prac przygotowawczych do inwestycji budynku wielofunkcyjnego w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-72",
@@ -4197,7 +4928,9 @@
 "numer": 122,
 "data": "2025-01-21",
 "temat": "kontroli odbioru odpadów komunalnych z gospodarstw domowych przez firmę Lekaro",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-122",
@@ -4209,7 +4942,9 @@
 "numer": 121,
 "data": "2025-01-17",
 "temat": "wyjaśnienia stanu funduszy inwestycyjnych Dzielnicy .",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-interpelacja-nr-121",
@@ -4221,7 +4956,9 @@
 "numer": 120,
 "data": "2025-01-14",
 "temat": "Usunięcia wysepki po nieistniejącej stacji benzynowej na ul. Płowieckiej oraz budowy chodnika z przejazdem dla rowerów po drugiej stronie ulicy, na odcinku od ul. Edisona do ul. Trakt Lubelski.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-120",
@@ -4233,7 +4970,9 @@
 "numer": 71,
 "data": "2025-01-14",
 "temat": "Budowy progów zwalniających na ul. Hertza na odcinku I Poprzeczna – II Poprzeczna.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-71",
@@ -4245,7 +4984,9 @@
 "numer": 70,
 "data": "2025-01-14",
 "temat": "Zasadzenia drzew i krzewów wzdłuż nowo przebudowywanej trasy kolejowej od PKP Warszawa Gocławek do PKP Warszawa Falenica",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-70",
@@ -4257,7 +4998,9 @@
 "numer": 119,
 "data": "2025-01-09",
 "temat": "selektywnej zbiórki odpadów tekstylnych",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-119",
@@ -4269,7 +5012,9 @@
 "numer": 118,
 "data": "2025-01-09",
 "temat": "deklaracji dot. wywozu odpadów komunalnych dla użytkowników Rodzinnych Ogródków Działkowych",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-118",
@@ -4281,7 +5026,9 @@
 "numer": 117,
 "data": "2025-01-09",
 "temat": "dewastacji Kanału Zagoździańskiego",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-117",
@@ -4293,7 +5040,9 @@
 "numer": 69,
 "data": "2025-01-08",
 "temat": "Poprawy bezpieczeństwa ruchu drogowego na skrzyżowaniu ulic Rzeźbiarskiej i V Poprzecznej na terenie osiedla Anin.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-69",
@@ -4305,7 +5054,9 @@
 "numer": 68,
 "data": "2025-01-08",
 "temat": "Budowy schodków z elementami jezdnymi dla rowerów i wózków na ul. Ukośnej.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-68",
@@ -4317,7 +5068,9 @@
 "numer": 67,
 "data": "2025-01-08",
 "temat": "Wymiany ogrodzenia boiska do piłki nożnej na terenie XXIV Liceum Ogólnokształcącego im. Juliana Tuwima przy ul. Alpejskiej 16.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-67",
@@ -4329,7 +5082,9 @@
 "numer": 66,
 "data": "2025-01-08",
 "temat": "Odświeżenia tablicy upamiętniającej Zbrodnię Wawerską 1939 roku na budynku przy ul. Widocznej 85.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-66",
@@ -4341,7 +5096,9 @@
 "numer": 65,
 "data": "2024-12-27",
 "temat": "sprawdzenia stanu chodników na zmodernizowanych stacjach PKP",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-65",
@@ -4353,7 +5110,9 @@
 "numer": 116,
 "data": "2024-12-23",
 "temat": "zamontowania oprawy oświetleniowej na słupie energetycznym",
-"radny": "Gójski Zdzisław",
+"radni": [
+"Gójski Zdzisław"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/gojski-zdzislaw-interpelacja-nr-116",
@@ -4365,7 +5124,9 @@
 "numer": 115,
 "data": "2024-12-19",
 "temat": "niesprawnych przycisków dla pieszych na przejściach przez jezdnię na skrzyżowaniu ulic Kajki i Czecha",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-115",
@@ -4377,7 +5138,9 @@
 "numer": 64,
 "data": "2024-12-17",
 "temat": "przeniesienia słupa wysokiego napięcia zlokalizowanego na rogu ulic Skrzyneckiego i Strusia",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-64",
@@ -4389,7 +5152,9 @@
 "numer": 114,
 "data": "2024-12-12",
 "temat": "zamontowania syreny w osiedlu Las w porozumieniu ze Stołecznym Centrum Bezpieczeństwa w ramach miejskiego systemu alarmowania",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-114",
@@ -4401,7 +5166,9 @@
 "numer": 63,
 "data": "2024-12-12",
 "temat": "programu „Wsparcie Zdrowia Psychicznego” realizowanego przez Fundację Edukacji Pozytywnej w latach 2021-2024 w placówkach oświatowych.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-63",
@@ -4413,7 +5180,9 @@
 "numer": 62,
 "data": "2024-12-12",
 "temat": "obiegu dokumentów przekazywanych przez rady osiedlowe do urzędu dzielnicy",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-62",
@@ -4425,7 +5194,9 @@
 "numer": 61,
 "data": "2024-12-12",
 "temat": "Przedstawienia Opracowania eksperckiej opinii w zakresie zrównoważonego rozwoju i adaptacji do zmian klimatycznych w kontekście planowania przestrzennego Dzielnicy Wawer m.st. Warszawy.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-61",
@@ -4437,7 +5208,9 @@
 "numer": 113,
 "data": "2024-12-05",
 "temat": "przywrócenia kosza na śmieci przy ul. Ogórkowej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-113",
@@ -4449,7 +5222,9 @@
 "numer": 112,
 "data": "2024-12-03",
 "temat": "Rozbudowy i doposażenia placu zabaw przy ul. Podkowy",
-"radny": "Wojda Paweł",
+"radni": [
+"Wojda Paweł"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojda-pawel-interpelacja-nr-112",
@@ -4461,7 +5236,9 @@
 "numer": 111,
 "data": "2024-12-03",
 "temat": "Działań podejmowanych przez Zakład Gospodarowania Nieruchomościami w celu ochrony tzw. \"świdermajerów\" będących w jej zasobach.",
-"radny": "Wojda Paweł",
+"radni": [
+"Wojda Paweł"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojda-pawel-interpelacja-nr-111",
@@ -4473,7 +5250,9 @@
 "numer": 110,
 "data": "2024-12-02",
 "temat": "terminu zakończenia prac przy ul. Przewodowej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-110",
@@ -4485,7 +5264,9 @@
 "numer": 109,
 "data": "2024-12-02",
 "temat": "zadaszenia przystanku Mera Pnefal 02",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-109",
@@ -4497,7 +5278,9 @@
 "numer": 108,
 "data": "2024-12-02",
 "temat": "instalacji lustra drogowego dla mieszkańców osiedla przy ul. Ogórkowej 45",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-108",
@@ -4509,7 +5292,9 @@
 "numer": 107,
 "data": "2024-12-02",
 "temat": "prac drogowych w rejonie ul. Celulozy",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-107",
@@ -4521,7 +5306,9 @@
 "numer": 106,
 "data": "2024-12-02",
 "temat": "oświetlenia na ulicy Cyklamenów",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-106",
@@ -4533,7 +5320,9 @@
 "numer": 105,
 "data": "2024-11-29",
 "temat": "Zwiększenia ilości koszy na śmieci, wprowadzenia koszy na psie odchody oraz działań edukacyjnych w szkołach na terenie dzielnicy Wawer.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-105",
@@ -4545,7 +5334,9 @@
 "numer": 104,
 "data": "2024-11-27",
 "temat": "Poprawy funkcjonalności podpórek oparciowych dla osób stojących zamontowanych na stacjach kolejowych Gocławek i Wawer.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-104",
@@ -4557,7 +5348,9 @@
 "numer": 103,
 "data": "2024-11-26",
 "temat": "ustawienia tablic informacyjnych w Marysinie Wawerskim Południowym i Północnym",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-103",
@@ -4569,7 +5362,9 @@
 "numer": 60,
 "data": "2024-11-26",
 "temat": "budowy kanalizacji w os. Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-60",
@@ -4581,7 +5376,9 @@
 "numer": 59,
 "data": "2024-11-26",
 "temat": "pustostanu na ul. Otwartej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-59",
@@ -4593,7 +5390,9 @@
 "numer": 58,
 "data": "2024-11-26",
 "temat": "pustostanów na ul. Króla Maciusia 13 i 11a",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-58",
@@ -4605,7 +5404,9 @@
 "numer": 57,
 "data": "2024-11-26",
 "temat": "przeniesienia klubu kultury WCK filia Marysin",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-57",
@@ -4617,7 +5418,9 @@
 "numer": 102,
 "data": "2024-11-25",
 "temat": "Wprowadzenia tłumaczenia sesji Rady Dzielnicy Wawer na język migowy",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-102",
@@ -4629,7 +5432,9 @@
 "numer": 101,
 "data": "2024-11-25",
 "temat": "Nadania imienia Juliana Tuwima placowi zabaw w Aninie, znajdującemu się na terenie Ośrodka Sportu i Rekreacji przy ul. V Poprzecznej 22 i nazwania tej przestrzeni skwerem.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-101",
@@ -4641,7 +5446,9 @@
 "numer": 100,
 "data": "2024-11-25",
 "temat": "Utworzenia stałej rubryki dotyczącej Interpelacji i Zapytań Radnych Dzielnicy Wawer w Kurierze Wawerskim",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-100",
@@ -4653,7 +5460,9 @@
 "numer": 99,
 "data": "2024-11-25",
 "temat": "Przycięcia konarów drzew na ul. Czeladniczej zasłaniających latarnie",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-99",
@@ -4665,7 +5474,9 @@
 "numer": 56,
 "data": "2024-11-22",
 "temat": "funkcjonowania transportu miejskiego na terenie Dzielnicy Wawer",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-56",
@@ -4677,7 +5488,9 @@
 "numer": 98,
 "data": "2024-11-21",
 "temat": "Wprowadzenia ruchu jednokierunkowego na ul. Kosynierów na odcinku od ul. Czatów do ul. IX Poprzecznej (kontynuacja Zapytania nr 55 z dn. 16 listopada br.)",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-98",
@@ -4689,7 +5502,9 @@
 "numer": 97,
 "data": "2024-11-21",
 "temat": "Propozycja organizacji wycieczek młodzieży szkolnej do Parlamentu Europejskiego z obszaru dzielnicy Warszawa Wawer.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-97",
@@ -4701,7 +5516,9 @@
 "numer": 96,
 "data": "2024-11-20",
 "temat": "Usunięcia piachu z ul. Ukośnej na odcinku górki morenowej, przy skrzyżowaniu z ul. Stradomską.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-96",
@@ -4713,7 +5530,9 @@
 "numer": 95,
 "data": "2024-11-20",
 "temat": "Ustawienia ławki na skrzyżowaniu ulic Rzeźbiarskiej i IV Poprzecznej.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-95",
@@ -4725,7 +5544,9 @@
 "numer": 94,
 "data": "2024-11-20",
 "temat": "Ustawienia ławki na skrzyżowaniu ulic Ukośna, III Poprzeczna i Trawiasta.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-94",
@@ -4737,7 +5558,9 @@
 "numer": 93,
 "data": "2024-11-20",
 "temat": "pilnej naprawy chodnika na ul. Rzeźbiarskiej 80 na wysokości wjazdu do restauracji UFO.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-93",
@@ -4749,7 +5572,9 @@
 "numer": 92,
 "data": "2024-11-18",
 "temat": "poprawy bezpieczeństwa ruchu drogowego na skrzyżowaniu ulic Kajki i IX Poprzecznej na terenie osiedla Anin",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-92",
@@ -4761,7 +5586,9 @@
 "numer": 55,
 "data": "2024-11-18",
 "temat": "rozwiązania kluczowych problemów dotyczących ul. Kosynierów, w tym budowy progów zwalniających, ustawienia znaków drogowych, ustalenia statusu prawnego drogi, a także realizacji infrastruktury wodno-kanalizacyjnej i gazowej.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-55",
@@ -4773,7 +5600,9 @@
 "numer": 91,
 "data": "2024-11-13",
 "temat": "rozładowania korków komunikacyjnych na ul. Kajki",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-91",
@@ -4785,7 +5614,9 @@
 "numer": 90,
 "data": "2024-11-12",
 "temat": "W sprawie zainstalowania dodatkowej kamery monitorującej na rondzie im. Agnieszki Osieckiej.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-90",
@@ -4797,7 +5628,9 @@
 "numer": 89,
 "data": "2024-11-12",
 "temat": "wydłużenia trasy autobusów linii 161",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-89",
@@ -4809,7 +5642,9 @@
 "numer": 88,
 "data": "2024-11-08",
 "temat": "Ścięcia drzewa na prywatnej posesji przy ul. Czanołęckiej 20",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-88",
@@ -4821,7 +5656,9 @@
 "numer": 54,
 "data": "2024-11-08",
 "temat": "utworzenia stacji Warszawskiego Roweru Publicznego w osiedlu Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-54",
@@ -4833,7 +5670,9 @@
 "numer": 53,
 "data": "2024-11-08",
 "temat": "transportu miejskiego i planowanego rozdzielenia linii 115",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-53",
@@ -4845,7 +5684,9 @@
 "numer": 52,
 "data": "2024-11-08",
 "temat": "projektu drogi rowerowej na ul.Korkowej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-52",
@@ -4857,7 +5698,9 @@
 "numer": 87,
 "data": "2024-11-06",
 "temat": "kontroli wywozu śmieci BIO przez firmę Lekaro",
-"radny": "Wróblewska Kornelia",
+"radni": [
+"Wróblewska Kornelia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wroblewska-kornelia-interpelacja-nr-87",
@@ -4869,7 +5712,9 @@
 "numer": 86,
 "data": "2024-11-06",
 "temat": "zwiększenia bezpieczeństwa ruchu przy Przedszkolu z Oddziałami Integracyjnymi nr 86",
-"radny": "Wróblewska Kornelia",
+"radni": [
+"Wróblewska Kornelia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wroblewska-kornelia-interpelacja-nr-86",
@@ -4881,7 +5726,9 @@
 "numer": 85,
 "data": "2024-11-06",
 "temat": "udrożnienia przejazdu ulicą Dworcową",
-"radny": "Wróblewska Kornelia",
+"radni": [
+"Wróblewska Kornelia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wroblewska-kornelia-interpelacja-nr-85",
@@ -4893,7 +5740,9 @@
 "numer": 84,
 "data": "2024-11-06",
 "temat": "zmiany trasy oraz zwiększenia częstotliwości kursowania autobusu linii 115",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-84",
@@ -4905,7 +5754,9 @@
 "numer": 51,
 "data": "2024-11-05",
 "temat": "Fundacji Edukacji Pozytywnej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-51",
@@ -4917,7 +5768,9 @@
 "numer": 50,
 "data": "2024-11-05",
 "temat": "Organizacji ruchu na ul. Gożdzików w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-50",
@@ -4929,7 +5782,9 @@
 "numer": 49,
 "data": "2024-11-05",
 "temat": "remontu ul. Naddnieprzańskiej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-49",
@@ -4941,7 +5796,9 @@
 "numer": 48,
 "data": "2024-11-05",
 "temat": "Zmiany trasy linii 520",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-48",
@@ -4953,7 +5810,9 @@
 "numer": 83,
 "data": "2024-10-25",
 "temat": "bezprawnej wycinki, przekształcenia przeznaczenia gruntu oraz zmiany ukształtowania terenu przy ul. Ogórkowej 19",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-83",
@@ -4965,7 +5824,9 @@
 "numer": 82,
 "data": "2024-10-22",
 "temat": "Wprowadzenia korekty w treści cennika na stronie internetowej basenu na osiedlu Anin przy ul. V Poprzecznej 22 w Warszawie.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-82",
@@ -4977,7 +5838,9 @@
 "numer": 47,
 "data": "2024-10-22",
 "temat": "kontroli w świetlicach TPD w Dzielnicy Wawer.",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-47",
@@ -4989,7 +5852,9 @@
 "numer": 46,
 "data": "2024-10-22",
 "temat": "inwestycji PSZOK przy ul.Łysakowskiej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-46",
@@ -5001,7 +5866,9 @@
 "numer": 45,
 "data": "2024-10-22",
 "temat": "przeprowadzonych konsultacji zmiany ordynacji wyborczej do rad osiedli w Dzielnicy Wawer m. st. Warszwy",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-45",
@@ -5013,7 +5880,9 @@
 "numer": 81,
 "data": "2024-10-21",
 "temat": "remontu chodnika w ciągu ul. Zabawnej w Falenicy",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-interpelacja-nr-81",
@@ -5025,7 +5894,9 @@
 "numer": 44,
 "data": "2024-10-18",
 "temat": "wysyłki informacji o zmianie opłat za śmieci",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-44",
@@ -5037,7 +5908,9 @@
 "numer": 43,
 "data": "2024-10-18",
 "temat": "realizacji kanalizacji i wodociągu do posesji Mirtowa 1S-1D",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-43",
@@ -5049,7 +5922,9 @@
 "numer": 80,
 "data": "2024-10-17",
 "temat": "zakazu zatrzymywania się wzdłuż wschodniej krawędzi jezdni ul. Ogórkowej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-80",
@@ -5061,7 +5936,9 @@
 "numer": 42,
 "data": "2024-10-16",
 "temat": "aktualnego stanu realizacji inwestycji wodociągowych i kanalizacyjnych na terenie dzielnicy Wawer",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-42",
@@ -5073,7 +5950,9 @@
 "numer": 41,
 "data": "2024-10-16",
 "temat": "podjęcia przez władze dzielnicy konkretnych działań przywracających spokój wokół S2",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-zapytanie-nr-41",
@@ -5085,7 +5964,9 @@
 "numer": 40,
 "data": "2024-10-16",
 "temat": "informacji o radnych Dzielnicy Wawer m.st. Warszawy oraz członkach ich rodzin",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-zapytanie-nr-40",
@@ -5097,7 +5978,9 @@
 "numer": 79,
 "data": "2024-10-15",
 "temat": "utwardzenia ul.Bartoszyckiej 11",
-"radny": "Kroszczyńska-Gorbatowska Helena",
+"radni": [
+"Kroszczyńska-Gorbatowska Helena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kroszczynska-gorbatowska-helena-interpelacja-nr-79",
@@ -5109,7 +5992,9 @@
 "numer": 78,
 "data": "2024-10-15",
 "temat": "zwiększenia częstotliwości kursowania autobusu linii 115 w godzinach porannych i popołudniowych",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-78",
@@ -5121,7 +6006,9 @@
 "numer": 77,
 "data": "2024-10-14",
 "temat": "wnoszę o pilne wprowadzenie zmian w organizacji ruchu na ul. Kłodzkiej w postaci zakazu parkowania na odcinku od ul. Bambusowej do ul. Patriotów po północnej i południowej stronie",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-interpelacja-nr-77",
@@ -5133,7 +6020,9 @@
 "numer": 76,
 "data": "2024-10-14",
 "temat": "wyjaśnienia kto, kiedy i na jakiej podstawie podjął decyzję o budowie obiektów rekreacyjno-edukacyjnych na działce o identyfikatorze 146514_8.1514.9/4 (działka stanowi własność Parafii Najświętszego Serca Pana Jezusa) w pobliżu działki o identyfikatorze 146514_8.1514.6/2 (oczko wodne Morskie Oko) w Aleksandrowie.",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-interpelacja-nr-76",
@@ -5145,7 +6034,9 @@
 "numer": 75,
 "data": "2024-10-14",
 "temat": "montażu syreny alarmowej w Osiedlu Las",
-"radny": "Buczyńska Joanna Małgorzata",
+"radni": [
+"Buczyńska Joanna Małgorzata"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/buczynska-joanna-interpelacja-nr-75",
@@ -5157,7 +6048,9 @@
 "numer": 74,
 "data": "2024-10-10",
 "temat": "dostawienia trzech ławek w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-74",
@@ -5169,7 +6062,9 @@
 "numer": 39,
 "data": "2024-10-10",
 "temat": "prowadzonej działalności w budynku przy ul. Korkowa 119/123 (lokal obok poczty)",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-39",
@@ -5181,7 +6076,9 @@
 "numer": 38,
 "data": "2024-10-10",
 "temat": "postępów prac nad planem zagospodarowania Aleksandrowa",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-38",
@@ -5193,7 +6090,9 @@
 "numer": 37,
 "data": "2024-10-10",
 "temat": "terminów przejęcia działek drogowych w okolicy ul. Polany w związku z planowaną inwestycją MPWiK",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-37",
@@ -5205,7 +6104,9 @@
 "numer": 73,
 "data": "2024-10-09",
 "temat": "zwiększenia częstotliwości kursowania autobusu linii 319",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-73",
@@ -5217,7 +6118,9 @@
 "numer": 36,
 "data": "2024-10-04",
 "temat": "realizacji drogi dla rowerów w ul. Mrówczej (odcinek ul. Zwoleńska - ul. Piechurów)",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-36",
@@ -5229,7 +6132,9 @@
 "numer": 35,
 "data": "2024-10-04",
 "temat": "utwardzenia fragmentu ul. Północnej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-35",
@@ -5241,7 +6146,9 @@
 "numer": 34,
 "data": "2024-10-04",
 "temat": "stanu przygotowania do budowy ul. Cylichowskiej",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-34",
@@ -5253,7 +6160,9 @@
 "numer": 33,
 "data": "2024-10-04",
 "temat": "ekranów akustycznych na linii kolejowej nr 7 do przystanku Warszawa - Wawer",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-33",
@@ -5265,7 +6174,9 @@
 "numer": 72,
 "data": "2024-10-03",
 "temat": "Weryfikacji legalności prowadzonego składowiska pojazdów na działce przy ul. Rogatkowej 38 oraz podjęcie działań w związku z możliwym naruszeniem przepisów ochrony środowiska i ładu przestrzennego.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-72",
@@ -5277,7 +6188,9 @@
 "numer": 71,
 "data": "2024-10-03",
 "temat": "zapewnienia bezpieczeństwa pieszych poprzez utworzenie przejścia dla pieszych w rejonie szkoły Academy International przy ul. 27 grudnia.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-71",
@@ -5289,7 +6202,9 @@
 "numer": 70,
 "data": "2024-09-30",
 "temat": "czynności podejmowanych w latach 1998-2014 przez organy Gminy Warszawa Wawer a potem ograny m.st. Warszawy w tym szczególności Dzielnicy Wawer oraz parafię Najświętszego Serca Pana Jezusa w Warszawie mających na celu uruchomienie cmentarza.",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-interpelacja-nr-70",
@@ -5301,7 +6216,9 @@
 "numer": 69,
 "data": "2024-09-30",
 "temat": "działań jakie podejmuje Dzielnica Wawer w celu ograniczenia propagacji hałasu z drogi ekspresowej S2.",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-interpelacja-nr-69",
@@ -5313,7 +6230,9 @@
 "numer": 32,
 "data": "2024-09-30",
 "temat": "odwodnienia fragmentu rezerwatu przyrody im. Króla Jana Sobieskiego.",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-32",
@@ -5325,7 +6244,9 @@
 "numer": 31,
 "data": "2024-09-26",
 "temat": "odwodnienia w ul. Mrówczej po budowie drogi dla rowerów",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/czerwonka-rafal-zapytanie-nr-31",
@@ -5337,7 +6258,9 @@
 "numer": 68,
 "data": "2024-09-25",
 "temat": "Statusu projektów kanalizacyjnych w osiedlach Falenica i Aleksandrów",
-"radny": "Wojda Paweł",
+"radni": [
+"Wojda Paweł"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojda-pawel-interpelacja-nr-68",
@@ -5349,7 +6272,9 @@
 "numer": 67,
 "data": "2024-09-25",
 "temat": "braku nadania sygnału syren alarmowych w 80. rocznicę Powstania Warszawskiego",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-interpelacja-nr-67",
@@ -5361,7 +6286,9 @@
 "numer": 66,
 "data": "2024-09-23",
 "temat": "poprawienia infrastruktury na ul. Kościuszkowców",
-"radny": "Nałęcz Tomasz",
+"radni": [
+"Nałęcz Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-66",
@@ -5373,7 +6300,9 @@
 "numer": 65,
 "data": "2024-09-23",
 "temat": "poprawienia infrastruktury na ulicy Gąsienicowej i Związkowej",
-"radny": "Nałęcz Tomasz",
+"radni": [
+"Nałęcz Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nalecz-tomasz-interpelacja-nr-65",
@@ -5385,7 +6314,9 @@
 "numer": 64,
 "data": "2024-09-23",
 "temat": "placu zabaw przy ul.Kresowej i Tytoniowej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-64",
@@ -5397,7 +6328,9 @@
 "numer": 30,
 "data": "2024-09-23",
 "temat": "projektu ścieżki rowerowej na ul.Korkowej w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-30",
@@ -5409,7 +6342,9 @@
 "numer": 63,
 "data": "2024-09-18",
 "temat": "poprawy oznakowania przejścia dla pieszych przy stacji PKP Warszawa Wawer",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-nr-63",
@@ -5421,7 +6356,9 @@
 "numer": 62,
 "data": "2024-09-16",
 "temat": "zainstalowania lustra drogowego w miejscu wyjazdu z ulicy Malwowej na ulicę Zasadową.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-62",
@@ -5433,7 +6370,9 @@
 "numer": 61,
 "data": "2024-09-16",
 "temat": "przedłużenia drogi dla rowerów wzdłuż południowego odcinka ul. Płowieckiej.",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-61",
@@ -5445,7 +6384,9 @@
 "numer": 60,
 "data": "2024-09-05",
 "temat": "utwardzenia ulicy Piołunowej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-60",
@@ -5457,7 +6398,9 @@
 "numer": 59,
 "data": "2024-09-05",
 "temat": "zainstalowania lustra drogowego przy skrzyżowaniu ulicy Wiązanej i Zwoleńskiej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-59",
@@ -5469,7 +6412,9 @@
 "numer": 29,
 "data": "2024-09-05",
 "temat": "terminu zakończenia prac na ulicy Przewodowej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-zapytanie-nr-29",
@@ -5481,7 +6426,9 @@
 "numer": 58,
 "data": "2024-09-04",
 "temat": "robót na ul. Panny Wodnej na odcinku Zasadowa-Mozaikowa/Mrówcza",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-interpelacja-nr-58",
@@ -5493,7 +6440,9 @@
 "numer": 57,
 "data": "2024-08-27",
 "temat": "naprawy chodnika przy ul. Harmonistów 5-7 w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-57",
@@ -5505,7 +6454,9 @@
 "numer": 56,
 "data": "2024-08-27",
 "temat": "oczyszczania cieków, urządzeń wodnych będących w utrzymaniu PGW Wody Polskie oraz Zarządu Zieleni.",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-56",
@@ -5517,7 +6468,9 @@
 "numer": 28,
 "data": "2024-08-27",
 "temat": "zmiany rozkładu autobusu linii 520",
-"radny": "Nałęcz Tomasz",
+"radni": [
+"Nałęcz Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nalecz-tomasz-zapytanie-nr-28",
@@ -5529,7 +6482,9 @@
 "numer": 55,
 "data": "2024-08-26",
 "temat": "progów zwalniających na ulicy Zasadowej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-55",
@@ -5541,7 +6496,9 @@
 "numer": 54,
 "data": "2024-08-26",
 "temat": "bezpieczeństwa dzieci i porządku na placu zabaw przy ul. Króla Maciusia w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-54",
@@ -5553,7 +6510,9 @@
 "numer": 53,
 "data": "2024-08-26",
 "temat": "odpływu kanalizacji deszczowej na ul. Harmonistów 11 róg ul. Skokowa w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-53",
@@ -5565,7 +6524,9 @@
 "numer": 27,
 "data": "2024-08-26",
 "temat": "terminu uruchomienia przystanku dla linii przyspieszonych przy stacji PKP Gocławek",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-27",
@@ -5577,7 +6538,9 @@
 "numer": 52,
 "data": "2024-08-23",
 "temat": "parkingu przy ul. Turniejowej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-52",
@@ -5589,7 +6552,9 @@
 "numer": 51,
 "data": "2024-08-14",
 "temat": "podjęcia działań mających na celu zwiększenie bezpieczeństwa mieszkańców Dzielnicy Wawer w związku z incydentami dotyczącymi wtargnięć do domów.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-51",
@@ -5601,7 +6566,9 @@
 "numer": 50,
 "data": "2024-08-12",
 "temat": "zalewania posesji przy ulicy Mrówczej.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-50",
@@ -5613,7 +6580,9 @@
 "numer": 49,
 "data": "2024-08-09",
 "temat": "poprawy oznakowania skrzyżowania ul. Zagórzańskiej i Złotej Jesieni",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-49",
@@ -5625,7 +6594,9 @@
 "numer": 48,
 "data": "2024-08-09",
 "temat": "poprawy oznakowania skrzyżowania ul. Ochoczej i Bystrzyckiej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-48",
@@ -5637,7 +6608,9 @@
 "numer": 47,
 "data": "2024-08-09",
 "temat": "budowy ścieżki rowerowej wzdłuż ulicy Patriotów",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-47",
@@ -5649,7 +6622,9 @@
 "numer": 46,
 "data": "2024-08-09",
 "temat": "Zanieczyszczenia wody w Kanale Wawerskim.",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-46",
@@ -5661,7 +6636,9 @@
 "numer": 45,
 "data": "2024-08-08",
 "temat": "naprawy nawierzchni na wodnym placu zabaw na terenie OSIR Syrenka II w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-45",
@@ -5673,7 +6650,9 @@
 "numer": 26,
 "data": "2024-08-08",
 "temat": "umowy z Miejskimi Zakładami Autobusowymi sp z o.o. zawartej w terminie 11.06-23.07 2024r",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-26",
@@ -5685,7 +6664,9 @@
 "numer": 44,
 "data": "2024-08-07",
 "temat": "oznaczenia działek nr ew. 12,14, 25, 26, 27, 28, 29 z obrębu 3-10-01 przy ul. Kościuszkowców w Marysinie Wawerskim jako użytek B w ewidencji gruntów",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-44",
@@ -5697,7 +6678,9 @@
 "numer": 43,
 "data": "2024-08-07",
 "temat": "gruntownej renowacji ulicy Cylichowskiej",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-43",
@@ -5709,7 +6692,9 @@
 "numer": 42,
 "data": "2024-08-01",
 "temat": "niszczenia obszaru Natura2000 oraz Warszawskiego Obszaru Chronionego Krajobrazu",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-42",
@@ -5721,7 +6706,9 @@
 "numer": 41,
 "data": "2024-08-01",
 "temat": "odnowienia oznakowania poziomego przejścia dla pieszych i przejazdu dla rowerów przy skrzyżowaniu ulic Ogórkowej i Wał Miedzeszyński",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-41",
@@ -5733,7 +6720,9 @@
 "numer": 40,
 "data": "2024-07-31",
 "temat": "naprawy chodnika przy ul. Ogórkowej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-40",
@@ -5745,7 +6734,9 @@
 "numer": 39,
 "data": "2024-07-31",
 "temat": "budowy chodnika i oświetlenia przy ulicy Mrągowskiej",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-interpelacja-nr-39",
@@ -5757,7 +6748,9 @@
 "numer": 38,
 "data": "2024-07-31",
 "temat": "protestu mieszkańców przeciwko trasie autobusu oraz zmiany organizacji ruchu na jednokierunkowy na ul. Goździków w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-38",
@@ -5769,7 +6762,9 @@
 "numer": 37,
 "data": "2024-07-31",
 "temat": "Zalewania pętli autobusowej przy ul. Bysławskiej",
-"radny": "Wojda Paweł",
+"radni": [
+"Wojda Paweł"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojda-pawel-interpelacja-nr-37",
@@ -5781,7 +6776,9 @@
 "numer": 25,
 "data": "2024-07-31",
 "temat": "lokalizacji koszy na śmieci",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-zapytanie-nr-25",
@@ -5793,7 +6790,9 @@
 "numer": 24,
 "data": "2024-07-31",
 "temat": "monitoringu przy ulicy Trakt Lubelski",
-"radny": "Nożykowska Magdalena",
+"radni": [
+"Nożykowska Magdalena"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nozykowska-magdalena-zapytanie-nr-24",
@@ -5805,7 +6804,9 @@
 "numer": 36,
 "data": "2024-07-29",
 "temat": "wygodnego dojścia do pętli autobusowej",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-36",
@@ -5817,7 +6818,9 @@
 "numer": 35,
 "data": "2024-07-29",
 "temat": "w sprawie zastoisk wody na wodnym placu zabaw i konieczności wymiany podłoża placu.",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-35",
@@ -5829,7 +6832,9 @@
 "numer": 34,
 "data": "2024-07-25",
 "temat": "zwiększenie bezpieczeństwa, poprawy infrastruktury i postawienie wiaty przystankowej na przystanku autobusowym Mera Pnefal 02",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-34",
@@ -5841,7 +6846,9 @@
 "numer": 33,
 "data": "2024-07-25",
 "temat": "uruchomienia WiFi zgodnie z projektem do Budżetu Obywatelskiego na skwerku przy Urzędzie Dzielnicy",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-33",
@@ -5853,7 +6860,9 @@
 "numer": 32,
 "data": "2024-07-25",
 "temat": "naprawy fontanny na skwerku przy Urzędzie Dzielnicy i doprowadzenia jej funkcjonowania",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-32",
@@ -5865,7 +6874,9 @@
 "numer": 31,
 "data": "2024-07-25",
 "temat": "zintensyfikowania sobotnich patroli Straży Miejskiej przy Targowisku w Falenicy ul. Trocinowa 1",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-31",
@@ -5877,7 +6888,9 @@
 "numer": 30,
 "data": "2024-07-25",
 "temat": "zaopiekowania się istniejącą i dokonania nasadzenia zieleni zgodnie z projektem do Budżetu Obywatelskiego na skwerku przy Urzędzie Dzielnicy",
-"radny": "Wójcik Agnieszka",
+"radni": [
+"Wójcik Agnieszka"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wojcik-agnieszka-interpelacja-nr-30",
@@ -5889,7 +6902,9 @@
 "numer": 23,
 "data": "2024-07-25",
 "temat": "jakie działania podejmuje Dzielnica Wawer w celu ograniczenia propagacji hałasu z drogi ekspresowej S2",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-zapytanie-nr-23",
@@ -5901,7 +6916,9 @@
 "numer": 22,
 "data": "2024-07-25",
 "temat": "jakie działania podejmuje Dzielnica Wawer w celu ograniczenia penetracji dzików na ulicach Dzielnicy Wawer",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-zapytanie-nr-22",
@@ -5913,7 +6930,9 @@
 "numer": 21,
 "data": "2024-07-25",
 "temat": "podania czynności podejmowanych w celu uruchomienia cmentarza na działce o identyfikatorze 146514_8.1514.9/4.",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-zapytanie-nr-21",
@@ -5925,7 +6944,9 @@
 "numer": 20,
 "data": "2024-07-25",
 "temat": "z jakiego powodu nie został poprawiony protokół z II Sesji Rady Dzielnicy",
-"radny": "Godlewski Dariusz",
+"radni": [
+"Godlewski Dariusz"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/godlewski-dariusz-zapytanie-nr-20",
@@ -5937,7 +6958,9 @@
 "numer": 29,
 "data": "2024-07-24",
 "temat": "zlikwidowania możliwości skrętu z ul. Bronisława Czecha w ul. Potockich",
-"radny": "Kurpios Marcin",
+"radni": [
+"Kurpios Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/kurpios-marcin-interpelacja-nr-29",
@@ -5949,7 +6972,9 @@
 "numer": 28,
 "data": "2024-07-16",
 "temat": "ustawienia ławeczek z oparciem w osiedlu Marysin Wawerski",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-28",
@@ -5961,7 +6986,9 @@
 "numer": 27,
 "data": "2024-07-16",
 "temat": "ustawienia oświetlenia wzdłuż ul. Torowej prowadzącej na peron PKP Gocławek",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-27",
@@ -5973,7 +7000,9 @@
 "numer": 26,
 "data": "2024-07-16",
 "temat": "podniesienia komfortu życia seniorom poprzez rozwiązanie problemu z dojazdem komunikacją miejską do i z przychodni na ul.Strusia w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-26-1",
@@ -5985,7 +7014,9 @@
 "numer": 25,
 "data": "2024-07-16",
 "temat": "przywrócenia skrętu w lewo z ul. Potockich w ul. B. Czecha w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-25",
@@ -5997,7 +7028,9 @@
 "numer": 24,
 "data": "2024-07-16",
 "temat": "dostosowania oferty zajęć fizjoterapeutycznych w programie dla seniorów w przychodni ul. Begonii w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-24",
@@ -6009,7 +7042,9 @@
 "numer": 23,
 "data": "2024-07-16",
 "temat": "uciążliwych warunków, zanieczyszczenia powietrza, wycinki drzew w związku z inwestycją przy ul. Kadetów w os. Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-23",
@@ -6021,7 +7056,9 @@
 "numer": 22,
 "data": "2024-07-15",
 "temat": "odnowienia muralu \"Marysińskie Opowieści\" przy ul. Begonii",
-"radny": "Nałęcz Tomasz",
+"radni": [
+"Nałęcz Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/nalecz-tomasz-interpelacja-nr-22-1",
@@ -6033,7 +7070,9 @@
 "numer": 21,
 "data": "2024-07-08",
 "temat": "podziękowania autorom dzielnicowych projektów Budżetu Obywatelskiego",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-21",
@@ -6045,7 +7084,9 @@
 "numer": 20,
 "data": "2024-07-08",
 "temat": "działania naprawczego: czystości powietrza przy ul.Kadetów w os.Las w tym adaptacji do zmian klimatu",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-20",
@@ -6057,7 +7098,9 @@
 "numer": 19,
 "data": "2024-07-08",
 "temat": "funkcjonowania tężni na terenie obiektu OSiR Syrenka II w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-19",
@@ -6069,7 +7112,9 @@
 "numer": 19,
 "data": "2024-07-08",
 "temat": "Stacji Veturilo w osiedlu Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-19",
@@ -6081,7 +7126,9 @@
 "numer": 18,
 "data": "2024-07-08",
 "temat": "wyjaśnienia odpowiedzi na zapytanie nr 3 w sprawie zmniejszenia powierzchni biologicznie czynnej Inwestycji na ul. Poprawnej 24 na działce nr 71 z obrębu 3-13-16",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-18",
@@ -6093,7 +7140,9 @@
 "numer": 18,
 "data": "2024-07-08",
 "temat": "bezpieczeńswa w przejściu pod torami PKP Gocławek w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-18",
@@ -6105,7 +7154,9 @@
 "numer": 17,
 "data": "2024-07-08",
 "temat": "nasadzeń zieleni przy ul.Korkowej 127 w okolicy bazarku w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-17",
@@ -6117,7 +7168,9 @@
 "numer": 17,
 "data": "2024-07-08",
 "temat": "inwestycji wodno-kanalizacyjnej w Aleksandrowie [okolice ul. Polany]",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-17",
@@ -6129,7 +7182,9 @@
 "numer": 16,
 "data": "2024-07-08",
 "temat": "stanu technicznego ulicy Rogatkowej i progów zwalniających",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-zapytanie-nr-16",
@@ -6141,7 +7196,9 @@
 "numer": 16,
 "data": "2024-07-08",
 "temat": "poprawy bezpieczeństwa na przejściu dla pieszych przy ul.Korkowa/ Naddnieprzańska w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-16",
@@ -6153,7 +7210,9 @@
 "numer": 15,
 "data": "2024-07-08",
 "temat": "stanu technicznego ulicy Wiązowskiej",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-zapytanie-nr-15",
@@ -6165,7 +7224,9 @@
 "numer": 15,
 "data": "2024-07-08",
 "temat": "ustawienia ekranów przy PKP Gocławek w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-15",
@@ -6177,7 +7238,9 @@
 "numer": 14,
 "data": "2024-07-08",
 "temat": "Braku budowy/przebudowy dróg spowodowanej inwestycją na ul. Poprawnej 168 w Os.Las / droga 4KDL/ chodnik po stronie północnej 4KDL",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-14",
@@ -6189,7 +7252,9 @@
 "numer": 13,
 "data": "2024-07-08",
 "temat": "zwiększenia jawności i upowszechnienia obrad i pracy Rady Dzielnicy Wawer",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-13",
@@ -6201,7 +7266,9 @@
 "numer": 14,
 "data": "2024-06-07",
 "temat": "prac budowlanych w bezpośrednim sąsiedztwie osiedli mieszkaniowych",
-"radny": "Żebrowski Michał Tomasz",
+"radni": [
+"Żebrowski Michał Tomasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zebrowski-michal-zapytanie-nr-14",
@@ -6213,7 +7280,9 @@
 "numer": 13,
 "data": "2024-06-05",
 "temat": "petycji dot. ustawienia ławek przy Przychodni Rejonowej na ul. Żegańskiej 13.",
-"radny": "Popiołek Jerzy",
+"radni": [
+"Popiołek Jerzy"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/popiolek-jerzy-zapytanie-nr-13",
@@ -6225,7 +7294,9 @@
 "numer": 12,
 "data": "2024-06-03",
 "temat": "całkowitych kosztów inwestycji oraz zapewnienia bezpieczeństwa na Wodnym Placu Zabaw na terenie OSIR Syrenka II w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-12",
@@ -6237,7 +7308,9 @@
 "numer": 12,
 "data": "2024-06-03",
 "temat": "budowy i utwardzenia 100m nawierzchni ul.Czarnoleskiej na odcinku od ul.Strusia do ul.Cedrowej",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-12",
@@ -6249,7 +7322,9 @@
 "numer": 11,
 "data": "2024-06-03",
 "temat": "wybudowania drogi na ul. Poprawnej 170-172",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-11",
@@ -6261,7 +7336,9 @@
 "numer": 11,
 "data": "2024-06-03",
 "temat": "wyjaśnienia sytuacji prawnej terenu pomiędzy Parafią Św. Wacława a osiedlem Bursztynowym w okolicy ul.Korkowej 29 w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-11",
@@ -6273,7 +7350,9 @@
 "numer": 10,
 "data": "2024-06-03",
 "temat": "braku budowy/przebudowy dróg spowodowanej inwestycją na ul. Poprawnej 168 w Os. Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-10",
@@ -6285,7 +7364,9 @@
 "numer": 10,
 "data": "2024-06-03",
 "temat": "kosztów modernizacji i otwarcia górki na OSIR Syrenka II",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zapytanie-nr-10",
@@ -6297,7 +7378,9 @@
 "numer": 9,
 "data": "2024-06-03",
 "temat": "bloków przy ul.Kresowej 31 i 33 w Marysinie Wawerskim",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-9",
@@ -6309,7 +7392,9 @@
 "numer": 9,
 "data": "2024-06-03",
 "temat": "braku zobowiązania inwestorów w Dzielnicy Wawer do budowy/ przebudowy dróg spowodowanej inwestycją (art.16 ust o drogach publicznych) w Osiedlu Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-interpelacja-nr-9",
@@ -6321,7 +7406,9 @@
 "numer": 8,
 "data": "2024-06-03",
 "temat": "konkursu na dyrektora Wawerskiego Centrum Kultury",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-8",
@@ -6333,7 +7420,9 @@
 "numer": 7,
 "data": "2024-06-03",
 "temat": "kosztów utrzymania Wawerskiego Centrum Kultury filia Marysin oraz Biblioteki w budynku przy ul.Korkowej 119/123 w 2023r oraz frekwencji na zajęciach",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-7",
@@ -6345,7 +7434,9 @@
 "numer": 6,
 "data": "2024-06-03",
 "temat": "planów zagospodarowania placu zabaw dla dzieci i funkcjonowania OSIR Syrenka II",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-6",
@@ -6357,7 +7448,9 @@
 "numer": 5,
 "data": "2024-06-03",
 "temat": "budowy kanalizacji w ul. Poprawnej, ul. Papierowej na odcinku od ul. Kadetów do ul. Sęczkowej w Osiedlu Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-5",
@@ -6369,7 +7462,9 @@
 "numer": 4,
 "data": "2024-06-03",
 "temat": "przeznaczenia budynku \"Fali\" ul. Sęczkowa 58 w osiedlu Las",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-4",
@@ -6381,7 +7476,9 @@
 "numer": 3,
 "data": "2024-06-03",
 "temat": "zmniejszenia powierzchni biologicznie czynnej Inwestycji na ul. Poprawnej 24 na działce 71 z obrębu 3-13-16",
-"radny": "Pasierbska Olga",
+"radni": [
+"Pasierbska Olga"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/pasierbska-olga-zapytanie-nr-3",
@@ -6393,7 +7490,9 @@
 "numer": 8,
 "data": "2024-05-28",
 "temat": "budowy progów zwalniających na ulicy Słotna",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-8",
@@ -6405,7 +7504,9 @@
 "numer": 7,
 "data": "2024-05-28",
 "temat": "zalewania ulicy Gąsienicowej róg Korkowej",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-7",
@@ -6417,7 +7518,9 @@
 "numer": 6,
 "data": "2024-05-28",
 "temat": "zalewania ulicy Korkowej 68 przy piekarni Grzybki",
-"radny": "Wasiewicz Mikołaj",
+"radni": [
+"Wasiewicz Mikołaj"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/wasiewicz-mikolaj-interpelacja-nr-6",
@@ -6429,7 +7532,9 @@
 "numer": 5,
 "data": "2024-05-28",
 "temat": "zainstalowania ławki/ławek przed wejściem do Przychodni Rejonowej na ul. Żegańskiej 13",
-"radny": "Grzegorczyk Piotr",
+"radni": [
+"Grzegorczyk Piotr"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/grzegorczyk-piotr-interpelacja-nr-5",
@@ -6441,7 +7546,9 @@
 "numer": 2,
 "data": "2024-05-17",
 "temat": "otwarcia do ruchu kołowego ul. Kaczeńca",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zapytanie-nr-2",
@@ -6453,7 +7560,9 @@
 "numer": 1,
 "data": "2024-05-17",
 "temat": "odwodnienia przebudowywanej linii kolejowej nr 7 na odcinku Warszawa-Wawer - Warszawa-Anin.",
-"radny": "Czerwonka Rafał",
+"radni": [
+"Czerwonka Rafał"
+],
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zapytanie-nr-1",
@@ -6465,7 +7574,9 @@
 "numer": 4,
 "data": "2024-05-14",
 "temat": "Naprawy nawierzchni na ulicy Zwoleńskiej.",
-"radny": "Jeziorski Łukasz",
+"radni": [
+"Jeziorski Łukasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-4",
@@ -6477,7 +7588,9 @@
 "numer": 3,
 "data": "2024-05-14",
 "temat": "Otwarcia dla użytkowników pojazdów mechanicznych ulicy Kaczeńca.",
-"radny": "Jeziorski Łukasz",
+"radni": [
+"Jeziorski Łukasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-3",
@@ -6489,7 +7602,9 @@
 "numer": 2,
 "data": "2024-05-07",
 "temat": "Zastoisk wody przy przejściu dla pieszych.",
-"radny": "Jeziorski Łukasz",
+"radni": [
+"Jeziorski Łukasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-2",
@@ -6501,7 +7616,9 @@
 "numer": 1,
 "data": "2024-05-07",
 "temat": "Naprawy jezdni ul. Mrówczej.",
-"radny": "Jeziorski Łukasz",
+"radni": [
+"Jeziorski Łukasz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-1",
