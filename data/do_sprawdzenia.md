@@ -1,8 +1,8 @@
-# Do sprawdzenia (stan na 2026-12-14)
+# Do sprawdzenia (stan na 2026-12-18)
 
-Dokumentów: 781 · na mapie: 508 · bez miejsca: 245 · nierozpoznane: 28
+Dokumentów: 793 · na mapie: 518 · bez miejsca: 247 · nierozpoznane: 28
 
-Kluby: KO 222, Lewica-MJN 258, PiS 300, inne 4
+Kluby: KO 227, Lewica-MJN 264, PiS 301, inne 4
 
 Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `config/miejsca.yml`.
 
@@ -39,6 +39,7 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 
 ## Na mapie, ale część wzmianek odrzucona
 
+- [interpelacja-2338](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-2338) — nieznany obiekt: stacja PKP Żwirki i Wigury
 - [interpelacja-2306](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2306) — brak skrzyżowania Targowa / Inżynierska
 - [interpelacja-2299](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2299) — nieznany obszar: Zielona Białołęka
 - [interpelacja-2296](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2296) — nieznany obiekt: Bociani Zakątek
@@ -94,6 +95,8 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 
 ## Bez miejsca (pismo nie wymienia ulicy ani obiektu - do przejrzenia)
 
+- [interpelacja-2334](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-2334) — zapewnienia warszawskim harcerzom zastępczych harcówek.
+- [interpelacja-2328](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2328) — możliwości prowadzenia w Warszawie miejskich szkółek roślin
 - [interpelacja-2327](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-2327) — stanu prawnego gruntów, na których zlokalizowane są budynki spółdzielni mieszkaniowych
 - [zapytanie-2322](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-2322) — finansowania, zasad zlecania, realizacji i kontroli usług opiekuńczych na terenie m.st. Warszawy, ze szczególnym uwzględ
 - [interpelacja-2324](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2324) — skali zagrożenia dla zdrowia i bezpieczeństwa Warszawy w związku z wystąpieniem gołoledzi w dniu 3 grudnia 2026.
