@@ -132,7 +132,8 @@ dwukrotnie). Mapowanie **dokładny zapis z BIP → nazwa kanoniczna** żyje w
 `config/kluby-dzielnice.yml`; kanonikalizację robi `pipeline/kluby_dzielnice.py`
 przy budowie strony (`_payload`), więc surowe dane w `data/dzielnice/*.json`
 zostają nietknięte, a proces OCR zawsze operuje na surowych wartościach.
-To osobny moduł od `pipeline/kluby.py` (kluby Rady m.st. Warszawy).
+To osobny moduł od `pipeline/kluby.py` (kluby Rady m.st. Warszawy). Sekcja
+`skroty:` tego pliku definiuje skróty klubów pokazywane przy radnych.
 
 - Wpisy wieloklubowe („Klub A, Klub B") są dzielone po `", "` i mapowane
   częściami; wartość z przecinkiem wewnątrz nazwy ma wpis w całości.
@@ -145,6 +146,21 @@ To osobny moduł od `pipeline/kluby.py` (kluby Rady m.st. Warszawy).
 - Raport scaleni i wartości do zmapowania: `python -m pipeline.kluby_dzielnice raport`.
   Test `test_pokrycie_wszystkich_wartosci_z_danych` wyłapuje nowe, nieznane
   warianty po każdym dobieraniu danych z BIP.
+
+## Słownik radnych (dzielnice)
+
+Pole „radny" w BIP dzielnic to **lista osób oddzielonych spacją** (bez
+przecinków), z wariantami zapisu: kolejność imienia/nazwiska, myślniki,
+podwójne imiona. Słownik `config/radni-dzielnice.yml` (nazwa kanoniczna
+„Nazwisko Imię" + klub + aliasy) i parser `pipeline/radni_dzielnice.py`
+(greedy: najpierw najrzadszy token) zamieniają surowy string na listę osób —
+filtr radnego i statystyki działają **po osobie**, a przy nazwiskach widać
+skróty klubów (sekcja `skroty:` w `config/kluby-dzielnice.yml`). Scalone
+warianty tej samej osoby zweryfikowano m.in. w sieci (np. Wojciech Maciej
+Chojnowski, Piotr Cezary Ślaski, Karolina Anna Mioduszewska). Raport:
+`python -m pipeline.radni_dzielnice raport`; test
+`test_cale_dane_parsuja_sie_bez_reszty` wyłapuje nowe osoby/warianty.
+To osobny moduł od `pipeline/kluby.py` (radni Rady m.st. Warszawy).
 
 ## Uruchomienie (Windows)
 

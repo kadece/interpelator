@@ -15,18 +15,19 @@
 
   var state = { q: "", klub: new Set(), typ: new Set(), status: new Set(), radny: "", od: "", do: "" };
   var docs = [];
+  var radniMeta = {};
   var showAllRadni = false;
 
   function matches(d) {
     if (state.klub.size && !state.klub.has(d.klub || "")) return false;
     if (state.typ.size && !state.typ.has(d.typ || "")) return false;
     if (state.status.size && !state.status.has(d.status || "")) return false;
-    if (state.radny && (d.radny || "") !== state.radny) return false;
+    if (state.radny && (d.radni || []).indexOf(state.radny) === -1) return false;
     var m = monthOf(d.data);
     if (state.od && m < state.od) return false;
     if (state.do && m > state.do) return false;
     if (state.q) {
-      var hay = [d.temat, d.radny, d.klub, d.numer, d.typ].join(" ").toLowerCase();
+      var hay = [d.temat, (d.radni || []).join(" "), d.klub, d.numer, d.typ].join(" ").toLowerCase();
       if (hay.indexOf(state.q) === -1) return false;
     }
     return true;
@@ -52,7 +53,7 @@
     var typy = {};
     docs.forEach(function (d) {
       kluby[d.klub || ""] = (kluby[d.klub || ""] || 0) + 1;
-      radni[d.radny || ""] = (radni[d.radny || ""] || 0) + 1;
+      (d.radni || []).forEach(function (r) { radni[r] = (radni[r] || 0) + 1; });
       typy[d.typ || ""] = (typy[d.typ || ""] || 0) + 1;
     });
     var fKlub = document.getElementById("f-klub");
@@ -82,11 +83,11 @@
       });
     });
     var sel = document.getElementById("f-radny");
-    Object.keys(radni).sort().forEach(function (r) {
+    Object.keys(radni).sort(function (a, b) { return radni[b] - radni[a] || a.localeCompare(b, "pl"); }).forEach(function (r) {
       if (!r) return;
       var o = document.createElement("option");
       o.value = r;
-      o.textContent = r + " (" + radni[r] + ")";
+      o.textContent = r + (radniMeta[r] ? " (" + radniMeta[r] + ")" : "") + " (" + radni[r] + ")";
       sel.appendChild(o);
     });
     sel.addEventListener("change", function () { state.radny = sel.value; render(); });
@@ -119,7 +120,7 @@
         " · " + esc(d.typ) + tag + "</div>" +
         '<p class="item-title">' + esc(d.temat) + "</p>" +
         (d.pyt ? '<p class="item-who">' + esc(d.pyt) + "</p>" : "") +
-        '<p class="item-who">' + esc(d.radny) + (d.klub ? " · " + esc(d.klub) : "") + "</p>" +
+        '<p class="item-who">' + esc((d.radni || []).join(", ")) + (d.klub ? " · " + esc(d.klub) : "") + "</p>" +
         '<a class="pop-link" href="' + esc(d.url) + '" target="_blank" rel="noopener">BIP →</a>' +
         "</li>";
     }).join("");
@@ -139,7 +140,7 @@
 
   function statValues(d, key) {
     if (key === "klub") return d.klub ? [d.klub] : [];
-    if (key === "radny") return d.radny ? [d.radny] : [];
+    if (key === "radny") return d.radni || [];
     return [];
   }
 
@@ -159,7 +160,8 @@
     var max = entries[0][1];
     var total = list.length || 1;
     box.innerHTML = entries.map(function (entry) {
-      var label = key === "klub" ? klubLabel(entry[0]) : entry[0];
+      var label = key === "klub" ? klubLabel(entry[0])
+        : (key === "radny" && radniMeta[entry[0]] ? entry[0] + " (" + radniMeta[entry[0]] + ")" : entry[0]);
       var share = Math.round(100 * entry[1] / total);
       return '<button type="button" class="bar-row" data-key="' + key + '" data-value="' + esc(entry[0]) + '"' +
         ' aria-pressed="' + isActive(key, entry[0]) + '"' +
@@ -211,7 +213,7 @@
     barChart("chart-klub", "klub", filtered);
     barChart("chart-radny", "radny", filtered, showAllRadni ? 0 : 10);
     var nRadnych = {};
-    filtered.forEach(function (d) { if (d.radny) nRadnych[d.radny] = 1; });
+    filtered.forEach(function (d) { (d.radni || []).forEach(function (r) { nRadnych[r] = 1; }); });
     var radnyAll = document.getElementById("radny-all");
     if (radnyAll) {
       radnyAll.hidden = Object.keys(nRadnych).length <= 10;
@@ -312,6 +314,7 @@
 
   fetch("dane.json").then(function (r) { return r.json(); }).then(function (data) {
     docs = data.dokumenty || [];
+    radniMeta = data.radni_meta || {};
     var stan = document.getElementById("stan");
     if (stan && data.stan) stan.textContent = "stan: " + data.stan.slice(0, 10);
     buildFilters();

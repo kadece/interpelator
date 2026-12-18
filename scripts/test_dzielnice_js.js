@@ -77,7 +77,7 @@ setTimeout(() => {
   const sample = dane.dokumenty[0];
   const word = sample.temat.split(' ').find(w => w.length > 5).toLowerCase();
   const expectedQ = dane.dokumenty.filter(d =>
-    [d.temat, d.radny, d.klub, d.numer, d.typ].join(' ').toLowerCase().includes(word)).length;
+    [d.temat, (d.radni || []).join(' '), d.klub, d.numer, d.typ].join(' ').toLowerCase().includes(word)).length;
   els.q.value = word;
   els.q.dispatch('input');
   assert.strictEqual(els.count.textContent, `${expectedQ} z ${total} pism`, 'szukanie: ' + els.count.textContent);
@@ -101,7 +101,10 @@ setTimeout(() => {
 
   const countBy = key => {
     const c = {};
-    dane.dokumenty.forEach(d => { const v = d[key]; if (v) c[v] = (c[v] || 0) + 1; });
+    dane.dokumenty.forEach(d => {
+      const vals = key === 'radny' ? (d.radni || []) : [d[key]];
+      vals.forEach(v => { if (v) c[v] = (c[v] || 0) + 1; });
+    });
     return c;
   };
   const kluby = countBy('klub');
@@ -134,5 +137,20 @@ setTimeout(() => {
   assert.strictEqual(els['f-do'].value, month, 'klik w miesiac ustawia do');
   assert.strictEqual(els.count.textContent, `${expectedMonth} z ${total} pism`, 'filtr miesiaca: ' + els.count.textContent);
 
-  console.log('OK: render, filtry, statystyki (podsumowanie, wykresy, klik=węższy filtr) — wszystko dziala (' + total + ' pism)');
+  // 9. filtr radnego dziala po OSOBIE (list membership) i select pokazuje skrot klubu
+  els.clear.dispatch('click'); // zdejmuje filtr miesiaca z sekcji 8
+  const radniCount = countBy('radny');
+  const topRadny = Object.keys(radniCount).sort((a, b) => radniCount[b] - radniCount[a])[0];
+  const expectedRadny = dane.dokumenty.filter(d => (d.radni || []).includes(topRadny)).length;
+  els['f-radny'].value = topRadny;
+  els['f-radny'].dispatch('change');
+  assert.strictEqual(els.count.textContent, `${expectedRadny} z ${total} pism`, 'filtr radnego (osoba): ' + els.count.textContent);
+  const opt = els['f-radny'].children.find(o => o.value === topRadny);
+  const skrot = (dane.radni_meta || {})[topRadny];
+  if (skrot) {
+    assert.ok(opt.textContent.includes('(' + skrot + ')'), 'select radnego pokazuje skrot klubu: ' + opt.textContent);
+  }
+  els.clear.dispatch('click');
+
+  console.log('OK: render, filtry, statystyki, radni (osoby + skroty klubow) — wszystko dziala (' + total + ' pism)');
 }, 50);

@@ -24,7 +24,7 @@ import json
 import re
 import time
 
-from . import config, fetch, http, kluby_dzielnice, typografia
+from . import config, fetch, http, kluby_dzielnice, radni_dzielnice, typografia
 
 DZIELNICE_PATH = config.REPO_ROOT / "config" / "dzielnice.yml"
 DATA_DIR = config.DATA_DIR / "dzielnice"
@@ -466,12 +466,18 @@ def _version() -> str:
 
 
 def _payload(nazwa: str, slug: str, documents: list) -> dict:
+    skroty = radni_dzielnice.skroty_klubow()
+    meta = {p["nazwa"]: skroty.get(p["klub"], "")
+            for p in radni_dzielnice.load_radni().get(slug) or []}
+    meta = {k: v for k, v in meta.items() if v}
     docs = []
     for d in documents:
         points = [[p["lat"], p["lon"]] for p in d.get("lokalizacje") or [] if p.get("lat") is not None]
+        radni, leftover = radni_dzielnice.parse_radny((d.get("radny") or "").strip(), slug)
         record = {
             "id": d.get("id"), "typ": d.get("typ"), "numer": d.get("numer"),
-            "data": d.get("data"), "temat": d.get("temat"), "radny": d.get("radny"),
+            "data": d.get("data"), "temat": d.get("temat"),
+            "radni": radni + leftover or None,
             "klub": kluby_dzielnice.canonical(d.get("klub")), "status": d.get("status"), "url": d.get("url_bip"),
             "pyt": d.get("podsumowanie_pismo"), "odp": d.get("podsumowanie_odpowiedz") or None,
             "pts": points,
@@ -481,6 +487,7 @@ def _payload(nazwa: str, slug: str, documents: list) -> dict:
         "dzielnica": nazwa,
         "slug": slug,
         "stan": max((d.get("updated") or "") for d in documents) if documents else None,
+        "radni_meta": meta,
         "dokumenty": docs,
     }
 

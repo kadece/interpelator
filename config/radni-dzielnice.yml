@@ -1,0 +1,832 @@
+# Słownik radnych rad dzielnic (kadencja 2024-2029).
+# nazwa = kanoniczna forma 'Nazwisko Imię'; klub = kanoniczna nazwa klubu
+# z config/kluby-dzielnice.yml (zrodlo skrotu przy radnym); aliasy = warianty
+# zapisu w BIP o innym zbiorze tokenow (podwojne imiona, literowki).
+# Kolejnosc imion i myslniki normalizuje parser (pipeline/radni_dzielnice.py).
+radni:
+  bemowo:
+  - nazwa: Bartosiak Maciej
+    klub: Koalicja Obywatelska
+  - nazwa: Ciszkowski Maksymilian
+    klub: Koalicja Obywatelska
+  - nazwa: Dąbrowski Jarosław
+    klub: Koalicja Obywatelska
+  - nazwa: Faliszewska Judyta
+    klub: Koalicja Obywatelska
+  - nazwa: Gogol Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Kaczmarek Piotr
+    klub: Koalicja Obywatelska
+  - nazwa: Laszko Tomasz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Leszczyńska Aleksandra
+    klub: Koalicja Obywatelska
+  - nazwa: Lipiński Marek
+    klub: Koalicja Obywatelska
+  - nazwa: Niedziałek Adam
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Oborski Jarosław
+    klub: Niezrzeszeni
+  - nazwa: Ojrzanowski Mikołaj
+    klub: Koalicja Obywatelska
+  - nazwa: Olejnik Katarzyna
+    klub: Koalicja Obywatelska
+  - nazwa: Przychodzień-Schmidt Ewa
+    klub: Koalicja Obywatelska
+  - nazwa: Ryszkowski Maciej
+    klub: Koalicja Obywatelska
+  - nazwa: Siwik Kacper
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Sosnowski Andrzej
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Stańko Adam
+    klub: Koalicja Obywatelska
+  - nazwa: Sylwestrzak Marta
+    klub: Niezrzeszeni
+  - nazwa: Wierzchowski Marcin
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Wosińska Anna
+    klub: Koalicja Obywatelska
+  - nazwa: Wróblewska Sylwia
+    klub: Koalicja Obywatelska
+  - nazwa: Wyganowska-Krzynówek Anna
+    klub: Koalicja Obywatelska
+  - nazwa: Zawitkowska Monika
+    klub: Koalicja Obywatelska
+  - nazwa: Łoboda Iwona
+    klub: Koalicja Obywatelska
+  - nazwa: Ślusarczyk Monika
+    klub: Koalicja Obywatelska
+  bialoleka:
+  - nazwa: Babik Bartłomiej
+    klub: Koalicja Obywatelska
+  - nazwa: Dąbrowa Bartosz
+    klub: Niezrzeszeni
+  - nazwa: Gozdek Piotr
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Gut Sebastian
+    klub: Razem dla Białołęki
+  - nazwa: Jaworski Piotr
+    klub: Koalicja Obywatelska
+  - nazwa: Kamiński Waldemar
+    klub: Koalicja Obywatelska
+  - nazwa: Klimiuk Wiktor
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Kocik Elżbieta
+    klub: Koalicja Obywatelska
+  - nazwa: Kozioł Michał
+    klub: Koalicja Obywatelska
+  - nazwa: Olszewska Mariola
+    klub: Razem dla Białołęki
+  - nazwa: Olszewski Dariusz
+    klub: Razem dla Białołęki
+  - nazwa: Oracz Piotr
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Pelc Filip
+    klub: Koalicja Obywatelska
+  - nazwa: Ramus-Białorucka Elżbieta
+    klub: Razem dla Białołęki
+  - nazwa: Rogoś Ewa
+    klub: Koalicja Obywatelska
+  - nazwa: Sabat Kamila
+    klub: Razem dla Białołęki
+  - nazwa: Senko Mateusz
+    klub: Razem dla Białołęki
+  - nazwa: Solarek Kinga
+    klub: Koalicja Obywatelska
+  - nazwa: Winiarska Izabela
+    klub: Koalicja Obywatelska
+  - nazwa: Zaleska Danuta
+    klub: Razem dla Białołęki
+  - nazwa: Łącka Ilona
+    klub: Koalicja Obywatelska
+  bielany:
+  - nazwa: Chmielewski Maciej
+    klub: Koalicja Obywatelska
+  - nazwa: Ciupka Renata
+    klub: Razem dla Bielan
+  - nazwa: Czarnecka Anna
+    klub: Razem dla Bielan
+  - nazwa: Gola Agnieszka
+    klub: Razem dla Bielan
+  - nazwa: Jeżewski Jacek
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Krupa Natalia
+    klub: Koalicja Obywatelska
+  - nazwa: Kulesza Stefan
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Lisiak Krystian
+    klub: Razem dla Bielan
+  - nazwa: Neska Anna
+    klub: Koalicja Obywatelska
+  - nazwa: Pasik Karolina
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Pieniek Daniel
+    klub: Koalicja Obywatelska
+    aliasy:
+    - Pieniek Daniel Tomasz
+  - nazwa: Radziejewska Joanna
+    klub: Koalicja Obywatelska
+    aliasy:
+    - Joanna Radziejewska
+  - nazwa: Sarnowska Weronika
+    klub: Razem dla Bielan
+  - nazwa: Sroczyński Radosław
+    klub: Razem dla Bielan
+  - nazwa: Szadkowska Monika
+    klub: Razem dla Bielan
+  - nazwa: Szczepański Mariusz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Szwed Małgorzata
+    klub: Koalicja Obywatelska
+  - nazwa: Szymańczyk Aleksandra
+    klub: Koalicja Obywatelska
+  - nazwa: Turek Ewa
+    klub: Razem dla Bielan
+  - nazwa: Umiński Sławomir
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Walas Piotr
+    klub: Razem dla Bielan
+  - nazwa: Walentynowicz Iwona
+    klub: Razem dla Bielan
+  - nazwa: Włodarczyk Marcin
+    klub: Razem dla Bielan
+  - nazwa: Zęgota Filip
+    klub: Koalicja Obywatelska
+  - nazwa: Ślaski Piotr Cezary
+    klub: Koalicja Obywatelska
+    aliasy:
+    - Ślaski Piotr
+  mokotow:
+  - nazwa: Bleszyńska Joanna
+    klub: Koalicja Obywatelska
+  - nazwa: Cichosz Michał
+    klub: Miasto Jest Nasze
+  - nazwa: Czaplińska Izabella
+    klub: Koalicja Obywatelska
+  - nazwa: Czerniewska Monika
+    klub: Koalicja Obywatelska
+  - nazwa: Grzeszak Jacek
+    klub: Miasto Jest Nasze
+  - nazwa: Jankowska Dominika
+    klub: Miasto Jest Nasze
+  - nazwa: Jaworowska Zofia
+    klub: Miasto Jest Nasze
+  - nazwa: Kosińska-Krauze Bożena
+    klub: Koalicja Obywatelska
+  - nazwa: Krzyżak-Pitura Agnieszka
+    klub: Miasto Jest Nasze
+  - nazwa: Kuropatnicka-Jurek Anna
+    klub: Koalicja Obywatelska
+  - nazwa: Lewandowska Joanna
+    klub: Koalicja Obywatelska
+  - nazwa: Mendelewska Sylwia
+    klub: Koalicja Obywatelska
+  - nazwa: Niczyporuk Mariola
+    klub: Koalicja Obywatelska
+  - nazwa: Owsianko Grzegorz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Polubiec Natalia
+    klub: Koalicja Obywatelska
+  - nazwa: Sadowska Katarzyna
+    klub: Koalicja Obywatelska
+  - nazwa: Skarbek Katarzyna
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Sosnowski Krzysztof
+    klub: Koalicja Obywatelska
+  - nazwa: Sosnowski Radosław Artur
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Szczegielniak Tomasz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Tkacz Łukasz
+    klub: Koalicja Obywatelska
+  - nazwa: Wasilewski Witold
+    klub: Prawo i Sprawiedliwość
+  ochota:
+  - nazwa: Barycki Lech
+    klub: Koalicja Obywatelska
+  - nazwa: Cao Hong Vinh
+    klub: Koalicja Obywatelska
+  - nazwa: Ciechomska-Sołtyk Małgorzata
+    klub: Koalicja Obywatelska
+  - nazwa: Domeradzka Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Gawryś Łukasz
+    klub: Niezrzeszeni
+  - nazwa: Jończyk Jerzy
+    klub: Niezrzeszeni
+  - nazwa: Kaczprzak Nikodem
+    klub: Koalicja Obywatelska
+  - nazwa: Kałłaur Urszula
+    klub: Razem / Wspólne Jutro / Miasto Jest Nasze
+  - nazwa: Kończykowski Andrzej
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Król Cezary
+    klub: Zawsze z Ochotą
+  - nazwa: Kurzawa Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Kwaśniewski Łukasz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Laszczkowska Barbara
+    klub: Zawsze z Ochotą
+  - nazwa: Mospan Jeremi
+    klub: Razem / Wspólne Jutro / Miasto Jest Nasze
+  - nazwa: Mróz Sylwia
+    klub: Koalicja Obywatelska
+  - nazwa: Nowakowska Magdalena
+    klub: Razem / Wspólne Jutro / Miasto Jest Nasze
+  - nazwa: Pluta Jan
+    klub: Koalicja Obywatelska
+  - nazwa: Poręba Mira
+    klub: Koalicja Obywatelska
+  - nazwa: Stegienka Dorota
+    klub: Zawsze z Ochotą
+  - nazwa: Szwed Aleksandra
+    klub: Koalicja Obywatelska
+  - nazwa: Szymańska Anita
+    klub: Koalicja Obywatelska
+  - nazwa: Wojciechowski Krzysztof
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Żuk Małgorzata
+    klub: Prawo i Sprawiedliwość
+  praga-polnoc:
+  - nazwa: Borowski Mariusz
+    klub: Porozumienie dla Pragi / Nowa Lewica / Miasto Jest Nasze
+  - nazwa: Ciepieńko Kamil
+    klub: Kocham Pragę
+  - nazwa: Domańska Barbara
+    klub: Kocham Pragę
+  - nazwa: Dąbrowski Marcin
+    klub: Koalicja Obywatelska
+  - nazwa: Grudzień Wanda
+    klub: Porozumienie dla Pragi / Nowa Lewica / Miasto Jest Nasze
+  - nazwa: Jankowska Katarzyna
+    klub: Koalicja Obywatelska
+  - nazwa: Jarzębska Hanna
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Kazanecki Robert
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Lisiecki Michał
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Lisiecki Tadeusz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Michalski Krzysztof
+    klub: Porozumienie dla Pragi / Nowa Lewica / Miasto Jest Nasze
+  - nazwa: Nastula Wojciech
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Piasecki Jakub
+    klub: Porozumienie dla Pragi / Nowa Lewica / Miasto Jest Nasze
+  - nazwa: Siatkowska-Luśtyk Karolina
+    klub: Porozumienie dla Pragi / Nowa Lewica / Miasto Jest Nasze
+  - nazwa: Skibińska Joanna
+    klub: Koalicja Obywatelska
+  - nazwa: Sondij Patrycja
+    klub: Koalicja Obywatelska
+  - nazwa: Sowa Andrzej
+    klub: Kocham Pragę
+  - nazwa: Stępień Krzysztof
+    klub: Koalicja Obywatelska
+  - nazwa: Szyszko Karol
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Urbańska Katarzyna
+    klub: Koalicja Obywatelska
+  - nazwa: Wachowicz Jacek
+    klub: Kocham Pragę
+  - nazwa: Wróblewska Antonina
+    klub: Porozumienie dla Pragi / Nowa Lewica / Miasto Jest Nasze
+  praga-poludnie:
+  - nazwa: Bartosińska Irena
+    klub: Koalicja Obywatelska
+  - nazwa: Borkowski Marek
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Błotny Michał
+    klub: Koalicja Obywatelska
+  - nazwa: Ciukta Kinga
+    klub: Koalicja Obywatelska
+  - nazwa: Domańska Inga
+    klub: Lewica / Razem / Miasto Jest Nasze
+  - nazwa: Dębińska Żytkiewicz Anna
+    klub: Koalicja Obywatelska
+  - nazwa: Jankowski Adam
+    klub: Koalicja Obywatelska
+  - nazwa: Kierył Justyna
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Klimont-Bodzińska Aleksandra
+    klub: Koalicja Obywatelska
+  - nazwa: Krakowiak-Pacholska Anna
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Kujawa Wiktoria
+    klub: Koalicja Obywatelska
+  - nazwa: Manarczyk Bożena
+    klub: Koalicja Obywatelska
+  - nazwa: Migas Robert
+    klub: Lewica / Razem / Miasto Jest Nasze
+  - nazwa: Nowak Sylwester
+    klub: Koalicja Obywatelska
+  - nazwa: Olszewska Katarzyna
+    klub: Koalicja Obywatelska
+  - nazwa: Podgórzak Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Robaszewska Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Rynkiewicz Małgorzata
+    klub: Koalicja Obywatelska
+  - nazwa: Serzysko Grażyna
+    klub: Koalicja Obywatelska
+  - nazwa: Spyrka Dorota
+    klub: Lewica / Razem / Miasto Jest Nasze
+  - nazwa: Szabłowski Paweł
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Terlecka Mirosława
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Wieremiejczyk Michał
+    klub: Koalicja Obywatelska
+  - nazwa: Wysocki Krzysztof
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Zalewski Paweł
+    klub: Prawo i Sprawiedliwość
+  rembertow:
+  - nazwa: Chmielewska Marta
+    klub: Koalicja Obywatelska
+  - nazwa: Filipowicz Ewa
+    klub: Koalicja Obywatelska
+  - nazwa: Iwański Daniel
+    klub: Koalicja Obywatelska
+  - nazwa: Jarzęcki Marek
+    klub: Klub Radnych Forum dla Rembertów
+  - nazwa: Kowalska Izabela
+    klub: Rembertów Bezpośrednio
+  - nazwa: Melak Józef
+    klub: Niezrzeszeni
+  - nazwa: Olszewska Lidia
+    klub: Koalicja Obywatelska
+  - nazwa: Podczaska Magdalena
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Prasek Adam
+    klub: Rembertów Bezpośrednio
+  - nazwa: Płonka Marcin
+    klub: Rembertów Bezpośrednio
+  - nazwa: Skok Marta
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Skorupa Kamil
+    klub: Koalicja Obywatelska
+  - nazwa: Staruch Kamil
+    klub: Rembertów Bezpośrednio
+  - nazwa: Trzaskacz Barbara
+    klub: Koalicja Obywatelska
+  - nazwa: Wosztyl Artur
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Zawiślak Andrzej
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Zietek Marcin
+    klub: Niezrzeszeni
+  srodmiescie:
+  - nazwa: Cechowska Katarzyna
+    klub: Koalicja Obywatelska
+  - nazwa: Chojnowski Wojciech Maciej
+    klub: Prawo i Sprawiedliwość
+    aliasy:
+    - Chojnowski Wojciech
+    - Chojnowski Maciej
+    - Chojnowski Maciej Wojciech
+  - nazwa: Folta Anna
+    klub: Razem / Miasto Jest Nasze / Wspólne Jutro
+  - nazwa: Górski Krzysztof
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Kałuska-Bolek Anna
+    klub: Koalicja Obywatelska
+  - nazwa: Klimkiewicz Julia
+    klub: Razem / Miasto Jest Nasze / Wspólne Jutro
+  - nazwa: Krawczyński Wiesław
+    klub: Niezrzeszeni
+  - nazwa: Magdzińska Katarzyna
+    klub: Koalicja Obywatelska
+  - nazwa: Martofel Paweł
+    klub: Koalicja Obywatelska
+  - nazwa: Nowak Alicja
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Piasecka Joanna
+    klub: Koalicja Obywatelska
+  - nazwa: Piotrowska Zofia
+    klub: Razem / Miasto Jest Nasze / Wspólne Jutro
+  - nazwa: Rogólski Grzegorz
+    klub: Koalicja Obywatelska
+  - nazwa: Rolnik Marcin
+    klub: Koalicja Obywatelska
+  - nazwa: Salach Piotr
+    klub: Koalicja Obywatelska
+  - nazwa: Suchecki Krystian
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Szulczewska Hanna
+    klub: Koalicja Obywatelska
+  - nazwa: Tyszka Bartłomiej
+    klub: Koalicja Obywatelska
+  - nazwa: Wielowieyska Anna
+    klub: Koalicja Obywatelska
+  - nazwa: Woźniak Tomasz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Zimmermann Julia
+    klub: Razem / Miasto Jest Nasze / Wspólne Jutro
+  - nazwa: Łopińska Helena
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Żebrowska Małgorzata
+    klub: Koalicja Obywatelska
+  targowek:
+  - nazwa: Bittel Andrzej
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Borczyńska Marta
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Ciastek Jadwiga
+    klub: Koalicja Obywatelska
+  - nazwa: Duczman Jacek
+    klub: Niezrzeszeni
+  - nazwa: Dąbrowski Andrzej
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Godlewska Agnieszka
+    klub: Koalicja Obywatelska
+  - nazwa: Golec Grzegorz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Harasim Witold
+    klub: Koalicja Obywatelska
+  - nazwa: Jamiński Michał
+    klub: Koalicja Obywatelska
+  - nazwa: Kalinowska Katarzyna
+    klub: Koalicja Obywatelska
+  - nazwa: Kiljańczyk Joanna
+    klub: Koalicja Obywatelska
+  - nazwa: Krasa Edyta
+    klub: Koalicja Obywatelska
+  - nazwa: Maciejczuk Kamil
+    klub: Niezrzeszeni
+  - nazwa: Miskiewicz Jolanta
+    klub: Koalicja Obywatelska
+  - nazwa: Mroczek Joanna
+    klub: Koalicja Obywatelska
+  - nazwa: Rucyk Justyna
+    klub: Koalicja Obywatelska
+  - nazwa: Skłodowski Marcin
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Suchocki Rafał
+    klub: Niezrzeszeni
+  - nazwa: Szajkowski Bartosz
+    klub: Koalicja Obywatelska
+  - nazwa: Waszczak Marek
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Winter Bożena
+    klub: Niezrzeszeni
+  - nazwa: Wojszcz Joanna
+    klub: Koalicja Obywatelska
+  - nazwa: Wyczółkowska Aneta
+    klub: Koalicja Obywatelska
+  - nazwa: Wąsik Jakub
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Zieliński Norbert
+    klub: Koalicja Obywatelska
+  ursus:
+  - nazwa: Bąkowski Karol
+    klub: Bezpieczny i Zielony Ursus
+  - nazwa: Cegiełka Krzysztof
+    klub: Stowarzyszenie Obywatelskie w Ursusie
+  - nazwa: Chmielewski Adam
+    klub: Stowarzyszenie Obywatelskie w Ursusie
+  - nazwa: Daukszewicz Krzysztof
+    klub: Bezpieczny i Zielony Ursus
+  - nazwa: Dilis Paweł
+    klub: Stowarzyszenie Obywatelskie w Ursusie
+  - nazwa: Dratkiewicz Stanisław
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Faliszewski Robert
+    klub: Koalicja Obywatelska
+  - nazwa: Grylak Dariusz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Kacprzyk Dawid
+    klub: Koalicja Obywatelska
+  - nazwa: Kraśniewicz Dariusz
+    klub: Stowarzyszenie Obywatelskie w Ursusie
+  - nazwa: Krzemień Wiesław
+    klub: Stowarzyszenie Obywatelskie w Ursusie
+  - nazwa: Kurzyńska Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Maj Agnieszka
+    klub: Koalicja Obywatelska
+  - nazwa: Markowski Kazimierz
+    klub: Koalicja Obywatelska
+  - nazwa: Mucha Marek
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Nejman Łukasz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Pastor Dariusz
+    klub: Koalicja Obywatelska
+  - nazwa: Pełka Piotr
+    klub: Koalicja Obywatelska
+  - nazwa: Puchalski Grzegorz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Smereczyński Paweł
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Sowińska Karolina
+    klub: Bezpieczny i Zielony Ursus
+  - nazwa: Tokarska Joanna
+    klub: Koalicja Obywatelska
+  - nazwa: Więckowska Aleksandra
+    klub: Koalicja Obywatelska
+  - nazwa: Łączykowska Magdalena
+    klub: Koalicja Obywatelska
+  ursynow:
+  - nazwa: Antosiuk Maciej
+    klub: Projekt Ursynów
+  - nazwa: Antosiuk Piotr
+    klub: Projekt Ursynów
+  - nazwa: Bartosik Michał
+    klub: Koalicja Obywatelska
+  - nazwa: Błaszczyk Łukasz
+    klub: Projekt Ursynów
+  - nazwa: Górna Olga
+    klub: Koalicja Obywatelska
+  - nazwa: Kietlińska Mariola
+    klub: Koalicja Obywatelska
+  - nazwa: Krasowski Tomasz
+    klub: Koalicja Obywatelska
+  - nazwa: Kupiecka Halina
+    klub: Koalicja Obywatelska
+  - nazwa: Kwiatkowska Bożena
+    klub: Koalicja Obywatelska
+  - nazwa: Lenarczyk Paweł
+    klub: Niezrzeszeni
+  - nazwa: Mackiewicz Maciej
+    klub: Projekt Ursynów
+  - nazwa: Malesa Krystian
+    klub: Koalicja Obywatelska
+  - nazwa: Mioduszewska Karolina Anna
+    klub: Koalicja Obywatelska
+    aliasy:
+    - Mioduszewska Karolina
+  - nazwa: Nowocień Paweł
+    klub: Niezrzeszeni
+  - nazwa: Pająk-Czech Agnieszka
+    klub: Koalicja Obywatelska
+  - nazwa: Pomianowski Antoni
+    klub: Projekt Ursynów
+  - nazwa: Rojewski Mateusz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Sieradz Tomasz
+    klub: Koalicja Obywatelska
+  - nazwa: Sikorska Alicja
+    klub: Koalicja Obywatelska
+  - nazwa: Szadowiak Marcin
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Zięciak Ryszard
+    klub: Koalicja Obywatelska
+  wawer:
+  - nazwa: Buczyńska Joanna Małgorzata
+    klub: Koalicja Obywatelska
+  - nazwa: Czerwonka Rafał
+    klub: Razem dla Wawra
+  - nazwa: Godlewski Dariusz
+    klub: Niezrzeszeni
+  - nazwa: Grzegorczyk Piotr
+    klub: Razem dla Wawra
+  - nazwa: Gójski Zdzisław
+    klub: Niezrzeszeni
+  - nazwa: Jeziorski Łukasz
+    klub: Koalicja Obywatelska
+  - nazwa: Konarska Monika
+    klub: Koalicja Obywatelska
+  - nazwa: Kroszczyńska-Gorbatowska Helena
+    klub: Koalicja Obywatelska
+  - nazwa: Kurpios Marcin
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Nałęcz Tomasz
+    klub: Koalicja Obywatelska
+  - nazwa: Nożykowska Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Pasierbska Olga
+    klub: Razem dla Wawra
+  - nazwa: Popiołek Jerzy
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Wasiewicz Mikołaj
+    klub: Koalicja Obywatelska
+  - nazwa: Wojda Paweł
+    klub: Koalicja Obywatelska
+  - nazwa: Wolf-Jedynak Izabella
+    klub: Niezrzeszeni
+  - nazwa: Wróblewska Kornelia
+    klub: Koalicja Obywatelska
+  - nazwa: Wójcik Agnieszka
+    klub: Koalicja Obywatelska
+  - nazwa: Żebrowski Michał Tomasz
+    klub: Koalicja Obywatelska
+  wesola:
+  - nazwa: Bany Grażyna
+    klub: Razem dla Wesołej
+  - nazwa: Bańburski Tomasz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Bochenczyk Halina
+    klub: Koalicyjny Klub Radnych
+  - nazwa: Bąbik Hanna
+    klub: Koalicja Obywatelska
+  - nazwa: Ciupak Arkadiusz
+    klub: Koalicja Obywatelska
+  - nazwa: Cybulska-Przesław Lidia
+    klub: Koalicja Obywatelska
+  - nazwa: Markowska Katarzyna
+    klub: Razem dla Wesołej
+  - nazwa: Nowosielska Elżbieta
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Piórkowska Karolina
+    klub: Razem dla Wesołej
+  - nazwa: Rusnarczyk Przemysław
+    klub: Koalicja Obywatelska
+  - nazwa: Winiarski Leszek
+    klub: Koalicyjny Klub Radnych
+  - nazwa: Wojciechowicz Karolina
+    klub: Koalicja Obywatelska
+  - nazwa: Wojenka Marcin
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Zaremba Małgorzata
+    klub: Prawo i Sprawiedliwość
+    aliasy:
+    - Małgorzata Zaremba
+  - nazwa: Zieliński Hubert
+    klub: Koalicyjny Klub Radnych
+  - nazwa: Żarnoch Maciej
+    klub: Koalicja Obywatelska
+  wilanow:
+  - nazwa: Czarnecki Paweł
+    klub: Koalicja Obywatelska
+  - nazwa: Drewniak Anna
+    klub: Niezrzeszeni
+  - nazwa: Grudzińska Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Górnicki Mateusz
+    klub: Koalicja Obywatelska
+  - nazwa: Jałocha Agnieszka
+    klub: Koalicja Obywatelska
+  - nazwa: Kopeć Izabela
+    klub: Koalicja Obywatelska
+  - nazwa: Kozera Patrycja
+    klub: Koalicja Obywatelska
+  - nazwa: Kość Daniel
+    klub: Niezrzeszeni
+  - nazwa: Krzyżanowski Rafał
+    klub: Koalicja Obywatelska
+  - nazwa: Królak Hubert
+    klub: Koalicja Obywatelska
+  - nazwa: Kuszłejko Tomasz
+    klub: Niezrzeszeni
+  - nazwa: Laskowska Bożena
+    klub: Koalicja Obywatelska
+  - nazwa: Mikucki Piotr
+    klub: Koalicja Obywatelska
+  - nazwa: Muszyńska Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Puchalska Ewa
+    klub: Koalicja Obywatelska
+  - nazwa: Skolimowska Olga
+    klub: Koalicja Obywatelska
+  - nazwa: Szymański Paweł
+    klub: Niezrzeszeni
+  - nazwa: Szymański Przemysław Michał
+    klub: Koalicja Obywatelska
+  - nazwa: Włodarska-Sęk Urszula
+    klub: Koalicja Obywatelska
+  - nazwa: Zygańska Danuta
+    klub: Koalicja Obywatelska
+  wlochy:
+  - nazwa: Bauer Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Berłowska Halina Teresa
+    klub: Koalicja Obywatelska
+  - nazwa: Bulwan Szymon
+    klub: Wspólnota Mieszkańców Dzielnicy Włochy
+  - nazwa: Chwiałkowska Iwona
+    klub: Koalicja Obywatelska
+  - nazwa: Ciekańska Sylwia Barbara
+    klub: Niezrzeszeni
+  - nazwa: Czapla Mariusz
+    klub: Koalicja Obywatelska
+  - nazwa: Dziewulska Katarzyna
+    klub: Koalicja Obywatelska
+  - nazwa: Hausman Michał
+    klub: Koalicja Obywatelska
+  - nazwa: Ignatowska Olga
+    klub: Wspólnota Mieszkańców Dzielnicy Włochy
+  - nazwa: Jarosz Łukasz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Kowaliszyn Jerzy
+    klub: Niezrzeszeni
+  - nazwa: Piliński Sebastian Piotr
+    klub: Wspólnota Mieszkańców Dzielnicy Włochy
+  - nazwa: Pisarek Tomasz
+    klub: Wspólnota Mieszkańców Dzielnicy Włochy
+  - nazwa: Siddique-Olesiejuk Mahbub
+    klub: Koalicja Obywatelska
+  - nazwa: Siek Adam
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Sosnowski Radosław Tadeusz
+    klub: Wspólnota Mieszkańców Dzielnicy Włochy
+  - nazwa: Tarka Hanna
+    klub: Koalicja Obywatelska
+  - nazwa: Tomaszewski Mateusz
+    klub: Koalicja Obywatelska
+  - nazwa: Wojdalski Janusz Andrzej
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Załęski Mateusz
+    klub: Koalicja Obywatelska
+  - nazwa: Zgagowska Małgorzata
+    klub: Prawo i Sprawiedliwość
+  wola:
+  - nazwa: Chrzanowska Edyta
+    klub: Koalicja Obywatelska
+  - nazwa: Gawryś Konrad Andrzej
+    klub: Koalicja Obywatelska
+  - nazwa: Giemza Kamil
+    klub: Koalicja Obywatelska
+  - nazwa: Gosiewska Juliana
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Grzelak Aleksandra Marta
+    klub: Koalicja Obywatelska
+  - nazwa: Grzelak Anna Magdalena
+    klub: Niezrzeszeni
+  - nazwa: Hoffman Marcin
+    klub: Koalicja Obywatelska
+  - nazwa: Huszno Magdalena
+    klub: Koalicja Obywatelska
+  - nazwa: Jankowski Karol
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Jurkiewicz Kamil Piotr
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Kociszewski Kamil
+    klub: Niezrzeszeni
+  - nazwa: Kozłowska Aleksandra Marta
+    klub: Koalicja Obywatelska
+  - nazwa: Kubicki Bartłomiej
+    klub: Koalicja Obywatelska
+  - nazwa: Kuliński Mateusz Wojciech
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Kwiatkowska Agnieszka Katarzyna
+    klub: Koalicja Obywatelska
+  - nazwa: Kęcik-Staniszewska Urszula
+    klub: Koalicja Obywatelska
+  - nazwa: Lewandowski Jarosław
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Makowiecka Dorota Agata
+    klub: Niezrzeszeni
+  - nazwa: Mieszczyński Łukasz Paweł
+    klub: Koalicja Obywatelska
+  - nazwa: Piekarniak Aleksandra
+    klub: Niezrzeszeni
+  - nazwa: Piątkowska Jolanta Marianna
+    klub: Koalicja Obywatelska
+  - nazwa: Pruszczyńska Agata
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Puścian Dariusz Jan
+    klub: Koalicja Obywatelska
+  - nazwa: Rudziak-Tałałaj Anna
+    klub: Koalicja Obywatelska
+  - nazwa: Widenka Ewa
+    klub: Koalicja Obywatelska
+  zoliborz:
+  - nazwa: Buława Adam
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Cichecka Joanna
+    klub: Żoliborz Ma Głos!
+  - nazwa: Hlebowicz Grzegorz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Janiak Maria
+    klub: Żoliborz Ma Głos!
+  - nazwa: Jasionowski Wiktor
+    klub: Koalicja Obywatelska
+  - nazwa: Jędrzejczyk Barbara
+    klub: Miasto Jest Nasze
+  - nazwa: Klejn Dorota
+    klub: Koalicja Obywatelska
+  - nazwa: Krajewski Michał
+    klub: Koalicja Obywatelska
+  - nazwa: Krasnodębska Anna
+    klub: Miasto Jest Nasze
+  - nazwa: Kurowska Monika
+    klub: Koalicja Obywatelska
+  - nazwa: Michałowski Tomasz
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Müller Tadeusz
+    klub: Żoliborz Ma Głos!
+  - nazwa: Ostrowski Łukasz
+    klub: Niezrzeszeni
+  - nazwa: Porębski Łukasz
+    klub: Miasto Jest Nasze
+  - nazwa: Rapacka Donata
+    klub: Koalicja Obywatelska
+  - nazwa: Rudnicki Marcin
+    klub: Koalicja Obywatelska
+  - nazwa: Rychter Izabela
+    klub: Koalicja Obywatelska
+  - nazwa: Smoczny Konrad
+    klub: Miasto Jest Nasze
+  - nazwa: Zasada Wysocka Beata
+    klub: Prawo i Sprawiedliwość
+  - nazwa: Ziemiańska Klaudia
+    klub: Koalicja Obywatelska
+  - nazwa: Zjawińska Jolanta
+    klub: Żoliborz Ma Głos!
+  - nazwa: Świeżawska Anna
+    klub: Koalicja Obywatelska
