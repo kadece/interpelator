@@ -11,7 +11,7 @@ function makeEl(id) {
   const classes = new Set();
   const el = {
     id, dataset: {}, style: {}, value: '', textContent: '', innerHTML: '',
-    children: [],
+    children: [], hidden: false, open: false,
     classList: {
       add: c => classes.add(c),
       remove: c => classes.delete(c),
@@ -19,17 +19,19 @@ function makeEl(id) {
       contains: c => classes.has(c),
     },
     addEventListener: (ev, fn) => { (listeners[ev] = listeners[ev] || []).push(fn); },
-    dispatch: ev => (listeners[ev] || []).forEach(fn => fn()),
+    dispatch: (ev, arg) => (listeners[ev] || []).forEach(fn => fn(arg)),
     appendChild: c => el.children.push(c),
     querySelectorAll: sel => {
-      if (sel === '.chip') return el.children.filter(c => c.isChip);
+      if (sel === '.chip') return el.children.filter(c => c.isChip || c.className === 'chip');
       return [];
     },
   };
   return el;
 }
 
-const ids = ['q', 'f-klub', 'f-typ', 'f-status', 'f-radny', 'f-od', 'f-do', 'clear', 'count', 'list', 'stan'];
+const ids = ['q', 'f-klub', 'f-typ', 'f-status', 'f-radny', 'f-od', 'f-do', 'clear', 'count', 'list', 'stan',
+  'stats', 'stats-sum', 'stats-body', 'chart-time', 'chart-time-axis', 'chart-klub', 'chart-radny',
+  'radny-all', 'radny-sub', 'tip'];
 const els = {};
 ids.forEach(id => { els[id] = makeEl(id); });
 // statyczne chipy rodzaju/statusu z szablonu
@@ -84,5 +86,53 @@ setTimeout(() => {
   els.clear.dispatch('click');
   assert.strictEqual(els.count.textContent, `${total} z ${total} pism`, 'po wyczyszczeniu');
 
-  console.log('OK: render, filtry (status, szukanie), czyszczenie — wszystko dziala (' + total + ' pism)');
+  // 5. podsumowanie statystyk (takze przy zwinietym panelu)
+  const answered = dane.dokumenty.filter(d => d.status === 'udzielono').length;
+  const pct = Math.round(100 * answered / total);
+  assert.strictEqual(els['stats-sum'].textContent, `· ${total} pism, ${pct}% z odpowiedzią`,
+    'podsumowanie statystyk: ' + els['stats-sum'].textContent);
+
+  // 6. rozwiniecie panelu statystyk renderuje wykresy
+  els.stats.open = true;
+  els.stats.dispatch('toggle');
+  assert.ok(els['chart-time'].innerHTML.includes('data-month'), 'wykres czasu ma kolumny');
+  assert.ok(els['chart-klub'].innerHTML.includes('bar-row'), 'wykres klubow ma slupki');
+  assert.ok(els['chart-radny'].innerHTML.includes('bar-row'), 'wykres radnych ma slupki');
+
+  const countBy = key => {
+    const c = {};
+    dane.dokumenty.forEach(d => { const v = d[key]; if (v) c[v] = (c[v] || 0) + 1; });
+    return c;
+  };
+  const kluby = countBy('klub');
+  const topKlub = Object.keys(kluby).sort((a, b) => kluby[b] - kluby[a])[0];
+  assert.ok(els['chart-klub'].innerHTML.includes('data-value="' + topKlub.replace(/"/g, '&quot;') + '"'),
+    'wyres klubow zawiera najliczniejszy klub: ' + topKlub);
+  const radni = countBy('radny');
+  const nRadnych = Object.keys(radni).length;
+  const barsRadny = (els['chart-radny'].innerHTML.match(/class="bar-row"/g) || []).length;
+  assert.strictEqual(barsRadny, Math.min(10, nRadnych), 'wykres radnych: top 10');
+  assert.strictEqual(els['radny-all'].hidden, nRadnych <= 10, 'przycisk "wszyscy radni" widoczny tylko przy >10');
+
+  // 7. klik w slupek klubu zawęża filtr i synchronizuje chip
+  const row = { getAttribute: n => ({ 'data-key': 'klub', 'data-value': topKlub })[n] };
+  els['stats-body'].dispatch('click', { target: { closest: sel => (sel === '.bar-row' ? row : null) } });
+  assert.strictEqual(els.count.textContent, `${kluby[topKlub]} z ${total} pism`, 'klik w slupek klubu: ' + els.count.textContent);
+  const chipKlub = els['f-klub'].children.find(c => c.dataset.value === topKlub);
+  assert.ok(chipKlub.classList.contains('active'), 'chip klubu zsynchronizowany po kliknieciu w statystyke');
+  // klik ponowny odfiltrowuje
+  els['stats-body'].dispatch('click', { target: { closest: sel => (sel === '.bar-row' ? row : null) } });
+  assert.strictEqual(els.count.textContent, `${total} z ${total} pism`, 'ponowny klik zdejmuje filtr klubu');
+
+  // 8. klik w kolumne miesiaca ustawia filtr dat
+  const months = dane.dokumenty.map(d => (d.data || '').slice(0, 7)).filter(Boolean).sort();
+  const month = months[0];
+  const expectedMonth = dane.dokumenty.filter(d => (d.data || '').slice(0, 7) === month).length;
+  const col = { getAttribute: n => (n === 'data-month' ? month : null) };
+  els['stats-body'].dispatch('click', { target: { closest: sel => (sel === '.col' ? col : null) } });
+  assert.strictEqual(els['f-od'].value, month, 'klik w miesiac ustawia od');
+  assert.strictEqual(els['f-do'].value, month, 'klik w miesiac ustawia do');
+  assert.strictEqual(els.count.textContent, `${expectedMonth} z ${total} pism`, 'filtr miesiaca: ' + els.count.textContent);
+
+  console.log('OK: render, filtry, statystyki (podsumowanie, wykresy, klik=węższy filtr) — wszystko dziala (' + total + ' pism)');
 }, 50);

@@ -58,6 +58,14 @@ def test_parse_list_page_full_pola():
     assert second["status"] == "udzielono"
 
 
+def test_szablon_dzielnicy_ma_modul_statystyk():
+    """Strona dzielnicy ma blok statystyk jak widok Rady Warszawy."""
+    html = (config.REPO_ROOT / "templates" / "dzielnica.html").read_text(encoding="utf-8")
+    for element_id in ("stats", "stats-sum", "stats-body", "chart-time", "chart-klub",
+                       "chart-radny", "radny-all", "tip"):
+        assert 'id="%s"' % element_id in html, element_id
+
+
 def test_parse_list_page_full_pomija_obce_linki():
     html = LIST_HTML + '<li class="search-entry-list-item"><a href="https://example.pl/inny">x</a></li>'
     _, docs = dzielnice.parse_list_page_full(html, "/web/test/-/")

@@ -11,7 +11,9 @@ Nagłówek „Interpelator” ma dwa przyciski:
 - **Rada Warszawy** (`index.html`) — mapa interpelacji Rady m.st. Warszawy,
 - **Rady Dzielnic** (`dzielnice.html`) — index 18 dzielnic oraz przeglądarki
   pism per dzielnica (`dzielnice/<slug>/`: filtry klub/rodzaj/status/radny/daty,
-  linki do BIP; punkty na mapie dojdą po OCR).
+  linki do BIP; punkty na mapie dojdą po OCR). Strony dzielnic mają moduł
+  statystyk jak Rada Warszawy: pisma w czasie, klub, radny — liczone dla pism
+  pasujących do filtrów, klik w słupek zawęża filtr.
 
 ### Dane rad dzielnic
 
