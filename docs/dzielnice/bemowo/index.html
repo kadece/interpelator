@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interpelator — Rada Dzielnicy Bemowo</title>
+<meta name="description" content="Interpelacje i zapytania radnych Rady Dzielnicy Bemowo (kadencja 2024–2029): przeglądarka pism z filtrami i linkami do BIP.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Interpelator — Rada Dzielnicy Bemowo">
+<meta property="og:description" content="Interpelacje i zapytania radnych Rady Dzielnicy Bemowo (kadencja 2024–2029).">
+<link rel="canonical" href="https://interpelator.daukszu.pl/dzielnice/bemowo/">
+<meta property="og:url" content="https://interpelator.daukszu.pl/dzielnice/bemowo/">
+<link rel="stylesheet" href="../../mapa.css?v=24143d356d">
+</head>
+<body class="static-body">
+<div class="static-page dz-page">
+  <header class="static-head">
+    <h1>Interpelator</h1>
+    <nav class="site-nav" aria-label="Wybór rady">
+      <a class="site-nav-btn" href="../../index.html">Rada Warszawy</a>
+      <a class="site-nav-btn active" href="../index.html" aria-current="page">Rady Dzielnic</a>
+    </nav>
+    <p class="sub"><a href="../index.html">Rady Dzielnic</a> / Rada Dzielnicy Bemowo · kadencja 2024–2029 · <span id="stan">…</span></p>
+  </header>
+
+  <main class="static-card">
+    <section class="filters" aria-label="Filtry">
+      <input id="q" type="search" placeholder="Szukaj: temat, radny, numer…" aria-label="Szukaj">
+
+      <fieldset class="group">
+        <legend>Klub</legend>
+        <div class="chips chips-small" id="f-klub"></div>
+      </fieldset>
+
+      <fieldset class="group">
+        <legend>Rodzaj</legend>
+        <div class="chips" id="f-typ">
+          <button type="button" class="chip" data-value="interpelacja">interpelacja</button>
+          <button type="button" class="chip" data-value="zapytanie">zapytanie</button>
+          <button type="button" class="chip" data-value="wniosek">wniosek</button>
+        </div>
+      </fieldset>
+
+      <fieldset class="group">
+        <legend>Odpowiedź</legend>
+        <div class="chips" id="f-status">
+          <button type="button" class="chip" data-value="udzielono">udzielona</button>
+          <button type="button" class="chip" data-value="nie udzielono">bez odpowiedzi</button>
+        </div>
+      </fieldset>
+
+      <div class="row">
+        <label class="field">Radny
+          <select id="f-radny"><option value="">wszyscy</option></select>
+        </label>
+      </div>
+      <div class="row">
+        <label class="field">Od <input type="month" id="f-od"></label>
+        <label class="field">Do <input type="month" id="f-do"></label>
+      </div>
+      <button type="button" class="link" id="clear">Wyczyść filtry</button>
+    </section>
+
+    <p class="count" id="count" aria-live="polite">Wczytywanie…</p>
+    <ol class="list" id="list"></ol>
+    <p class="dz-note">Punkty na mapie pojawią się po przetworzeniu skanów (OCR) — trwa to partiami.
+    Każde pismo linkuje do oryginału w BIP, który jest rozstrzygający.</p>
+  </main>
+
+  <footer class="static-foot">
+    Serwis nieoficjalny. Dane z <a href="https://bip.warszawa.pl" rel="noopener" target="_blank">BIP m.st. Warszawy</a>, aktualizowane automatycznie.
+  </footer>
+</div>
+<script>window.DZIELNICA_SLUG = "bemowo";</script>
+<script src="../../dzielnice.js?v=24143d356d"></script>
+</body>
+</html>
