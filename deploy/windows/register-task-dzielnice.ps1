@@ -25,8 +25,11 @@ $action = New-ScheduledTaskAction -Execute "wscript.exe" -Argument "`"$Vbs`" $vb
 # "co miesiac" = trigger jednorazowy z powtarzaniem co 30 dni, start w wybrany dzien miesiaca
 $start = Get-Date -Hour ($At.Split(":")[0]) -Minute ($At.Split(":")[1]) -Second 0
 while ($start.Day -ne $Day -or $start -le (Get-Date)) { $start = $start.AddDays(1) }
+# Uwaga: [TimeSpan]::MaxValue generuje Duration=P99999999DT23H59M59S, ktore Harmonogram
+# zadan odrzuca (0x80041318 - wartosc spoza zakresu XML). 3650 dni (10 lat) przechodzi;
+# zadanie i tak rejestruje sie ponownie przy zmianie fazy OCR (README).
 $trigger = New-ScheduledTaskTrigger -Once -At $start `
-    -RepetitionInterval (New-TimeSpan -Days 30) -RepetitionDuration ([TimeSpan]::MaxValue)
+    -RepetitionInterval (New-TimeSpan -Days 30) -RepetitionDuration ([TimeSpan]::FromDays(3650))
 
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 4) `
     -MultipleInstances IgnoreNew -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
