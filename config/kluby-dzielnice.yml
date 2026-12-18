@@ -5,14 +5,14 @@
 # kadencji. Klucz = DOKLADNY zapis z BIP, wartosc = nazwa kanoniczna
 # pokazywana na stronie. Surowe dane w data/dzielnice/*.json zostaja
 # nietkniete; kanonikalizacja następuje przy budowie strony
-# (pipeline/kluby.py, wywolywana z _payload w pipeline/dzielnice.py).
+# (pipeline/kluby_dzielnice.py, wywolywana z _payload w pipeline/dzielnice.py).
 #
 # Wpisy wieloklubowe ("Klub A, Klub B") sa dzielone po ", " i kazda czesc
 # mapowana osobno — nie wymagaja wlasnych wpisow. Wyjatek: wartosc z
 # przecinkiem WEWNATRZ nazwy musi miec wpis w calosci (patrz nizej).
 #
 # Nowy, nieznany wariant przechodzi bez zmian i wypada w raporcie
-# (python -m pipeline.kluby raport) jako "DO ZMAPOWANIA".
+# (python -m pipeline.kluby_dzielnice raport) jako "DO ZMAPOWANIA".
 
 mapowania:
   # --- Koalicja Obywatelska (warianty zapisu + literowki) ---
