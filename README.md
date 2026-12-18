@@ -134,12 +134,12 @@ To osobny moduł od `pipeline/kluby.py` (kluby Rady m.st. Warszawy).
 
 - Wpisy wieloklubowe („Klub A, Klub B") są dzielone po `", "` i mapowane
   częściami; wartość z przecinkiem wewnątrz nazwy ma wpis w całości.
-- Puste pole klubu pokazuje się jako „Nie podano" (nie utożsamiamy
-  automatycznie z niezrzeszonymi).
-- Świadomie NIEscalone wartości (osobne kluby, rzeczy do weryfikacji)
-  są w sekcji `pozostawione:` tego samego pliku — m.in. BiZU vs Stowarzyszenie
-  Obywatelskie w Ursusie, Razem dla Wawra vs Razem dla Wesołej, „Koalicyjny
-  Klub Radnych" (Wesoła), koniec klubu „Żoliborz Ma Głos!" (VIII 2025).
+- Puste pole klubu pokazuje się jako „Niezrzeszeni" (decyzja opiekuna).
+- Świadomie NIEscalone wartości są w sekcji `pozostawione:` tego samego
+  pliku — m.in. BiZU vs Stowarzyszenie Obywatelskie w Ursusie (osobne kluby),
+  Razem dla Wawra vs Razem dla Wesołej (różne dzielnice), „Żoliborz Ma Głos!"
+  (klub rozpadł się w VIII 2025 — zostaje jako historyczny), „Koalicyjny Klub
+  Radnych" (Wesoła) i „Forum dla Rembertów" (opiekun nie wie — bez zmian).
 - Raport scaleni i wartości do zmapowania: `python -m pipeline.kluby_dzielnice raport`.
   Test `test_pokrycie_wszystkich_wartosci_z_danych` wyłapuje nowe, nieznane
   warianty po każdym dobieraniu danych z BIP.

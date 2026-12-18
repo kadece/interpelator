@@ -31,6 +31,7 @@ mapowania:
   'Klub Radnych - Platforma. Nowoczesna. Koalicja Obywatelska': 'Koalicja Obywatelska'
   'Klub Radnych „Koalicja Obywatelska Platforma.Nowoczesna"': 'Koalicja Obywatelska'
   'Klub Radnych "Platforma.Nowoczesna Koalicja Obywatelska"': 'Koalicja Obywatelska'
+  'Platforma Obywatelska': 'Koalicja Obywatelska'
 
   # --- Prawo i Sprawiedliwość (warianty + literowka "I") ---
   'Klub radnych "Prawo i Sprawiedliwość"': 'Prawo i Sprawiedliwość'
@@ -52,6 +53,9 @@ mapowania:
   'Radni Niezrzeszeni': 'Niezrzeszeni'
   'Radny Niezrzeszony': 'Niezrzeszeni'
   'Radny niezrzeszony': 'Niezrzeszeni'
+  'Radni Niezależni': 'Niezrzeszeni'
+  'Radni niezrzeszeni w klubach': 'Niezrzeszeni'
+  'Nieprzypisane': 'Niezrzeszeni'
 
   # --- Miasto Jest Nasze (Mokotow, Zoliborz) ---
   'Klub Radnych "Miasto Jest Nasze"': 'Miasto Jest Nasze'
@@ -97,14 +101,9 @@ mapowania:
 
 # Wartosci swiadomie NIEscalane — zostaja dokladnie jak w BIP.
 # Klucz = surowy zapis, wartosc = komentarz / powod (widoczny w raporcie).
-# Czesc to decyzje do weryfikacji przez opiekuna projektu.
 pozostawione:
-  'Platforma Obywatelska': 'Bialoleka (4 pisma, VIII 2026) i Ursus (4, XII 2025) — wyglada na niechlujny zapis klubu KO; scalic z KO na slowo opiekuna'
-  'Nieprzypisane': 'Ochota, 1 pismo (2024-11-05) + 1 w wpisie wieloklubowym — niezrzeszony czy brak danych?'
-  'Radni niezrzeszeni w klubach': 'Wlochy, 7 pism — niejasna etykieta BIP'
-  'Radni Niezależni': 'Zoliborz, 4 pisma (IX 2025) — pojawiaja sie po koncu klubu Zoliborz Ma Glos! (VIII 2025)'
-  'Żoliborz Ma Głos!': 'Zoliborz — klub konczy sie 2025-08-21, a "niezrzeszony" zaczyna 2025-09-08; mozliwe rozwiazanie klubu, NIE scalac automatycznie'
-  'Koalicyjny Klub Radnych': 'Wesola, 8 pism (2024-06..2025-09) — nie wiadomo, która koalicja; czeka na info od opiekuna'
-  'Klub Radnych Forum dla Rembertów': 'Rembertow, 1 pismo (2025-11-26) — osobny klub czy zmiana nazwy Rembertow Bezposrednio?'
+  'Żoliborz Ma Głos!': 'Zoliborz — klub rozpadl sie w VIII 2025 (potwierdzone przez opiekuna); zostaje jako historyczny klub, pisma po rozpadzie sa juz jako Niezrzeszeni'
+  'Koalicyjny Klub Radnych': 'Wesola, 8 pism (2024-06..2025-09) — opiekun nie wie, która koalicja; zostaje bez zmian'
+  'Klub Radnych Forum dla Rembertów': 'Rembertow, 1 pismo (2025-11-26) — opiekun nie wie, czy to zmiana nazwy Rembertow Bezposrednio; zostaje bez zmian'
   'Stowarzyszenie Obywatelskie w Ursusie': 'Ursus — OSOBNY klub od Bezpiecznego i Zielonego Ursusu, nie scalac'
-  '': 'Puste pole klubu -> na stronie jako "Nie podano" (NIE utozsamiac z niezrzeszonymi; Wilanow 229 pism, Bialoleka wczesne pisma)'
+  '': 'Puste pole klubu -> Niezrzeszeni (decyzja opiekuna; Wilanow 229 pism, Bialoleka wczesne pisma)'

@@ -7,10 +7,18 @@ import pytest
 from pipeline import dzielnice, kluby_dzielnice
 
 
-def test_puste_pole_to_nie_podano():
-    assert kluby_dzielnice.canonical("") == "Nie podano"
-    assert kluby_dzielnice.canonical(None) == "Nie podano"
-    assert kluby_dzielnice.canonical("   ") == "Nie podano"
+def test_puste_pole_to_niezrzeszeni():
+    # Decyzja opiekuna: puste pole klubu = radni niezrzeszeni.
+    assert kluby_dzielnice.canonical("") == "Niezrzeszeni"
+    assert kluby_dzielnice.canonical(None) == "Niezrzeszeni"
+    assert kluby_dzielnice.canonical("   ") == "Niezrzeszeni"
+
+
+def test_decyzje_opiekuna():
+    assert kluby_dzielnice.canonical("Platforma Obywatelska") == "Koalicja Obywatelska"
+    assert kluby_dzielnice.canonical("Radni Niezależni") == "Niezrzeszeni"
+    assert kluby_dzielnice.canonical("Radni niezrzeszeni w klubach") == "Niezrzeszeni"
+    assert kluby_dzielnice.canonical("Nieprzypisane") == "Niezrzeszeni"
 
 
 def test_warianty_ko():

@@ -43,12 +43,13 @@ def load_mapping() -> dict:
 def canonical(raw) -> str:
     """Surowa wartosc pola 'klub' z BIP -> nazwa kanoniczna.
 
-    Puste pole -> "Nie podano". Wartosc bez wpisu w mapowaniu przechodzi
-    bez zmian (i wypada w raporcie jako kandydat do zmapowania).
+    Puste pole -> "Niezrzeszeni" (decyzja opiekuna projektu). Wartosc bez
+    wpisu w mapowaniu przechodzi bez zmian (i wypada w raporcie jako
+    kandydat do zmapowania).
     """
     value = (raw or "").strip()
     if not value:
-        return "Nie podano"
+        return "Niezrzeszeni"
     mapowania = load_mapping()["mapowania"]
     if value in mapowania:
         return mapowania[value]
