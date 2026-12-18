@@ -87,6 +87,26 @@ BIP (lista z filtrem kadencji, od daty z zakres.yml) → strony szczegółów (m
 
 Po każdym przebiegu `data/do_sprawdzenia.md` zawiera pisma z nierozpoznanym miejscem. Poprawki: `overrides.yml` albo `config/miejsca.yml`.
 
+## Harmonogram OCR (uzgodniony 2026-12-18)
+
+Budżet: 25 €/mies. (abonament Mistrala), z czego ~20 € na starsze pisma
+=> ~850 pism/mies. łącznie (dzielnice ~750 + miasto ~100–150).
+Kolejność: najpierw 2026, potem starsze lata — dla obu rad równolegle.
+Miasto 2026 jest już w całości po OCR; dzielnice czekają w całości.
+
+| Okres | Zakres | Jak |
+|---|---|---|
+| I–VII 2027 | dzielnice 2026 (5226 pism) | co miesiąc `python -m pipeline.dzielnice process --since 2026-01-01 --do 2026-12-31 --max-process 750` |
+| II–X 2027 | miasto: kroki 2–4 z `config/zakres.yml` (~1550 pism) | przesuń `od` w zakres.yml (2025-07-01, potem 2025-01-01, potem 2024-05-01) + `python -m pipeline.run --max-process 150` |
+| VIII 2027–II 2028 | dzielnice 2025 (4910 pism) | `process --since 2025-01-01 --do 2025-12-31 --max-process 750` |
+| III–IX 2028 | dzielnice 2024 (4568 pism) | `process --since 2024-01-01 --do 2024-12-31 --max-process 750` |
+
+Postęp co miesiąc: `python -m pipeline.dzielnice harmonogram --temp 850`.
+Pierwsza partia po wpisaniu `MISTRAL_API_KEY` do `secrets.env`: mała próbka
+(`--max-process 50`) do weryfikacji faktycznego kosztu na pismo, potem
+miesięczne partie wg tabeli. Automat tygodniowy miasta (`--nowsze-niz-dni 60`)
+działa niezależnie i nie rusza starych lat.
+
 ## Uruchomienie (Windows)
 
 ```powershell
