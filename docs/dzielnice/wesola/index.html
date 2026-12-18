@@ -11,7 +11,7 @@
 <meta property="og:description" content="Interpelacje i zapytania radnych Rady Dzielnicy Wesoła (kadencja 2024–2029).">
 <link rel="canonical" href="https://interpelator.daukszu.pl/dzielnice/wesola/">
 <meta property="og:url" content="https://interpelator.daukszu.pl/dzielnice/wesola/">
-<link rel="stylesheet" href="../../mapa.css?v=24143d356d">
+<link rel="stylesheet" href="../../mapa.css?v=b7af8ee58c">
 </head>
 <body class="static-body">
 <div class="static-page dz-page">
@@ -62,6 +62,21 @@
       <button type="button" class="link" id="clear">Wyczyść filtry</button>
     </section>
 
+    <details class="stats" id="stats">
+      <summary>Statystyki <span class="stats-sum" id="stats-sum"></span></summary>
+      <div class="stats-body" id="stats-body">
+        <p class="stats-note">Liczone dla pism pasujących do filtrów. Kliknij słupek, aby zawęzić filtr.</p>
+        <figure class="chart">
+          <figcaption>Pisma w czasie <span class="sub">· miesięcznie</span></figcaption>
+          <div class="cols" id="chart-time"></div>
+          <div class="cols-axis" id="chart-time-axis"></div>
+        </figure>
+        <figure class="chart"><figcaption>Klub</figcaption><div class="bars" id="chart-klub"></div></figure>
+        <figure class="chart"><figcaption>Radny <span class="sub" id="radny-sub">· 10 najaktywniejszych</span></figcaption><div class="bars" id="chart-radny"></div><button type="button" class="link" id="radny-all">Pokaż wszystkich radnych</button></figure>
+        <div class="tip" id="tip" role="tooltip" hidden></div>
+      </div>
+    </details>
+
     <p class="count" id="count" aria-live="polite">Wczytywanie…</p>
     <ol class="list" id="list"></ol>
     <p class="dz-note">Punkty na mapie pojawią się po przetworzeniu skanów (OCR) — trwa to partiami.
@@ -73,6 +88,6 @@
   </footer>
 </div>
 <script>window.DZIELNICA_SLUG = "wesola";</script>
-<script src="../../dzielnice.js?v=24143d356d"></script>
+<script src="../../dzielnice.js?v=b7af8ee58c"></script>
 </body>
 </html>
