@@ -42,19 +42,45 @@ def dzielnica_path(slug: str):
     return DATA_DIR / (slug + ".json")
 
 
+_NAZWA_CACHE = None
+
+
+def _nazwa_dla_slug(slug: str) -> str:
+    global _NAZWA_CACHE
+    if _NAZWA_CACHE is None:
+        _NAZWA_CACHE = {d["slug"]: d["nazwa"] for d in load_dzielnice()}
+    return _NAZWA_CACHE.get(slug, slug)
+
+
 def load_documents(slug: str) -> list:
+    """Wczytuje dokumenty i rekonstruuje pola derivowalne (id, url_bip,
+    data_listy, dzielnica) — w pliku trzymane są tylko pola źródłowe."""
     path = dzielnica_path(slug)
     if not path.exists():
         return []
     with open(path, encoding="utf-8") as handle:
-        return json.load(handle)
+        documents = json.load(handle)
+    nazwa = _nazwa_dla_slug(slug)
+    for d in documents:
+        d.setdefault("id", d.get("slug"))
+        d.setdefault("data_listy", d.get("data"))
+        d.setdefault("dzielnica", nazwa)
+        d.setdefault("url_bip", "%s/web/%s/-/%s" % (config.BIP_BASE, slug, d.get("slug")))
+    return documents
+
+
+_REDUNDANT = ("id", "data_listy", "url_bip", "dzielnica")
 
 
 def save_documents(slug: str, documents: list) -> None:
+    """Zapis bez pól derivowalnych (id=slug, url_bip z adresu, data_listy=data,
+    dzielnica z nazwy pliku) — mniejsze pliki. indent=0: jeden dokument na
+    linię (plik daje się czytać stronami), bez spacji po separatorach."""
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     documents.sort(key=lambda d: (d.get("data") or "", d.get("numer") or 0), reverse=True)
-    with open(dzielnica_path(slug), "w", encoding="utf-8") as handle:
-        json.dump(documents, handle, ensure_ascii=False, indent=1)
+    stripped = [{k: v for k, v in d.items() if k not in _REDUNDANT} for d in documents]
+    with open(dzielnica_path(slug), "w", encoding="utf-8", newline="\n") as handle:
+        json.dump(stripped, handle, ensure_ascii=False, indent=0)
 
 
 @contextlib.contextmanager
@@ -424,9 +450,9 @@ def build(env) -> None:
             continue
         out = config.SITE_DIR / "dzielnice" / x["slug"]
         out.mkdir(parents=True, exist_ok=True)
-        with open(out / "dane.json", "w", encoding="utf-8") as handle:
+        with open(out / "dane.json", "w", encoding="utf-8", newline="\n") as handle:
             json.dump(_payload(x["nazwa"], x["slug"], x["documents"]),
-                      handle, ensure_ascii=False, separators=(",", ":"))
+                      handle, ensure_ascii=False, indent=0)
         html = env.get_template("dzielnica.html").render(
             nazwa=x["nazwa"], slug=x["slug"], strona=strona, wersja=wersja)
         (out / "index.html").write_text(typografia.html(html), encoding="utf-8")
