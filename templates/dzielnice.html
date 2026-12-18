@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Interpelator — Rady Dzielnic</title>
-<meta name="description" content="Interpelacje i zapytania radnych rad dzielnic Warszawy na mapie. Dane w przygotowaniu.">
+<meta name="description" content="Interpelacje i zapytania radnych 18 rad dzielnic Warszawy (kadencja 2024–2029): przeglądarka pism z filtrami i linkami do BIP.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Interpelator — Rady Dzielnic">
-<meta property="og:description" content="Interpelacje i zapytania radnych 18 rad dzielnic Warszawy na mapie. Dane w przygotowaniu.">
+<meta property="og:description" content="Interpelacje i zapytania radnych 18 rad dzielnic Warszawy (kadencja 2024–2029).">
 {% if strona %}
 <link rel="canonical" href="{{ strona }}/dzielnice.html">
 <meta property="og:url" content="{{ strona }}/dzielnice.html">
@@ -27,22 +27,23 @@
 
   <main class="static-card">
     <h2>Rady Dzielnic</h2>
-    <p>Ta część serwisu będzie pokazywać na mapie interpelacje i zapytania radnych
-    <strong>18 rad dzielnic</strong> Warszawy — analogicznie do pism Rady m.st. Warszawy.</p>
-    <p><strong>Dane są w trakcie pobierania.</strong> Materiały źródłowe z stron i BIP-ów
-    rad dzielnic nie zostały jeszcze zebrane, więc ten widok jest w przygotowaniu.</p>
-    <p>W międzyczasie zapraszamy do przeglądania pism Rady m.st. Warszawy:
-    <a href="index.html">Rada Warszawy →</a></p>
-    {% if msi %}
-    <p class="static-label">Dzielnice, które pojawią się w serwisie:</p>
-    <div class="static-districts">
-      {% for name in msi %}<span class="chip">{{ name }}</span>{% endfor %}
+    <p>Interpelacje i zapytania radnych <strong>18 rad dzielnic</strong> Warszawy,
+    kadencja 2024–2029. Wybierz dzielnicę:</p>
+    <div class="dz-grid">
+      {% for d in dzielnice %}
+      <a class="dz-card" href="dzielnice/{{ d.slug }}/">
+        <span class="dz-name">{{ d.nazwa }}</span>
+        <span class="dz-count">{{ d.count }} pism</span>
+      </a>
+      {% endfor %}
     </div>
-    {% endif %}
+    <p class="dz-note">Punkty na mapie pojawią się po przetworzeniu skanów (OCR) —
+    trwa to partiami. Na razie każda dzielnica ma przeglądarkę pism z filtrami
+    i linkami do oryginałów w BIP.</p>
   </main>
 
   <footer class="static-foot">
-    Serwis nieoficjalny. Dane z BIP m.st. Warszawy i stron rad dzielnic.
+    Serwis nieoficjalny. Dane z <a href="https://bip.warszawa.pl" rel="noopener" target="_blank">BIP m.st. Warszawy</a>.
     Mapa: © autorzy <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a>.
   </footer>
 </div>

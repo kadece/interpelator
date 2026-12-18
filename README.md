@@ -8,11 +8,30 @@ Silnik to kopia silnika mapy Rady Dzielnicy Ursus ([kadece/interpelacje-bizu](ht
 
 Nagłówek „Interpelator” ma dwa przyciski:
 
-- **Rada Warszawy** (`index.html`) — obecna mapa interpelacji Rady m.st. Warszawy,
-- **Rady Dzielnic** (`dzielnice.html`) — na razie placeholder: materiały rad dzielnic
-  nie są jeszcze pobrane ani zescrapowane. Stronę renderuje `build.build_districts_page()`
-  z szablonu `templates/dzielnice.html`; gdy dane dzielnic będą gotowe, placeholder
-  zastąpi mapa zbudowana na wzór obecnej.
+- **Rada Warszawy** (`index.html`) — mapa interpelacji Rady m.st. Warszawy,
+- **Rady Dzielnic** (`dzielnice.html`) — index 18 dzielnic oraz przeglądarki
+  pism per dzielnica (`dzielnice/<slug>/`: filtry klub/rodzaj/status/radny/daty,
+  linki do BIP; punkty na mapie dojdą po OCR).
+
+### Dane rad dzielnic
+
+Wszystkie 18 rad dzielnic publikuje interpelacje na tym samym BIP-ie (Liferay)
+pod `bip.warszawa.pl/web/<slug>/interpelacje-zapytania-szukaj` — ten sam silnik
+wyszukiwarki i kategoria kadencji 2024–2029 co Rada m.st. Warszawy, więc
+pipeline miasta działa na nich bez zmian (lista slugów: `config/dzielnice.yml`).
+Dane trzymane są osobno od miasta: `data/dzielnice/<slug>.json`.
+
+```powershell
+python -m pipeline.dzielnice meta                      # metadane z list BIP (darmowe, inkrementalne)
+python -m pipeline.dzielnice meta --dzielnica ursus    # jedna dzielnica
+python -m pipeline.dzielnice plan                      # ile pism czeka na OCR
+python -m pipeline.dzielnice process --max-process 50  # płatna partia: PDF → OCR → streszczenia → miejsca
+python -m pipeline.dzielnice build                     # przebudowa stron dzielnic w docs/
+```
+
+`process` wymaga `MISTRAL_API_KEY` (jak miasto) i idzie partiami od najnowszych
+pism — budżet OCR kontroluj `--max-process`. Strony dzielnic przebudowuje też
+zwykły `python -m pipeline.run --build-only` (build miasta wywołuje build dzielnic).
 
 Dane pochodzą w całości z [BIP m.st. Warszawy](https://bip.warszawa.pl/web/rada-warszawy/interpelacje-zapytania-rada-warszawy). Mapa korzysta z danych © autorów OpenStreetMap (ODbL).
 

@@ -1,0 +1,26 @@
+# Rady dzielnic — zrodla w BIP m.st. Warszawy (Liferay).
+# Wspolne dla wszystkich dzielnic (sprawdzone 2026-12-18):
+#   - strona wyszukiwarki: bip.warszawa.pl/web/<slug>/interpelacje-zapytania-szukaj
+#   - prefiks stron szczegolow: /web/<slug>/-/
+#   - kategoria kadencji 2024-2029: 1046979 (ta sama co dla Rady m.st. Warszawy)
+#   - portlet wyszukiwarki odkrywany dynamicznie (fetch.discover_portlet)
+# Slug to czlon adresu /web/<slug>/; nazwa wyswietlana w serwisie.
+dzielnice:
+  - {slug: bemowo,        nazwa: Bemowo}
+  - {slug: bialoleka,     nazwa: Białołęka}
+  - {slug: bielany,       nazwa: Bielany}
+  - {slug: mokotow,       nazwa: Mokotów}
+  - {slug: ochota,        nazwa: Ochota}
+  - {slug: praga-polnoc,  nazwa: Praga-Północ}
+  - {slug: praga-poludnie, nazwa: Praga-Południe}
+  - {slug: rembertow,     nazwa: Rembertów}
+  - {slug: srodmiescie,   nazwa: Śródmieście}
+  - {slug: targowek,      nazwa: Targówek}
+  - {slug: ursus,         nazwa: Ursus}
+  - {slug: ursynow,       nazwa: Ursynów}
+  - {slug: wawer,         nazwa: Wawer}
+  - {slug: wesola,        nazwa: Wesoła}
+  - {slug: wilanow,       nazwa: Wilanów}
+  - {slug: wlochy,        nazwa: Włochy}
+  - {slug: wola,          nazwa: Wola}
+  - {slug: zoliborz,      nazwa: Żoliborz}

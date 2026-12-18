@@ -247,3 +247,22 @@ a { color: #1d4ed8; }
 .static-districts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .static-districts .chip { cursor: default; color: var(--muted); background: var(--bg); }
 .static-foot { margin-top: 18px; font-size: 0.75rem; color: var(--muted); }
+
+/* Rady Dzielnic: index i przeglądarki dzielnic */
+.dz-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-top: 14px; }
+.dz-card {
+  display: flex; flex-direction: column; gap: 2px;
+  border: 1px solid var(--line); border-radius: 10px; background: #fff;
+  padding: 10px 12px; text-decoration: none; color: var(--ink);
+}
+.dz-card:hover { border-color: #9aa3af; background: #fafbfc; }
+.dz-name { font-weight: 600; font-size: 0.95rem; }
+.dz-count { font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.dz-note { margin-top: 14px; font-size: 0.8rem; color: var(--muted); }
+.dz-page { max-width: 860px; }
+.dz-page .static-card { padding-bottom: 14px; }
+.dz-page .filters { padding: 0 0 4px; }
+.dz-page .list { padding: 0; }
+.dz-page .item { cursor: default; }
+.dz-page .item-top .tag { margin-left: auto; }
+.dz-page .pop-link { font-size: 0.8rem; }
