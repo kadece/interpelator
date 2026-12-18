@@ -2,6 +2,24 @@
 "dzielnica": "Wesoła",
 "slug": "wesola",
 "stan": "2026-12-18T04:52:14",
+"radni_meta": {
+"Bany Grażyna": "RdW",
+"Bańburski Tomasz": "PiS",
+"Bochenczyk Halina": "KKR",
+"Bąbik Hanna": "KO",
+"Ciupak Arkadiusz": "KO",
+"Cybulska-Przesław Lidia": "KO",
+"Markowska Katarzyna": "RdW",
+"Nowosielska Elżbieta": "PiS",
+"Piórkowska Karolina": "RdW",
+"Rusnarczyk Przemysław": "KO",
+"Winiarski Leszek": "KKR",
+"Wojciechowicz Karolina": "KO",
+"Wojenka Marcin": "PiS",
+"Zaremba Małgorzata": "PiS",
+"Zieliński Hubert": "KKR",
+"Żarnoch Maciej": "KO"
+},
 "dokumenty": [
 {
 "id": "interpelacja-nr-199",
@@ -9,7 +27,9 @@
 "numer": 199,
 "data": "2026-12-15",
 "temat": "poprawy oznakowania tymczasowych ciągów pieszych w rejonie budowy tunelu w Wesołej",
-"radny": "Bańburski Tomasz",
+"radni": [
+"Bańburski Tomasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/interpelacja-nr-199",
@@ -21,7 +41,9 @@
 "numer": 198,
 "data": "2026-12-09",
 "temat": "w sprawie: zabezpieczenie w dokumentach planistycznych (Planie Ogólnym m.st. Warszawy oraz MPZP) rezerwy terenowej pod budowę bezkolizyjnego połączenia (wiaduktu) nad ulicą Trakt Brzeski, w ciągu ulic Jana Pawła II i Praskiego Pułku w dzielnicy Wesoła.",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-interpelacja-nr-198",
@@ -33,7 +55,9 @@
 "numer": 197,
 "data": "2026-12-09",
 "temat": "nieuzasadnionego podwyższenia wskaźników zabudowy w projekcie Planu Ogólnego dla m.st. Warszawa dla połączonych działek z zabudową jednorodzinną w południowo-zachodnim narożniku skrzyżowania Traktu Brzeskiego z ul. Jana Pawła II na osiedlu Stara Miłosna w dzielnicy Wesoła",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-interpelacja-nr-197",
@@ -45,7 +69,9 @@
 "numer": 196,
 "data": "2026-11-26",
 "temat": "zmiany organizacji ruchu na ulicy Dobrej od ulicy Jana Matejki do ulicy Kasprowicza polegającej na zamontowaniu progów zwalniających",
-"radny": "Rusnarczyk Przemysław",
+"radni": [
+"Rusnarczyk Przemysław"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/rusnarczyk-przemyslaw-interpelacja-nr-196",
@@ -57,7 +83,9 @@
 "numer": 195,
 "data": "2026-11-20",
 "temat": "decyzji o warunkach zabudowy dla nieruchomości przy Trakcie Brzeskim 31/33",
-"radny": "Bańburski Tomasz",
+"radni": [
+"Bańburski Tomasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/banburski-tomasz-interpelacja-nr-195",
@@ -69,7 +97,9 @@
 "numer": 194,
 "data": "2026-11-18",
 "temat": "wyrównania i utwardzenia dróg serwisowych wzdłuż ul. Trakt Brzeski na terenie osiedla Stara Miłosna.",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/interpelacja-nr-194",
@@ -81,7 +111,9 @@
 "numer": 193,
 "data": "2026-11-18",
 "temat": "możliwości uzupełnienia ekranów akustycznych wzdłuż Wschodniej Obwodnicy Warszawy w rejonie osiedla Stara Miłosna, przy ul. Dąbrowskiego i skrzyżowaniu z ul. Zamienną",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-193",
@@ -93,7 +125,9 @@
 "numer": 192,
 "data": "2026-10-19",
 "temat": "bezpieczeństwa ruchu drogowego w rejonie ronda zlokalizowanego przy ulicy Okuniewskiej, w bezpośrednim sąsiedztwie tymczasowego przejazdu kolejowego w ciągu ulicy Żółkiewskiego",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-interpelacja-nr-192",
@@ -105,7 +139,9 @@
 "numer": 191,
 "data": "2026-08-26",
 "temat": "montażu samoobsługowych stacji naprawy rowerów",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-191",
@@ -117,7 +153,9 @@
 "numer": 190,
 "data": "2026-08-24",
 "temat": "możliwości postawienia ławki przy ulicy Lipowej",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-zapytanie-nr-190",
@@ -129,7 +167,9 @@
 "numer": 189,
 "data": "2026-07-15",
 "temat": "objęcia szczególnym nadzorem wykonania progu zwalniającego w ramach rozpoczynającego się remontu drugiego odcinka ul. Brata Alberta w Wesołej Zielonej",
-"radny": "Markowska Katarzyna",
+"radni": [
+"Markowska Katarzyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/markowska-katarzyna-interpelacja-nr-189",
@@ -141,7 +181,9 @@
 "numer": 188,
 "data": "2026-07-07",
 "temat": "wykorzystania działki budowlanej prywatnej do celów składowiska różnych materiałów",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-interpelacja-nr-188",
@@ -153,7 +195,9 @@
 "numer": 187,
 "data": "2026-07-07",
 "temat": "fili Akademii Medycznej MSWiA w Dzielnicy Wesoła.",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-interpelacja-nr-187",
@@ -165,7 +209,9 @@
 "numer": 186,
 "data": "2026-07-07",
 "temat": "obsługa domów komunalnych w Wesołej",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-interpelacja-nr-186",
@@ -177,7 +223,9 @@
 "numer": 185,
 "data": "2026-06-29",
 "temat": "ucywilizowania ulicy Wschodniej na odcinku od ul. Kasprowicza do ul. Matejki",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-185",
@@ -189,7 +237,9 @@
 "numer": 184,
 "data": "2026-06-29",
 "temat": "zamierania brzóz rosnących wzdłuż ulicy Szerokiej",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-nr-184",
@@ -201,7 +251,10 @@
 "numer": 183,
 "data": "2026-06-17",
 "temat": "przeprowadzenia nowych pomiarów ruchu drogowego oraz optymalizacji sygnalizacji świetlnej na skrzyżowaniu ul. Trakt Brzeski i ul. Jana Pawła II oraz w rejonie Ronda Józefa Maroszka w Starej Miłośnie.",
-"radny": "Ciupak Arkadiusz Wojenka Marcin",
+"radni": [
+"Wojenka Marcin",
+"Ciupak Arkadiusz"
+],
 "klub": "Prawo i Sprawiedliwość, Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/grupa-radnych-interpelacja-nr-183",
@@ -213,7 +266,9 @@
 "numer": 182,
 "data": "2026-06-17",
 "temat": "modernizacji nawierzchni ulicy Promiennej",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-182",
@@ -225,7 +280,9 @@
 "numer": 181,
 "data": "2026-06-17",
 "temat": "wskazania ulic pozbawionych dostępu do sieci wodno-kanalizacyjnej na Osiedlu Groszówka",
-"radny": "Cybulska Przesław Lidia",
+"radni": [
+"Cybulska-Przesław Lidia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/cybulska-przeslaw-lidia-interpelacja-nr-181",
@@ -237,7 +294,9 @@
 "numer": 180,
 "data": "2026-06-17",
 "temat": "budowy tunelu drogowego pod torami kolejowymi w ciągu ulicy 1 Praskiego Pułku WP i Okuniewskiej w Dzielnicy Wesoła i poprawy bezpieczeństwa mieszkańców",
-"radny": "Cybulska Przesław Lidia",
+"radni": [
+"Cybulska-Przesław Lidia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/cybulska-przeslaw-lidia-interpelacja-nr-180",
@@ -249,7 +308,9 @@
 "numer": 179,
 "data": "2026-06-17",
 "temat": "całkowitej wymiany konstrukcji cieknącego dachu w Szkole Podstawowej nr 172 im. Polskiej Organizacji Wojskowej w Warszawie",
-"radny": "Cybulska Przesław Lidia",
+"radni": [
+"Cybulska-Przesław Lidia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/cybulska-przeslaw-lidia-interpelacja-nr-179",
@@ -261,7 +322,9 @@
 "numer": 178,
 "data": "2026-06-17",
 "temat": "zaprojektowania i wybudowania pływalni w planowanym OSiR w dzielnicy Wesoła",
-"radny": "Cybulska-Przesław Lidia",
+"radni": [
+"Cybulska-Przesław Lidia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/interpelacja-nr-178",
@@ -273,7 +336,9 @@
 "numer": 177,
 "data": "2026-06-15",
 "temat": "zażalenia mieszkanki o braku natychmiastowej interwencji Policji oraz zaniechania niezwłocznego zabezpieczenia dowodów w rejonie ul. Wiślanej i ul. Trakt Brzeski 89a (osiedle Stara Miłosna) w związku z wtargnięciem i dewastacją mienia.",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-177",
@@ -285,7 +350,9 @@
 "numer": 176,
 "data": "2026-06-15",
 "temat": "poprawy bezpieczeństwa ruchu pieszo rowerowego w tunelu i przejściu podziemnym pod węzłem Warszawa Wschód (Zakręt) w ciągu drogi ekspresowej S17",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-176",
@@ -297,7 +364,9 @@
 "numer": 175,
 "data": "2026-06-15",
 "temat": "jakości trawników przy chodnikach i poboczach oraz nasadzeniach ulic G. Narutowicza oraz J. Słowackiego",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-175",
@@ -309,7 +378,9 @@
 "numer": 174,
 "data": "2026-06-02",
 "temat": "przyspieszenie budowy przejścia przez ulicę - Osiedle „Ogrody Wesoła”",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-174",
@@ -321,7 +392,9 @@
 "numer": 173,
 "data": "2026-05-27",
 "temat": "zmiany organizacji ruchu na skrzyżowaniu ul. Kazimierza Dąbrowskiego i ul. Zakrętowej w Dzielnicy Wesoła na osiedlu Stara Miłosna.",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-173",
@@ -333,7 +406,9 @@
 "numer": 172,
 "data": "2026-05-27",
 "temat": "bezpieczeństwa w rejonie SP nr 174",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-zapytanie-nr-172",
@@ -345,7 +420,9 @@
 "numer": 171,
 "data": "2026-05-20",
 "temat": "wprowadzenia sygnalizacji świetlnej na nowo otwartym przejściu na ulicy Okuniewskiej",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-171",
@@ -357,7 +434,9 @@
 "numer": 170,
 "data": "2026-05-20",
 "temat": "stworzenia pasa do skrętu w prawo w ul. Żółkiewskiego oraz w lewo dla jadących w kier zachodnim",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-170",
@@ -369,7 +448,9 @@
 "numer": 169,
 "data": "2026-05-16",
 "temat": "inwestycji mieszkaniowej przy ulicy Głowackiego.",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-zapytanie-nr-169",
@@ -381,7 +462,10 @@
 "numer": 168,
 "data": "2026-05-13",
 "temat": "zabezpieczenia lub usunięcia wydaje się porzuconego kontenera biurowego w lesie przy ul. Kruszyny oraz zwiększenia bezpieczeństwa w tym rejonie.",
-"radny": "Bańburski Tomasz Wojenka Marcin",
+"radni": [
+"Wojenka Marcin",
+"Bańburski Tomasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/grupa-radnych-interpelacja-nr-168",
@@ -393,7 +477,9 @@
 "numer": 167,
 "data": "2026-05-11",
 "temat": "prawidłowego montażu oprawy oświetleniowej",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-167",
@@ -405,7 +491,9 @@
 "numer": 166,
 "data": "2026-05-04",
 "temat": "nieodebrania przez firmę Lakaro pojemników na odpady",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-166",
@@ -417,7 +505,9 @@
 "numer": 165,
 "data": "2026-04-29",
 "temat": "zagrożenia dla Osiedla Stara Miłosna z powodu wyłączenia z eksploatacji czterech zbiorników retencyjnych na terenie Oczyszczalni Ścieków Cyraneczka",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-interpelacja-nr-165",
@@ -429,7 +519,9 @@
 "numer": 164,
 "data": "2026-04-27",
 "temat": "uporządkowania (oczyszczenia) chodnika na osiedlu „Warszawska 3”",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-164",
@@ -441,7 +533,9 @@
 "numer": 163,
 "data": "2026-04-15",
 "temat": "udrożnienia ruchu w obu kierunkach w ciągu ulicy Dworkowej.",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-interpelacja-nr-163",
@@ -453,7 +547,9 @@
 "numer": 162,
 "data": "2026-04-13",
 "temat": "chaosu organizacyjnego oraz braku płynności w odbiorze odpadów",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-162",
@@ -465,7 +561,9 @@
 "numer": 159,
 "data": "2026-04-13",
 "temat": "chaosu wokół wywozu odpadów komunalnych z terenu dzielnicy Wesoła",
-"radny": "Bańburski Tomasz",
+"radni": [
+"Bańburski Tomasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/banburski-tomasz-interpelacja-nr-159",
@@ -477,7 +575,9 @@
 "numer": 161,
 "data": "2026-03-31",
 "temat": "przeglądu w os. Zielona-Grzybowa oraz Groszówka chodników z kostki betonowej oraz podjęcia pilnych prac remontowych",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-161",
@@ -489,7 +589,9 @@
 "numer": 160,
 "data": "2026-03-31",
 "temat": "odtworzenia trawnika na placu zabaw znajdującym się przy ul. Warszawskiej – ponowienie",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-160",
@@ -501,7 +603,9 @@
 "numer": 158,
 "data": "2026-03-30",
 "temat": "dostępności boisk szkolnych w weekendy",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-zapytanie-nr-158",
@@ -513,7 +617,9 @@
 "numer": 157,
 "data": "2026-03-25",
 "temat": "udostępnienia miejsc parkingowych przy stacji PKP Wola Grzybowska",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-interpelacja-nr-157",
@@ -525,7 +631,9 @@
 "numer": 156,
 "data": "2026-03-11",
 "temat": "Niewykonania/wadliwego wykonania remontu barier ochronnych na ul. Jana Pawła II (część wschodnia).",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-156",
@@ -537,7 +645,9 @@
 "numer": 155,
 "data": "2026-03-11",
 "temat": "podjęcia działań zmierzających do nadania nazwy ulicy lub skwerowi w Wesołej imieniem księdza prałata dr. Józefa Skarpetowskiego, budowniczego kościoła św. Brata Alberta w Wesołej (Zielonej).",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-nr-155",
@@ -549,7 +659,9 @@
 "numer": 154,
 "data": "2026-03-11",
 "temat": "przywrócenia zatoki parkingowej przy aptece przy ul. Jana Pawła II (Apteka „Borkowska”).",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-154",
@@ -561,7 +673,9 @@
 "numer": 153,
 "data": "2026-03-03",
 "temat": "planów zagospodarowania placu zabaw przy ul. Jeździeckiej.",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-zapytanie-nr-153",
@@ -573,7 +687,9 @@
 "numer": 152,
 "data": "2026-03-03",
 "temat": "unieważnionych postępowań przetargowych GDDKiA, mających na celu zaprojektowanie, uzgodnienie i wykonanie progów zwalniających na ul. Gościniec i ul. Kazimierza Dąbrowskiego na terenie m.st. Warszawy oraz ul. Błękitnej w miejscowości Zakręt, wykonanie oznakowania, montaż barier, latarni oraz ogrodzenia.",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-interpelacja-nr-152",
@@ -585,7 +701,9 @@
 "numer": 151,
 "data": "2026-02-26",
 "temat": "jednorazowego wycięcia na osiedlu Stara Miłosna ponad dwudziestu drzew, w tym siedmiu około dwudziestoletnich",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-zapytanie-nr-151",
@@ -597,7 +715,9 @@
 "numer": 150,
 "data": "2026-02-26",
 "temat": "budowy w dzielnicy głębinowych ujęć wody (studni oligoceńskich)",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-150",
@@ -609,7 +729,9 @@
 "numer": 149,
 "data": "2026-02-26",
 "temat": "przestawienia trzech latarni przy ulicy Szerokiej",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-149",
@@ -621,7 +743,9 @@
 "numer": 148,
 "data": "2026-02-16",
 "temat": "uczęszczania uczniów na lekcje religii",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-148",
@@ -633,7 +757,9 @@
 "numer": 147,
 "data": "2026-02-16",
 "temat": "standardów i priorytetów zimowego utrzymania dróg i chodników",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-147",
@@ -645,7 +771,9 @@
 "numer": 146,
 "data": "2026-02-11",
 "temat": "problemów komunikacyjnych na wjeździe i zjeździe z ulicy Trakt Brzeski",
-"radny": "Ciupak Arkadiusz",
+"radni": [
+"Ciupak Arkadiusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/ciupak-arkadiusz-zapytanie-nr-146",
@@ -657,7 +785,9 @@
 "numer": 145,
 "data": "2026-02-08",
 "temat": "wymiana nawierzchni na placu zabaw przy ul. Kamyk na osiedlu Stara Miłosna",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-interpelacja-nr-145",
@@ -669,7 +799,9 @@
 "numer": 144,
 "data": "2026-02-06",
 "temat": "zagrożenie epidemiologiczne",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-interpelacja-nr-144",
@@ -681,7 +813,9 @@
 "numer": 143,
 "data": "2026-01-30",
 "temat": "przeprowadzenia kompleksowego remontu ulicy Uroczej",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-143",
@@ -693,7 +827,9 @@
 "numer": 142,
 "data": "2026-01-30",
 "temat": "przeprowadzenia remontu ulicy Wspólnej",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-142",
@@ -705,7 +841,9 @@
 "numer": 141,
 "data": "2026-01-20",
 "temat": "pilnie zwołanej sesji Rady Dzielnicy Wesoła m.st. Warszawy w dniu 19.01.2026 r.",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-zapytanie-nr-141",
@@ -717,7 +855,9 @@
 "numer": 140,
 "data": "2026-01-19",
 "temat": "odśnieżania ulic i chodników w dzielnicy Wesoła",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-interpelacja-nr-140",
@@ -729,7 +869,9 @@
 "numer": 139,
 "data": "2026-01-09",
 "temat": "przedmiotu Edukacja Zdrowotna w szkołach naszej dzielnicy",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-139",
@@ -741,7 +883,9 @@
 "numer": 138,
 "data": "2025-12-29",
 "temat": "odtworzenia trawnika na placu zabaw przy ul. Warszawskiej",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-138",
@@ -753,7 +897,9 @@
 "numer": 137,
 "data": "2025-12-29",
 "temat": "wprowadzenia znaków drogowych na terenie osiedla „Warszawska 3”",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-137",
@@ -765,7 +911,9 @@
 "numer": 136,
 "data": "2025-11-26",
 "temat": "naprawy nawierzchni dróg gruntowych w ul. T. Rejtana, G. Narutowicza, W. Broniewskiego.",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-136",
@@ -777,7 +925,9 @@
 "numer": 135,
 "data": "2025-11-26",
 "temat": "statusu sprawy dotyczącej przywrócenia oświetlenia ulicznego na ul. Staszica i ul. Narutowicza",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-zapytanie-nr-135",
@@ -789,7 +939,9 @@
 "numer": 134,
 "data": "2025-11-26",
 "temat": "montażu progów zwalniających w ul. Szerokiej",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-134",
@@ -801,7 +953,9 @@
 "numer": 133,
 "data": "2025-10-31",
 "temat": "odtworzenia nawierzchni w ul. Warszawskiej oraz Mickiewicza - kontynuacja",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-133",
@@ -813,7 +967,9 @@
 "numer": 132,
 "data": "2025-10-31",
 "temat": "uporządkowania otoczenia kontenera na używaną odzież",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-132",
@@ -825,7 +981,9 @@
 "numer": 131,
 "data": "2025-10-31",
 "temat": "odtworzenia wyłamanych słupków ogradzających",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-131",
@@ -837,7 +995,9 @@
 "numer": 130,
 "data": "2025-10-31",
 "temat": "udowy brakującego odcinka chodnika wzdłuż ul. Szerokiej - kontynuacja",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-130",
@@ -849,7 +1009,9 @@
 "numer": 129,
 "data": "2025-10-30",
 "temat": "chodnika ul. Trakt Brzeski",
-"radny": "Ciupak Arkadiusz",
+"radni": [
+"Ciupak Arkadiusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/ciupak-arkadiusz-zapytanie-nr-129",
@@ -861,7 +1023,10 @@
 "numer": 128,
 "data": "2025-10-15",
 "temat": "odpowiedzi na wniosek o budowę sieci kanalizacji sanitarnej na części ul. Pogodnej, ul. Szafranowej i ul. Radosnej złożony do ZBDJiW Sp. z o.o. przez Pana Burmistrza Mariana Mahora.",
-"radny": "Bańburski Tomasz Wojenka Marcin",
+"radni": [
+"Wojenka Marcin",
+"Bańburski Tomasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/grupa-radnych-zapytanie-nr-128",
@@ -873,7 +1038,10 @@
 "numer": 127,
 "data": "2025-10-15",
 "temat": "postępowania ludności cywilnej na wypadek wojny.",
-"radny": "Bańburski Tomasz Wojenka Marcin",
+"radni": [
+"Wojenka Marcin",
+"Bańburski Tomasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/grupa-radnych-interpelacja-nr-127",
@@ -885,7 +1053,10 @@
 "numer": 126,
 "data": "2025-10-15",
 "temat": "zmiany kursowania komunikacji miejskiej linii 502.",
-"radny": "Bańburski Tomasz Wojenka Marcin",
+"radni": [
+"Wojenka Marcin",
+"Bańburski Tomasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-126",
@@ -897,7 +1068,9 @@
 "numer": 125,
 "data": "2025-10-15",
 "temat": "pozostawionych aut przy ul. Fiołków i parkingu między ul. Pogodną a ul. Jeździecką.",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-125",
@@ -909,7 +1082,9 @@
 "numer": 124,
 "data": "2025-10-03",
 "temat": "kamienicy ul. Sikorskiego 45",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-interpelacja-nr-124",
@@ -921,7 +1096,9 @@
 "numer": 123,
 "data": "2025-10-03",
 "temat": "planowanej rozbudowy linii kolejowej nr 2",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-zapytanie-nr-123",
@@ -933,7 +1110,11 @@
 "numer": 122,
 "data": "2025-09-17",
 "temat": "zmiany nazwy ulicy",
-"radny": "Bocheńczyk Halina Cybulska-Przesław Lidia Winiarski Leszek",
+"radni": [
+"Bochenczyk Halina",
+"Cybulska-Przesław Lidia",
+"Winiarski Leszek"
+],
 "klub": "Koalicyjny Klub Radnych",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/grupa-radnych-interpelacja-nr-122",
@@ -945,7 +1126,9 @@
 "numer": 121,
 "data": "2025-09-15",
 "temat": "pozyskanych i możliwości pozyskania środków KPO",
-"radny": "Cybulska-Przesław Lidia",
+"radni": [
+"Cybulska-Przesław Lidia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/cybulska-przeslaw-lidia-interpelacja-nr-121",
@@ -957,7 +1140,9 @@
 "numer": 120,
 "data": "2025-09-15",
 "temat": "stanu realizacji inwestycji w wodno-kanalizacyjnych MPWiK w osiedlu Groszówka",
-"radny": "Cybulska-Przesław Lidia",
+"radni": [
+"Cybulska-Przesław Lidia"
+],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/cybulska-przeslaw-lidia-interpelacja-nr-120",
@@ -969,7 +1154,9 @@
 "numer": 119,
 "data": "2025-09-15",
 "temat": "modernizacji nawierzchni ulicy Brata Alberta w osiedlu Zielona, Dzielnicy Wesoła m.st. Warszawy",
-"radny": "Cybulska-Przesław Lidia",
+"radni": [
+"Cybulska-Przesław Lidia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/cybulska-przeslaw-lidia-interpelacja-nr-119",
@@ -981,7 +1168,9 @@
 "numer": 118,
 "data": "2025-09-15",
 "temat": "rozbudowy Rolkostrady Wesoła w oparciu o projektowaną drogę dla rowerów i pieszych wzdłuż ulicy Niemcewicza w Dzielnicy Wesoła m.st. Warszawy",
-"radny": "Cybulska-Przesław Lidia",
+"radni": [
+"Cybulska-Przesław Lidia"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/cybulska-przeslaw-lidia-interpelacja-nr-118",
@@ -993,7 +1182,9 @@
 "numer": 117,
 "data": "2025-09-15",
 "temat": "budowy brakującego odcinka chodnika wzdłuż ul. Szerokiej",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-117",
@@ -1005,7 +1196,9 @@
 "numer": 116,
 "data": "2025-09-15",
 "temat": "odtworzenia nawierzchni w ul. Warszawskiej oraz Mickiewicza",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-116",
@@ -1017,7 +1210,10 @@
 "numer": 115,
 "data": "2025-09-10",
 "temat": "statusu prawnego pojazdów TAXI i UBER do wykorzystywania parkingów miejskich dla własnej działalności.",
-"radny": "Bańburski Tomasz Wojenka Marcin",
+"radni": [
+"Wojenka Marcin",
+"Bańburski Tomasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/grupa-radnych-interpelacja-nr-115",
@@ -1029,7 +1225,9 @@
 "numer": 114,
 "data": "2025-09-10",
 "temat": "pozostawionych aut przy ul. Rumiankowej",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-114",
@@ -1041,7 +1239,9 @@
 "numer": 113,
 "data": "2025-09-10",
 "temat": "zniszczenia infrastruktury drogowej przez deweloperów przy realizacji inwestycji.",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/interpelacja-nr-113",
@@ -1053,7 +1253,9 @@
 "numer": 112,
 "data": "2025-09-08",
 "temat": "kradzieży przewodów elektrycznych ze słupów oświetleniowych",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-112",
@@ -1065,7 +1267,9 @@
 "numer": 111,
 "data": "2025-09-01",
 "temat": "udostępnienia pisma Biura Infrastruktury w sprawie podjęcia działań w zakresie rozbudowy DW 638",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-zapytanie-nr-111",
@@ -1077,7 +1281,9 @@
 "numer": 110,
 "data": "2025-09-01",
 "temat": "zaniechania działania GDDKiA, dotyczącego gwarancyjnej naprawy usterki przez firmę WARBUD w ciągu ulicy Gościniec",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-interpelacja-nr-110",
@@ -1089,7 +1295,9 @@
 "numer": 109,
 "data": "2025-08-14",
 "temat": "przeprowadzenia nasadzeń kompensacyjnych w najbliższym otoczeniu liceum",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-109",
@@ -1101,7 +1309,9 @@
 "numer": 108,
 "data": "2025-08-12",
 "temat": "prośba o informację w sprawie stanu infrastruktury osiedla przy ul. Piłsudskiego (granica z Sulejówkiem)",
-"radny": "Wojciechowicz Karolina",
+"radni": [
+"Wojciechowicz Karolina"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/kostrzewa-karolina-zapytanie-nr-108",
@@ -1113,7 +1323,9 @@
 "numer": 107,
 "data": "2025-08-11",
 "temat": "przeprowadzenia wycinki martwego drzewa",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-107-1",
@@ -1125,7 +1337,9 @@
 "numer": 106,
 "data": "2025-08-11",
 "temat": "uporządkowania terenu parkingu przy ulicy Warszawskiej",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-106-1",
@@ -1137,7 +1351,9 @@
 "numer": 105,
 "data": "2025-08-11",
 "temat": "poprawy infrastruktury drogowej i wodno-kanalizacyjnej alei Marsz. Piłsudskiego (droga wojewódzka nr 638) oraz ulic Topolowa, Polanki, Korzeniowa, ks. Iwaniuka",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-interpelacja-nr-105-1",
@@ -1149,7 +1365,9 @@
 "numer": 104,
 "data": "2025-08-11",
 "temat": "ograniczenia zakresu planowanej wycinki drzew na działkach przy ul. Zachodniej nr 2, 4, 6, 8 (działki nr 33/19, 33/20, 33/21, 33/22, obręb 8-05-04)",
-"radny": "Markowska Katarzyna",
+"radni": [
+"Markowska Katarzyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/markowska-katarzyna-interpelacja-nr-104-1",
@@ -1161,7 +1379,9 @@
 "numer": 103,
 "data": "2025-07-31",
 "temat": "przeprowadzenia przecinki/wycinki drzew w bezpośrednim sąsiedztwie napowietrznych przy linii energetycznej przebiegających wzdłuż łącznika pomiędzy ulicą G. Narutowicza i S. Wrońskiego (os. Groszówka)",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-103",
@@ -1173,7 +1393,9 @@
 "numer": 102,
 "data": "2025-07-31",
 "temat": "statusu sprawy dotyczącej doświetlenia w dzielnicy Wesoła przejść dla pieszych, w tym tych zlokalizowanych przy ulicy J.U. Niemcewicza (odcinek w terenie niezabudowanym)",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-102",
@@ -1185,7 +1407,9 @@
 "numer": 101,
 "data": "2025-07-29",
 "temat": "renowacji placów zabaw w Wesołej Centrum i osiedlu Zielona",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-interpelacja-nr-101-1",
@@ -1197,7 +1421,9 @@
 "numer": 100,
 "data": "2025-06-30",
 "temat": "niesatysfakcjonującej/ niepełnej odpowiedzi na interpelację z dnia 02.06.2025 r. w sprawie przeprowadzenia wśród Mieszkańców osiedla „Warszawska 3\" kampanii informacyjnej w zakresie obowiązku dopełnienia szeroko rozumianych formalności wynikających ze zmiany numerów porządkowych poszczególnych bloków",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-100",
@@ -1209,7 +1435,9 @@
 "numer": 99,
 "data": "2025-06-30",
 "temat": "wykonania oświetlenia drogi dojazdowej przebiegającej przez3)osiedle... „Warszawska 3\"",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-99",
@@ -1221,7 +1449,9 @@
 "numer": 98,
 "data": "2025-06-30",
 "temat": "o przeprowadzenie modernizacji infrastruktury oświetleniowej na osiedlu „Warszawska 3\"",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-98",
@@ -1233,7 +1463,9 @@
 "numer": 95,
 "data": "2025-06-30",
 "temat": "zmiany tablic adresowych na budynkach osiedla „Warszawska 3\"",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-95",
@@ -1245,7 +1477,9 @@
 "numer": 94,
 "data": "2025-06-19",
 "temat": "placu zabaw przy ulicy Warszawskiej",
-"radny": "Markowska Katarzyna",
+"radni": [
+"Markowska Katarzyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/markowska-katarzyna-interpelacja-nr-94",
@@ -1257,7 +1491,9 @@
 "numer": 93,
 "data": "2025-06-19",
 "temat": "kontaktu z Komendą Policji w Wesołej",
-"radny": "Markowska Katarzyna",
+"radni": [
+"Markowska Katarzyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/markowska-katarzyna-interpelacja-nr-93",
@@ -1269,7 +1505,9 @@
 "numer": 92,
 "data": "2025-06-16",
 "temat": "zagospodarowania ul. Gościniec na odcinku od ronda Maroszka do ul. Literackiej",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicyjny Klub Radnych",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-interpelacja-nr-92-1",
@@ -1281,7 +1519,9 @@
 "numer": 91,
 "data": "2025-06-04",
 "temat": "organizacji ruchu w trakcie budowy ulicy Cienistej (skrzyżowanie z ul. Pogodną)",
-"radny": "Ciupak Arkadiusz",
+"radni": [
+"Ciupak Arkadiusz"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/ciupak-arkadiusz-interpelacja-nr-91",
@@ -1293,7 +1533,9 @@
 "numer": 90,
 "data": "2025-06-04",
 "temat": "flagi na ul. Jana Pawła II",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-90",
@@ -1305,7 +1547,9 @@
 "numer": 89,
 "data": "2025-06-02",
 "temat": "udostępnienia dla społeczności lokalnej palcu zabaw oraz siłowni plenerowej zlokalizowanych przy Szkole Podstawowej nr 172 im. Polskiej Organizacji Wojskowej (os. Zielona)",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-89",
@@ -1317,7 +1561,9 @@
 "numer": 88,
 "data": "2025-06-02",
 "temat": "przeprowadzenia wśród Mieszkańców osiedla „Warszawska 3\" kampanii informacyjnej w zakresie obowiązku dopełnienia szeroko rozumianych formalności wynikających ze zmianą numerów porządkowych poszczególnych bloków",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-88",
@@ -1329,7 +1575,9 @@
 "numer": 87,
 "data": "2025-05-27",
 "temat": "przystanku komunikacji zastępczej przy PKP Wola Grzybowska",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-87-1",
@@ -1341,7 +1589,9 @@
 "numer": 86,
 "data": "2025-05-27",
 "temat": "zakupu materiałów i sprzętu potrzebnego w razie nagłych katastrof",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-86-1",
@@ -1353,7 +1603,9 @@
 "numer": 85,
 "data": "2025-05-26",
 "temat": "bezpieczeństwa na rondzie w Wesołej Zielonej (skrzyżowanie ulic Jagiellońska, Korkowa, Płatnerska, Wspólna)",
-"radny": "Markowska Katarzyna",
+"radni": [
+"Markowska Katarzyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/markowska-katarzyna-interpelacja-nr-30",
@@ -1365,7 +1617,9 @@
 "numer": 84,
 "data": "2025-05-26",
 "temat": "ustalenia kto odpowiadał za „prace porządkowe” wykonywane dnia 21 maja 2025 roku na terenie Wesołej",
-"radny": "Markowska Katarzyna",
+"radni": [
+"Markowska Katarzyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/markowska-katarzyna-zapytanie-nr-84",
@@ -1377,7 +1631,9 @@
 "numer": 83,
 "data": "2025-05-13",
 "temat": "utwardzenia drogi dojazdowej - sięgacza od ulicy Mazowieckiej",
-"radny": "Wojciechowicz Karolina",
+"radni": [
+"Wojciechowicz Karolina"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/interpelacja-nr-83",
@@ -1389,7 +1645,9 @@
 "numer": 82,
 "data": "2025-05-13",
 "temat": "znaku drogowego B-1 „Zakaz ruchu w obu kierunkach” z wyłączeniem konduktów weselnych, pogrzebowych i obsługi parafii przy kościele św. Hieronima w Starej Miłośnie",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-82",
@@ -1401,7 +1659,10 @@
 "numer": 81,
 "data": "2025-05-05",
 "temat": "drogi dojazdowej do posesji położonych od numerów 39-41 przy ul. Mazowieckiej.",
-"radny": "Bańburski Tomasz Wojenka Marcin",
+"radni": [
+"Wojenka Marcin",
+"Bańburski Tomasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/grupa-radnych-interpelacja-nr-81",
@@ -1413,7 +1674,10 @@
 "numer": 80,
 "data": "2025-05-05",
 "temat": "modernizacji i rewitalizacji barier ochronnych przy ciekach wodnych i mostach wzdłuż ulicy Trakt Brzeski i ul. Jana Pawła II",
-"radny": "Bańburski Tomasz Wojenka Marcin",
+"radni": [
+"Wojenka Marcin",
+"Bańburski Tomasz"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/grupa-radnych-interpelacja-nr-80",
@@ -1425,7 +1689,9 @@
 "numer": 79,
 "data": "2025-04-28",
 "temat": "wykonania sięgacza drogi przy ulicy Mazowieckiej pomiędzy numerami 39-41",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-interpelacja-nr-79",
@@ -1437,7 +1703,9 @@
 "numer": 78,
 "data": "2025-04-24",
 "temat": "budowy infrastruktury wodno-kanalizacyjnej w ulicy Piłsudskiego",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-nr-78",
@@ -1449,7 +1717,9 @@
 "numer": 77,
 "data": "2025-04-24",
 "temat": "poprawienia jakości transmisji obrad Rady Dzielnicy Wesoła",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-77",
@@ -1461,7 +1731,9 @@
 "numer": 76,
 "data": "2025-04-17",
 "temat": "parkowania wzdłuż ulicy Sikorskiego",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-zapytanie-nr-76-1",
@@ -1473,7 +1745,9 @@
 "numer": 75,
 "data": "2025-04-07",
 "temat": "złego układu świateł na skrzyżowaniu Trakt Brzeski/Piłsudskiego.",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-75-1",
@@ -1485,7 +1759,9 @@
 "numer": 75,
 "data": "2025-04-07",
 "temat": "złego układu świateł na skrzyżowaniu Trakt Brzeski/Piłsudskiego.",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-75",
@@ -1497,7 +1773,9 @@
 "numer": 74,
 "data": "2025-03-28",
 "temat": "prośba o podjęcie pilnych działań w sprawie niedziałającego oświetlenia ulicznego na osiedlu Stara Miłosna. Awaria oświetlenia obejmuje ul. Gościniec i Skoczną.",
-"radny": "Ciupak Arkadiusz",
+"radni": [
+"Ciupak Arkadiusz"
+],
 "klub": "Koalicyjny Klub Radnych",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/ciupak-arkadiusz-interpelacja-nr-74-1",
@@ -1509,7 +1787,9 @@
 "numer": 73,
 "data": "2025-03-12",
 "temat": "podania terminu utwardzenia nawierzchni ulicy Radosnej, ulicy Szafranowej, ulicy Husarskiej oraz części ulicy Pogodnej",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-73-1",
@@ -1521,7 +1801,9 @@
 "numer": 72,
 "data": "2025-03-12",
 "temat": "wyjaśnienia kwestii ulicy Granicznej i zmiany nazwy ulicy na Jana Pawła II",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-72-1",
@@ -1533,7 +1815,9 @@
 "numer": 71,
 "data": "2025-03-12",
 "temat": "konfliktu z właścicielem szlabanu na ulicy Radosnej i studni czerpalnej na ulicy Szafranowej",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-71-1",
@@ -1545,7 +1829,9 @@
 "numer": 70,
 "data": "2025-03-03",
 "temat": "dróg gruntowych zgłoszonych w latach 2017-2024 do stołecznego programu utwardzania dróg gruntowych",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-zapytanie-nr-70",
@@ -1557,7 +1843,9 @@
 "numer": 68,
 "data": "2025-02-24",
 "temat": "możliwości przeprowadzenia konsultacji społecznych w sprawie zastosowania znaków zakazu B-36 w ciągu ulicy Dworkowej.",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-interpelacja-nr-68",
@@ -1569,7 +1857,9 @@
 "numer": 67,
 "data": "2025-02-19",
 "temat": "zapewnienia miejsca postojowego dla samochodów osobowych w Wesołej Centrum na czas budowy tunelu pod torami PKP",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-interpelacja-nr-67-1",
@@ -1581,7 +1871,9 @@
 "numer": 66,
 "data": "2025-02-13",
 "temat": "przygotowania SPZOZ Warszawa Wesoła w związku z panującą epidemią grypy",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-zapytanie-nr-66-1",
@@ -1593,7 +1885,9 @@
 "numer": 65,
 "data": "2025-02-04",
 "temat": "podcięcia gałęzi przy ulicy Pierwszego Praskiego Pułku Armii Krajowej",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-65",
@@ -1605,7 +1899,9 @@
 "numer": 64,
 "data": "2025-02-04",
 "temat": "remontu przy ulicy Armii Krajowej",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-zapytanie-nr-64",
@@ -1617,7 +1913,9 @@
 "numer": 63,
 "data": "2025-02-03",
 "temat": "przywrócenia funkcjonowania biletomatów stacjonarnych",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-63",
@@ -1629,7 +1927,9 @@
 "numer": 62,
 "data": "2025-02-03",
 "temat": "zwiększenia zatrudnienia lekarzy rodzinnych w Przychodni Rejonowej nr 2",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-62",
@@ -1641,7 +1941,9 @@
 "numer": 61,
 "data": "2025-01-27",
 "temat": "drogi serwisowej z lewej i prawej strony ul. Trakt Brzeski w kierunku Zakrętu.",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-61",
@@ -1653,7 +1955,9 @@
 "numer": 60,
 "data": "2025-01-27",
 "temat": "fragmentu ubytku w drodze przy kościele św. Hieronima, ul. Rumiankowa 2.",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-60",
@@ -1665,7 +1969,9 @@
 "numer": 59,
 "data": "2025-01-27",
 "temat": "fragmentu ul. Azaliowej (ok. 170 m.)",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-59",
@@ -1677,7 +1983,9 @@
 "numer": 58,
 "data": "2024-12-27",
 "temat": "ustawienia koszy ulicznych wzdłuż ulicy Kasprowicza",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-58-1",
@@ -1689,7 +1997,9 @@
 "numer": 57,
 "data": "2024-12-27",
 "temat": "nasadzeń drzew przy wesołowskim liceum",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-zapytanie-nr-57-1",
@@ -1701,7 +2011,9 @@
 "numer": 56,
 "data": "2024-12-27",
 "temat": "zagospodarowania i zabezpieczenia terenów wzdłuż ulicy Brata Alberta przeznaczonych na pasy zieleni",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-56",
@@ -1713,7 +2025,9 @@
 "numer": 55,
 "data": "2024-12-04",
 "temat": "pozwolenia na budowę dla inwestycji obejmującej budowę budynku mieszkalnego wielorodzinnego z usługami w parterze i garażem podziemnym na ulicy Gościniec.",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicyjny Klub Radnych",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-interpelacja-nr-55",
@@ -1725,7 +2039,9 @@
 "numer": 54,
 "data": "2024-12-02",
 "temat": "usprawnienia ruchu drogowego poprzez wprowadzenie modyfikacji w ramach korekty programu sygnalizacji świetlnej na skrzyżowaniu ulic 1. Praskiego Pułku/ Trakt Brzeski/ Jana Pawła II",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-54",
@@ -1737,7 +2053,9 @@
 "numer": 53,
 "data": "2024-11-29",
 "temat": "fili Akademii Medycznej MSWiA w Dzielnicy Wesoła",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-zapytanie-nr-53",
@@ -1749,7 +2067,9 @@
 "numer": 52,
 "data": "2024-11-29",
 "temat": "spotkania z dyrektorem SPZLO Wesoła",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-zapytanie-nr-52",
@@ -1761,7 +2081,9 @@
 "numer": 51,
 "data": "2024-11-22",
 "temat": "poprawy komunikacji miejskiej w Dzielnicy Wesoła – linia 198",
-"radny": "Zieliński Hubert",
+"radni": [
+"Zieliński Hubert"
+],
 "klub": "Koalicyjny Klub Radnych",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zielinski-hubert-interpelacja-nr-51-1",
@@ -1773,7 +2095,9 @@
 "numer": 50,
 "data": "2024-11-20",
 "temat": "zmiany organizacji ruchu na ulicy Zachodniej polegającej na zamontowaniu progów zwalniających.",
-"radny": "Rusnarczyk Przemysław",
+"radni": [
+"Rusnarczyk Przemysław"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/rusnarczyk-przemyslaw-interpelacja-nr-50",
@@ -1785,7 +2109,9 @@
 "numer": 49,
 "data": "2024-11-20",
 "temat": "wprowadzenia autobusów przegubowych na linii 173",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-49",
@@ -1797,7 +2123,9 @@
 "numer": 48,
 "data": "2024-11-18",
 "temat": "statusu sprawy dotyczącej zmiany organizacji ruchu polegającej na wykonaniu azylu dla pieszych przy przejściu funkcjonującym między przystankami Rejtana 01 i Rejtana 02",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-48",
@@ -1809,7 +2137,9 @@
 "numer": 47,
 "data": "2024-11-18",
 "temat": "statusu sprawy dotyczącej zmiany użytku gruntowego działki o nr ew. 3/4 z obrębu 80409 (parking przy tut. Urzędzie Dzielnicy)",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-zapytanie-nr-47",
@@ -1821,7 +2151,9 @@
 "numer": 46,
 "data": "2024-11-18",
 "temat": "wprowadzenia korekt w weekendowych rozkładach jazdy linii autobusowych 514,115, 173,183, 520",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-46",
@@ -1833,7 +2165,9 @@
 "numer": 45,
 "data": "2024-11-12",
 "temat": "zadbanie o stan techniczny willi Ewa wpisanej do gminnej ewidencji zabytków.",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-interpelacja-nr-45",
@@ -1845,7 +2179,9 @@
 "numer": 44,
 "data": "2024-11-05",
 "temat": "środków na poprawę bezpieczeństwa pieszych",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-zapytanie-nr-44",
@@ -1857,7 +2193,9 @@
 "numer": 43,
 "data": "2024-10-28",
 "temat": "spowolnienie ruchu drogowego na ul. Wspólnej",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-43",
@@ -1869,7 +2207,9 @@
 "numer": 42,
 "data": "2024-10-23",
 "temat": "problemu komunikacyjnego na wyjeździe z drogi wewnętrznej (z centrum N-Park) w Al. Marsz. Piłsudskiego",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-interpelacja-nr-42",
@@ -1881,7 +2221,9 @@
 "numer": 41,
 "data": "2024-10-23",
 "temat": "rewitalizacji terenu rekreacyjnego przy ul. Jeździeckiej (działka nr 692/80715)",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-zapytanie-nr-41",
@@ -1893,7 +2235,9 @@
 "numer": 39,
 "data": "2024-10-22",
 "temat": "możliwie największego wykorzystania przez Dzielnicę Wesoła m.st. Warszawy środków z komponentu Zielona energia i zmniejszenie energochłonności KPO, alokowanych w inwestycjach B1.1.3 oraz B1.1.4.",
-"radny": "Żarnoch Maciej",
+"radni": [
+"Żarnoch Maciej"
+],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zarnoch-maciej-interpelacja-nr-39",
@@ -1905,7 +2249,9 @@
 "numer": 40,
 "data": "2024-10-21",
 "temat": "budowy budynku wielorodzinnego między ulicami Gościniec, a Trakt Brzeski nr 30",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-zapytanie-nr-40",
@@ -1917,7 +2263,9 @@
 "numer": 38,
 "data": "2024-10-14",
 "temat": "udziału dzielnicowych placówek oświatowych w programie Aktywna Szkoła",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-zapytanie-nr-38",
@@ -1929,7 +2277,9 @@
 "numer": 37,
 "data": "2024-10-07",
 "temat": "rozszerzenia kursowania linii 198 przez osiedle Groszówka",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-37",
@@ -1941,7 +2291,9 @@
 "numer": 36,
 "data": "2024-10-07",
 "temat": "budowy wielofunkcyjnego boiska przy CLXIII Liceum Ogólnokształcącego im. Czesława Niemena",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-36",
@@ -1953,7 +2305,9 @@
 "numer": 35,
 "data": "2024-09-26",
 "temat": "MZBDWiJ - Ścieżka Kanał Wawerski, plac zabaw dostępność",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zapytanie-nr-35",
@@ -1965,7 +2319,9 @@
 "numer": 34,
 "data": "2024-09-23",
 "temat": "Oczyszczalni ścieków „Cyraneczka”.",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-interpelacja-nr-34",
@@ -1977,7 +2333,9 @@
 "numer": 33,
 "data": "2024-09-17",
 "temat": "udostępnienia w weekendy dla społeczności lokalnej infrastruktury sportowej zlokalizowanej przy Szkole Podstawowej nr 172 im. Polskiej Organizacji Wojskowej (os. Zielona)",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-33",
@@ -1989,7 +2347,9 @@
 "numer": 32,
 "data": "2024-09-09",
 "temat": "uporządkowania otoczenia kontenerów na odzież używaną",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-32",
@@ -2001,7 +2361,9 @@
 "numer": 31,
 "data": "2024-09-09",
 "temat": "poprawy bezpieczeństwa na ul. Niemcewicza - w rejonie przystanków autobusowych Rejtana 01 oraz Rejtana 02",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-31",
@@ -2013,7 +2375,9 @@
 "numer": 30,
 "data": "2024-08-26",
 "temat": "oczyszczenia poboczy przylegających do jezdni ul. Warszawskiej z porastającej zieleni.",
-"radny": "Małgorzata Zaremba",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/malgorzata-zaremba-interpelacja-nr-30",
@@ -2025,7 +2389,9 @@
 "numer": 29,
 "data": "2024-08-23",
 "temat": "odwodnienia ul. Dobrej",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-29",
@@ -2037,7 +2403,9 @@
 "numer": 28,
 "data": "2024-07-23",
 "temat": "uzupełnienia na stronie internetowej informacji dot. budowy tunelu pod torami PKP w Wesołej",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-interpelacja-nr-28",
@@ -2049,7 +2417,9 @@
 "numer": 27,
 "data": "2024-07-23",
 "temat": "rozdzielenia Poradni Psychologiczno-Pedagogicznej w Warszawie Wesołej",
-"radny": "Nowosielska Elżbieta",
+"radni": [
+"Nowosielska Elżbieta"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/nowosielska-elzbieta-zapytanie-nr-27",
@@ -2061,7 +2431,9 @@
 "numer": 26,
 "data": "2024-07-19",
 "temat": "przekazania pisma do Państwowego Gospodarstwa Wodnego Wody Polskie o usunięcie rury",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicyjny Klub Radnych",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-interpelacja-nr-26",
@@ -2073,7 +2445,9 @@
 "numer": 25,
 "data": "2024-07-18",
 "temat": "poprawy bezpieczeństwa w dzielnicy",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-interpelacja-nr-25-1",
@@ -2085,7 +2459,9 @@
 "numer": 23,
 "data": "2024-07-08",
 "temat": "działki nr .... obręb ...... w dzielnicy Wesoła, która figuruje na e-mapie: strona https://mapa.um.warszawa.pl/",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicyjny Klub Radnych",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-zapytanie-nr-23",
@@ -2097,7 +2473,9 @@
 "numer": 22,
 "data": "2024-07-01",
 "temat": "pilnej wycinki obumarłych drzew zlokalizowanych przy ul. Wschodniej",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-42",
@@ -2109,7 +2487,9 @@
 "numer": 21,
 "data": "2024-07-01",
 "temat": "pilnej wycinki obumarłego drzewa zlokalizowanego u zbiegu ulic W. Broniewskiego / G. Narutowicza",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-41",
@@ -2121,7 +2501,9 @@
 "numer": 20,
 "data": "2024-07-01",
 "temat": "naprawy nawierzchni ścieżki rowerowej wzdłuż ul. 1. Praskiego Pułku",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-40",
@@ -2133,7 +2515,9 @@
 "numer": 19,
 "data": "2024-06-28",
 "temat": "poprawy jakości transmisji on-line z obrad Rady Dzielnicy Wesoła oraz przyśpieszenia terminu publikacji w BIP nagrań z sesji",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-19",
@@ -2145,7 +2529,9 @@
 "numer": 18,
 "data": "2024-06-28",
 "temat": "skrzyżowania przejścia dla pieszych ze ścieżką rowerową (róg ul. Jana Pawła II i ul. Rumiankowej)",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-18",
@@ -2157,7 +2543,9 @@
 "numer": 17,
 "data": "2024-06-28",
 "temat": "przejścia dla pieszych z uwzględnieniem osób z niepełnosprawnością oraz ścieżki rowerowej przy ulicy Jeździeckiej i ulicy Ułańskiej",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-17-duplikuj-1",
@@ -2169,7 +2557,9 @@
 "numer": 16,
 "data": "2024-06-28",
 "temat": "pożaru pustostanu przy ulicy Jana Pawła II i ulicy Gościniec",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-16-1",
@@ -2181,7 +2571,9 @@
 "numer": 15,
 "data": "2024-06-27",
 "temat": "naprawy fragmentu chodnika przy ul. Brata Alberta",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-15",
@@ -2193,7 +2585,9 @@
 "numer": 14,
 "data": "2024-06-27",
 "temat": "naprawy chodnika przy ul. Jagiellońskiej",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-14",
@@ -2205,7 +2599,9 @@
 "numer": 13,
 "data": "2024-06-27",
 "temat": "ustawienia kurtyn, bramek czy zraszaczy wodnych",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-13",
@@ -2217,7 +2613,9 @@
 "numer": 12,
 "data": "2024-06-26",
 "temat": "zakupu książek do biblioteki ze środków budżetu obywatelskiego",
-"radny": "Bąbik Hanna",
+"radni": [
+"Bąbik Hanna"
+],
 "klub": "Koalicyjny Klub Radnych",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/babik-hanna-zapytanie-nr-12",
@@ -2229,7 +2627,9 @@
 "numer": 11,
 "data": "2024-06-19",
 "temat": "zatorów komunikacyjnych w rejonie skrzyżowania ulic: Trakt Brzeski, Jana Pawła II, Gościniec i ronda Maroszka.",
-"radny": "Ciupak Arkadiusz",
+"radni": [
+"Ciupak Arkadiusz"
+],
 "klub": "Koalicyjny Klub Radnych",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/ciupak-arkadiusz-interpelacja-nr-31",
@@ -2241,7 +2641,9 @@
 "numer": 10,
 "data": "2024-06-05",
 "temat": "dwóch pochylonych drzew, stwarzających zagrożenie dla dzieci z pobliskiego przedszkola i klientów sklepu przy ulicy Jeździeckiej 21F",
-"radny": "Wojenka Marcin",
+"radni": [
+"Wojenka Marcin"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/wojenka-marcin-interpelacja-nr-10",
@@ -2253,7 +2655,9 @@
 "numer": 9,
 "data": "2024-06-03",
 "temat": "ograniczenia możliwości parkowania na chodniku przy urzędzie pocztowym przy ulicy Jana Pawła II w osiedlu Stara Miłosna",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-interpelacja-nr-9",
@@ -2265,7 +2669,9 @@
 "numer": 8,
 "data": "2024-06-03",
 "temat": "kontroli dot. lakierni przy Trakcie Brzeskim",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/piorkowska-karolina-zapytanie-nr-8",
@@ -2277,7 +2683,9 @@
 "numer": 7,
 "data": "2024-05-31",
 "temat": "wpisania do zadań pilnych remontu fragmentu ulicy Chodkiewicza na odcinku od ul. Sikorskiego do ul. Głowackiego.",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-7",
@@ -2289,7 +2697,9 @@
 "numer": 6,
 "data": "2024-05-31",
 "temat": "określenia kiedy będzie realizowany projekt Budżetu Obywatelskiego „Ukwiecona Wesoła\"",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-zapytanie-nr-6",
@@ -2301,7 +2711,9 @@
 "numer": 5,
 "data": "2024-05-31",
 "temat": "więcej zieleni w Projekcie Budowy Tunelu pod PKP Wesoła",
-"radny": "Bany Grażyna",
+"radni": [
+"Bany Grażyna"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/bany-grazyna-interpelacja-nr-5",
@@ -2313,7 +2725,9 @@
 "numer": 4,
 "data": "2024-05-31",
 "temat": "przebudowy oświetlenia drogowego wzdłuż ul. Niemcewicza na odcinku od ul. Rejtana do ul. Kościuszki",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-4",
@@ -2325,7 +2739,9 @@
 "numer": 3,
 "data": "2024-05-31",
 "temat": "udrożnienia ul. T. Rejtana na odcinku od ul. J.U. Niemcewicza do ul. A. Mickiewicza",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-interpelacja-nr-3",
@@ -2337,7 +2753,9 @@
 "numer": 2,
 "data": "2024-05-31",
 "temat": "kosztów oraz celowości wymiany mebli w sali posiedzeń Rady Dzielnicy",
-"radny": "Zaremba Małgorzata",
+"radni": [
+"Zaremba Małgorzata"
+],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zaremba-malgorzata-zapytanie-nr-2",
@@ -2349,7 +2767,9 @@
 "numer": 1,
 "data": "2024-05-13",
 "temat": "przesadzania drzew podczas budowy Kulturoteki w osiedlu Stara Miłosna",
-"radny": "Piórkowska Karolina",
+"radni": [
+"Piórkowska Karolina"
+],
 "klub": "Razem dla Wesołej",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wesola/-/zapytanie-nr-1-3753421",
