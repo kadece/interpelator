@@ -98,6 +98,8 @@ mapowania:
   'Klub Radnych - Razem dla Wesołej': 'Razem dla Wesołej'
   'Kolalicyjny Klub Radnych': 'Koalicyjny Klub Radnych'
   'Klub Radnych "Wspólnota Mieszkańców Dzielnicy Włochy"': 'Wspólnota Mieszkańców Dzielnicy Włochy'
+  # BIP czasem zapisuje brak klubu jako myslnik (Wilanow, pisma 2026) — jak puste pole -> Niezrzeszeni (decyzja opiekuna dla pustego pola).
+  '-': 'Niezrzeszeni'
 
 # Wartosci swiadomie NIEscalane — zostaja dokladnie jak w BIP.
 # Klucz = surowy zapis, wartosc = komentarz / powod (widoczny w raporcie).
