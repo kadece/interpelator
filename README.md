@@ -80,9 +80,12 @@ Dane pochodzą w całości z [BIP m.st. Warszawy](https://bip.warszawa.pl/web/ra
 ## Rada Warszawy od początku kadencji
 
 BIP jest filtrowany po kadencji 2024–2029 i dacie od 1 maja 2024.
-Automat Windows pobiera metadane z całego okresu i domyślnie odczytuje
-lokalnie do 250 pism na przebieg, od najnowszych. Pierwsze uruchomienie
-starego skryptu po aktualizacji może zachować poprzedni limit 60 pism.
+Automat Windows pobiera metadane raz, a następnie przetwarza lokalnie
+kolejne partie po 250 pism. Po wyczerpaniu kolejki lub po pięciu godzinach
+od startu Pythona kończy bieżące pismo i przechodzi do budowy strony
+i publikacji. Błędy pobierania czekają na następne uruchomienie.
+Jawny parametr PowerShell `-MaxProcess 250` ogranicza pracę do jednej partii.
+Przebieg uruchomiony przed pobraniem tej wersji skryptu zachowuje stary limit.
 Pobieranie zapisuje postęp co 50 szczegółów, a OCR co 10 pism.
 Wymagania lokalne są takie jak dla dzielnic. W Windows skrypt sprawdza
 też katalog Popplera w lokalnym środowisku Codex.
@@ -90,6 +93,7 @@ też katalog Popplera w lokalnym środowisku Codex.
 ```bash
 python -m pipeline.run --plan
 python -m pipeline.run --max-process 250
+python -m pipeline.run --drain-local
 ```
 
 Powtórne uruchomienie omija gotowe załączniki oraz słabe skany

@@ -6,6 +6,7 @@ import os
 import re
 import sys
 import traceback
+import time
 
 from . import build, classify, config, fetch, gazetteer, geo, http, kluby, llm, ocr, parse, summarize
 
@@ -158,11 +159,32 @@ def select_ocr(documents, scope_ids, limit, mode):
     return {d["id"] for d in waiting[:limit]}
 
 
-def _process_ocr(catalog, ids, mode, checkpoint):
+def _drain_local(catalog, first, scope_ids, limit, checkpoint, deadline):
+    """Jedna próba na pismo w przebiegu, również przy trwałym błędzie BIP."""
+    remaining = set(catalog) if scope_ids is None else set(scope_ids)
+    batch = first
+    changed = set()
+    number = 1
+    while batch and time.monotonic() < deadline:
+        print("OCR lokalny, partia %d: %d pism" % (number, len(batch)), flush=True)
+        changed.update(_process_ocr(catalog, batch, "local", checkpoint, deadline=deadline))
+        checkpoint()
+        remaining.difference_update(batch)
+        batch = select_ocr(list(catalog.values()), remaining, limit, "local")
+        number += 1
+    pending = select_ocr(list(catalog.values()), scope_ids, None, "local")
+    print("Pozostalo do lokalnego OCR: %d pism" % len(pending), flush=True)
+    return changed
+
+
+def _process_ocr(catalog, ids, mode, checkpoint, *, deadline=None):
     if ids and mode == "local":
         ocr.check_local()
     changed = set()
     for i, key in enumerate(sorted(ids), 1):
+        if deadline is not None and time.monotonic() >= deadline:
+            print("Koniec czasu na OCR, przechodzę do publikacji.", flush=True)
+            break
         doc = catalog[key]
         for kind, field, prefix in _attachments(doc, mode):
             pdf = doc["pdf_" + kind + "_url"]
@@ -329,6 +351,8 @@ def _main() -> None:
     parser = argparse.ArgumentParser(description="Aktualizacja danych: interpelacje Rady m.st. Warszawy")
     parser.add_argument("--mode", choices=("local", "review", "api"), default="local",
                         help="local: bez API, review: tylko słabe skany, api: dawny tryb z modelem")
+    parser.add_argument("--drain-local", action="store_true",
+                        help="powtarzaj lokalne partie do wyczerpania kolejki lub 5 godzin od startu")
     parser.add_argument("--full", action="store_true", help="pelny reskan stron szczegolow")
     parser.add_argument("--no-ocr", action="store_true", help="pomin OCR skanow")
     parser.add_argument("--no-llm", action="store_true", help="pomin model jezykowy (tagi, miejsca, podsumowania)")
@@ -348,6 +372,12 @@ def _main() -> None:
                         help="bez slownika OSM i lokalizacji (np. gdy Overpass nie dziala); miejsca w kolejnym przebiegu")
     parser.add_argument("--probe-kluby", action="store_true", help="wypisz ID kategorii klubow z wyszukiwarki BIP")
     args = parser.parse_args()
+    if args.drain_local:
+        if args.mode != "local" or args.no_ocr or args.plan or args.relocate or args.build_only:
+            parser.error("--drain-local wymaga lokalnego OCR")
+        deadline = time.monotonic() + 5 * 3600
+        if args.max_process is None:
+            args.max_process = 250
     config.load_secrets()
     today = dt.date.today().isoformat()
     since = ((dt.date.today() - dt.timedelta(days=args.nowsze_niz_dni)).isoformat()
@@ -477,7 +507,10 @@ def _main() -> None:
         if args.mode == "api":
             _ocr_documents(catalog, paid_ids, checkpoint)
         else:
-            changed = _process_ocr(catalog, paid_ids, args.mode, checkpoint)
+            if args.drain_local:
+                changed = _drain_local(catalog, paid_ids, scope_ids, args.max_process, checkpoint, deadline)
+            else:
+                changed = _process_ocr(catalog, paid_ids, args.mode, checkpoint)
             refreshed_ids.extend(changed.difference(refreshed_ids))
             print("Do weryfikacji OCR: %d pism" % len(select_ocr(documents, None, None, "review")))
         checkpoint()
