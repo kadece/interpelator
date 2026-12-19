@@ -37,12 +37,42 @@ stronicowanie wyszukiwarki BIP po samej dacie gubi pisma przy masowych publikacj
 python -m pipeline.dzielnice meta                      # metadane z list BIP (darmowe, inkrementalne)
 python -m pipeline.dzielnice meta --dzielnica ursus    # jedna dzielnica
 python -m pipeline.dzielnice plan                      # ile pism czeka na OCR
-python -m pipeline.dzielnice process --max-process 50  # płatna partia: PDF → OCR → streszczenia → miejsca
+python -m pipeline.dzielnice process --max-process 50  # lokalnie, bez API: DOCX / Tesseract → słownik miejsc
 python -m pipeline.dzielnice build                     # przebudowa stron dzielnic w docs/
 ```
 
-`process` wymaga `MISTRAL_API_KEY` (jak miasto) i idzie partiami od najnowszych
-pism — budżet OCR kontroluj `--max-process`. Strony dzielnic przebudowuje też
+Domyślnie `process` oraz `scripts/update-dzielnice.ps1` działają lokalnie nawet
+z kluczem API. Potrzebne są Poppler (`pdftoppm` w PATH), Tesseract w PATH
+lub standardowym katalogu Program Files i język `pol` (`tesseract --list-langs`).
+Połączenie z BIP jest potrzebne do pobrania nowych pism. Przykład dla Ursusa:
+
+```bash
+python -m pipeline.dzielnice plan
+python -m pipeline.dzielnice process --dzielnica ursus --max-process 50
+python -m pipeline.dzielnice build
+```
+
+Powtórzenie komendy bierze kolejną partię. Zapis po każdym piśmie.
+Błędy pobrania wracają na koniec kolejki. Odczyt najpierw próbuje DOCX,
+potem polskiego OCR. Słownik OSM jest opcjonalny dla lokalnych punktów.
+Słabe odczyty (krótki tekst lub mało długich słów w treści) trafiają osobno
+do `ocr_review` lub `ocr_odpowiedz_review`. To heurystyka, która może też
+oznaczyć druk. Surowy słaby tekst nie trafia do bazy.
+
+Dopiero po przywróceniu API można osobno uruchomić płatne etapy:
+
+```bash
+python -m pipeline.dzielnice process --mode review --dzielnica ursus --max-process 5
+python -m pipeline.dzielnice process --mode enrich --dzielnica ursus --max-process 5
+```
+
+`review` wymaga MISTRAL_API_KEY i wysyła tylko oznaczone PDF-y.
+`enrich` korzysta ze skonfigurowanego modelu do brakujących streszczeń
+i lokalizacji, bez ponownego OCR. Obie komendy wymagają jawnego limitu
+pism. Jedno pismo może mieć dwa wielostronicowe PDF-y i wymagać dwóch
+zapytań do modelu. Po zmianach ponów `build`. Tryb Rady Warszawy bez zmian.
+
+Strony dzielnic przebudowuje też
 zwykły `python -m pipeline.run --build-only` (build miasta wywołuje build dzielnic).
 
 Dane pochodzą w całości z [BIP m.st. Warszawy](https://bip.warszawa.pl/web/rada-warszawy/interpelacje-zapytania-rada-warszawy). Mapa korzysta z danych © autorów OpenStreetMap (ODbL).
