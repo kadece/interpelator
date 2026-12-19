@@ -1,7 +1,7 @@
 {
 "dzielnica": "Ochota",
 "slug": "ochota",
-"stan": "2026-12-19T06:31:55",
+"stan": "2026-12-19T07:50:39",
 "radni_meta": {
 "Barycki Lech": "KO",
 "Cao Hong Vinh": "KO",
@@ -188,9 +188,9 @@
 "temat": "systemu orientacji i informacji dla osób odwiedzających parki/skwery w dzielnicy Ochota m.st. Warszawy",
 "radni": [
 "Mróz Sylwia",
+"Cao Hong Vinh",
 "Nowakowska Magdalena",
-"Kurzawa Magdalena",
-"Cao Hong Vinh"
+"Kurzawa Magdalena"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
@@ -207,9 +207,9 @@
 "temat": "międzypokoleniowej edukacji - jak przedszkola mogą współpracować z domem opieki w dzielnicy Ochota m.st. Warszawy",
 "radni": [
 "Mróz Sylwia",
+"Cao Hong Vinh",
 "Nowakowska Magdalena",
-"Kurzawa Magdalena",
-"Cao Hong Vinh"
+"Kurzawa Magdalena"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
@@ -345,11 +345,13 @@
 "klub": "Razem / Wspólne Jutro / Miasto Jest Nasze",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/kallaur-urszula-interpelacja-nr-501",
+"pyt": "Radna Dzielnicy Ochota zwraca się z wnioskiem o zaprzestanie stosowania sztucznej inteligencji do generowania grafik i plakatów promocyjnych wydarzeń organizowanych przez Urząd Dzielnicy Ochota, wskazując na wysokie koszty środowiskowe, ryzyko naruszenia praw autorskich oraz pozbawianie grafików możliwości realizacji zleceń.",
+"odp": "Urząd Dzielnicy Ochota przekazuje sprawę do Biura Promocji i Komunikacji Urzędu m.st. Warszawy w celu rozpatrzenia.",
 "pts": []
 },
 {
 "id": "mroz-sylwia-interpelacja-nr-500",
-"typ": "interpelacja",
+"typ": "zapytanie",
 "numer": 500,
 "data": "2026-11-12",
 "temat": "użycia rac podczas Benefisu z okazji 100. urodzin dla Pani Haliny Rogozińskiej, ps. \"Mała\" i \"Niebieska\"",
@@ -359,7 +361,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/mroz-sylwia-interpelacja-nr-500",
-"pts": []
+"pyt": "Radna pyta o zgodę na użycie rac podczas uroczystości w LXIX Liceum Ogólnokształcącym z Oddziałami Integracyjnymi, w tym czy radny wyraził zgodę właściciela terenu, dyrekcji szkoły oraz czy zostały zachowane zasady bezpieczeństwa i uzgodnienia z Państwową Strażą Pożarną i Policją.",
+"odp": "Zarząd Dzielnicy odpowiada, że właściciel terenu nie udzielił zgody na użycie materiałów pirotechnicznych, dyrekcja szkoły nie wyraziła takiej zgody, a użycie rac nastąpiło bez wiedzy szkoły i nie było częścią oficjalnego programu. Nie zostały dokonane uzgodnienia z Państwową Strażą Pożarną ani Policją.",
+"pts": [
+[
+52.208123,
+20.971218
+]
+]
 },
 {
 "id": "mroz-sylwia-zapytanie-nr-499",
@@ -373,6 +382,8 @@
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/mroz-sylwia-zapytanie-nr-499",
+"pyt": "Radna dzielnicy pyta o sposób przestrzegania czyszczenia chodników i ławek po psach oraz o ewentualne działania kampanii społecznej dotyczące problemów z higieną i nieprzyjemnymi zapachami spowodowanymi odchodami zwierząt.",
+"odp": "Urząd nie udzielił odpowiedzi.",
 "pts": []
 },
 {
@@ -387,6 +398,8 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/mroz-sylwia-zapytanie-nr-498",
+"pyt": "Radna pyta, jak dzielnica Ochota wpisuje się w strategię m.st. Warszawy i Ministerstwa Rodziny, Pracy i Polityki Społecznej dotyczącą poprawy jakości życia rodzin poprzez programy wspierające rodziców, w tym inicjatywy zapewniające czas wolny rodzicom i opiekę nad dziećmi.",
+"odp": "Urząd Dzielnicy informuje, że realizowane projekty opierają się na Strategii #Warszawa2030, celując w budowanie relacji rodzinnych, przeciwdziałanie przemocy domowej i zapobieganie wypaleniu rodzicielskiemu. Potrzeba opieki dla dzieci może zostać uwzględniona w ramach Budżetu Obywatelskiego, np. poprzez projekt wybrany przez mieszkańców w 2027 roku.",
 "pts": []
 },
 {
@@ -401,6 +414,8 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/mroz-sylwia-interpelacja-nr-497",
+"pyt": "Radna Dzielnicy pyta o zmiany w zasadach budżetu obywatelskiego w Warszawie, w tym o metody weryfikacji osób głosujących i ochronę ich danych. Zwraca uwagę na ryzyko wielokrotnego głosowania i konieczność doprecyzowania przepisów dotyczących zbierania danych oraz list poparcia.",
+"odp": "Urząd odpowiada, że wymóg list poparcia wynika z ustawy o samorządzie gminnym, a dane głosujących weryfikowane są poprzez numer PESEL i CRBDEL. System Decidim-BO blokuje wielokrotne głosowanie, a dane usuwane są po zakończeniu edycji.",
 "pts": []
 },
 {
@@ -415,6 +430,8 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/mroz-sylwia-interpelacja-nr-496",
+"pyt": "Radna pyta o możliwości poszerzenia roli samorządu dzielnicy w gospodarce cyrkularnej, wykraczającej poza odbiór śmieci, w tym o lokalne systemy ponownego użycia, napraw i współpracy, a także o wykorzystanie funduszy unijnych na projekty redukujące zużycie zasobów.",
+"odp": "Urząd przekazuje odpowiedź Miejskiego Przedsiębiorstwa Oczyszczania, które wskazuje, że realizuje zadania zgodnie z obowiązującymi przepisami, a kluczowe działania wpisujące się w gospodarkę cyrkularną obejmują edukację ekologiczną, inicjatywy proekologiczne (np. „Odzież drugiej szansy”) oraz współpracę z jednostkami miejskimi.",
 "pts": []
 },
 {
@@ -429,7 +446,26 @@
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/mroz-sylwia-zapytanie-nr-495",
-"pts": []
+"pyt": "Radna pyta, czy m.st. Warszawa jest odpowiednio przygotowane na zagrożenia w przestrzeni publicznej po tragedii w Krakowie oraz jak samorządy powinny zabezpieczyć się przed powtórzeniem się takiej sytuacji.",
+"odp": "Urząd nie udzielił odpowiedzi w treści pisma.",
+"pts": [
+[
+52.244664,
+21.014072
+],
+[
+52.246056,
+21.013486
+],
+[
+52.241839,
+21.01553
+],
+[
+52.2408,
+21.016221
+]
+]
 },
 {
 "id": "jonczyk-jerzy-interpelacja-nr-494",
@@ -443,6 +479,8 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/jonczyk-jerzy-interpelacja-nr-494",
+"pyt": "Radny Dzielnicy pyta o podjęcie działań przez Tramwaje Warszawskie w celu zmniejszenia hałasu generowanego przez tramwaje na Placu Narutowicza, zwłaszcza w miejscu zawracania samochodów w poprzek torów.",
+"odp": "Burmistrz Dzielnicy przekazał pismo do Tramwajów Warszawskich z prośbą o przygotowanie odpowiedzi zgodnie z procedurą.",
 "pts": []
 },
 {
@@ -457,7 +495,18 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/jonczyk-jerzy-interpelacja-nr-493",
-"pts": []
+"pyt": "Radny Dzielnicy pyta o wyegzekwowanie od wykonawcy robót właściwego zabezpieczania zieleni na Zieleńcu Wielkopolskim, w tym zabezpieczenia jesionów wzdłuż ul. Łęczyckiej i ochrony strefy korzeniowej przed uszkodzeniami spowodowanymi ciężkim sprzętem.",
+"odp": "Burmistrz Dzielnicy informuje, że wykonawca został pouczony o konieczności przestrzegania standardów ochrony zieleni zgodnie z zarządzeniem Prezydenta m.st. Warszawy nr 1911/2022. W trakcie dalszych prac zwracana będzie szczególna uwaga na ochronę drzew, zwłaszcza w ich bezpośrednim sąsiedztwie.",
+"pts": [
+[
+52.217959,
+20.995611
+],
+[
+52.217682,
+20.991927
+]
+]
 },
 {
 "id": "gawrys-ukasz-interpelacja-nr-492",
@@ -471,7 +520,14 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/gawrys-ukasz-interpelacja-nr-492",
-"pts": []
+"pyt": "Radny wnioskuje o montaż daszków ograniczających dostęp ptaków do ośmiu koszy na śmieci przy ul. Częstochowskiej lub wymianę koszy na modele z odpowiednim zabezpieczeniem, ze względu na problem rozrzucania odpadów przez ptaki.",
+"odp": "Burmistrz informuje, że daszki do śmietników zostaną zamontowane do 31 grudnia 2026 r.",
+"pts": [
+[
+52.215624,
+20.974801
+]
+]
 },
 {
 "id": "mroz-sylwia-zapytanie-nr-491",
@@ -483,14 +539,16 @@
 "Mróz Sylwia",
 "Nowakowska Magdalena"
 ],
-"klub": "Koalicja Obywatelska, Razem / Wspólne Jutro / Miasto Jest Nasze",
+"klub": "Klub Radnych Koalicji Obywatelskiej Dzielnicy Ochota Klub Radnych Wspólne Jutro i Miasto Jest Nasze",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/mroz-sylwia-zapytanie-nr-491",
+"pyt": "Radne Dzielnicy Ochota oraz radni Dzielnic Praga Południe i Ursynów zwracają się z prośbą o przedstawienie oferty pomocowej dla osób w kryzysie bezdomności na terenie Warszawy, w tym w wymienionych dzielnicach. Pytają o współpracę służb miejskich i organizacji pozarządowych, nasilenie działań w sezonie jesienno-zimowym, możliwości lokalizacji osób potrzebujących wsparcia oraz dostępność aplikacji do kontaktu ze streetworkerami.",
+"odp": "Urząd Miasta Stołecznego Warszawy informuje, że m.st. Warszawa prowadzi całoroczne działania pomocowe dla osób w kryzysie bezdomności we współpracy z organizacjami pozarządowymi. Osoby te mogą korzystać z noclegowni, ogrzewalni, schronisk, jadłodajni, łaźni, punktów poradnictwa, mobilnego punktu poradnictwa, punktów pomocy medycznej oraz specjalistycznych punktów dla kobiet i młodzieży. Dane o lokalizacji i godzinach funkcjonowania tych miejsc znajdują się na stronie https://wsparcie.um.warszawa.pl. Istnieje dedykowany numer kontaktowy do zgłaszania potrzeb oraz koordynacji działań streetworkerskich.",
 "pts": []
 },
 {
 "id": "mroz-sylwia-interpelacja-nr-490",
-"typ": "interpelacja",
+"typ": "zapytanie",
 "numer": 490,
 "data": "2026-10-30",
 "temat": "reagowania na mobbing w placówkach oświatowo - wychowawczych w dzielnicy Ochota m.st. Warszawy",
@@ -500,6 +558,8 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/mroz-sylwia-interpelacja-nr-490",
+"pyt": "Radna pyta o procedury zgłaszania przypadków mobbingu w szkołach i przedszkolach na Ochocie oraz o katalog roszczeń przysługujących pracownikom dotkniętym tym zjawiskiem.",
+"odp": "Zarząd Dzielnicy wskazuje, że procedury przeciwdziałania mobbingowi w placówkach oświatowych reguluje Zarządzenie Prezydenta m.st. Warszawy Nr 490/2016. Pracownik może zgłosić problem zgodnie z wewnętrzną procedurą szkoły lub bezpośrednio do Prezydenta m.st. Warszawy. Katalog roszczeń opiera się na przepisach Kodeksu pracy i Kodeksu cywilnego, z uwzględnieniem nowelizacji obowiązującej od 5 listopada 2026 roku.",
 "pts": []
 },
 {
@@ -514,7 +574,18 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/grupa-radnych-interpelacja-nr-489",
-"pts": []
+"pyt": "Radna Dzielnicy Ochota oraz czterej inni radni z różnych dzielnic wnioskują o podjęcie działań w zakresie modernizacji monitoringu na warszawskich mostach, w tym zapewnienia ciągłej rejestracji obrazu z całego obserwowanego obszaru, oraz o aktualizację i ujednolicenie tabliczek informacyjnych dotyczących pomocy w kryzysie zdrowia psychicznego, w tym umieszczenie numerów telefonów zaufania.",
+"odp": "Zarząd Dzielnicy Ochota przekazał odpowiedź przygotowaną przez Zakład Obsługi Systemu Monitoringu, która została załączona do pisma.",
+"pts": [
+[
+52.260994,
+21.01034
+],
+[
+52.242233,
+21.023405
+]
+]
 },
 {
 "id": "grupa-radnych-interpelacja-nr-488",
@@ -526,10 +597,17 @@
 "Mróz Sylwia",
 "Nowakowska Magdalena"
 ],
-"klub": "Koalicja Obywatelska, Razem / Wspólne Jutro / Miasto Jest Nasze",
+"klub": "Klub Radnych Koalicji Obywatelskiej Dzielnicy Ochota Klub Radnych Wspólne Jutro i Miasto Jest Nasze",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/grupa-radnych-interpelacja-nr-488",
-"pts": []
+"pyt": "Radne i radni trzech dzielnic (Ochota, Włochy, Ursynów) zwracają się z prośbą o nadzór nad częstszym opróżnianiem i utrzymaniem w dobrym stanie technicznym śmietników oraz altanek śmietnikowych w celu ograniczenia populacji szczurów. Proszą również o prowadzenie kampanii edukacyjnej promującej humanitarne metody zapobiegania pladze gryzoni.",
+"odp": "Zarządy dzielnic przekazały informację o prowadzeniu regularnych działań deratyzacyjnych oraz planowanych remontach i uszczelnianiu nawierzchni. Kampania edukacyjna „Jestem szczurem” została uznana za wartościową i będzie promowana w ramach działań informacyjnych.",
+"pts": [
+[
+52.243393,
+20.992514
+]
+]
 },
 {
 "id": "mroz-sylwia-zapytanie-nr-487",
@@ -543,6 +621,8 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/mroz-sylwia-zapytanie-nr-487",
+"pyt": "Radna pyta, czy w placówkach oświatowych na Ochocie zamontowano przyciski SOS, w jaki sposób zwiększane jest bezpieczeństwo uczniów i nauczycieli oraz gdzie znajdują się automatyczne defibrylatory zewnętrzne. Interesuje ją także liczba kontroli policyjnych w szkołach i lokalizacja najbliższego punktu schronienia.",
+"odp": "Przyciski SOS nie występują w szkołach na Ochocie; trwa rozpoznanie rynku i prowadzone są rozmowy z dyrektorami w tej sprawie. Bezpieczeństwo zwiększa się poprzez procedury ewakuacyjne, szkolenia, monitoring, dyżury nauczycieli, współpracę ze służbami i dostęp do psychologów. Informacje o lokalizacji defibrylatorów AED dostępne są na stronie warszawa19115.pl. Wszystkie placówki zostały skontrolowane przez Policję, nie zatrzymano żadnych osób. Najbliższe punkty schronienia można sprawdzić na stronie gdziesieukryc.pl.",
 "pts": []
 },
 {
@@ -557,7 +637,13 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/kwasniewski-ukasz-interpelacja-nr-446-duplikuj-1",
-"pts": []
+"pyt": "Radny pyta o aktualny zakres i stan realizacji inwestycji modernizacyjnej stoku narciarskiego na Górce Szczęśliwickiej, harmonogram prac oraz planowany termin otwarcia obiektu w sezonie zimowym 2026/2027.",
+"pts": [
+[
+52.206741,
+20.949649
+]
+]
 },
 {
 "id": "grupa-radnych-interpelacja-nr-478-duplikuj-1",
@@ -569,9 +655,11 @@
 "Mróz Sylwia",
 "Nowakowska Magdalena"
 ],
-"klub": "Koalicja Obywatelska, Razem / Wspólne Jutro / Miasto Jest Nasze",
+"klub": "Klub Radnych Koalicji Obywatelskiej Dzielnicy Ochota Klub Radnych Wspólne Jutro i Miasto Jest Nasze",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/ochota/-/grupa-radnych-interpelacja-nr-478-duplikuj-1",
+"pyt": "Radne i radni czterech dzielnic (Ochota, Praga Południe, Włochy, Ursynów) zwracają się z prośbą o podejmowanie działań mających na celu zobligowanie zarządców budynków do wymiany metalowych kolców odstraszających ptaki na rozwiązania przyjazne ptakom, takie jak systemy spiralne. Wnioskują o upowszechnianie dobrych praktyk i edukację społeczną w zakresie bezpiecznych metod odstraszania ptaków.",
+"odp": "Urząd Miasta Stołecznego Warszawy przekazuje sprawę do Biura Ochrony Środowiska w celu podjęcia działań w zakresie weryfikacji stosowanych metod odstraszania ptaków i promocji rozwiązań alternatywnych.",
 "pts": []
 },
 {
@@ -665,9 +753,9 @@
 "data": "2026-10-07",
 "temat": "instalacji monitoringu w Parku Szczęśliwickim i Parku Pięciu Sióstr w dzielnicy Ochota",
 "radni": [
-"Poręba Mira",
+"Szymańska Anita",
 "Szwed Aleksandra",
-"Szymańska Anita"
+"Poręba Mira"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
@@ -1857,10 +1945,10 @@
 "data": "2026-01-16",
 "temat": "stosowania klauzul społecznych w zamówieniach publicznych",
 "radni": [
-"Poręba Mira",
 "Jończyk Jerzy",
-"Mróz Sylwia",
 "Kończykowski Andrzej",
+"Mróz Sylwia",
+"Poręba Mira",
 "Nowakowska Magdalena"
 ],
 "klub": "Prawo i Sprawiedliwość, Niezrzeszeni, Koalicja Obywatelska, Razem / Wspólne Jutro / Miasto Jest Nasze",
@@ -2760,9 +2848,9 @@
 "temat": "oporu społecznego dotyczącego linii tramwajowej wzdłuż ulicy Rostafińskich, łączącej pętlę przy ul. Banacha z torami biegnącymi ul. Rakowiecką",
 "radni": [
 "Jończyk Jerzy",
+"Kałłaur Urszula",
 "Gawryś Łukasz",
-"Mospan Jeremi",
-"Kałłaur Urszula"
+"Mospan Jeremi"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -3126,9 +3214,9 @@
 "data": "2025-09-22",
 "temat": "wsparcia w zorganizowaniu w odpowiedniego zaplecza sanitarnego podczas treningów i meczów rugby na boisku w Ośrodku Nowa Skra",
 "radni": [
+"Szymańska Anita",
 "Mróz Sylwia",
-"Pluta Jan",
-"Szymańska Anita"
+"Pluta Jan"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -3773,8 +3861,8 @@
 "data": "2025-06-03",
 "temat": "uzupełnienia inf. dot. interpelacji nr 216 w sprawie braku miejsc parkingowych na obszarze Starej Ochoty",
 "radni": [
-"Szwed Aleksandra",
-"Ciechomska-Sołtyk Małgorzata"
+"Ciechomska-Sołtyk Małgorzata",
+"Szwed Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -3788,8 +3876,8 @@
 "data": "2025-05-21",
 "temat": "kontroli pojazdów nielegalnych rowerów i hulajnóg elektrycznych na Ochocie",
 "radni": [
-"Kaczprzak Nikodem",
-"Szwed Aleksandra"
+"Szwed Aleksandra",
+"Kaczprzak Nikodem"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -3930,10 +4018,10 @@
 "temat": "wytyczenia tymczasowej drogi rowerowej wzdłuż ul. Grójeckiej w okresie wyłączenia ruchu tramwajowego na Ochocie",
 "radni": [
 "Jończyk Jerzy",
-"Nowakowska Magdalena",
-"Gawryś Łukasz",
+"Kałłaur Urszula",
 "Mospan Jeremi",
-"Kałłaur Urszula"
+"Gawryś Łukasz",
+"Nowakowska Magdalena"
 ],
 "klub": "Niezrzeszeni, Razem / Wspólne Jutro / Miasto Jest Nasze",
 "status": "udzielono",
@@ -4046,11 +4134,11 @@
 "data": "2025-04-11",
 "temat": "Punktów Obsługi Pasażera Zarządu Transportu Miejskiego na Ochocie",
 "radni": [
-"Poręba Mira",
-"Mróz Sylwia",
-"Szwed Aleksandra",
-"Kaczprzak Nikodem",
 "Szymańska Anita",
+"Kaczprzak Nikodem",
+"Szwed Aleksandra",
+"Mróz Sylwia",
+"Poręba Mira",
 "Domeradzka Magdalena"
 ],
 "klub": "Koalicja Obywatelska",
@@ -4191,8 +4279,8 @@
 "data": "2025-04-01",
 "temat": "zwiększenia kursowania autobusu linii 208",
 "radni": [
-"Poręba Mira",
 "Szymańska Anita",
+"Poręba Mira",
 "Barycki Lech"
 ],
 "klub": "Koalicja Obywatelska",
@@ -4361,8 +4449,8 @@
 "data": "2025-03-05",
 "temat": "braku miejsc parkingowych na obszarze Starej Ochoty",
 "radni": [
-"Szwed Aleksandra",
-"Ciechomska-Sołtyk Małgorzata"
+"Ciechomska-Sołtyk Małgorzata",
+"Szwed Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4376,8 +4464,8 @@
 "data": "2025-03-05",
 "temat": "zorganizowania na Placu Narutowicza w Dniu Dziecka wydarzenia pod nazwą „Kolorowy Dzień Dziecka”",
 "radni": [
-"Szwed Aleksandra",
-"Ciechomska-Sołtyk Małgorzata"
+"Ciechomska-Sołtyk Małgorzata",
+"Szwed Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4391,8 +4479,8 @@
 "data": "2025-03-05",
 "temat": "skweru przy skrzyżowaniu ulic Barskiej i Kaliskiej",
 "radni": [
-"Szwed Aleksandra",
-"Ciechomska-Sołtyk Małgorzata"
+"Ciechomska-Sołtyk Małgorzata",
+"Szwed Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4490,8 +4578,8 @@
 "data": "2025-02-21",
 "temat": "ustawienie znaków drogowych ostrzegających kierowców przed możliwością pojawienia się jeży na ulicach naszej dzielnicy.",
 "radni": [
-"Szwed Aleksandra",
-"Ciechomska-Sołtyk Małgorzata"
+"Ciechomska-Sołtyk Małgorzata",
+"Szwed Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4505,8 +4593,8 @@
 "data": "2025-02-21",
 "temat": "zorganizowania wiosenno- wielkanocnej imprezy dla dzieci, której główną atrakcją byłoby szukanie czekoladowych jajek i oznak wiosny.",
 "radni": [
-"Szwed Aleksandra",
-"Ciechomska-Sołtyk Małgorzata"
+"Ciechomska-Sołtyk Małgorzata",
+"Szwed Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4632,8 +4720,8 @@
 "data": "2025-02-06",
 "temat": "upamiętnienia na terenie Starej Ochoty postaci Zbigniewa Wodeckiego",
 "radni": [
-"Szwed Aleksandra",
-"Ciechomska-Sołtyk Małgorzata"
+"Ciechomska-Sołtyk Małgorzata",
+"Szwed Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4927,15 +5015,15 @@
 "data": "2025-01-09",
 "temat": "pilotażu projektu mieszkania senioralnego",
 "radni": [
-"Poręba Mira",
 "Jończyk Jerzy",
-"Mróz Sylwia",
-"Szwed Aleksandra",
-"Kaczprzak Nikodem",
-"Nowakowska Magdalena",
-"Mospan Jeremi",
 "Kałłaur Urszula",
-"Domeradzka Magdalena"
+"Kaczprzak Nikodem",
+"Mospan Jeremi",
+"Szwed Aleksandra",
+"Mróz Sylwia",
+"Domeradzka Magdalena",
+"Poręba Mira",
+"Nowakowska Magdalena"
 ],
 "klub": "Razem / Wspólne Jutro / Miasto Jest Nasze, Koalicja Obywatelska",
 "status": "udzielono",
@@ -5411,18 +5499,18 @@
 "data": "2024-11-20",
 "temat": "instalacji monitoringu w parkach dzielnicy Ochota",
 "radni": [
-"Poręba Mira",
-"Kaczprzak Nikodem",
-"Mospan Jeremi",
 "Jończyk Jerzy",
-"Mróz Sylwia",
-"Szwed Aleksandra",
-"Nowakowska Magdalena",
-"Gawryś Łukasz",
-"Domeradzka Magdalena",
-"Kałłaur Urszula",
 "Szymańska Anita",
-"Barycki Lech"
+"Mróz Sylwia",
+"Kałłaur Urszula",
+"Kaczprzak Nikodem",
+"Gawryś Łukasz",
+"Mospan Jeremi",
+"Szwed Aleksandra",
+"Barycki Lech",
+"Domeradzka Magdalena",
+"Poręba Mira",
+"Nowakowska Magdalena"
 ],
 "klub": "Niezrzeszeni, Razem / Wspólne Jutro / Miasto Jest Nasze, Koalicja Obywatelska",
 "status": "udzielono",
@@ -5549,11 +5637,11 @@
 "temat": "pobicia w warszawskim metrze oraz braku reakcji ochrony i policji",
 "radni": [
 "Jończyk Jerzy",
-"Mróz Sylwia",
-"Nowakowska Magdalena",
-"Mospan Jeremi",
+"Kałłaur Urszula",
 "Szymańska Anita",
-"Kałłaur Urszula"
+"Mospan Jeremi",
+"Mróz Sylwia",
+"Nowakowska Magdalena"
 ],
 "klub": "Razem / Wspólne Jutro / Miasto Jest Nasze, Koalicja Obywatelska, Niezrzeszeni",
 "status": "nie udzielono",
@@ -5581,9 +5669,9 @@
 "data": "2024-11-06",
 "temat": "zwalczania organizacji nielegalnego hazardu w dzielnicy Ochota",
 "radni": [
-"Poręba Mira",
-"Mróz Sylwia",
 "Kaczprzak Nikodem",
+"Mróz Sylwia",
+"Poręba Mira",
 "Domeradzka Magdalena"
 ],
 "klub": "Koalicja Obywatelska",
@@ -5598,9 +5686,9 @@
 "data": "2024-11-06",
 "temat": "wsparcia wspólnot mieszkaniowych i spółdzielni w udziale miejskim programie rozbetonowywania podwórek",
 "radni": [
-"Poręba Mira",
-"Mróz Sylwia",
 "Kaczprzak Nikodem",
+"Mróz Sylwia",
+"Poręba Mira",
 "Domeradzka Magdalena"
 ],
 "klub": "Koalicja Obywatelska",
@@ -5615,8 +5703,8 @@
 "data": "2024-11-06",
 "temat": "dodatkowych stacji roweru miejskiego Veturilo",
 "radni": [
-"Mróz Sylwia",
 "Kaczprzak Nikodem",
+"Mróz Sylwia",
 "Domeradzka Magdalena"
 ],
 "klub": "Koalicja Obywatelska",
@@ -5771,11 +5859,11 @@
 "data": "2024-10-21",
 "temat": "doświetlenia ścieżki rowerowo-pieszej w Parku Szczęśliwickim",
 "radni": [
-"Poręba Mira",
+"Szymańska Anita",
 "Kaczprzak Nikodem",
-"Mróz Sylwia",
 "Pluta Jan",
-"Szymańska Anita"
+"Poręba Mira",
+"Mróz Sylwia"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5789,10 +5877,10 @@
 "data": "2024-10-21",
 "temat": "programu „Windujemy Warszawę” - doposażenie budynków mieszkalnych w windy na Ochocie i w Śródmieściu",
 "radni": [
-"Mróz Sylwia",
-"Pluta Jan",
 "Szymańska Anita",
-"Barycki Lech"
+"Pluta Jan",
+"Barycki Lech",
+"Mróz Sylwia"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5877,8 +5965,8 @@
 "temat": "remontu placu zabaw po pożarze w parku Forty Korotyńskiego przy ul. Bohdanowicza",
 "radni": [
 "Kaczprzak Nikodem",
-"Domeradzka Magdalena",
-"Ciechomska-Sołtyk Małgorzata"
+"Ciechomska-Sołtyk Małgorzata",
+"Domeradzka Magdalena"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5962,8 +6050,8 @@
 "data": "2024-10-10",
 "temat": "systemowych rozwiązań dla kobiet bezdomnych na terenie m.st. Warszawy",
 "radni": [
-"Mróz Sylwia",
-"Szymańska Anita"
+"Szymańska Anita",
+"Mróz Sylwia"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5991,13 +6079,13 @@
 "data": "2024-10-09",
 "temat": "programu modernizacji starych kamienic w dzielnicy Ochota i Śródmieście",
 "radni": [
-"Poręba Mira",
-"Mróz Sylwia",
-"Szwed Aleksandra",
-"Kaczprzak Nikodem",
-"Domeradzka Magdalena",
 "Szymańska Anita",
-"Barycki Lech"
+"Kaczprzak Nikodem",
+"Szwed Aleksandra",
+"Mróz Sylwia",
+"Barycki Lech",
+"Poręba Mira",
+"Domeradzka Magdalena"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
@@ -6599,8 +6687,8 @@
 "data": "2024-09-02",
 "temat": "stanu bezpieczeństwa na Dworcu Zachodnim",
 "radni": [
-"Kaczprzak Nikodem",
-"Gawryś Łukasz"
+"Gawryś Łukasz",
+"Kaczprzak Nikodem"
 ],
 "klub": "Niezrzeszeni, Koalicja Obywatelska",
 "status": "udzielono",
@@ -7370,9 +7458,9 @@
 "data": "2024-05-14",
 "temat": "narkotyków i innych środków odurzających w dzielnicy Ochota m.st. Warszawy",
 "radni": [
+"Szymańska Anita",
 "Poręba Mira",
-"Mróz Sylwia",
-"Szymańska Anita"
+"Mróz Sylwia"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -7386,9 +7474,9 @@
 "data": "2024-05-14",
 "temat": "przewodnika po najciekawszych miejscach dog-friendly w dzielnicy Ochota m.st. Warszawy",
 "radni": [
+"Szymańska Anita",
 "Poręba Mira",
-"Mróz Sylwia",
-"Szymańska Anita"
+"Mróz Sylwia"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",

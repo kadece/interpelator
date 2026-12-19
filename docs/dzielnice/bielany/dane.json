@@ -1,7 +1,7 @@
 {
 "dzielnica": "Bielany",
 "slug": "bielany",
-"stan": "2026-12-19T06:43:41",
+"stan": "2026-12-19T07:54:00",
 "radni_meta": {
 "Chmielewski Maciej": "KO",
 "Ciupka Renata": "RdB",
@@ -74,8 +74,8 @@
 "data": "2026-12-16",
 "temat": "wydma w rejonie ul. Groteski i Linotypowej",
 "radni": [
-"Gola Agnieszka",
-"Walentynowicz Iwona"
+"Walentynowicz Iwona",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "nie udzielono",
@@ -129,17 +129,17 @@
 "data": "2026-12-16",
 "temat": "aktualnego etapu prac nad Planem Ochrony Kampinoskiego Parku Narodowego oraz uwzględnienia postulatów dotyczących ochrony przyrodniczej otuliny Parku na terenie Dzielnicy Bielany",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
-"Włodarczyk Marcin",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "nie udzielono",
@@ -564,8 +564,8 @@
 "data": "2026-12-02",
 "temat": "uciążliwości odorowych na Bielanach oraz kontroli zakładów powodujących emisje do środowiska - kontynuacja",
 "radni": [
-"Gola Agnieszka",
-"Lisiak Krystian"
+"Lisiak Krystian",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -1007,6 +1007,8 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/gola-agnieszka-interpelacja-nr-367",
+"pyt": "Radna Dzielnicy Bielany zwraca się z prośbą o udostępnienie danych dotyczących liczby rejestrowanych, zbywanych, wyrejestrowanych oraz nowych pojazdów na Bielanach w latach 2019–2026, w tym pojazdów z zagranicy.",
+"odp": "Burmistrz Dzielnicy Bielany informuje, że pismo nie spełnia kryteriów interpelacji, gdyż dotyczy wniosku o udostępnienie informacji publicznej. W związku z tym radna powinna złożyć wniosek zgodnie z ustawą o dostępie do informacji publicznej.",
 "pts": []
 },
 {
@@ -1021,7 +1023,18 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/turek-ewa-interpelacja-nr-366",
-"pts": []
+"pyt": "Radna wnioskuje o ustawienie tablic informacyjno-edukacyjnych w Parku Kępa Potocka i Parku Stawy Kellera, dotyczących prawidłowego dokarmiania ptactwa wodnego. Prosi o umieszczenie komunikatów o szkodliwości niewłaściwego karmienia i zanieczyszczania środowiska.",
+"odp": "Zarząd Dzielnicy Bielany wyraził zgodę na opracowanie, wykonanie i montaż tablic edukacyjnych w 2027 roku, uwzględniając je w budżecie Wydziału Ochrony Środowiska oraz planie zamówień publicznych.",
+"pts": [
+[
+52.281409,
+20.985541
+],
+[
+52.277589,
+20.967738
+]
+]
 },
 {
 "id": "turek-ewa-interpelacja-nr-365",
@@ -1035,7 +1048,26 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/turek-ewa-interpelacja-nr-365",
-"pts": []
+"pyt": "Radna dzielnicy wnioskuje o podjęcie działań mających na celu retencjonowanie, oczyszczanie i wykorzystanie wód opadowych spływających z Trasy Armii Krajowej do zasilania starorzecza Wisły na Kępie Potockiej, co mogłoby przeciwdziałać skutkom suszy i poprawić funkcjonowanie lokalnego ekosystemu.",
+"odp": "Urząd dzielnicy informuje, że kwestia została podjęta we współpracy z Dzielnicą Żoliborz i GDDKiA. Zgoda na odprowadzanie wód opadowych z Trasy AK do Łachy Potockiej została uzależniona od spełnienia warunków technicznych i środowiskowych, w tym zastosowania urządzeń podczyszczających i retencyjnych. Realizacja wymaga nakładów finansowych, decyzji administracyjnych oraz przebudowy istniejącego układu odwodnienia.",
+"pts": [
+[
+52.281409,
+20.985541
+],
+[
+52.272381,
+20.965593
+],
+[
+52.280817,
+20.97858
+],
+[
+52.242243,
+21.019393
+]
+]
 },
 {
 "id": "turek-ewa-interpelacja-nr-364",
@@ -1049,7 +1081,18 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/turek-ewa-interpelacja-nr-364",
-"pts": []
+"pyt": "Radna pyta o pilne wykonanie oznakowania poziomego przejścia dla pieszych przez drogę rowerową przy wejściu do Rezerwatu Przyrody Las Bielański od strony ulicy Podleśnej/Klaudyny, wskazując na zagrożenie bezpieczeństwa użytkowników.",
+"odp": "Zarząd Dzielnicy przekazuje stanowisko Biura Zarządzania Ruchem Drogowym, które rekomenduje pozostawienie istniejącego przejścia jako sugerowanego ze względu na brak skuteczności proponowanego oznakowania i ryzyko chaosu wizualnego.",
+"pts": [
+[
+52.285316,
+20.970596
+],
+[
+52.220855,
+21.032814
+]
+]
 },
 {
 "id": "zegota-filip-interpelacja-nr-363",
@@ -1063,7 +1106,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/zegota-filip-interpelacja-nr-363",
-"pts": []
+"pyt": "Radny wnioskuje o objęcie ulicy Rokokowej wzmożonym nadzorem Straży Miejskiej i Policji ze względu na powtarzające się wykroczenia drogowe oraz zagrożenie bezpieczeństwa pieszych, w szczególności w godzinach szczytu.",
+"odp": "Zastępca Burmistrza przekazał interpelację do Komendanta Rejonowego Policji Warszawa V oraz Naczelnikowi V Oddziału Trenowego Straży Miejskiej m.st. Warszawy z prośbą o objęcie ulicy Rokokowym wzmożonym nadzorem prewencyjnym.",
+"pts": [
+[
+52.285073,
+20.917232
+]
+]
 },
 {
 "id": "slaski-piotr-cezary-interpelacja-nr-362",
@@ -1077,7 +1127,18 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/slaski-piotr-cezary-interpelacja-nr-362",
-"pts": []
+"pyt": "Radny dzielnicy zwraca się z prośbą o sprawdzenie zasad umów na sprzątanie ulic w dzielnicy oraz skuteczności opróżniania pojemników na śmieci, wskazując na przypadki niepełnego opróżniania i postojów pojazdów w trakcie pracy.",
+"odp": "Urzad przekazał interpelację do Zarządu Oczyszczania Miasta celem udzielenia odpowiedzi. Urząd Dzielnicy Bielany posiada 3 kosze na skrzyżowaniu ulic Wrzeciono i Parola. Wykonawca umowy nie dysponuje pojazdami widocznymi na załączonych zdjęciach.",
+"pts": [
+[
+52.292622,
+20.938711
+],
+[
+52.295598,
+20.937811
+]
+]
 },
 {
 "id": "szymanczyk-aleksandra-interpelacja-nr-361",
@@ -1091,7 +1152,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szymanczyk-aleksandra-interpelacja-nr-361",
-"pts": []
+"pyt": "Radna pyta o wykonanie naprawy chodnika wzdłuż ul. Przy Agorze, wskazując na liczne zgłoszenia mieszkańców dotyczące jego złego stanu.",
+"odp": "Zostało przekazane do Zarządu Dróg Miejskich w celu uzyskania informacji. Odpowiedź zostanie udzielona po otrzymaniu niezbędnych danych.",
+"pts": [
+[
+52.292622,
+20.938711
+]
+]
 },
 {
 "id": "szymanczyk-aleksandra-interpelacja-nr-360",
@@ -1105,7 +1173,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szymanczyk-aleksandra-interpelacja-nr-360",
-"pts": []
+"pyt": "Radna pyta o aktualnego prowadzącego Klub „Pod Zdrówkiem” oraz zakres wsparcia udzielanego przez dzielnicę w związku z niepokojącymi informacjami od mieszkańców.",
+"odp": "Zastępca Burmistrza przekazała pismo Dyrektora Bielańskiego Ośrodka Kultury zawierające odpowiedź na interpelację dotyczącą działalności i finansowania Klubu „Pod Zdrówkiem”.",
+"pts": [
+[
+52.276268,
+20.956177
+]
+]
 },
 {
 "id": "szymanczyk-aleksandra-interpelacja-nr-359",
@@ -1119,7 +1194,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szymanczyk-aleksandra-interpelacja-nr-359",
-"pts": []
+"pyt": "Radna Dzielnicy zwraca się z prośbą o jak najszybsze wykonanie wymiany nawierzchni ulicy Farysa, motywując to licznymi zgłoszeniami mieszkańców dotyczącymi złego stanu drogi.",
+"odp": "Zastępca Burmistrza Dzielnicy Bielany informuje, że zadanie wymiany nawierzchni ulicy Farysa jest zaplanowane na rok 2027, a jego realizacja uzależniona jest od pozyskania środków finansowych.",
+"pts": [
+[
+52.305684,
+20.93939
+]
+]
 },
 {
 "id": "zegota-filip-interpelacja-nr-357",
@@ -1133,7 +1215,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/zegota-filip-interpelacja-nr-357",
-"pts": []
+"pyt": "Radny wnioskuje o utrzymanie dotychczasowej obsługi komunikacyjnej Chomiczówki przez linię autobusową 171 oraz o podjęcie działań zmierzających do zwiększenia częstotliwości jej kursowania.",
+"odp": "Zarząd Dzielnicy przekazał interpelację do Zarządu Transportu Miejskiego w celu uzyskania informacji i udzielenia odpowiedzi.",
+"pts": [
+[
+52.276031,
+20.921231
+]
+]
 },
 {
 "id": "gola-agnieszka-interpelacja-nr-358",
@@ -1147,7 +1236,14 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/gola-agnieszka-interpelacja-nr-358",
-"pts": []
+"pyt": "Radna wnioskuje o podjęcie działań mających na celu przeznaczenie zwolnionego lokalu na parterze budynku przy ul. Anny Jagiellonki na Klub Seniora na Młocinach, wskazując na pilną potrzebę stworzenia miejsca spotkań dla osób starszych.",
+"odp": "Zastępca Burmistrza informuje, że utworzenie Klubu Seniora wymaga przeprowadzenia postępowania wyjaśniającego dotyczącego stanu prawnego nieruchomości, możliwości przekształcenia lokalu z mieszkalnego na usługowy, technicznej adaptacji oraz kosztów remontu. Wyniki postępowania zostaną przekazane radnej w odrębnej korespondencji.",
+"pts": [
+[
+52.306932,
+20.917264
+]
+]
 },
 {
 "id": "radziejewska-joanna-interpelacja-nr-356",
@@ -1161,7 +1257,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/radziejewska-joanna-interpelacja-nr-356",
-"pts": []
+"pyt": "Radna pyta o zaplanowanie wymiany nawierzchni ulicy Akcent, która jest w złym stanie technicznym i utrudnia mieszkańcom codzienne korzystanie z ulicy.",
+"odp": "Możliwość kompleksowego remontu jest uzależniona od dostępności środków finansowych w budżecie m.st. Warszawy. Uszkodzenia będą sukcesywnie naprawiane w ramach bieżącego utrzymania dróg.",
+"pts": [
+[
+52.296324,
+20.882108
+]
+]
 },
 {
 "id": "walentynowicz-iwona-interpelacja-nr-355",
@@ -1175,7 +1278,14 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/walentynowicz-iwona-interpelacja-nr-355",
-"pts": []
+"pyt": "Radna pyta o termin instalacji wiaty na przystanku „Energetyczna 02”, który był na liście rezerwowej tegorocznego przetargu na montaż wiat przystankowych. Pyta, czy możliwa jest realizacja zadania w ramach prowadzonego postępowania lub o wskazanie dalszych planów w tym zakresie.",
+"odp": "Zarząd Dzielnicy przekazał sprawę do Zarządu Transportu Miejskiego, zgodnie z posiadanymi kompetencjami. Odpowiedź zostanie udzielona po otrzymaniu informacji od ZTM.",
+"pts": [
+[
+52.292926,
+20.877157
+]
+]
 },
 {
 "id": "szwed-malgorzata-interpelacja-nr-354",
@@ -1189,7 +1299,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szwed-malgorzata-interpelacja-nr-354",
-"pts": []
+"pyt": "Radna wnioskuje o zabezpieczenie środków na wymianę chodnika oraz słupków zabezpieczających wzdłuż ul. Smoleńskiego i uwzględnienie tego zadania w planie remontów i inwestycji.",
+"odp": "Zastępca Burmistrza informuje, że w bieżącym roku wydano warunki techniczne odtworzenia nawierzchni chodnika po północnej stronie ul. Smoleńskiego w związku z przebudową przewodu wodociągowego przez MPWiK. Słupki mają zostać wymienione na słupki U-12c wzór syrenka współczesna w ramach odtworzenia nawierzchni.",
+"pts": [
+[
+52.280462,
+20.963551
+]
+]
 },
 {
 "id": "szwed-malgorzata-interpelacja-nr-353",
@@ -1203,7 +1320,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szwed-malgorzata-interpelacja-nr-353",
-"pts": []
+"pyt": "Radna pyta o legalność ustawienia kontenera na odzież używaną przy skrzyżowaniu ulic Smoleńskiego i Kolektorskiej oraz wnioskuje o jego usunięcie.",
+"odp": "Zlecono usunięcie kontenera w dniu 29 października 2026 roku. Kontenery ustawione bez tytułu prawnego są sukcesywnie usuwane w ramach działań systemowych.",
+"pts": [
+[
+52.280661,
+20.9642
+]
+]
 },
 {
 "id": "zegota-filip-interpelacja-nr-352",
@@ -1217,7 +1341,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/zegota-filip-interpelacja-nr-352",
-"pts": []
+"pyt": "Radny wnioskuje o wyposażenie pojemników na odpady przy ul. Sokratesa w pokrywy zabezpieczające przed rozwiewaniem odpadów i ich rozprzestrzenianiem przez ptaki.",
+"odp": "Zarząd Dzielnicy przekazał interpelację do Zarządu Oczyszczania Miasta zgodnie z właściwością.",
+"pts": [
+[
+52.28469,
+20.928575
+]
+]
 },
 {
 "id": "zegota-filip-interpelacja-nr-351",
@@ -1231,7 +1362,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/zegota-filip-interpelacja-nr-351",
-"pts": []
+"pyt": "Radny pyta o aktualny etap realizacji wymiany nawierzchni chodnika i ścieżki pieszo-rowerowej przy ul. Sokratesa oraz jej wpływ na bezpieczeństwo użytkowników.",
+"odp": "Zarząd Dzielnicy przekazał sprawę do Zarządu Dróg Miejskich w celu uzyskania informacji o stanie realizacji zadania.",
+"pts": [
+[
+52.28469,
+20.928575
+]
+]
 },
 {
 "id": "zegota-filip-interpelacja-nr-350",
@@ -1245,7 +1383,22 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/zegota-filip-interpelacja-nr-350",
-"pts": []
+"pyt": "Radny pyta o właściciela terenu zielonego ciągnącego się od ul. Wólczyńskiej w kierunku ul. Esej wzdłuż ul. Bogusławskiego oraz o prowadzone postępowania dotyczące tego obszaru. Pyta także, czy ekipa sprzątająca ma obowiązek usuwania odpadów wokół koszy na śmieci i podejmuje działania zapewniające utrzymanie czystości.",
+"odp": "Burmistrz informuje, że stan prawny terenu jest złożony – część należy do m.st. Warszawy, część do Skarbu Państwa, a większość do osób prywatnych. Prace porządkowe realizowane są raz w miesiącu oraz interwencyjnie na zgłoszenia mieszkańców. Ekipa sprzątająca usuwa odpady w promieniu do 1,5 metra wokół koszy.",
+"pts": [
+[
+52.286488,
+20.907342
+],
+[
+52.278848,
+20.915722
+],
+[
+52.278395,
+20.916684
+]
+]
 },
 {
 "id": "zegota-filip-interpelacja-nr-349",
@@ -1259,7 +1412,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/zegota-filip-interpelacja-nr-349",
-"pts": []
+"pyt": "Radny wnioskuje o przeprowadzenie prac remontowych na ulicy Kochanowskiego w celu poprawy stanu nawierzchni oraz bezpieczeństwa i komfortu mieszkańców.",
+"odp": "Zarząd Dzielnicy informuje, że na początku listopada 2026 roku wykonano wymianę nawierzchni jezdni na odcinku od ul. gen. K.S. Rudnickiego do posesji Kochanowskiego 1. Planowany jest remont kolejnych odcinków ulicy w roku 2027.",
+"pts": [
+[
+52.268739,
+20.944816
+]
+]
 },
 {
 "id": "zegota-filip-interpelacja-nr-348",
@@ -1273,7 +1433,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/zegota-filip-interpelacja-nr-348",
-"pts": []
+"pyt": "Radny wnioskuje o podjęcie działań dotyczących modernizacji sali gimnastycznej w Szkole Podstawowej nr 352 oraz zabezpieczenia środków finansowych na ten cel.",
+"odp": "Urząd informuje, że w budynku szkoły prowadzone są prace termomodernizacyjne, w tym w sali gimnastycznej. Zauważono spękania konstrukcji dachu, dlatego w 2026 roku zaplanowano pomiary geodezyjne. Do czasu ich wykonania nie jest możliwe określenie zakresu i kosztów modernizacji, stąd brak podstaw do planowania inwestycji w budżecie dzielnicy.",
+"pts": [
+[
+52.272306,
+20.929553
+]
+]
 },
 {
 "id": "szczepanski-mariusz-interpelacja-nr-347",
@@ -1287,7 +1454,14 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szczepanski-mariusz-interpelacja-nr-347",
-"pts": []
+"pyt": "Radny pyta o realizację doświetlenia przejść dla pieszych przy ul. Kwitnącej oraz o aktualny stan bezpieczeństwa tych przejść, w tym o wykonane audyty i planowane prace.",
+"odp": "Doświetlono przejścia na ul. Kwitnącej na działkach 2/6 (obręb 7-08-08) oraz 2/2, 2/3 (obręb 7-08-11), a także na ul. P. Nerudy i ul. Księżycowej przy skrzyżowaniu z ul. Kwitnącą. Do końca 2026 r. planowane jest doświetlenie przejścia przy skrzyżowaniu ul. Kwitnącej i Gotyckiej. W 2022 r. wykonano audyty bezpieczeństwa, których zalecenia są wprowadzane sukcesywnie w miarę dostępnych środków.",
+"pts": [
+[
+52.276418,
+20.921761
+]
+]
 },
 {
 "id": "szczepanski-mariusz-interpelacja-nr-346",
@@ -1301,6 +1475,8 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szczepanski-mariusz-interpelacja-nr-346",
+"pyt": "Radny pyta o stan technicznego ogólnodostępnych pompek rowerowych na Bielanach, ich serwisowanie, liczbę lokalizacji, przeprowadzone kontrole i naprawy w 2026 roku, harmonogram przeglądów, plany montażu nowych urządzeń w 2027 roku oraz sposób zgłaszania awarii i przewidywane terminy ich usuwania.",
+"odp": "Urząd Dzielnicy Bielany utrzymuje 32 stacje naprawcze rowerów w określonych lokalizacjach. Wykonawca przeprowadza regularne kontrole i naprawy dwa razy w tygodniu w okresie od 15 maja do 15 grudnia. Umowa na serwis opiewa na 24 360 zł brutto. Mieszkańcy mogą zgłaszać awarie pod numerem 19115, a termin ich usunięcia wynosi do 2 tygodni. Nie przewiduje się montażu nowych stacji w 2027 roku.",
 "pts": []
 },
 {
@@ -1315,6 +1491,8 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szczepanski-mariusz-interpelacja-nr-345",
+"pyt": "Radny pyta o skalę problemów, zakres odpowiedzialności oraz działania naprawcze dotyczące nowego Biuletynu Informacji Publicznej m.st. Warszawy, w tym awarii, dostępności, testów i terminów napraw.",
+"odp": "Za publikację informacji dotyczących dzielnicy Bielany odpowiadają pracownicy Urzędu. Interpelacja została przekazana do Gabinetu Prezydenta w celu uzyskania odpowiedzi w pozostałym zakresie.",
 "pts": []
 },
 {
@@ -1329,6 +1507,8 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szczepanski-mariusz-interpelacja-nr-344",
+"pyt": "Radny pyta o wykaz projektów budżetu obywatelskiego Bielan na 2027 rok, ich kosztów, jednostek prowadzących, wymaganych dokumentów, terminów realizacji oraz procedury informowania mieszkańców o postępach i opóźnieniach.",
+"odp": "Wszystkie informacje o projektach, kosztach, jednostkach prowadzących i terminach znajdują się na stronie Budżetu Obywatelskiego. Dokumentacja i realizacja rozpoczną się w 2027 roku, a harmonogram ustalą jednostki merytoryczne do lutego. Stan realizacji projektów publikowany jest cyklicznie na stronie. Mieszkańcy mogą zgłaszać opinie w panelu „Wyraź opinię na temat tego projektu”.",
 "pts": []
 },
 {
@@ -1343,7 +1523,14 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szczepanski-mariusz-interpelacja-nr-343",
-"pts": []
+"pyt": "Radny pyta o założenia inwestycji mostka nad Potokiem na Łączce Wawrzyszewskiej, w tym lokalizację, dostępność dla osób z ograniczoną mobilnością, uzgodnienia środowiskowe, zabezpieczenia techniczne oraz harmonogram realizacji.",
+"odp": "Planowany mostek zostanie posadowiony w pierwotnej lokalizacji, bez zmian w dojściach pieszych. Projekt nie przewiduje dostępności dla osób na wózkach inwalidzkich ze względu na uwarunkowania terenowe. Realizacja zaplanowana jest na 2027 rok, z wyposażeniem w oświetlenie solarne LED, system przeciwpoślizgowy i docelowe wyprofilowanie konstrukcji. Okres gwarancyjny zostanie określony w specyfikacji przetargowej.",
+"pts": [
+[
+52.247403,
+20.963874
+]
+]
 },
 {
 "id": "szczepanski-mariusz-interpelacja-nr-342",
@@ -1357,7 +1544,22 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szczepanski-mariusz-interpelacja-nr-342",
-"pts": []
+"pyt": "Radny pyta o szczegóły planowanych nasadzeń krzewów, bylin i roślin cebulowych przy ulicach Kochanowskiego, Magiera i Wrzeciono, w tym zakres terenu, dobór gatunków odpornych na suszę i zasolenie, środki na pielęgnację po okresie gwarancji, inwentaryzację kolizji z infrastrukturą oraz terminy i wyniki odbiorów prac.",
+"odp": "Realizacja projektu planowana jest na jesień 2027 r. Obecnie trwają prace przygotowawcze, w tym opracowanie dokumentacji projektowej. Dokładny zakres terenu, dobór gatunków oraz szczegóły pielęgnacji zostaną określone w 2027 r. na podstawie analiz terenowych. Informacje o postępie prac publikowane są na stronie budżetu obywatelskiego.",
+"pts": [
+[
+52.268739,
+20.944816
+],
+[
+52.272076,
+20.949959
+],
+[
+52.291753,
+20.935066
+]
+]
 },
 {
 "id": "szczepanski-mariusz-interpelacja-nr-341",
@@ -1371,7 +1573,14 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szczepanski-mariusz-interpelacja-nr-341",
-"pts": []
+"pyt": "Radny pyta o stan realizacji projektu doświetlenia przejść dla pieszych na ul. Wrzeciono, w tym które przejścia zostały objęte doświetleniem, które wymagają poprawy oraz o planowany budżet, harmonogram, pomiary natężenia oświetlenia i odpowiedzialność za serwis.",
+"odp": "Zarząd Dzielnicy informuje, że realizowane są projekty z budżetu obywatelskiego: nr 1434 (2024) i nr 1524 (2025) obejmujące doświetlenie przejść na Bielanach, w tym na ul. Wrzeciono. Projekt nr 1522 (2027) dotyczy pozostałych przejść na ul. Wrzeciono. Informacje o projektach dostępne są na stronie https://bo.um.warszawa.pl.",
+"pts": [
+[
+52.291753,
+20.935066
+]
+]
 },
 {
 "id": "szczepanski-mariusz-interpelacja-nr-340",
@@ -1385,7 +1594,14 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/szczepanski-mariusz-interpelacja-nr-340",
-"pts": []
+"pyt": "Radny pyta o działania dotyczące nieprawidłowego parkowania przy ul. Słodowiec 1–9, wskazanego przez Policję jako zagrożenie, oraz o liczbę zgłoszeń, podjęte kontrole, plany zmian oznakowania lub fizycznych barier, sprawdzenie wpływu na dostępność miejsc postojowych i przyjęte terminy oraz mierniki skuteczności.",
+"odp": "Zarząd Dzielnicy informuje, że nie prowadzi rejestru zgłoszeń dotyczących parkowania na drogach zarządzanych przez dzielnicę oraz nie posiada uprawnień do egzekwowania przepisów ruchu drogowego. Zatwierdzono projekt organizacji ruchu wprowadzający znak B-35 na ul. Słodowiec w celu wyeliminowania nieprawidłowego parkowania na zjazdach do garaży. Projekt zostanie zrealizowany po zatwierdzeniu przez organ zarządzający ruchem w m.st. Warszawie, a zmiany nie wpłyną na liczbę dozwolonych miejsc postojowych.",
+"pts": [
+[
+52.273256,
+20.963712
+]
+]
 },
 {
 "id": "slaski-piotr-interpelacja-nr-339",
@@ -1399,7 +1615,18 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/slaski-piotr-interpelacja-nr-339",
-"pts": []
+"pyt": "Radny pyta o pilną reperację uszkodzonej latarni oświetleniowej na ulicy Fukierów, której brak powoduje duży obszar zaciemnienia, zwłaszcza dla starszych mieszkańców w związku z wcześniejszym zapadaniem zmroku.",
+"odp": "Zastępca Burmistrza informuje, że latarnia została uszkodzona w wyniku kolizji drogowej. Firma konserwująca oczekuje na dostawę nowej oprawy oświetleniowej, której typ jest niestandardowy, co utrudnia określenie terminu naprawy.",
+"pts": [
+[
+52.278566,
+20.940866
+],
+[
+52.279777,
+20.942652
+]
+]
 },
 {
 "id": "slaski-piotr-interpelacja-nr-338",
@@ -1413,7 +1640,18 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/slaski-piotr-interpelacja-nr-338",
-"pts": []
+"pyt": "Radny pyta o pilną naprawę uszkodzonej nawierzchni ulicy Skalbmierskiej przed skrzyżowaniem z ulicą Schroegera, która powstała w wyniku niedawno przeprowadzonych prac remontowych.",
+"odp": "Zgłoszona sprawa została przekazana do weryfikacji stanu nawierzchni. Po ocenie zakresu uszkodzeń zostaną podjęte odpowiednie działania, a w przypadku stwierdzenia wad wynikających z gwarancji robót skierowana do odpowiedzialnego podmiotu.",
+"pts": [
+[
+52.281014,
+20.941873
+],
+[
+52.281606,
+20.942358
+]
+]
 },
 {
 "id": "walentynowicz-iwona-interpelacja-nr-337",
@@ -1427,7 +1665,14 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/walentynowicz-iwona-interpelacja-nr-337",
-"pts": []
+"pyt": "Radna wnioskuje o zainstalowanie wiaty na przystanku „Metro Młociny 04”, który obsługuje sześć linii dziennych i jedną nocną, wskazując na brak ochrony dla pasażerów oczekujących w tym miejscu.",
+"odp": "Zastępca Burmistrza przekazał interpelację do Zarządu Transportu Miejskiego w celu uzyskania informacji na temat możliwości realizacji wniosku.",
+"pts": [
+[
+52.290423,
+20.929144
+]
+]
 },
 {
 "id": "walas-piotr-interpelacja-nr-336",
@@ -1441,7 +1686,14 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/walas-piotr-interpelacja-nr-336",
-"pts": []
+"pyt": "Radny pyta o brak odpowiedzi na interpelację złożoną w marcu 2023 roku dotyczącą remontu ulicy Magiera oraz o liczbę nierozpatrzonych interpelacji w Urzędzie. Pyta także o terminy odpowiedzi, plany usprawnienia systemu oraz o przeprowadzone naprawy nawierzchni i chodników przy ulicy Magiera.",
+"odp": "Urząd informuje, że odpowiedź na interpelację z marca 2023 roku została przekazana radnemu w formie papierowej 4 kwietnia 2023 roku, a także ponownie opublikowana w Biuletynie Informacji Publicznej 5 listopada 2026 roku z powodu problemów technicznych przy migracji danych. Wyjaśnia, że przeglądy nawierzchni dróg są regularne, a remonty zależą od dostępności środków finansowych. Informuje, że prace porządkowe przy chodniku zostały wykonane, ale ze względu na intensywny wzrost roślinności konieczne było ich powtórzenie. Umowa na utrzymanie czystości chodników wygasła 31 października 2026 roku, a obecnie trwa procedura przetargowa na nowego wykonawcę.",
+"pts": [
+[
+52.272076,
+20.949959
+]
+]
 },
 {
 "id": "walas-piotr-interpelacja-nr-335",
@@ -1455,7 +1707,14 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/walas-piotr-interpelacja-nr-335",
-"pts": []
+"pyt": "Radny wnioskuje o wyjaśnienie, dlaczego nasadzenia posadzone po społecznym odmalowaniu garaży w parku Herberta w dużej części zasłaniają wykonaną pracę społeczną oraz pyta, czy Urząd planuje działania mające na celu większe wyeksponowanie tej pracy, np. poprzez zastosowanie niższych nasadzeń.",
+"odp": "Urząd wyjaśnia, że nasadzenia miskanta chińskiego i rozplenicy japońskiej są przycinane wiosną, co pozwala na widoczność muralu przez większą część roku. Zmiana roślinności na niższe gatunki uznana została za niezasadną ekonomicznie i niegospodarne wydatkowanie środków publicznych, a istniejące nasadzenia pełnią funkcje przyrodnicze i chronią glebę przed dzikami.",
+"pts": [
+[
+52.296998,
+20.903372
+]
+]
 },
 {
 "id": "uminski-slawomir-interpelacja-nr-334",
@@ -1469,7 +1728,14 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/uminski-slawomir-interpelacja-nr-334",
-"pts": []
+"pyt": "Radny pyta o ponowne przeanalizowanie sprawy uciążliwej emisji dymu i zapachu spalenizny z terenu Rodzinnego Ogrodu Działkowego przy ul. Maczka, w tym o przeprowadzenie kontroli w czasie występowania zadymienia, ustalenie jego źródła oraz ocenę skuteczności podejmowanych działań.",
+"odp": "Została przekazana do Zarządu Rodzinnego Ogrodu Działkowego „Piaski”, Zarządu Rodzinnego Ogrodu Działkowego \"PZL Wola-Bemowo\" oraz do Straży Miejskiej m.st. Warszawy. Odpowiedź zostanie udzielona po otrzymaniu informacji od ww. podmiotów.",
+"pts": [
+[
+52.266384,
+20.942849
+]
+]
 },
 {
 "id": "walas-piotr-interpelacja-nr-333",
@@ -1483,7 +1749,14 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/walas-piotr-interpelacja-nr-333",
-"pts": []
+"pyt": "Radny pyta o kontynuację remontu chodnika przed budynkiem CRS Bielany przy ul. Conrada 6, który pozostaje w złym stanie technicznym i stanowi zagrożenie dla użytkowników. Prosi o informację, czy podjęto działania naprawcze i kiedy planowane jest przywrócenie bezpiecznego użytkowania.",
+"odp": "Zastępca Burmistrza informuje, że rozpoczęcie prac remontowych planowane jest w pierwszym tygodniu listopada. Celem jest poprawa bezpieczeństwa pieszych i zapewnienie bezpiecznego dostępu do obiektu.",
+"pts": [
+[
+52.272482,
+20.929665
+]
+]
 },
 {
 "id": "walas-piotr-interpelacja-nr-332",
@@ -1497,7 +1770,14 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/walas-piotr-interpelacja-nr-332",
-"pts": []
+"pyt": "Radny wnioskuje o wykonanie biologicznie czynnego torowiska wzdłuż ulicy Broniewskiego, wskazując na korzyści środowiskowe i estetyczne, analogiczne do zrealizowanego torowiska przy ulicy Mickiewicza.",
+"odp": "Została przekazana do Tramwajów Warszawskich sp. z o.o. w celu uzyskania informacji. Odpowiedź zostanie udzielona po otrzymaniu odpowiedzi od podmiotu.",
+"pts": [
+[
+52.268026,
+20.959191
+]
+]
 },
 {
 "id": "walas-piotr-interpelacja-nr-331",
@@ -1511,7 +1791,14 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/walas-piotr-interpelacja-nr-331",
-"pts": []
+"pyt": "Radny pyta o średni czas usuwania usterek nawierzchni kwalifikowanych jako zagrożenie dla użytkowników, wskazując na brak naprawy chodnika przy Urzędzie Dzielnicy mimo wcześniejszych zapewnień.",
+"odp": "Urzędnik wyjaśnia, że uszkodzona nawierzchnia nie jest chodnikiem, lecz alejką na terenie zielonym, która nie stanowi bezpośredniego zagrożenia. Zapowiada podjęcie działań w ramach rewitalizacji całego terenu, z możliwością realizacji w 2027 roku.",
+"pts": [
+[
+52.276611,
+20.94835
+]
+]
 },
 {
 "id": "walas-piotr-interpelacja-nr-330",
@@ -1525,7 +1812,18 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/walas-piotr-interpelacja-nr-330",
-"pts": []
+"pyt": "Radny wnioskuje o przeprowadzenie remontu studni oligoceńskiej znajdującej się między budynkami przy ul. Broniewskiego 97 i 99, która jest w złym stanie technicznym.",
+"odp": "Burmistrz informuje, że rozpoczęto prace przygotowawcze, w tym opracowywanie dokumentacji projektowo-kosztorysowej oraz planowanie procedury przetargowej na modernizację studni. Zakończenie inwestycji i ponowne uruchomienie ujęcia planowane jest na koniec 2027 roku ze względu na konieczność przeprowadzenia specjalistycznych prac hydrogeologicznych.",
+"pts": [
+[
+52.272354,
+20.940098
+],
+[
+52.273065,
+20.939227
+]
+]
 },
 {
 "id": "walas-piotr-interpelacja-nr-329",
@@ -1539,7 +1837,30 @@
 "klub": "Razem dla Bielan",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bielany/-/walas-piotr-interpelacja-nr-329",
-"pts": []
+"pyt": "Radny Dzielnicy Bielany pyta o wymianę uschniętych nasadzeń na terenie Serka Bielańskiego oraz ich pielęgnację, a także o wykonanie utwardzonych ciągów pieszych w miejscach przedeptów.",
+"odp": "Burmistrz Dzielnicy Bielany informuje, że uschnięte drzewa zostaną wymienione wiosną 2027 roku po zabezpieczeniu środków finansowych, a nasadzenia będą systematycznie podlewane. Dodatkowo zaplanowano w 2027 roku zadanie inwestycyjne dotyczące projektowania i realizacji nowych utwardzonych ścieżek w miejscach przedeptów.",
+"pts": [
+[
+52.276569,
+20.961207
+],
+[
+52.27513,
+20.963852
+],
+[
+52.275858,
+20.959174
+],
+[
+52.276236,
+20.954491
+],
+[
+52.287826,
+20.951863
+]
+]
 },
 {
 "id": "lisiak-krystian-interpelacja-nr-328",
@@ -2038,8 +2359,8 @@
 "data": "2026-08-26",
 "temat": "Rozwiązań komunikacyjnych ulicy Arkuszowej na wysokości budowanego Lidla",
 "radni": [
-"Lisiak Krystian",
-"Walentynowicz Iwona"
+"Walentynowicz Iwona",
+"Lisiak Krystian"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -2165,8 +2486,8 @@
 "data": "2026-08-25",
 "temat": "Uciążliwości odorowych na Bielanach oraz kontroli zakładów powodujących emisje do środowiska",
 "radni": [
-"Gola Agnieszka",
-"Lisiak Krystian"
+"Lisiak Krystian",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -2250,17 +2571,17 @@
 "data": "2026-08-18",
 "temat": "Przeznaczenia niewykorzystanej części środków Budżetu Obywatelskiego na rok 2027, na projekty, które otrzymały najwyższą liczbę głosów w obszarach lokalnych",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -2344,9 +2665,9 @@
 "data": "2026-08-18",
 "temat": "Zapewnienie ciągłości infrastruktury rowerowej w rejonie Szpitala Bielańskiego",
 "radni": [
-"Szymańczyk Aleksandra",
+"Zęgota Filip",
 "Szwed Małgorzata",
-"Zęgota Filip"
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -2696,9 +3017,9 @@
 "data": "2026-07-08",
 "temat": "Informacji na temat dotychczas poniesionych kosztów urządzeń do segregowania odpadów",
 "radni": [
-"Szymańczyk Aleksandra",
+"Zęgota Filip",
 "Szwed Małgorzata",
-"Zęgota Filip"
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -2712,15 +3033,15 @@
 "data": "2026-07-08",
 "temat": "Upamiętniania rocznicy wybuchu Powstania Warszawskiego poprzez symboliczną iluminację budynku Urzędu Dzielnicy Bielany m.st. Warszawy",
 "radni": [
-"Chmielewski Maciej",
-"Pieniek Daniel",
-"Szymańczyk Aleksandra",
-"Radziejewska Joanna",
-"Szwed Małgorzata",
-"Zęgota Filip",
-"Neska Anna",
+"Ślaski Piotr Cezary",
 "Krupa Natalia",
-"Ślaski Piotr Cezary"
+"Pieniek Daniel",
+"Zęgota Filip",
+"Szwed Małgorzata",
+"Chmielewski Maciej",
+"Radziejewska Joanna",
+"Neska Anna",
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -2734,15 +3055,15 @@
 "data": "2026-07-08",
 "temat": "Organizacji Bielańskiego Dnia Obrony Cywilnej",
 "radni": [
-"Chmielewski Maciej",
-"Pieniek Daniel",
-"Szymańczyk Aleksandra",
-"Radziejewska Joanna",
-"Szwed Małgorzata",
-"Zęgota Filip",
-"Neska Anna",
+"Ślaski Piotr Cezary",
 "Krupa Natalia",
-"Ślaski Piotr Cezary"
+"Pieniek Daniel",
+"Zęgota Filip",
+"Szwed Małgorzata",
+"Chmielewski Maciej",
+"Radziejewska Joanna",
+"Neska Anna",
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -2784,9 +3105,9 @@
 "data": "2026-07-08",
 "temat": "Przebiegu trasy K-Z przez Dzielnicę Bielany i sposobu włączenia jej w węzeł Janickiego trasy S-7",
 "radni": [
+"Walentynowicz Iwona",
 "Lisiak Krystian",
-"Gola Agnieszka",
-"Walentynowicz Iwona"
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -3024,17 +3345,17 @@
 "data": "2026-06-19",
 "temat": "budowy wielopoziomowego parkingu Park&Ride przy Metrze Młociny",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -3048,17 +3369,17 @@
 "data": "2026-06-19",
 "temat": "wykorzystania parkingów przy Cmentarzu Północnym, jako Park&Ride oraz zapewnienia połączenia komunikacją autobusową z Metrem Młociny linią 114",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -3115,11 +3436,11 @@
 "data": "2026-06-19",
 "temat": "Inwestycji na skwerze Jarnuszkiewicza – toaleta publiczna, dostępna dla osób niepełnosprawnych, z przewijakiem dla dzieci",
 "radni": [
-"Turek Ewa",
-"Ciupka Renata",
-"Włodarczyk Marcin",
 "Sarnowska Weronika",
-"Sroczyński Radosław"
+"Turek Ewa",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Ciupka Renata"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -3329,9 +3650,9 @@
 "data": "2026-06-11",
 "temat": "Udostępnienia planów rozwoju sieci tramwajowej na terenie dzielnicy",
 "radni": [
-"Szymańczyk Aleksandra",
+"Zęgota Filip",
 "Szwed Małgorzata",
-"Zęgota Filip"
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4858,8 +5179,8 @@
 "data": "2026-03-11",
 "temat": "uzyskania informacji dotyczących procedury uzgodnień z Dyrekcją Kampinoskiego Parku Narodowego i Lasami Miejskimi odnośnie budowy trasy S7",
 "radni": [
-"Gola Agnieszka",
-"Walentynowicz Iwona"
+"Walentynowicz Iwona",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -5013,8 +5334,8 @@
 "data": "2026-03-11",
 "temat": "Montażu wiat na przystankach przy ulicy Dzierżoniowskiej",
 "radni": [
-"Gola Agnieszka",
-"Walentynowicz Iwona"
+"Walentynowicz Iwona",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -5028,8 +5349,8 @@
 "data": "2026-03-11",
 "temat": "Wystąpienia o uzupełnienie naziemnych przejść dla pieszych na przebiegu projektowanej trasy S7, na odcinku Kiełpin-Trasa AK w Warszawie o windy",
 "radni": [
-"Gola Agnieszka",
-"Walentynowicz Iwona"
+"Walentynowicz Iwona",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -5085,17 +5406,17 @@
 "data": "2026-03-11",
 "temat": "Uzupełnienia informacji dotyczących budowy sieci kanalizacyjnej dla Wólki Węglowej i Placówki",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -5109,8 +5430,8 @@
 "data": "2026-03-11",
 "temat": "Uzyskania informacji dotyczących procedury ZRiD decyzji Środowiskowej odnośnie budowy trasy S7",
 "radni": [
-"Gola Agnieszka",
-"Walentynowicz Iwona"
+"Walentynowicz Iwona",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -5489,15 +5810,15 @@
 "data": "2026-02-25",
 "temat": "Nadania nazwy skwerowi imienia Marii i Kazimierza Piechotków",
 "radni": [
-"Pieniek Daniel",
-"Chmielewski Maciej",
-"Szymańczyk Aleksandra",
-"Radziejewska Joanna",
 "Ślaski Piotr Cezary",
-"Szwed Małgorzata",
-"Zęgota Filip",
 "Krupa Natalia",
-"Neska Anna"
+"Pieniek Daniel",
+"Zęgota Filip",
+"Szwed Małgorzata",
+"Chmielewski Maciej",
+"Radziejewska Joanna",
+"Neska Anna",
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5553,17 +5874,17 @@
 "data": "2026-02-25",
 "temat": "Planowanej stacji metra M4 na osiedlu Ruda",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -5577,17 +5898,17 @@
 "data": "2026-02-25",
 "temat": "Nadania nazwy obiektowi miejskiemu – Park Kępa Potocka",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -5783,16 +6104,16 @@
 "data": "2026-01-21",
 "temat": "Zapewnienia w Planie ogólnym trwałej ochrony zielonych terenów Bielan przed presją inwestycyjną i innymi zagrożeniami",
 "radni": [
+"Ciupka Renata",
+"Walentynowicz Iwona",
+"Sarnowska Weronika",
 "Szadkowska Monika",
 "Turek Ewa",
+"Walas Piotr",
 "Czarnecka Anna",
-"Ciupka Renata",
-"Lisiak Krystian",
-"Walentynowicz Iwona",
 "Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sarnowska Weronika",
-"Walas Piotr"
+"Lisiak Krystian",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -5806,17 +6127,17 @@
 "data": "2026-01-21",
 "temat": "Budowy sieci kanalizacyjnej dla Wólki Węglowej",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -5830,17 +6151,17 @@
 "data": "2026-01-21",
 "temat": "Braku zapotrzebowania na nową zabudowę mieszkaniową na Bielanach w projekcie planu ogólnego",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -6162,9 +6483,9 @@
 "data": "2026-01-09",
 "temat": "Remont boiska przy ul. Sokratesa",
 "radni": [
-"Szymańczyk Aleksandra",
+"Zęgota Filip",
 "Szwed Małgorzata",
-"Zęgota Filip"
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -6766,17 +7087,17 @@
 "data": "2025-11-20",
 "temat": "Organizacji Bielańskich Dni Chłopców i Mężczyzn",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -7071,8 +7392,8 @@
 "data": "2025-11-12",
 "temat": "Bezpieczeństwa w garażu Galerii Młociny",
 "radni": [
-"Gola Agnieszka",
-"Lisiak Krystian"
+"Lisiak Krystian",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -7086,8 +7407,8 @@
 "data": "2025-11-05",
 "temat": "budowy chodnika w miejscu przedeptu przy skrzyżowaniu ulic Wólczyńskiej i Aspekt",
 "radni": [
-"Szwed Małgorzata",
-"Zęgota Filip"
+"Zęgota Filip",
+"Szwed Małgorzata"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -7297,16 +7618,16 @@
 "data": "2025-10-23",
 "temat": "Obchodów Dnia Kobiet na Bielanach",
 "radni": [
+"Ciupka Renata",
+"Gola Agnieszka",
+"Walentynowicz Iwona",
+"Sarnowska Weronika",
 "Szadkowska Monika",
 "Turek Ewa",
-"Czarnecka Anna",
-"Ciupka Renata",
-"Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
+"Walas Piotr",
 "Sroczyński Radosław",
-"Sarnowska Weronika",
-"Walas Piotr"
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -7460,17 +7781,17 @@
 "data": "2025-10-10",
 "temat": "lokalizacji przepustów dla zwierząt w przebiegu trasy S7 na odcinku Kiełpin-Warszawa",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Włodarczyk Marcin",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -8184,17 +8505,17 @@
 "data": "2025-09-17",
 "temat": "Ochrony Lasu Nowa Warszawa przed każdą formą zabudowy lub ograniczenia powierzchni lasu",
 "radni": [
-"Szadkowska Monika",
 "Ciupka Renata",
-"Turek Ewa",
-"Czarnecka Anna",
-"Lisiak Krystian",
-"Włodarczyk Marcin",
+"Szadkowska Monika",
 "Walentynowicz Iwona",
-"Gola Agnieszka",
-"Sroczyński Radosław",
 "Sarnowska Weronika",
-"Walas Piotr"
+"Gola Agnieszka",
+"Lisiak Krystian",
+"Turek Ewa",
+"Walas Piotr",
+"Sroczyński Radosław",
+"Włodarczyk Marcin",
+"Czarnecka Anna"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -8978,8 +9299,8 @@
 "data": "2025-07-18",
 "temat": "Opracowania narzędzi ochrony obszaru o szczególnej wartości ekologicznej – Lasu Nowa Warszawa",
 "radni": [
-"Gola Agnieszka",
-"Lisiak Krystian"
+"Lisiak Krystian",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -11836,8 +12157,8 @@
 "data": "2025-01-23",
 "temat": "Ustanowienia kilkusetnego dębu na Wólce Węglowej pomnikiem przyrody",
 "radni": [
-"Gola Agnieszka",
-"Walentynowicz Iwona"
+"Walentynowicz Iwona",
+"Gola Agnieszka"
 ],
 "klub": "Razem dla Bielan",
 "status": "udzielono",
@@ -12747,11 +13068,11 @@
 "data": "2024-11-22",
 "temat": "przeciwdziałania przemocy domowej w Dzielnicy Bielany",
 "radni": [
-"Szymańczyk Aleksandra",
-"Radziejewska Joanna",
-"Szwed Małgorzata",
 "Krupa Natalia",
-"Neska Anna"
+"Szwed Małgorzata",
+"Radziejewska Joanna",
+"Neska Anna",
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -12765,11 +13086,11 @@
 "data": "2024-11-22",
 "temat": "zdrowia psychicznego - prób samobójczych na terenie Dzielnicy Bielany",
 "radni": [
-"Szymańczyk Aleksandra",
-"Radziejewska Joanna",
-"Szwed Małgorzata",
 "Krupa Natalia",
-"Neska Anna"
+"Szwed Małgorzata",
+"Radziejewska Joanna",
+"Neska Anna",
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -13415,8 +13736,8 @@
 "data": "2024-10-18",
 "temat": "wjazdu i wyjazdu z ulicy Marymonckiej do stadionu Hutnika Warszawa",
 "radni": [
-"Szczepański Mariusz",
-"Jeżewski Jacek"
+"Jeżewski Jacek",
+"Szczepański Mariusz"
 ],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
@@ -15110,11 +15431,11 @@
 "data": "2024-07-09",
 "temat": "organizacji darmowych zajęć sportowych w okresie wakacyjnym dla mieszkanek Bielan.",
 "radni": [
-"Szymańczyk Aleksandra",
-"Radziejewska Joanna",
-"Szwed Małgorzata",
 "Krupa Natalia",
-"Neska Anna"
+"Szwed Małgorzata",
+"Radziejewska Joanna",
+"Neska Anna",
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -16080,9 +16401,9 @@
 "data": "2024-06-27",
 "temat": "Wprowadzenia akcji „Myślę – nie marnuje opakowań” na terenie targowiska Wolumen",
 "radni": [
-"Szymańczyk Aleksandra",
+"Radziejewska Joanna",
 "Szwed Małgorzata",
-"Radziejewska Joanna"
+"Szymańczyk Aleksandra"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
