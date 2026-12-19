@@ -67,7 +67,7 @@
   }
   function fmtDate(iso) {
     if (!iso) return "";
-    var p = iso.split("-");
+    var p = iso.slice(0, 10).split("-");
     return p.length === 3 ? p[2] + "." + p[1] + "." + p[0] : iso;
   }
   function daysSince(iso) {
@@ -76,7 +76,7 @@
     return Math.max(0, Math.round((Date.now() - then.getTime()) / 86400000));
   }
   function clubColor(code) { return (CLUBS[code] || CLUBS.inne || { kolor: "#888" }).kolor; }
-  function clubLabel(code) { return code === "inne" ? "Niezrzeszeni" : code; }
+  function clubLabel(code) { return scope ? clubShort(code) : code === "inne" ? "Niezrzeszeni" : code; }
   function clubShort(code) {
     if (code === "inne") return "Niezrzeszeni";
     var meta = CLUBS[code] || {};
@@ -89,6 +89,7 @@
       RADNY_CLUB = {};
       var votes = {};
       docs.forEach(function (d) {
+        if (scope && d.kluby.length > 1) return;
         var code = (d.kluby || ["inne"])[0];
         (d.radni || []).forEach(function (n) { (votes[n] = votes[n] || {})[code] = (votes[n][code] || 0) + 1; });
       });
@@ -96,12 +97,12 @@
         RADNY_CLUB[n] = Object.keys(votes[n]).sort(function (a, b) { return votes[n][b] - votes[n][a]; })[0] || "inne";
       });
     }
-    return RADNY_CLUB[name] || "inne";
+    return RADNY_CLUB[name] || (scope ? "Brak danych" : "inne");
   }
-  function radnyClubLabel(code) { return code === "inne" ? "Niezrzeszeni" : "Klub " + clubShort(code); }
+  function radnyClubLabel(code) { if (scope && (code === "Niezrzeszeni" || code === "Brak danych")) return code; return code === "inne" ? "Niezrzeszeni" : "Klub " + clubShort(code); }
   function typeOf(doc) { return TYPES.indexOf(doc.typ) >= 0 ? doc.typ : "interpelacja"; }
   function cap(text) { text = String(text || ""); return text.charAt(0).toUpperCase() + text.slice(1); }
-  function answered(doc) { return doc.status === "udzielono"; }
+  function answered(doc) { return (scope && !!doc.odp) || doc.status === "udzielono"; }
 
   // --------------------------------------------------------------- znaczniki
 
@@ -151,10 +152,12 @@
       parts.push(clubColor(code) + " " + start.toFixed(1) + "deg " + end.toFixed(1) + "deg");
       start = end;
     });
+    const breakdown = ORDER.filter(c => counts[c]).map(c =>
+      clubLabel(c) + " " + Number(counts[c].toFixed(2)).toLocaleString("pl")).join(" · ");
     var size = total < 10 ? 34 : total < 50 ? 40 : 48;
     return L.divIcon({
       className: "cl",
-      html: '<div style="background: conic-gradient(' + parts.join(",") + ')"><span>' + total + "</span></div>",
+      html: '<div title="' + esc("Punkty: " + total + " · " + breakdown) + '" style="background: conic-gradient(' + parts.join(",") + ')"><span>' + total + "</span></div>",
       iconSize: [size, size]
     });
   }
@@ -176,7 +179,7 @@
     var point = doc.pts[pointIndex];
     var tags = (doc.msi || []).map(function (m) { return "<span>" + esc(m) + "</span>"; })
       .concat((doc.tem || []).map(function (k) { return "<span>" + esc(k) + "</span>"; })).join("");
-    var place = point ? '<div class="pop-place">📍 ' + esc(point[3]) + " · " + esc(PREC[point[2]] || point[2]) +
+    var place = point && !point[3] ? '<div class="pop-place">Miejsce ' + (pointIndex + 1) + ' z ' + doc.pts.length + '</div>' : point ? '<div class="pop-place">📍 ' + esc(point[3]) + " · " + esc(PREC[point[2]] || point[2]) +
       (doc.pts.length > 1 ? " · miejsc w piśmie: " + doc.pts.length : "") + "</div>" : "";
     return '<div class="pop">' +
       '<div class="pop-head">' + clubs + "<strong>" + esc(cap(doc.typ)) + " nr " + esc(doc.nr) + "</strong>· " + esc(fmtDate(doc.data)) + "</div>" +
@@ -331,6 +334,11 @@
       var row = event.target.closest(".bar-row");
       if (!row) return;
       var key = row.getAttribute("data-key"), value = row.getAttribute("data-value");
+      if (scope && key === "msi") {
+        const slug = Object.keys(districts).find(s => districts[s] === value);
+        if (slug) switchScope(slug);
+        return;
+      }
       if (key === "radny") {
         state.radny = state.radny === value ? "" : value;
         document.getElementById("f-radny").value = state.radny;
@@ -399,20 +407,21 @@
     doc.kluby = doc.kluby && doc.kluby.length ? doc.kluby : ["inne"];
     doc.pts = doc.pts || [];
     doc._hay = plain([doc.temat, doc.pyt, doc.odp, (doc.radni || []).join(" "), doc.typ, doc.nr, doc.id,
-      doc.pts.map(function (p) { return p[3]; }).join(" "), doc.kluby.join(" "),
+      doc.kluby.map(clubLabel).join(" "), doc.pts.map(function (p) { return p[3]; }).join(" "), doc.kluby.join(" "),
       (doc.msi || []).join(" "), (doc.tem || []).join(" ")].join(" "));
   }
 
   // ------------------------------------------------------------------ render
 
   function render() {
+    if (!DATA) return;
     var filtered = docs.filter(function (d) { return matches(d); });
     var onMap = filtered.filter(function (d) { return d.pts.length; });
 
     cluster.clearLayers();
     setHighlight(null);
     var layers = [];
-    onMap.forEach(function (doc) { layers = layers.concat(markers[doc.id] || []); });
+    onMap.forEach(function (doc) { layers.push(...markers[doc.id]); });
     cluster.addLayers(layers);
 
     // liczniki klubów: przy pozostałych filtrach, bez filtra klubu
@@ -439,16 +448,17 @@
       });
     });
     Object.keys(msiLayers).forEach(function (name) {
-      var active = state.msi.indexOf(name) >= 0;
-      msiLayers[name].setStyle({ weight: active ? 2.5 : 1, opacity: active ? 0.9 : 0.5, fillOpacity: active ? 0.06 : 0 });
+      var active = scope ? districts[scope] === name : state.msi.indexOf(name) >= 0;
+      msiLayers[name].setStyle({ weight: active ? 2.5 : 1, opacity: active ? 0.9 : 0.5, fillColor: active ? "#0d9488" : "#64748b", fillOpacity: active ? 0.09 : scope && scope !== "all" ? 0.13 : 0 });
     });
     syncChips();
     renderStats(filtered);
 
     var withoutPlace = filtered.length - onMap.length;
     noPlaceNow = filtered.filter(function (d) { return !d.pts.length; });
-    updateUrzad();
+    if (!scope) updateUrzad();
     document.getElementById("count").textContent =
+      scope ? "Pisma na mapie: " + onMap.length + " · punkty: " + layers.length + " · bez lokalizacji: " + withoutPlace :
       "Na mapie: " + onMap.length + " pism · bez miejsca (przy pl. Bankowym): " + withoutPlace + " · wszystkich: " + docs.length;
     document.getElementById("only-bez").hidden = !state.tylkoBez;
 
@@ -462,12 +472,12 @@
         "<span>" + esc(doc.typ || "") + " nr " + esc(doc.nr) + " · " + esc(fmtDate(doc.data)) + "</span>" + tag + "</div>" +
         '<p class="item-title">' + esc(typo(doc.temat || doc.pyt || "", true)) + "</p>" +
         '<p class="item-who">' + esc((doc.radni || []).join(", ")) +
-        (doc.pts.length ? " · " + esc(doc.pts[0][3]) : "") + ((doc.msi || []).length ? " · " + esc(doc.msi.join(", ")) : "") + "</p></li>";
+        (doc.pts.length && doc.pts[0][3] ? " · " + esc(doc.pts[0][3]) : "") + ((doc.msi || []).length ? " · " + esc(doc.msi.join(", ")) : "") + "</p></li>";
     }).join("");
     if (listed.length > listLimit) {
       html += '<li><button type="button" class="link" id="more">Pokaż więcej (' + (listed.length - listLimit) + ")</button></li>";
     }
-    list.innerHTML = html;
+    list.innerHTML = html || '<li class="none">Brak pism do wyświetlenia.</li>';
     var more = document.getElementById("more");
     if (more) more.addEventListener("click", function () { listLimit += LIST_STEP; render(); });
     writeHash();
@@ -531,6 +541,12 @@
     setHighlight(id);
     var layer = (markers[id] || [])[0];
     if (!layer) {
+      if (scope) {
+        const dialog = el("details-doc");
+        dialog.querySelector("article").innerHTML = popupHtml(doc, -1);
+        dialog.showModal();
+        return;
+      }
       // pismo bez miejsca: okienko przy urzędzie
       L.popup({ maxWidth: popupWidth(), autoPanPadding: [12, 12], offset: [0, -16] }).setLatLng(URZAD)
         .setContent(popupHtml(doc, -1).replace('<div class="pop">', '<div class="pop"><div class="pop-nomap">Pismo bez wskazanego miejsca — pokazane przy pl. Bankowym</div>'))
@@ -550,7 +566,7 @@
   // -------------------------------------------------------------- stan w URL
 
   function writeHash() {
-    var parts = [];
+    var parts = scope ? ["rada=" + scope] : [];
     CHIP_KEYS.forEach(function (key) {
       if (state[key].length) parts.push(key + "=" + state[key].map(encodeURIComponent).join(","));
     });
@@ -559,7 +575,7 @@
     });
     var q = document.getElementById("q").value.trim();
     if (q) parts.push("q=" + encodeURIComponent(q));
-    if (state.bez) parts.push("bez=1");
+    if (state.bez !== !!scope) parts.push("bez=" + Number(state.bez));
     if (state.tylkoBez) parts.push("tylkobez=1");
     var hash = parts.join("&");
     if (("#" + hash) !== window.location.hash && !(hash === "" && window.location.hash === "")) {
@@ -615,11 +631,12 @@
     document.getElementById("only-bez-off").addEventListener("click", function () { state.tylkoBez = false; render(); });
     document.getElementById("clear").addEventListener("click", function () {
       state = emptyState();
+      state.bez = !!scope;
       document.getElementById("q").value = "";
       document.getElementById("f-radny").value = "";
       document.getElementById("f-od").value = "";
       document.getElementById("f-do").value = "";
-      document.getElementById("f-bez").checked = false;
+      document.getElementById("f-bez").checked = state.bez;
       render();
     });
     var list = document.getElementById("list");
@@ -662,7 +679,7 @@
         var marker = L.marker([point[0], point[1]], {
           icon: makeIcon(doc, point[2] === "obszar"),
           clubs: doc.kluby,
-          title: cap(doc.typ) + " nr " + doc.nr + " — " + (doc.temat || ""),
+          title: doc.kluby.map(clubLabel).join(" + ") + " · " + cap(doc.typ) + " nr " + doc.nr + " — " + (doc.temat || ""),
           keyboard: true
         });
         marker.bindPopup(function () { return popupHtml(doc, index); }, { maxWidth: popupWidth(), autoPanPadding: [12, 12] });
@@ -723,15 +740,19 @@
       var world = [[85, -180], [85, 180], [-85, 180], [-85, -180]];
       L.polygon([world].concat(latlngRings), { stroke: false, fillColor: "#ffffff", fillOpacity: 0.5, interactive: false }).addTo(map);
       var outline = L.polygon(latlngRings, { color: "#334155", weight: 2, dashArray: "6 4", fill: false, interactive: false }).addTo(map);
-      map.fitBounds(outline.getBounds(), { padding: [16, 16] });
+      cityBounds = outline.getBounds();
+      map.fitBounds(cityBounds, { padding: [16, 16] });
     }
 
+    const labels = map.createPane("districtLabels");
+    labels.style.zIndex = "450";
+    labels.style.pointerEvents = "none";
     if (msi && msi.features) {
       msi.features.forEach(function (feature) {
         var rings = feature.geometry.coordinates.map(function (ring) { return ring.map(function (c) { return [c[1], c[0]]; }); });
         var name = feature.properties.nazwa;
-        var layer = L.polygon(rings, { color: "#64748b", weight: 1, opacity: 0.5, dashArray: "2 4", fillColor: "#64748b", fillOpacity: 0, interactive: false }).addTo(map);
-        layer.bindTooltip(name, { permanent: true, direction: "center", className: "msi-label", interactive: false });
+        var layer = L.polygon(rings, { color: "#64748b", weight: 1, opacity: 0.5, dashArray: "2 4", fillColor: "#64748b", fillOpacity: 0, interactive: true }).addTo(map);
+        layer.bindTooltip(name, { pane: "districtLabels", permanent: true, direction: "center", className: "msi-label", interactive: false });
         msiLayers[name] = layer;
       });
     }
@@ -741,10 +762,203 @@
       showCoverageOnHover: false,
       maxClusterRadius: 45,
       spiderfyOnMaxZoom: true,
-      disableClusteringAtZoom: 18,
-      chunkedLoading: true
+      chunkedLoading: false
     });
     map.addLayer(cluster);
+  }
+
+
+  const districts = {
+    "bemowo": "Bemowo",
+    "bialoleka": "Białołęka",
+    "bielany": "Bielany",
+    "mokotow": "Mokotów",
+    "ochota": "Ochota",
+    "praga-polnoc": "Praga-Północ",
+    "praga-poludnie": "Praga-Południe",
+    "rembertow": "Rembertów",
+    "srodmiescie": "Śródmieście",
+    "targowek": "Targówek",
+    "ursus": "Ursus",
+    "ursynow": "Ursynów",
+    "wawer": "Wawer",
+    "wesola": "Wesoła",
+    "wilanow": "Wilanów",
+    "wlochy": "Włochy",
+    "wola": "Wola",
+    "zoliborz": "Żoliborz"
+  };
+  // Osobne klucze dla klubów o identycznych skrótach w różnych radach.
+  const localClubs = {
+    "Koalicja Obywatelska": ["KO","#D7263D"],
+    "Prawo i Sprawiedliwość": ["PiS","#1F5FBF"],
+    "Niezrzeszeni": ["niez.","#8A8F98"],
+    "Miasto Jest Nasze": ["MJN","#b58900"],
+    "Porozumienie dla Pragi / Nowa Lewica / Miasto Jest Nasze": ["PdP/NL/MJN","#ce6507"],
+    "Lewica / Razem / Miasto Jest Nasze": ["L/R/MJN","#9c2889"],
+    "Razem / Wspólne Jutro / Miasto Jest Nasze": ["R/WJ/MJN","#8d5ed1"],
+    "Razem / Miasto Jest Nasze / Wspólne Jutro": ["R/MJN/WJ","#d44788"],
+    "Kocham Pragę": ["KP","#008880"],
+    "Zawsze z Ochotą": ["ZzO","#167d52"],
+    "Razem dla Białołęki": ["Razem dla Białołęki","#7b4ab3"],
+    "Razem dla Bielan": ["Razem dla Bielan","#047782"],
+    "Razem dla Wawra": ["Razem dla Wawra","#a95614"],
+    "Razem dla Wesołej": ["Razem dla Wesołej","#328041"],
+    "Rembertów Bezpośrednio": ["RB","#008886"],
+    "Klub Radnych Forum dla Rembertów": ["FdR","#d96e00"],
+    "Bezpieczny i Zielony Ursus": ["BiZU","#00844d"],
+    "Stowarzyszenie Obywatelskie w Ursusie": ["SOwU","#8741ad"],
+    "Projekt Ursynów": ["PU","#018a92"],
+    "Koalicyjny Klub Radnych": ["KKR","#935524"],
+    "Wspólnota Mieszkańców Dzielnicy Włochy": ["WMW","#ad5d00"],
+    "Żoliborz Ma Głos!": ["ŻMG","#008057"],
+    "Wybieramy Bemowo": ["WB","#6e49bc"]
+  };
+  const el = id => document.getElementById(id);
+  const city = {};
+  let scope = "", cityBounds, request = 0;
+  const cache = new Map();
+
+  function districtData(payloads) {
+    const kluby = Object.create(null), counts = Object.create(null), dokumenty = [];
+    for (const data of payloads) {
+      for (const d of data.dokumenty) {
+        const codes = [...new Set((d.klub || "Brak danych").split(/,\s*/).filter(Boolean))];
+        for (const code of codes) {
+          const [skrot, kolor] = localClubs[code] || [code.replace(/^Klub Radnych /, ""), "#64748b"];
+          kluby[code] = { nazwa: code, skrot, kolor };
+          counts[code] = (counts[code] || 0) + 1;
+        }
+        dokumenty.push({ ...d, id: data.slug + ":" + d.id, nr: d.numer,
+          msi: [data.dzielnica], kluby: codes, pts: d.pts || [] });
+      }
+    }
+    const kolejnosc = Object.keys(kluby).sort((a,b) => counts[b] - counts[a]);
+    return { dokumenty, kluby, kolejnosc, stan: payloads.map(d => d.stan).filter(Boolean).sort().pop() };
+  }
+
+  function loadDistrict(slug) {
+    if (!cache.has(slug)) {
+      cache.set(slug, fetch("dzielnice/" + slug + "/dane.json", { cache: "no-cache" })
+        .then(r => { if (!r.ok) throw Error(districts[slug]); return r.json(); })
+        .catch(error => { cache.delete(slug); throw error; }));
+    }
+    return cache.get(slug);
+  }
+
+  function updatePanel() {
+    const local = !!scope;
+    el("q").placeholder = local ? "Szukaj: temat, radny, klub, numer…" : city.placeholder;
+    el("app").classList.toggle("district-mode", local);
+    el("rady").hidden = !local;
+    el("rady").value = scope || "all";
+    for (const button of document.querySelectorAll("[data-scope]")) {
+      const active = !!button.dataset.scope === local;
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-pressed", active);
+    }
+    el("f-msi").closest("fieldset").hidden = local;
+    el("f-kat").closest("fieldset").hidden = local;
+    el("chart-miejsca").closest("figure").hidden = local;
+    el("chart-msi").closest("figure").hidden = local && scope !== "all";
+    el("f-klub").innerHTML = !local ? city.chips : ORDER.map(code =>
+      '<button type="button" class="chip club-chip" data-value="' + esc(code) + '" style="--c:' + clubColor(code) +
+      '" title="' + esc(code) + '"><span class="dot"></span>' + esc(clubLabel(code)) +
+      ' <span class="n" data-count="' + esc(code) + '"></span></button>').join("");
+    el("legend").innerHTML = !local ? city.legend :
+      (scope === "all" ? '<span>Kolory klubów w panelu</span>' :
+        ORDER.map(c => '<span><i style="background:' + clubColor(c) + '"></i>' + esc(clubLabel(c)) + '</span>').join("")) +
+      '<span><b class="shape s-circle"></b>interpelacja</span><span><b class="shape s-square"></b>zapytanie</span>';
+    el("panel").querySelector(".panel-head .sub").innerHTML = local ?
+      'Kliknij dzielnicę na mapie lub wybierz ją z listy. <span id="stan"></span>' : city.subtitle;
+    el("stan").textContent = DATA.stan ? "Stan na " + fmtDate(DATA.stan) : "";
+    el("panel").querySelector("footer").innerHTML = local ?
+      'Serwis nieoficjalny. Źródło: <a href="https://bip.warszawa.pl/" target="_blank" rel="noopener">BIP Warszawy</a>. ' +
+      'Mapa obejmuje pisma z rozpoznaną lokalizacją. Jedno pismo może mieć kilka punktów. Statystyki obejmują również pisma bez lokalizacji. Streszczenia są automatyczne.' : city.footer;
+    document.title = "Interpelator — " + (districts[scope] || (local ? "Rady dzielnic" : "Rada m.st. Warszawy"));
+    el("panel-body").scrollTop = 0;
+  }
+
+  async function switchScope(next, initial = false) {
+    const token = ++request;
+    const status = el("load-status");
+    status.textContent = "Wczytywanie pism…";
+    el("rady").hidden = !next;
+    el("rady").value = next || "all";
+    let data;
+    try {
+      const payloads = next && await Promise.all((next === "all" ? Object.keys(districts) : [next]).map(loadDistrict));
+      if (token !== request) return;
+      data = next ? districtData(payloads) : city.data;
+    } catch (error) {
+      if (token !== request) return;
+      status.textContent = "Nie udało się pobrać pism. Wybierz radę ponownie.";
+      el("rady").value = scope || "all";
+      if (initial && next) {
+        await switchScope("");
+        status.textContent = "Nie udało się pobrać pism dzielnicy. Spróbuj ponownie.";
+      }
+      return;
+    }
+    status.textContent = "";
+    map.stop().closePopup();
+    if (urzadMarker) map.removeLayer(urzadMarker);
+    el("details-doc").close();
+    cluster.clearLayers();
+    scope = next;
+    DATA = data;
+    CLUBS = data.kluby || {};
+    ORDER = data.kolejnosc || Object.keys(CLUBS);
+    docs = data.dokumenty.slice();
+    docs.sort((a,b) => (b.data || "").localeCompare(a.data || "") || String(b.id).localeCompare(String(a.id)));
+    markers = {}; byId = {}; RADNY_CLUB = null;
+    docs.forEach(d => { prepare(d); byId[d.id] = d; });
+    state = emptyState();
+    state.bez = !!scope;
+    listLimit = LIST_STEP;
+    showAllRadni = false;
+    el("q").value = "";
+    el("f-radny").options.length = 1;
+    updatePanel();
+    fillRadni();
+    buildMarkers();
+    if (!initial) window.history.replaceState(null, "", location.pathname + location.search);
+    const hash = readHash();
+    if (scope) { state.msi = []; state.kat = []; state.tylkoBez = false; }
+    map.invalidateSize();
+    const area = msiLayers[districts[scope]];
+    if (area || cityBounds) map.fitBounds(area ? area.getBounds() : cityBounds, { padding: [14,14], animate: false });
+    render();
+    if (hash.doc) focusDoc(hash.doc, true);
+  }
+
+  function setupCouncils(data) {
+    city.data = data;
+    city.placeholder = el("q").placeholder;
+    city.chips = el("f-klub").innerHTML;
+    city.legend = el("legend").innerHTML;
+    city.subtitle = el("panel").querySelector(".panel-head .sub").innerHTML;
+    city.footer = el("panel").querySelector("footer").innerHTML;
+    if (data.urzad) URZAD = data.urzad;
+    for (const [slug, name] of Object.entries(districts)) {
+      el("rady").add(new Option(name, slug));
+      const layer = msiLayers[name];
+      if (layer) layer.on("click", event => {
+        if (scope) {
+          if (scope !== slug) switchScope(slug);
+          return;
+        }
+        const button = document.createElement("button");
+        button.className = "site-nav-btn";
+        button.textContent = "Rada Dzielnicy " + name + " →";
+        button.onclick = () => switchScope(slug);
+        L.popup().setLatLng(event.latlng).setContent(button).openOn(map);
+      });
+    }
+    document.querySelectorAll("[data-scope]").forEach(b => b.addEventListener("click", () => switchScope(b.dataset.scope)));
+    el("rady").addEventListener("change", e => switchScope(e.target.value));
+    const requested = new URLSearchParams(location.hash.slice(1)).get("rada");
+    return switchScope(requested === "all" || Object.hasOwn(districts, requested) ? requested : "", true);
   }
 
   function init() {
@@ -753,23 +967,10 @@
       fetch("granica.geojson" + VER).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
       fetch("msi.geojson" + VER).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
     ]).then(function (results) {
-      DATA = results[0];
-      CLUBS = DATA.kluby || {};
-      ORDER = DATA.kolejnosc || Object.keys(CLUBS);
-      if (DATA.urzad && DATA.urzad.length === 2) URZAD = DATA.urzad;
-      docs = (DATA.dokumenty || []).slice();
-      docs.forEach(prepare);
-      docs.sort(function (a, b) { return (b.data || "").localeCompare(a.data || "") || String(b.id).localeCompare(String(a.id)); });
-      docs.forEach(function (d) { byId[d.id] = d; });
-      document.getElementById("stan").textContent = DATA.stan ? "stan na " + fmtDate(DATA.stan) : "";
       initMap(results[1], results[2]);
-      buildMarkers();
-      fillRadni();
-      var hash = readHash();
       bindControls();
       bindStats();
-      render();
-      if (hash.doc) focusDoc(hash.doc, true);
+      return setupCouncils(results[0]);
     }).catch(function (error) {
       document.getElementById("count").textContent = "Nie udało się wczytać danych: " + error;
     });

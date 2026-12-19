@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Interpelator — Rada m.st. Warszawy 2024–2029</title>
+<title>Interpelator — Rada Warszawy i rady dzielnic 2024–2029</title>
 <meta name="description" content="Interpelacje i zapytania radnych Rady m.st. Warszawy (kadencja 2024–2029) na mapie: autor, klub, dzielnica, data, streszczenie pytania i odpowiedzi, link do BIP.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
@@ -23,9 +23,11 @@
     <header class="panel-head">
       <h1>Interpelator</h1>
       <nav class="site-nav" aria-label="Wybór rady">
-        <a class="site-nav-btn active" href="index.html" aria-current="page">Rada Warszawy</a>
-        <a class="site-nav-btn" href="dzielnice.html">Rady Dzielnic</a>
+        <button type="button" class="site-nav-btn active" data-scope="" aria-pressed="true">Rada Warszawy</button>
+        <button type="button" class="site-nav-btn" data-scope="all" aria-pressed="false">Rady dzielnic</button>
       </nav>
+      <select id="rady" aria-label="Rada dzielnicy" hidden><option value="all">Wszystkie dzielnice (18)</option></select>
+      <div id="load-status" role="status"></div>
       <p class="sub">Rada m.st. Warszawy · kadencja 2024–2029{% if od %} · pisma od {{ od[8:10] }}.{{ od[5:7] }}.{{ od[0:4] }}{% endif %} · <span id="stan">…</span></p>
       <button class="panel-toggle" id="panel-toggle" type="button" aria-expanded="true" aria-controls="panel-body">Ukryj panel</button>
     </header>
@@ -139,6 +141,10 @@
       <span><b class="urzad-key"></b>bez miejsca (zbiorczo przy pl. Bankowym)</span>
     </div>
   </main>
+  <dialog id="details-doc" aria-label="Pismo bez lokalizacji">
+    <form method="dialog"><button class="link">Zamknij ×</button></form>
+    <article></article>
+  </dialog>
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>

@@ -4,16 +4,17 @@ Nieoficjalny, automatycznie aktualizowany serwis z interpelacjami i zapytaniami 
 
 Silnik to kopia silnika mapy Rady Dzielnicy Ursus ([kadece/interpelacje-bizu](https://github.com/kadece/interpelacje-bizu)), przestawiona na całe miasto.
 
-## Dwa widoki: Rada Warszawy i Rady Dzielnic
+## Jedna mapa dla miasta i 18 rad dzielnic
 
-Nagłówek „Interpelator” ma dwa przyciski:
+Przełącznik nad filtrami zmienia źródło danych bez przeładowania mapy.
+`#rada=all` pokazuje wszystkie rady dzielnic. Wybór z listy albo kliknięcie
+obszaru otwiera konkretną radę (np. `#rada=ursus`). Stare adresy przekierowują
+na odpowiedni widok. Miejskie filtry dzielnic dotyczą położenia lub treści
+pisma, a w trybie dzielnic o przynależności decyduje rada publikująca pismo.
 
-- **Rada Warszawy** (`index.html`) — mapa interpelacji Rady m.st. Warszawy,
-- **Rady Dzielnic** (`dzielnice.html`) — index 18 dzielnic oraz przeglądarki
-  pism per dzielnica (`dzielnice/<slug>/`: filtry klub/rodzaj/status/radny/daty,
-  linki do BIP; punkty na mapie dojdą po OCR). Strony dzielnic mają moduł
-  statystyk jak Rada Warszawy: pisma w czasie, klub, radny — liczone dla pism
-  pasujących do filtrów, klik w słupek zawęża filtr.
+Pierścień pokazuje podział punktów między kluby. Punkt wspólnego pisma
+dzieli się po równo między kluby. Liczniki filtrów i statystyki liczą pisma,
+w tym pisma bez współrzędnych, raz dla każdego podpisanego klubu.
 
 ### Dane rad dzielnic
 
