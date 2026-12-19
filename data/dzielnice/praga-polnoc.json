@@ -589,7 +589,47 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "grudzien-wanda-zapytanie-nr-211",
-"updated": "2026-12-18T03:49:58"
+"updated": "2026-12-18T20:16:40",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie211.pdf/44be4c27-ea5e-42a7-a20f-1ce3538f7752?t=1796374783554",
+"pdf_pismo_nazwa": "zapytanie211.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie211.docx/bf331899-d9de-e1e5-9ee6-4055fc80716b?t=1796374791812",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "W nawiązaniu do interpelacji nr 109 z dnia 2.04.2026 uprzejmie proszę o aktualną informację nt. stanu\n„czynności przygotowawczych zmierzających do oceny zasadności rozwiązania umowy użytkowania\nwieczystego” dot. działki 6/1 z obrębu 41501 – dawny szalet przy Rondzie Starzyńskiego. Proszę o\ninformację, jakie analizy zostały dotąd przeprowadzone i ew. jakich jeszcze informacji brakuje, by podjąć decyzję w tej sprawie.",
+"ocr_engine": "docx",
+"ocr_quality": 0.79,
+"podsumowanie_pismo": "Radna pyta o aktualny stan czynności przygotowawczych dotyczących oceny zasadności rozwiązania umowy użytkowania wieczystego działki 6/1 z obrębu 41501, dawnego szaletu przy Rondzie Starzyńskiego. Interesuje ją, jakie analizy zostały przeprowadzone oraz jakie informacje są jeszcze potrzebne do podjęcia decyzji.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Rondo Starzyńskiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "07ba5ba1d5bd",
+"lokalizacje": [
+{
+"nazwa": "Rondo Daszyńskiego",
+"lat": 52.230083,
+"lon": 20.982895,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+]
 },
 {
 "typ": "zapytanie",
@@ -601,7 +641,71 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "grudzien-wanda-zapytanie-nr-210",
-"updated": "2026-12-18T03:49:58"
+"updated": "2026-12-18T20:16:46",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie210.pdf/ca2a718e-381c-eb27-eb01-fce788956a95?t=1796374691928",
+"pdf_pismo_nazwa": "zapytanie210.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie210.docx/9d1c513e-d458-4d98-299c-aa528f8883d6?t=1796374699914",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "Zwracam się z prośbą do ZDM o przekazanie aktualnych informacji dot. remontu drogi serwisowej przy\nul. Jagiellońskiej (odc. od Akademii Leona Koźmińskiego do wys. ul. Batalionu Platerówek).\n1) Według informacji na stronie internetowej ZDM prace miały zakończyć się do końca wakacji,\njednak nadal trwają. Z czego wynika opóźnienie? Na kiedy planowane jest ich zakończenie?\n2) Czy wyremontowany zostanie również sam wyjazd przy samym skrzyżowaniu (zaznaczony\nniebieskim kształtem - według projektu znajduje się poza zakresem, ale jest w bardzo złym stanie)?\nJeśli nie, warto zlecić takie prace w ramach tzw. szybkich frezowanek, żeby ulica na całej długości\nzyskała nowe oblicze.",
+"ocr_engine": "docx",
+"ocr_quality": 0.92,
+"podsumowanie_pismo": "Radna pyta o przyczyny opóźnienia remontu jezdni serwisowej ulicy Jagiellońskiej oraz o planowany termin zakończenia prac. Pyta także, czy planowany jest remont wyjazdu przy skrzyżowaniu z ul. Batalionu Platerówek, który nie został uwzględniony w projekcie.",
+"podsumowanie_odpowiedz": "ZDM informuje, że prace remontowe zostały przedłużone z powodu niekorzystnych warunków pogodowych. Planowane zakończenie prac przewidywane jest na koniec października. Wyjazd przy skrzyżowaniu nie został objęty zakresem remontu.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Jagiellońska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Jagiellońska",
+"ulica2": "Batalionu Platerówek"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Jagiellońska",
+"nazwa": "Akademia Leona Koźmińskiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "ceb5877e4dab",
+"lokalizacje": [
+{
+"nazwa": "Jagiellońska",
+"lat": 52.269612,
+"lon": 21.018178,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Jagiellońska / Batalionu Platerówek",
+"lat": 52.274233,
+"lon": 21.01445,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Akademia Leona Koźmińskiego",
+"lat": 52.271511,
+"lon": 21.014034,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "zapytanie",
@@ -613,7 +717,48 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "grudzien-wanda-zapytanie-nr-209",
-"updated": "2026-12-18T03:49:58"
+"updated": "2026-12-18T20:16:52",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie209.pdf/84203b53-566b-b239-d939-d9043fe4906a?t=1796374613592",
+"pdf_pismo_nazwa": "zapytanie209.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie209.docx/16c39fcd-b07e-217e-ef5d-2bf17b90fa0e?t=1796374622616",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "Według informacji przekazywanych podczas przebudowy ul. Starzyńskiego prowadzonej w 2022 r. na sygnalizacji świetlnej na zjeździe w kierunku ul. Szwedzkiej miał obowiązywać priorytet na ciągu pieszorowerowym (por. fragment wymiany zdań w komentarzach pod postem z dn. 12.08.2022 na profilu „Zarząd Dróg Miejskich Warszawa” na portalu Facebook). Proszę o informację, czy zmieniano tutaj ustawienia sygnalizacji, a jeśli tak – to z jakiego powodu. Z moich obserwacji wynika, że rowerzyści i piesi obecnie bardzo często są w tym miejscu zatrzymywani przez czerwone światło, co przy małym natężeniu ruchu prowadzi do tego, że bardzo często przekraczają jezdnię na czerwonym świetle. W efekcie sygnalizacja, która miała poprawiać bezpieczeństwo, de facto je pogarsza. W związku z tym proszę o wprowadzenie w tym miejscu takiego rozwiązania, w którym piesi i rowerzyści mają ciągłe zielone, które zmienia się na czerwone, tylko w momencie gdy do sygnalizacji podjeżdżają samochody.",
+"ocr_engine": "docx",
+"ocr_quality": 0.84,
+"podsumowanie_pismo": "Radna pyta, czy zmieniano ustawienia sygnalizacji na zjeździe z ul. Starzyńskiego w kierunku ul. Szwedzkiej, gdzie według wcześniejszych informacji miał obowiązywać priorytet dla ruchu pieszego i rowerowego. Zauważa, że obecnie piesi i rowerzyści są często zatrzymywani na czerwonym świetle, co prowadzi do niebezpiecznego przekraczania jezdni. Wnioskuje o wprowadzenie rozwiązania, w którym piesi i rowerzyści mieliby ciągłe zielone światło, zmieniające się na czerwone tylko przy podjeździe samochodów.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy przekazał pismo do Zarządu Dróg Miejskich w celu weryfikacji ustawień sygnalizacji i ewentualnego wprowadzenia zmian.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Starzyńskiego",
+"ulica2": "Szwedzka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "a29ac53c594b",
+"lokalizacje": [
+{
+"nazwa": "Stefana Starzyńskiego / Szwedzka",
+"lat": 52.267132,
+"lon": 21.0377,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "zapytanie",
@@ -625,7 +770,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "grudzien-wanda-zapytanie-nr-208",
-"updated": "2026-12-18T03:49:58"
+"updated": "2026-12-18T20:16:59",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie208.pdf/8d88bacf-a918-5f91-f4db-c0643a302d59?t=1796374514359",
+"pdf_pismo_nazwa": "zapytanie208.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+208_2026+%281%29.pdf/08e7bd57-f00d-19fe-1c3f-7cae3ebe6167?t=1796911965176",
+"pdf_odpowiedz_nazwa": "Odpowiedź+208_2026+(1).pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie208.docx/6428e66c-8ea0-9a8e-3893-2ca9ca57b9c8?t=1796374538903",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+208_2026+%281%29.docx/3e6a4544-3b68-1a18-3e89-0e6baa6d635e?t=1796911971522",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "W nawiązaniu do interpelacji nr 140 z dnia 29.04.2026 uprzejmie proszę o aktualną informację nt. działań podjętych w celu usunięcia nielegalnego billboardu z miejskiej działki nr 20 z obrębu 41811 w rejonie ul. Jagiellońskiej 45.",
+"ocr_engine": "docx",
+"ocr_quality": 0.66,
+"tresc_odpowiedzi": "W odpowiedzi na Pani zapytanie dotyczące nieruchomości położonej w Warszawie w Dzielnicy Praga- Północ, oznaczonej jako działka ew. nr 20 z obrębu 4-18-11, zlokalizowanej w rejonie ul. Jagiellońskiej, uprzejmie wyjaśniam, co następuje.\nWydział Gospodarowania Nieruchomościami dla Dzielnicy Praga-Północ pismami z dnia 7 maja 2026 r., 27 lipca 2026 r. oraz 21 września 2026 r. wezwał STRÖER Polska sp. z o.o. m.in. do uregulowania należności z tytułu bezumownego korzystania z przedmiotowej nieruchomości stanowiącej własność m.st. Warszawy, a także do usunięcia posadowionego na niej nośnika reklamowego oraz protokolarnego przekazania zajmowanej nieruchomości.\nJednocześnie informuję, że pomimo prawidłowego zawiadomienia i wyznaczenia terminu czynności, na miejscu nie stawił się przedstawiciel Spółki, w związku z czym nie doszło do protokolarnego odbioru przedmiotowej nieruchomości.\nPonadto Wydział Architektury i Budownictwa dla Dzielnicy Praga-Północ pismem z 07.05.2026 r. wystąpił do Powiatowego Inspektoratu Nadzoru Budowlanego o kontrolę nielegalnie zainstalowanego nośnika reklamowego. Do dzisiaj Inspektorat nie udzielił odpowiedzi.\nMając na uwadze dotychczasowy brak reakcji oraz niewykonanie kierowanych wezwań do Spółki, w celu ochrony interesów m.st. Warszawy dalszym krokiem będzie skierowanie sprawy na drogę postępowania sądowego.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.83,
+"podsumowanie_pismo": "Radna pyta o aktualny stan działań dotyczących usunięcia nielegalnego billboardu z miejskiej działki przy ul. Jagiellońskiej 45.",
+"podsumowanie_odpowiedz": "Wydział Gospodarowania Nieruchomościami wezwał STRÖER Polska sp. z o.o. do uregulowania należności i usunięcia billboardu, jednak spółka nie stawiła się na protokolarne przekazanie nieruchomości. Wydział Architektury i Budownictwa wystąpił do Powiatowego Inspektoratu Nadzoru Budowlanego o kontrolę nośnika, lecz do tej pory nie uzyskano odpowiedzi. W dalszym kroku sprawa zostanie skierowana na drogę postępowania sądowego.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Jagiellońska",
+"numer": "45"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "f9e90f791727",
+"lokalizacje": [
+{
+"nazwa": "Jagiellońska 45",
+"lat": 52.2649,
+"lon": 21.019181,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "zapytanie",
@@ -637,7 +829,37 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "grudzien-wanda-zapytanie-nr-207",
-"updated": "2026-12-18T03:49:58"
+"updated": "2026-12-18T20:17:04",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie207.pdf/b19c6f13-dd0a-db83-a082-0f452f73c18a?t=1796374440701",
+"pdf_pismo_nazwa": "zapytanie207.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie207.docx/96ac62ef-e873-02f6-156a-b2cbbba45ced?t=1796374450112",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "W związku ze zgłoszeniem Rady Osiedla Golędzinów zwracam się z prośbą o uwzględnienie w przyszłorocznym budżecie choinki sąsiedzkiej / dekoracji świątecznych na terenie tego osiedla. Działania takie może zorganizować lokalny MAL Czerwona Cegła prowadzony przez bibliotekę (np. warsztaty rękodzielnicze i strojenie niewielkiej choinki naprzeciwko wejścia do biblioteki) / Urząd Dzielnicy w ramach dzielnicowych obchodów / ZGN (dekoracje na latarniach).",
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"podsumowanie_pismo": "Radna wnioskuje o uwzględnienie w przyszłorocznym budżecie środków na organizację atrakcji świątecznych na osiedlu Golędzinów, takich jak choinka sąsiedzka, dekoracje świąteczne lub warsztaty rękodzielnicze, proponując realizację przez lokalną inicjatywę lub jednostki miejskie.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje wniosek do Wydziału Kultury i Sportu Urzędu m.st. Warszawy w celu rozpatrzenia możliwości wsparcia finansowego lub organizacyjnego w ramach planowania budżetu na kolejny rok.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Golędzinów"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "cadc2eea97f7",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Golędzinów"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "zapytanie",
@@ -649,7 +871,53 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "grudzien-wanda-zapytanie-nr-206",
-"updated": "2026-12-18T03:49:58"
+"updated": "2026-12-18T20:17:10",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie206.pdf/2ecdf974-c8bd-3183-f3d5-a179df6be733?t=1796374362234",
+"pdf_pismo_nazwa": "zapytanie206.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie206.docx/5ba506c8-03da-fbf2-d178-7fc5e8416a38?t=1796374372404",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "W nawiązaniu do interpelacji nr 827 z 6.09.2024 uprzejmie proszę o przedstawienie aktualnej sytuacji dot. stanu prawnego działki nr 3/4 z obrębu 41501 oraz pozostałych działek, do których prawa rości TKKF Rusałka.\nJaki jest aktualny status spraw sądowych o sygnaturach akt: VII Ns 476/18, VII V 7/15, I C 222/05?\nCzy ws. obiektów naniesionych na działce dokonano ponownego zgłoszenia po 16.09.2024 (nie zostały\ndotąd zdemontowane)?\nCzy WAiB po przeprowadzeniu kontroli dot. billboardów zgłosił sprawę do PINB? Czy PINB podjął\ndziałania?",
+"ocr_engine": "docx",
+"ocr_quality": 0.8,
+"podsumowanie_pismo": "Radna pyta o aktualny stan prawny działki nr 3/4 z obrębu 41501 oraz pozostałych działek, do których prawa rości Towarzystwo Krzewienia Kultury Fizycznej Rusałka, w tym status spraw sądowych o sygnaturach VII Ns 476/18, VII V 7/15, I C 222/05. Pyta również, czy po 16.09.2024 dokonano ponownego zgłoszenia obiektów na działce oraz czy Wojewódzki Inspektorat Architektury i Budownictwa zgłosił sprawę dotyczącą billboardów do Państwowej Inspekcji Nadzoru Budowlanego, a jeśli tak, to czy PINB podjął działania.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Wybrzeże Kościuszkowskie",
+"numer": "3/4",
+"nazwa": "TKKF Rusałka"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Powiśle"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "2325fb8c184e",
+"lokalizacje": [
+{
+"nazwa": "Wybrzeże Kościuszkowskie",
+"lat": 52.242324,
+"lon": 21.026919,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -661,7 +929,91 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "grudzien-wanda-interpelacja-nr-205-1",
-"updated": "2026-12-18T03:49:58"
+"updated": "2026-12-18T20:17:15",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja205.pdf/3662d3e3-a59f-caf2-7f62-cfb10d6504c6?t=1796374287005",
+"pdf_pismo_nazwa": "interpelacja205.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja205.docx/1fbd35d4-5ed0-f043-8300-e1894cf27005?t=1796374295328",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "W związku ze zgłoszeniami mieszkańców dotyczącymi problemów z parkowaniem podczas niedawnej\nprzebudowy ul. Środkowej (na czas robót zniknęły miejsca nie tylko przy tej ulicy, ale również na jej\nprzecznicach) zwracam się z prośbą do ZDM o wprowadzenie zmian w granicach abonamentów\nobszarowych na Nowej Pradze. Postuluję połączenie obszarów oznaczonych numerami G01 i G02, na\nwzór rozwiązań zastosowanych na Pradze-Południe, gdzie zasięg abonamentów obszarowych jest\nwiększy. Pozwoli to też na zlikwidowanie nienaturalnej granicy obszarów przebiegającej na ul.\nStrzeleckiej i ułatwi mieszkańcom np. korzystanie z rezerw parkingowych na wschód od ul. Szwedzkiej,\ngdzie znajduje się mniej budynków mieszkalnych (tak jak posiadający abonamenty G06 mogą korzystać z pasa parkingowego wzdłuż ul. Ratuszowej, a abonamentu G08 – z parkingów przy ul. Jagiellońskiej, gdzie w razie braku dostępnych miejsc bliżej domu, można zwykle zaparkować bez problemu).",
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"podsumowanie_pismo": "Radna wnioskuje o wprowadzenie zmian w granicach abonamentów obszarowych na Nowej Pradze poprzez połączenie obszarów G01 i G02, motywując to problemami z parkowaniem spowodowanymi przebudową ul. Środkowej oraz nienaturalnym przebiegiem granicy obszarów na ul. Strzeleckiej.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał wniosek do Zarządu Dróg Miejskich w celu rozpatrzenia możliwości wprowadzenia zmian w granicach abonamentów obszarowych.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Środkowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Strzelecka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Szwedzka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Ratuszowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Jagiellońska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "cb694c3f5b81",
+"lokalizacje": [
+{
+"nazwa": "Środkowa",
+"lat": 52.26084,
+"lon": 21.039943,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Strzelecka",
+"lat": 52.261919,
+"lon": 21.04164,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Szwedzka",
+"lat": 52.26367,
+"lon": 21.04325,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ratuszowa",
+"lat": 52.25712,
+"lon": 21.030454,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Jagiellońska",
+"lat": 52.269612,
+"lon": 21.018178,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -673,7 +1025,47 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "grudzien-wanda-interpelacja-nr-204-1",
-"updated": "2026-12-18T03:49:58"
+"updated": "2026-12-18T20:17:20",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja204.pdf/058ad96a-ced5-e8b6-09c6-ca86728f6549?t=1796374210407",
+"pdf_pismo_nazwa": "interpelacja204.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja204.docx/de377b1b-e0ef-6dc5-9f3d-6d8bf01fe2dc?t=1796374219585",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "Zwracam się z prośbą do US Warszawa-Targówek przy ul. Dąbrowszczaków o stworzenie nowego\nmiejsca gromadzenia odpadów, które pozwoli zachować odpowiednią estetykę okolicy. Obecnie\npojemniki ustawione są luzem wzdłuż ściany szczytowej budynki i zdarza się, że odpady są roznoszone\nprzez dzikie zwierzęta (por. zdjęcia z maja niżej) lub mieszkańcy podrzucają worki z odpadami, przez co\ntworzy się dzikie wysypisko (wywieszone kartki w tej sprawie nie przynoszą efektu). Jeśli nie można\nwykorzystać pomieszczania w dobudówce widocznego w tle zdjęć ani żadnego innego wewnątrz budynku, a Urząd nie dysponuje swoją działką (choć z miejskiej mapy wynika, że działka należąca do US nie jest wyznaczona po obrysie budynku w przeciwieństwie do budynków okolicznych wspólnot), to należy wydzierżawić fragment terenu od ZGN i wybudować odpowiednio dużą, zamykaną altanę śmietnikowa.",
+"ocr_engine": "docx",
+"ocr_quality": 0.9,
+"podsumowanie_pismo": "Radna wnioskuje o stworzenie nowego, zamkniętego miejsca gromadzenia odpadów przy US Warszawa-Targówek, aby zapobiec rozprzestrzenianiu się odpadów przez dzikie zwierzęta i mieszkańców. Proponuje wykorzystanie istniejącej dobudówki, ewentualnie dzierżawę terenu od ZGN i budowę zamkniętej altany śmietnikowej.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Dąbrowszczaków"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "ca4a3c1649d0",
+"lokalizacje": [
+{
+"nazwa": "Dąbrowszczaków",
+"lat": 52.26084,
+"lon": 21.031522,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -685,7 +1077,43 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-17",
 "slug": "grudzien-wanda-interpelacja-nr-203-1",
-"updated": "2026-12-18T03:49:58"
+"updated": "2026-12-18T20:17:26",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja203.pdf/e8a267e4-2a59-4055-5d95-5c88fb45f4c2?t=1796374111833",
+"pdf_pismo_nazwa": "interpelacja203.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+203_2026+%281%29.pdf/14b8ebc9-e1da-f790-b6c3-d25bdaf3daa9?t=1797508937248",
+"pdf_odpowiedz_nazwa": "Odpowiedź+203_2026+(1).pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja203.docx/d31ec504-723b-1d5e-0e0e-4ce2486c3949?t=1796374121507",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+203_2026+%281%29.docx/6e56b76b-80fc-129b-e66d-df0203421683?t=1797508942799",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "W związku ze zgłoszeniami mieszkańców zwracam się z prośbą do DOSiR o zadaszenie koszy\nznajdujących się na boisku na Golędzinowie. W ostatnim czasie ZPTP zadaszyło pozostałe kosze na\nosiedlu, co zapobiega rozwiewaniu śmieci przez wiatr i roznoszeniu ich przez ptaki i w tym rejonie Pragi\nniezadaszone pozostały jedynie kosze na boisku.",
+"ocr_engine": "docx",
+"ocr_quality": 0.86,
+"tresc_odpowiedzi": "W odpowiedzi na interpelację dotyczącą zadaszenia koszy znajdujących się na boisku przy ul. Jagiellońskiej 47 Dzielnicowy Ośrodek Sportu i Rekreacji Dzielnicy Praga-Północ m.st. Warszawy zweryfikuje możliwości techniczne montażu nakładek na kosze. W przypadku dostępności odpowiednich środków finansowych zakup oraz montaż nakładek zostaną zrealizowane.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.91,
+"podsumowanie_pismo": "Radna pyta o zadaszenie koszy na boisku na Golędzinowie, wskazując na zadaszenie pozostałych koszy na osiedlu przez ZPTP i sugerując konieczność ujednolicenia rozwiązania.",
+"podsumowanie_odpowiedz": "DOSiR zweryfikuje możliwości techniczne montażu nakładek na kosze. W przypadku dostępności środków finansowych zakup i montaż zostaną zrealizowane.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Golędzinów"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "c4b4fbf394ba",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Golędzinów"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -697,7 +1125,58 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "grudzien-wanda-interpelacja-nr-202-1",
-"updated": "2026-12-18T03:49:58"
+"updated": "2026-12-18T20:17:32",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja202.pdf/3bde724d-3530-11e9-9010-1e30bac2417f?t=1796374029068",
+"pdf_pismo_nazwa": "interpelacja202.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja202.docx/a3d7c252-c25f-59c1-9143-b678b3a98eb2?t=1796374039116",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "W związku ze skandalicznym prowadzeniem prac przez podwykonawców MPWiK w zakresie ochrony\nzieleni oraz ogólnego porządku na budowie w 2026 r. - najpierw na ul. Brechta, obecnie na ul.\nKonopackiej - zwracam się z pilną prośbą do tej jednostki o wzmożenie kontroli nad zatrudnianymi\nfirmami. Przypominam, że w m.st. Warszawie obowiązuje Zarządzenie nr 1911/2022 Prezydenta m.st.\nWarszawy z dnia 30 grudnia 2022 r. w sprawie przyjęcia Standardu ochrony zieleni w procesach\ninwestycyjnych na terenie m.st. Warszawy, który stanowi jasne wytyczne dotyczące tego, jak powinny być prowadzone miejskie inwestycje w zakresie zieleni.\nPonadto sprawa prac przy ul. Brechta była omawiana z przedstawicielem spółki na posiedzeniu Komisji\nInfrastruktury, Ochrony Środowiska i Rewitalizacji w dn. 29.09.2026 r. Wykonawca jeździł ciężarówką\npod prąd na ulicy jednokierunkowej, rozkopywał chodniki tak, że piesi musieli się poruszać jezdnią\n(wszystko bez odpowiedniej zatwierdzonej czasowej organizacji ruchu), źle zabezpieczał wykopy, tak że\nsię zapadały, i w największych upałach zostawiał wyeksponowane korzenie drzew i krzewów.\nPrzedstawiciel spółki obecny na posiedzeniu zobowiązał się do doprowadzenia do tego, że wykonane\nzostaną nasadzenia zastępcze za zniszczoną podczas prac zieleń niską (krzewy). Prace nie zostały\nwykonane po dziś dzień, mimo że zaczęły się już mrozy, a pierwotny termin minął 30 września!\nObecnie prowadzone są prace na ul. Konopackiej – tutejszy wykonawca, tak samo jak firma na ul.\nBrechta, nie umie zorganizować placu budowy, by ograniczyć uciążliwości (np. blokowanie stojaków\nrowerowych gruzem), a na dodatek – mimo uzyskania informacji od Wydziału Infrastruktury UD przy\nzajęciu pasa drogi, że prace należy uzgodnić z odpowiadającym za zieleń Zarządem Praskich Terenów\nPublicznych - nie uzgodnił sposobu prowadzenia prac, co grozi zniszczeniem dużych lip rosnących przy\ntej ulicy po stronie parzystej. Ponadto uszkodził jedno z drzew po stronie nieparzystej (ułamana gałąź) i\nskładuje materiał w obrębie koron drzew, na ich korzeniach, oraz jednocześnie niszcząc bezmyślnie\nkrzewy i trawę.",
+"ocr_engine": "docx",
+"ocr_quality": 0.88,
+"podsumowanie_pismo": "Radna pyta o wzmożenie kontroli nad podwykonawcami MPWiK prowadzącymi prace na terenie dzielnicy w zakresie ochrony zieleni, powołując się na naruszenia standardów określonych w Zarządzeniu nr 1911/2022. Zwraca uwagę na brak realizacji zobowiązań dotyczących nasadzeń zastępczych oraz nieprawidłowości w organizacji placów budowy, które zagrażają zieleni.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do MPWiK celem weryfikacji i podjęcia działań naprawczych. Wymagane jest przedstawienie harmonogramu realizacji zobowiązań oraz potwierdzenia uzgodnień z Zarządem Praskich Terenów Publicznych.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Brechta"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Konopacka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "3624cfea7f35",
+"lokalizacje": [
+{
+"nazwa": "Bertolta Brechta",
+"lat": 52.259923,
+"lon": 21.031834,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Konopacka",
+"lat": 52.259383,
+"lon": 21.038913,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -709,7 +1188,68 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "grudzien-wanda-interpelacja-nr-201-1",
-"updated": "2026-12-18T03:50:00"
+"updated": "2026-12-18T20:17:38",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja201.pdf/8de26656-b511-19da-ad03-80ea03beb268?t=1796373938614",
+"pdf_pismo_nazwa": "interpelacja201.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja201.docx/8fe5da3b-4e15-8e0d-8340-58fbf69ef485?t=1796373951786",
+"radni": [
+"Grudzień Wanda"
+],
+"tresc": "W związku ze zgłoszeniami od mieszkańców dot. dostępności placu zabaw przy Równej zwracam się z\nprośbą do:\n1) Biblioteki\na) o udostępnienie furtki od strony placu zabaw przy Równej w czasie otwarcia ogrodu przy\nprzyszłej filii biblioteki przy ul. Wileńskiej, tak by dzieci korzystające z placu zabaw wraz z\nrodzicami mogły bezpośrednio z placu przejść na teren ogrodu,\nb) o rozważenie możliwości wydłużenia godzin otwarcia ogrodu. Obecnie ogród jest zamykany o\nzmroku, ale teren jest dobrze oświetlony, więc mógłby być czynny dłużej.\n2) ZPTP – o pilny remont oświetlenia na placu zabaw. Rodzice dzieci korzystających z placu\nzwracają uwagę, że dzieci na placu muszą bawić się po ciemku ze względu na niedziałające\nlatarnie, podczas gdy ogród przy bibliotece jest rzęsiście oświetlony (ale zamknięty po zmroku).\nDodatkowo proszę o informację, kiedy zostaną usunięte banery z ogrodzenia biblioteki, które miały zostać umieszczone na nim tymczasowo z okazji Dni Rewitalizacji. Obecnie zaczynają się już na nich pojawiać bazgroły.",
+"ocr_engine": "docx",
+"ocr_quality": 0.88,
+"podsumowanie_pismo": "Radna wnioskuje o udostępnienie furtki między ogrodem biblioteki a placem zabaw przy Równej w godzinach otwarcia ogrodu oraz rozważenie wydłużenia godzin jego funkcjonowania. Prosi także o pilny remont oświetlenia na placu zabaw i informację o terminie usunięcia banerów z ogrodzenia biblioteki.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazuje wniosek do Biblioteki oraz Zarządu Dróg i Transportu Publicznego w celu podjęcia działań. Termin usunięcia banerów nie został jeszcze ustalony.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Równa",
+"nazwa": "plac zabaw"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Wileńska",
+"nazwa": "ogród biblioteki przy filii"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Równa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wileńska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "425e3b12e9b7",
+"lokalizacje": [
+{
+"nazwa": "Równa",
+"lat": 52.260776,
+"lon": 21.044431,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wileńska",
+"lat": 52.257895,
+"lon": 21.039766,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -721,7 +1261,45 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "skibinska-joanna-interpelacja-nr-200",
-"updated": "2026-12-18T03:50:00"
+"updated": "2026-12-18T20:14:54",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja200.pdf/a8e9f7d2-7f3b-7d1a-1bd4-849c9219e9ed?t=1796373772927",
+"pdf_pismo_nazwa": "interpelacja200.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+200_2026+%281%29.pdf/6f315aef-cb0f-f69e-254d-4d48acd1e50e?t=1797426920963",
+"pdf_odpowiedz_nazwa": "Odpowiedź+200_2026+(1).pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja200.docx/e59cf4aa-9308-b904-58b1-b71127d74bf3?t=1796373786037",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+200_2026+%281%29.docx/3145e62f-fd83-2c82-0ebd-d7739dad3279?t=1797426925757",
+"radni": [
+"Skibińska Joanna"
+],
+"tresc": "Na podstawie przysługujących mi uprawnień radnej Dzielnicy Praga-Północ m.st. Warszawy składam interpelację w sprawie zapewnienia mieszkańcom łatwego i bezpośredniego dostępu do dokumentów związanych z sesjami Rady Dzielnicy.\nUzasadnienie\nJawność działania organów samorządu terytorialnego jest jedną z podstawowych zasad demokratycznego państwa prawa. Mieszkańcy powinni mieć możliwość nie tylko zapoznania się z terminem sesji Rady Dzielnicy i porządkiem obrad, ale również z dokumentami, które stanowią podstawę podejmowanych decyzji.\nZnaczenie mają również przepisy ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej, w szczególności art. 6, określający zakres informacji podlegających udostępnieniu, oraz art. 8, regulujący funkcjonowanie Biuletynu Informacji Publicznej.\nW praktyce mieszkańcy powinni mieć możliwość zapoznania się przed sesją z materiałami dotyczącymi spraw, które będą rozpatrywane przez radnych. Samo opublikowanie informacji o terminie sesji i porządku obrad nie zapewnia pełnej przejrzystości procesu podejmowania decyzji, jeżeli nie towarzyszą mu dostępne dokumenty źródłowe.\nZwracam również uwagę, że w innych dzielnicach m.st. Warszawy praktyką jest publikowanie przy informacjach o sesjach dodatkowych materiałów, w tym projektów uchwał i załączników. Zasadne jest zatem ujednolicenie standardu informacyjnego oraz zapewnienie mieszkańcom Pragi-Północ równie łatwego dostępu do dokumentacji prac Rady Dzielnicy.\nPublikowanie dokumentów w jednym miejscu, bez konieczności kierowania indywidualnych wniosków, ułatwi mieszkańcom śledzenie spraw publicznych, umożliwi świadome uczestnictwo w życiu dzielnicy oraz zwiększy przejrzystość działań samorządu.\n\nWniosek\n\nWnoszę o podjęcie działań organizacyjnych zapewniających mieszkańcom Pragi-Północ pełny, bezpośredni i terminowy dostęp do dokumentów związanych z sesjami Rady Dzielnicy, poprzez ich publikowanie w Biuletynie Informacji Publicznej oraz przy ogłoszeniach o sesjach na stronie internetowej Dzielnicy.\nW przypadku dokumentów zawierających informacje podlegające ustawowej ochronie wnoszę o stosowanie odpowiednich ograniczeń w niezbędnym zakresie, bez rezygnowania z udostępniania pozostałej części dokumentu, o ile jest to prawnie dopuszczalne.\nProszę również o wskazanie terminu wdrożenia proponowanych rozwiązań lub przedstawienie przyczyn, dla których ich wprowadzenie nie jest możliwe.\nCelem interpelacji jest zwiększenie przejrzystości prac Rady Dzielnicy, wzmocnienie udziału mieszkańców w życiu publicznym oraz zapewnienie im realnej możliwości zapoznania się z materiałami, na podstawie których podejmowane są decyzje dotyczące Pragi-Północ.",
+"ocr_engine": "docx",
+"ocr_quality": 0.88,
+"tresc_odpowiedzi": "w odpowiedzi na Pani interpelację w sprawie publikowania dokumentów dotyczących sesji Rady Dzielnicy Praga-Północ w Biuletynie Informacji Publicznej uprzejmie informuję, że Pani wnioski zostały wdrożone przez Wydział Obsługi Rady Dzielnicy. Oprócz porządku obrad, publikowane są druki dokumentów, które trafiają do Wydziału przed sesjami. Na bieżąco są publikowane wszystkie podjęte uchwały Rady Dzielnicy. Nagrania z sesji Rady Dzielnicy publikowane są po nałożeniu napisów. Protokoły z sesji Rady Dzielnicy zostaną uzupełnione po podpisaniu przez Przewodniczącego Rady.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.93,
+"podsumowanie_pismo": "Radna wnioskuje o zapewnienie mieszkańcom bezpośredniego i terminowego dostępu do dokumentów związanych z sesjami Rady Dzielnicy poprzez ich publikację w Biuletynie Informacji Publicznej oraz na stronie internetowej dzielnicy. Wnioskuje o wskazanie terminu wdrożenia proponowanych rozwiązań lub przedstawienie przyczyn ich braku.",
+"podsumowanie_odpowiedz": "Urząd poinformował, że wnioski zostały wdrożone przez Wydział Obsługi Rady Dzielnicy. Publikowane są druki dokumentów trafiających do wydziału przed sesjami, wszystkie podjęte uchwały oraz nagrania z sesji po nałożeniu napisów. Protokoły z sesji zostaną uzupełnione po podpisaniu przez Przewodniczącego Rady.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "84fb264ef817",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Praga-Północ"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",

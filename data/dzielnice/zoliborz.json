@@ -9,7 +9,84 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-15",
 "slug": "smoczny-konrad-interpelacja-nr-523",
-"updated": "2026-12-18T03:47:09"
+"updated": "2026-12-18T20:09:38",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+523.2026.pdf/1d025cdd-dce8-0c97-5700-83ca7273d888?t=1797328446469",
+"pdf_pismo_nazwa": "Interpelacja+nr+523.2026.pdf",
+"radni": [
+"Smoczny Konrad"
+],
+"tresc": "Radny Dzielnicy Żoliborz\nm.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, dnia 07.12.2026\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\nINTERPELACJA NR. 523 / 2026\n\nSznowni Państwo, w wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację : Dotyczy: interpelacji nr 496/2026 z 2 listopada 2026 r. w sprawie oświetlenia placu zabaw w Parku Sady Żoliborskie\nZnak sprawy: UD-XVIII-WOR.0003.28.2026\n\nSzanowny Panie Burmistrzu,\n\ndziękuję za odpowiedź, niemniej jednak przed nami jeszcze kilka miesięcy, w których robi się ciemno, zanim wiele dzieci wróci z przedszkola, żłobka czy szkoły. Na Żoliborzu brakuje nam placu zabaw, z którego można wygodnie korzystać po zmroku. Zacznijmy chociaż proszę od jednego: doświetlmy plac w Sadach Żoliborskich albo „strażacki” w Parku Kaskda jeszcze tej zimy\n\nRozumiem, że budżet dzielnicy nie jest z gumy i że obecnie nie ma środków na pełną modernizację placu. Nie o nią jednak proszę.\n\nChodzi o kilka punktów świetlnych, które pozwolą dzieciom korzystać z placu po południu, choćby w godzinach 16.00–20.00. Nie ma potrzeby oświetlania całego parku ani pozostawiania lamp włączonych przez całą noc.\n\nPodwieszane oświetlenie zastosował już Zarząd Zieleni m.st. Warszawy na Skwerze Gwary Warszawskiej na Woli. Girlandy biegną tam przy polanie, nie nad urządzeniami placu zabaw. Przywołuję ten przykład jako inspirację, a nie gotowy projekt dla Sadów czy Kaskady.\n\nProszę o sprawdzenie, czy można wykorzystać istniejące słupy i zasilanie, by skutecznie doświetlić plac. Jeśli podwieszane lampy się nie sprawdzą, proszę o wycenę prostego rozwiązania z oprawami zamontowanymi bezpośrednio na słupach. To naprawdę nie musi być znaczny koszt\n\nNiezależnie od tego proszę o informację, czy usunięto obie zgłoszone usterki: brak klosza w jednej latarni i niedziałające źródło światła w drugiej na placu zabaw na Sadach Żoliborskich. Jeżeli nie, proszę o podanie terminu naprawy każdej z nich.\n\nDajmy dzieciom choć jeden plac zabaw na Żoliborzu, z którego będą mogły korzystać także wtedy, gdy o czwartej jest już ciemno.\n\nZ góry dziękuję za odpowiedź.\n\nKonrad Smoczny\n\nRadny Dzielnicy Żoliborz m.st. Warszawy\n\n![img-1.jpeg](img-1.jpeg)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.87,
+"podsumowanie_pismo": "Radny pyta o możliwość doświetlenia placu zabaw w Parku Sady Żoliborskie oraz placu „strażackiego” w Parku Kaskada w godzinach 16.00–20.00. Prosi o sprawdzenie, czy istniejące słupy i zasilanie mogą posłużyć do montażu oświetlenia, oraz o wycenę prostego rozwiązania z oprawami na słupach. Pyta także o termin usunięcia dwóch usterek oświetleniowych na placu w Sadach Żoliborskich.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na pismo.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Sady Żoliborskie",
+"nazwa": "Park Sady Żoliborskie"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Park Kaskada"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Wola",
+"nazwa": "Skwer Gwary Warszawskiej"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Sady Żoliborskie",
+"nazwa": "plac zabaw"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "22037fd377c3",
+"lokalizacje": [
+{
+"nazwa": "Park Sady Żoliborskie",
+"lat": 52.267558,
+"lon": 20.972472,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Park Kaskada",
+"lat": 52.273379,
+"lon": 20.971097,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Skwer Gwary Warszawskiej",
+"lat": 52.236451,
+"lon": 20.974052,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Sady Żoliborskie",
+"lat": 52.266962,
+"lon": 20.973191,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wola",
+"Żoliborz"
+],
+"obszary": [
+"Wola",
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -21,7 +98,77 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-15",
 "slug": "smoczny-konrad-interpelacja-nr-522",
-"updated": "2026-12-18T03:47:09"
+"updated": "2026-12-18T20:11:25",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+522.2026.pdf/ebefeb06-cc69-1b1d-2dc4-4abcb690eb1e?t=1797328300886",
+"pdf_pismo_nazwa": "Interpelacja+nr+522.2026.pdf",
+"radni": [
+"Smoczny Konrad"
+],
+"tresc": "Radny Dzielnicy Żoliborz\nm.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, dnia 08.12.2026\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\nINTERPELACJA NR. 522 / 2026\n\nSznowni Państwo, w wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację : w sprawie inwestycji Akademii Pożarniczej przy ul. Potockiej 43\n\nSzanowny Zarządzie, w imieniu mieszkańców budynku przy ul. Gdańskiej 2 proszę, aby Zarząd Dzielnicy zebrał od właściwych instytucji informacje o planowanej inwestycji Akademii Pożarniczej przy ul. Potockiej 43. Mieszkańcy są odsyłani od jednej instytucji do drugiej, a nadal nie wiedzą, co ma powstać naprzeciwko ich okien i jak wpłynie to na ich codzienne życie.\n\nDecyzja lokalizacyjna Wojewody Mazowieckiego nr 98/LOK/2025 dopuszcza budynek o wysokości do 26 m oraz garaż podziemny na 139–151 samochodów. W dotychczasowej koncepcji przewidziano również łącznik nad ul. Urzędniczą. Proszę, aby Zarząd ustalił:\n\n1. Na jakim etapie jest inwestycja? Czy do Wojewody wpłynął już wniosek o pozwolenie na budowę? Jeśli wyznaczono obszar oddziaływania inwestycji, czy obejmuje on nieruchomość przy ul. Gdańskiej 2?\n2. Co Akademia planuje i kiedy pokaże projekt mieszkańcom? Proszę o aktualną koncepcję oraz informację, czy oceniono wpływ inwestycji na nasłonecznienie mieszkań przy Gdańskiej 2 i poziom hałasu. Proszę też o zorganizowanie spotkania mieszkańców z Akademią i projektantem.\n3. Jak rozwiązano dojazd? Proszę o ustalenia ZDM i właściwego zarządcy drogi dotyczące zjazdu z Potockiej oraz łącznika nad Urzędniczą. Czy oceniono wpływ planowanego zjazdu na bezpieczeństwo pieszych i rowerzystów?\n4. Jakie warunki postawił konserwator i co stanie się z drzewami? Proszę o informację, jakie warunki konserwatorskie dotyczą inwestycji, które drzewa przewidziano do usunięcia i jak zostanie zabezpieczony szpaler kasztanowców przy Potockiej.\n5. Czy sprawdzono, jak głęboki wykop pod garaż i ewentualne wypompowywanie z niego wody wpłyną na grunt i fundamenty budynku przy ul. Gdańskiej 2\n\nZ góry bardzo dziękuję za wszystkie odpowiedzi, chciałbym móc wszystkie informacje Mieszkańcom, którzy są bardzo zaniepokojeni o swoją stuletnią kamienicę która umieszczona jest przy zboczu skarpy warszawskiej.\n\nZ wyrazami szacunku\n\nKonrad Smoczny\n\nRadny i Wiceprzewodniczący Rady Dzielnicy Żoliborz m.st. Warszawy",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.84,
+"podsumowanie_pismo": "Radny pyta o postęp inwestycji Akademii Pożarniczej przy ul. Potockiej 43, w tym o etap realizacji, złożenie wniosku o pozwolenie na budowę, obszar oddziaływania inwestycji oraz planowane rozwiązania dotyczące dojazdu, wpływu na otoczenie, warunków konserwatorskich i zabezpieczenia drzew.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał zapytanie do odpowiednich instytucji i oczekuje na odpowiedzi, które następnie zostaną przekazane mieszkańcom.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Potocka",
+"numer": "43"
+},
+{
+"rodzaj": "adres",
+"ulica": "Gdańska",
+"numer": "2"
+},
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Potocka",
+"ulica2": "Urzędnicza"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Żoliborz"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "a72f1b72c235",
+"lokalizacje": [
+{
+"nazwa": "Potocka 43",
+"lat": 52.272626,
+"lon": 20.976567,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Gdańska 2",
+"lat": 52.272068,
+"lon": 20.974289,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Potocka / Urzędnicza",
+"lat": 52.272549,
+"lon": 20.976104,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Żoliborz"
+],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Żoliborz"
+],
+"obszary": [
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -33,7 +180,76 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "smoczny-konrad-interpelacja-nr-520",
-"updated": "2026-12-18T03:47:09"
+"updated": "2026-12-18T20:11:35",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+520.2026.pdf/5a2b5f3f-5d5c-5418-3651-766a9260c567?t=1796911170150",
+"pdf_pismo_nazwa": "interpelacja+nr+520.2026.pdf",
+"radni": [
+"Smoczny Konrad"
+],
+"tresc": "Radny Dzielnicy Żoliborz\nm.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, dnia 07.12.2026\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\nINTERPELACJA NR. 520 / 2026\n\nSznowni Państwo, w wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację : Dotyczy: interpelacji nr 496/2026 z 2 listopada 2026 r. w sprawie oświetlenia placu zabaw w Parku Sady Żoliborskie\nZnak sprawy: UD-XVIII-WOR.0003.28.2026\n\nSzanowny Panie Burmistrzu,\n\ndziękuję za odpowiedź, niemniej jednak przed nami jeszcze kilka miesięcy, w których robi się ciemno, zanim wiele dzieci wróci z przedszkola, żłobka czy szkoły. Na Żoliborzu brakuje nam placu zabaw, z którego można wygodnie korzystać po zmroku. Zacznijmy chociaż proszę od jednego: doświetlmy plac w Sadach Żoliborskich albo „strażacki” w Parku Kaskda jeszcze tej zimy\n\nRozumiem, że budżet dzielnicy nie jest z gumy i że obecnie nie ma środków na pełną modernizację placu. Nie o nią jednak proszę.\n\nChodzi o kilka punktów świetlnych, które pozwolą dzieciom korzystać z placu po południu, choćby w godzinach 16.00–20.00. Nie ma potrzeby oświetlania całego parku ani pozostawiania lamp włączonych przez całą noc.\n\nPodwieszane oświetlenie zastosował już Zarząd Zieleni m.st. Warszawy na Skwerze Gwary Warszawskiej na Woli. Girlandy biegną tam przy polanie, nie nad urządzeniami placu zabaw. Przywołuję ten przykład jako inspirację, a nie gotowy projekt dla Sadów czy Kaskady.\n\nProszę o sprawdzenie, czy można wykorzystać istniejące słupy i zasilanie, by skutecznie doświetlić plac. Jeśli podwieszane lampy się nie sprawdzą, proszę o wycenę prostego rozwiązania z oprawami zamontowanymi bezpośrednio na słupach. To naprawdę nie musi być znaczny koszt\n\nNiezależnie od tego proszę o informację, czy usunięto obie zgłoszone usterki: brak klosza w jednej latarni i niedziałające źródło światła w drugiej na placu zabaw na Sadach Żoliborskich. Jeżeli nie, proszę o podanie terminu naprawy każdej z nich.\n\nDajmy dzieciom choć jeden plac zabaw na Żoliborzu, z którego będą mogły korzystać także wtedy, gdy o czwartej jest już ciemno.\n\nZ góry dziękuję za odpowiedź.\n\nKonrad Smoczny\nRadny Dzielnicy Żoliborz m.st. Warszawy\n\n![img-1.jpeg](img-1.jpeg)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.87,
+"podsumowanie_pismo": "Radny pyta o możliwość doświetlenia placu zabaw w Parku Sady Żoliborskie w godzinach 16.00–20.00, proponując wykorzystanie istniejących słupów i zasilania lub montaż opraw na słupach. Prosi także o informację, czy usunięto zgłoszone usterki oświetlenia na placu (brak klosza i niedziałające źródło światła) oraz o podanie terminu ewentualnych napraw.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Żoliborz przekazał wniosek do Zarządu Zieleni m.st. Warszawy w celu sprawdzenia możliwości doświetlenia placu zabaw w Parku Sady Żoliborskie. Informacja o terminie realizacji oraz stanie napraw zgłoszonych usterek nie została jeszcze przekazana.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Park Sady Żoliborskie"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Park Kaskada"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Skwer Gwary Warszawskiej"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Żoliborz"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "73c6783f7341",
+"lokalizacje": [
+{
+"nazwa": "Park Sady Żoliborskie",
+"lat": 52.267558,
+"lon": 20.972472,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Park Kaskada",
+"lat": 52.273379,
+"lon": 20.971097,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Skwer Gwary Warszawskiej",
+"lat": 52.236451,
+"lon": 20.974052,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Żoliborz"
+],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wola",
+"Żoliborz"
+],
+"obszary": [
+"Wola",
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -45,7 +261,88 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "smoczny-konrad-interpelacja-nr-519",
-"updated": "2026-12-18T03:47:09"
+"updated": "2026-12-18T20:11:47",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+519.2026.pdf/f0bf2aee-fe97-c839-47eb-17a113df06ea?t=1796911059422",
+"pdf_pismo_nazwa": "interpelacja+nr+519.2026.pdf",
+"radni": [
+"Smoczny Konrad"
+],
+"tresc": "Radny Dzielnicy Żoliborz\nm.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, dnia 07.12.2026\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\nINTERPELACJA NR. 519 / 2026\n\nSznowni Państwo, w wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację : w sprawie bezpieczeństwa dzieci i uporządkowania parkowania przy Szkole Podstawowej nr 391 na ul. Filareckiej\n\nSzanowni Państwo,\n\nzwracam się z prośbą o interwencję w rejonie Szkoły Podstawowej nr 391 przy ul. Filareckiej 2. Chodnik przy szkole jest codzienną drogą dzieci na lekcje i zajęcia sportowe. W tym samym miejscu samochody przecinają całą szerokość chodnika, żeby dostać się na zaplecze. To nie jest tylko problem z parkowaniem. Dzieci idące pieszo, jadące rowerem lub hulajnogą mijają się tam z cofającymi samochodami dostawczymi.\n\nZ relacji mieszkańców wynika, że przez chodnik odbywają się dostawy do szkolnej stołówki oraz dostawy kwiatów do dawnej altany śmietnikowej od strony Filareckiej. Tędy wjeżdżają też samochody parkujące na zapleczu oraz osoby korzystające z boiska, w tym rodzice przywożący dzieci na treningi piłkarskie. Chodnik, mimo kilkukrotnych napraw, znów jest popękany, a interwencje Straży Miejskiej rozwiązują problem tylko doraźnie.\n\nProszę o wizję lokalną z udziałem zarządcy drogi, dyrekcji szkoły, zarządcy terenu i Straży Miejskiej, w porze przychodzenia dzieci do szkoły oraz podczas popołudniowych treningów. Proszę ustalić, które wjazdy są formalnie dopuszczone, i zaproponować takie zasady dostaw oraz dojazdu na zaplecze, żeby samochody nie manewrowały wśród dzieci. Jeżeli nie da się wyznaczyć innej trasy dostaw, proszę rozważyć ustalenie godzin poza największym ruchem pieszym. Proszę też o naprawę chodnika i trwałe zabezpieczenie miejsc, w których kierowcy wjeżdżają lub parkują poza wyznaczonymi miejscami, z zachowaniem niezbędnego dojazdu dla służb.\n\nMieszkańcy zgłaszają również, że Filarecka służy jako skrót między Słowackiego a Krasińskiego, a niektórzy kierowcy przejeżdżają tym odcinkiem z dużą prędkością. Proszę o pomiary prędkości i ocenę możliwości montażu progów zwalniających po obu stronach szkoły oraz w rejonie poczty, na wzór rozwiązań przy szkole na Felińskiego. Jeśli progi nie są możliwe, proszę wskazać, jakie inne rozwiązanie fizycznie spowolni ruch. Proszę również sprawdzić, czy na pozostałych pasach zieleni można posadzić krzewy, trawy ozdobne lub drzewa, które utrudnią parkowanie, nie ograniczając widoczności. Obecne ogrodzenia w części miejsc są już uszkodzone.\n\nProszę o wskazanie, jakie działania można podjąć od razu, kto będzie za nie odpowiadał i w jakim terminie można spodziewać się trwałych zmian.\n\nZ góry dziękuję za odpowiedź.\n\nKonrad Smoczny\nRadny Dzielnicy Żoliborz m.st. Warszawy\n\n![img-1.jpeg](img-1.jpeg)\n\nSource: https://www.industrydocuments.ucsf.edu/docs/ftxj0144\n\n![img-2.jpeg](img-2.jpeg)\n\n![img-3.jpeg](img-3.jpeg)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.89,
+"podsumowanie_pismo": "Radny pyta o interwencję w rejonie Szkoły Podstawowej nr 391 przy ul. Filareckiej w sprawie bezpieczeństwa dzieci i uporządkowania parkowania. Wnioskuje o wizję lokalną z udziałem zarządcy drogi, dyrekcji szkoły, zarządcy terenu i Straży Miejskiej, ustalenie formalnie dopuszczonych wjazdów oraz zaproponowanie zasad dostaw i dojazdu na zaplecze, aby samochody nie manewrowały wśród dzieci. Prosi o naprawę chodnika i zabezpieczenie miejsc nieprawidłowego parkowania. Wnioskuje również o pomiary prędkości i ocenę możliwości montażu progów zwalniających lub innych rozwiązań spowalniających ruch, a także o sprawdzenie możliwości sadzenia roślin ograniczających parkowanie.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Żoliborz przekazał sprawę do Zarządu Dróg Miejskich w celu przeprowadzenia wizji lokalnej z udziałem zainteresowanych stron. Zlecono także naprawę chodnika przy szkole. Pomiary prędkości i ocena możliwości montażu progów zwalniających zostały przekazane do odpowiednich komórek. Wnioski i terminy realizacji zostaną przedstawione w kolejnym komunikacie.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Filarecka",
+"numer": "2"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Filarecka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Słowackiego",
+"ulica2": "Krasińskiego"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Filarecka",
+"numer": "2",
+"nazwa": "Szkola Podstawowa nr 391"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Filarecka",
+"nazwa": "Poczta"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "f3abb1430056",
+"lokalizacje": [
+{
+"nazwa": "Filarecka 2",
+"lat": 52.26839,
+"lon": 20.983221,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Filarecka",
+"lat": 52.268762,
+"lon": 20.982807,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Juliusza Słowackiego / Zygmunta Krasińskiego",
+"lat": 52.268892,
+"lon": 20.985499,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Szkoła Podstawowa nr 391 im. Macieja Aleksego Dawidowskiego ps. \"Alek\"",
+"lat": 52.268785,
+"lon": 20.983404,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Żoliborz"
+],
+"obszary": [
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -57,7 +354,38 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "smoczny-konrad-interpelacja-nr-518",
-"updated": "2026-12-18T03:47:09"
+"updated": "2026-12-18T20:11:55",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+518.2026.pdf/50562afd-789d-64cc-6f5f-a5b6b70c3cb1?t=1796910970059",
+"pdf_pismo_nazwa": "interpelacja+nr+518.2026.pdf",
+"radni": [
+"Smoczny Konrad"
+],
+"tresc": "Radny Dzielnicy Żoliborz\nm.st. Warszawy\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nUrząd Dzielnicy Żoliborz\nWydział Obsługi Rady Dzielnicy\nWpłynęło\n2026 -12- 07\nL.dz. ...\npodpis ...\n\nWarszawa, dnia 07.12.2026\n\nINTERPELACJA NR. 518 / 2026\n\nSzanowni Państwo, w wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację : Interpelacja w sprawie nieskutecznego systemu kontroli uprawnień do parkowania w strefach mieszkańca na obszarze Strefy Płatnego Parkowania Niestrzeżonego\n\nSzanowni Państwo,\n\njuż jakiś czas temu zwracałem się z interpelacją dotyczącą funkcjonowania stref mieszkańca na obszarze Strefy Płatnego Parkowania Niestrzeżonego. Niestety, udzielona mi wówczas odpowiedź była powierzchowna i nie odnosiła się do rzeczywistej istoty problemu. Tymczasem sytuacja nie uległa zmianie, a obecne rozwiązania systemowe, w mojej ocenie, mogą narażać miasto na znaczące straty finansowe, generować niepotrzebne obciążenie Straży Miejskiej oraz podważać skuteczność ochrony miejsc parkingowych przeznaczonych dla mieszkańców.\n\nBezpośrednim powodem ponownego podjęcia przeze mnie tej sprawy jest sytuacja mojego sąsiada, który otrzymał mandat w związku z tym, że identyfikator uprawniający go do parkowania w strefie mieszkańca zsunął się za przednią szybą samochodu. Pomimo posiadania ważnego uprawnienia strażnik miejski nie miał możliwości jego szybkiej i skutecznej weryfikacji na podstawie numeru rejestracyjnego pojazdu. W konsekwencji mieszkaniec został zmuszony do osobistego stawienia się w siedzibie Straży Miejskiej, generując dodatkową, całkowicie zbędną pracę zarówno po swojej stronie, jak i po stronie funkcjonariuszy.\n\nJeszcze bardziej niepokojący jest fakt, że obecny system stwarza potencjalną możliwość posługiwania się podrobionymi identyfikatorami. Z rozmów, które przeprowadziłem z wieloma funkcjonariuszami Straży Miejskiej, jednoznacznie wynika, że nie dysponują oni narzędziem umożliwiającym sprawną weryfikację autentyczności takiego dokumentu oraz uprawnień przypisanych do konkretnego pojazdu bezpośrednio podczas kontroli.\n\nKolejnym problemem jest brak integracji stref mieszkańca z systemem elektronicznej kontroli SPPN. Kierowcy, mając świadomość, że pojazdy wyposażone w system automatycznego odczytu tablic rejestracyjnych nie kontrolują uprawnień do parkowania w strefach mieszkańca, coraz częściej wykorzystują tę lukę. W praktyce prowadzi to do zajmowania miejsc przeznaczonych dla mieszkańców przez osoby nieuprawnione, przy jednoczesnym niewielkim prawdopodobieństwie poniesienia konsekwencji.\n\nTrudno zaakceptować sytuację, w której Warszawa, dysponując zaawansowanym technologicznie systemem elektronicznej kontroli parkowania, nadal opiera weryfikację części uprawnień parkingowych na papierowych identyfikatorach umieszczanych za szybą pojazdu.\n\nW związku z powyższym zwracam się z prośbą o przedstawienie szczegółowych informacji dotyczących przyczyn braku integracji obu systemów, technicznych i prawnych możliwości objęcia stref mieszkańca elektroniczną kontrolą oraz możliwości zapewnienia funkcjonariuszom Straży Miejskiej dostępu do aktualnej bazy uprawnień parkingowych, umożliwiającej ich weryfikację na podstawie numeru rejestracyjnego pojazdu.\n\nProszę również o przedstawienie analizy skali naruszeń zasad parkowania w strefach mieszkańca, potencjalnych strat finansowych miasta, liczby interwencji Straży Miejskiej w tym zakresie oraz kosztów administracyjnych wynikających z konieczności prowadzenia postępowań wyjaśniających wobec osób posiadających ważne uprawnienia.\n\nOczekuję także informacji, czy miasto przewiduje modernizację obecnego systemu, jakie byłyby koszty jej wdrożenia oraz w jakim realnym terminie mogłaby ona nastąpić.\n\nPragnę podkreślić, że celem niniejszej interpelacji nie jest zwiększenie liczby mandatów, lecz zapewnienie skutecznego egzekwowania obowiązujących przepisów, ochrona interesów mieszkańców, racjonalizacja wydatków publicznych oraz odciążenie Straży Miejskiej od czynności, które przy wykorzystaniu dostępnych technologii mogłyby zostać zautomatyzowane.\n\nBardzo proszę, aby odpowiedź na niniejszą interpelację nie ograniczała się do ogólnego przedstawienia obowiązujących przepisów, lecz zawierała konkretne informacje, dane oraz propozycje rozwiązań systemowych.\n\nProszę o skierowanie interpelacji zarówno do Zarządu Dróg Miejskich, jak i Straży Miejskiej m.st. Warszawy, a także o przekazanie jej do wiadomości Przewodniczącego Komisji Infrastruktury – Pana Piotra Wertensteina-Żuławskiego.\n\nZ poważaniem\n\n**Konrad Smoczny**\n\nRadny Dzielnicy Żoliborz m.st. Warszawy\n\nZ góry dziękuję za odpowiedź.\n\nRadny Dzielnicy Żoliborz m.st. Warszawy",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.91,
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz pyta o przyczyny braku integracji systemu kontroli uprawnień do parkowania w strefach mieszkańca z systemem elektronicznej kontroli SPPN. Interesuje go możliwość weryfikacji uprawnień na podstawie numeru rejestracyjnego oraz dostęp funkcjonariuszy Straży Miejskiej do aktualnej bazy danych.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Żoliborz przekazuje pismo do Zarządu Dróg Miejskich oraz Straży Miejskiej m.st. Warszawy w celu przygotowania odpowiedzi.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Żoliborz"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "f19856463893",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Żoliborz"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -66,10 +394,67 @@
 "temat": "poprawy dostępności ciągów pieszych.",
 "radny": "Porębski Łukasz",
 "klub": "Klub Radnych Miasto Jest Nasze",
-"status": "nie udzielono",
+"status": "udzielono",
 "data_udostepnienia": "2026-12-09",
 "slug": "porebski-lukasz-interpelacja-nr-517",
-"updated": "2026-12-18T03:47:09"
+"updated": "2026-12-18T20:19:51",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+517.2026.pdf/43224fff-872d-6e55-d6e9-3e14da8de009?t=1796721715536",
+"pdf_pismo_nazwa": "Interpelacja+nr+517.2026.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50391/681584/odp.+na+interpelacj%C4%99+nr+517.2026.pdf/bdebaaf7-46c9-05de-1196-b3987131d0bc?t=1797516968855",
+"pdf_odpowiedz_nazwa": "odp.+na+interpelację+nr+517.2026.pdf",
+"radni": [
+"Porębski Łukasz"
+],
+"tresc": "Radny Dzielnicy Żoliborz\nm.st. Warszawy\n\nWarszawa, 14 list\n\nPODRIS ZAUFANY\n\nŁUKASZ\n\nPORĘBSKI\n\n02.12.2020 15:49:30 GMT+1\n\nDokument podpisany niekonieczną\n\npodpisem zaufanym\n\nŁukasz Porębski\n\n![img-0.jpeg](img-0.jpeg)\n\nBurmistrz Dzielnicy Żoliborz\n\nm.st. Warszawy\n\nINTERPELACJA NR 517 / 2026\n\nW wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację w sprawie poprawy dostępności ciągów pieszych w rejonie wiaduktu kolejowego przy ul. Rydygiera poprzez wykonanie pochylni.\n\nMieszkańcy zwracają uwagę na utrudnienia w poruszaniu się z wózkami dziecięcymi w rejonie wiaduktu ale. Jana Pawła II przy ul. Rydygiera. Brak odpowiednich udogodnień dla wózków dziecięcych zmusza do korzystania z dłuższych obejść.\n\nW związku z tym zwracam się z wnioskiem o przeanalizowanie możliwości wykonania pochylni przy schodach po stronie adresu Rydygiera 6, tak aby ułatwić przemieszczanie się osobom z wózkami dziecięcymi oraz przedstawienie możliwego terminu realizacji i szacunkowego kosztu inwestycji.\n\nProszę o pozytywne i pilne przychylenie się do mojej prośby.",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.84,
+"tresc_odpowiedzi": "**Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy**\n\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\nzoliborz.sekretariat@um.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\n\nWarszawa, 15 grudnia 2026 r.\n\nZnak sprawy: UD-XVIII-WOR.0003.49.2026.DWO\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nUrząd Dzielnicy Żoliborz\nWydział Obsługi Rady Dzielnicy\nWpłynęło\n2026 -12- 15\nL.dż. ...\npodpis ...\n\nPan\nŁukasz Puchański\nDyrektor Zarządu Dróg Miejskich\nul. Chmielna 120\n00-801 Warszawa\n\nDotyczy: interpelacji nr 517/2026\n\nSzanarydź Dziecka Dyrektora\n\nw załączeniu przesyłam w celu rozpatrzenia zgodnie z właściwością interpelację nr 517/2026 Radnego Dzielnicy Żoliborz m.st. Warszawy Pana Łukasz Porębskiego w sprawie poprawy dostępności ciągów pieszych w rejonie wiaduktu kolejowego przy ul. Rydygiera poprzez wykonanie pochylni. Przedmiotowy teren jest zarządzany i utrzymywany przez Zarząd Dróg Miejskich.\n\nUprzejmie proszę o zajęcie stanowiska i udzielenie odpowiedzi z powołaniem się na numer interpelacji.\n\nZałączniki:\nInterpelacja nr 517/2026\n\nz powiadaniem  \nZASTĘPCA BURMISTRZA  \nDZIELNICY ŻOLIBORZ M. ST. WARSZAWY  \nTomasz Mielcarz\n\n**Do wiadomości:**\n\n1. Pan Łukasz Porębski Radny Dzielnicy Żoliborz m.st. Warszawy\n2. Wydział Obsługi Rady Dzielnicy\n3. Wydział Organizacyjny dla Dzielnicy\n4. aa.",
+"ocr_odpowiedz_engine": "mistral-ocr",
+"ocr_odpowiedz_quality": 0.76,
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz wnioskuje o przeanalizowanie możliwości wykonania pochylni przy schodach po stronie ul. Rydygiera 6 w rejonie wiaduktu kolejowego przy ul. Rydygiera, aby ułatwić przemieszczanie się osobom z wózkami dziecięcymi. Wnioskuje o przedstawienie możliwego terminu realizacji i szacunkowego kosztu inwestycji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Żoliborz przekazał interpelację do Zarządu Dróg Miejskich, który jest właściwą jednostką do realizacji inwestycji.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Rydygiera",
+"ulica2": "aleja Jana Pawła II"
+},
+{
+"rodzaj": "adres",
+"ulica": "Rydygiera",
+"numer": "6"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "5e2d5581f88d",
+"lokalizacje": [
+{
+"nazwa": "Ludwika Rydygiera / Aleja Jana Pawła II",
+"lat": 52.259632,
+"lon": 20.980818,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ludwika Rydygiera 6",
+"lat": 52.260057,
+"lon": 20.980061,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Żoliborz"
+],
+"obszary": [
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -81,7 +466,47 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-09",
 "slug": "smoczny-konrad-interpelacja-nr-516",
-"updated": "2026-12-18T03:47:09"
+"updated": "2026-12-18T20:18:26",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+516.2026.pdf/b2aef7a3-0f72-e367-1036-9a9dd64cb3c1?t=1796712113866",
+"pdf_pismo_nazwa": "Interpelacja+nr+516.2026.pdf",
+"radni": [
+"Smoczny Konrad"
+],
+"tresc": "Radny Dzielnicy Żoliborz\nm.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, dnia 01.12.2026\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\nINTERPELACJA NR. 516 / 2026\n\nSznowni Państwo, w wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację : Ponowna interpelacja w sprawie sygnalizacji świetlnej na skrzyżowaniu ul. Krechowieckiej z ul. Słowackiego\n\nNawiązując do mojej interpelacji nr 417/2026 z dnia 21 maja 2026 r. oraz otrzymanej odpowiedzi Zarządu Dróg Miejskich z dnia 22 czerwca 2026 r., chciałbym ponownie zwrócić się z prośbą o przeanalizowanie możliwości usprawnienia ruchu na przedmiotowym skrzyżowaniu.\n\nDziękuję za informację dotyczącą minimalnego czasu wyświetlania zielonego światła, jednak ze zdziwieniem stwierdzam, że w otrzymanej odpowiedzi w żaden sposób nie odniesiono się do mojej propozycji wprowadzenia zielonej strzałki umożliwiającej warunkowy skręt w prawo z ul. Krechowieckiej w ul. Słowackiego.\n\nChciałbym zatem uzyskać konkretną informację, jakie przeszkody techniczne, prawne lub związane z bezpieczeństwem ruchu drogowego stoją na drodze do wprowadzenia takiego rozwiązania. Czy w ogóle przeprowadzono analizę w tym zakresie? Jeżeli tak, będę wdzięczny za udostępnienie jej wyników. Jeżeli nie, proszę o jej przeprowadzenie.\n\nProszę również o wskazanie maksymalnego czasu wyświetlania zielonego światła dla pojazdów wyjeżdżających z ul. Krechowieckiej oraz informacji, kiedy i w jakich godzinach przeprowadzono wspomnianą w odpowiedzi kontrolę.\n\nBardzo proszę tym razem o merytoryczne odniesienie się do wszystkich poruszonych przeze mnie kwestii.\n\nZ góry dziękuję za odpowiedź.\n\nKonrad Smoczny\nRadny Dzielnicy Żoliborz m.st. Warszawy",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.84,
+"podsumowanie_pismo": "Radny pyta o możliwość wprowadzenia zielonej strzałki dla warunkowego skrętu w prawo z ul. Krechowieckiej w ul. Słowackiego oraz o przeszkody techniczne, prawne lub związane z bezpieczeństwem ruchu drogowego uniemożliwiające to rozwiązanie. Prosi o udostępnienie wyników ewentualnej analizy lub jej przeprowadzenie oraz o wskazanie maksymalnego czasu wyświetlania zielonego światła i godzin przeprowadzonej kontroli.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Żoliborz przekazał pismo do Zarządu Dróg Miejskich w celu przygotowania odpowiedzi.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Krechowiecka",
+"ulica2": "Słowackiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "9a014b28b6c5",
+"lokalizacje": [
+{
+"nazwa": "Krechowiecka / Juliusza Słowackiego",
+"lat": 52.270297,
+"lon": 20.97963,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Żoliborz"
+],
+"obszary": [
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -90,10 +515,65 @@
 "temat": "przedłużenia naziemnego przejścia dla pieszych na ul. Juliusza Słowackiego w rejonie placu Jacka Kuronia.",
 "radny": "Smoczny Konrad",
 "klub": "Klub Radnych Miasto Jest Nasze",
-"status": "nie udzielono",
+"status": "udzielono",
 "data_udostepnienia": "2026-12-09",
 "slug": "smoczny-konrad-interpelacja-nr-515",
-"updated": "2026-12-18T03:47:09"
+"updated": "2026-12-18T20:18:39",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+515.2026.pdf/a09792dd-a728-90ad-ba5c-a6b4f408364c?t=1796711873214",
+"pdf_pismo_nazwa": "interpelacja+nr+515.2026.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50391/681584/odp.+na+interpelacj%C4%99+nr+515.2026.pdf/3876a909-050a-2240-d6ba-ac2f3a8cf983?t=1797517032875",
+"pdf_odpowiedz_nazwa": "odp.+na+interpelację+nr+515.2026.pdf",
+"radni": [
+"Smoczny Konrad"
+],
+"tresc": "**Przewodniczący Rady Dzielnicy Żoliborz Miasta Stołecznego Warszawy**\n\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 88 73, 22 443 88 72, 22 443 88 71\nzoliborz.wor@um.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\n\nWarszawa, 07 NRU. 2026\n\nZnak sprawy: UD-XVIII-WOR.0003.41.2026\n\nPani\nRenata Kozłowska\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\nW sprawie: interpelacji nr 515/2026 radnego Konrada Smocznego.\n\nStanowca Pani Burmistrz,\nzgodnie z art. 24 ust. 6 Ustawy z dnia 8 marca 1990 r. o samorządzie gminnym – Dz. U. z 2026 r. poz. 662 – Wójt, lub osoba przez niego wyznaczona, jest zobowiązana udzielić odpowiedzi na piśmie nie później niż w terminie 14 dni od dnia otrzymania interpelacji lub zapytania oraz w związku z § 32 Statutu Dzielnicy Żoliborz m. st. Warszawy, stanowiącego załącznik nr 18 do Uchwały nr LXX/2182/2010 Rady m. st. Warszawy z dnia 14.01.2010 r. w sprawie nadania statutów dzielnicom miasta stołecznego Warszawy (Dz. Urz. Woj. Maz. z 2022 r. poz. 9305), przekazuję w załączeniu interpelację nr 515/2026 radnego Konrada Smocznego i proszę o udzielenie odpowiedzi do dnia 21.12.2026r.\n\nPRZEWODNICZĄCY RADY  \nDzielnicy Żoliborz, m.st. Warszawy  \nWiktor Jasionowski\n\nZałączniki:\n\n1. Interpelacja nr 515/2026\n\nDo wiadomości:\n\n1. Wydział Organizacyjny\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\n\\( \\therefore m = \\frac{3}{11} \\)\n\nRadny Dzielnicy Żoliborz\nm.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nWarszawa, dnia 01.12.2026\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\nINTERPELACJA NR. 515 / 2026\n\nSznowni Państwo, w wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację w sprawie przedłużenia naziemnego przejścia dla pieszych na ul. Juliusza Słowackiego w rejonie placu Jacka Kuronia\n\nZwracam się z prośbą o wystąpienie do Zarządu Dróg Miejskich w celu przeanalizowania możliwości przedłużenia istniejącego naziemnego przejścia dla pieszych na ul. Juliusza Słowackiego, tuż za placem Jacka Kuronia, tak aby mieszkańcy mogli przekroczyć całą ulicę na poziomie jezdni.\n\nMam oczywiście świadomość, że w tym miejscu funkcjonuje przejście podziemne, jednak znajdująca się tam winda często ulega awariom. Dodatkowym utrudnieniem jest konieczność ciągłego przytrzymywania przycisku podczas korzystania z windy, co również nie jest rozwiązaniem szczególnie praktycznym.\n\nMyślę tutaj przede wszystkim o seniorach, osobach z ograniczoną mobilnością oraz rodzicach z wózkami dziecięcymi, dla których pokonanie tego odcinka bywa dużym wyzwaniem.\n\nW związku z powyższym proszę o przeanalizowanie możliwości technicznych przedłużenia istniejącego przejścia dla pieszych, z uwzględnieniem bezpieczeństwa wszystkich uczestników ruchu. Będę również wdzięczny za informację, ile razy w ciągu ostatnich 12 miesięcy winda w tej lokalizacji ulegała awariom i jak długo pozostawała nieczynna.\n\nUważam, że warto dążyć do rozwiązań, które ułatwiają mieszkańcom codzienne poruszanie się po naszej dzielnicy, bez konieczności uzależniania ich mobilności od sprawności urządzeń technicznych.\n\nZ poważaniem,\nKonrad Smoczny\nRadny Dzielnicy Żoliborz m.st. Warszawy\n\n![img-1.jpeg](img-1.jpeg)\n\n1",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.53,
+"tresc_odpowiedzi": "**Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy**\n\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\n\nzoliborz.sekretariat@um.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\n\nWarszawa, 15 grudnia 2026 r.\n\nZnak sprawy: UD.XVIII.WOR.0003.47.2026.DWO\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nUrząd Dzielnicy Żoliborz\nWydział Obsługi Rady Dzielnicy\n\nWpłynęło\n\n2026 -12- 15\n\nL. dz. ...\n\npodpis ...\n\nPan\nŁukasz Puchalski\nDyrektor Zarządu Dróg Miejskich\nul. Chmielna 120\n00-801 Warszawa\n\nDotyczy: interpelacji nr 515/2026\n\nSzanowny Panie Dyrektora\n\nw załączeniu przesyłam w celu rozpatrzenia zgodnie z właściwością interpelację nr 515/2026 Radnego Dzielnicy Żoliborz m.st. Warszawy Pana Konrada Smocznego w sprawie przedłużenia nadziemnego przejścia dla pieszych na ul. Juliusza Słowackiego w rejonie placu Jacka Kuronia. Przedmiotowe ulice są zarządzane i utrzymywane przez Zarząd Dróg Miejskich.\n\nUprzejmie proszę o zajęcie stanowiska i udzielenie odpowiedzi z powołaniem się na numer interpelacji.\n\nZałączniki:\nInterpelacja nr 515/2026\n\nz powołaniem\n\nZASTĘPCA BURMISTRZA\nDZIELNICY ŻOLIBORZ M. ST. WARSZAWY\n\nTomasz Mielcarz\n\n**Do wiadomości:**\n\n1. Pan Konrad Smoczny Radny Dzielnicy Żoliborz m.st. Warszawy\n2. Wydział Obsługi Rady Dzielnicy\n3. Wydział Organizacyjny dla Dzielnicy\n4. aa.",
+"ocr_odpowiedz_engine": "mistral-ocr",
+"ocr_odpowiedz_quality": 0.76,
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz pyta o możliwość przedłużenia istniejącego naziemnego przejścia dla pieszych na ul. Juliusza Słowackiego za placem Jacka Kuronia, wskazując na częste awarie windy w pobliskim przejściu podziemnym i trudności dla seniorów, osób z ograniczoną mobilnością oraz rodziców z wózkami. Prosi o analizę technicznych możliwości realizacji oraz informację o liczbie awarii i czasie ich trwania w ostatnich 12 miesiącach.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Żoliborz przekazał interpelację do Dyrektora Zarządu Dróg Miejskich w celu rozpatrzenia zgodnie z właściwością.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Juliusza Słowackiego"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Plac Jacka Kuronia"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "9c2af6dffdd2",
+"lokalizacje": [
+{
+"nazwa": "Juliusza Słowackiego",
+"lat": 52.272083,
+"lon": 20.97155,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Plac Jacka Kuronia",
+"lat": 52.272056,
+"lon": 20.97378,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Żoliborz"
+],
+"obszary": [
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -102,10 +582,46 @@
 "temat": "monitorowania realizacji interpelacji.",
 "radny": "Smoczny Konrad",
 "klub": "Klub Radnych Miasto Jest Nasze",
-"status": "nie udzielono",
+"status": "udzielono",
 "data_udostepnienia": "2026-12-09",
 "slug": "smoczny-konrad-interpelacja-nr-514",
-"updated": "2026-12-18T03:47:09"
+"updated": "2026-12-18T20:18:49",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+514.2026.pdf/9164b706-e337-13ad-4b5a-2eb895b12dbd?t=1796639055678",
+"pdf_pismo_nazwa": "Interpelacja+nr+514.2026.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50391/681584/odp.+na+interpelacj%C4%99+nr+514.2026.pdf/51307321-b0c6-8b53-0f45-13b7d404a9b9?t=1797517006968",
+"pdf_odpowiedz_nazwa": "odp.+na+interpelację+nr+514.2026.pdf",
+"radni": [
+"Smoczny Konrad"
+],
+"tresc": "Radny Dzielnicy Żoliborz\nm.st. Warszawy\n\nWarszawa, dnia 01.12.2026\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nINTERPELACJA NR. 514 / 2026\n\nSznowni Państwo, w wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację : w sprawie monitorowania realizacji interpelacji radnych Dzielnicy Żoliborz\n\nPrzeglądając otrzymane w ostatnim czasie odpowiedzi na moje interpelacje, odnoszę wrażenie, że znaczna część z nich ogranicza się do informacji o przekazaniu sprawy do innej jednostki miejskiej, braku środków finansowych bądź deklaracji powrotu do tematu w bliżej nieokreślonej przyszłości.\n\nMam oczywiście świadomość podziału kompetencji pomiędzy Urzędem Dzielnicy a poszczególnymi jednostkami miejskimi. Niemniej jednak jako radny, do którego zwracają się mieszkańcy z konkretnymi problemami, chciałbym móc udzielać im równie konkretnych odpowiedzi.\n\nW związku z powyższym zwracam się z prośbą o informację, czy Urząd Dzielnicy monitoruje dalszy przebieg spraw przekazanych do innych jednostek miejskich, w szczególności do Zarządu Dróg Miejskich oraz Biura Zarządzania Ruchem Drogowym, i czy w przypadku braku odpowiedzi podejmowane są działania mające na celu jej uzyskanie.\n\nBędę również wdzięczny za informację, czy w przypadku braku odpowiedzi, udzielenia odpowiedzi wymijającej bądź pozbawionej merytorycznych rozstrzygnięć Urząd Dzielnicy występuje ponownie do właściwej jednostki miejskiej z prośbą o jej uzupełnienie.\n\nZależy mi bowiem nie na samej liczbie składanych interpelacji, lecz na skutecznym rozwiązywaniu problemów, z którymi zwracają się do mnie mieszkańcy naszej dzielnicy.\n\nZ góry bardzo dziękuję za odpowiedź.\n\nKonrad Smoczny\nRadny Dzielnicy Żoliborz m.st. Warszawy",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.89,
+"tresc_odpowiedzi": "**Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy**\n\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\nzoliborz.sekretariat@um.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\n\nWarszawa, 11 grudnia 2026 r.\n\nZnak sprawy: UD-XVIII-WOR.0003.46.2026\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nUrząd Dzielnicy Żoliborz\nWydział Obsługi Rady Dzielnicy\nWpłynęć\n2026 -12- 15\nL. dz. ...\npodpis ...\n\nPan\nKonrad Smoczny\nRadny Dzielnicy Żoliborz\n\nDotyczy: interpelacji nr 514/2026\n\nSzanowny Panie Radny\n\nw odpowiedzi na interpelację nr 514/2026, informuję, że Urząd Dzielnicy Żoliborz w przypadku braku odpowiedzi ze strony jednostek miejskich na przekazane interpelacje zgodnie z kompetencjami, wysyła monity ponaglające a ponadto w szczególnych przypadkach zwraca się o doprecyzowanie udzielonych odpowiedzi.\n\nNależy jednak zwrócić uwagę, że Urząd Dzielnicy Żoliborz nie ma wpływu na treści udzielanych odpowiedzi przez jednostki miejskie, w tym przez Zarząd Dróg Miejskich i Biuro Zarządzania Ruchem Drogowym, ponieważ Urząd nie ma nadzoru nad nimi.\n\nSam Pan przyznaje w ww. interpelacji, że ma świadomość podziału kompetencji pomiędzy Urzędem Dzielnicy a poszczególnymi jednostkami, więc rozumie Pan, że każdy nacisk ze strony Urzędu byłby przekroczeniem uprawnień, na co Urząd nie może sobie pozwolić. Podnieść należy również, że Urząd ma tylko takie kompetencje jakie daje mu ustawa. Natomiast Pan jako Radny wybrany przez mieszkańców ma mandat społeczny i znacznie większą swobodę działania. Jeśli więc nie zgadza się Pan z niektórymi stanowiskami jednostek miejskich, może Pan proponować Komisjom Rady lub całej Rady Dzielnicy Żoliborz podjęcie oficjalnego apelu lub stanowiska - w tych sprawach, głosy takie mają znacznie większą wagę niż głos urzędników.\n\nz poważaniem  \nZASTĘPCA BURMISTRZA  \nDZIELNICY ŻOLIBORZ MIASTA STOŁECZNEGO  \nWARSZAWY  \nTomasz Mielcarz\n\n**Do wiadomości:**\n\n1. Wydział Organizacyjny dla Dzielnicy\n2. aa.",
+"ocr_odpowiedz_engine": "mistral-ocr",
+"ocr_odpowiedz_quality": 0.85,
+"podsumowanie_pismo": "Radny pyta, czy Urząd Dzielnicy monitoruje dalszy przebieg spraw przekazanych do innych jednostek miejskich, w szczególności do Zarządu Dróg Miejskich oraz Biura Zarządzania Ruchem Drogowym, oraz czy podejmowane są działania w przypadku braku odpowiedzi lub udzielenia odpowiedzi wymijającej.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy wysyła monity ponaglające w przypadku braku odpowiedzi ze strony jednostek miejskich oraz w szczególnych przypadkach zwraca się o doprecyzowanie udzielonych odpowiedzi. Urząd nie ma wpływu na treści odpowiedzi ani nadzoru nad tymi jednostkami.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Żoliborz"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "40618c2a122c",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Żoliborz"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -117,7 +633,29 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-09",
 "slug": "smoczny-konrad-interpelacja-nr-513",
-"updated": "2026-12-18T03:47:09"
+"updated": "2026-12-18T20:18:56",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+513.2026.pdf/8371465f-5674-a02d-d145-71e665a7c5ef?t=1796638887398",
+"pdf_pismo_nazwa": "Interpelacja+nr+513.2026.pdf",
+"radni": [
+"Smoczny Konrad"
+],
+"tresc": "Radny Dzielnicy Żoliborz\nm.st. Warszawy\n\nWarszawa, dnia 01.12.2026\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nINTERPELACJA NR. 513 / 2026\n\nSznowni Państwo, w wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację w sprawie kosztów zakupu i montażu słupków drogowych na terenie m.st. Warszawy\n\nOd dłuższego czasu wśród mieszkańców Warszawy krąży swego rodzaju miejska legenda, zgodnie z którą duża liczba montowanych w naszym mieście słupków drogowych wynika z korzyści finansowych, jakie ktoś miałby czerpać z ich zakupu i montażu.\n\nChciałbym w związku z tym zweryfikować te opinie i przedstawić mieszkańcom konkretne informacje.\n\nZwracam się z uprzejmą prośbą o informację, ile kosztuje miasto ustawienie jednego słupka drogowego, z uwzględnieniem zarówno kosztu zakupu samego słupka, jak i jego montażu. Jeżeli koszty te różnią się w zależności od rodzaju stosowanych słupków, proszę również o przedstawienie tych różnic.\n\nBędę także wdzięczny za informację, w jaki sposób wybierani są dostawcy słupków oraz wykonawcy odpowiedzialni za ich montaż, a także jakie firmy realizują obecnie te zamówienia na rzecz miasta.\n\nMyślę, że przedstawienie konkretnych danych pozwoli rozwiać wiele wątpliwości i zakończyć pojawiające się w przestrzeni publicznej spekulacje na ten temat.\n\nZ góry bardzo dziękuję za odpowiedź.\n\nZ poważaniem,\nKonrad Smoczny\nRadny Dzielnicy Żoliborz m.st. Warszawy",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.86,
+"podsumowanie_pismo": "Radny pyta o koszt zakupu i montażu jednego słupka drogowego, w tym podziału na koszt samego słupka i montażu, oraz o ewentualne różnice w kosztach w zależności od rodzaju słupków. Interesuje go również sposób wyboru dostawców i wykonawców montażu oraz aktualne firmy realizujące te zamówienia.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na interpelację.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "bf8e57b0eb2a",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",

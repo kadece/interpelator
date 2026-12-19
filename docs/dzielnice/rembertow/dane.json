@@ -1,7 +1,7 @@
 {
 "dzielnica": "Rembertów",
 "slug": "rembertow",
-"stan": "2026-12-18T03:52:15",
+"stan": "2026-12-19T05:59:57",
 "radni_meta": {
 "Chmielewska Marta": "KO",
 "Filipowicz Ewa": "KO",
@@ -34,6 +34,7 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/rembertow/-/skok-marta-interpelacja-nr-155",
+"pyt": "Radna Dzielnicy Rembertów pyta o przyczyny 29-dniowego terminu udzielenia odpowiedzi na wniosek z 4 listopada 2026 r. dotyczący działalności MAL \"Spinacz\", o kontakty urzędu z Fundacją Instytut Poszukiwaczy Skarbów oraz o sposób sprawowania nadzoru nad działalnością MAL, w tym liczbę i wyniki przeprowadzonych kontroli od 1 lipca 2026 r.",
 "pts": []
 },
 {
@@ -48,7 +49,13 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/rembertow/-/skok-marta-interpelacja-nr-154",
-"pts": []
+"pyt": "Radna Dzielnicy pyta o aktualny stan formalnoprawny inwestycji mieszkaniowej przy ul. Admiralskiej, w tym o pozwolenie na budowę, ewentualne zmiany inwestora i dokumentację techniczną. Interesuje się także infrastrukturą wodociągową, kanalizacyjną, obsługą komunikacyjną, uzgodnieniami z wojskiem oraz wpływem inwestycji na sąsiadujące przedszkole. Pyta o działania Zarządu Dzielnicy wobec nowego inwestora i organizację spotkań z mieszkańcami.",
+"pts": [
+[
+52.262286,
+21.183787
+]
+]
 },
 {
 "id": "trzaskacz-barbara-interpelacja-nr-153",
@@ -60,8 +67,10 @@
 "Trzaskacz Barbara"
 ],
 "klub": "Koalicja Obywatelska",
-"status": "nie udzielono",
+"status": "udzielono",
 "url": "https://bip.warszawa.pl/web/rembertow/-/trzaskacz-barbara-interpelacja-nr-153",
+"pyt": "Radna pyta o przyczyny przerwania od 1 października 2026 r. bezpłatnego transportu uczniów z niepełnosprawnościami z Dzielnicy Rembertów do szkół i placówek oświatowych oraz o działania podjęte w celu zapewnienia ciągłości przewozów.",
+"odp": "Przerwa w dowozie wynikała z opóźnień w postępowaniu przetargowym, w tym odwołania złożonego przez jednego z wykonawców. Dowóz wznowiono 7 października 2026 r. po uzyskaniu zgody Krajowej Izby Odwoławczej na zawarcie umowy. Rodzice zostali poinformowani o zmianach w terminie 28 sierpnia oraz 29-30 września 2026 r. Zaproponowano zwrot kosztów przewozu w przypadku braku dowozu.",
 "pts": []
 },
 {
@@ -99,10 +108,10 @@
 "data": "2026-10-08",
 "temat": "projektu stałej organizacji ruchu w związku z budową tunelu w ciągu ul. Marsa - al.gen. Antoniego Chruściela \"Montera\"",
 "radni": [
+"Kowalska Izabela",
 "Prasek Adam",
-"Staruch Kamil",
 "Płonka Marcin",
-"Kowalska Izabela"
+"Staruch Kamil"
 ],
 "klub": "Rembertów Bezpośrednio",
 "status": "udzielono",
@@ -495,8 +504,8 @@
 "data": "2026-06-25",
 "temat": "utworzenia nowego chodnika wzdłuż ul. Traczy",
 "radni": [
-"Melak Józef",
-"Podczaska Magdalena"
+"Podczaska Magdalena",
+"Melak Józef"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -1549,8 +1558,8 @@
 "data": "2025-03-20",
 "temat": "modernizacji placu zabaw przy ul. Dwóch Mieczy oraz zamontowania monitoringu wizyjnego obejmującego teren placu zabaw",
 "radni": [
-"Chmielewska Marta",
-"Iwański Daniel"
+"Iwański Daniel",
+"Chmielewska Marta"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -1918,8 +1927,8 @@
 "temat": "podziału 29-cio osobowej klasy pierwszej w Szkole Podstawowej nr 189",
 "radni": [
 "Iwański Daniel",
-"Filipowicz Ewa",
 "Trzaskacz Barbara",
+"Filipowicz Ewa",
 "Chmielewska Marta"
 ],
 "klub": "Koalicja Obywatelska",
@@ -2004,8 +2013,8 @@
 "data": "2024-09-04",
 "temat": "ilości dzieci w poszczególnych oddziałach klas pierwszych w szkołach podstawowych na terenie dzielnicy",
 "radni": [
-"Chmielewska Marta",
-"Iwański Daniel"
+"Iwański Daniel",
+"Chmielewska Marta"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -2033,10 +2042,10 @@
 "data": "2024-08-09",
 "temat": "postępu prac związanych z realizacją inwestycji budowy tunelu drogowego w ciągu ul. Marsa, drogi wojewódzkiej nr 637 i al. Generała A. Chruściela \"Montera\"",
 "radni": [
+"Kowalska Izabela",
 "Prasek Adam",
-"Staruch Kamil",
 "Płonka Marcin",
-"Kowalska Izabela"
+"Staruch Kamil"
 ],
 "klub": "Rembertów Bezpośrednio",
 "status": "udzielono",
@@ -2065,10 +2074,10 @@
 "temat": "poprawy bezpieczeństwa na ulicy Szyszaków",
 "radni": [
 "Olszewska Lidia",
-"Prasek Adam",
 "Zietek Marcin",
-"Chmielewska Marta",
-"Staruch Kamil"
+"Prasek Adam",
+"Staruch Kamil",
+"Chmielewska Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -2083,10 +2092,10 @@
 "temat": "wydarzeń drogowych na ulicy Szyszaków na odcinku od skrzyżowania z ul. Pacholęcą do skrzyżowania z ulicą Szewską",
 "radni": [
 "Olszewska Lidia",
-"Prasek Adam",
 "Zietek Marcin",
-"Chmielewska Marta",
-"Staruch Kamil"
+"Prasek Adam",
+"Staruch Kamil",
+"Chmielewska Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -2128,10 +2137,10 @@
 "data": "2024-06-20",
 "temat": "inwestycji w postaci hali pneumatycznej, znajdującej się przy Szkole Podstawowej nr 217",
 "radni": [
-"Zawiślak Andrzej",
-"Skok Marta",
+"Podczaska Magdalena",
 "Wosztyl Artur",
-"Podczaska Magdalena"
+"Zawiślak Andrzej",
+"Skok Marta"
 ],
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",

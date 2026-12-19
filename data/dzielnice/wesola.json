@@ -74,7 +74,11 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "babik-hanna-interpelacja-nr-198",
-"updated": "2026-12-18T03:41:01"
+"updated": "2026-12-19T06:04:54",
+"kadencja": "2024-2029",
+"radni": [
+"Bąbik Hanna"
+]
 },
 {
 "typ": "interpelacja",
@@ -86,7 +90,11 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "babik-hanna-interpelacja-nr-197",
-"updated": "2026-12-18T03:41:01"
+"updated": "2026-12-19T06:04:55",
+"kadencja": "2024-2029",
+"radni": [
+"Bąbik Hanna"
+]
 },
 {
 "typ": "interpelacja",
@@ -98,7 +106,71 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "rusnarczyk-przemyslaw-interpelacja-nr-196",
-"updated": "2026-12-18T03:41:01"
+"updated": "2026-12-19T06:02:09",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49903/62545041/int+6+RIZ+196.pdf/81253343-e185-bc8a-0e63-229b50efc081?t=1795692880104",
+"pdf_pismo_nazwa": "int+6+RIZ+196.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49903/671159/int+6+RIZ+196.docx/f8b1c362-77d8-953e-120d-bc8d97a1523b?t=1796112356289",
+"radni": [
+"Rusnarczyk Przemysław"
+],
+"tresc": "Warszawa, dnia 26.11.2026\nRadny Rady Dzielnicy\nWesoła m.st. Warszawy\nPrzemysław\nRusnarczyk\nINTERPELACJA\nW wyniku działalności związanej z wykonywaniem mandatu radnego przedkładam interpelację w następującej sprawie: zmiany organizacji ruchu na ulicy Dobrej od ul. Jana Matejki do ul. Jana Kasprowicza polegającej na zamontowaniu progów zwalniających. Budowa nawierzchni asfaltowej na ulicy Dobrej zwiększyła liczbę poruszających się nią kierowców pojazdów silnikowych. Ponadto kierujący poruszają się ze znaczną prędkością co ma bezpośredni wpływ na bezpieczeństwo ruchu pieszych.\nZał. 1 Podpisy mieszkańców.\n/-/ Przemysław Rusnarczyk\nWarszawa, dnia 26 listopada 2026\nZnak UD - XIV - WOD.0003.6.2026\nZarząd Dzielnicy\nWesoła m. st. Warszawy\nWydział Organizacyjny Dzielnicy Wesoła m. st. Warszawy przekazuje wg właściwości interpelację/zapytanie radnego Rady Dzielnicy Wesoła m. st. Warszawy. Zgodnie z art. 23 ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2001 r. Nr 42 poz. 1591 z późn. zm.) oraz na podstawie załącznika nr 14 Statutu Dzielnicy Wesoła miasta stołecznego Warszawy (Uchwała Nr LXX/2182/2010 Rady m.st. Warszawy z dnia 14 stycznia 2010 r.), odpowiedź na interpelację/zapytanie powinna być przekazana nie później niż w ciągu 14 dni od dnia otrzymania interpelacji/zapytania.\n/-/ Ewa Tucholska",
+"ocr_engine": "docx",
+"ocr_quality": 0.8,
+"podsumowanie_pismo": "Radny wnioskuje o montaż progów zwalniających na ulicy Dobrej pomiędzy ulicami Jana Matejki a Jana Kasprowicza ze względu na zwiększoną liczbę kierowców i ich nadmierną prędkość, co zagraża bezpieczeństwu pieszych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał wniosek do Wydziału Dróg i Transportu m.st. Warszawy celem rozpatrzenia.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Dobra"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Dobra",
+"ulica2": "Jana Matejki"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Dobra",
+"ulica2": "Kasprowicza"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "1d8f89f7d234",
+"lokalizacje": [
+{
+"nazwa": "Dobra",
+"lat": 52.236398,
+"lon": 21.030944,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Dobra / Jana Matejki",
+"lat": 52.244266,
+"lon": 21.207663,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Dobra / Jana Kasprowicza",
+"lat": 52.244304,
+"lon": 21.201027,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wesoła"
+],
+"obszary": [
+"Wesoła"
+]
 },
 {
 "typ": "interpelacja",

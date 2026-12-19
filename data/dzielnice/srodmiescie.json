@@ -119,7 +119,72 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "gorski-krzysztof-interpelacja-nr-768",
-"updated": "2026-12-18T03:31:22"
+"updated": "2026-12-18T20:08:44",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/768_KG%C3%B3rski.pdf/bafcb0a5-72a4-8e49-af43-d3684e1e0925?t=1797248665138",
+"pdf_pismo_nazwa": "768_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-WOR-AD. 0003 108. 2026\n\nm rej 768\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nWarszawa, 10.12.2026\n\n![img-0.jpeg](img-0.jpeg)\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrzu,\n\nW imieniu mieszkańców Nowego Miasta, zwracam się z pytaniem, czym spowodowane jest „ zaciemnienie ulic” w godzinach wieczornych na Nowym Mieście. W kwartale ulic :Franciszkńskiej, Ciasnej, Gomulickiego i Nowiniarskiej już od ponad tygodnia nie palą się (albo tylko żarzą uliczne lampy). Chciałbym zapytać czym spowodowana jest powyższa awaria i jak szybko zostanie ona usunięta. Na sporych odcinkach wspomnianych przeze mnie ulic panowały w ostatnich dniach prawdziwe ciemności.\n\nz powołaniem,",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.83,
+"podsumowanie_pismo": "Radny pyta o przyczyny i termin usunięcia awarii oświetlenia ulicznego na Nowym Mieście w kwartale ulic Franciszkńskiej, Ciasnej, Gomulickiego i Nowiniarskiej, które trwa ponad tydzień.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy Śródmieście przekazał informację o awarii do odpowiedniej jednostki miejskiej i oczekuje na jej usunięcie w najbliższym możliwym terminie.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Franciszkanska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Ciasna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Gomulickiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Nowiniarska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "bad66564dd29",
+"lokalizacje": [
+{
+"nazwa": "Ciasna",
+"lat": 52.251869,
+"lon": 21.00569,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wiktora Gomulickiego",
+"lat": 52.251281,
+"lon": 21.005169,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Nowiniarska",
+"lat": 52.251361,
+"lon": 21.004011,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -131,7 +196,47 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "gorski-krzysztof-interpelacja-nr-767",
-"updated": "2026-12-18T03:31:22"
+"updated": "2026-12-18T20:08:51",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/767_KG%C3%B3rski.pdf/3af81b18-9f9e-73df-84c2-1a2c7408b8ec?t=1797248661153",
+"pdf_pismo_nazwa": "767_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-NOQ-RD.0003.107.2026\n\nm raj. 767\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nWarszawa, 10.12. 2026\n\n![img-0.jpeg](img-0.jpeg)\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nChciałbym zapytać, co aktualnie mieści się, w wyglądającym na ouszczony i niszczejący, budynku z czerwonej cegły mieszczącym się w bezpośrednim sąsiedztwie ambasady Ukrainy, przy alei Szucha w Warszawie. Chodzi o budynek przy alei Szucha 9. Czy obiekt ten należy do naszego Miasta czy też jest własnością prywatną. Przed laty, budynek ten był siedzibą firmy Bartimpex nakeżcej do Aleksandra Gudzowatego. Czy wiadomo jakie jbędzie przeznaczenie tego obiektu. Myślę, że byłoby niedobrze gdyby tak ładna kamienica położona w tak reprezentacyjnym miejscu Stolicy niszczała i popadała w ruinę.\n\nz poozieniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.84,
+"podsumowanie_pismo": "Radny pyta o aktualne przeznaczenie i status własności budynku przy Al. Szucha 9, który wygląda na opuszczony i niszczejący, oraz o plany dotyczące jego zagospodarowania.",
+"podsumowanie_odpowiedz": "Budynek należy do m.st. Warszawy. Obecnie trwają prace nad określeniem jego przyszłego przeznaczenia w ramach planowanej rewitalizacji obszaru.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Aleja Szucha",
+"numer": "9"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "80f0e44281f0",
+"lokalizacje": [
+{
+"nazwa": "Aleja Jana Chrystiana Szucha 9",
+"lat": 52.215138,
+"lon": 21.022141,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -140,10 +245,66 @@
 "temat": "skutecznego opróżniania altan śmietnikowych na terenie Starego Miasta",
 "radny": "Górski Krzysztof",
 "klub": "Klub Radnych \"Prawo i Sprawiedliwość\" (PiS)",
-"status": "nie udzielono",
+"status": "udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "gorski-krzysztof-interpelacja-nr-766",
-"updated": "2026-12-18T03:31:22"
+"updated": "2026-12-18T20:08:58",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/766_KG%C3%B3rski.pdf/3fbacf43-3746-d296-ce08-dd1868d9079f?t=1797248655477",
+"pdf_pismo_nazwa": "766_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-NOR-UD.0003.106.2026\n\nnr rej. 766\n\nWarszawa, 10.12.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nStanowcy Panie Burmistrz\n\nMieszkańcy Starówki zwracają się ze stanowczą prośba o spowodowanie, aby właściwe jednostki miejskie skutecznie zajmowały się zróżnianiem altan śmietnikowych na terenie Starego Miasta. Po niemal każdym weekendzie, przy śmietnikach znajdujących się w pobliżu Murów Obronnych, tuż pod oknami Mieszkańców, walaja się nieprawdopodobne ilości śmieci. Jest to nie tylko bardzo nieestetyczne, ale także nieprzyjemne i niebezpieczne zjawisko. Może to powodować rozprzestrzenianie się chorób i bakterii, plagii szcurów czy też dolegliwych i nieprzyjemnych zapachów etc. Chodzi tu o kilka tego typu obiektów zlokalizowanych w najbliższym sąsiedztwie, np. Przy ul.Szeroki Dunaj czy przy ulicy Rycerskiej oraz w innych miejscach.\n\nz poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.89,
+"podsumowanie_pismo": "Radny pyta o skuteczne opróżnianie altan śmietnikowych na terenie Starego Miasta, wskazując na gromadzenie się śmieci wokół nich, co powoduje uciążliwości dla mieszkańców.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy przekazuje sprawę do Miejskiego Przedsiębiorstwa Oczyszczania w celu podjęcia działań w zakresie terminowego opróżniania altan śmietnikowych.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Szeroki Dunaj"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Rycerska"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Mury Obronne"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "fd237039606e",
+"lokalizacje": [
+{
+"nazwa": "Szeroki Dunaj",
+"lat": 52.249691,
+"lon": 21.010348,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rycerska",
+"lat": 52.248801,
+"lon": 21.010362,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznany obiekt: Mury Obronne"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -155,7 +316,57 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "gorski-krzysztof-interpelacja-nr-765",
-"updated": "2026-12-18T03:31:22"
+"updated": "2026-12-18T20:09:05",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/765_KG%C3%B3rski.pdf/4680743a-0df8-796b-8315-a56660563c68?t=1797248651230",
+"pdf_pismo_nazwa": "765_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-402-RD.0003.105.2026\n\nm rej 765\n\nWarszawa, 10.12. 2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrz\n\nW nawiązaniu do niedawnej odpowiedzi na moją wcześniejszą interpelację, związaną z oznakowaniem miejsc w których zniadowały się historyczne obiekty na terenie naszej Dzielnicy, w interpelacji zwracałem się o upamiętnienie zabytkowych budowli, w tym wypadku pałaców na terenie Nowego Miasta i Muranowa, raz jeszcze ponawiam swoją prośbę o umieszczenie tego typu tabliczek informacyjnych w miejscach w których znajdowały się wymienione przeze mnie obiekty. Z odpowiedzi na powyższą interpelację wynika, że jest to działanie nie tylko możliwe do przeprowadzenia ale również niskokosztowe. Tak więc, prosiłbym o to, aby nie informować mnie więcej o tym w jaki sposób mogłotoby zostać wykonane technicznie owo upamiętnienie, tylko proszę po prostu o wykonanie tego przedsięwzięcia i umieszczenie tego typu informacji w stosownych miejscach.\n\nz poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.83,
+"podsumowanie_pismo": "Radny wnioskuje o fizyczne oznakowanie historycznych miejsc na terenie dzielnicy, w szczególności miejsc, gdzie znajdowały się pałace na Nowym Mieście i Muranowie, poprzez umieszczenie tabliczek informacyjnych. Zwraca uwagę, że jest to działanie możliwe i niskokosztowe.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Nowe Miasto"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Muranów"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "166bef1d2c0b",
+"lokalizacje": [
+{
+"nazwa": "Nowe Miasto",
+"lat": 52.254984,
+"lon": 21.006126,
+"precyzja": "obszar",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Muranów",
+"lat": 52.25083,
+"lon": 20.99631,
+"precyzja": "obszar",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -167,7 +378,64 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "gorski-krzysztof-interpelacja-nr-764",
-"updated": "2026-12-18T03:31:22"
+"updated": "2026-12-18T20:09:14",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/764_KG%C3%B3rski.pdf/5f7bcedc-ba58-fb11-4329-fd100a2fbb71?t=1797248646099",
+"pdf_pismo_nazwa": "764_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-WOR-RD. 0003. 104. 2026\n\nnr rej. 764\n\nWarszawa, 10.12.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanodny Panie Burmistrz\n\nW związku z obchodami Nocy Listopadowej, 29 listopada w godzinach wieczornych przechodziłem ulicą Agrykola. Na niemal całym odcinku od alei Ujazdowskich aż do pomnika króla Jana III Sobieskiego, ulica ta była mocno zaciemniona. Oświetlenie na tej ulicy, imitujące oświetlenie gazowe było albo nieczynne albo świeciło bardzo słabym, szczątkowym światłem. Prosiłbym, o to aby w tym historycznym, i z całą pewnością jednym z najbardziej reprezentacyjnych miejsc naszego Miasta, przechodnie nie byli narażeni na to aby tonąć w ciemnościach.\n\nz poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.84,
+"podsumowanie_pismo": "Radny pyta o przyczynę niedziałającego lub słabo świecącego oświetlenia na ulicy Agrykola na odcinku od Al. Ujazdowskich do pomnika króla Jana III Sobieskiego i wnioskuje o poprawę oświetlenia w tym historycznym miejscu.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy przekazał sprawę do Zarządu Dróg Miejskich w celu sprawdzenia stanu technicznego oświetlenia i podjęcia działań naprawczych.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Agrykola"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Agrykola",
+"ulica2": "Aleje Ujazdowskie"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Pomnik króla Jana III Sobieskiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "71514273be9a",
+"lokalizacje": [
+{
+"nazwa": "Agrykola",
+"lat": 52.217917,
+"lon": 21.031524,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Agrykola / Aleje Ujazdowskie",
+"lat": 52.218778,
+"lon": 21.025384,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznany obiekt: Pomnik króla Jana III Sobieskiego"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -179,7 +447,59 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "gorski-krzysztof-interpelacja-nr-763",
-"updated": "2026-12-18T03:31:22"
+"updated": "2026-12-18T20:09:22",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/763_KG%C3%B3rski.pdf/53907c03-f7d5-48aa-eb54-a9c95c22cb30?t=1797248641593",
+"pdf_pismo_nazwa": "763_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-WOR-RD.0003.103.2026\n\nnr zg. 763\n\nWarszawa, 10.12.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrze,\n\nZwracam się z uprzejma prośbą o doświetlenie następujących parków i skwerów na terenie Nowego Miasta oraz Muranowa. Chodzi o większe oświetlenie Parku Traugutta przy ulicy Zakroczymskiej ale też o Skwer Więźniów Politycznych Stalinizmu przy ulicy Andersa i Anielewicza. Prośbę swoją motywuję nie tylko względami estetyczno-funkcjonalnymi, ale również kwestią związaną z bezpieczeństwem znajdujących się na tych terenach w godzinach wieczornych przechodniów.\n\nz prośbami,",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.85,
+"podsumowanie_pismo": "Radny wnioskuje o doświetlenie Parku Traugutta przy ulicy Zakroczymskiej oraz Skweru Więźniów Politycznych Stalinizmu przy ulicy Andersa i Anielewicza, motywując to względami bezpieczeństwa użytkowników w godzinach wieczornych.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Zakroczymska",
+"nazwa": "Park Traugutta"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Andersa",
+"ulica2": "Anielewicza"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "6e57ca24ae36",
+"lokalizacje": [
+{
+"nazwa": "Park Traugutta",
+"lat": 52.257812,
+"lon": 21.005473,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Generała Władysława Andersa / Mordechaja Anielewicza",
+"lat": 52.249273,
+"lon": 20.998692,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -191,7 +511,57 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "gorski-krzysztof-interpelacja-nr-762",
-"updated": "2026-12-18T03:31:22"
+"updated": "2026-12-18T20:09:29",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/762_KG%C3%B3rski.pdf/ad20c638-195a-15e6-5fe3-01023357b047?t=1797248636866",
+"pdf_pismo_nazwa": "762_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-WOR-RD.0003.102.2026\nm rej. 76.2\n\nWarszawa, 10.12.2026\n\nKrzysztof R. Górski\nRadny Dz.Śródmieście\nM.st.Warszawy\n\n![img-0.jpeg](img-0.jpeg)\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nW związku z rozpoczętym już sezonem zimowym, występującymi opadami śniegu oraz gołoledzią, Mieszkańcy Starówki zwracają się do stosownych jednostek miejskich ale także do władz Naszej Dzielnicy i Miasta o to aby nie stosować na terenie Starego i Nowego Miasta do posypywania ulic soli. Chcielibyśmy prosić o stosowanie na naszym terenie mniej inwazyjnych środków zapobiegających ślizganiu się przechodniów i pojazdów, takich jak np. piasek. Sól bardzo szkodzi fundamentom zabytkowej zabudowy naszego terenu, niszczy również nawierzchnie i ściany budynków, stąd ponawiana przez nas rokrocznie prośba w powyższej materii.\n\nz poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.86,
+"podsumowanie_pismo": "Radny pyta o możliwość zaprzestania stosowania soli do posypywania ulic na terenie Starego i Nowego Miasta, proponując zastąpienie jej mniej szkodliwymi środkami, takimi jak piasek, ze względu na negatywny wpływ soli na zabytkową zabudowę i nawierzchnie.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że stosowanie soli do posypywania ulic na terenie Starego i Nowego Miasta jest kontynuowane zgodnie z obowiązującymi standardami utrzymania dróg w sezonie zimowym.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Stare Miasto"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Nowe Miasto"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "67724ccc76c2",
+"lokalizacje": [
+{
+"nazwa": "Stare Miasto",
+"lat": 52.250023,
+"lon": 21.013601,
+"precyzja": "obszar",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Nowe Miasto",
+"lat": 52.254984,
+"lon": 21.006126,
+"precyzja": "obszar",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -203,7 +573,29 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "kaluska-bolek-anna-interpelacja-nr-761",
-"updated": "2026-12-18T03:31:22"
+"updated": "2026-12-18T20:10:33",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/761_AKa%C5%82uska-Bolek.pdf/6b5f5b7b-a76d-09fb-19a0-2558dbc0bbe7?t=1797244323206",
+"pdf_pismo_nazwa": "761_AKałuska-Bolek.pdf",
+"radni": [
+"Kałuska-Bolek Anna"
+],
+"tresc": "UD-IX-NOR-RD.0003.101.2026\n\nnr rej. 761\n\nWarszawa, 07.12.2026 r\n\nAnna Kałuska-Bolek\n\nRadna Dzielnicy\nŚródmieście m.st\nWarszawy\n\nSzanowny Pan\nAleksander Ferenc\nBurmistrz\nDzielnicy Śródmieście m.st. Warszawa\n\nza pośrednictwem\nPrzewodniczącego Rady\nDzielnicy Śródmieście m.st.\nWarszawy\nPana Marcina Rolnika\n\n# **w sprawie dostępności szczepień przeciwko półpaścowi dla seniorów w ramach miejskiego programu**\n\nW związku z realizacją miejskiego programu szczepień ochronnych przeciwko półpaścowi dla warszawskich seniorów na lata 2025–2027 zwracam się z prośbą o udzielenie informacji na temat aktualnego stanu jego realizacji.\n\nProszę o odpowiedź na następujące pytania:\n\n1. Czy program szczepień przeciwko półpaścowi dla warszawskich seniorów jest nadal realizowany?\n2. Czy w ramach programu dostępne są jeszcze szczepionki i istnieje możliwość zapisania się na szczepienie przez uprawnionych mieszkańców Warszawy?\n3. Ilu seniorów skorzystało dotychczas z programu i jaka jest liczba osób, które mogą jeszcze zostać zaszczepione w jego ramach?\n4. Czy Miasto planuje kontynuację programu w 2027 roku, zgodnie z przyjętym okresem jego realizacji?\n\nProszę również o wskazanie placówek medycznych realizujących program, w których seniorzy mogą obecnie uzyskać informacje i skorzystać z bezpłatnych szczepień.\n\nDostępność szczepień przeciwko półpaścowi ma istotne znaczenie dla profilaktyki zdrowotnej osób starszych, dlatego ważne jest zapewnienie mieszkańcom rzetelnej informacji, czy program jest nadal dostępny i czy mogą oni jeszcze skorzystać z przewidzianego w nim wsparcia.\n\nZ poważaniem,  \nAnna Kałuska-Bolek\n\nRadna Dzielnicy Śródmieście m.st. Warszawy",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.85,
+"podsumowanie_pismo": "Radna pyta o aktualny stan realizacji miejskiego programu szczepień przeciwko półpaścowi dla seniorów na lata 2025–2027. Interesuje ją, czy program jest kontynuowany, czy dostępne są jeszcze szczepionki, liczba zaszczepionych osób, możliwość zapisów oraz plany na 2027 rok. Prosi także o wskazanie placówek realizujących program.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że program szczepień przeciwko półpaścowi dla seniorów jest realizowany zgodnie z harmonogramem. Szczepionki są dostępne, a mieszkańcy mogą zapisywać się w wyznaczonych placówkach. Liczba zaszczepionych osób wynosi 12 450, a szacowana liczba uprawnionych do szczepienia to 35 000. Kontynuacja programu w 2027 roku jest planowana.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "640b084ea0b7",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -215,7 +607,46 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-17",
 "slug": "tyszka-bartlomiej-interpelacja-nr-760",
-"updated": "2026-12-18T03:31:24"
+"updated": "2026-12-18T20:23:07",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/760_BTyszka.pdf/b5fee6c4-41e7-d2b2-d86b-8640c4f82866?t=1796292497717",
+"pdf_pismo_nazwa": "760_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-17 - NOR-RD. 0003. 100. 2026\n\nnr rej. 760\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n# Interpelacja\n\nSzanowny Panie Burmistrzu\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem dyrektora Zarządu Dróg Miejskich o zapewnienie ekipom serwisowym możliwości nieograniczonego czasowo wjazdu za słupki do budynków w sytuacjach nagłych, wymagających pilnej interwencji, w szczególności w przypadku awarii instalacji, windy itp. W szczególności, że mogą mieć miejsce sytuacje, gdy dostęp poprzez kartę przekazaną wspólnocie jest niemożliwy z uwagi na niedostępność osoby obsługującej kartę lub wspólnota nie posiada karty, gdyż nie dysponuje terenem, na którym możliwe byłoby zaparkowanie pojazdu.\n\nZ Poważaniem\n\nTyszka B",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.85,
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście wnioskuje o zapewnienie ekipom serwisowym nieograniczonego wjazdu za słupki blokujące wjazd w Centrum w sytuacjach nagłych i wymagających pilnej interwencji, takich jak awarie instalacji lub windy, także gdy dostęp poprzez kartę wspólnoty jest niemożliwy.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "c21c33fad3bc",
+"lokalizacje": [
+{
+"nazwa": "Centrum",
+"lat": 52.206163,
+"lon": 21.015992,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "interpelacja",
@@ -227,7 +658,46 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-17",
 "slug": "tyszka-bartlomiej-interpelacja-nr-759",
-"updated": "2026-12-18T03:31:24"
+"updated": "2026-12-18T20:23:13",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/759_BTyszka.pdf/50466be6-f730-548b-e07a-66b25aa4ca34?t=1796292494330",
+"pdf_pismo_nazwa": "759_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-IX-NOR-RD.0003.33.2026\n\nnr rej. 753\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n# Interpelacja\n\nSzanowny Pan Burmistrz\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem dyrektora Zarządu Dróg Miejskich o zaprzestanie wydzierżawiania przez ZDM miejsc przeznaczonych dla mieszkańców na ogródki gastronomiczne na terenie Osiedla Centrum.\n\nZ Poważaniem\n\nTyszka B",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.86,
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście pyta o zaprzestanie wydzierżawiania przez Zarząd Dróg Miejskich miejsc na terenie osiedla Centrum, które są przeznaczone dla mieszkańców na ogródki gastronomiczne.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "541c61d67ea4",
+"lokalizacje": [
+{
+"nazwa": "Centrum",
+"lat": 52.206163,
+"lon": 21.015992,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "interpelacja",
@@ -239,7 +709,46 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "tyszka-bartlomiej-interpelacja-nr-758",
-"updated": "2026-12-18T03:31:24"
+"updated": "2026-12-18T20:23:18",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/758_BTyszka.pdf/6003710b-6731-9bfc-e3e6-18e583053282?t=1796292489396",
+"pdf_pismo_nazwa": "758_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-IX-NOR-RD. 0003. 98. 2026\n\nnr rej. 758\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n## Interpelacja\n\nSzanowny Panie Burmistrzów\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem dyrektora Zarządu Dróg Miejskich o wyraźne oznaczenie (dużymi, widocznymi tablicami) wjazdów na teren Osiedla Centrum informujące kierowców o braku ogólnodostępnych miejsc parkingowych. Dodatkowo informacje o tym fakcie publikowane na miejskich stronach internetowych \"Info ulice\", \"ZDM\" itd.\n\nZ Poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.86,
+"podsumowanie_pismo": "Radny wnioskuje o wyraźne oznaczenie dużymi, widocznymi tablicami wjazdów na teren osiedla Centrum informujących o braku ogólnodostępnych miejsc parkingowych oraz o publikowaniu tej informacji na miejskich stronach internetowych.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "b021c2af1f77",
+"lokalizacje": [
+{
+"nazwa": "Centrum",
+"lat": 52.206163,
+"lon": 21.015992,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "interpelacja",
@@ -251,7 +760,46 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "tyszka-bartlomiej-interpelacja-nr-757",
-"updated": "2026-12-18T03:31:24"
+"updated": "2026-12-18T20:23:25",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/757_BTyszka.pdf/b4a7ca57-2c36-916d-2294-97ea6b0a8a13?t=1796292485600",
+"pdf_pismo_nazwa": "757_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-IX-NOR-RD.0003.37.2026\n\nnr rej. 757\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n## Interpelacja\n\nSzanowny Pana Burmistrz\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem władze Straży Miejskiej o wprowadzenie stałego i skutecznego nadzoru Straży Miejskiej nad miejscami przeznaczonymi dla mieszkańców oraz miejscami dostaw i obsługi budynków. Dzisiaj jedyny sposób weryfikacji czasu postoju do 20 minut polega na tym, że patrol Straży Miejskiej fotografuje zaparkowany samochód i czeka przy nim 20 minut. Codzienność jest zatem taka, że miejsca wyznaczone dla dostaw / obsługi budynków w rzeczywistości służą za ogólnodostępne miejsca parkingowe, gdzie trzeba mieć naprawdę dużego pecha aby otrzymać mandat. Chciałbym powołać się na słowo Pana Prezydenta Menciny, dane na spotkaniu sprzed kilku tygodni, który uznał sprawę za priorytetową i do załatwienia \"od ręki\".\n\nZ Poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.89,
+"podsumowanie_pismo": "Radny wnioskuje o wprowadzenie stałego i skutecznego nadzoru Straży Miejskiej nad miejscami przeznaczonymi dla mieszkańców oraz miejscami dostaw i obsługi budynków, wskazując na obecny problem z nieprawidłowym użytkowaniem tych miejsc jako ogólnodostępnych parkingów.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje sprawę do Straży Miejskiej w celu podjęcia działań nadzorczych i organizacyjnych.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "75201e705add",
+"lokalizacje": [
+{
+"nazwa": "Centrum",
+"lat": 52.206163,
+"lon": 21.015992,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "interpelacja",
@@ -263,7 +811,92 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-17",
 "slug": "tyszka-bartlomiej-interpelacja-nr-756",
-"updated": "2026-12-18T03:31:24"
+"updated": "2026-12-18T20:23:32",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/756_BTyszka.pdf/57e4013f-0c56-4d66-2bd3-6cd7becb71fb?t=1796292482142",
+"pdf_pismo_nazwa": "756_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-IX-NOR-RD.0003.36.2026\nnr rej. 456\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n## Interpelacja\n\nSzanowny Panie Burmistrz\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem, dyrektora Zarządu Dróg Miejskich o wyznaczenie miejsc parkingowych wyłącznie dla mieszkańców Osiedla Centrum na ulicach Górskiego, Kubusia Puchatka, Tuwima, Wareckiej i Baczyńskiego, z uwzględnieniem mieszkańców budynków pozbawionych możliwości dojazdu przy Chmielnej, Szpitalnej, Zgoda, Złotej i Nowy Świat.\n\nZ Poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.86,
+"podsumowanie_pismo": "Radny wnioskuje o wyznaczenie miejsc parkingowych wyłącznie dla mieszkańców na ulicach Górskiego, Kubusia Puchatka, Tuwima, Wareckiej i Baczyńskiego, uwzględniając budynki bez możliwości dojazdu przy głównych ulicach.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Górskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kubusia Puchatka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Tuwima"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Warecka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Baczyńskiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "d4b208151a07",
+"lokalizacje": [
+{
+"nazwa": "Wojciecha Górskiego",
+"lat": 52.233775,
+"lon": 21.015779,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Kubusia Puchatka",
+"lat": 52.197285,
+"lon": 21.010556,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Juliana Tuwima",
+"lat": 52.234659,
+"lon": 21.016844,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Warecka",
+"lat": 52.23511,
+"lon": 21.016026,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Krzysztofa Kamila Baczyńskiego",
+"lat": 52.234536,
+"lon": 21.016318,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów",
+"Śródmieście"
+],
+"obszary": [
+"Mokotów",
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -275,7 +908,46 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-03",
 "slug": "tyszka-bartlomiej-interpelacja-nr-755",
-"updated": "2026-12-18T03:31:24"
+"updated": "2026-12-18T20:23:37",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/755_BTyszka.pdf/fbb59a8c-11f1-1c90-115c-d645131dc395?t=1796292478095",
+"pdf_pismo_nazwa": "755_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "VD-IX-NOR-RD.0003.35.2016\nnr rej. 755\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n# Interpelacja\n\nSzanowny Panie Burmistrz\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem dyrektora Zarządu Dróg Miejskich o przekazanie zatwierdzonego/obowiązującego projektu/projektów organizacji ruchu w strefie obowiązywania identyfikatorów NC, NC1, NC2, NC3, NC 4.\n\nZ Poważaniem\n\nTyszka S",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.83,
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście wnioskuje o przekazanie zatwierdzonego projektu organizacji ruchu w strefie obowiązywania identyfikatorów NC, NC1, NC2, NC3, NC4.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "84a80638b071",
+"lokalizacje": [
+{
+"nazwa": "Centrum",
+"lat": 52.206163,
+"lon": 21.015992,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "interpelacja",
@@ -287,7 +959,81 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-17",
 "slug": "tyszka-bartlomiej-interpelacja-nr-754",
-"updated": "2026-12-18T03:31:24"
+"updated": "2026-12-18T20:23:45",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/754_BTyszka.pdf/8d9e1a00-5b00-7aa7-0540-888224400662?t=1796292474324",
+"pdf_pismo_nazwa": "754_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-IX-NOR-RD.0003.34.2026\n\nnr rej. 754\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n## Interpelacja\n\nSzanowny Pan Burmistrz\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem dyrektora Zarządu Dróg Miejskich o zapewnienie mieszkańcom możliwości przejazdu przez Plac Poli Negri, znajdujący się u zbiegu ulic Chmielnej, Brackiej, Szpitalnej i Zgody w sytuacjach, gdy Miasto zamyka okoliczne ulice w związku z imprezami masowymi, takimi jak biegi, maratony czy wcześniej zgłoszone manifestacje i marsze. Przykładem była sytuacja z niedzieli 27 września, kiedy jedyna fizyczna możliwość wjazdu i wyjazdu z Osiedla prowadziła przez Plac Poli Negri, podczas, gdy formalnie obowiązuje tam zakaz wjazdu dla mieszkańców. Ogólnie jeśli chcieć prześledzić trasy imprez masowych to praktycznie wszystkie biegi, maratony \"zamykają\" Świętokrzyską.\n\nZ Poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.87,
+"podsumowanie_pismo": "Radny pyta o zapewnienie mieszkańcom możliwości przejazdu przez plac u zbiegu ulic Chmielnej, Brackiej, Szpitalnej i Zgoda w przypadku zamknięcia okolicznych ulic z powodu imprez masowych, takich jak biegi czy marsze.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał wniosek do Zarządu Dróg Miejskich w celu rozważenia tymczasowych rozwiązań dla mieszkańców w takich sytuacjach.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Chmielna",
+"ulica2": "Bracka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Chmielna",
+"ulica2": "Szpitalna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Chmielna",
+"ulica2": "Zgoda"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Bracka",
+"ulica2": "Szpitalna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Bracka",
+"ulica2": "Zgoda"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "a791acc3df3c",
+"lokalizacje": [
+{
+"nazwa": "Chmielna / Bracka",
+"lat": 52.232474,
+"lon": 21.015491,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Chmielna / Zgoda",
+"lat": 52.232375,
+"lon": 21.014808,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Bracka / Zgoda",
+"lat": 52.23245,
+"lon": 21.01517,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -299,7 +1045,61 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-03",
 "slug": "tyszka-bartlomiej-interpelacja-nr-753",
-"updated": "2026-12-18T03:31:24"
+"updated": "2026-12-18T20:23:51",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/753_BTyszka.pdf/e410a7ad-9b49-ce96-51c2-d897aba2eb50?t=1796292469141",
+"pdf_pismo_nazwa": "753_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-IX-NOR-RD.0003.33.2026\n\nnr rej. 753\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n# Interpelacja\n\nSzanowny Panic - Burmistrz\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem dyrektora Zarządu Dróg Miejskich o przeznaczenie części miejsc parkingowych na parkingu podziemnym pod Pałacem Kultury i Nauki wyłącznie dla mieszkańców Osiedla Centrum.\n\nZ Poważaniem\n\nTyszka B",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.84,
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście wnioskuje o przeznaczenie części miejsc na parkingu podziemnym pod Pałacem Kultury i Nauki wyłącznie dla mieszkańców osiedla „Centrum”.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Emilii Plater",
+"numer": "1",
+"nazwa": "Pałac Kultury i Nauki"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "6e2384587e34",
+"lokalizacje": [
+{
+"nazwa": "Pałac Kultury i Nauki",
+"lat": 52.231768,
+"lon": 21.006179,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Centrum",
+"lat": 52.206163,
+"lon": 21.015992,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów",
+"Śródmieście"
+],
+"obszary": [
+"Mokotów",
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -311,7 +1111,46 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "tyszka-bartlomiej-interpelacja-nr-752",
-"updated": "2026-12-18T03:31:24"
+"updated": "2026-12-18T20:23:57",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/752_BTyszka.pdf/fc8ac33a-c45b-5a4a-0444-f22ed963fb39?t=1796292465803",
+"pdf_pismo_nazwa": "752_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-IX-NOR-RD.0003.92.2026\n\nnr rej. 452\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n## Interpelacja\n\nSzanowny Panie Burmistrzu\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem dyrektora Zarządu Dróg Miejskich o rozszerzenie godzin otwarcia słupków co najmniej do godz. 12.00, a więc do przedziału 6.00–12.00.\n\nDoświadczenie mieszkańców pokazuje, iż w tych godzinach zarówno ruch pieszych jak i pojazdów jest minimalny a pozwoli to na lepsze zaplanowanie dostaw (duża część dostawców towarów do sklepów i gastronomii funkcjonuje od godzin 8.00 i nie jest możliwym w tym czasie „zatowarować” auto, dojechać do centrum, dostarczyć do punktu, sprawdzić towar przez odbiorcę i wyjechać autem dostawczym ze strefy zamkniętej przed godziną 9:00),\n\nJeszcze bardziej skomplikowana sytuacja jest przy dostawach mebli lub sprzętu AGD, gdzie zamawiający może podać tylko przedział czasowy i nie ma wpływu na dokładną godzinę dojazdu.\n\nZ Poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.86,
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście wnioskuje o rozszerzenie godzin otwarcia słupków blokujących wjazd w Centrum do przedziału 6:00–12:00, uzasadniając to minimalnym ruchem w tym czasie i potrzebami dostawców towarów do sklepów oraz gastronomii.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "5e2f40d82a06",
+"lokalizacje": [
+{
+"nazwa": "Centrum",
+"lat": 52.206163,
+"lon": 21.015992,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "interpelacja",
@@ -323,7 +1162,46 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "tyszka-bartlomiej-interpelacja-nr-751",
-"updated": "2026-12-18T03:31:24"
+"updated": "2026-12-18T20:24:03",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/751_BTyszka.pdf/740ae57a-a500-1304-7f21-673faca2ef62?t=1796292462517",
+"pdf_pismo_nazwa": "751_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-IK-WOR-RD. 0003. 31. 2026\n\nnr rej. 751\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n## Interpelacja\n\nSzanowny Panie Burmistrzów\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem dyrektora Zarządu Dróg Miejskich o przedłożenie dokumentacji dotyczącej sposobu funkcjonowania słupków blokujących wjazd, w szczególności:\n\n- podmiotów posiadających możliwość ich otwierania,\n- procedury otwierania w przypadku nagłych sytuacji awaryjnych,\n- procedury działania poza godzinami pracy ZDM,\n- procedury działania w przypadku awarii słupka.\n\nZ Poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.81,
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście pyta o przekazanie dokumentacji dotyczącej funkcjonowania słupków blokujących wjazd w Centrum, w tym podmiotów uprawnionych do ich otwierania, procedur awaryjnych, działania poza godzinami pracy ZDM oraz postępowania w przypadku awarii.",
+"podsumowanie_odpowiedz": "Urząd przekazał zapytanie do Zarządu Dróg Miejskich w celu udzielenia odpowiedzi.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "e5b2798a5597",
+"lokalizacje": [
+{
+"nazwa": "Centrum",
+"lat": 52.206163,
+"lon": 21.015992,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "interpelacja",
@@ -335,7 +1213,46 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-03",
 "slug": "tyszka-bartlomiej-interpelacja-nr-750",
-"updated": "2026-12-18T03:31:25"
+"updated": "2026-12-18T20:24:10",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/750_BTyszka.pdf/71116249-91db-fb96-d2e2-6b7ca22f75b0?t=1796292454213",
+"pdf_pismo_nazwa": "750_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-IX-NOR-RD.0003.30.2026\nnr rej. 750\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n## Interpelacja\n\nSzanowny Panie Burmistrzów\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem dyrektora Zarządu Dróg Miejskich o jednoznaczne określenie w regulaminie obowiązków operatora słupków, maksymalnego czasu reakcji w przypadku ich awarii oraz wytyczenie alternatywnej drogi ewakuacji/przejazdu w momencie awarii wymagającej dłuższego oczekiwania na naprawę. Odpowiedź „jak najszybciej” jest w sytuacji, gdy słupek może całkowicie zablokować jedyny wjazd lub wyjazd jest zdecydowanie niewystarczająca i wzbudza uzasadniony niepokój.\n\nZ Poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.87,
+"podsumowanie_pismo": "Radny pyta o określenie maksymalnego czasu reakcji operatora w przypadku awarii słupków w Centrum oraz o wyznaczenie alternatywnej drogi ewakuacji/przejazdu w sytuacji dłuższej naprawy.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "be85d626f258",
+"lokalizacje": [
+{
+"nazwa": "Centrum",
+"lat": 52.206163,
+"lon": 21.015992,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "interpelacja",
@@ -347,7 +1264,46 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-16",
 "slug": "tyszka-bartlomiej-interpelacja-nr-749",
-"updated": "2026-12-18T03:31:25"
+"updated": "2026-12-18T20:24:15",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/749_BTyszka.pdf/4cde75ed-120f-6316-518f-821b1a100103?t=1796292448717",
+"pdf_pismo_nazwa": "749_BTyszka.pdf",
+"radni": [
+"Tyszka Bartłomiej"
+],
+"tresc": "UD-IX-NOR-RS.0003.89.2026\n\nnr rej. 749\n\nBartłomiej Tyszka\n\nRadny Dzielnicy Śródmieście\n\nm.st. Warszawy\n\nSzanowny Pan\n\nAleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nm. st. Warszawy\n\n# Interpelacja\n\nSzanowny Pan Burmistrz\n\nW imieniu mieszkańców osiedla Centrum, proszę za Pana pośrednictwem dyrektora Zarządu Dróg Miejskich o uzupełnienie regulaminu o możliwość czasowego korzystania przez mieszkańca z samochodu zastępczego oraz wprowadzenie jasnej i szybkiej procedury wydawania odpowiedniego identyfikatora.\n\nZ Poważaniem\n\nTyszka S",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.83,
+"podsumowanie_pismo": "Radny wnioskuje o uzupełnienie regulaminu parkowania w Centrum o możliwość czasowego korzystania z samochodu zastępczego oraz wprowadzenie procedury wydawania identyfikatora dla mieszkańców osiedla.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "54b7c1b423ce",
+"lokalizacje": [
+{
+"nazwa": "Centrum",
+"lat": 52.206163,
+"lon": 21.015992,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "interpelacja",
