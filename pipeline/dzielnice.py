@@ -21,6 +21,8 @@ import argparse
 import contextlib
 import datetime as dt
 import json
+import tempfile
+from pathlib import Path
 import re
 import time
 
@@ -79,8 +81,12 @@ def save_documents(slug: str, documents: list) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     documents.sort(key=lambda d: (d.get("data") or "", d.get("numer") or 0), reverse=True)
     stripped = [{k: v for k, v in d.items() if k not in _REDUNDANT} for d in documents]
-    with open(dzielnica_path(slug), "w", encoding="utf-8", newline="\n") as handle:
-        json.dump(stripped, handle, ensure_ascii=False, indent=0)
+    path = dzielnica_path(slug)
+    with tempfile.TemporaryDirectory(dir=DATA_DIR) as tmp:
+        pending = Path(tmp) / path.name
+        with open(pending, "w", encoding="utf-8", newline="\n") as handle:
+            json.dump(stripped, handle, ensure_ascii=False, indent=0)
+        pending.replace(path)
 
 
 @contextlib.contextmanager
@@ -276,15 +282,16 @@ def cmd_meta(args) -> None:
 
 
 def cmd_plan(args) -> None:
-    """Ile pism czeka na etapy platne (strona szczegolow + OCR + model)."""
-    total_docs = total_todo = 0
+    """Liczby pism, nie załączników. Kolejki mogą się pokrywać."""
+    totals = [0, 0, 0, 0]
     for d in load_dzielnice():
         documents = load_documents(d["slug"])
-        todo = [x for x in documents if not x.get("tresc")]
-        total_docs += len(documents)
-        total_todo += len(todo)
-        print("%-16s pism: %5d  do OCR: %5d" % (d["nazwa"], len(documents), len(todo)))
-    print("RAZEM pism: %d, do OCR: %d" % (total_docs, total_todo))
+        counts = [len(documents)] + [sum(bool(_pending(x, mode)) for x in documents)
+                                      for mode in ("local", "review", "enrich")]
+        totals = [a + b for a, b in zip(totals, counts)]
+        print("%-16s pism: %5d  lokalnie: %5d  weryfikacja: %5d  model: %5d" %
+              (d["nazwa"], *counts))
+    print("RAZEM pism: %d, lokalnie: %d, weryfikacja: %d, model: %d" % tuple(totals))
 
 
 def _year_stats(documents: list) -> dict:
@@ -348,78 +355,122 @@ def _district_prompt(base: str) -> str:
             .replace("co odpowiada Prezydent", "co odpowiada Zarzad dzielnicy"))
 
 
-def _process_one(document: dict, gaz) -> None:
-    """Jedno pismo: strona szczegolow (PDF) -> OCR -> streszczenie -> miejsca."""
-    from . import geo, http, ocr, parse, summarize
-    if not document.get("pdf_pismo_url"):
-        try:
-            html = http.get_text(document["url_bip"])
-            fields = parse.parse_detail(html, document["url_bip"])
-            for key, value in fields.items():
-                if value is not None:
-                    document[key] = value
-        except Exception as error:
-            print("  ! szczegoly %s: %s" % (document["id"], str(error)[:120]), flush=True)
-    if not document.get("radni"):
-        document["radni"] = [r for r in re.split(r",\s*", document.get("radny") or "") if r] or None
-    if document.get("pdf_pismo_url") and not document.get("tresc"):
-        try:
-            text, engine, quality = ocr.document_text(document["pdf_pismo_url"],
-                                                      document.get("docx_pismo_url"))
-            if text:
-                document["tresc"] = text
-                document["ocr_engine"] = engine
-                document["ocr_quality"] = quality
-        except RuntimeError as error:
-            print("  ! OCR pisma %s: %s" % (document["id"], str(error)[:120]), flush=True)
-    if (document.get("status") == "udzielono" and document.get("pdf_odpowiedz_url")
-            and not document.get("tresc_odpowiedzi")):
-        try:
-            text, engine, quality = ocr.document_text(document["pdf_odpowiedz_url"],
-                                                      document.get("docx_odpowiedz_url"))
-            if text:
-                document["tresc_odpowiedzi"] = text
-                document["ocr_odpowiedz_engine"] = engine
-                document["ocr_odpowiedz_quality"] = quality
-        except RuntimeError as error:
-            print("  ! OCR odpowiedzi %s: %s" % (document["id"], str(error)[:120]), flush=True)
-    if document.get("tresc") and not document.get("podsumowanie_pismo"):
-        summarize.summarize(document)
+# (rodzaj załącznika, pole tekstu, prefiks metadanych)
+ATTACHMENTS = (("pismo", "tresc", "ocr"), ("odpowiedz", "tresc_odpowiedzi", "ocr_odpowiedz"))
+
+
+def _pending(doc, mode):
+    if mode == "enrich":
+        if not doc.get("tresc") or doc.get("ocr_odpowiedz_review"):
+            return False
+        return (not doc.get("podsumowanie_pismo") or
+                (doc.get("tresc_odpowiedzi") and not doc.get("podsumowanie_odpowiedz")) or
+                (doc.get("lokalizacja_status") != "reczna" and
+                 doc.get("lok_wzmianki_zrodlo") != "llm"))
+    for kind, field, prefix in ATTACHMENTS:
+        if doc.get(field):
+            continue
+        if kind == "odpowiedz" and doc.get("status") != "udzielono":
+            continue
+        if bool(doc.get(prefix + "_review")) == (mode == "review"):
+            return True
+    return False
+
+
+def _details(doc):
+    from . import parse
+    fields = parse.parse_detail(http.get_text(doc["url_bip"]), doc["url_bip"])
+    for key, value in fields.items():
+        if value and (not doc.get(key) or key.startswith(("pdf_", "docx_"))):
+            doc[key] = value
+
+
+def _read_attachments(doc, mode):
+    from . import ocr
+    if mode == "local" and (not doc.get("pdf_pismo_url") or
+                            (doc.get("status") == "udzielono" and not doc.get("pdf_odpowiedz_url"))):
+        _details(doc)
+    if not doc.get("radni"):
+        doc["radni"] = [r for r in re.split(r",\s*", doc.get("radny") or "") if r] or None
+    for kind, field, prefix in ATTACHMENTS:
+        pdf = doc.get("pdf_" + kind + "_url")
+        flag = prefix + "_review"
+        if not pdf or doc.get(field) or (kind == "odpowiedz" and doc.get("status") != "udzielono"):
+            continue
+        if mode == "review":
+            if not doc.get(flag):
+                continue
+            text = ocr._ocr_mistral(pdf)
+            if not text.strip():
+                raise RuntimeError("Pusty wynik Mistral OCR")
+            engine, quality = "mistral-ocr", ocr.ocr_quality(text)
+        else:
+            if doc.get(flag):
+                continue
+            text, engine, quality = ocr.document_text(
+                pdf, doc.get("docx_" + kind + "_url"), local_only=True)
+        doc[prefix + "_engine"] = engine
+        doc[prefix + "_quality"] = quality
+        if engine == "tesseract" and ocr.needs_review(text):
+            doc[flag] = True
+            print("  ? %s %s: do weryfikacji" % (doc["id"], kind))
+        else:
+            doc[field] = text
+            doc.pop(flag, None)
+
+
+def _process_one(document, gaz, mode):
+    from . import geo, summarize
+    enrich = mode == "enrich"
+    if enrich:
+        if not document.get("podsumowanie_pismo") or (
+                document.get("tresc_odpowiedzi") and not document.get("podsumowanie_odpowiedz")):
+            summarize.summarize(document)
+    else:
+        _read_attachments(document, mode)
     if document.get("tresc") and gaz is not None and document.get("lok_wzmianki_zrodlo") != "llm":
-        try:
-            geo.locate(document, gaz, use_llm=True)
-        except Exception as error:
-            print("  ! geo %s: %s" % (document["id"], str(error)[:120]), flush=True)
+        geo.locate(document, gaz, use_llm=enrich)
     document["updated"] = dt.datetime.now().isoformat(timespec="seconds")
     print("  + %s %s" % (document["id"], (document.get("temat") or "")[:70]), flush=True)
 
 
 def cmd_process(args) -> None:
-    """Platna partia (OCR + model), najnowsze pisma najpierw; wymaga MISTRAL_API_KEY."""
-    from . import gazetteer, geo, llm, summarize
-    if not llm.available():
-        raise SystemExit("Brak klucza Mistral API — utworz secrets.env z linia "
-                         "MISTRAL_API_KEY=... (patrz README) albo ustaw zmienna srodowiskowa.")
+    from . import gazetteer, geo, llm, ocr, summarize
+    mode = args.mode
+    if args.max_process is not None and args.max_process < 1:
+        raise SystemExit("--max-process musi być dodatni")
+    if mode == "local":
+        ocr.check_local()
+    elif args.max_process is None:
+        raise SystemExit("Podaj jawny limit --max-process dla etapu API")
+    elif mode == "review" and not ocr.mistral_available():
+        raise SystemExit("Brak MISTRAL_API_KEY")
+    elif mode == "enrich" and not llm.available():
+        raise SystemExit("Brak konfiguracji modelu językowego")
     gaz_data = gazetteer.load(refresh_if_stale=False)
     gaz = geo.Gazetteer(gaz_data, geo.load_places_cfg()) if gaz_data else None
-    if gaz is None:
+    if gaz is None and mode == "enrich":
         raise SystemExit("Brak data/geo/gazetteer.json.gz (slownik OSM miasta).")
+    if gaz is None:
+        print("Brak słownika OSM, zapisuję sam tekst.")
     dzielnice = load_dzielnice()
     if args.dzielnica:
         dzielnice = [d for d in dzielnice if d["slug"] == args.dzielnica]
         if not dzielnice:
             raise SystemExit("Nieznana dzielnica: %s" % args.dzielnica)
-    queue = []  # (data, id, slug) — najnowsze najpierw
+    queue = []  # najpierw nowe, potem ponowienia
     for d in dzielnice:
         for doc in load_documents(d["slug"]):
             data = doc.get("data") or ""
-            if doc.get("tresc"):
+            if not _pending(doc, mode):
                 continue
             if args.since and data < args.since:
                 continue
             if args.do and data > args.do:
                 continue
-            queue.append((data, doc["id"], d["slug"]))
+            # Nie blokuj całej partii stale uszkodzonym linkiem z BIP.
+            retries = doc.get("ocr_retries", 0) if mode == "local" else 0
+            queue.append((-retries, data, doc["id"], d["slug"]))
     queue.sort(reverse=True)
     limit = args.max_process if args.max_process is not None else 50
     chosen = queue[:limit]
@@ -429,25 +480,31 @@ def cmd_process(args) -> None:
     done = 0
     try:
         current_slug, documents, index = None, [], {}
-        for _data, doc_id, slug in chosen:
+        for _, _data, doc_id, slug in chosen:
             if slug != current_slug:
-                if current_slug is not None:
-                    save_documents(current_slug, documents)
                 current_slug = slug
                 documents = load_documents(slug)
                 index = {d["id"]: d for d in documents}
-            document = index.get(doc_id)
-            if document is None:
-                continue
-            _process_one(document, gaz)
-            done += 1
-            if done % 10 == 0:
-                save_documents(current_slug, documents)
-        if current_slug is not None:
-            save_documents(current_slug, documents)
+            document = index[doc_id]
+            try:
+                _process_one(document, gaz, mode)
+                if mode == "local":
+                    if _pending(document, mode):
+                        raise RuntimeError("Brak załącznika w BIP")
+                    document.pop("ocr_retries", None)
+                done += 1
+            except Exception as error:
+                if mode != "local":
+                    raise
+                document["ocr_retries"] = document.get("ocr_retries", 0) + 1
+                print("  ! %s: %s" % (doc_id, str(error)[:200]), flush=True)
+            finally:
+                save_documents(slug, documents)
     finally:
         summarize.PROMPT = original_prompt
     print("Przetworzono %d pism." % done, flush=True)
+    if done < len(chosen):
+        raise SystemExit("Część pism pozostała do ponowienia")
 
 
 def _version() -> str:
@@ -559,7 +616,9 @@ def main(argv=None) -> None:
     p_build = sub.add_parser("build", help="przebudowa stron dzielnic w docs/")
     p_build.set_defaults(func=cmd_build)
 
-    p_process = sub.add_parser("process", help="platna partia: OCR + model (wymaga MISTRAL_API_KEY)")
+    p_process = sub.add_parser("process", help="lokalny OCR lub jawny etap API")
+    p_process.add_argument("--mode", choices=("local", "review", "enrich"), default="local",
+                           help="local: bez API, review: tylko słabe skany, enrich: streszczenia i miejsca")
     p_process.add_argument("--max-process", type=int, default=None,
                            help="najwyzej tyle pism w partii (najnowsze najpierw; domyslnie 50)")
     p_process.add_argument("--dzielnica", help="tylko jedna dzielnica (slug)")

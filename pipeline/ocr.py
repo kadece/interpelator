@@ -43,25 +43,52 @@ def _ocr_mistral(pdf_url: str) -> str:
     return "\n\n".join(page.get("markdown", "") for page in pages).strip()
 
 
+def local_tools():
+    tesseract = shutil.which("tesseract")
+    if not tesseract and os.name == "nt":
+        tesseract = shutil.which(os.path.join(os.environ.get("ProgramFiles", r"C:\Program Files"),
+                                               "Tesseract-OCR", "tesseract.exe"))
+    poppler = shutil.which("pdftoppm")
+    if not tesseract or not poppler:
+        raise RuntimeError("Potrzebne sa Tesseract i pdftoppm (Poppler)")
+    return tesseract, poppler
+
+
+def check_local():
+    exe, _ = local_tools()
+    languages = subprocess.check_output([exe, "--list-langs"], timeout=15)
+    if b"pol" not in languages.splitlines():
+        raise RuntimeError("Brak pol.traineddata w tessdata Tesseracta")
+
+
+def needs_review(text: str) -> bool:
+    """Heurystyka dla pism urzędowych. Czytelny nagłówek bywa nad rękopisem."""
+    body = re.split(r"w\s+sprawie|dotyczy", text, maxsplit=1, flags=re.I)[-1]
+    words = body.split()
+    long_words = sum(len(word) >= 5 and word.isalpha() for word in words)
+    return len(words) < 15 or long_words < 0.30 * len(words)
+
+
 def _ocr_tesseract(pdf_url: str) -> str:
-    if shutil.which("tesseract") is None or shutil.which("pdftoppm") is None:
-        raise RuntimeError("Brak tesseract/pdftoppm w systemie; nie mozna przetworzyc skanu")
+    tesseract, poppler = local_tools()
+    env = os.environ.copy()
+    env.setdefault("OMP_THREAD_LIMIT", "2")
     payload = http.get_bytes(pdf_url)
     texts = []
     with tempfile.TemporaryDirectory() as tmp:
         pdf_path = os.path.join(tmp, "scan.pdf")
         with open(pdf_path, "wb") as handle:
             handle.write(payload)
-        subprocess.run(["pdftoppm", "-r", "250", "-png", pdf_path, os.path.join(tmp, "strona")],
-                       check=True)
+        subprocess.run([poppler, "-r", "250", "-png", pdf_path, os.path.join(tmp, "strona")],
+                       check=True, timeout=300)
         for name in sorted(os.listdir(tmp)):
             if not (name.startswith("strona") and name.endswith(".png")):
                 continue
             result = subprocess.run(
-                ["tesseract", os.path.join(tmp, name), "stdout", "-l", "pol"],
-                capture_output=True, text=True, check=True,
+                [tesseract, os.path.join(tmp, name), "stdout", "-l", "pol"],
+                capture_output=True, check=True, timeout=180, env=env,
             )
-            texts.append(result.stdout)
+            texts.append(result.stdout.decode("utf-8"))
     return "\n\n".join(texts).strip()
 
 
@@ -114,7 +141,7 @@ def text_from_docx(docx_url: str) -> tuple:
     return text, "docx", ocr_quality(text)
 
 
-def document_text(pdf_url: str, docx_url: str = None) -> tuple:
+def document_text(pdf_url: str, docx_url: str = None, *, local_only=False) -> tuple:
     """Najpierw darmowa wersja tekstowa .docx, potem OCR PDF-u."""
     if docx_url:
         try:
@@ -123,4 +150,7 @@ def document_text(pdf_url: str, docx_url: str = None) -> tuple:
                 return text, engine, quality
         except Exception as error:  # noqa: BLE001 - uszkodzony docx -> OCR
             print("  ! docx %s: %s" % (docx_url[-60:], str(error)[:120]))
+    if local_only:
+        text = _ocr_tesseract(pdf_url)
+        return text, "tesseract", ocr_quality(text)
     return ocr_pdf(pdf_url)

@@ -5,8 +5,7 @@
 #             [-MaxProcess 750] [-Since "2026-01-01"] [-Do "2026-12-31"] [-SkipMeta] [-NoPush]
 # Log:     %LOCALAPPDATA%\interpelacje-warszawa\dzielnice.log
 #
-# -MaxProcess ogranicza platny etap (OCR + model) do N pism na przebieg - zabezpieczenie
-# kredytow Mistrala. -Since/-Do wyznaczaja faze harmonogramu (README: "Harmonogram OCR") -
+# -MaxProcess ogranicza lokalny OCR (bez API). -Since/-Do wyznaczaja faze harmonogramu (README: "Harmonogram OCR") -
 # na biezaca faze ustawia sie je przy rejestracji zadania lub w jego akcji.
 # -SkipMeta pomija pelny pass metadanych (~1 h) - przydatne, gdy partia OCR idzie osobno.
 param(
@@ -51,7 +50,7 @@ try {
 }
 
 $status = 1
-$paidFailed = $false
+$processFailed = $false
 try {
     Write-Log "== start dzielnice (MaxProcess=$MaxProcess Since=$Since Do=$Do SkipMeta=$SkipMeta) =="
 
@@ -66,7 +65,6 @@ try {
 
     $Py = Join-Path $Repo ".venv\Scripts\python.exe"
     if (-not (Test-Path $Py)) { throw "Brak .venv - utworz: python -m venv .venv; .venv\Scripts\pip install -r pipeline\requirements.txt" }
-    if (-not (Test-Path (Join-Path $Repo "secrets.env"))) { Write-Log "UWAGA: brak secrets.env - partia OCR bez Mistrala nie wystartuje" }
 
     if ((Invoke-Logged $Git @("pull", "--rebase", "--autostash", "-q")) -ne 0) { throw "git pull nie powiodl sie" }
 
@@ -80,15 +78,15 @@ try {
         if ($code -ne 0) { throw "pipeline.dzielnice meta zakonczyl sie kodem $code" }
     }
 
-    $procArgs = @("-m", "pipeline.dzielnice", "process", "--max-process", "$MaxProcess")
+    $procArgs = @("-m", "pipeline.dzielnice", "process", "--mode", "local", "--max-process", "$MaxProcess")
     if ($Since) { $procArgs += @("--since", $Since) }
     if ($Do) { $procArgs += @("--do", $Do) }
     $code = Invoke-Logged $Py $procArgs
     if ($code -ne 0) {
-        # Tryb do oporu: brak kredytow / blad platnego etapu nie moze blokowac publikacji.
+        # Tryb do oporu: blad lokalnego OCR nie moze blokowac publikacji.
         # Stan zapisuje sie per pismo, wiec kolejny przebieg dokona reszty.
-        $paidFailed = $true
-        Write-Log "UWAGA: etap platny przerwany (kod $code) - publikuje przetworzone pisma; kolejny przebieg dokona reszty"
+        $processFailed = $true
+        Write-Log "UWAGA: lokalny OCR przerwany (kod $code) - publikuje przetworzone pisma; kolejny przebieg dokona reszty"
     }
 
     $code = Invoke-Logged $Py @("-m", "pipeline.dzielnice", "build")
@@ -114,7 +112,7 @@ try {
         }
     }
     $status = 0
-    if ($paidFailed) { $status = 2; Write-Log "status 2 = opublikowano, ale etap platny przerwany (np. brak kredytow)" }
+    if ($processFailed) { $status = 2; Write-Log "status 2 = opublikowano, ale lokalny OCR przerwany" }
 } catch {
     Write-Log ("BLAD: " + $_.Exception.Message)
 } finally {
