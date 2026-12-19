@@ -338,3 +338,10 @@ a { color: #1d4ed8; }
   .panel.collapsed .sub { display: none; }
   #rady { padding: 5px; margin-top: 5px; }
 }
+
+.panel-head .brand { display: block; width: min(100%, 288px); height: auto; margin: auto; }
+@media (max-width: 760px) {
+  .panel-head h1 { width: calc(100% - 112px); }
+  .panel-head .brand { width: min(100%, 192px); margin: 0; }
+  .panel-head .panel-toggle { top: clamp(14px, 6vw, 28px); }
+}

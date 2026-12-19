@@ -150,7 +150,7 @@ def build_map(documents: list, clubs_cfg: dict, gaz_data, env: Environment) -> N
             wersja=_version(payload))),
         encoding="utf-8",
     )
-    for name in ("mapa.js", "mapa.css", "favicon.svg", "syrenka.png"):
+    for name in ("mapa.js", "mapa.css", "favicon.svg", "syrenka.png", "logo.png", "interpelator-og.png"):
         source = config.STATIC_DIR / name
         if source.exists():
             (config.MAP_DIR / name).write_bytes(source.read_bytes())
