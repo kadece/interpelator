@@ -13,10 +13,11 @@
 <link rel="canonical" href="{{ strona }}/dzielnice.html">
 <meta property="og:url" content="{{ strona }}/dzielnice.html">
 {% endif %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <link rel="stylesheet" href="mapa.css?v={{ wersja }}">
 </head>
 <body class="static-body">
-<div class="static-page">
+<div class="static-page dz-index-page">
   <header class="static-head">
     <h1>Interpelator</h1>
     <nav class="site-nav" aria-label="Wybór rady">
@@ -29,6 +30,19 @@
     <h2>Rady Dzielnic</h2>
     <p>Interpelacje i zapytania radnych <strong>18 rad dzielnic</strong> Warszawy,
     kadencja 2024–2029. Wybierz dzielnicę:</p>
+    <section class="dz-index" aria-label="Mapa pism wybranej dzielnicy">
+      <div class="dz-picker" id="dz-index-buttons" role="group" aria-label="Wybierz dzielnicę"></div>
+      <div class="dz-index-cols">
+        <div class="dz-index-map-wrap" id="dz-index-map-wrap">
+          <div id="dz-index-map" role="region" aria-label="Mapa wybranej dzielnicy"></div>
+        </div>
+        <div class="dz-index-panel">
+          <p class="count" id="dz-index-count" aria-live="polite"></p>
+          <ol class="list" id="dz-index-list"></ol>
+          <p class="dz-index-full"><a id="dz-index-full" href="{{ 'dzielnice/' ~ dzielnice[0].slug ~ '/' if dzielnice else '#' }}">Pełna strona dzielnicy →</a></p>
+        </div>
+      </div>
+    </section>
     <div class="dz-grid">
       {% for d in dzielnice %}
       <a class="dz-card" href="dzielnice/{{ d.slug }}/">
@@ -47,5 +61,8 @@
     Mapa: © autorzy <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a>.
   </footer>
 </div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>window.DZIELNICE = {{ dzielnice|tojson }};</script>
+<script src="dzielnice-mapa.js?v={{ wersja }}"></script>
 </body>
 </html>

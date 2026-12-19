@@ -454,7 +454,7 @@ def _version() -> str:
     """Skrót plików strony i danych dzielnic (cache-buster)."""
     import hashlib
     digest = hashlib.sha1()
-    for name in ("dzielnice.js", "dzielnica-mapa.js", "mapa.css"):
+    for name in ("dzielnice.js", "dzielnica-mapa.js", "dzielnice-mapa.js", "mapa.css"):
         path = config.STATIC_DIR / name
         if path.exists():
             digest.update(path.read_bytes())
@@ -529,7 +529,7 @@ def build(env, gaz_data=None) -> None:
             nazwa=x["nazwa"], slug=x["slug"], strona=strona, wersja=wersja)
         (out / "index.html").write_text(typografia.html(html), encoding="utf-8")
         built += 1
-    for name in ("dzielnice.js", "dzielnica-mapa.js"):
+    for name in ("dzielnice.js", "dzielnica-mapa.js", "dzielnice-mapa.js", "mapa.css"):
         src = config.STATIC_DIR / name
         if src.exists():
             (config.SITE_DIR / name).write_bytes(src.read_bytes())

@@ -280,3 +280,32 @@ a { color: #1d4ed8; }
   .dz-cols { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; }
   .dz-map-wrap { order: 0; position: sticky; top: 12px; height: 600px; margin: 12px 0 0; }
 }
+
+/* index dzielnic (dzielnice.html): guziki wyboru + mapa z panelem listy nad siatka kart */
+.dz-index-page { max-width: 860px; }
+.dz-picker { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
+.dz-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1px solid var(--line); background: #fff; border-radius: 999px;
+  padding: 4px 11px; font: inherit; font-size: 0.85rem; cursor: pointer; color: var(--ink);
+}
+.dz-btn:hover { border-color: #9aa3af; }
+.dz-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.dz-btn .n { color: var(--muted); font-size: 0.75rem; font-variant-numeric: tabular-nums; }
+.dz-btn.active .n { color: inherit; opacity: 0.85; }
+.dz-index-cols { display: grid; grid-template-columns: 1fr; gap: 4px 24px; }
+.dz-index-map-wrap { position: relative; height: 380px; margin: 12px 0; }
+.dz-index-map-wrap #dz-index-map {
+  position: absolute; inset: 0; background: #e9eef2;
+  border: 1px solid var(--line); border-radius: 10px;
+}
+.dz-index-panel { min-width: 0; }
+.dz-index-panel .count { margin: 8px 0; }
+.dz-index-panel .list { padding: 0; max-height: 380px; overflow-y: auto; }
+.dz-index-full { margin: 10px 0 0; font-size: 0.85rem; font-weight: 600; }
+@media (min-width: 1000px) {
+  .dz-index-page { max-width: 1180px; }
+  .dz-index-cols { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; }
+  .dz-index-map-wrap { position: sticky; top: 12px; height: 560px; margin: 12px 0 0; }
+  .dz-index-panel .list { max-height: 560px; }
+}
