@@ -16,6 +16,11 @@ Pierścień pokazuje podział punktów między kluby. Punkt wspólnego pisma
 dzieli się po równo między kluby. Liczniki filtrów i statystyki liczą pisma,
 w tym pisma bez współrzędnych, raz dla każdego podpisanego klubu.
 
+Pisma bez wskazanego miejsca grupujemy przy ratuszu właściwej rady dzielnicy,
+również na mapie wszystkich 18 rad. Plac Bankowy jest zarezerwowany dla pism
+Rady Warszawy. Punkty zbiorcze nie zwiększają liczby rozpoznanych lokalizacji.
+Warstwę ratuszy można wyłączyć w przełączniku warstw mapy.
+
 ### Dane rad dzielnic
 
 Wszystkie 18 rad dzielnic publikuje interpelacje na tym samym BIP-ie (Liferay)

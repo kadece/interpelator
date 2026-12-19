@@ -12,7 +12,7 @@
   function emptyState() { return { klub: [], msi: [], kat: [], typ: [], status: [], radny: "", od: "", do: "", q: "", bez: false, tylkoBez: false }; }
   // Pisma bez wskazanego miejsca pokazujemy zbiorczo przy siedzibie Rady (pl. Bankowy 3/5); punkt z dane.json.
   var URZAD = [52.24333, 21.00051];
-  var urzadMarker = null, noPlaceNow = [];
+  var officeMarkers;
   var state = emptyState();
   var msiLayers = {};
   var map, cluster, markers = {};
@@ -455,14 +455,18 @@
     renderStats(filtered);
 
     var withoutPlace = filtered.length - onMap.length;
-    noPlaceNow = filtered.filter(function (d) { return !d.pts.length; });
-    if (!scope) updateUrzad();
+    const noPlaceNow = filtered.filter(function (d) { return !d.pts.length; });
+    updateOffices(noPlaceNow);
     document.getElementById("count").textContent =
-      scope ? "Pisma na mapie: " + onMap.length + " · punkty: " + layers.length + " · bez lokalizacji: " + withoutPlace :
+      scope ? "Pisma na mapie: " + onMap.length + " · punkty: " + layers.length + " · bez miejsca: " + withoutPlace :
       "Na mapie: " + onMap.length + " pism · bez miejsca (przy pl. Bankowym): " + withoutPlace + " · wszystkich: " + docs.length;
     document.getElementById("only-bez").hidden = !state.tylkoBez;
 
-    var listed = state.tylkoBez ? noPlaceNow : state.bez ? filtered : onMap;
+    const selectedOffice = state.tylkoBez;
+    el("only-bez").firstChild.textContent = "Lista: tylko pisma bez miejsca · " +
+      (districts[selectedOffice] || "pl. Bankowy") + ". ";
+    const listed = selectedOffice ? noPlaceNow.filter(d => (d.officeSlug || "city") === selectedOffice)
+      : state.bez ? filtered : onMap;
     var list = document.getElementById("list");
     var html = listed.slice(0, listLimit).map(function (doc) {
       var tag = !doc.pts.length ? '<span class="tag nomap">bez miejsca</span>'
@@ -494,45 +498,91 @@
 
   // ------------------------------------------------- pisma bez miejsca (urząd)
 
-  function urzadIcon(n) {
+  // OpenStreetMap, data/geo/gazetteer.json.gz, amenity=townhall.
+  // Punkty zbiorcze nie zmieniają współrzędnych pism ani statystyk miejsc.
+  const townHalls = {
+    "bemowo": { point: [52.238728, 20.91406], address: "Powstańców Śląskich 70" },
+    "bialoleka": { point: [52.321046, 20.970499], address: "Modlińska 197" },
+    "bielany": { point: [52.276265, 20.948018], address: "Stefana Żeromskiego 29" },
+    "mokotow": { point: [52.208454, 21.01497], address: "Rakowiecka 25/27" },
+    "ochota": { point: [52.22164, 20.98658], address: "Grójecka 17A" },
+    "praga-polnoc": { point: [52.250793, 21.03179], address: "Księdza Ignacego Kłopotowskiego 15" },
+    "praga-poludnie": { point: [52.246612, 21.068654], address: "Grochowska 274" },
+    "rembertow": { point: [52.2589, 21.16184], address: "Aleja Generała Antoniego Chruściela „Montera” 28" },
+    "srodmiescie": { point: [52.227856, 21.010886], address: "Nowogrodzka 43" },
+    "targowek": { point: [52.291178, 21.049301], address: "Ludwika Kondratowicza 20" },
+    "ursus": { point: [52.200787, 20.893542], address: "Plac Czerwca 1976 roku 1" },
+    "ursynow": { point: [52.14894, 21.045699], address: "Aleja Komisji Edukacji Narodowej 61" },
+    "wawer": { point: [52.206156, 21.171154], address: "Żegańska 1" },
+    "wesola": { point: [52.245754, 21.223523], address: "1 Praskiego Pułku WP 33" },
+    "wilanow": { point: [52.164609, 21.082653], address: "Franciszka Klimczaka 2" },
+    "wlochy": { point: [52.192292, 20.959289], address: "Aleja Krakowska 257" },
+    "wola": { point: [52.240395, 20.987356], address: "Aleja „Solidarności” 90" },
+    "zoliborz": { point: [52.270069, 20.9833], address: "Juliusza Słowackiego 6/8" }
+  };
+
+  function office(slug) {
+    if (!slug) return { point: URZAD, label: "Rada m.st. Warszawy · pl. Bankowy" };
+    const hall = townHalls[slug];
+    return { point: hall.point, label: "Urząd Dzielnicy " + districts[slug] + " · " + hall.address };
+  }
+
+  function officeIcon(n) {
+    const compact = scope === "all";
+    const size = compact ? 30 : 44;
     return L.divIcon({
-      className: "urzad",
-      html: '<div class="urzad-pin" title="Pisma bez wskazanego miejsca"><img src="syrenka.png' + VER + '" width="17" height="26" alt="syrenka warszawska">' +
+      className: compact ? "urzad compact" : "urzad",
+      html: '<div class="urzad-pin"><img src="syrenka.png' + VER + '" alt="">' +
         '<span class="urzad-n">' + n + "</span></div>",
-      iconSize: [44, 44], iconAnchor: [22, 22], popupAnchor: [0, -20]
+      iconSize: [size, size], popupAnchor: [0, -size / 2]
     });
   }
 
-  function urzadPopup() {
-    var n = noPlaceNow.length;
-    var latest = noPlaceNow.slice(0, 5).map(function (d) {
-      return '<li><a href="#" data-doc="' + esc(d.id) + '">' + esc(cap(d.typ)) + " nr " + esc(d.nr) + "</a> · " + esc(typo(d.temat || "", true)) + "</li>";
-    }).join("");
-    return '<div class="pop"><div class="pop-head"><strong>Rada m.st. Warszawy · pl. Bankowy</strong></div>' +
-      "<p><b>" + n + "</b> pism bez wskazanego miejsca (przy obecnych filtrach). Dotyczą całego miasta, całej dzielnicy albo nie da się ich przypisać do konkretnego punktu, dlatego zbieramy je tutaj.</p>" +
-      (latest ? '<ul class="pop-list">' + latest + "</ul>" : "") +
-      (n ? '<button type="button" class="link" data-action="only-bez">Pokaż wszystkie ' + n + " na liście</button>" : "") +
-      "</div>";
+  function officePopup(label, list) {
+    const box = document.createElement("div");
+    box.className = "pop";
+    const latest = list.slice(0, 5).map(d =>
+      '<li><a href="#" data-doc="' + esc(d.id) + '">' + esc(cap(d.typ)) + " nr " + esc(d.nr) + "</a> · " + esc(typo(d.temat || "", true)) + "</li>"
+    ).join("");
+    const counts = new Map();
+    for (const doc of list) {
+      for (const club of doc.kluby) counts.set(club, (counts.get(club) || 0) + 1);
+    }
+    const tags = ORDER.filter(c => counts.has(c)).map(c =>
+      '<span class="club-tag" style="--c:' + clubColor(c) + '">' + esc(clubLabel(c)) + ' ' + counts.get(c) + '</span>'
+    ).join(" ");
+    box.innerHTML = '<div class="pop-head"><strong>' + esc(label) + '</strong></div>' +
+      '<p>Pisma bez wskazanego miejsca: <b>' + list.length + '</b>. Ratusz to punkt zbiorczy.</p>' +
+      '<div class="pop-head">' + tags + '</div><ul class="pop-list">' + latest + '</ul>' +
+      '<button type="button" class="link">Pokaż na liście (' + list.length + ')</button>';
+    box.addEventListener("click", event => {
+      const link = event.target.closest("[data-doc]");
+      if (link) { event.preventDefault(); focusDoc(link.dataset.doc); return; }
+      if (!event.target.closest("button")) return;
+      state.tylkoBez = list[0].officeSlug || "city";
+      listLimit = LIST_STEP;
+      render();
+      if (el("panel").classList.contains("collapsed")) el("panel-toggle").click();
+      el("only-bez").scrollIntoView({ block: "start" });
+    });
+    return box;
   }
 
-  function updateUrzad() {
-    if (!urzadMarker) {
-      urzadMarker = L.marker(URZAD, { icon: urzadIcon(0), zIndexOffset: 1000, keyboard: true, title: "Pisma bez wskazanego miejsca" });
-      urzadMarker.bindPopup(urzadPopup, { maxWidth: popupWidth(), autoPanPadding: [12, 12] });
-      urzadMarker.on("popupopen", function (event) {
-        var el = event.popup.getElement();
-        if (el._bound) return;
-        el._bound = true;
-        el.addEventListener("click", function (e) {
-          var link = e.target.closest("[data-doc]");
-          if (link) { e.preventDefault(); focusDoc(link.getAttribute("data-doc")); return; }
-          if (e.target.closest('[data-action="only-bez"]')) { state.tylkoBez = true; listLimit = LIST_STEP; render(); }
-        });
-      });
+  function updateOffices(list) {
+    officeMarkers.clearLayers();
+    const groups = new Map();
+    for (const doc of list) {
+      const key = doc.officeSlug;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(doc);
     }
-    urzadMarker.setIcon(urzadIcon(noPlaceNow.length));
-    if (noPlaceNow.length && !map.hasLayer(urzadMarker)) urzadMarker.addTo(map);
-    if (!noPlaceNow.length && map.hasLayer(urzadMarker)) map.removeLayer(urzadMarker);
+    for (const [slug, group] of groups) {
+      const { point, label } = office(slug);
+      const title = label + " · bez miejsca: " + group.length;
+      L.marker(point, { icon: officeIcon(group.length), title, alt: title, zIndexOffset: 1000 })
+        .bindPopup(() => officePopup(label, group), { maxWidth: popupWidth(), maxHeight: Math.max(140, map.getSize().y - 100), autoPanPadding: [12, 12] })
+        .addTo(officeMarkers);
+    }
   }
 
   function focusDoc(id, fromHash) {
@@ -541,17 +591,12 @@
     setHighlight(id);
     var layer = (markers[id] || [])[0];
     if (!layer) {
-      if (scope) {
-        const dialog = el("details-doc");
-        dialog.querySelector("article").innerHTML = popupHtml(doc, -1);
-        dialog.showModal();
-        return;
-      }
-      // pismo bez miejsca: okienko przy urzędzie
-      L.popup({ maxWidth: popupWidth(), autoPanPadding: [12, 12], offset: [0, -16] }).setLatLng(URZAD)
-        .setContent(popupHtml(doc, -1).replace('<div class="pop">', '<div class="pop"><div class="pop-nomap">Pismo bez wskazanego miejsca — pokazane przy pl. Bankowym</div>'))
+      const { point, label } = office(doc.officeSlug);
+      if (!fromHash) map.setView(point, Math.max(map.getZoom(), 15), { animate: false });
+      L.popup({ maxWidth: popupWidth(), maxHeight: Math.max(140, map.getSize().y - 100),
+        autoPanPadding: [12, 12], offset: [0, -18] }).setLatLng(point)
+        .setContent(popupHtml(doc, -1).replace('<div class="pop">', '<div class="pop"><div class="pop-nomap">Bez miejsca · punkt zbiorczy: ' + esc(label) + '</div>'))
         .openOn(map);
-      if (!fromHash) map.setView(URZAD, Math.max(map.getZoom(), 15));
       return;
     }
     if (!cluster.hasLayer(layer)) {
@@ -576,7 +621,7 @@
     var q = document.getElementById("q").value.trim();
     if (q) parts.push("q=" + encodeURIComponent(q));
     if (state.bez !== !!scope) parts.push("bez=" + Number(state.bez));
-    if (state.tylkoBez) parts.push("tylkobez=1");
+    if (state.tylkoBez) parts.push("tylkobez=" + (scope ? state.tylkoBez : "1"));
     var hash = parts.join("&");
     if (("#" + hash) !== window.location.hash && !(hash === "" && window.location.hash === "")) {
       window.history.replaceState(null, "", hash ? "#" + hash : window.location.pathname + window.location.search);
@@ -593,7 +638,10 @@
       else if (key === "radny" || key === "od" || key === "do") state[key] = value;
       else if (key === "q") { document.getElementById("q").value = value; state.q = plain(value); }
       else if (key === "bez") state.bez = value === "1";
-      else if (key === "tylkobez") state.tylkoBez = value === "1";
+      else if (key === "tylkobez") {
+        if (!scope && value === "1") state.tylkoBez = "city";
+        else if (Object.hasOwn(townHalls, value) && (scope === "all" || scope === value)) state.tylkoBez = value;
+      }
       else if (key === "doc") result.doc = value;
     });
     document.getElementById("f-radny").value = state.radny;
@@ -731,7 +779,9 @@
     }
     var light = baseLayer(0, true).addTo(map);
     var osm = baseLayer(0, false);
-    L.control.layers({ "Mapa wyciszona": light, "OpenStreetMap": osm }, null, { position: "topright" }).addTo(map);
+    officeMarkers = L.layerGroup().addTo(map);
+    L.control.layers({ "Mapa wyciszona": light, "OpenStreetMap": osm },
+      { "Pisma bez miejsca przy ratuszach": officeMarkers }, { position: "topright" }).addTo(map);
 
     if (boundary && boundary.features && boundary.features.length) {
       var geometry = boundary.features[0].geometry;
@@ -830,7 +880,7 @@
           counts[code] = (counts[code] || 0) + 1;
         }
         dokumenty.push({ ...d, id: data.slug + ":" + d.id, nr: d.numer,
-          msi: [data.dzielnica], kluby: codes, pts: d.pts || [] });
+          officeSlug: data.slug, msi: [data.dzielnica], kluby: codes, pts: d.pts || [] });
       }
     }
     const kolejnosc = Object.keys(kluby).sort((a,b) => counts[b] - counts[a]);
@@ -868,13 +918,13 @@
     el("legend").innerHTML = !local ? city.legend :
       (scope === "all" ? '<span>Kolory klubów w panelu</span>' :
         ORDER.map(c => '<span><i style="background:' + clubColor(c) + '"></i>' + esc(clubLabel(c)) + '</span>').join("")) +
-      '<span><b class="shape s-circle"></b>interpelacja</span><span><b class="shape s-square"></b>zapytanie</span>';
+      '<span><b class="shape s-circle"></b>interpelacja</span><span><b class="shape s-square"></b>zapytanie</span><span><b class="urzad-key"></b>bez miejsca przy ratuszu</span>';
     el("panel").querySelector(".panel-head .sub").innerHTML = local ?
       'Kliknij dzielnicę na mapie lub wybierz ją z listy. <span id="stan"></span>' : city.subtitle;
     el("stan").textContent = DATA.stan ? "Stan na " + fmtDate(DATA.stan) : "";
     el("panel").querySelector("footer").innerHTML = local ?
       'Serwis nieoficjalny. Źródło: <a href="https://bip.warszawa.pl/" target="_blank" rel="noopener">BIP Warszawy</a>. ' +
-      'Mapa obejmuje pisma z rozpoznaną lokalizacją. Jedno pismo może mieć kilka punktów. Statystyki obejmują również pisma bez lokalizacji. Streszczenia są automatyczne.' : city.footer;
+      'Pisma bez lokalizacji zebrano przy ratuszach dzielnic. Jedno pismo może mieć kilka punktów. Statystyki obejmują również pisma bez lokalizacji. Streszczenia są automatyczne.' : city.footer;
     document.title = "Interpelator — " + (districts[scope] || (local ? "Rady dzielnic" : "Rada m.st. Warszawy"));
     el("panel-body").scrollTop = 0;
   }
@@ -902,8 +952,6 @@
     }
     status.textContent = "";
     map.stop().closePopup();
-    if (urzadMarker) map.removeLayer(urzadMarker);
-    el("details-doc").close();
     cluster.clearLayers();
     scope = next;
     DATA = data;
@@ -924,7 +972,7 @@
     buildMarkers();
     if (!initial) window.history.replaceState(null, "", location.pathname + location.search);
     const hash = readHash();
-    if (scope) { state.msi = []; state.kat = []; state.tylkoBez = false; }
+    if (scope) { state.msi = []; state.kat = []; }
     map.invalidateSize();
     const area = msiLayers[districts[scope]];
     if (area || cityBounds) map.fitBounds(area ? area.getBounds() : cityBounds, { padding: [14,14], animate: false });
