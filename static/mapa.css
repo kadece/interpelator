@@ -309,3 +309,36 @@ a { color: #1d4ed8; }
   .dz-index-map-wrap { position: sticky; top: 12px; height: 560px; margin: 12px 0 0; }
   .dz-index-panel .list { max-height: 560px; }
 }
+
+/* Wspólna mapa rad */
+.panel-head .site-nav {
+  padding: 3px; border-radius: 12px; background: #eef2f6; gap: 3px;
+}
+.panel-head .site-nav-btn {
+  flex: 1; justify-content: center; cursor: pointer; font: inherit; font-size: .85rem; font-weight: 600;
+  padding: 8px 3px; border-radius: 9px; white-space: nowrap;
+}
+.panel-head .site-nav-btn:not(.active) { background: transparent; border-color: transparent; }
+.panel-head .site-nav-btn:not(.active):hover { background: #fff; }
+#rady {
+  width: 100%; margin-top: 8px; border: 1px solid #cbd5e1; border-radius: 8px;
+  background: white; color: var(--ink); padding: 8px; font: inherit; font-weight: 600;
+}
+#load-status:not(:empty) { font-size: .82rem; padding-top: 6px; color: #075985; }
+.district-mode .club-chip { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.district-mode .legend { max-height: 22%; overflow: auto; }
+#details-doc {
+  width: min(440px, 94vw); max-height: 80vh; border: 0; border-radius: 14px;
+  color: var(--ink); padding: 18px; box-shadow: 0 15px 70px #0f172a44;
+}
+#details-doc::backdrop { background: #0f172a66; }
+#details-doc form { text-align: right; margin-bottom: 10px; }
+#details-doc .pop { max-width: none; }
+@media (max-width: 760px) {
+  .panel-head { padding: 10px 12px 8px; }
+  .panel-toggle { top: 9px; }
+  .panel-head .site-nav { margin-top: 6px; }
+  .panel-head .sub { font-size: .73rem; }
+  .panel.collapsed .sub { display: none; }
+  #rady { padding: 5px; margin-top: 5px; }
+}
