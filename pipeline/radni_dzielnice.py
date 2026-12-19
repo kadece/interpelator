@@ -56,7 +56,9 @@ def _alias_sets(nazwa, aliasy):
     sets = {frozenset(t for t, _ in toks(nazwa))}
     for a in aliasy or []:
         sets.add(frozenset(t for t, _ in toks(a)))
-    return [s for s in sets if s]
+    # Kolejnosc deterministyczna: iteracja po secie zalezalaby od PYTHONHASHSEED,
+    # co rozjezdzalo kolejnosc 'radni' w dane.json miedzy buildami.
+    return sorted((s for s in sets if s), key=lambda s: (len(s), tuple(sorted(s))))
 
 
 def load_radni() -> dict:
@@ -106,7 +108,7 @@ def parse_tokens(tokens, osoby):
             return [p for p in osoby if any(token in a for a in p["aliasy"])]
 
         matched = False
-        for token in sorted(rset, key=lambda t: len(candidates(t))):
+        for token in sorted(rset, key=lambda t: (len(candidates(t)), t)):
             cands = []
             for p in candidates(token):
                 contained = [a for a in p["aliasy"] if a <= rset]
