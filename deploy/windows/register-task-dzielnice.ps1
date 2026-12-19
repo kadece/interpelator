@@ -31,7 +31,9 @@ while ($start.Day -ne $Day -or $start -le (Get-Date)) { $start = $start.AddDays(
 $trigger = New-ScheduledTaskTrigger -Once -At $start `
     -RepetitionInterval (New-TimeSpan -Days 30) -RepetitionDuration ([TimeSpan]::FromDays(3650))
 
-$settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 4) `
+# 8 h zamiast 4 h: przy trybie „do oporu" (duz y MaxProcess) partia OCR + pelny pass
+# metadanych (~1 h) musza sie zmiescic w limicie wykonania zadania.
+$settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 8) `
     -MultipleInstances IgnoreNew -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
 $principal = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
 
