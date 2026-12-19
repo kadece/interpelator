@@ -1,8 +1,8 @@
-# Do sprawdzenia (stan na 2026-12-18)
+# Do sprawdzenia (stan na 2026-12-19)
 
-Dokumentów: 793 · na mapie: 518 · bez miejsca: 247 · nierozpoznane: 28
+Dokumentów: 2333 · na mapie: 1129 · bez miejsca: 1159 · nierozpoznane: 45
 
-Kluby: KO 227, Lewica-MJN 264, PiS 301, inne 4
+Kluby: KO 696, Lewica-MJN 612, Lewica-Razem 279, PiS 747, inne 4
 
 Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `config/miejsca.yml`.
 
@@ -36,6 +36,23 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-1601](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1601) — wycinki drzew na Cmentarzu Północnym. — nieznany obiekt: Cmentarz Północny
 - [interpelacja-1567](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1567) — braku odpowiedzi na interpelację nr 1509 w zakresie działań pełnomocnika ds. dostępności ws. Uwięzienia w domach niepełn — nieznany obszar: cała Warszawa
 - [interpelacja-1549](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1549) — osób, które ze względu na stan higieniczny, zakłócają pasażerom korzystanie z linii metra M1. — nieznany obszar: Północny odcinek linii metra M1
+- [interpelacja-1525](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1525) — zabezpieczenia wiat przystankowych Tramwajów Warszawskich przed kolizjami z ptakami. — ulica Bankowa nie leży w Warszawie
+- [interpelacja-1318](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1318) — stanu pomnika Prezydenta Warszawy Stefana Starzyńskiego na Placu Bankowym. — ulica Bankowa nie leży w Warszawie
+- [interpelacja-1219](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1219) — umowy najmu biurowca Widok Tower(Al.. Jerozolimskie 44) przez Urząd m.st. Warszawy. — pominięty adres (nagłówek/urząd): Aleje Jerozolimskie 44
+- [interpelacja-1176](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-joanna-interpelacja-nr-1176) — ostatecznego statusu przebudowy skrzyżowania ulic Regulskiej i S. Bodycha w Dzielnicy Ursus m.st. Warszawy. — brak skrzyżowania Regulska / Stanisława Bodycha
+- [interpelacja-1009](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1009) — przebudowy skrzyżowania ul. Wybrzeże Helskie z ul. Okrzei. — brak skrzyżowania Wybrzeże Helskie / Stefana Okrzei
+- [interpelacja-965](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-965) — modernizacji placu Thomasa Woodrowa Wilsona. — ulica Thomasa Woodrowa Wilsona nie leży w Warszawie
+- [interpelacja-946](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-946) — budowy parkingu podziemnego na Placu Bankowym. — ulica Bankowa nie leży w Warszawie
+- [zapytanie-899](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-899) — umieszczonych bilbordów przy skrzyżowaniu ul. Woronicza i al.. Niepodległości niezgodnie z miejscowym planem zagospodaro — brak skrzyżowania Aleja Niepodległości / Miejska
+- [interpelacja-848](https://bip.warszawa.pl/web/rada-warszawy/-/miekwicz-agnieszka-interpelacja-nr-848) — budowy zawrotki w pasie dzielącym pomiędzy skrzyżowaniami z ul. Herbsta a ul. Ciszewskiego. — brak skrzyżowania Stanisława Herbsta / Jana Ciszewskiego
+- [interpelacja-757](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-757) — ochrony zieleni na terenie Placu Powstańców Warszawy — ulica Powstańców Warszawy nie leży w Warszawie
+- [interpelacja-660](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-660) — zasadzenia drzew na placu Bankowym. — ulica Bankowa nie leży w Warszawie
+- [interpelacja-412](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-joanna-interpelacja-nr-412) — poprawy bezpieczeństwa na skrzyżowaniu ul. Regulskiej i ul. Bodycha w Dzielnicy Ursus m.st. Warszawy. — brak skrzyżowania Regulska / Stanisława Bodycha
+- [interpelacja-342](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-342) — chodników na ul. Trakt Brzeski w okolicach Szklarniowej. — ulica Trakt Brzeski nie leży w Warszawie
+- [interpelacja-224](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-224) — budowy chodnika i ścieżki rowerowej wzdłuż ul. Trakt Brzeski. — ulica Trakt Brzeski nie leży w Warszawie
+- [interpelacja-142](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-142) — umieszczenia bilbordów przy skrzyżowaniu ul. Woronicza i al. Niepodległości niezgodnie z miejscowym planem zagospodarowa — brak skrzyżowania Aleja Niepodległości / Miejska
+- [interpelacja-141](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-141) — umieszczenia bilbordów przy skrzyżowaniu ul. Woronicza i al. Niepodległości niezgodnie z miejscowym planem zagospodarowa — brak skrzyżowania Aleja Niepodległości / Miejska
+- [interpelacja-10](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-10) — budowy parkingu podziemnego na pl. Bankowym. — ulica Bankowa nie leży w Warszawie
 
 ## Na mapie, ale część wzmianek odrzucona
 
@@ -92,6 +109,16 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-1546](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1546) — nieznany obiekt: stacja metra M1
 - [interpelacja-1545](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1545) — nieznany obiekt: stacja benzynowa
 - [interpelacja-1544](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1544) — brak skrzyżowania Zygmunta Krasińskiego / Wisłostrada
+- [interpelacja-1451](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1451) — ulica Thomasa Woodrowa Wilsona nie leży w Warszawie
+- [interpelacja-1449](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1449) — ulica Thomasa Woodrowa Wilsona nie leży w Warszawie
+- [interpelacja-1430](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1430) — ulica Thomasa Woodrowa Wilsona nie leży w Warszawie
+- [interpelacja-1397](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1397) — ulica Thomasa Woodrowa Wilsona nie leży w Warszawie
+- [zapytanie-900](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-900) — brak skrzyżowania Aleja Niepodległości / Miejska
+- [interpelacja-499](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-499) — ulica Thomasa Woodrowa Wilsona nie leży w Warszawie
+- [interpelacja-481](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-481) — ulica Thomasa Woodrowa Wilsona nie leży w Warszawie
+- [interpelacja-184](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-184) — ulica Thomasa Woodrowa Wilsona nie leży w Warszawie
+- [interpelacja-122](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-122) — ulica Thomasa Woodrowa Wilsona nie leży w Warszawie
+- [interpelacja-90](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-90) — ulica Thomasa Woodrowa Wilsona nie leży w Warszawie
 
 ## Bez miejsca (pismo nie wymienia ulicy ani obiektu - do przejrzenia)
 
@@ -109,7 +136,6 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-2305](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-2305) — możliwości umieszczenia na warszawskich koszach na śmieci nakładek umożliwiających oddzielne pozostawianie opakowań kauc
 - [interpelacja-2289](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-2289) — utworzenia szkoły specjalnej na terenie Białołęki. — obszar z tekstu: Białołęka
 - [interpelacja-2284](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2284) — zasad kontroli niepublicznych przedszkoli, szkół i innych placówek oświatowych otrzymujących dotacje z budżetu m.st. War
-- [interpelacja-2283](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-2283) — działalności lokali oraz doniesień dotyczących możliwych nieprawidłowości.
 - [interpelacja-2280](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2280) — badania statystyki mieszkańców z funkcjonalności warszawskich wiat przystankowych oraz opracowania założeń do ich modern — obszar z tekstu: Bemowo, Białołęka
 - [interpelacja-2278](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2278) — wdrożenia miejskich standardów i procedur kontroli nocnego hałasu z działalności gastronomiczno-rozrywkowej.
 - [interpelacja-2277](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-2277) — nieangażowania środowisk łowieckich w miejskie przedsięwzięcia edukacyjne oraz poparcia dla uchwały nr 14/2026 Branżowej
@@ -340,5 +366,918 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-1553](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1553) — odśnieżania chodników i dróg dla rowerów oraz likwidacji zwisających sopli na budynkach w Warszawie.
 - [interpelacja-1550](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1550) — mobilizacji zarządców nieruchomości do należytego usuwania śniegu i lodu z chodników.
 - [interpelacja-1547](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1547) — kradzieży samochodów na terenie m.st. Warszawy.
-- [interpelacja-1543](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1543) — sytuacji mieszkanki Wesołej.
-- [interpelacja-1542](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1542) — przeniesienia przystanku "Powązki 01" na Żoliborzu.
+- [interpelacja-1540](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1540) — realizacji programu profilaktyki i wczesnej diagnostyki depresji poporodowej w m.st. Warszawie.
+- [interpelacja-1536](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1536) — prac budowlanych w rejonie stadionu "Sarmata" oraz decyzji nr 1/WOL/ZRID/2025.
+- [interpelacja-1526](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1526) — kryteriów do najmu lokalu mieszkalnego wybudowanego przez TBS Warszawa Południe.
+- [zapytanie-1517](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1517) — zgłoszonych potencjalnych nieprawidłowości w postępowaniu przetargowym prowadzonym przez Zarząd Zieleni m.st. Warszawy.
+- [interpelacja-1519](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1519) — przygotowania miasta na potencjalne wdrożenie unijnej dyrektywy EPBD (tzw. dyrektywy budynkowej).
+- [interpelacja-1518](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1518) — konieczności modernizacji bramek wejściowych w warszawskim metrze.
+- [interpelacja-1514](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1514) — uruchomienia linii autobusowej nr 319 w weekendy.
+- [interpelacja-1512](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1512) — konieczności usprawnienia Budżetu Obywatelskiego.
+- [interpelacja-1509](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1509) — zaniedbań w zakresie odśnieżania stanowiących zagrożenie dla życia i zdrowia mieszkańców.
+- [interpelacja-1500](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-1500) — zapewnienia bezpieczeństwa i możliwości prawidłowej pracy łowczych Lasów Miejskich.
+- [zapytanie-1498](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1498) — postępów prac nad cyfryzacją Urzędu m.st. Warszawy, w szczególności wdrażaniem elektronicznego obiegu dokumentów ( EOD/E
+- [zapytanie-1497](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1497) — postępów prac oraz harmonogramów działań nad nową uchwałą krajobrazową m.st. Warszawy.
+- [interpelacja-1499](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1499) — oznaczenia siedzisk dla osób uprzywilejowanych w środkach transportu komunikacji miejskiej.
+- [zapytanie-1494](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1494) — działań m.st. Warszawy dot. lokali mieszkalnych w których jest prowadzona działalność gospodarcza.
+- [interpelacja-1492](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1492) — zminimalizowania uciążliwości akustycznych spowodowanych przez przemysłowe agregaty chłodnicze Toru Łyżwiarskiego Stegny
+- [interpelacja-1490](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1490) — dostosowania stacji metra M1 i M2 do wymogów dostępności, zwłaszcza na węzłach przesiadkowych.
+- [zapytanie-1488](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1488) — informacji zawartych w odpowiedzi na interpelację nr 1213 oraz potrzeby wyjaśnienia przebiegu wizji lokalnej dotyczącej 
+- [interpelacja-1487](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1487) — zbyt małej liczby bramek w Metrze obsługujących kody QR.
+- [interpelacja-1486](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1486) — wdrożenia programu "Pies w szkole" w warszawskich placówkach oświatowych.
+- [interpelacja-1485](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1485) — wpisania inwestycji budowy Centrum Kulturalnego Inżynierska 6 do Wieloletniej Prognozy Finansowej m.st. Warszawy.
+- [zapytanie-1477](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-zapytanie-nr-1477) — wywozu odpadów zielonych.
+- [interpelacja-1483](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1483) — odpowiedzi udzielonej 4.11.2025 na interpelację nr 1427.
+- [interpelacja-1482](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-1482) — oferowania przez jednostki i spółki m.st. Warszawy bezpłatnych straży studenckich i absolwenckich.
+- [interpelacja-1478](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-1478) — przestrzegania pierwszeństwa pieszych przez osoby kierujące autobusami miejskimi.
+- [interpelacja-1476](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1476) — niekorzystnej dla mieszkańców zmiany organizacji ruchu na Ksawerowie.
+- [interpelacja-1475](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1475) — braku upublicznienia sprawozdań z działalności ursynowskich instytucji kultury.
+- [interpelacja-1474](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1474) — bezpieczeństwa na stacjach Metra Warszawskiego.
+- [interpelacja-1473](https://bip.warszawa.pl/web/rada-warszawy/-/janczar-ewa-interpelacja-nr-1473) — projektu Strategii m.st. Warszawy 2040+.
+- [zapytanie-1468](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1458-duplikuj-1) — zasad dopuszczania automatów biletowych ZTM oraz przejrzystości stosowanych standardów technicznych.
+- [interpelacja-1472](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1472) — źle zaplanowanego remontu torowiska I linii metra.
+- [interpelacja-1471](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1471) — okolic Dworca Zachodniego.
+- [interpelacja-1467](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1467) — bezpieczeństwa systemów sterowania autobusami.
+- [interpelacja-1466](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1466) — upamiętnienia miejsca śmierci Jolanty Brzeskiej.
+- [interpelacja-1465](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1465) — sytuacji warszawskich szpitali.
+- [interpelacja-1464](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-1464) — odcinkowego pomiaru prędkości na S2.
+- [interpelacja-1461](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1461) — oświetlenia terenów publicznych.
+- [interpelacja-1456](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1456) — naruszeń miejscowego planu zagospodarowania przestrzennego rejonu Pod Skocznią - część I, a ściśle terenów H1 (Fort Piłs
+- [interpelacja-1452](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1452) — braku odpowiedzi na interpelację radnego.
+- [interpelacja-1450](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1450) — skutecznego egzekwowania zakazu parkowania pojazdów nieuprawnionych w "strefach dla mieszkańca" w ramach SPPN.
+- [interpelacja-1448](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1448) — działań m.st. Warszawy w celu poprawienia płynności ruchu transportu publicznego i prywatnego.
+- [interpelacja-1446](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1446) — działki położonej w Dzielnicy Wilanów.
+- [interpelacja-1444](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1444) — bezpieczeństwa użytkowania chińskich autobusów elektrycznych marki Yutong.
+- [interpelacja-1443](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1443) — piekarni Rajcherta - kolejna interwencja.
+- [interpelacja-1442](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1442) — budowy Obwodnicy Śródmiejskiej.
+- [interpelacja-1440](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1440) — organizacji imprez biegowych.
+- [interpelacja-1435](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1435) — włączenia informacji o prawach ojców do "Wyprawki dla Warszawskiego Malucha" zawartych w Przewodniku Praw Ojca.
+- [interpelacja-1434](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1434) — kampanii społecznej "Zatrudniam po 50".
+- [interpelacja-1432](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1432) — wind na stacji metra na linii M1.
+- [interpelacja-1427](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1427) — jednorazowego świadczenia dla dzieci pracowników Jednostek Organizacji Pomocy Społecznej.
+- [interpelacja-1426](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-1426) — zagospodarowania Skweru im. IV Zgrupowania Armii Krajowej "Gurt".
+- [interpelacja-1425](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-1425) — braku oświetlenia w przejściu podziemnym przy Dworcu Zachodnim.
+- [interpelacja-1424](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1424) — braku odpowiedzi na interpelację 1199 dot. braku realizacji poprawki budżetowej.
+- [zapytanie-1417](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-zapytanie-nr-1417) — pomocy mieszkaniowej.
+- [interpelacja-1416](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1416) — działań podjętych w celu egzekucji wierzytelności na rzecz m.st. Warszawy
+- [zapytanie-1423](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-zapytanie-nr-1423) — działań komunikacyjnych związanych z przygotowaniem mieszkańców Warszawy do reagowania na sytuacje kryzysowe w ramach pr
+- [zapytanie-1421](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-zapytanie-nr-1421) — świadczenia Specjalistycznych Usług Opiekuńczych dla osób z zaburzeniami psychicznymi (SUO-ZP).
+- [interpelacja-1420](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1420) — miejsc postojowych dla mieszkańców Śródmieścia.
+- [interpelacja-1419](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1419) — redukcji hałasu z Wisłostrady i poprawy bezpieczeństwa.
+- [interpelacja-1418](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1418) — obrad Sesji Rady Miasta.
+- [interpelacja-1415](https://bip.warszawa.pl/web/rada-warszawy/-/staniszkis-joanna-interpelacja-nr-1415) — budowy schodów z Mostu Poniatowskiego na kładkę nad Wisłostradą. (dot. interpelacji nr 1307)
+- [interpelacja-1414](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1414) — wydatkowania środków finansowych w ramach programu "Warszawa chroni".
+- [interpelacja-1413](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-1413) — warunków wydawania pozwoleń na zamknięcie części przestrzeni publicznej lub zakłócenie ciszy nocnej w celu przeprowadzen
+- [interpelacja-1412](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1412) — możliwości uregulowania obecności reklam wygenerowanych w AI w przestrzeni miejskiej.
+- [interpelacja-1410](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1410) — możliwości zastosowania w Warszawie wyższej stawki podatku dla pustych mieszkań wzorem Katowic i Krakowa.
+- [interpelacja-1409](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1409) — możliwości przywrócenia do życia budynku Pawilonu "Emilia" i utworzenia w niej miejskiego solatorium.
+- [interpelacja-1408](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1408) — kursowania autobusów 192 oraz 166.
+- [interpelacja-1403](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1403) — zwiększenia liczby i częstotliwości zwiększenia patroli Straży Miejskiej i Policji na osiedlu przy u. Ciszewskiego (rejo
+- [zapytanie-1401](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1401) — liczby niewynajętych lokali użytkowych na terenie m.st. Warszawy w roku 2024 i 2025.
+- [zapytanie-1399](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-zapytanie-nr-1399) — moderacji treści na profilach m.st. Warszawy w serwisach społecznościowych.
+- [interpelacja-1398](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1398) — odpowiedzi na interpelację nr 1198 dot. reakcji władz Miasta na akty wandalizmu (graffiti) i promowanie ich w mediach sp
+- [interpelacja-1396](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1396) — komfortu mieszkańców w Punktach Obsługi Pasażera ZTM.
+- [interpelacja-1395](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1395) — możliwości zmiany abonamentu mieszkańca w ramach SPPN, w związku ze zmianą pojazdu, ze wskazaną datą, a nie z chwilą zgł
+- [interpelacja-1393](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-joanna-interpelacja-nr-1393) — odpowiedzi na interpelację nr 1174 dotyczącą ustawienia wiaty przystankowej na przystanku autobusowym "Ursus-Ratusz".
+- [interpelacja-1391](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1391) — przebudowy ul. Konwaliowej i wsparcia wniosku ZDM skierowanego do Biura Infrastruktury.
+- [interpelacja-1388](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1388) — możliwości wsparcia reaktywacji promu przez Wisłę Gassy-Karczew ze strony m. st. Warszawy.
+- [interpelacja-1387](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-1387) — podpisania nowego porozumienia w sprawie wynagrodzeń dla osób artystycznych.
+- [interpelacja-1383](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-1383) — remontu ul. Polanickiej z zachowaniem oryginalnej kostki brukowej.
+- [zapytanie-1379](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-zapytanie-nr-1379) — liczby uczniów wypisanych z przedmiotu "edukacja zdrowotna".
+- [interpelacja-1378](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1378) — liczby lekcji religii w kontekście wyroku Trybunału Konstytucyjnego z dnia 3 lipca 2025 r. (sygn. akt U 2/25).
+- [interpelacja-1377](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1377) — budowy hospicjum na terenie Pragi-Południe.
+- [interpelacja-1374](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1374) — linii autobusowej 107.
+- [zapytanie-1373](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-zapytanie-nr-1373) — prowadzenia przez miasto dialogu ze związkami zawodowymi.
+- [interpelacja-1371](https://bip.warszawa.pl/web/rada-warszawy/-/miekwicz-agnieszka-interpelacja-nr-1371) — możliwości lokalowych do utworzenia rodzinnych domów pomocy (RDP) na terenie m.st. Warszawy.
+- [interpelacja-1370](https://bip.warszawa.pl/web/rada-warszawy/-/miekwicz-agnieszka-interpelacja-nr-1370) — cyfryzacji informacji o zamknięciach ulic oraz nowych odcinkach dróg i ich bieżącej publikacji dla operatorów map.
+- [interpelacja-1369](https://bip.warszawa.pl/web/rada-warszawy/-/miekwicz-agnieszka-interpelacja-nr-1369) — usprawnienia postępowań o wydanie orzeczenia o niepełnosprawności dla dzieci przebywających w pieczy zastępczej na teren
+- [interpelacja-1364](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1364) — zasad udzielania patronatów Prezydenta m.st. Warszawy imprezom sportowym.
+- [interpelacja-1363](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1363) — możliwego bezumownego zajmowania terenu w obszarze Natura 2000 przez kopalnię piasku.
+- [zapytanie-1362](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-1362) — wyników rekrutacji do przedszkoli na terenie m.st. Warszawy oraz sytuacji kadrowej tych placówek.
+- [interpelacja-1361](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1361) — rewitalizacji zabytkowego fortu Bema
+- [interpelacja-1356](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1356) — drogi rowerowej wzdłuż obwałowania rzeki Długiej.
+- [interpelacja-1351](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1351) — stanu prac projektowych przy węźle "Janickiego" oraz trasie Mostu Północnego (od węzła "Młociny" do węzła "Janickiego").
+- [zapytanie-1349](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1349) — liczby patroli Straży Miejskiej i Stołecznej Policji którą w nocy dysponuje Warszawa na poszczególne dzielnice.
+- [interpelacja-1348](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1348) — przebudowa św. Bonifacego na odc. Powsińska-Sobieskiego z wyznaczeniem DDR.
+- [interpelacja-1347](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1347) — tworzenia ogródków fasadowych.
+- [interpelacja-1340](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1340) — wartości historycznej wykopalisk archeologicznych na terenie Białołęki.
+- [interpelacja-1339](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1339) — zwiększenia dostępności miejsc na cele społeczne.
+- [interpelacja-1335](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1335) — nowego przystanku autobusowego przy ulicy Przewodowej.
+- [interpelacja-1328](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1328) — poprawy oznakowania przystanków "na żądanie"
+- [interpelacja-1327](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1327) — efektów działań mających na celu wsparcie funkcjonariuszy i likwidację wakatów w Straży Miejskiej m.st. Warszawy.
+- [interpelacja-1322](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1322) — wyżywienia w miejskich szpitalach i po porodzie - ponowienie.
+- [interpelacja-1320](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1320) — wolnych wakatów w szkołach i przedszkolach w m.st. Warszawa.
+- [interpelacja-1319](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacjakowalczyk-damian-interpelacja-nr-1319-nr-1317-duplikuj-1) — opodatkowania niesprzedanych mieszkań przez deweloperów na przykładzie działań Katowic.
+- [interpelacja-1316](https://bip.warszawa.pl/web/rada-warszawy/-/owalczyk-damian-interpelacja-nr-1216) — stanu otoczenia Pałacu Mostowskich - siedziby Komendy Stołecznej Policji.
+- [interpelacja-1314](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1314) — niedziałającej od miesięcy zakładki "Zespół" na stronie www. Muzeum Sztuki Nowoczesnej.
+- [zapytanie-1309](https://bip.warszawa.pl/web/rada-warszawy/-/frackowiak-filip-zapytanie-nr-1309) — przygotowania miejsc doraźnego schronienie (MDS) oraz ich wyposażenia.
+- [zapytanie-1301](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-zapytanie-nr-1301) — Programu Rozwoju Infrastruktury Lokalnej.
+- [interpelacja-1311](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1311) — projektu schowania Wisłostrady w tunel.
+- [interpelacja-1310](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1310) — zgłoszeń oraz interwencji dotyczących nadmiernego hałasu z pojazdów.
+- [interpelacja-1308](https://bip.warszawa.pl/web/rada-warszawy/-/wilk-krystian-interpelacja-nr-1308) — podjęcia działań zmierzających do zmiany zapisów uchwały Nr XXII/669/2019 Rady m.st. Warszawy.
+- [interpelacja-1307](https://bip.warszawa.pl/web/rada-warszawy/-/staniszkis-joanna-interpelacja-nr-1307) — budowy schodów z Mostu Poniatowskiego na kładkę nad Wisłą.
+- [interpelacja-1302](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1302) — stanu prawnego nieruchomości usytuowanej przy ul. [dane zanonimizowane] oraz sytuacji lokatorów skierowanych tan do zawa
+- [interpelacja-1305](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1305) — pluskiew i innych insektów w komunikacji miejskiej.
+- [interpelacja-1304](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1304) — problemów z dostępnością komunikacji miejskiej dla osób z niepełnosprawnością.
+- [zapytanie-1299](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-1299) — wyników rekrutacji do przedszkoli w Dzielnicy Mokotów m.st. Warszawy oraz sytuacji kadrowej tych placówek
+- [zapytanie-1298](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-1298) — ośrodka wczasowego zlokalizowanego w miejscowości Kobyłocha w gm. Szczytno.
+- [zapytanie-1297](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-1297) — planów montażu ekranów dźwiękochłonnych wzdłuż Trasy Siekierkowskiej, w rejonie osiedla Siekierki.
+- [zapytanie-1295](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-129594-duplikuj-1) — działań m.st. Warszawy na rzecz osób w kryzysie bezdomności.
+- [zapytanie-1288](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-zapytanie-nr-1288) — działań względem mieszkań komunalnych zlokalizowanych w budynku Polna 46.
+- [interpelacja-1286](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1286) — autorstwa załącznika do stanowiska nr 1/2024 Rady Dzielnicy Wawer.
+- [interpelacja-1285](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1285) — prac remontowych dotyczących filii Wawerskiego Centrum Kultury w Marysinie Wawerskim.
+- [interpelacja-1284](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1284) — nocnej sprzedaży alkoholu w Warszawie.
+- [interpelacja-1282](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1282) — przedstawienia dodatkowych wyjaśnień dotyczących współpracy miasta stołecznego Warszawy z Fundacją Wawer.
+- [interpelacja-1281](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1281) — studni oligoceńskich w Warszawie.
+- [interpelacja-1279](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1279) — braku działań władz m.st Warszawy w sprawie reparacji wojennych.
+- [interpelacja-1277](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1277) — działań Miasta w ramach akcji "Cicha Warszawa" oraz funkcjonowania platformy 19115.
+- [zapytanie-1275](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-zapytanie-nr-1275) — "Warszawskiej Kranówki" po imprezach miejskich i dzielnicowych.
+- [interpelacja-1274](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1274) — przeciwdziałania hałasowi.
+- [interpelacja-1272](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1272) — liczby miejsc postojowych dla inwestycji realizowanych w trybie ustawy o ułatwieniach w przygotowaniu i realizacji inwes
+- [interpelacja-1271](https://bip.warszawa.pl/web/rada-warszawy/-/erbich-tomasz-interpelacja-nr-1271) — wysokości na kładów na inwestycje celu publicznego ponoszonych przez inwestorów działających w trybie ustawy o ułatwieni
+- [interpelacja-1267](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1267) — niewłaściwego zachowania policji podczas interwencji związanej z potrącenia mieszkańca Warszawy z dzieckiem.
+- [zapytanie-1257](https://bip.warszawa.pl/web/rada-warszawy/-/szostakowski-jaroslaw-zapytanie-nr-1257) — organizacji połączeń autobusowych w ramach sieci warszawskiego transportu publicznego, w szczególności w zakresie planow
+- [interpelacja-1266](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1266) — konserwacji oznaczeń strefy płatnego parkowania wykonywaną przez dzielnice.
+- [interpelacja-1264](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1264) — funkcjonowania PSZOK oraz MPSZOK.
+- [interpelacja-1263](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1263) — braku uregulowanych terminów opiniowania projektów uchwał składanych przez radnych oraz konieczności usprawnienia proced
+- [interpelacja-1262](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1262) — problemów trasy S8 na odcinku marymonckim.
+- [interpelacja-1261](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1261) — ubezpieczeń dla wolontariuszy.
+- [interpelacja-1260](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-1260) — odpowiedzi na interpelację nr 772.
+- [interpelacja-1255](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1255) — rozszerzenia działania biletu miesięcznego oraz kwartalnego na system Veturilo.
+- [zapytanie-1253](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1253) — urlopów Prezydenta m.st. Warszawy w okresie styczeń - maj 2025 r.
+- [interpelacja-1252](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1252) — konieczności nowelizacji Regulaminu utrzymania czystości i porządku na terenie m.st. Warszawy w zakresie zakazu hodowli 
+- [interpelacja-1251](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1251) — bezpośredniego połączenia linią autobusową Falenicy z stacją metra Stokłosy.
+- [interpelacja-1249](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1249) — betonowych zapór przy stacji metra Imielin.
+- [interpelacja-1248](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1248) — udrożnienia odpływu wody opadowej przy stacji metra Imielin.
+- [interpelacja-1245](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1245) — współpracy miasta stołecznego Warszawy z Fundacją Wawer
+- [zapytanie-1232](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1232) — problemu nadmiernego hałasu generowanego przez tramwaje przyjeżdżające przez rozjazdy torowe w rejonie końcowego przysta
+- [zapytanie-1231](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1231) — wprowadzania umów do Centralnego Rejestru Umów przez miejskie instytucje kultury.
+- [interpelacja-1243](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1243) — siedziby ZGN Praga-Południe.
+- [interpelacja-1242](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1242) — budowy II linii metra.
+- [interpelacja-1240](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1240) — budowy II linii metra.
+- [interpelacja-1239](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1239) — czyszczenia tapicerek w pojazdach Warszawskiego Transportu Publicznego.
+- [interpelacja-1238](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1238) — ponownego opracowania koncepcji Obwodnicy Śródmiejskiej.
+- [interpelacja-1237](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1237) — braku realizacji zapowiedzianej wymiany szklanych barierek przy wejściach do stacji metra na Bródnie.
+- [interpelacja-1236](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1236) — wyżywienia w miejskich szpitalach i po porodzie.
+- [interpelacja-1235](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1235) — wprowadzenia systemu składania interpelacji i zapytań przez radnych w formie elektronicznej.
+- [interpelacja-1234](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1234) — przystanku linii 183 w Rembertowie.
+- [interpelacja-1230](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1230) — obecności azbestu w strukturach PKiN oraz konieczności pilnego przeniesienia obrad Rady m.st. Warszawy do innej, bezpiec
+- [interpelacja-1228](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1228) — kosztów miejscowych planów zagospodarowania przestrzennego w latach 2024-2025.
+- [interpelacja-1227](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1227) — przestrzegania wytycznych wynikających z Zarządzenia Prezydenta m.st. Warszawy nr 1715/2021 przez władze Dzielnicy Biało
+- [zapytanie-1226](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1226) — uchwały nr 154/2024 Zarządu Dzielnicy Śródmieście.
+- [interpelacja-1225](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1225) — komunikacyjnego wykluczenia Osiedla Przyjaciół na Białołęce.
+- [interpelacja-1223](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1223) — ścieżki rowerowej dla biegaczy.
+- [interpelacja-1222](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1222) — umowy dzierżawy gruntu, na którym funkcjonuje Akademia Piłkarska Escola Varsovia.
+- [interpelacja-1220](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1220) — czyszczenia kładki pieszo-rowerowej.
+- [interpelacja-1218](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1218) — ujawnienia nazwisk 42 urzędników, którym Urząd m.st. Warszawy refinansował studia w Collegium Humanum.
+- [interpelacja-1215](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1215) — kontroli i audytów w urzędach dzielnic m.st. Warszawy w latach 2019-2025.
+- [interpelacja-1214](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-1214) — działań podejmowanych przez przedstawicieli m.st. Warszawy w celu wprowadzenia zmian do ustawy o ułatwieniach w przygoto
+- [interpelacja-1210](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1210) — poprawy bezpieczeństwa na małej Modlińskiej.
+- [interpelacja-1209](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1209) — remontu ul. Konwaliowej.
+- [interpelacja-1208](https://bip.warszawa.pl/web/rada-warszawy/-/wsparcia-inicjatywy-goblue-przez-miasto-stoleczne-warszawa-poprzez-podswietlenie-palacu-kultury-i-nauki-na-kolor-blekitny-25-lipca-2024-r-) — wsparcia inicjatywy GoBlue przez Miasto Stołeczne Warszawa poprzez podświetlenie Pałacu Kultury i Nauki na kolor błękitn
+- [interpelacja-1207](https://bip.warszawa.pl/web/rada-warszawy/-/staniszkis-joanna-interpelacja-nr-1207) — zasad przyznawania Wyprawki dla Malucha.
+- [interpelacja-1206](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1206) — wdrożenia oszczędności energii elektrycznej w Pałacu Kultury i Nauki poprzez ograniczenie zbędnego oświetlenia wnętrz.
+- [interpelacja-1205](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1205) — wdrożenia oszczędności energii elektrycznej w obiektach m.st. Warszawy poprzez ograniczenie zbędnego oświetlenia wnętrz.
+- [interpelacja-1204](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1204) — promocji zasad prawidłowego i bezpiecznego ruchu rowerowego w Warszawie.
+- [interpelacja-1201](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1201) — zapewnienia lokalu mieszkalnego osobie z niepełnosprawnością.
+- [interpelacja-1200](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1200) — zapewnienia lokalu mieszkalnego osobie z niepełnosprawnością.
+- [interpelacja-1198](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1198) — reakcji władz Miasta na akty wandalizmu i promowanie ich w mediach społecznościowych.
+- [interpelacja-1197](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1197) — niewykluczenia komunikacyjnego mieszkańców osiedla Ogrody Przyjaciół na warszawskiej Białołęce.
+- [interpelacja-1193](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1193) — uzupełnienia infrastruktury pieszo-rowerowej na Białołęce nad Kanałem Żerańskim.
+- [interpelacja-1192](https://bip.warszawa.pl/web/rada-warszawy/-/sybilski-tomasz-interpelacja-nr-1192) — sytuacji kadrowej w Komendzie Stołecznej Policji.
+- [interpelacja-1190](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1190) — funkcjonowania zespołu doradców ds.. Bezpieczeństwa narodowego powołanego przez Prezydenta m.st. Warszawy.
+- [interpelacja-1187](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1187) — pilnej kontroli Klubu Kaif prowadzonego przez obywateli Ukrainy.
+- [interpelacja-1183](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1183) — zapewnienia opieki medycznej mieszkance.
+- [interpelacja-1181](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-201) — prowadzenia dialogu ze związkami zawodowymi przez Prezydenta Miasta.
+- [interpelacja-1178](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1178) — potrzeby przebudowy przedszkola w Dzielnicy Ursus na terenie osiedla Szamoty.
+- [interpelacja-1172](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1172) — obniżenia opłat za odbiór i zagospodarowanie odpadów komunalnych.
+- [interpelacja-1171](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1171) — nagród rocznych dla dyrektorów OSiR.
+- [interpelacja-1169](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1169) — poprawy bezpieczeństwa drogowego na Zawadach.
+- [interpelacja-1168](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1168) — czas oczekiwania na patrol Straży Miejskiej.
+- [interpelacja-1167](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1167) — nielegalnego parkowania na ulicach przylegających do Ministerstwa Sprawiedliwości.
+- [interpelacja-1163](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1163) — terminów podjęcia interwencji przez Straż Miejską.
+- [interpelacja-1162](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1162) — połączenia z drogą rowerową wzdłuż Kanału Żerańskiego na terenie Gminy Nieporęt.
+- [interpelacja-1158](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1158) — budowy wiat przystankowych Mańkowska 01, 02, Zdziarska 02, Mochtyńska 02 i Płużnicka 01.
+- [interpelacja-1157](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1157) — możliwości utworzenia publicznego kąpieliska na terenie Zalewu Bardowskiego.
+- [interpelacja-1154](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1154) — uciążliwości związanych z zakładem kruszenia gruzu znajdującym się nad Kanałem Żerańskim.
+- [interpelacja-1153](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1153) — budowy drogi w śladzie Trasy Olszynki Grochowskiej.
+- [interpelacja-1152](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1152) — utworzenia nocnej i świątecznej pomocy lekarskiej na terenie Zielonej Białołęki.
+- [interpelacja-1151](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-1151) — zachowania wykopalisk archeologicznych na terenie Białołęki.
+- [zapytanie-1149](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1149) — delegacji służbowych Prezydenta m.st. Warszawy.
+- [interpelacja-1150](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1150) — uszkodzonych tablic informacyjnych na Ursynowie.
+- [interpelacja-1148](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-1148) — elektrycznych autobusów na linii 168.
+- [interpelacja-1147](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-1147) — wyburzenia biurowca INTRACO i planowanej nowej inwestycji w jego miejscu.
+- [interpelacja-1145](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1145) — braku odpowiedzi na zapytanie nr 1002 dot. liczby zlikwidowanych lub zawieszonych przedsiębiorstw handlowych na terenie 
+- [interpelacja-1144](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1144) — braku odpowiedzi nr 942 dot. listy instytucji kultury nadzorowanych przez m.st. Warszawa, które korzystają obecnie z out
+- [interpelacja-1143](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1143) — braku odpowiedzi na zapytanie nr 1003 dot. liczby zlikwidowanych lub zawieszonych przedsiębiorstw handlowych w poszczegó
+- [interpelacja-1140](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1140) — nadmiernego hałasu emitowanego na Żoliborzu przez samochody i motocykle z uszkodzonymi lub zdjętymi tłumikami.
+- [interpelacja-1138](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-1138) — remontu podjazdu na posesję Iwicka 5 i Iwicka 7.
+- [interpelacja-1137](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1137) — mostu Poniatowskiego.
+- [interpelacja-1136](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1136) — wprowadzenia nieodpłatnego wstępu Muzeum Sztuki Nowoczesnej w jednym dniu w tygodniu.
+- [interpelacja-1133](https://bip.warszawa.pl/web/rada-warszawy/-/szymborska-michalina-interpelacja-nr-1133) — eksmisji mieszkanki.
+- [interpelacja-1132](https://bip.warszawa.pl/web/rada-warszawy/-/1132_int_05_06_2025_socha) — azbestu w Pałacu Kultury i Nauki.
+- [interpelacja-1131](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1131) — konieczności poprawy standardów etycznych wśród osób zajmujących eksponowane stanowiska w m.st. Warszawa.
+- [interpelacja-1129](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1129) — egzekwowania "stref mieszkańców" na obszarach SPPN.
+- [interpelacja-1125](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1125) — zabezpieczenia oryginalnego podpisu Zinedine'a Zidane'a na praskim murze.
+- [interpelacja-1124](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1124) — zabezpieczenia szyb Muzeum Sztuki Nowoczesnej przed kolizjami z ptakami
+- [interpelacja-1123](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1123) — możliwości wprowadzenia w Warszawie akcji "Maj bez kosiarek" od 2026 roku.
+- [interpelacja-1122](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1122) — basenów nad Wisłą.
+- [interpelacja-1120](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1120) — planowanej inwestycji magazynowo-produkcyjnej na terenie Młocin (Dzielnica Bielany).
+- [interpelacja-1119](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1119) — nieprawidłowości przy usuwaniu pojazdów z trasy marszu politycznego w dniu 25 maja 2025 r.
+- [zapytanie-1118](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-1118) — wykorzystania lokali komunalnych m.st. Warszawy do zakwaterowania nielegalnych migrantów.
+- [interpelacja-1117](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1117) — finansowania przez m.st. Warszawę spektaklu "2049: Witaj, Abdo" promującego antypolską narrację.
+- [interpelacja-1116](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1116) — ograniczenia mieszkańcom dostępu do udziału w sesjach Rady Warszawy.
+- [interpelacja-1115](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1115) — parkujących samochodów na terenie zielonym Parku Mauzoleum Żołnierzy Radzieckich II.
+- [interpelacja-1114](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1114) — możliwości i kosztów mycia elewacji Pałacu Kultury i Nauki.
+- [interpelacja-1113](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1113) — oferowania przez Urząd m.st. Warszawy mieszkań służbowych dla kluczowych zawodów dla funkcjonowania miasta.
+- [interpelacja-1112](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1112) — zainstalowania miejskiego monitoringu przy ulicy Małej w Warszawie.
+- [interpelacja-1111](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1111) — okoliczności złożenia pozwu o eksmisję rodziny z 6-letnim dzieckiem.
+- [interpelacja-1109](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1109) — organizacji miejskiej kampanii promocji szczepień
+- [interpelacja-1899](https://bip.warszawa.pl/web/rada-warszawy/-/cieslikowski-jacek-interpelacja-nr-1899) — terenu toru kolarskiego RKS "Orzeł".
+- [interpelacja-1107](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1107) — ukarania mieszkanki Mokotowa grzywną za założenie przed blokiem kwietnych rabat.
+- [interpelacja-1106](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1106) — zmiany przepisów na umożliwiającą właścicielom sąsiadujących nieruchomości solidarną odpowiedzialność za pojemniki do gr
+- [interpelacja-1105](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1105) — dochodzenia odszkodowań za straty wojenne Warszawy.
+- [interpelacja-1104](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1104) — regulaminów w parkach i ogrodach zarządzanych przez miejskie jednostki m.st. Warszawy zabraniających grillowania.
+- [interpelacja-1102](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1102) — kursowania linii autobusowej 114.
+- [interpelacja-1098](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1098) — głośnych przejazdów kolumn rządowych.
+- [interpelacja-1097](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1097) — czynności wykonanych przez Prezydenta m.st. Warszawy w związku ze stanowiskiem Rady m.st. Warszawy z 29.08.2019 r. ws. p
+- [interpelacja-1094](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1094) — ruchu rowerowego wzdłuż Mostu Północnego.
+- [interpelacja-1092](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1092) — informacji dostępnych dla Straży Miejskiej o wydanych abonamentach mieszkańca uprawniających do parkowania w SPPN, w str
+- [interpelacja-1090](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1090) — głośności komunikatów w metrze.
+- [interpelacja-1088](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-1088) — dostępności Dworca Śródmieście dla pasażerów z wózkami i rowerami.
+- [interpelacja-1087](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-interpelacja-nr-1087) — usprawnienia funkcjonowania krytych pływalni miejskich w okresie letnim.
+- [interpelacja-1084](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1084) — delegacji służbowych Prezydenta m.st. Warszawy.
+- [interpelacja-1082](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1082) — ograniczenia populacji komarów, kleszczy oraz innych insektów.
+- [interpelacja-1080](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1080) — zapewnienia większej przejrzystości i dostępności informacji budżetowych dla mieszkańców.
+- [zapytanie-1078](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-zapytanie-nr-1078) — kosztu usuwania nielegalnych reklam z przestrzeni publicznej.
+- [zapytanie-1077](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-zapytanie-nr-1077) — zgłoszeń oraz interwencji dotyczącego nadmiernego hałasu z pojazdów.
+- [interpelacja-1076](https://bip.warszawa.pl/web/rada-warszawy/-/zebrowska-alicja-interpelacja-nr-1076) — nadwykonań w warszawskich szpitalach.
+- [zapytanie-1075](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-zapytanie-nr-1075) — Śródmiejskiej Strefy Płatnego Parkowania.
+- [interpelacja-1074](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1074) — dewastowania budynków przez wandali za pomocą graffiti.
+- [interpelacja-1073](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1073) — polityki m.st. Warszawy w zakresie realizacji inwestycji uciążliwych dla mieszkańców.
+- [interpelacja-1071](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1071) — funkcjonowania Mobilnych Punktów Selektywnego Zbierania Odpadów Komunalnych.
+- [interpelacja-1070](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1070) — uzupełnienia specyfikacji warunków zamówienia dla miejskich inwestycji.
+- [interpelacja-1069](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1069) — spójnej identyfikacji graficznej dla prac remontowych i budowlanych realizowanych na terenie m.st. Warszawy.
+- [interpelacja-1068](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1068) — opóźnień we wdrożeniu cyfrowego obiegu dokumentów w Urzędzie Miasta.
+- [interpelacja-1065](https://bip.warszawa.pl/web/rada-warszawy/-/cieslikowski-jacek-interpelacja-nr-1065) — przekazania przez ZDM w Warszawie starych parkometrów do Krakowa.
+- [interpelacja-1064](https://bip.warszawa.pl/web/rada-warszawy/-/cieslikowski-jacek-interpelacja-nr-1064) — parku nad Kanałem Żerańskim.
+- [interpelacja-1063](https://bip.warszawa.pl/web/rada-warszawy/-/cieslikowski-jacek-interpelacja-nr-1063) — braku oznakowania poziomego oraz kompletu znaków w SPPN w Dzielnicy Mokotów.
+- [interpelacja-1062](https://bip.warszawa.pl/web/rada-warszawy/-/cieslikowski-jacek-interpelacja-nr-1062) — braku możliwości uiszczenia opłaty gotówką w SPPN w Dzielnicy Mokotów.
+- [interpelacja-1061](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1061) — możliwości ułatwienia dotarcia pasażerkom i pasażerom autobusów do Muzeum Sztuki Nowoczesnej.
+- [interpelacja-1060](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1060) — kosztów poniesionych przez Urząd m.st. Warszawy na refinansowanie dyplomów pracowników Urzędu na uczelni Collegium Human
+- [interpelacja-1059](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1059) — szczegółów procedury refinansowania dyplomów pracowników Urzędu m.st. Warszawy na uczelni Collegium Humanum.
+- [interpelacja-1056](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1056) — wspierania bezpieczeństwa cyfrowego wśród uczennic i uczniów warszawskich szkół podstawowych.
+- [interpelacja-1055](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1055) — możliwości uiszczenia opłaty gotówką w SPPN, część II.
+- [interpelacja-1054](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-1054) — Domu Polskiego Rocka.
+- [interpelacja-1052](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1052) — polityki zwalniania przez m.st. Warszawa z opłat za korzystanie z komunikacji publicznej uczestników rozmaitych wydarzeń
+- [interpelacja-1051](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1051) — działań m.st. Warszawa związanych z wykorzystaniem środków z rządowego programu "3 mld dla Warszawy".
+- [interpelacja-1050](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1050) — regulacji stanu prawnego działki ewidencyjnej zajmowanej przez ROD im. "Huta Warszawa".
+- [interpelacja-1048](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-1048) — odpowiedzi na interpelację nr 889.
+- [interpelacja-1046](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1046) — sfinansowania oświetlenia na ulicy Boczarskiej.
+- [interpelacja-1042](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1042) — poprawy kontroli e-rowerów na chodnikach i drogach dla rowerów.
+- [interpelacja-1040](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1040) — informowania o dostępności wind przez portale informacyjne m.st. Warszawy.
+- [interpelacja-1038](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1038) — systemu elektronicznych zapisów na wizyty w warszawskich przychodniach lekarskich.
+- [interpelacja-1037](https://bip.warszawa.pl/web/rada-warszawy/-/miekwicz-agnieszka-interpelacja-nr-1037) — wniosków wynikających z interpelacji nr 819 oraz ich praktycznego zastosowania przez m.st. Warszawę.
+- [interpelacja-1036](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1036) — uczestnictwa przedstawicieli Urzędu m.st. Warszawy w targach MIPIM w Cannes w dniach 11-14 maca 2025 r.
+- [interpelacja-1035](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-1035) — kursowania autobusów linii 178 oraz 191
+- [interpelacja-1034](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1034) — usunięcia dewastacji muru więzienia na Pawiaku.
+- [zapytanie-1021](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-zapytanie-nr-1021) — umowy na usługi w zakresie medycyny pracy.
+- [zapytanie-1020](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-zapytanie-nr-1020) — braku odpowiedzi na interpelacje nr 893 i 861.
+- [interpelacja-1032](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-1032) — wniosku nazewniczego z 2015 roku.
+- [interpelacja-1031](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1031) — możliwości realizacji samorządowego programu budowy akademików.
+- [interpelacja-1028](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1028) — wycinki drzew na cmentarzach komunalnych.
+- [interpelacja-1025](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1025) — przejrzystości i dostępności miejskich obiektów sportowych oraz praktyk wynajmu przez pośredników.
+- [interpelacja-1024](https://bip.warszawa.pl/web/rada-warszawy/-/krolak-renata-interpelacja-nr-1024) — liczby prób samobójczych odnotowanych na terenie Dzielnicy Bielany w latach 2023-2025.
+- [interpelacja-1023](https://bip.warszawa.pl/web/rada-warszawy/-/staniszkis-joanna-interpelacja-nr-1023) — Mostu Poniatowskiego.
+- [interpelacja-1018](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-1018) — dalszych działań na rzecz poprawy bezpieczeństwa kobiet w komunikacji miejskiej.
+- [interpelacja-1015](https://bip.warszawa.pl/web/rada-warszawy/-/malinowska-grupinska-ewa-dorota-interpelacja-nr-1015) — zwiększenia kursowania autobusu linii 208.
+- [interpelacja-1011](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1011) — planów Urzędu m.st. Warszawy wobec kompleksu budynków znajdujących się pod adresem Inżynierska 1.
+- [interpelacja-1010](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1010) — ustawienia wiaty przystankowej na przystanku autobusowym "Ząbkowska 01".
+- [interpelacja-1008](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1008) — informacji co do podstaw, celów i charakteru wsparcia udzielanego przez spółki m.st. Warszawy rozmaitym organizacjom poz
+- [interpelacja-1007](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1007) — działań Urzędu m.st. Warszawy wobec problemu elektrycznych skuterów "udających" rowery.
+- [zapytanie-1003](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1003) — liczby zlikwidowanych lub zawieszonych przedsiębiorstw handlowych w poszczególnych dzielnicach m.st. Warszawy.
+- [zapytanie-1002](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-1002) — liczby zlikwidowanych lub zawieszonych przedsiębiorstw handlowych w poszczególnych dzielnicach m.st. Warszawy.
+- [zapytanie-1001](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-1001) — działań Urzędu m.st. Warszawy przeciwko nielegalnym bazgrołom.
+- [interpelacja-998](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-998) — zakazu używania smartfonów w Warszawskich placówkach.
+- [interpelacja-997](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-997) — Hali Gwardii.
+- [interpelacja-996](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-996) — budowy hospicjum na Gocławiu.
+- [interpelacja-994](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-994) — rewitalizacji Parku im. Wiecha.
+- [interpelacja-993](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-993) — dawnej myjni samochodowej - Zygmunta Słomińskiego 10.
+- [interpelacja-992](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-992) — stanu ogrodu do zabawy "Kalinowa Łąka".
+- [interpelacja-990](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-990) — niezagospodarowanego terenu przy Placu Grzybowskim 12.
+- [interpelacja-988](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-988) — stref "tempo 30".
+- [interpelacja-985](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-985) — przywrócenia linii E2 po godzinie 15:00.
+- [interpelacja-984](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-984) — oznakowania strefy płatnego parkowania na Mokotowie.
+- [interpelacja-1006](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1006) — stanu remontów istniejących schronów, adaptacji istniejących budowli na tego typu potrzeby oraz przygotowań do budowy no
+- [interpelacja-1005](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-1005) — realizacji programu "Warszawa chroni".
+- [interpelacja-1004](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1004) — elektrycznych autobusów na linii 141 i 172.
+- [interpelacja-1000](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1000) — przyszłości obiektów sportowych Escola Varsovia.
+- [interpelacja-983](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-983) — omijania przystanku Centrum 03 przez autobus linii 171.
+- [zapytanie-981](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-zapytanie-nr-981) — miejscowych planów zagospodarowania przestrzennego: Fort Bema, Osiedle Bemowo III i V, Jelonki Południowe, część Osiedla
+- [interpelacja-982](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-982) — bezpieczeństwa autobusów miejskich w Warszawie.
+- [interpelacja-980](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-980) — materiałów biurowych z tworzywa sztucznego w Urzędzie m.st. Warszawy.
+- [zapytanie-969](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-zapytanie-nr-969) — obsługi prawnej Urzędu m.st. Warszawy.
+- [interpelacja-978](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-978) — zwiększenia obszaru rezerwatu przyrody.
+- [interpelacja-976](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-976) — modernizacji Skweru Bohdana Lacherta.
+- [interpelacja-974](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-974) — modernizacji Skweru Opolskiego.
+- [interpelacja-973](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-973) — wspólnoty mieszkaniowej przy ul. Hożej 64.
+- [interpelacja-972](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-972) — uliczki osiedlowej należącej do Spółdzielni Inicjatywa Ekologiczna.
+- [interpelacja-971](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-971) — ujednolicenia ewidencji obiektów hotelarskich.
+- [interpelacja-970](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-970) — uregulowania stanu prawnego gruntu Osiedla w dzielnicy Ochota.
+- [zapytanie-942](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-942) — listy instytucji kultury nadzorowanych przez m.st. Warszawa, które korzystają obecnie z outsourcingu usług.
+- [zapytanie-941](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-941) — gospodarowania pustostanami wchodzącymi w skład mieszkaniowego zasobu m.st. Warszawy.
+- [interpelacja-968](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-968) — czyszczenia kładki pieszo-rowerowej.
+- [interpelacja-967](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-967) — tramwaju na ul. Rakowieckiej.
+- [interpelacja-964](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-964) — wpływów ze SPPN w 2024 roku oraz planów na 2025 rok.
+- [interpelacja-962](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-962) — środków rządowych w wysokości 3 mld dla Warszawy.
+- [interpelacja-960](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-960) — kosztów zakupu drzew nasadzonych w latach 2017-2024.
+- [interpelacja-959](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-959) — Tramwaju na Gocław.
+- [interpelacja-958](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-958) — wykorzystania budżetu inwestycyjnego.
+- [interpelacja-957](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-957) — kontroli pustostanów przez Straż Miejską w Dzielnicy Wesołą.
+- [interpelacja-956](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-956) — planów filmowych w Dzielnicy Śródmieście.
+- [interpelacja-955](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-955) — czyszczenia tapicerek w środkach komunikacji miejskiej.
+- [interpelacja-953](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-953) — kamienicy przy ul. gen. J. Zajączka.
+- [interpelacja-952](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-952) — wykolejenia skład metra przez chuliganów -bezpieczeństwo infrastruktury krytycznej.
+- [interpelacja-951](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-951) — toru kolarskiego "Orzeł".
+- [interpelacja-950](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-950) — 100 mln dla Muzeum Powstania Warszawskiego - kontynuacja zapytania.
+- [interpelacja-949](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-949) — magazynowania odpadów niebezpiecznych na terenie Dzielnicy Praga-Południe.
+- [interpelacja-948](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-948) — molestowania w OSiR Praga-Południe.
+- [interpelacja-947](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-947) — wykorzystanych dni urlopowych w miesiącu marcu.
+- [interpelacja-945](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-945) — wprowadzenia bezpłatnych biletów komunikacji miejskiej dla uczniów szkół ponadpodstawowych.
+- [interpelacja-939](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-939) — braku odpowiedzi na interpelację nr 371, dotyczącą hałasu na Odolanach.
+- [interpelacja-935](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-935) — warszawskich parkomatów.
+- [interpelacja-932](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-932) — darmowego wejścia do Muzeum Sztuki Nowoczesnej.
+- [interpelacja-931](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-931) — poprawy kontroli bezpieczeństwa w okolicy przejść dla pieszych na obszarze strefy płatnego parkowania.
+- [interpelacja-928](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-928) — wprowadzenia przez m.st. Warszawa programu refundacji badań oceny rezerwy jajnikowej.
+- [interpelacja-927](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-927) — dostępności poidełek z warszawską kranówką w szkołach i promowanie zdrowych nawyków wśród uczniów.
+- [interpelacja-926](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-926) — kampanii informacyjnej dotyczącej badań pieprzyków i innych zmian skórnych.
+- [interpelacja-921](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-921) — zbyt małej liczby miejsc na rowery w pociągach odjeżdżających z Warszawy.
+- [zapytanie-920](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-920) — akcji promocyjnej z okazji 80. rocznicy odbudowy Warszawy.
+- [interpelacja-919](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-919) — odpowiedzi na interpelację dotyczącą wykorzystywania samochodów osobowych przez burmistrzów i zastępców burmistrzów dzie
+- [interpelacja-916](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-916) — finansowania przez Urząd studiów w Collegium Humanum.
+- [interpelacja-915](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-915) — zadań związanych z profilaktyką zdrowotną mężczyzn.
+- [interpelacja-912](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-912) — usług specjalistycznego przewozu osób z niepełnosprawnościami.
+- [interpelacja-911](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-911) — Collegium Humanum - brak udzielenia informacji.
+- [interpelacja-910](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-910) — sprzedaży alkoholu w Muzeum Sztuki Nowoczesnej.
+- [interpelacja-909](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-909) — realizacji programu Mieszkanie na Start.
+- [zapytanie-897](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-897) — stworzenia w ośrodku znajdującego się w Kobyłosze gm. Szczytno ośrodka do nauki pływania.
+- [interpelacja-906](https://bip.warszawa.pl/web/rada-warszawy/-/milewski-patryk-interpelacja-nr-906) — bardzo długiego oczekiwania na wydanie identyfikatorów dla taksówkarzy i licencji na samochody typu taxi.
+- [interpelacja-905](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-905) — opracowania nowego Studium obsługi komunikacyjnej Dzielnicy Białołęka.
+- [interpelacja-904](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-904) — wiat przystankowych na terenie Białołęki.
+- [interpelacja-903](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-903) — budowy ulicy "małej Modlińskiej" (cd. int. nr 355).
+- [interpelacja-902](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-902) — rozwoju sieci Tramwajów Warszawskich.
+- [interpelacja-898](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-898) — likwidacji dzikich wysypisk na terenie m.st. Warszawy.
+- [zapytanie-894](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-zapytanie-nr-894) — zakupu sprzętu i prowadzenia szkoleń z zakresu obrony cywilnej.
+- [interpelacja-893](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-893) — analizy przyczyn opóźnienia autobusu nr 180.
+- [interpelacja-892](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-892) — braku dostatecznej promocji wydarzeń istotnych dla mieszkańców Pragi-Południe.
+- [interpelacja-891](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-891) — kontroli dostosowania lokali wyborczych do potrzeb osób z niepełnosprawnościami.
+- [interpelacja-890](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-890) — obrony cywilnej w Warszawie.
+- [zapytanie-808](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-zapytanie-nr-808) — uszczegółowienia przebiegu granicy Warszawskiego Obszaru Chronionego Krajobrazu.
+- [interpelacja-888](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-888) — planowanej budowy ulicy Noworacławickiej.
+- [interpelacja-887](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-887) — inwestycji tramwajowych na Białołęce.
+- [interpelacja-886](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-886) — poprawy bezpieczeństwa na małej Modlińskiej.
+- [interpelacja-885](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-885) — składowiska odpadów niebezpiecznych na terenie Dzielnicy Praga-Południe.
+- [interpelacja-884](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-884) — aut służbowych w Muzeum Sztuki Nowoczesnej.
+- [interpelacja-883](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-883) — 100 mln dla Muzeum Powstania Warszawskiego.
+- [interpelacja-881](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-881) — harmonogramu uchwalenia miejscowego planu zagospodarowania okolic tzw. Ściany Wschodniej - Część A - rejon Małachowskieg
+- [interpelacja-879](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-jakub-wojciech-interpelacja-nr-879) — nieruchomości przy ul. Grochowskiej 96 w Warszawie.
+- [interpelacja-877](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-877) — hałasu związanego z trasą tramwajową na Wilanów oraz wycinką drzew.
+- [interpelacja-874](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-874) — wymiany wyciągów narciarskich na obiekcie Górka Szczęśliwicka AKTYWNA WARSZAWA.
+- [interpelacja-873](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-873) — podmiotów uprawnionych do finansowego wsparcia niektórych przedsięwzięć mieszkaniowych.
+- [interpelacja-870](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-870) — listów do samorządowców.
+- [interpelacja-869](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-869) — programu "Warszawa chroni".
+- [interpelacja-868](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-868) — nowej szkoły na Kamionku.
+- [interpelacja-867](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-867) — Centr Integracji Cudzoziemców.
+- [zapytanie-865](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-865) — umów zawartych pomiędzy firmą Klavo Sp. z.o.o., a Muzeum Sztuki Nowoczesnej w Warszawie.
+- [interpelacja-861](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-861) — stanu nawierzchni pieszo-rowerowych na Moście Siekierkowskim.
+- [interpelacja-860](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-860) — przedstawienia harmonogramu zaplanowanych prac remontowych dróg w Dzielnicy Ursus m.st. Warszawy na lata 2025-2027.
+- [interpelacja-858](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-858) — powołania rady ds. bezpieczeństwa narodowego.
+- [interpelacja-857](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-857) — planów wprowadzenia systemu recyklomatów na terenie m.st. Warszawy
+- [interpelacja-856](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-856) — liczby i średniej wieku pracowników jednostek organizacyjnych pomocy społecznej.
+- [interpelacja-855](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-855) — wynagrodzeń pracowników jednostek organizacyjnych pomocy społecznej.
+- [interpelacja-854](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-interpelacja-nr-854) — projektu porozumienia w sprawie inwestycji na Woli przy Sołtyka w trybie specustawy.
+- [interpelacja-853](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-interpelacja-nr-853) — niewywiązywania się przez miasto z obowiązku wykupu wywłaszczonej nieruchomości zlokalizowanej na Bemowie.
+- [interpelacja-851](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-851) — grodzonych osiedli w rejonie Pelcowizny i Śliwic.
+- [interpelacja-850](https://bip.warszawa.pl/web/rada-warszawy/-/miekwicz-agnieszka-interpelacja-nr-850) — organizacji systemu zbiórki odpadów tekstylnych w Warszawie.
+- [interpelacja-847](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-847) — kanalizacji w drodze dojazdowej do ul. Jeziorowej.
+- [zapytanie-834](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-834) — zajęcia pasa drogowego przy ul. Bluszczańskiej na potrzeby budowy osiedla Aura Mokotów I i II.
+- [zapytanie-833](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-833) — Raportu powstałego na podstawie porozumienia w sprawie koncepcji utworzenia buspasa aglomeracyjnego na odcinku Łomianki 
+- [interpelacja-845](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-845) — możliwości uiszczenia opłaty gotówką w SPP.
+- [interpelacja-843](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-843) — Muzeum Pamięci Powstania Warszawskiego.
+- [interpelacja-842](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-842) — Collegium Humanum.
+- [interpelacja-840](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-840) — prac związanych z "ZDM View".
+- [interpelacja-839](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-839) — zakupu autobusów z silnikiem diesla.
+- [interpelacja-838](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-838) — przejścia dla pieszych w dzielnicy Wawer.
+- [interpelacja-837](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-837) — stadionu Saramata.
+- [interpelacja-836](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-836) — osiedla Mokotów Sportowy.
+- [interpelacja-835](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-835-duplikuj-1) — usterek smarownic i zwrotnic tramwaju do Wilanowa, powodujących uciążliwy hałas.
+- [interpelacja-832](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-832) — dostawców posiłków zamawianych przez internet korzystających z rowerów elektrycznych.
+- [interpelacja-830](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-830) — liczby pojazdów świadczących w Warszawie usługi przewozu osób w systemie zamówień przez aplikację.
+- [interpelacja-828](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-828) — ulic uznanych przez stołecznych policjantów za szczególnie niebezpieczne dla pieszych.
+- [interpelacja-827](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-827) — terminu ukończenia prac budowlanych w Ogrodzie Jordanowskim przy ul. Szarej.
+- [zapytanie-826](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-826) — zużywanych plastikowych i metalowych materiałów biurowych w Urzędzie m.st. Warszawy w latach 2021-2024 oraz ilości zużyt
+- [interpelacja-824](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-824) — podmiotów uprawnionych do finansowego wsparcia niektórych przedsięwzięć mieszkaniowych.
+- [interpelacja-819](https://bip.warszawa.pl/web/rada-warszawy/-/miekwicz-agnieszka-interpelacja-nr-819) — rygorystycznego stosowania norm ochrony niektórych aspektów wrażliwego interesu ekonomicznego w zamówieniach publicznych
+- [interpelacja-818](https://bip.warszawa.pl/web/rada-warszawy/-/miekwicz-agnieszka-interpelacja-nr-818) — działań edukacyjnych w zakresie obrony cywilnej prowadzonych przez m.st. Warszawę.
+- [interpelacja-817](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-817) — delegacji służbowych Prezydenta m.st. Warszawy.
+- [interpelacja-816](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-815-duplikuj-1) — odpowiedzi na interpelację 776.
+- [interpelacja-815](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-815) — budowy hospicjum na terenie Pragi-Południe.
+- [interpelacja-814](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-814) — przywrócenia funkcjonowania wind na kładce zlokalizowanej przy pętli tramwajowej Gocławek.
+- [interpelacja-813](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-813) — obecności urządzeń transportu osobistego w przestrzeni miejskiej.
+- [interpelacja-812](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-812) — dopuszczenia w umowach na wywóz śmieci możliwości obsługi podziemnych i półpodziemnych pojemników na odpady.
+- [interpelacja-811](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-811) — remontu trasy Łazienkowskiej.
+- [interpelacja-810](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-810) — odstrzału dzików na terenie m.st. Warszawy.
+- [interpelacja-809](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-809) — liczby wniosków o tzw. WZ-tki.
+- [interpelacja-807](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-807) — oznaczania interpelacji radnych.
+- [interpelacja-806](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-806) — widoczności pomnika Ignacego Daszyńskiego.
+- [interpelacja-805](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-805) — wpływu wyroku Trybunału Konstytucyjnego na Gminną Ewidencję Budynków w Warszawie.
+- [interpelacja-804](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-804) — odradzania się mafii taksówkowych w okolicy warszawskich dworców.
+- [interpelacja-802](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-802) — kosztów oraz obecnego i docelowego przeznaczenia aplikacji Mezzo wykorzystywanej do zarządzania nieruchomościami.
+- [interpelacja-801](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-801) — działań Urzędu m.st. Warszawy wobec zatrucia Kanału Wawerskiego przez oczyszczalnię "Cyraneczka".
+- [interpelacja-800](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-800) — możliwości oddawania drobnych tekstyliów w MPSZOK-ach.
+- [interpelacja-799](https://bip.warszawa.pl/web/rada-warszawy/-/gierzynska-kierwinska-agnieszka-interpelacja-nr-799) — aneksowania umowy najmu.
+- [interpelacja-798](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-798) — drewnianych krzyży na Kopcu Powstania Warszawskiego.
+- [interpelacja-795](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-795) — harmonogramu uchwalenia miejscowego planu zagospodarowania obszaru Miasto-Ogród-Sadyba część IIa i IIb.
+- [interpelacja-793](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-793) — agitacji wyborczej na terenie Urzędu m.st. Warszawy.
+- [interpelacja-792](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-792) — wydatków na szkolenia dla miejskich urzędników.
+- [interpelacja-789](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-789) — utworzenia Punktu Obsługi Pasażera ZTM na terenie dzielnicy Białołęka.
+- [interpelacja-788](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-788) — uchwały dotyczącej kosztów przejazdów taksówkami oraz likwidacji postojów taksówek.
+- [interpelacja-783](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-783) — przebudowy układu drogowego w rejonie Starych Powązek w wyniku porozumienia z deweloperem.
+- [interpelacja-782](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-782) — przywrócenia punktów obslugi pasażera ZTM na terenie Żoliborza (przynajmniej jednego)
+- [zapytanie-776](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-zapytanie-nr-776) — audytu poprawnej segregacji odpadów na terenie m.st. Warszawy.
+- [interpelacja-775](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-774-duplikuj-1) — pożarów warszawskich autobusów w 2024 roku.
+- [interpelacja-774](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-774) — braku odpowiedzi na interpelacje nr 265, 440, 522 i 589.
+- [interpelacja-773](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-773) — finansowania przez Urząd m.st. Warszawy dyplomów na uczelni Collegium Humanum.
+- [interpelacja-771](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-771) — informowaniu o dostępności wind na stacjach metra przez portale informacyjne m.st. Warszawy.
+- [zapytanie-769](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-zapytanie-nr-769) — kanalizacji ul. Przewodowej.
+- [interpelacja-768](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-768) — bazgrołów na moście Poniatowskiego.
+- [interpelacja-763](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-763) — nadzoru nad inwestycją Ursynów 22 oraz rewitalizacją chodników i trawników po zakończeniu budowy.
+- [interpelacja-762](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-762) — odpowiedzi na interpelację nr 562 dotyczącą dewastacji natolińskiego kanału przez dewelopera osiedla na Wilanowie.
+- [interpelacja-760](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-760) — zaniedbań w zakresie odśnieżania chodników.
+- [interpelacja-759](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-759) — nierealistycznych rozkładów jazdy komunikacji miejskiej.
+- [interpelacja-758](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-758) — nielegalnej reklamy wielkoformatowej w pobliżu Metra Świętokrzyska.
+- [interpelacja-756](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-756) — wersji językowych komunikatów nadawczych w Metrze Warszawskim.
+- [interpelacja-754](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-754) — prac projektowych węzła "Janickiego" na Bielanach w związku z planowaną budową Trasy S7 i jej połączeniem z trasą Mostu 
+- [interpelacja-751](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-751) — przygotowania m.st. Warszawy do nowego systemu odbioru zużytych tekstyliów.
+- [interpelacja-750](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-750) — utworzenia nowego przystanku tramwajowego "Konopacka".
+- [interpelacja-749](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-749) — budowy parkingu P&R przy stacji metra Bródno.
+- [interpelacja-748](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-748) — kontroli legalności działań firmy Real Management, która zakopała staw bobrowy w Wilanowie.
+- [interpelacja-747](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-747) — dodania do aplikacji 19115 zakładki "Chodniki".
+- [interpelacja-744](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-744) — pożarów autobusów.
+- [interpelacja-743](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-743) — interpelacji numer 277.
+- [interpelacja-742](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-742) — doprecyzowania odpowiedzi udzielonych na interpelację nr 543 dot. stacji rowerów miejskich na Wilanowie.
+- [interpelacja-739](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-739) — PSZOK na Ursynowie.
+- [interpelacja-738](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-738) — uporządkowania terenu wokół pomnika Ignacego Daszyńskiego /dot. int. 193 i 277/.
+- [interpelacja-737](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-737) — wykorzystywania samochodów osobowych przez burmistrzów i zastępców burmistrzów dzielnic m.st. Warszawy oraz udzielanych 
+- [interpelacja-736](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-736) — prac nad projektem planu ogólnego dla m.st. Warszawy.
+- [interpelacja-735](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-735) — liczby wydanych decyzji o warunkach zabudowy oraz pozwoleń na budowę w latach 2022-2024.
+- [interpelacja-734](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-734) — liczby członków zarządów szpitali prowadzonych przez m.st. Warszawa posiadających dyplom wydany przez Collegium Humanum.
+- [interpelacja-733](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-733) — liczby członków rad nadzorczych i zarządów spółek miejskich posiadających dyplom wydany przez Collegium Humanum.
+- [interpelacja-732](https://bip.warszawa.pl/web/rada-warszawy/-/herbich-tomasz-interpelacja-nr-732) — potencjalnych kosztów mpzp uchwalonych w latach 2023-2024.
+- [interpelacja-731](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-731) — wniosku Warszawskiej Fundacji na rzecz Osób Niepełnosprawnych Intelektualnie "Postaw na nas".
+- [interpelacja-730](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-730) — egzaminu dla współpracowników (Collegium Humanum).
+- [interpelacja-727](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-727) — analizy przyczyn opóźnień w regularnym kursowaniu linii autobusowych 116 i 122.
+- [interpelacja-726](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-726) — terminu aktualizacji stawek opłat dla klubów sportowych organizujących szkolenie dzieci i młodzieży.
+- [interpelacja-724](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-724) — kampanii informacyjnej dotyczącej ogólnie dostępnych miejsc parkingowych w garażach podziemnych w centrum Warszawy.
+- [interpelacja-723](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-723) — połączenia rowerowego z gminą Łomianki.
+- [interpelacja-720](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-720) — awarii technicznych linii metra M1.
+- [interpelacja-718](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-718) — tzw. bazarku na pętli w dzielnicy Ursynów.
+- [interpelacja-717](https://bip.warszawa.pl/web/rada-warszawy/-/miekwicz-agnieszka-interpelacja-nr-717) — działań m.st. Warszawy, dążących do uzyskania jak największej puli środków z komponentu Efektywność, dostępność i jakość
+- [interpelacja-715](https://bip.warszawa.pl/web/rada-warszawy/-/szyszko-piotr-interpelacja-nr-715) — lokalu dla "Ostatniego Pokolenia".
+- [zapytanie-714](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-714) — zatrudnienia pracowników Muzeum Sztuki Nowoczesnej przez outsourcingową firmę.
+- [interpelacja-713](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-713) — kosztów eksploatacji bramek w metrze.
+- [interpelacja-712](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-712) — możliwości lokalizacji dodatkowych fotoradarów i odcinkowych pomiarów prędkości na terenie m.st. Warszawy.
+- [interpelacja-711](https://bip.warszawa.pl/web/rada-warszawy/-/krolak-renata-interpelacja-nr-711) — możliwości lokalizacji dodatkowych fotoradarów i odcinkowych pomiarów prędkości na terenie m.st. Warszawy.
+- [interpelacja-709](https://bip.warszawa.pl/web/rada-warszawy/-/szymborska-michalina-interpelacja-nr-709) — zapewnienia bezpieczeństwa i higieny pracy w MZA.
+- [interpelacja-708](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-708) — umieszczania mieszkańców w DPS
+- [interpelacja-707](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-707) — zmiany kursowania linii autobusowej numer 102.
+- [interpelacja-706](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-706) — zmiany wzoru cyfr używanych do oznaczania numerów taborowych na pojazdach Tramwajów Warszawskich.
+- [interpelacja-704](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-704) — przygotowania w aplikacji 19115 zakładki do obywatelskiej interwencji dotyczącej nośników reklamowych w przestrzeni publ
+- [interpelacja-703](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-interpelacja-nr-703) — dodania do aplikacji 19115 zakładki "Chodniki".
+- [interpelacja-700](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-700) — przeznaczenia przestrzeni miejskiej na mural upamiętniający powstanie Niezależnego Zrzeszenia Studentów.
+- [interpelacja-699](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-joanna-interpelacja-nr-699) — przedłużenia II linii metra do dzielnicy Ursus.
+- [interpelacja-696](https://bip.warszawa.pl/web/rada-warszawy/-/wereszczynska-grazyna-interpelacja-nr-696) — dostępności Pałacu Kultury i Nauki, jako budynku użyteczności publicznej.
+- [interpelacja-694](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-694) — budowy hospicjum na terenie Pragi-Południe
+- [zapytanie-688](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-zapytanie-nr-688) — liczby miejsc w publicznych szkołach podstawowych.
+- [zapytanie-687](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-zapytanie-nr-687) — liczby uczniów rozpoczynających naukę w szkołach podstawowych.
+- [interpelacja-692](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-692) — zmian w taborze Zarządu Transportu Miejskiego w 2025 r.
+- [interpelacja-691](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-691) — liczby uczniów w publicznych szkołach podstawowych i ponadpodstawowych.
+- [interpelacja-690](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-690) — nauki w systemie zmianowym w publicznych szkołach ponadpodstawowych.
+- [interpelacja-689](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-689) — nauki w systemie zmianowym w publicznych szkołach podstawowych.
+- [zapytanie-683](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-683) — zamykania kładki pieszo-rowerowej.
+- [zapytanie-682](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-682) — terminów wyborów rad osiedli.
+- [interpelacja-686](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-686) — zwiększenia liczby miejsc parkingowych na Starym Mieście i w jego najbliższej okolicy.
+- [interpelacja-680](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-680) — działania i wdrożenia aplikacji RESQL w warszawskich szkołach.
+- [interpelacja-679](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-679) — warunków pracy osób zatrudnionych jako Pan/Pani Stopek.
+- [interpelacja-677](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-joanna-interpelacja-nr-677) — organizacji kampanii edukacyjnej "Wylogowana Warszawa" podczas Warszawskiej Akcji "Zima w Mieście " 2025.
+- [interpelacja-676](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-676) — reklam w komunikacji miejskiej i infrastrukturze towarzyszącej.
+- [interpelacja-673](https://bip.warszawa.pl/web/rada-warszawy/-/zebrowska-alicja-interpelacja-nr-673) — programu przygotowania m.st. Warszawy do działania w warunkach kryzysu "Warszawa chroni".
+- [interpelacja-670](https://bip.warszawa.pl/web/rada-warszawy/-/zebrowska-alicja-interpelacja-nr-670) — zadłużenia warszawskich szpitali.
+- [interpelacja-669](https://bip.warszawa.pl/web/rada-warszawy/-/zebrowska-alicja-interpelacja-nr-669) — nadwykonań w warszawskich szpitalach
+- [interpelacja-668](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-668) — dalszych problemów z wykańczaniem lokalnego handlu i usług.
+- [interpelacja-667](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-667) — problemów z hałasem spowodowanym przez tramwaje.
+- [interpelacja-666](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-666) — problemów z nieodpowiednimi materiałami wykorzystywanymi do budowy chodników w Warszawie.
+- [interpelacja-665](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-665) — problemów z bezdomnymi w m.st. Warszawie.
+- [interpelacja-664](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-664) — problemów z dostępnością komunikacji miejskiej dla osób z niepełnosprawnością.
+- [interpelacja-663](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-663) — problemów z dostępnością urzędów i instytucji miejskich dla osób z niepełnosprawnościami.
+- [interpelacja-662](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-662) — problemów z dostępnością komunikacji miejskiej dla osób z niepełnosprawnością.
+- [interpelacja-659](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-659) — protestów aktywistów miejskich.
+- [interpelacja-658](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-658) — oferty biletowej ZTM.
+- [interpelacja-657](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-657) — hali widowiskowo-sportowej.
+- [interpelacja-656](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-656) — przyczyn zamawiania materiałów promocyjnych przez miejskie biura oraz ich kosztów.
+- [interpelacja-655](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-655) — darmowych przejazdów dla uczestników warszawskich maratonów.
+- [interpelacja-651](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-651) — przejęcia przez Miasto zadań Wojewódzkiego Konserwatora Zabytków.
+- [interpelacja-650](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-650) — udziału w spotkaniach, delegacji służbowych oraz urlopu.
+- [interpelacja-649](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-649) — odpowiedzi na interpelacje nr 482 dotyczącą SCT.
+- [interpelacja-648](https://bip.warszawa.pl/web/rada-warszawy/-/socha-barbara-interpelacja-nr-648) — osób zakażonych HIV/chorych na AIDS.
+- [interpelacja-646](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-646) — oznakowania stacji Veturilo w systemie informacji na stacjach metra.
+- [interpelacja-644](https://bip.warszawa.pl/web/rada-warszawy/-/mlynarek-christian-interpelacja-nr-644) — inwestycji "Grójecka/Banacha" realizowanej przez TBS Warszawa Południe sp. z o.o.
+- [interpelacja-643](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-643) — udzielenia pomocy mieszkaniowej z zasobu komunalnego.
+- [interpelacja-641](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-641) — mpzp dla Odolan.
+- [interpelacja-640](https://bip.warszawa.pl/web/rada-warszawy/-/szymborska-michalina-interpelacja-nr-640) — poparcia inicjatywy upamiętnienia ofiar ludobójstwa dokonanego przez ukraińskich nacjonalistów.
+- [interpelacja-639](https://bip.warszawa.pl/web/rada-warszawy/-/niewitecka-renata-interpelacja-nr-639) — inwestycji spółki PGNiG Termika
+- [interpelacja-638](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-638) — odmowy przedłużenia umowy dla Centrum w Ruchu przez władzę Dzielnicy Wawer.
+- [interpelacja-637](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-637) — przygotowania do zmian związanych z nowelizacją ustawy o elektromobilności i paliwach alternatywnych.
+- [interpelacja-635](https://bip.warszawa.pl/web/rada-warszawy/-/cieslikowski-jacek-interpelacja-nr-635) — zabytkowego budynku piekarni Teodora Rajcherta.
+- [interpelacja-632](https://bip.warszawa.pl/web/rada-warszawy/-/szymborska-michalina-interpelacja-nr-632) — rozliczenia przekazanych środków Fundacji Polskie Forum Migracyjne.
+- [interpelacja-631](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-631) — wadliwie naliczonej kary za rzekomy brak opłaty parkingowej.
+- [interpelacja-630](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-630) — problemów ze smogiem na Mokotowie.
+- [interpelacja-629](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-629) — problemów mieszkańców Śródmieścia, Mokotowa i Wilanowa pokrzywdzonych przez budowę linii tramwajowej.
+- [interpelacja-628](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-628) — likwidacji targowisk w Warszawie.
+- [interpelacja-627](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-627) — finansowania przez Urząd m.st. Warszawy studiów Collegium Humanum.
+- [interpelacja-626](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-626) — nakładów Warszawy na wsparcie policji w latach 2022-październik 2024
+- [interpelacja-625](https://bip.warszawa.pl/web/rada-warszawy/-/auksel-sekutowicz-anna-interpelacja-nr-625) — włączenia fizjoterapii uroginekologicznej do systemu opieki zdrowotnej w Warszawie.
+- [interpelacja-622](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-joanna-interpelacja-nr-622) — remontu i przebudowy kładki na perony PKP Warszawa Gołąbki.
+- [zapytanie-608](https://bip.warszawa.pl/web/rada-warszawy/-/szyszko-piotr-zapytanie-nr-608) — ilości nasadzenia drzew na terenach miejskich, z wyłączeniem obszarów zarządzanych przez Lasy Miejskie.
+- [interpelacja-621](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-621) — odpowiedzi na interpelacje nr 532, 528, 330, 327 oraz niezwłocznej odpowiedzi na ww. pisma.
+- [interpelacja-620](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-620) — czyszczenie kładki Pieszo-Rowerowej.
+- [interpelacja-619](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-619) — odśnieżania ulic m.st. Warszawy.
+- [interpelacja-618](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-618) — modernizacja ulic w projekcie Nowe Centrum Warszawy.
+- [interpelacja-617](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-617) — uruchomienie linii Tramwajowej na Wilanów.
+- [interpelacja-616](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-616) — Piekarni Rajcherta.
+- [interpelacja-615](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-615) — braków kadrowych w szkolnictwie w m.st. Warszawa.
+- [interpelacja-613](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-613) — wydatków z kart służbowych.
+- [interpelacja-612](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-612) — urlopu wypoczynkowego Prezydenta m.st. Warszawy.
+- [interpelacja-611](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-611) — przyłączeń w zasobie komunalnym.
+- [interpelacja-610](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-610) — budowy lokali komunalnych oraz TBS
+- [interpelacja-609](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-609) — pustostanów w m.st. Warszawa.
+- [interpelacja-607](https://bip.warszawa.pl/web/rada-warszawy/-/szyszko-piotr-interpelacja-nr-607) — miejscowego planu zagospodarowania przestrzennego rejonu ulic 1 Praskiego Pułku, Mazowieckiej i Traktu Brzeskiego w Dzie
+- [interpelacja-603](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-603) — kosztów obsługi prawnej Urzędu m.st. Warszawy i jednostek podrzędnych.
+- [interpelacja-602](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-602) — kosztów ponoszonych przez Urząd m.st. Warszawy na wydawanie i druk wydawnictw własnych, prowadzenie portali internetowyc
+- [interpelacja-601](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-601) — zmian zatrudnienia w Urzędzie m.st. Warszawy.
+- [interpelacja-600](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-600) — warunków i kosztów używania telefonów i mobilnego sprzętu służbowego przez władze m.st. Warszawy.
+- [interpelacja-599](https://bip.warszawa.pl/web/rada-warszawy/-/kasztelan-jolanta-interpelacja-nr-599) — inwazji słupków instalowanych na chodnikach Warszawy.
+- [interpelacja-598](https://bip.warszawa.pl/web/rada-warszawy/-/kasztelan-jolanta-interpelacja-nr-598) — nakładów na usuwanie barier architektonicznych dla niepełnosprawnych jak i matek z dziećmi.
+- [interpelacja-596](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-596) — problemów z hałasem w Dzielnicy Targówek.
+- [interpelacja-595](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-595-nr-594-1) — nieodpowiedniej temperatury w środkach komunikacji miejskiej.
+- [interpelacja-594](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-594) — realizacji w Warszawie "Deklaracji LGBT+".
+- [interpelacja-593](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-593) — problemów z parkowaniem w Dzielnicy Mokotów.
+- [interpelacja-592](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-592) — kontrowersyjnych ulotek dotyczących bezpieczeństwa kobiet.
+- [interpelacja-591](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-591) — włamań na Ursynowie.
+- [interpelacja-590](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-590) — kosztu czyszczenia kładki pieszo-rowerowej.
+- [interpelacja-588](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-588) — napisu MULTIKINO z ursynowskiego zamkniętego kina.
+- [interpelacja-586](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-586) — oświetlenia witryny sklepu przy ulicy Łukowskiej.
+- [interpelacja-584](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-584) — budowy wodociągów w Dzielnicy Wawer, w okolicy kanału Wawerskiego.
+- [interpelacja-583](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-583) — otwarcia biblioteki i miejsca spotkań w wolnym lokalu na stacji metra Bemowo.
+- [interpelacja-581](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-581) — uwzględnienia problematyki hałasu w Barometrze Warszawskim.
+- [interpelacja-579](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-579) — ujednolicenia nazw przystanków ulokowanych przy budynkach Urzędów Dzielnic.
+- [interpelacja-576](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-576) — wydawania abonamentów mieszkańca w SPPN w obiektach masowego zameldowania.
+- [interpelacja-575](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-575) — zachowania unikatowego wzoru cyfr używanego do oznaczenia tramwajów - tzw. numerów taborowych na tramwajach.
+- [interpelacja-572](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-572) — zmian komunikacji związanych z uruchomieniem tramwaju na Wilanowie.
+- [interpelacja-578](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-578) — Sali Darwin w UCK "Alternatywy".
+- [interpelacja-568](https://bip.warszawa.pl/web/rada-warszawy/-/malinowska-grupinska-ewa-dorota-interpelacja-nr-568) — przeglądu oświetlenia w warszawskich parkach.
+- [zapytanie-566](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-566) — liczby niewynajętych lokali użytkowych na terenie m.st. Warszawy.
+- [interpelacja-565](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-565) — zapisów w statucie LO im. Marii Curie-Skłodowskiej.
+- [interpelacja-562](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-562) — dewastacji natolińskiego kanału przez dewelopera osiedla na Wilanowie.
+- [zapytanie-558](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-zapytanie-nr-558) — selektywnej zbiórki odpadów na cmentarzach komunalnych.
+- [zapytanie-557](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-zapytanie-nr-557) — odpowiedzi na interpelację numer 242.
+- [zapytanie-556](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-zapytanie-nr-556) — przepełnienia tramwajów na linii nr 9.
+- [zapytanie-555](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-zapytanie-nr-555) — dostępności diety roślinnej w warszawskich placówkach edukacyjnych - uzupełnienie do interpelacji nr 474.
+- [zapytanie-554](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-zapytanie-nr-554) — plebiscytu "Warszawiaka roku".
+- [interpelacja-552](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-552) — informacji w sprawie systemu wspomagania dla tramwajów.
+- [interpelacja-550](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-550) — odpowiedzi na interpelację nr 189 dotyczącą komfortu w czasie podróży komunikacją latem (ubrania kierowców).
+- [zapytanie-549](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-549) — liczby zgłoszonych nielegalnych reklam na terenie m.st. Warszawy.
+- [zapytanie-535](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-535) — ostatniej kontroli Archiwum Państwowego w Urzędzie m.st. Warszawy.
+- [zapytanie-534](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-534) — miejskich standardów szyldów dla lokali miejskich opr. badawczo-projektowe Stowarzyszenia Kulturotwórczego Miastodwa dla
+- [interpelacja-546](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-546) — dostępności karetek w Wilanowie.
+- [interpelacja-545](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-545) — możliwości budowy P&R na Wilanowie.
+- [interpelacja-544](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-544) — renowacji zabytków Morysina.
+- [interpelacja-543](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-543) — rowerów miejskich w Wilanowie.
+- [interpelacja-542](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-542) — przywrócenia Urzędu Stanu Cywilnego w Wilanowie.
+- [interpelacja-541](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-541) — pilnego remontu drogi rowerowej na Moście Siekierkowskim.
+- [interpelacja-536](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-536) — wprowadzenia jasnych zasad przewozu rowerów w miejskich autobusach.
+- [interpelacja-533](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-533) — wsparcia akademii piłkarskiej Escola Varsovia dla jej dalszego funkcjonowania na terenie przy ul. Flaminga 2.
+- [zapytanie-520](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-520) — doprecyzowania planów EC Siekierki na następne dwadzieścia lat i ich wpływu na otoczenie.
+- [interpelacja-532](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-532) — terenów zalewowych.
+- [interpelacja-531](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-531) — 100 mln zł na rozbudowę Muzeum Powstania Warszawskiego.
+- [interpelacja-529](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-529) — budowy drogi przez dewelopera.
+- [interpelacja-525](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-525) — doprecyzowania interpelacji nr 105.
+- [interpelacja-524](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-524) — kolejnej wizyty w USA.
+- [interpelacja-523](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-523) — Bazaru Szembeka.
+- [interpelacja-518](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-518) — stanu uzgodnień pomiędzy m.st. Warszawa a Rządem RP ws. planów organizacji Olimpiady.
+- [interpelacja-517](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-517) — limitów ubezpieczenia m. st. Warszawy i jednostek zależnych z tytułu zagrożeń zdarzeniami losowymi.
+- [interpelacja-516](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-516) — warunków i kosztów używania aut służbowych przez władze m.st. Warszawy.
+- [interpelacja-515](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-515) — kosztów dopłaty do czynszu.
+- [interpelacja-512](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-512) — informacji na temat dostępności wind na stronach m.st. Warszawy.
+- [interpelacja-511](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-511) — przebiegu obwodnicy w dzielnicy Wesoła.
+- [interpelacja-509](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-509) — umieszczenia dodatkowych elektronicznych tablic Systemu Informacji Pasażerskiej na wybranych stacjach pierwszej i drugie
+- [interpelacja-507](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-507) — przyszłości budynków usługowych za kamienicą Inżynierska 6.
+- [interpelacja-506](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-506) — możliwości wyznaczenia bezpiecznej drogi rowerowej na Moście Poniatowskiego.
+- [interpelacja-504](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-504) — prywatnych płatnych parkingów w Warszawie.
+- [interpelacja-503](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-503) — klimatyzacji w komunikacji miejskiej jesienią i zimą.
+- [interpelacja-502](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-502) — zminimalizowania uciążliwości akustycznych spowodowanych przez przemysłowe agregaty chłodnicze należących do Toru Łyżwia
+- [interpelacja-501](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-501) — parkujących samochodów na terenie zielonym Parku Mauzoleum Żołnierzy Radzieckich.
+- [zapytanie-493](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-zapytanie-nr-493) — udostępnienia umów użytkowania wieczystego zawartych z Archidiecezją Warszawską Kościoła Rzymskokatolickiego z siedzibą 
+- [zapytanie-492](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-zapytanie-nr-492) — kobiet w kryzysie bezdomności żyjących na terenie m.st. Warszawy.
+- [interpelacja-491](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-491) — mieszkania komunalnego
+- [interpelacja-490](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-490) — kobiet w kryzysie bezdomności. Prośba o doprecyzowanie odpowiedzi.
+- [zapytanie-489](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-489) — nieruchomości gruntowych będących własnością m.st. Warszawy wystawionych, przygotowanych i planowanych do sprzedaży na t
+- [interpelacja-487](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-487) — aplikowania o środki z KPO w ramach Inwestycji B1.1.4 KPO.
+- [interpelacja-486](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-486) — korzystania lub zamiaru skorzystania z środków z programu Fundusze Europejskie dla Rozwoju Społecznego 2021-2027.
+- [interpelacja-485](https://bip.warszawa.pl/web/rada-warszawy/-/socha-barbara-interpelacja-nr-485) — dostępności obiektów kultury, sportu, rekreacji i innych dla rodzin wielodzietnych.
+- [interpelacja-484](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-484) — obsługi Karty Dużej Rodziny w Dzielnicy Targówek.
+- [interpelacja-483](https://bip.warszawa.pl/web/rada-warszawy/-/klub-radnych-interpelacja-nr-483) — sytuacji Kina Luna
+- [interpelacja-482](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-482) — uprawnienia do wjazdu do Strefy Czystego Transportu dla mieszkańców , którzy nie są podatnikami podatku dochodowego od o
+- [interpelacja-480](https://bip.warszawa.pl/web/rada-warszawy/-/klub-radnych-interpelacja-nr-480) — działań mających na celi wsparcie funkcjonariuszy Straży Miejskiej.
+- [interpelacja-479](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-479) — transparentnego komunikowania płac w ofertach jednostek miejskich.
+- [interpelacja-478](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-478) — wykorzystania w Warszawie tramwajów modelu 105N.
+- [interpelacja-469](https://bip.warszawa.pl/web/rada-warszawy/-/frackowiak-filip-interpelacja-nr-469) — statystyk mandatów karnych wystawionych za spożywanie alkoholu w miejscach niedozwolonych w latach 2018-2024
+- [interpelacja-466](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-466) — możliwości rozszerzenia zajęć pływania w ramach lekcji wychowania fizycznego dla uczniów szkół podstawowych.
+- [interpelacja-465](https://bip.warszawa.pl/web/rada-warszawy/-/gogol-magdalena-interpelacja-nr-465) — informacji na temat ewentualnych procedur administracyjnych toczących się na terenie Fortu Chrzanów.
+- [interpelacja-464](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-464) — przekierowania linii autobusowej nr 201.
+- [interpelacja-461](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-461) — dostępności działek na terenie Dzielnicy Bemowo.
+- [interpelacja-460](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-460) — rozpoczęcia prac nad miejscowym planem zagospodarowania przestrzennego dla Jelonek Północnych.
+- [interpelacja-457](https://bip.warszawa.pl/web/rada-warszawy/-/matejka-michal-interpelacja-nr-457) — upamiętnienia Henryka i Ludwiki Wujców.
+- [interpelacja-476](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-interpelacja-nr-476) — niedotrzymania ustawowego terminu odpowiedzi na interpelacje.
+- [interpelacja-475](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-interpelacja-nr-475) — konkursów na projekty zadaszeń wejść do stacji na południowym odcinku linii metra M1.
+- [interpelacja-474](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-474) — obiadów bez produktów odzwierzęcych w warszawskich szkołach.
+- [interpelacja-473](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-473) — niebezpiecznej sytuacji w tramwaju linii nr 20.
+- [interpelacja-472](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-472) — dostępności orlików dla mieszkańców i mieszkanek Warszawy.
+- [interpelacja-471](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-471) — odpowiedzi na interpelację nr 143.
+- [interpelacja-450](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-450) — systemu alarmowania na Białołęce.
+- [interpelacja-447](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-447) — malowania oznakowania na ulicach Białołęki.
+- [interpelacja-444](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-444) — stanu realizacji osiedla mieszkań komunalnych na Okęciu, na miejscu dawnej rozlewni win Warsowin.
+- [interpelacja-443](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-interpelacja-nr-443) — zasadności wydatkowania środków publicznych na wynajem, instalację i obsługę przenośnych sanitariatów podczas imprezy "P
+- [interpelacja-441](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-441) — dostępności Domów Samotnej Matki w Warszawie dla dzieci z niepełnosprawnościami.
+- [interpelacja-440](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-440) — odpowiedzi na interpelację nr 299.
+- [interpelacja-439](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-439) — UrsynLab - prośba o uściślenie odpowiedzi
+- [interpelacja-438](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-438) — wymiany listew na stacjach metra.
+- [interpelacja-435](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-435) — odpowiedzi na interpelację nr 346 w zakresie informacji dotyczącej liczby osób oczekujących na lokal w ramach TBS w rozb
+- [interpelacja-434](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-434) — par.14. Zarządzenia nr 1294/2022 Prezydenta m.st. Warszawy z dnia 4 sierpnia 2022 roku.
+- [interpelacja-433](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-433) — polowań zbiorowych na terenie m.st. Warszawy.
+- [interpelacja-432](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-432) — informacji na stronie Kompleksowy System Rekrutacji do placówek wychowania pozaszkolnego.
+- [interpelacja-429](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-429) — ochrony kasztanowca przed Muzeum Sztuki Nowoczesnej.
+- [interpelacja-428](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-428) — upamiętnienia sokoła Franka, byłego mieszkańca Pałacu Kultury i Nauki w Warszawie.
+- [interpelacja-427](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-427) — zmniejszenia uciążliwości nocnych dostaw do Galerii Wileńska
+- [interpelacja-426](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-426) — realizacji w Warszawie programu "Lokal za remont".
+- [interpelacja-423](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-423) — audytu węzłów przesiadkowych komunikacji miejskiej.
+- [interpelacja-421](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-421) — prac nad planem ogólnym i hal pneumatycznych (balonów) na szkolnych boiskach na Żoliborzu.
+- [interpelacja-553](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-553) — poprawy kursowania komunikacji autobusowej wschodniej obszaru Białołęki.
+- [interpelacja-419](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-419) — pilnej interwencji dotyczącej parkowania wokół budynków SGGW.
+- [interpelacja-413](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-413) — płatnej współpracy z prasą.
+- [interpelacja-410](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-410) — wprowadzenia w Warszawie nocnego burmistrza.
+- [interpelacja-407](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-407) — najmu krótkoterminowego w Warszawie.
+- [interpelacja-406](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-406) — Miejskiego Zespołu ds.. Orzekania o Niepełnosprawności.
+- [interpelacja-405](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-405) — kanalizacji przy osiedlu "Willa Ursynów"
+- [interpelacja-402](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-402) — wsparcia kobiet w kryzysie bezdomności.
+- [interpelacja-400](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-400) — wypracowania wzoru elementu małej architektury zabezpieczającego pnie drzew oraz niską roślinność.
+- [interpelacja-398](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-398) — ograniczenia hałasu lotniczego z awionetek przelatujących nad terenami mieszkalnymi.
+- [interpelacja-397](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-397) — bezpieczeństwa przejść dla pieszych w Dzielnicy Targówek.
+- [interpelacja-396](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-396) — problemów z naliczaniem kosztów wody oraz pluskiew w bloku mieszkanki Śródmieścia.
+- [interpelacja-395](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-395) — uczniów obcokrajowców w warszawskich szkołach.
+- [interpelacja-393](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-393) — kontynuacji działalności UrsynLab.
+- [interpelacja-391](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-391) — dobrostanu psów na Zawadach.
+- [interpelacja-390](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-390) — danych dotyczących warszawskiej edukacji.
+- [interpelacja-389](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-389) — zakresu kontroli w Oczyszczalni Ścieków Cyraneczka.
+- [interpelacja-388](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-388) — chodnika oraz pasa zieleni wzdłuż Traktu Lubelskiego na odcinku Płowiecka-Klimontowska.
+- [interpelacja-387](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-387) — kontroli jakości ścieku oczyszczonego z Oczyszczalni Cyraneczka.
+- [interpelacja-386](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-386) — hałasu z Południowej Obwodnicy Warszawy.
+- [interpelacja-385](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-385) — lokalizacji targowiska na granicy dzielnic Ursus i Włochy.
+- [interpelacja-382](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-382) — naruszenia artykułu 25 Konstytucji RP oraz Zarządzenia Prezydenta Warszawy z 8 maja przez Burmistrza Dzielnicy Ursynów.
+- [interpelacja-381](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-381) — dojścia do żłobka przy ul. Jałtyńskiej.
+- [interpelacja-380](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-joanna-interpelacja-nr-380) — udzielenia informacji odnośnie przeprowadzonej kampanii "Odłóż smartfon i żyj" oraz jej wpływu na bezpieczeństwo pieszyc
+- [interpelacja-372](https://bip.warszawa.pl/web/rada-warszawy/-/cieslikowski-jacek-interpelacja-nr-372) — zajezdni tramwajowej Annopol.
+- [interpelacja-371](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-371) — uciążliwego hałasu na Odolanach.
+- [interpelacja-370](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-370) — kończących się umów z operatorami WTP.
+- [interpelacja-369](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-369) — stosowania umów cywilnoprawnych w umowach z operatorami WTP.
+- [interpelacja-368](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-368) — zakończenia umowy z operatorem Michalczewski.
+- [interpelacja-367](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-367) — transakcji z byłym operatorem WTP Michalczewski.
+- [interpelacja-366](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-365-duplikuj-1) — zmian kosztów operacyjnych Tramwajów Warszawskich w związku z otwarciem nowych tras.
+- [interpelacja-365](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-365) — podniesienia dodatku funkcyjnego dla wychowawców klas w warszawskich placówkach edukacyjnych.
+- [interpelacja-363](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-interpelacja-nr-363) — udostępnienia umów użytkowania wieczystego zawartych z Archidiecezją Warszawską.
+- [interpelacja-362](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-361-duplikuj-1) — umowy z archidiecezją warszawską dotyczącej działki zlokalizowanej przy Obrońców Tobruku 48 w świetle odpowiedzi udzielo
+- [interpelacja-361](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-361) — Środowiskowego Domu Pomocy w Wilanowie.
+- [interpelacja-360](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-359-duplikuj-1) — oświetlenia Bulwaru Zbigniewa Religi.
+- [interpelacja-378](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-378) — stosowania Ustawy o zbywaniu nieruchomości z rozliczeniem "lokal za grunt" w Warszawie.
+- [interpelacja-376](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-376) — kontroli realizowanych przez Prezydenta m.st. Warszawy.
+- [interpelacja-375](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-375) — opóźnienia inwestycji "Tramwaj na Wilanów".
+- [interpelacja-374](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-374) — realizacji programu "3 mld dla Warszawy".
+- [interpelacja-355](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-355) — budowy ulicy "małej Modlińskiej".
+- [interpelacja-352](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-352) — budowy żłobka na Zielonej Białołęce.
+- [interpelacja-348](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-348) — promowania zatrudnienia w Straży Miejskiej.
+- [interpelacja-347](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-347) — sposobu wydawania zezwoleń na budowę ogródków gastronomicznych.
+- [interpelacja-346](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-346) — liczby budowanych lokali oraz oczekujących na lokale w Warszawie.
+- [interpelacja-345](https://bip.warszawa.pl/web/rada-warszawy/-/sybilski-tomasz-interpelacja-nr-345) — zmniejszenia ilości parkomatów w strefie SPP.
+- [interpelacja-341](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-341) — umieszczenia w kilku szkołach nieobowiązkowych zajęć z religii katolickiej pomiędzy lekcjami.
+- [interpelacja-340](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-340) — utworzenia punktu pomocy wypełnienia wniosków do strategii i planu ogólnego dla mieszkańców Zielonej Białołęki.
+- [interpelacja-339](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-339) — kolektora retencyjnego dla prawobrzeżnej Warszawy.
+- [interpelacja-338](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-338) — wspólnych dróg, ścieżek rowerowych i przyrodniczych pomiędzy Warszawą a Legionowem, Nieporętem, Markami, Lasami Miejskim
+- [interpelacja-337](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-337) — diagnozy obszarów strategicznej interwencji województwa Mazowieckiego dla Białołęki.
+- [interpelacja-336](https://bip.warszawa.pl/web/rada-warszawy/-/borowska-agnieszka-interpelacja-nr-336) — modernizacji obwałowania rzeki Długiej.
+- [interpelacja-335](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-335) — terminu i harmonogramu 6. Warszawskiej Olimpiady Seniorów.
+- [interpelacja-334](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-334) — publikacji wyników Warszawskiej Olimpiady Młodzieży w internecie.
+- [interpelacja-332](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-332) — koszy na śmieci wzdłuż kanału Nowa Ulga.
+- [interpelacja-331](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-331) — nieruchomości przy ul. Młynarskiej 33.
+- [interpelacja-330](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-330) — aut służbowych w Urzędzie m.st. Warszawa oraz jednostkach podległych.
+- [interpelacja-329](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-329) — wolnych wakatów w szkołach i przedszkolach w m.st. Warszawa.
+- [interpelacja-328](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-328) — dodatku motywacyjnego dla nauczycieli w m.st. Warszawa.
+- [interpelacja-327](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-327) — wynagrodzeń dla dyrektorów w Urzędzie m.st. Warszawy oraz jednostkach podległych.
+- [interpelacja-326](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-326) — Tramwaju na Gocław.
+- [interpelacja-325](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-325) — Trasy Tysiąclecia.
+- [interpelacja-323](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-323) — przedszkoli oraz oddziałów przedszkolnych na terenie m.st. Warszawa.
+- [interpelacja-322](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-322) — SCT w Warszawie.
+- [interpelacja-321](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-321) — SPPN w Warszawie.
+- [interpelacja-320](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-320) — likwidacji przy sygnalizatorach "zielonych strzałek".
+- [interpelacja-319](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-319) — kontynuacji budowy bulwarów wiślanych.
+- [zapytanie-318](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-zapytanie-nr-318) — nowych granic Mazowieckiego Parku Krajobrazowego określonych uchwałą nr 48/24 Sejmiku Województwa Mazowieckiego.
+- [zapytanie-311](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-311) — przychodni m.st. Warszawy przy ul. Miedzianej.
+- [zapytanie-308](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-308) — zarządzenia lub uchwały, która by ujednoliciła standard dbania o zieleń dla jednostek miejskich zarządzanych przez m.st.
+- [interpelacja-317](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-317) — miejsc parkingowych na Saskiej Kępie.
+- [interpelacja-314](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-314) — wysp ciepła na terenie m.st. Warszawy i sposobom ich likwidacji.
+- [interpelacja-307](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-307) — przerw technologicznych w warszawskich krytych pływalniach.
+- [interpelacja-306](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-306) — bufetów w teatrach prowadzonych przez m.st. Warszawę.
+- [interpelacja-303](https://bip.warszawa.pl/web/rada-warszawy/-/sybilski-tomasz-interpelacja-nr-300-duplikuj-1-duplikuj-2-duplikuj-1) — dostępności wind w metrze dla osób poruszających się na wózkach.
+- [interpelacja-302](https://bip.warszawa.pl/web/rada-warszawy/-/sybilski-tomasz-interpelacja-nr-302) — sytuacji kadrowej w Komendzie Stołecznej Policji.
+- [interpelacja-301](https://bip.warszawa.pl/web/rada-warszawy/-/sybilski-tomasz-interpelacja-nr-301) — zagospodarowania brzegów Kanału Żerańskiego po inwestycji Gaz-System.
+- [interpelacja-300](https://bip.warszawa.pl/web/rada-warszawy/-/sybilski-tomasz-interpelacja-nr-300) — budowy ścieżki rowerowej na odcinku Marywilska - Modlińska.
+- [interpelacja-298](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-298) — wsparcia przez Warszawę postulatów programu "Roślinna Szkoła" dotyczących edukacji żywnościowej i dostępności roślinnych
+- [interpelacja-297](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-297) — mieszkania komunalnego.
+- [interpelacja-296](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-296) — sytuacji osób w kryzysie bezdomności w okolicach Pałacu Kultury i Nauki oraz na tyłach Nowego Światu.
+- [interpelacja-295](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-295) — nazewnictwa miejskiego.
+- [interpelacja-293](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-293) — zagrożeń dla warszawskiej Wisły związanych z budową bloku parowo-gazowego w EC Siekierki.
+- [interpelacja-292](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-292) — kontaktów Urzędu m.st. Warszawy z przedstawicielami sieci handlowej Żabka Polska sp. zo.o.
+- [interpelacja-291](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-291) — działań Urzędu m.st. Warszawy na rzecz przywrócenia należytej ochrony terenów na praskim brzegu Wisły w obszarze Natura 
+- [interpelacja-290](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-290) — wykonania ścieżki szutrowej umożliwiającej dojście do pomnika.
+- [interpelacja-288](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-288) — wykorzystania aplikacji mObywatel do potwierdzania tożsamości obywateli w Wydziałach Obsługi Mieszkańców.
+- [interpelacja-287](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-287) — powstrzymania wycinki drzew przy osiedlu Stawki 1.
+- [interpelacja-286](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-284-duplikuj-1) — posadzenia 80 drzew na terenie placówek edukacyjnych m.st. Warszawy w związku z 80. rocznicą Powstania Warszawskiego.
+- [interpelacja-285](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-285) — zwiększonej awaryjności systemu rowerów miejskich Veturilo.
+- [interpelacja-280](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-280) — zmiany finansowania opieki żłobkowej.
+- [interpelacja-278](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-278) — wsparcia uczniów migrantów w warszawskich szkołach.
+- [interpelacja-277](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-277) — uporządkowania terenu wokół pomnika Ignacego Daszyńskiego.
+- [interpelacja-276](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-276) — komunikacji miejskiej.
+- [interpelacja-271](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-271) — wzmocnienia zabezpieczeń wału na Służewie.
+- [interpelacja-267](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-267) — planowanych inwestycji wodnokanalizacyjnych w dzielnicy Wawer, Wesoła i Rembertów.
+- [interpelacja-266](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-266-1) — rozbudowy sieci ognisk wychowawczych w Warszawie
+- [interpelacja-264](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-264) — wiatraka mikroelektrowni wiatrowej budowanego przez Archidiecezję Warszawską na Wilanowie
+- [interpelacja-262](https://bip.warszawa.pl/web/rada-warszawy/-/malinowska-grupinska-ewa-dorota-interpelacja-nr-262) — poprawy bezpieczeństwa pieszych na ul. Myśliwieckiej
+- [interpelacja-261](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-261) — liczby mieszkań treningowych w Warszawie.
+- [interpelacja-260](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-260) — liczby mieszkań wspomaganych na terenie miasta stołecznego Warszawy.
+- [interpelacja-259](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-259) — terminu przebudowy przystanku GUS i dostosowania go do potrzeb osób z ograniczoną mobilnością.
+- [interpelacja-257](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-257) — bezpieczeństwa na przejściach dla pieszych w Warszawie.
+- [interpelacja-256](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-256) — działań związanych z pomorem ptaków w Warszawie.
+- [interpelacja-254](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-254) — egzekwowania obowiązku przyłączenia do istniejącej sieci kanalizacyjnej
+- [interpelacja-253](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-253) — lokalu komunalnego.
+- [zapytanie-243](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-zapytanie-nr-243) — działki pod budowę szkoły na Wilanowie w zamian za sprzedaż działki przy Metrze Wilanowska na Mokotowie.
+- [interpelacja-247](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-247) — reprywatyzacji nieruchomości przy ul. Młynarskiej 33.
+- [interpelacja-246](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-246) — stworzenia w ośrodku znajdującego się w Kobyłosze g. Szczytno ośrodka do nauki pływania.
+- [interpelacja-245](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-245) — uschniętych drzew w związku z przesadzeniem ich przy inwestycji "Tramwaj na Wilanów".
+- [interpelacja-241](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-241) — ustalenia zmniejszającej się populacji wron i wróbli.
+- [interpelacja-240](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-240) — samolotów przelatujących nocą nad Ursynowem.
+- [interpelacja-239](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-239) — usuwania bazgrołów w Warszawie.
+- [zapytanie-238](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-zapytanie-nr-238) — przeznaczenia środków otrzymanych z Krajowego Planu Odbudowy.
+- [interpelacja-236](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-236) — uwag do uchwały Sejmiku Województwa Mazowieckiego w sprawie Mazowieckiego Parku Krajobrazowego.
+- [interpelacja-235](https://bip.warszawa.pl/web/rada-warszawy/-/michalec-beata-interpelacja-nr-223-duplikuj-1) — zamontowania źródełek z warszawską kranówką przy boiskach szkolnych oraz poidełek w budynkach szkolnych.
+- [interpelacja-233](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-233) — budowy nowej hali dla łyżwiarzy i hokeistów na Stegnach.
+- [interpelacja-232](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-232) — zachowania dostępności podwórka pod adresem Barcicka 65.
+- [interpelacja-231](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-231) — w sprawie reklamy prowadzonej działalności gospodarczej.
+- [interpelacja-230](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-230) — zaniechania odstrzału dzików na terenie m.st. Warszawa.
+- [interpelacja-229](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-229) — terminu realizacji budowy drogi rowerowej na ul. Gen W. Andersa oraz Mickiewicza.
+- [interpelacja-228](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-228) — cięć w rozkładzie jazdy komunikacji zbiorowej.
+- [interpelacja-227](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-227) — poprawy standardu prostopadłych i ukośnych miejsc postojowych.
+- [interpelacja-225](https://bip.warszawa.pl/web/rada-warszawy/-/gierzynska-kierwinska-agnieszka-interpelacja-nr-225) — pozostawienia autobusu linii 517 na trasie do Torwaru.
+- [interpelacja-222](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-222) — przebiegu trasy S17.
+- [interpelacja-221](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-221) — nasadzeń kompensacyjnych przy modernizacji drogi kolejowej nr 7.
+- [interpelacja-220](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-220) — zwiększenia ilości miejsc w ŚDS Azaliowa.
+- [interpelacja-219](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-219) — usunięcia graffiti z Mostu Księcia Józefa Poniatowskiego.
+- [interpelacja-218](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-218) — zwiększenia dostępności placówki medycznej przy ul. Młynarskiej 2/23.
+- [interpelacja-217](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-217) — lokali mieszkalnych w Dzielnicy Wola.
+- [interpelacja-216](https://bip.warszawa.pl/web/rada-warszawy/-/budziszewski-mariusz-interpelacja-nr-216) — opieki nad miejscami pamięci w Dzielnicy Wola.
+- [interpelacja-214](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-214) — ograniczania uciążliwości związanych z imprezami masowymi.
+- [interpelacja-213](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-jakub-wojciech-interpelacja-nr-213) — sieci tramwajów warszawskich.
+- [zapytanie-206](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-zapytanie-nr-206) — kursowania autobusu linii 319.
+- [interpelacja-209](https://bip.warszawa.pl/web/rada-warszawy/-/klub-radnych-interpelacja-nr-209) — konsultacji planu ogólnego i strategii m.st. Warszawa z mieszkańcami.
+- [interpelacja-207](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-207) — ekranów dźwiękochłonnych wzdłuż linii kolejowej nr 7 na zmodernizowanym odcinku do stacji Wawer.
+- [interpelacja-205](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-205) — informowania mieszkańców o obłożeniu/dostępności warszawskich lodowisk
+- [interpelacja-204](https://bip.warszawa.pl/web/rada-warszawy/-/spinkiewicz-sandra-interpelacja-nr-204) — niepokojących parametrów wody w kanale Wawerskim na jego międzyleskim odcinku.
+- [interpelacja-203](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-203) — uspokojenia ruchu na ul. Strzeleckiej w Warszawie.
+- [interpelacja-200](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-200) — warszawskiego programu żłobkowego.
+- [zapytanie-198](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-198) — zagospodarowania rejonu Dworca Południowego przez m.st. Warszawę.
+- [zapytanie-197](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-197) — realizacji inwestycji w rejonie Siekierek.
+- [zapytanie-196](https://bip.warszawa.pl/web/rada-warszawy/-/-uczak-melania-zapytanie-nr-196) — Ośrodka Wczasowego w Kobylosze.
+- [interpelacja-199](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-199) — sytuacji w pieczy zastępczej na terenie miasta stołecznego Warszawy.
+- [interpelacja-195](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-195) — wydłużenia godzin dostępności toalet publicznych w Metrze Warszawskim.
+- [interpelacja-194](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-194) — wszawicy w warszawskich placówkach oświatowych.
+- [interpelacja-193](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-193) — otoczenia pomnika Ignacego Daszyńskiego.
+- [interpelacja-192](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-192) — obchodów rocznicy Powstania Warszawskiego.
+- [interpelacja-190](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-190) — zwiększenia bioróżnorodności w mieście oraz ograniczenia kosztów utrzymania zieleni dzięki ograniczeniu wywozu zniszczon
+- [interpelacja-189](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-189) — poprawy komfortu podróży komunikacją miejską w czasie upałów.
+- [interpelacja-188](https://bip.warszawa.pl/web/rada-warszawy/-/jaloszynska-martyna-interpelacja-nr-188) — terminu budowy tramwaju na Gocław.
+- [interpelacja-186](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-186) — odpowiedzi na interpelację nr 88 (wiaty przystankowe na linii otwockiej w stylu świdermajer).
+- [interpelacja-183](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-183) — ogólnodostępnych toalet w parkach i na placach zbaw.
+- [interpelacja-182](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-182) — kar za brak wydruku biletu w środkach komunikacji miejskiej w Warszawie.
+- [interpelacja-181](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-181) — trybu wyboru do realizacji jako priorytetowego alternatywnych wariantów przebiegu III linii metra.
+- [interpelacja-180](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-180) — stanu prac związanego z budową hali widowiskowo-sportowej na terenie "Skry".
+- [interpelacja-179](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-179) — wdrożenia Warszawskich Standardów Konkursów Architektonicznych.
+- [interpelacja-175](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-175) — zmniejszenia częstotliwości kursów linii tramwajowej nr 33.
+- [interpelacja-174](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-174) — planów Miasta w zakresie utrzymania dodatniego bilansu miejsc parkingowych na terenie i w okolicy planowanych do przebud
+- [interpelacja-173](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-173) — sposobu zagospodarowania środków ze sprzedaży nieruchomości miejskich z terenu dawnej Gminy Centrum na cele mieszkaniowe
+- [interpelacja-172](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-172) — ramowego planu prac dla budowy IV linii metra.
+- [interpelacja-168](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-168) — wsparcia funkcjonariuszy Straży Miejskiej w Warszawie.
+- [interpelacja-167](https://bip.warszawa.pl/web/rada-warszawy/-/lech-pawel-interpelacja-nr-167) — zwolnienia z opłat komunikacji miejskiej matek i opiekunów dzieci w wózkach.
+- [interpelacja-164](https://bip.warszawa.pl/web/rada-warszawy/-/golebiowska-kamila-interpelacja-nr-164) — ograniczonej możliwości promocji oraz wspierania lokalnych talentów przez dzielnice.
+- [interpelacja-161](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-161) — doposażenia Dzielnic Bielany i Żoliborz w zewnętrzne defibrylatory AED.
+- [interpelacja-160](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-160) — nocnego życia Warszawy.
+- [interpelacja-159](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-159) — polityki walki z hałasem z tras szybkiego ruchu.
+- [interpelacja-158](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-158) — polityki walki z hałasem generowanym przez pojazdy przekraczające normy.
+- [interpelacja-157](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-157) — zwiększenia dostępności wiaduktu dla osób o ograniczonej mobilności, poruszających się z wózkami, na wózkach i na rowera
+- [interpelacja-156](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-156) — umowy z archidiecezją warszawską dotyczącej działki zlokalizowanej przy Obrońców Tobruku 48.
+- [interpelacja-149](https://bip.warszawa.pl/web/rada-warszawy/-/klus-marcin-interpelacja-nr-149) — utworzenia dodatkowego punktu selektywnego zbierania odpadów komunalnych (PSZOK) na terenie Dzielnicy Rembertów.
+- [interpelacja-148](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-148) — należytego dbania o nadwiślańskie tereny Natura 2000 przez podmiot dzierżawiący teren nad Wisłą u wylotu Ratuszowej.
+- [interpelacja-138](https://bip.warszawa.pl/web/rada-warszawy/-/michalec-beata-interpelacja-nr-138) — remontu generalnego ulicy Dąbroszczaków w Warszawie.
+- [interpelacja-136](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-136) — odtworzenia granicy Mazowieckiego Parku Krajobrazowego w Starej Miłosnej.
+- [interpelacja-135](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-135) — harmonogramu uchwalenia miejscowego planu zagospodarowania w rejonie Augustówka - część II - w rejonie starorzecza i w r
+- [interpelacja-133](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-133) — harmonogramu uchwalenia miejscowego planu zagospodarowania w rejonie J. i J. Rostafińskich, św. A. Boboli, J. Kulskiego.
+- [interpelacja-131](https://bip.warszawa.pl/web/rada-warszawy/-/jablonska-marta-interpelacja-nr-131) — utrzymania linii autobusowych na trasie linii tramwajowej nr 11.
+- [interpelacja-129](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-129) — trybu informowania oraz udziału radnych w pracach nad wnioskami w sprawie inwestycji mieszkaniowych na podstawie tzw. le
+- [interpelacja-123](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-123) — wsparcia inicjatywy GoBlue przez Miasto Stołeczne Warszawa poprzez podświetlenie Pałacu Kultury i Nauki na kolor błękitn
+- [interpelacja-119](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-119) — zniesienia zakazu ruchu rowerowego na terenie Cytadeli Warszawskiej.
+- [interpelacja-118](https://bip.warszawa.pl/web/rada-warszawy/-/wertenstein-zulawski-piotr-interpelacja-nr-118) — ruchu na schodach ruchomych metra (w szczególności stacji Centrum).
+- [interpelacja-116](https://bip.warszawa.pl/web/rada-warszawy/-/smelka-leszczynska-zofia-interpelacja-nr-116) — zwiększenia dostępności placówki medycznej przy ul. Młynarskiej 8/12.
+- [interpelacja-114](https://bip.warszawa.pl/web/rada-warszawy/-/lutomirska-dorota-interpelacja-nr-114) — działalności podmiotów leczniczych m.st. Warszawy w okresie 2022-2023.
+- [interpelacja-111](https://bip.warszawa.pl/web/rada-warszawy/-/zebrowska-alicja-interpelacja-nr-111) — zachowania ciągłości funkcjonowania Szkoły Wyspa JP2.
+- [interpelacja-110](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-102-duplikuj-1) — modernizacji Ośrodka Namysłowska.
+- [interpelacja-109](https://bip.warszawa.pl/web/rada-warszawy/-/krzemien-joanna-interpelacja-nr-109) — analizy sytuacji drogowej i aktualnie przebiegających remontów dróg w dzielnicy Ursus (ze szczególnym uwzględnieniem rej
+- [interpelacja-107](https://bip.warszawa.pl/web/rada-warszawy/-/potapowicz-slawomir-interpelacja-nr-107) — kosztów czyszczenia pomnika Syreny.
+- [interpelacja-105](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-105) — podróży Prezydenta m.st. Warszawy.
+- [interpelacja-104](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-103-duplikuj-1) — Nowe Centrum Warszawy.
+- [interpelacja-103](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-103) — wynagrodzenia dla p. Barbary Kurdej-Szatan.
+- [interpelacja-102](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-102) — wymiany kopciuchów na terenie m.st. Warszawy
+- [interpelacja-98](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-98) — ustawienia zadaszonej wiaty rowerowej wraz z U kształtnymi stojakami oraz uzupełniania zestawu podjazdów pod Pałacem Kul
+- [interpelacja-97](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-97) — przygotowania Zarządzenia Prezydenta m.st. Warszawy nr 822/2024 przez "Instytut Miast Praw Człowieka".
+- [interpelacja-96](https://bip.warszawa.pl/web/rada-warszawy/-/frackowiak-filip-interpelacja-nr-96) — godnego traktowania symboli religijnych.
+- [interpelacja-95](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-95) — problemów w działalności Straży Miejskiej.
+- [interpelacja-94](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-94) — łamania ciszy nocnej na budowie tramwaju do Wilanowa.
+- [interpelacja-93](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-93) — problemów z komunikacją miejską w Warszawie.
+- [interpelacja-87](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-87) — brakujących przejść dla pieszych na Mokotowie.
+- [interpelacja-84](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-84) — przygotowania danych do przeprowadzania audytu dostępności dla wszystkich instytucji miejskich i administracyjnych Warsz
+- [interpelacja-82](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-82) — bezpłatnego dostępu do boisk szkolnych po lekcjach i w weekendy oraz w wakacje.
+- [interpelacja-80](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-80) — przyszłości terenów Pól Karolińskich w Dzielnicy Włochy.
+- [interpelacja-79](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-79) — planów przebudowy ul. Literackiej.
+- [interpelacja-78](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-78) — stanu prac nad zawarciem 30-letniej umowy dzierżawy.
+- [interpelacja-77](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-77) — ochrony terenów prawego brzegu Wisły w obszarze Natura 2000 przez podmioty dzierżawiące grunty od m.st. Warszawy.
+- [interpelacja-76](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-76-7873764-2130645) — nieruchomości będących własnością m.st. Warszawy a będących w zarządzie spółdzielni mieszkaniowych.
+- [interpelacja-75](https://bip.warszawa.pl/web/rada-warszawy/-/jozwiak-jaroslaw-interpelacja-nr-75) — regularnych opóźnień kursowania linii autobusowej nr 184.
+- [interpelacja-74](https://bip.warszawa.pl/web/rada-warszawy/-/gogol-magdalena-interpelacja-nr-74) — wydłużenia trasy tramwaju nr 11 oraz zwiększenia częstotliwości kursowania linii autobusowej nr 171.
+- [interpelacja-73](https://bip.warszawa.pl/web/rada-warszawy/-/gogol-magdalena-interpelacja-nr-73) — usprawnienia osobom z niepełnosprawnością procesu głosowania w lokalach wyborczych
+- [interpelacja-72](https://bip.warszawa.pl/web/rada-warszawy/-/grupa-radnych-interpelacja-nr-72) — Bramy Straceń.
+- [interpelacja-71](https://bip.warszawa.pl/web/rada-warszawy/-/szymborska-michalina-interpelacja-nr-71) — Zarządzenia Prezydenta m.st. Warszawy z 8 maja 2024 r. w sprawie wprowadzenia "Standardów równego traktowania w Urzędzie
+- [interpelacja-70](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-70) — bezpieczeństwa pieszych na chodnikach.
+- [interpelacja-69](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-69) — pomocy dla seniorów i niepełnosprawnych w Warszawie.
+- [interpelacja-68](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-68) — walki z insektami przenoszącymi choroby.
+- [interpelacja-67](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-67) — brązowej wody w kranach warszawiaków.
+- [interpelacja-66](https://bip.warszawa.pl/web/rada-warszawy/-/gierzynska-kierwinska-agnieszka-interpelacja-nr-66) — przygotowania danych do przeprowadzenia audytu bezpieczeństwa otoczenia placówek edukacyjnych.
+- [interpelacja-64](https://bip.warszawa.pl/web/rada-warszawy/-/gierzynska-kierwinska-agnieszka-interpelacja-nr-64) — potrzeby stworzenia Bazy Dobrych Praktyk innowacji pedagogicznych i eksperymentów edukacyjnych realizowanych w warszawsk
+- [interpelacja-62](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-112-duplikuj-1) — zwiększenia bezpieczeństwa pieszych na przejściu nr 2248 na Bielanach.
+- [interpelacja-112](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-112) — bezpieczeństwa w przewozie osób taksówką lub samochodem osobowym.
+- [interpelacja-59](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-59) — przywrócenia należytej ochrony dzikiego, warszawskiego brzegu Wisły po budowie mostu pieszo-rowerowego.
+- [interpelacja-58](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-58) — budowy osiedla tanich mieszkań w miejscu zajezdni Stalowa.
+- [interpelacja-57](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-57) — realizacji koncepcji zielonych placów: Bankowego, Teatralnego i Żelaznej Bramy.
+- [interpelacja-55](https://bip.warszawa.pl/web/rada-warszawy/-/nehrebecka-byczewska-anna-interpelacja-nr-55) — wzorów tablic upamiętniających osoby zasłużone dla m.st. Warszawy.
+- [interpelacja-53](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-53-7136104) — kontaktów przedstawicieli Urzędu m.st. Warszawy z przedstawicielami przedsiębiorców zajmujących się produkcją alkoholu l
+- [interpelacja-6](https://bip.warszawa.pl/web/rada-warszawy/-/bochenski-tobiasz-interpelacja-nr-6-1412022-5334522) — warszawskiej uchwały krajobrazowej.
+- [interpelacja-52](https://bip.warszawa.pl/web/rada-warszawy/-/bochenski-tobiasz-interpelacja-nr-52-9081471) — ograniczenia zużycia papieru w Urzędzie Miasta.
+- [interpelacja-51](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-51) — bezpłatnej komunikacji miejskiej dla uczniów warszawskich szkół średnich.
+- [interpelacja-50](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-50) — bezpłatnej komunikacji miejskiej dla studentów warszawskich uczelni.
+- [interpelacja-49](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-49) — oferty biletowej warszawskiej komunikacji miejskiej.
+- [interpelacja-48](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-48) — bezpłatnej komunikacji miejskiej a dniu 9 czerwca 2024 r. - podczas wyborów do do Parlamentu Europejskiego.
+- [interpelacja-47](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-47) — bezpłatnej komunikacji miejskiej dla osób płacących podatki w Warszawie.
+- [interpelacja-39](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-39) — termomodernizacji domów komunalnych na Tarchominie.
+- [interpelacja-38](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-38) — budowy linii metra na Tarchomin
+- [interpelacja-37](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-37) — linii tramwajowej na Zieloną Białołękę.
+- [interpelacja-36](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-36) — opuszczonych kiosków i pawilonów na terenie Warszawy.
+- [interpelacja-34](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-34) — regulacji gruntów pod budynkami spółdzielczymi przy ul. ZWM oraz Bacewiczówny na Ursynowie.
+- [interpelacja-32](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-32) — ul. Św. Wincentego na Targówku.
+- [interpelacja-31](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-31) — funkcjonowania buspasów poza godzinami szczytu.
+- [interpelacja-30](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-30) — uciążliwości funkcjonowania kolektora oczyszczalni ścieków "Czajka".
+- [interpelacja-3](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-3) — kanalizacji na Zielonym Ursynowie.
+- [interpelacja-27](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-interpelacja-nr-27) — wykańczania lokalnego handlu i usług w Warszawie.
+- [interpelacja-2](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-2) — kanalizacji na Zielonej Białołęce.
+- [interpelacja-19](https://bip.warszawa.pl/web/rada-warszawy/-/figura-dariusz-interpelacja-nr-19-3462825) — Fortu Bema na Bemowie.
+- [interpelacja-18](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-18-5150477) — planów budowy Punktu Selektywnego Zbierania Odpadów Komunalnych na Zielonym Ursynowie.
+- [interpelacja-16](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-16) — wykupu mieszkań komunalnych z bonifikatą przez wieloletnich najemców.
+- [interpelacja-15](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-15) — kanalizacji na Wawrze.
+- [interpelacja-14](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-14) — remontu ul. Żagańskiej.
+- [interpelacja-1](https://bip.warszawa.pl/web/rada-warszawy/-/bochenski-tobiasz-interpelacja-nr-1) — wprowadzenia bonów mieszkaniowych.
+- [interpelacja-99](https://bip.warszawa.pl/web/rada-warszawy/-/gierzynska-kierwinska-agnieszka-interpelacja-nr-66-1) — organizacji parkowania na czas remontu wiaduktu Mostu Poniatowskiego.
+- [interpelacja-92](https://bip.warszawa.pl/web/rada-warszawy/-/czerska-patrycja-interpelacja-nr-92) — rozbudowy całorocznej infrastruktury sportowej w Dzielnicy Bemowo m.st. Warszawy.
