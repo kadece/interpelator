@@ -327,13 +327,9 @@ a { color: #1d4ed8; }
 #load-status:not(:empty) { font-size: .82rem; padding-top: 6px; color: #075985; }
 .district-mode .club-chip { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 .district-mode .legend { max-height: 22%; overflow: auto; }
-#details-doc {
-  width: min(440px, 94vw); max-height: 80vh; border: 0; border-radius: 14px;
-  color: var(--ink); padding: 18px; box-shadow: 0 15px 70px #0f172a44;
-}
-#details-doc::backdrop { background: #0f172a66; }
-#details-doc form { text-align: right; margin-bottom: 10px; }
-#details-doc .pop { max-width: none; }
+.urzad.compact .urzad-pin { width: 26px; height: 26px; border-radius: 6px; }
+.urzad.compact .urzad-pin img { width: 11px !important; height: 17px; }
+.urzad.compact .urzad-n { top: -11px; right: -15px; font-size: 10px; height: 17px; padding: 0 3px; }
 @media (max-width: 760px) {
   .panel-head { padding: 10px 12px 8px; }
   .panel-toggle { top: 9px; }
