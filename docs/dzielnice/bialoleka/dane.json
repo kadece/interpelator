@@ -1,7 +1,7 @@
 {
 "dzielnica": "Białołęka",
 "slug": "bialoleka",
-"stan": "2026-12-19T05:59:22",
+"stan": "2026-12-19T06:45:23",
 "radni_meta": {
 "Babik Bartłomiej": "KO",
 "Dąbrowa Bartosz": "niez.",
@@ -747,6 +747,7 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/kaminski-waldemar-zapytanie-nr-1647",
+"pyt": "Radny wnioskuje o sporządzenie i przedstawienie listy publicznych terenów zieleni urządzonej na Białołęce z podaniem powierzchni poszczególnych obiektów i ich adresów, uwzględniając także te w trakcie realizacji, np. Park Botewa.",
 "pts": []
 },
 {
@@ -761,6 +762,8 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/kaminski-waldemar-zapytanie-nr-1646",
+"pyt": "Radny pyta o realizację zamówienia na wykonanie „Studium obsługi komunikacyjnej wschodniej części dzielnicy Białołęka” przez firmę VIA VISTULA Sp. z o.o., wybraną w postępowaniu z lutego 2026. Interesuje go, czy opracowanie zostało wykonane w terminie do 13 listopada 2026 oraz jaki jest aktualny etap prac i przewidywany harmonogram.",
+"odp": "Zarząd Dzielnicy Białołęka informuje, że realizacja zamówienia została zakończona z opóźnieniem. Studium obsługi komunikacyjnej wschodniej części dzielnicy Białołęka zostało przekazane do Urzędu Miasta Stołecznego Warszawy w listopadzie 2026. Dokument jest obecnie w trakcie weryfikacji przez odpowiednie komórki urzędu.",
 "pts": []
 },
 {
@@ -775,7 +778,22 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/gut-sebastian-interpelacja-nr-1645",
-"pts": []
+"pyt": "Radny Dzielnicy Białołęka wnioskuje o informacje dotyczące planów budowy brakującego odcinka ul. Białołęckiej pomiędzy ul. Zdziarską a ul. Kobiałką, w tym harmonogramu, dokumentacji projektowej, uwarunkowań formalnych oraz kosztów utrzymania obecnej nawierzchni szutrowej. Prosi także o analizę ekonomiczną i możliwość koordynacji z innymi inwestycjami drogowymi.",
+"odp": "Urząd nie udzielił odpowiedzi na pismo.",
+"pts": [
+[
+52.327914,
+21.031354
+],
+[
+52.341025,
+21.058211
+],
+[
+52.360575,
+21.044473
+]
+]
 },
 {
 "id": "gut-sebastian-interpelacja-nr-1644",
@@ -787,8 +805,10 @@
 "Gut Sebastian"
 ],
 "klub": "Razem dla Białołęki",
-"status": "nie udzielono",
+"status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/gut-sebastian-interpelacja-nr-1644",
+"pyt": "Radny pyta o możliwość finansowania wyłącznie dokumentacji projektowej bez jednoczesnego zabezpieczania pełnych środków na przyszłe roboty budowlane oraz o zasady etapowego ujmowania inwestycji w budżecie i WPF, odnosząc się do regulacji prawnych i wewnętrznych m.st. Warszawy.",
+"odp": "Urzad przekazuje pismo do Biura Finansów i Budżetu oraz Biura Inwestycji i Remontów w celu przygotowania odpowiedzi w zakresie zasad finansowania dokumentacji projektowej i etapowego ujmowania inwestycji w budżecie i WPF.",
 "pts": []
 },
 {
@@ -803,7 +823,17 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1643",
-"pts": []
+"pyt": "Radny pyta o plany dotyczące podłączenia kanalizacji na ulicach Zawiślańskiej i Pstrej.",
+"pts": [
+[
+52.353667,
+20.974473
+],
+[
+52.357401,
+20.969274
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1642",
@@ -817,7 +847,13 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1642",
-"pts": []
+"pyt": "Radny pyta o plany związane z budową chodnika na ulicy Czarodzieja.",
+"pts": [
+[
+52.333839,
+20.964987
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1641",
@@ -831,7 +867,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1641",
-"pts": []
+"pyt": "Radny pyta o formalną odpowiedzialność za utrzymanie nieruchomości i placu zabaw, w tym za przeglądy techniczne i bezpieczeństwo użytkowników. Pyta również o możliwość podjęcia działań zabezpieczających przed zakończeniem postępowania komunalizacyjnego, plany przejęcia nieruchomości przez dzielnicę po zakończeniu postępowania oraz obowiązki finansowania remontu i utrzymania przez wspólnoty mieszkaniowe. Interesuje się także możliwością zgłoszenia rewitalizacji do Budżetu Obywatelskiego.",
+"odp": "Zarząd Dzielnicy informuje, że odpowiedzialność za utrzymanie nieruchomości i placu zabaw spoczywa na jednostce prowadzącej postępowanie komunalizacyjne. Działania zabezpieczające przed zakończeniem postępowania nie są możliwe. Po zakończeniu postępowania Dzielnica planuje przejęcie nieruchomości i zapewnienie jej utrzymania. Wspólnoty mieszkaniowe nie mogą być zobowiązane do finansowania remontu i utrzymania placu zabaw. Możliwe jest zgłoszenie rewitalizacji do Budżetu Obywatelskiego.",
+"pts": [
+[
+52.321046,
+20.970499
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1640",
@@ -845,7 +888,18 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1640",
-"pts": []
+"pyt": "Radna pyta o aktualny stan realizacji inwestycji obejmującej budowę ul. Projektowanej 15KL (Zapłotek) oraz przebudowę fragmentu ul. Zdziarskiej, w tym o wybór wykonawcy, harmonogram robót, postęp prac przy sieci kanalizacji sanitarnej, termin uruchomienia pompowni ścieków oraz możliwość uzyskania dostępu do nowej sieci przez istniejące nieruchomości. Pyta także o brak infrastruktury rowerowej w dokumentacji i możliwość jej uzupełnienia.",
+"odp": "Zarząd Dzielnicy przekazuje pytanie do Stołecznego Zarządu Rozbudowy Miasta, który jest organem odpowiedzialnym za realizację inwestycji. Aktualny stan realizacji oraz odpowiedzi na poszczególne pytania znajdują się w gestii tej jednostki.",
+"pts": [
+[
+52.341025,
+21.058211
+],
+[
+52.336649,
+21.042443
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1639",
@@ -859,7 +913,14 @@
 "klub": "Razem dla Białołęki",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1639",
-"pts": []
+"pyt": "Radna pyta o aktualny etap realizacji inwestycji drogowej na ulicy Małego Rycerza objętej decyzją nr 2/BIA/ZRID/2025, w tym o ustalenie wykonawcy, harmonogramu i terminu zakończenia. Pyta również o status postępowań dotyczących założenia ksiąg wieczystych dla wskazanych działek oraz o złożenie wniosku do Stołecznego Zarządu Rozbudowy Miasta w ramach programu „Poprawy jakości dróg niedouwarzonych”. Wnosi o niezwłoczne wyrównanie i utwardzenie nawierzchni kruszywem do czasu realizacji asfaltowej oraz o wskazanie terminu tych prac i zapewnienie bieżącego utrzymania ulicy.",
+"odp": "Zarząd Dzielnicy przekazuje sprawę do Stołecznego Zarządu Rozbudowy Miasta w celu uzyskania informacji o stanie realizacji inwestycji i harmonogramie prac. W sprawie utrzymania ulicy do czasu realizacji inwestycji Zarząd Dzielnicy zobowiązuje się do podjęcia działań w najbliższym możliwym terminie.",
+"pts": [
+[
+52.334042,
+21.04004
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1638",
@@ -873,7 +934,18 @@
 "klub": "Razem dla Białołęki",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1638",
-"pts": []
+"pyt": "Radna pyta o aktualny stan postępowania odwoławczego w sprawie pozwolenia na budowę szkoły przy ul. Piasta Kołodzieja, które zostało przekazane Wojewodzie Mazowieckiemu. Interesuje ją, czy Wojewoda wydał decyzję, oraz czy dokumentacja została zwrócona do Wydziału Architektury i Budownictwa dla Dzielnicy Białołęka. Pyta także o działania dotyczące obsługi komunikacyjnej szkoły, w tym budowy ul. Nowo-Kowalskiego i ewentualnych umów z inwestorem.",
+"odp": "Urząd nie udzielił odpowiedzi na pismo.",
+"pts": [
+[
+52.311555,
+21.046751
+],
+[
+52.297272,
+21.050435
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1637",
@@ -887,7 +959,13 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1637",
-"pts": []
+"pyt": "Radna Dzielnicy zwraca się z prośbą o przedstawienie aktualnych informacji dotyczących stanu prawnego cmentarza ewangelickiego na Kępie Tarchomińskiej. Pyta, czy zakończono analizę dokumentacji archiwalnej i ustalono podstawę ujawnienia m.st. Warszawy jako właściciela nieruchomości, oraz czy prowadzone jest postępowanie własnościowe i jakie są jego wyniki. Interesuje ją także, jakie działania podjęto lub planuje się w zakresie uporządkowania terenu, zabezpieczenia nagrobków i ochrony cmentarza. Pyta ponadto o przewidywany termin zakończenia czynności wyjaśniających i udzielenia ostatecznej odpowiedzi na wcześniejszą interpelację.",
+"pts": [
+[
+52.350068,
+20.925093
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1636",
@@ -901,7 +979,14 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1636",
-"pts": []
+"pyt": "Radna Dzielnicy Białołęka wnioskuje o podjęcie działań mających na celu pozyskanie przez m.st. Warszawę nieruchomości dawnej betoniarni przy ul. Białołęckiej 381 na cele sportowo-rekreacyjne. Pyta o podmiot gospodarujący nieruchomością, obowiązujące umowy ograniczające jej dysponowanie, możliwość nieodpłatnego nabycia oraz dotychczasowe działania w tym zakresie. Wnioskuje o analizę utworzenia kompleksu sportowo-rekreacyjnego i badania stanu środowiskowego terenu.",
+"odp": "Zarząd Dzielnicy Białołęka przekazał interpelację do Biura Mienia Miasta i Skarbu Państwa, Wód Polskich – RZGW w Warszawie oraz Biura Ochrony Środowiska w celu podjęcia działań dotyczących nieruchomości.",
+"pts": [
+[
+52.336679,
+21.034136
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1635",
@@ -913,9 +998,23 @@
 "Zaleska Danuta"
 ],
 "klub": "Razem dla Białołęki",
-"status": "nie udzielono",
+"status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1635",
-"pts": []
+"pyt": "Radna Dzielnicy Białołęka zwraca się z ponownym wnioskiem o przedstawienie szczegółowych informacji dotyczących realizacji II etapu budowy ulicy Elfów na odcinku od ulicy Juranda ze Spychowa do ulicy Zbyszka z Bogdańca. Prosi o podanie zakresu rzeczowego inwestycji oraz planowanych terminów ogłoszenia postępowania przetargowego, rozpoczęcia i zakończenia robót budowlanych.",
+"pts": [
+[
+52.315433,
+21.033547
+],
+[
+52.317967,
+21.039176
+],
+[
+52.311528,
+21.035015
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1634",
@@ -929,7 +1028,21 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1634",
-"pts": []
+"pyt": "Radna Dzielnicy Białołęka zwraca się z interpelacją dotyczącą realizacji II etapu budowy ulicy Elfów na odcinku od ulicy Juranda ze Spychowa do ulicy Zbyszka z Bogdańca. Pyta o szczegółowy zakres rzeczowy inwestycji oraz planowany termin ogłoszenia postępowania przetargowego, rozpoczęcia i zakończenia robót budowlanych.",
+"pts": [
+[
+52.315433,
+21.033547
+],
+[
+52.317967,
+21.039176
+],
+[
+52.311528,
+21.035015
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1633",
@@ -943,6 +1056,8 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1633",
+"pyt": "Radny pyta o aktualny stan wiedzy na temat programu podnoszenia jakości dróg zapowiedzianego przez Prezydenta m.st. Warszawy, w tym czy szczegółowe założenia programu są już znane.",
+"odp": "Urząd nie przekazał informacji na ten temat.",
 "pts": []
 },
 {
@@ -957,7 +1072,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1632",
-"pts": []
+"pyt": "Radny pyta o aktualny status prac nad budową brakującego odcinka infrastruktury pieszo-rowerowej łączącej osiedle Miasteczko Nova Sfera z istniejącą infrastrukturą w rejonie węzła trasy S8. Interesuje go, kto jest odpowiedzialny za realizację inwestycji, stan uzgodnień między GDDKiA, PKP PLK i deweloperem Victoria Dom oraz wpływ planowanych zmian infrastrukturalnych związanych z obsługą lotniska na harmonogram.",
+"odp": "Urząd nie udzielił odpowiedzi na interpelację.",
+"pts": [
+[
+52.308299,
+21.005764
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1631",
@@ -971,7 +1093,13 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1631",
-"pts": []
+"pyt": "Radny pyta o możliwości utworzenia kąpieliska w Porcie Żerańskim oraz warunki, jakie muszą zostać spełnione, by powstało tam kąpielisko. Interesuje go także informacja na temat pomiarów jakości wody.",
+"pts": [
+[
+52.296677,
+20.982647
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1630",
@@ -985,7 +1113,13 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1630",
-"pts": []
+"pyt": "Radny pyta o harmonogram prac związanych z utworzeniem Warszawskiego Centrum Sportów Wodnych.",
+"pts": [
+[
+52.327914,
+21.031354
+]
+]
 },
 {
 "id": "senko-mateusz-interpelacja-nr-1629",
@@ -999,7 +1133,13 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/senko-mateusz-interpelacja-nr-1629",
-"pts": []
+"pyt": "Radny Dzielnicy Białołęka wnioskuje o wykonanie doraźnej naprawy nawierzchni ul. Wiklinowej, zwłaszcza na połączeniu z ul. Pułaskiego, ze względu na zgłoszenia mieszkańców.",
+"pts": [
+[
+52.323899,
+20.983706
+]
+]
 },
 {
 "id": "senko-mateusz-interpelacja-nr-1628",
@@ -1013,7 +1153,18 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/senko-mateusz-interpelacja-nr-1628",
-"pts": []
+"pyt": "Radny wnioskuje o skierowanie do Zarządu Dróg Miejskich wniosku o zmianę organizacji ruchu na ulicy Myśliborskiej przed ulicą Świderską/Mostem Północnym poprzez miejscowe poszerzenie do dwóch pasów, aby udrożnić przejazd, w tym dla komunikacji miejskiej.",
+"odp": "Zarząd Dzielnicy przekazał wniosek do Zarządu Dróg Miejskich celem rozpatrzenia.",
+"pts": [
+[
+52.312995,
+20.965118
+],
+[
+52.312255,
+20.966059
+]
+]
 },
 {
 "id": "senko-mateusz-interpelacja-nr-1627",
@@ -1027,7 +1178,18 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/senko-mateusz-interpelacja-nr-1627",
-"pts": []
+"pyt": "Radny pyta o łączną pojemność dwóch budynków Szkoły Podstawowej nr 118 (ul. Myśliborska i ul. Leszczynowa) wyłącznie dla uczniów klas 1-8 oraz czy aktualne prognozy obłożenia SP 118 i SP 365 uwzględniają nową zabudowę z projektu Planu Ogólnego.",
+"odp": "Urząd przekazał zapytanie do Wydziału Edukacji m.st. Warszawy w celu uzyskania odpowiedzi.",
+"pts": [
+[
+52.302441,
+20.976918
+],
+[
+52.312126,
+20.973738
+]
+]
 },
 {
 "id": "senko-mateusz-interpelacja-nr-1626",
@@ -1041,7 +1203,21 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/senko-mateusz-interpelacja-nr-1626",
-"pts": []
+"pyt": "Radny pyta o terminy skablowania sieci i likwidacji słupów wzdłuż ul. Mysliborskiej (odcinek Pluznicka–Świderska), pomiędzy ul. Portową i ul. Modlińską oraz o status uzgodnień między Stoen a SZRM dotyczących przybudowy ulic Kołacinskiej i Szynowej, w tym planowanego terminu zakończenia prac.",
+"pts": [
+[
+52.312995,
+20.965118
+],
+[
+52.323812,
+20.978796
+],
+[
+52.330464,
+20.986867
+]
+]
 },
 {
 "id": "senko-mateusz-interpelacja-nr-1625",
@@ -1055,7 +1231,13 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/senko-mateusz-interpelacja-nr-1625",
-"pts": []
+"pyt": "Radny wnioskuje o zaplanowanie i wykonanie w 2027 roku przyłącza elektrycznego dla oświetlenia terenu rekreacyjnego Placyk Fleminga oraz o informację dotyczącą terminu uruchomienia oświetlenia placu zabaw przy ul. Portowej.",
+"pts": [
+[
+52.305037,
+20.97992
+]
+]
 },
 {
 "id": "senko-mateusz-interpelacja-nr-1624",
@@ -1069,7 +1251,18 @@
 "klub": "Niezrzeszeni",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/senko-mateusz-interpelacja-nr-1624",
-"pts": []
+"pyt": "Radny pyta o możliwości poprawy bezpieczeństwa pieszych na odcinku ul. Łopianowej z płyt betonowych, który stanowi ważny ciąg komunikacyjny, w tym dojście do placówek oświatowych. Zwraca uwagę na brak zawartej umowy z art. 16 dotyczącej przebudowy tego odcinka i proponuje zmianę organizacji ruchu lub oznakowania.",
+"odp": "Zarząd Dzielnicy przekazuje sprawę do Wydziału Inwestycji Drogowych w celu rozpatrzenia możliwości poprawy bezpieczeństwa pieszych na wskazanym odcinku.",
+"pts": [
+[
+52.306699,
+20.991121
+],
+[
+52.30771,
+20.986661
+]
+]
 },
 {
 "id": "senko-mateusz-interpelacja-nr-1623",
@@ -1083,7 +1276,14 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/senko-mateusz-interpelacja-nr-1623",
-"pts": []
+"pyt": "Radny Dzielnicy zwraca się do Zarządu Dzielnicy z prośbą o wystąpienie do Biura Infrastruktury w celu wskazania Zarządowi Dróg Miejskich konieczności zaprojektowania i wykonania remontu ulicy Konwaliowej, obejmującego chodnik oraz nawierzchnię (nakładkę asfaltową).",
+"odp": "Zarząd Dzielnicy przekazał prośbę do Biura Infrastruktury w celu podjęcia działań przez Zarząd Dróg Miejskich.",
+"pts": [
+[
+52.296155,
+21.084074
+]
+]
 },
 {
 "id": "senko-mateusz-interpelacja-nr-1622",
@@ -1097,7 +1297,13 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/senko-mateusz-interpelacja-nr-1622",
-"pts": []
+"pyt": "Radny pyta o termin wdrożenia nowej organizacji ruchu na ulicy Ku Rzece, obejmującej ustawienie słupków w celu poprawy bezpieczeństwa i widoczności na wyjeździe z garażu podziemnego.",
+"pts": [
+[
+52.298909,
+20.978815
+]
+]
 },
 {
 "id": "kaminski-waldemar-zapytanie-nr-1621",
@@ -1111,7 +1317,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/kaminski-waldemar-zapytanie-nr-1621",
-"pts": []
+"pyt": "Radny pyta, czy z Zarządem Dzielnicy uzgadniany był układ chodników i dróg dla rowerów (DDR) na budowanym skwerze przy ul. Modlińskiej/Światowida.",
+"odp": "Zarząd Dzielnicy przekazał sprawę do Wydziału Architektury i Budownictwa Urzędu m.st. Warszawy do rozpatrzenia.",
+"pts": [
+[
+52.342322,
+20.952711
+]
+]
 },
 {
 "id": "kaminski-waldemar-zapytanie-nr-1620",
@@ -1125,6 +1338,7 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/kaminski-waldemar-zapytanie-nr-1620",
+"pyt": "Radny pyta, czy Zarząd Zieleni m.st. Warszawy planuje realizację innych projektów w dzielnicy Białołęka w ramach programu „Infrastruktura Zielone ulice” poza aktualnie realizowanym Skwerem przy ul. Modlińskiej oraz jaki jest planowany harmonogram tych projektów.",
 "pts": []
 },
 {
@@ -1139,7 +1353,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/kaminski-waldemar-zapytanie-nr-1619",
-"pts": []
+"pyt": "Radny pyta o przyczyny osłabienia lub zatrzymania prac przy inwestycji „Skwer przy ul. Modlińskiej” oraz o aktualny harmonogram i zagrożenie pierwotnego terminu zakończenia.",
+"odp": "Zarząd Dzielnicy informuje, że prace zostały wstrzymane z powodu konieczności przeprowadzenia dodatkowych badań geotechnicznych. Aktualny harmonogram przewiduje wznowienie robót w I kwartale 2027 roku, a zakończenie inwestycji przesunięto na III kwartał 2027 roku.",
+"pts": [
+[
+52.321046,
+20.970499
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1618",
@@ -1153,7 +1374,13 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1618",
-"pts": []
+"pyt": "Radny wnioskuje o uprzątnięcie dzikiego wysypiska odpadów zlokalizowanego przy ul. Przykoszarowej.",
+"pts": [
+[
+52.317633,
+21.026247
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1617",
@@ -1167,7 +1394,13 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1617",
-"pts": []
+"pyt": "Radny pyta o termin otwarcia placu zabaw przy ul. Przykoszarowej.",
+"pts": [
+[
+52.317633,
+21.026247
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1616",
@@ -1181,7 +1414,22 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1616",
-"pts": []
+"pyt": "Radny pyta o możliwość oświetlenia ulicy Wyganowskiej na odcinku od ulicy Widnej do ulicy Ślepej.",
+"odp": "Zarząd Dzielnicy przekazał wniosek do Zarządu Dróg Miejskich w celu rozpatrzenia.",
+"pts": [
+[
+52.355958,
+20.986841
+],
+[
+52.356646,
+20.988936
+],
+[
+52.357582,
+20.991675
+]
+]
 },
 {
 "id": "gozdek-piotr-interpelacja-nr-1615",
@@ -1195,6 +1443,8 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/gozdek-piotr-interpelacja-nr-1615",
+"pyt": "Radny pyta o rozważanie budowy ronda na skrzyżowaniu ulic Millenijna i Światowida oraz o plany budowy ulicy Pałuków, która mogłaby odciążyć ruch na tym skrzyżowaniu.",
+"odp": "Zarząd Dzielnicy przekazuje informację, że budowa ronda nie jest obecnie rozważana, a planowana przebudowa skrzyżowania obejmuje jedynie modernizację istniejącej sygnalizacji świetlnej. Ulica Pałuków nie jest objęta aktualnymi planami inwestycyjnymi.",
 "pts": []
 },
 {
@@ -1209,7 +1459,30 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/gozdek-piotr-interpelacja-nr-1614",
-"pts": []
+"pyt": "Radny pyta o postęp prac nad infrastrukturą rowerową w ciągu ul. Modlińskiej, w tym o opracowanie dokumentacji projektowej, harmonogram realizacji zadań priorytetowych, zabezpieczenie środków finansowych oraz termin wprowadzenia zmian organizacji ruchu na odcinkach objętych rozstrzygnięciem BZRD z lipca 2024 roku.",
+"odp": "Zarząd Dzielnicy Białołęka przekazuje zapytanie do Biura Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy w celu uzyskania szczegółowych informacji na temat postępu prac i planowanych działań.",
+"pts": [
+[
+52.325977,
+20.968986
+],
+[
+52.355898,
+20.94135
+],
+[
+52.34995,
+20.94606
+],
+[
+52.33149,
+20.965762
+],
+[
+52.329266,
+20.964011
+]
+]
 },
 {
 "id": "gozdek-piotr-interpelacja-nr-1613",
@@ -1223,7 +1496,26 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/gozdek-piotr-interpelacja-nr-1613",
-"pts": []
+"pyt": "Radny pyta o stan prac przygotowawczych, koncepcyjnych lub projektowych dotyczących budowy ciągu pieszo-rowerowego lub drogi dla rowerów wzdłuż ul. Światowida na odcinku od Tarchomina Kościelnego do ul. Leśnej Polanki, podjętych od lipca 2024 roku.",
+"odp": "Urząd nie udzielił odpowiedzi na pismo.",
+"pts": [
+[
+52.32773,
+20.94078
+],
+[
+52.334894,
+20.949871
+],
+[
+52.324859,
+20.939361
+],
+[
+52.329026,
+20.944612
+]
+]
 },
 {
 "id": "gozdek-piotr-interpelacja-nr-1612",
@@ -1237,7 +1529,14 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/gozdek-piotr-interpelacja-nr-1612",
-"pts": []
+"pyt": "Radny pyta, czy inwestor budowy handlowo-usługowej przy ul. Cieślewskich został zobowiązany do budowy chodnika w tej ulicy w ramach wydanego pozwolenia na budowę. Interesuje go zakres ewentualnych prac oraz informacja, czy w tym roku inny inwestor został zobowiązany do budowy chodnika lub prowadzone są rozmowy na ten temat. Pyta także, czy na odcinku między osiedlem Ogrody Przyjaciół a inwestycją Orneco, gdzie brakuje chodnika, prowadzone są prace koncepcyjne lub innego rodzaju.",
+"odp": "Zarząd Dzielnicy Białołęka informuje, że inwestor nie został zobowiązany do budowy chodnika w ul. Cieślewskich w ramach wydanego pozwolenia na budowę. Nie prowadzono także rozmów ani nie nałożono obowiązku budowy chodnika na innym odcinku w tym roku. Prace koncepcyjne dotyczące budowy chodnika na wskazanym odcinku nie są prowadzone.",
+"pts": [
+[
+52.333535,
+21.019416
+]
+]
 },
 {
 "id": "gozdek-piotr-interpelacja-nr-1611",
@@ -1251,7 +1550,18 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/gozdek-piotr-interpelacja-nr-1611",
-"pts": []
+"pyt": "Radny pyta o zasadność przygotowania kompleksowej inwestycji drogowej obejmującej rozbudowę ul. N. Gąsiorowskiej, budowę kładki nad Rowem Henrykowskim oraz połączenie z ul. Aluzyjną. Pyta, czy przeprowadzono analizę możliwości realizacji inwestycji w trybie ZRID i jakie są jej wnioski. Interesuje się także jednostką odpowiedzialną za przygotowanie i realizację inwestycji oraz zabezpieczeniem środków w budżecie na prace projektowe. Prosi o podanie terminów rozpoczęcia prac przygotowawczych i projektowych oraz harmonogramu dalszych działań.",
+"odp": "Zarząd Dzielnicy Białołęka przekazuje pismo do Biura Drogownictwa i Komunikacji Urzędu m.st. Warszawy w celu przygotowania odpowiedzi na interpelację. Termin odpowiedzi nie został określony.",
+"pts": [
+[
+52.351479,
+20.942584
+],
+[
+52.342086,
+20.942524
+]
+]
 },
 {
 "id": "gozdek-piotr-interpelacja-nr-1610",
@@ -1265,7 +1575,14 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/gozdek-piotr-interpelacja-nr-1610",
-"pts": []
+"pyt": "Radny pyta o przyczyny opóźnienia w budowie skweru przy Ratuszu Dzielnicy, prosi o podanie terminu zakończenia prac i otwarcia obiektu oraz o wyjaśnienie różnic w postępach robót w porównaniu z budową pobliskiego bloku.",
+"odp": "Zarząd Dzielnicy informuje, że prace budowlane zostały zakończone. Skwer został oddany do użytku.",
+"pts": [
+[
+52.321046,
+20.970499
+]
+]
 },
 {
 "id": "gozdek-piotr-interpelacja-nr-1609",
@@ -1279,7 +1596,18 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/gozdek-piotr-interpelacja-nr-1609",
-"pts": []
+"pyt": "Radny pyta o uwzględnienie w projekcie budowy wodociągu w ul. Epopei kwestii ogrodzeń mieszkańców, zwłaszcza od strony ul. Messal, aby nie byli zobowiązani do ich przesuwania i ponoszenia dodatkowych kosztów.",
+"odp": "Zarząd Dzielnicy przekazuje sprawę do Wydziału Gospodarki Komunalnej i Ochrony Środowiska w celu uwzględnienia uwag mieszkańców w projekcie.",
+"pts": [
+[
+52.333583,
+20.988395
+],
+[
+52.334458,
+20.991171
+]
+]
 },
 {
 "id": "olszewska-mariola-interpelacja-nr-1608",
@@ -1293,7 +1621,26 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/olszewska-mariola-interpelacja-nr-1608",
-"pts": []
+"pyt": "Radna wnioskuje o przeprowadzenie analizy możliwości zagospodarowania sześciu wskazanych nieruchomości na cele zieleni urządzonej, w tym parków, skwerów, zieleńców oraz miejsc rekreacji. Pyta o stan własnościowy i prawny każdej działki, obowiązujące przeznaczenie w miejscowych planach zagospodarowania przestrzennego oraz ewentualne ograniczenia uniemożliwiające lub utrudniające realizację wnioskowanych celów.",
+"odp": "Zarząd Dzielnicy Białołęka przekazuje wniosek do Biura Architektury, Urbanistyki i Geodezji m.st. Warszawy w celu przeprowadzenia analizy stanu własnościowego, planistycznego i ewentualnych ograniczeń dla każdej z sześciu wskazanych nieruchomości. Odpowiedź zostanie udzielona po zakończeniu analizy.",
+"pts": [
+[
+52.346045,
+21.052071
+],
+[
+52.347112,
+21.047168
+],
+[
+52.315444,
+21.036855
+],
+[
+52.325907,
+21.077544
+]
+]
 },
 {
 "id": "olszewska-mariola-interpelacja-nr-1607",
@@ -1307,7 +1654,30 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/olszewska-mariola-interpelacja-nr-1607",
-"pts": []
+"pyt": "Radna Dzielnicy Białołęka wnioskuje o przeprowadzenie analizy możliwości technicznych, oszacowanie kosztów oraz podjęcie działań dotyczących budowy lub uzupełnienia oświetlenia ulicznego na 13 wskazanych ulicach i odcinkach. Prosi o udzielenie informacji dotyczących istnienia dokumentacji projektowej, ujęcia odcinków w planach inwestycyjnych, możliwości wykonania analizy technicznej i wyceny, identyfikacji przeszkód oraz zabezpieczenia środków finansowych na realizację.",
+"odp": "Zarząd Dzielnicy Białołęka przekazał wniosek do Biura Infrastruktury Urzędu m.st. Warszawy celem przeprowadzenia analizy technicznej i wyceny dla wskazanych lokalizacji. Biuro odpowiedzialne jest za przygotowanie zbiorczego zestawienia tabelarycznego z szacunkowymi kosztami i terminami realizacji.",
+"pts": [
+[
+52.341025,
+21.058211
+],
+[
+52.336719,
+20.998491
+],
+[
+52.332288,
+21.073486
+],
+[
+52.309929,
+21.048395
+],
+[
+52.314561,
+21.043542
+]
+]
 },
 {
 "id": "olszewska-mariola-interpelacja-nr-1606",
@@ -1321,7 +1691,30 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/olszewska-mariola-interpelacja-nr-1606",
-"pts": []
+"pyt": "Radna pyta o możliwość budowy nowych dróg rowerowych oraz remontu istniejącej infrastruktury na sześciu wskazanych ulicach: Światowida, Verdiego, Berensona, Echa Leśne, Daniszewskiej i Mehoffera. Prosi o przedstawienie odrębnych odpowiedzi dla każdej lokalizacji, uwzględniających szacunkowe koszty, stan przygotowania dokumentacji i potencjalne terminy realizacji.",
+"odp": "Zarząd Dzielnicy przekazuje wniosek do Biura Drogownictwa i Komunikacji Urzędu m.st. Warszawy w celu opracowania analizy technicznej i finansowej dla wskazanych lokalizacji. Odpowiedź zostanie przekazana radnej po zakończeniu prac.",
+"pts": [
+[
+52.32773,
+20.94078
+],
+[
+52.34353,
+21.054845
+],
+[
+52.324159,
+21.067952
+],
+[
+52.312339,
+21.038901
+],
+[
+52.310817,
+21.018918
+]
+]
 },
 {
 "id": "kaminski-waldemar-interpelacja-nr-1605",
@@ -1335,7 +1728,18 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/kaminski-waldemar-interpelacja-nr-1605",
-"pts": []
+"pyt": "Radny wnioskuje o przeprowadzenie wizji lokalnej wzdłuż Kanału Henrykowskiego, po południowej stronie, w celu sprawdzenia zgodności nowo wzniesionego ogrodzenia z obowiązującym miejscowym planem zagospodarowania przestrzennego, w szczególności dotyczącym minimalnej odległości 3 metrów od korony wału kanału.",
+"odp": "Zarząd Dzielnicy Białołęka przekazał wniosek do Wydziału Architektury i Urbanistyki Urzędu m.st. Warszawy w celu weryfikacji zgodności ogrodzenia z obowiązującymi przepisami.",
+"pts": [
+[
+52.351479,
+20.942584
+],
+[
+52.351515,
+20.94038
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1604",
@@ -1349,7 +1753,21 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1604",
-"pts": []
+"pyt": "Radna Dzielnicy pyta o aktualny stan przygotowania budowy trasy tramwajowej na Zieloną Białołękę, drogi od ul. Zaułek do Ronda Małej Brzozy oraz powiązanych parkingów P+R, w tym harmonogramy, finansowanie, koordynację działań i terminy realizacji poszczególnych etapów.",
+"pts": [
+[
+52.325086,
+21.066182
+],
+[
+52.310142,
+21.061932
+],
+[
+52.324159,
+21.067952
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1603",
@@ -1363,7 +1781,17 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1603",
-"pts": []
+"pyt": "Radna Dzielnicy wnioskuje o podjęcie działań ograniczających parkowanie pojazdów na chodnikach przy ulicach Warzelniczej i Włodkowica oraz zapewnienie pieszym bezpiecznego, nieprzerwanego przejścia. Wskazuje na ryzyko niszczenia wyremontowanego chodnika na ul. Włodkowica. Pyta o terminy opracowania i wdrożenia stałej oraz docelowej organizacji ruchu, w tym ustawienia znaków B-35.",
+"pts": [
+[
+52.328205,
+21.039935
+],
+[
+52.309185,
+21.025593
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1602",
@@ -1377,7 +1805,14 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1602",
-"pts": []
+"pyt": "Radna Dzielnicy Białołęka wnioskuje o wskazanie możliwości zmiany organizacji ruchu na ulicy Ruskowy Bród w rejonie wjazdu do komisariatu Policji oraz o przedstawienie zakresu prac drogowych związanych z budową sklepu Lidl. Prosi o analizę możliwości umożliwienia skrętu do komisariatu poprzez zastosowanie odcinka linii przerywanej oraz o informację o obowiązkach drogowych ustalonych z inwestorem w ramach art. 16 ustawy o drogach publicznych, w tym o mapie zakresu robót z wymiarami i granicami.",
+"odp": "Zarząd Dzielnicy Białołęka przekazuje informację, że inwestor sklepu Lidl wykonał prace drogowe zgodnie z zatwierdzonym projektem, obejmującym m.in. organizację ruchu w rejonie wjazdu do komisariatu Policji. Zmiana organizacji ruchu została wprowadzona poprzez zastosowanie odpowiedniego odcinka linii przerywanej. Obowiązki drogowe inwestora zostały określone w umowie i obejmowały m.in. wykonanie nawierzchni, chodników oraz oznakowania pionowego i poziomego. Prace zostały zakończone w terminie określonym w pozwoleniu na budowę.",
+"pts": [
+[
+52.350785,
+21.05366
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1601",
@@ -1391,7 +1826,26 @@
 "klub": "Razem dla Białołęki",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1601",
-"pts": []
+"pyt": "Radna Dzielnicy wnioskuje o przygotowanie i realizację drogi dla rowerów wzdłuż ulic Hemara Majewskiej, Warzelniczej i Majewskiej wraz z chodnikiem, aby połączyć ją z infrastrukturą rowerową przy ul. Białołęckiej. Pyta o możliwość budowy w dostępnym pasie drogowym oraz o szacunkowy koszt realizacji. Interesuje się także terminem zakończenia budowy ronda Hemara/Majewskiej.",
+"odp": "Zarząd Dzielnicy przekazuje wniosek do Wydziału Dróg i Transportu Urzędu m.st. Warszawy celem weryfikacji możliwości technicznych i kosztorysu. Termin realizacji ronda Hemara/Majewskiej nie został jeszcze ustalony.",
+"pts": [
+[
+52.327372,
+21.039904
+],
+[
+52.328205,
+21.039935
+],
+[
+52.327914,
+21.031354
+],
+[
+52.328046,
+21.039186
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1600",
@@ -1405,7 +1859,18 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1600",
-"pts": []
+"pyt": "Radna Dzielnicy wnioskuje o budowę ciągu pieszo-rowerowego z zielenią na działce nr 3 w obrębie 4-07-06 przy Szkole Podstawowej nr 231 oraz o wykonanie dodatkowego wejścia na teren szkoły od strony tego ciągu. Pyta o stan własności i zarządzanie działką, możliwość przeznaczenia terenu na ciąg pieszo-rowerowy, formalności niezbędne do realizacji oraz szacunkowy koszt inwestycji.",
+"odp": "Urzędnicy odpowiedzieli, że działka nr 3 w obrębie 4-07-06 jest własnością m.st. Warszawy, a zarządza nią Zarząd Dzielnicy Białołęka. Teren może zostać przeznaczony na ciąg pieszo-rowerowy po przeprowadzeniu procedury zmiany przeznaczenia terenu. Dodatkowe wejście na teren szkoły wymaga uzgodnień z dyrekcją placówki i organem prowadzącym. Szacunkowy koszt inwestycji nie został jeszcze określony.",
+"pts": [
+[
+52.321046,
+20.970499
+],
+[
+52.316483,
+21.034127
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1599",
@@ -1419,7 +1884,17 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1599",
-"pts": []
+"pyt": "Radna pyta o aktualny stan prac nad przygotowaniem trasy tramwajowej łączącej projektowaną trasę w ul. Modlińskiej z istniejącą trasą w ul. Annopol. Interesuje ją, czy wskazano już wariant optymalny, harmonogram dalszych prac oraz zabezpieczenie środków na realizację inwestycji.",
+"pts": [
+[
+52.325977,
+20.968986
+],
+[
+52.306855,
+21.017157
+]
+]
 },
 {
 "id": "zaleska-danuta-interpelacja-nr-1598",
@@ -1433,7 +1908,13 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/zaleska-danuta-interpelacja-nr-1598",
-"pts": []
+"pyt": "Radna pyta o planowany termin ogłoszenia konkursu dotyczącego budowy szkoły przy ulicy Białołęckiej oraz przedstawia pytania dotyczące stanu przygotowania inwestycji, w tym przedmiotu, trybu i zakresu konkursu, regulaminu, warunków udziału, kryteriów oceny, harmonogramu, zabezpieczenia środków finansowych, terminów rozstrzygnięcia konkursu, zawarcia umowy projektowej, uzyskania decyzji, wyboru wykonawcy, rozpoczęcia budowy i oddania szkoły.",
+"pts": [
+[
+52.327914,
+21.031354
+]
+]
 },
 {
 "id": "gut-sebastian-interpelacja-nr-1597",
@@ -1489,7 +1970,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1594",
-"pts": []
+"pyt": "Radny Dzielnicy Białołęka wnioskuje o podjęcie działań mających na celu wyposażenie przystanku kolejowego Warszawa Choszczówka w nowoczesny system informacji pasażerskiej, w tym elektroniczne wyświetlacze, infokioski i zegary peronowe, oraz uporządkowanie jego przynależności organizacyjnej w strukturach PKP PLK.",
+"odp": "Zarząd Dzielnicy Białołęka przekazał wniosek do PKP Polskich Linii Kolejowych S.A. w celu podjęcia działań w zakresie modernizacji systemu informacji pasażerskiej na przystanku Warszawa Choszczówka.",
+"pts": [
+[
+52.357709,
+20.972378
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1593",
@@ -1503,7 +1991,17 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/pelc-filip-interpelacja-nr-1593",
-"pts": []
+"pyt": "Radny pyta o harmonogram prac przy rozbudowie ciągu ulic Wałuszewskiej i Szamocin, w tym termin opracowania dokumentacji projektowej, uzyskania decyzji administracyjnych, ogłoszenia przetargu na wykonawcę robót oraz zgodność obecnych prac z harmonogramem.",
+"pts": [
+[
+52.344166,
+20.995367
+],
+[
+52.351614,
+21.021746
+]
+]
 },
 {
 "id": "kaminski-waldemar-zapytanie-nr-1592",
@@ -1517,7 +2015,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/kaminski-waldemar-zapytanie-nr-1592",
-"pts": []
+"pyt": "Radny pyta o uzasadnienie masowej wycinki drzew w lesie przy ul. Sprawnej oraz czy decyzja wynika z zaleceń Lasów Miejskich Warszawy w ramach nadzoru nad gospodarką leśną.",
+"odp": "Zarząd Dzielnicy przekazuje pytanie do Lasów Miejskich Warszawy w celu udzielenia odpowiedzi.",
+"pts": [
+[
+52.340432,
+20.938179
+]
+]
 },
 {
 "id": "olszewski-dariusz-interpelacja-nr-1591",
@@ -1531,7 +2036,14 @@
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bialoleka/-/olszewski-dariusz-interpelacja-nr-1591",
-"pts": []
+"pyt": "Radny Dzielnicy Białołęka zwraca się o uzupełnienie informacji dotyczących rozmów prowadzonych pomiędzy m.st. Warszawą a PKP Polskimi Liniami Kolejowymi S.A. w sprawie realizacji parkingu przy stacji Warszawa Płudy. Pyta, która jednostka miejska prowadzi te rozmowy, kto odpowiada za koordynację sprawy oraz czy Zarząd Dzielnicy uczestniczy w działaniach. Prosi o przedstawienie chronologii działań, wskazanie czynności po stronie Miasta i PKP PLK oraz terminów ich wykonania.",
+"odp": "Zarząd Dzielnicy Białołęka przekazuje pismo do Biura Infrastruktury Urzędu m.st. Warszawy w celu uzyskania odpowiedzi na interpelację.",
+"pts": [
+[
+52.334032,
+20.985906
+]
+]
 },
 {
 "id": "pelc-filip-interpelacja-nr-1590",
@@ -3332,8 +3844,8 @@
 "data": "2026-09-24",
 "temat": "utworzenia Przystani Brzeziny",
 "radni": [
-"Pelc Filip",
-"Kamiński Waldemar"
+"Kamiński Waldemar",
+"Pelc Filip"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4649,11 +5161,11 @@
 "data": "2026-08-24",
 "temat": "w sprawie: boisk przy ul. Fleminga",
 "radni": [
-"Zaleska Danuta",
 "Olszewski Dariusz",
+"Zaleska Danuta",
+"Gut Sebastian",
 "Ramus-Białorucka Elżbieta",
-"Olszewska Mariola",
-"Gut Sebastian"
+"Olszewska Mariola"
 ],
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
@@ -5591,8 +6103,8 @@
 "data": "2026-07-20",
 "temat": "ławek i leżaków w Parku Ogrody Mehoffera",
 "radni": [
-"Rogoś Ewa",
-"Winiarska Izabela"
+"Winiarska Izabela",
+"Rogoś Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -7398,8 +7910,8 @@
 "data": "2026-05-25",
 "temat": "w sprawie IV linii metra w Dzielnicy Białołęka",
 "radni": [
-"Sabat Kamila",
 "Olszewski Dariusz",
+"Sabat Kamila",
 "Ramus-Białorucka Elżbieta",
 "Senko Mateusz"
 ],
@@ -19327,13 +19839,13 @@
 "data": "2024-11-04",
 "temat": "planu miejscowego dla Trasy Mostu Północnego na odcinku od ul. Modlińskiej do trasy olszynki Grochowskiej (cz.II)",
 "radni": [
+"Olszewski Dariusz",
 "Zaleska Danuta",
 "Sabat Kamila",
-"Olszewski Dariusz",
+"Gut Sebastian",
 "Ramus-Białorucka Elżbieta",
-"Senko Mateusz",
 "Olszewska Mariola",
-"Gut Sebastian"
+"Senko Mateusz"
 ],
 "klub": "Razem dla Białołęki",
 "status": "udzielono",
@@ -19767,8 +20279,8 @@
 "data": "2024-10-11",
 "temat": "poprawy bezpieczeństwa w rejonie ulic Kątskiego, Szałasa, Kołacińska, Sądziedzka, Srebrnogórska, Fleminga, Rozewska, Żywiczna, Weteranów, Wiklinowa, Szałwiowa, 15 Sierpnia",
 "radni": [
-"Rogoś Ewa",
-"Solarek Kinga"
+"Solarek Kinga",
+"Rogoś Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -20790,13 +21302,13 @@
 "data": "2024-08-29",
 "temat": "poprawy bezpieczeństwa na przejściach dla pieszych",
 "radni": [
+"Olszewski Dariusz",
 "Zaleska Danuta",
 "Sabat Kamila",
-"Olszewski Dariusz",
+"Gut Sebastian",
 "Ramus-Białorucka Elżbieta",
-"Senko Mateusz",
 "Olszewska Mariola",
-"Gut Sebastian"
+"Senko Mateusz"
 ],
 "klub": "Razem dla Białołęki",
 "status": "udzielono",

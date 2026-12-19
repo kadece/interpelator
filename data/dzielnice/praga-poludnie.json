@@ -707,7 +707,94 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "ciukta-kinga-interpelacja-nr-1174",
-"updated": "2026-12-18T03:28:16"
+"updated": "2026-12-19T06:10:05",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93953867/interpelacja.pdf/61543c62-4211-16c9-7f0a-66c33a31f332?t=1796298074573",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953867/odpowied%C5%BA.pdf/88330a66-ee0c-698d-00b5-61a4047e31fc?t=1796913444655",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93953867/interpelacja.docx/61c2e776-c60f-b558-89a9-59801afc4c1f?t=1796298073120",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953867/odpowied%C5%BA.docx/5a29ea0d-7d0f-62cd-6481-256b5905a32a?t=1796913443502",
+"radni": [
+"Ciukta Kinga"
+],
+"tresc": "Znak sprawy: UD-VI-WOD-RD.0003.195.2026\n(1174)\nWarszawa, 25 listopada 2026 r.\nKinga Ciukta\nRadna Dzielnicy Praga-Południe\nZa pośrednictwem Pani Bożeny Manarczyk\nPrzewodniczącej Rady Dzielnicy Praga-Południe m.st. Warszawy\nSz. P. Tomasz Kucharski\nBurmistrz Dzielnicy Praga-Południe m.st. Warszawy\nInterpelacja\nw sprawie pilotażowego testowania radarów akustycznych na Pradze-Południe\nSzanowny Panie Burmistrzu,\nW związku z nadmiernym hałasem generowanym przez samochody i motocykle, zwłaszcza ze zmodyfikowanymi lub niesprawnymi układami wydechowymi, wnoszę o podjęcie przez Zarząd Dzielnicy, we współpracy z władzami miasta i ZDM, działań na rzecz uruchomienia w 2027 r. pilotażu radarów akustycznych na al. Stanów Zjednoczonych, al. Waszyngtona, ul. Grochowskiej oraz\nWale Miedzeszyńskim.\nUzasadnienie\nGwałtowne przyspieszanie i utrzymywanie silników na wysokich obrotach, szczególnie wieczorem\ni w nocy, zakłócają odpoczynek i sen mieszkańców. Długotrwałe narażenie na hałas zwiększa ryzyko przewlekłego stresu i chorób układu krążenia. Technologia radarów akustycznych jest testowana\nm.in. we Francji, Wielkiej Brytanii i Niemczech.\nPilotaż badawczy i diagnostyczny, ograniczony do anonimowych pomiarów hałasu, bez rejestrowania danych osobowych i nakładania mandatów, może zostać przeprowadzony w granicach obowiązującego prawa, bez zmian legislacyjnych. Testy pozwolą ocenić skalę i częstotliwość nadmiernego hałasu oraz skuteczność urządzeń w warunkach miejskich.\nProszę o odpowiedź na następujące pytania:\nCzy Zarząd Dzielnicy wystąpi do władz miasta, Rady Miasta Stołecznego Warszawy i ZDM\no uruchomienie pilotażu w 2027 r.?\nCzy możliwe jest objęcie testami wskazanych ulic, czy należy je ograniczyć?\nJaki jest możliwy termin realizacji pilotażu?\nZ poważaniem\n/-/ Kinga Ciukta",
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"tresc_odpowiedzi": "Warszawa, 03 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.195.2026\nPani\nKinga Ciukta\nRadna Dzielnicy Praga-Południe\nm.st. Warszawy\nDotyczy: interpelacji nr UD-VI-WOD-RD.0003.195.2026 w sprawie pilotażowego testowania radarów akustycznych na Pradze-Południe.\nSzanowna Pani Radna,\nodpowiadając na interpelację zarejestrowaną pod numerem UD-VI-WOD-RD.0003.195.2026 złożoną 25 listopada 2026 r. w sprawie pilotażowego testowania radarów akustycznych na Pradze-Południe informuję, iż odpowiedź na przedmiotową interpelację zostanie niezwłocznie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.83,
+"podsumowanie_pismo": "Radna wnioskuje o podjęcie działań przez Zarząd Dzielnicy, we współpracy z władzami miasta i ZDM, w celu uruchomienia w 2027 roku pilotażu radarów akustycznych na wybranych ulicach Pragi-Południe w celu pomiaru hałasu generowanego przez pojazdy.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że odpowiedź na interpelację zostanie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Stanów Zjednoczonych"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Waszyngtona"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Grochowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wale Miedzeszyńskim"
+},
+{
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Południe"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "22f9efe0fed5",
+"lokalizacje": [
+{
+"nazwa": "Aleja Stanów Zjednoczonych",
+"lat": 52.232797,
+"lon": 21.074654,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Jerzego Waszyngtona",
+"lat": 52.240587,
+"lon": 21.063735,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Grochowska",
+"lat": 52.244058,
+"lon": 21.094354,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wał Miedzeszyński",
+"lat": 52.197477,
+"lon": 21.119475,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Praga-Południe"
+],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe",
+"Wawer"
+],
+"obszary": [
+"Praga-Południe",
+"Wawer"
+]
 },
 {
 "typ": "interpelacja",
@@ -719,7 +806,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-15",
 "slug": "robaszewska-magdalena-interpelacja-nr-1173",
-"updated": "2026-12-18T03:28:18"
+"updated": "2026-12-19T06:17:47",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93953864/interpelacja.pdf/855a7cc8-5385-d228-4d8e-1268931bcccd?t=1796298055244",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953864/odpowied%C5%BA.pdf/08b3def2-f9c4-1eae-f923-22518f275dde?t=1797343914738",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93953864/interpelacja.docx/aaf5182c-2d30-c94a-6838-344c2bf92953?t=1796298053892",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953864/odpowied%C5%BA.docx/d1006cc3-702f-55e7-9ac2-7be394599675?t=1797343913450",
+"radni": [
+"Robaszewska Magdalena"
+],
+"tresc": "Znak sprawy: UD-VI-WOD-RD.0003.194.2026\n(1173)\nWarszawa, 16.11.2026 r.\nMagdalena Robaszewska\nMrobaszewska@um.warszawa.pl\nRadna Dzielnicy Praga-Południe\nDane osobowe podlegające ochronie\nTomasz Kucharski\nBurmistrz Dzielnicy Praga-Południe\nm.st. Warszawy\nInterpelacja\nDotyczy: wzrostu opłat mieszkaniowych, sytuacji ekonomicznej mieszkańców oraz stworzenia systemu informowania o dostępnych formach pomocy dla osób zagrożonych utratą stabilności finansowej\nSzanowny Panie Burmistrzu,\nzwracam się z prośbą o podjęcie działań w związku z sygnalizowanym przez mieszkańców\nSM Orlik-Jantar problemem znaczącego wzrostu opłat mieszkaniowych, który stanowi coraz większe obciążenie dla gospodarstw domowych, szczególnie tych utrzymujących się z niskich i stałych dochodów. Do interpelacji załączam pismo mieszkańców SM „Orlik-Jantar”.\nZ przekazanej mi korespondencji wynika, że kolejne podwyżki czynszów i opłat eksploatacyjnych stawiają część mieszkańców, w szczególności emerytów, rencistów i osoby samotne, w bardzo trudnej sytuacji. Dla niektórych oznacza to konieczność dokonywania dramatycznych wyborów pomiędzy opłaceniem mieszkania a zakupem leków, żywności czy innych podstawowych artykułów niezbędnych do codziennego funkcjonowania.\nMam świadomość, że wysokość opłat ustalanych przez spółdzielnie mieszkaniowe nie leży bezpośrednio w kompetencjach władz dzielnicy. Nie zwalnia to jednak samorządu z odpowiedzialności za reagowanie na problemy społeczne mieszkańców i podejmowanie działań w ramach dostępnych instrumentów wsparcia.\nW mojej ocenie szczególnie istotne jest nie tylko reagowanie na już istniejące trudności finansowe, ale również stworzenie skutecznego systemu informowania mieszkańców o możliwościach uzyskania pomocy, zanim ich sytuacja doprowadzi do zadłużenia, utraty płynności finansowej czy zagrożenia utratą mieszkania.\nOsoby starsze, samotne, renciści i emeryci często nie wiedzą, jakie świadczenia i formy wsparcia im przysługują, gdzie należy się zgłosić i jakie dokumenty przygotować. W wielu przypadkach barierą jest również brak dostępu do informacji lub trudność w poruszaniu się po procedurach administracyjnych.\nW związku z powyższym zwracam się z następującymi pytaniami i wnioskami:\nCzy do Urzędu Dzielnicy Praga-Południe docierają sygnały dotyczące pogarszającej się sytuacji finansowej mieszkańców w związku ze wzrostem opłat mieszkaniowych, w szczególności w zasobach spółdzielni mieszkaniowych?\nCzy Dzielnica, we współpracy z Ośrodkiem Pomocy Społecznej, dysponuje aktualnym i łatwo dostępnym systemem informowania mieszkańców o możliwościach uzyskania pomocy w przypadku trudności z pokrywaniem kosztów utrzymania mieszkania?\nCzy możliwe jest przygotowanie i wdrożenie procedury informacyjnej, dzięki której osoby dotknięte znaczącym wzrostem opłat mieszkaniowych otrzymywałyby jasną informację, gdzie i w jaki sposób mogą szukać pomocy?\nCzy w ramach takiej procedury można rozważyć:\nprzygotowanie czytelnego informatora dotyczącego dostępnych form wsparcia, w szczególności dodatków mieszkaniowych, świadczeń z pomocy społecznej i innych dostępnych form pomocy;\nwskazanie konkretnego punktu kontaktowego w OPS lub Urzędzie Dzielnicy, w którym mieszkańcy mogliby uzyskać informacje i pomoc w przejściu przez procedurę ubiegania się o świadczenia;\nnawiązanie współpracy ze spółdzielniami i wspólnotami mieszkaniowymi w celu przekazywania mieszkańcom informacji o dostępnych formach wsparcia, np. wraz z zawiadomieniami o istotnych podwyżkach opłat;\nzapewnienie możliwości uzyskania bezpośredniej pomocy w wypełnianiu wniosków i kompletowaniu dokumentacji, szczególnie osobom starszym i osobom z niepełnosprawnościami?\nCzy Dzielnica może podjąć działania informacyjne skierowane do zarządów spółdzielni i wspólnot mieszkaniowych, zachęcające do informowania mieszkańców o dostępnych formach pomocy w przypadku znaczącego wzrostu kosztów utrzymania lokali?\nCzy istnieje możliwość wypracowania we współpracy z właściwymi jednostkami m.st. Warszawy dodatkowych rozwiązań osłonowych lub interwencyjnych dla mieszkańców znajdujących się w szczególnie trudnej sytuacji materialnej?\nCzy Burmistrz widzi możliwość podjęcia rozmów z przedstawicielami SM Orlik-Jantar w celu rozpoznania skali problemu oraz przedstawienia mieszkańcom informacji o dostępnych możliwościach wsparcia?\nZależy mi przede wszystkim na tym, aby pomoc nie ograniczała się do reagowania dopiero w momencie powstania zadłużenia. Powinniśmy stworzyć mechanizm, który pozwoli mieszkańcom odpowiednio wcześnie dowiedzieć się, gdzie mogą się zwrócić, jakie wsparcie im przysługuje i jak skutecznie z niego skorzystać.\nWzrost kosztów utrzymania mieszkań jest problemem, na który samorząd nie zawsze ma bezpośredni wpływ. Może jednak zadbać o to, aby osoby najbardziej narażone na skutki tych zmian nie pozostawały bez informacji i wsparcia.\nProszę o pisemną odpowiedź na przedstawione pytania oraz wskazanie możliwości wdrożenia proponowanych działań.\nZ wyrazami szacunku,\n/-/ Magdalena Robaszewska\nInterpelacja do Radnej\nDzielnicy Praga Południe\nMagdaleny Robaszewskiej\nW sprawie wzrostu opłat mieszkaniowych w SM Orlik-Jantar i trudnej sytuacji rencistów oraz emerytów\nSzanowna Pani Radna,\nzwracamy się z prośbą o podjęcie interwencji w sprawie rosnących opłat mieszkaniowych\nw SM Orlik-Jantar w Warszawie, które stanowią coraz większe obciążenie dla mieszkańców,\nw szczególności dla rencistów, emerytów oraz osób utrzymujących się z niskich, stałych dochodów.\nKolejne podwyżki czynszów i opłat eksploatacyjnych powodują, że wielu mieszkańców staje przed trudnym wyborem pomiędzy opłaceniem mieszkania a zakupem leków, żywności i innych podstawowych artykułów niezbędnych do codziennego funkcjonowania.\nSzczególnie trudna jest sytuacja rencistów, których dochody często nie pozwalają na pokrycie stale rosnących kosztów utrzymania. Osoby te nie mają realnej możliwości zwiększenia swoich dochodów,\na mieszkanie powinno być bezpiecznym miejscem do życia, a nie źródłem ciągłego niepokoju\no przyszłość.\nW związku z powyższym zwracamy się z prośbą o:\n- podjęcie działań mających na celu zbadanie przyczyn i zasadności wzrostu opłat mieszkaniowych ponoszonych przez mieszkańców.\n - wystąpienie do właściwych instytucji z pytaniem o możliwości ograniczenia podwyżek i ochrony osób o najniższych dochodach.\nprzedstawienie dostępnych form pomocy dla rencistów, emerytów oraz osób znajdujących się w trudnej sytuacji finansowej, w tym możliwości uzyskania dodatku mieszkaniowego.\nrozważenie wprowadzenia dodatkowych rozwiązań osłonowych dla osób, dla których koszty utrzymania mieszkania stają się nadmiernym obciążeniem.\nZdajemy sobie sprawę, że nie wszystkie opłaty zależą bezpośrednio od władz dzielnicy. Oczekujemy jednak zainteresowania problemem mieszkańców, podjęcia działań w ramach przysługujących kompetencji oraz wskazania instytucji, które mogą udzielić realnej pomocy.\nProsimy o potraktowanie tej sprawy jako istotnego problemu społecznego. Osoby starsze i renciści, którzy przez wiele lat pracowali i odprowadzali składki, nie powinni żyć w obawie, że nie wystarczy im środków na utrzymanie własnego mieszkania.\nProsimy o pisemną odpowiedź oraz przedstawienie konkretnych działań, jakie mogą zostać podjęte w tej sprawie.\nZ poważaniem, mieszkańcy\nWarszawa",
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc_odpowiedzi": "Warszawa, 08 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.194.2026\nPani\nMagdalena Robaszewska\nRadna Dzielnicy Praga-Południe\nm.st. Warszawy\nDotyczy: interpelacji z dnia 16 listopada 2026 r. dotyczącej wzrostu opłat mieszkaniowych, sytuacji ekonomicznej mieszkańców oraz stworzenia systemu informowania o dostępnych formach pomocy dla osób zagrożonych utratą stabilności finansowej\nSzanowna Pani Radna,\nw odpowiedzi na interpelację z dnia 16 listopada 2026 r., do której załączono pismo mieszkańców nieruchomości przy ul. Fieldorfa 5 w zasobach Spółdzielni Mieszkaniowej „Orlik-Jantar”, uprzejmie informuję, co następuje.\nNa wstępie wskazuję, że wysokość opłat za używanie lokali w zasobach spółdzielni mieszkaniowych ustalają organy spółdzielni na podstawie ustawy o spółdzielniach mieszkaniowych oraz statutu spółdzielni. Organy Dzielnicy nie dysponują kompetencją do kształtowania lub weryfikacji tych opłat.\nW zakresie właściwości samorządu pozostaje natomiast udzielanie wsparcia osobom i rodzinom, które w następstwie wzrostu kosztów utrzymania lokalu znalazły się w trudnej sytuacji życiowej, oraz zapewnienie im rzetelnej informacji o dostępnych instrumentach pomocy, i w tym zakresie udzielam odpowiedzi na poszczególne pytania.\nDot. pkt 1\nDo tutejszego Urzędu oraz do Ośrodka Pomocy Społecznej Dzielnicy Praga-Południe m.st. Warszawy docierają indywidualne zgłoszenia pojedynczych mieszkańców, którzy sygnalizują trudną sytuację materialną, najczęściej przy okazji ubiegania się o przyznanie dodatku mieszkaniowego lub innych form wsparcia realizowanych przez Ośrodek Pomocy Społecznej Dzielnicy Praga-Południe.\nZ uwagi na fakt, że spółdzielnie mieszkaniowe są niezależnymi podmiotami, a Urząd Dzielnicy nie sprawuje nadzoru nad ich polityką czynszową, ani nie gromadzi statystyk dotyczących zaległości płatniczych w ich zasobach, nie jest możliwe określenie skali tego zjawiska w ujęciu całej dzielnicy.\nDot. pkt 2\nDzielnica Praga-Południe oraz Ośrodek Pomocy Społecznej (OPS) dysponują ustrukturyzowanym systemem informowania i obsługi mieszkańców, choć w praktyce procedury są podzielone między dwie instytucje ze względu na rodzaj świadczenia.\nInformacje i pomoc uzyskać można:\n• Dodatki mieszkaniowe i energetyczne - za przyjmowanie wniosków i udzielanie informacji w sprawie dopłat do czynszu odpowiada bezpośrednio Urząd Dzielnicy, a nie OPS. Szczegółowe informacje oraz wzory druków znajdują się w miejskim portalu Warszawa 19115, a wnioski składa się w Wydziale Obsługi Mieszkańców Dzielnicy Praga-Południe przy ul. Grochowskiej 274.\n• Zasiłki celowe na opłaty i wsparcie w kryzysie - jeśli trudności z utrzymaniem mieszkania wynikają z nagłego zdarzenia lub głębszego kryzysu finansowego, pomocy udziela Ośrodek Pomocy Społecznej przy ul. Wiatracznej 11. Informacje o warunkach przyznawania zasiłków celowych są publikowane na stronie Ośrodka w zakładce: Wsparcie finansowe i rzeczowe.\n• Pomoc w przypadku zadłużenia lokalu komunalnego - w sprawach rozłożenia długu na raty, umorzenia odsetek lub odpracowania zadłużenia informacji udziela Zakład Gospodarowania Nieruchomościami (ZGN) dla Dzielnicy Praga-Południe, który współpracuje z pracownikami socjalnymi OPS przy weryfikacji sytuacji życiowej najemców.\nDostęp do powyższych informacji możliwy jest poprzez:\n• portale: wsparcie.um.warszawa.pl oraz mieszkania.um.warszawa.pl\n• informację telefoniczną (całodobową) - miejska infolinia pod numerem 19115 przekierowuje do odpowiednich komórek dzielnicowych, a bezpośredni kontakt z OPS jest możliwy przez sekretariat (tel. 22 277 33 00).\noraz\n• stacjonarnie - mieszkańcy wykluczeni cyfrowo mogą uzyskać komplet informacji i pomoc w wypełnieniu dokumentów bezpośrednio na stanowiskach informacyjnych w WOM (ul. Grochowska 274) lub u pracownika socjalnego pierwszego kontaktu w OPS (ul. Wiatraczna 11, ul. Walecznych 59).\nNiezależnie od powyższego Ośrodek stosuje zasadę, zgodnie z którą mieszkaniec zgłaszający się do OPS w sprawie należącej do właściwości innego podmiotu nie jest pozostawiany bez pomocy: otrzymuje wyczerpującą informację o właściwym organie i wymaganych dokumentach, zgodnie z obowiązkiem wynikającym z art. 9 Kodeksu postępowania administracyjnego, a w razie wniesienia pisma do niewłaściwego organu, pismo to podlega niezwłocznemu przekazaniu organowi właściwemu (art. 65 § 1 k.p.a.).\nDot. pkt 3\nDotychczasowy system współpracy pomiędzy właściwymi komórkami Urzędu Dzielnicy (Wydziałem Zasobów Lokalowych, Wydziałem Spraw Społecznych i Zdrowia) oraz Ośrodkiem Pomocy Społecznej funkcjonuje poprawnie i w pełni zabezpiecza bieżącą obsługę mieszkańców. W związku z powyższym obecne rozwiązania sprawdzają się w praktyce i na ten moment nie zachodzi potrzeba wprowadzania nowych procedur w tym zakresie.\nDot. pkt 4\nZapewnienie bezpośredniej, życzliwej i profesjonalnej pomocy seniorom oraz osobom z niepełnosprawnościami w wypełnianiu wniosków i kompletowaniu dokumentacji jest jednym z najważniejszych priorytetów w codziennej pracy zarówno pracowników Urzędu Dzielnicy, jak i Ośrodka Pomocy Społecznej. Nasi pracownicy są na bieżąco uczulani na potrzeby osób starszych i z niepełnosprawnościami, każda osoba zgłaszająca się do Urzędu Dzielnicy lub OPS może liczyć na indywidualne wsparcie przy doborze odpowiedniego formularza, jego wypełnieniu oraz sprawdzeniu kompletności załączników. W sytuacjach wymagających szczególnego wsparcia lub gdy stan zdrowia mieszkańca uniemożliwia osobistą wizytę w placówce, pomoc ta realizowana jest również w miejscu zamieszkania przez pracowników socjalnych OPS.\nDot. pkt 5\nSpółdzielnie mieszkaniowe oraz wspólnoty mieszkaniowe są podmiotami niezależnymi od samorządu, w związku z czym Urząd Dzielnicy nie dysponuje narzędziami prawnymi pozwalającymi na nakładanie na nie obowiązków w zakresie treści korespondencji czynszowej.\nDot. pkt 6\nSystem świadczeń osłonowych, w tym zasady przyznawania dodatków mieszkaniowych, zasiłków z pomocy społecznej oraz miejskich programów pomocowych (takich jak m.in. programy oddłużeniowe czy wsparcie w ramach Warszawskiego Programu Osłonowego) jest kształtowany na poziomie ustawowym oraz ogólnomiejskim. W przypadku zidentyfikowania barier lub potrzeb wymagających wdrożenia nowych instrumentów wsparcia wykraczających poza kompetencje dzielnicy, Zarząd Dzielnicy przekazuje stosowne wnioski i rekomendacje do właściwych biur Urzędu m.st. Warszawy.\nDot. pkt 7\nW odpowiedzi na zgłoszone sygnały dotyczące sytuacji mieszkańców zasobów Spółdzielni Mieszkaniowej „Orlik-Jantar“, Zarząd Dzielnicy z uwagą przygląda się poruszanym kwestiom.\nZ uwagi na odrębność prawną oraz samodzielność decyzyjną spółdzielni mieszkaniowych, możliwości bezpośredniej ingerencji Zarządu Dzielnicy w relacje pomiędzy Spółdzielnią a jej członkami są jednak ograniczone, w związku z czym na obecnym etapie nie planuje się podejmowania formalnych rozmów z Zarządem Spółdzielni w tym zakresie.\nJednocześnie przypominamy, że mieszkańcy znajdujący się w trudniejszej sytuacji materialnej mogą na bieżąco korzystać z dostępnych form wsparcia oferowanych przez Ośrodek Pomocy Społecznej (OPS) oraz Wydział Zasobów Lokalowych (WZL), gdzie udzielane są szczegółowe informacje o przysługujących świadczeniach i dodatkach mieszkaniowych.\nPodsumowując, pragnę zapewnić, że kwestia przeciwdziałania zadłużeniu mieszkańców oraz łagodzenia skutków rosnących kosztów utrzymania lokali pozostaje w stałym zainteresowaniu tutejszego urzędu. W pełni podzielamy stanowisko o kluczowej roli działań prewencyjnych, które są już sukcesywnie realizowane w ramach obowiązującego w gminie systemu wsparcia społecznego i mieszkaniowego.\nJednostki organizacyjne samorządu na bieżąco monitorują sytuację najemców, a stosowane przez nas procedury informacyjne i osłonowe pozwalają na odpowiednio wczesne dotarcie z pomocą do osób znajdujących się w trudnej sytuacji życiowej. Jednocześnie, mając na uwadze troskę o dobro lokalnej społeczności, zgłoszone postulaty zostaną poddane analizie pod kątem dalszego usprawnienia komunikacji z mieszkańcami i podnoszenia skuteczności podejmowanych działań.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.85,
+"podsumowanie_pismo": "Radna dzielnicy zwraca się z prośbą o podjęcie działań w związku z sygnalizowanym przez mieszkańców wzrostem opłat mieszkaniowych, który stanowi obciążenie dla gospodarstw domowych, szczególnie emerytów, rencistów i osób samotnych. Wnioskuje o stworzenie systemu informowania mieszkańców o dostępnych formach pomocy, w tym dodatków mieszkaniowych i świadczeń z pomocy społecznej, oraz o przygotowanie procedury informacyjnej dla osób dotkniętych podwyżkami. Pyta także o możliwość współpracy ze spółdzielniami w celu przekazywania informacji o wsparciu oraz o wprowadzenie dodatkowych rozwiązań osłonowych.",
+"podsumowanie_odpowiedz": "Urzad informuje, że wysokość opłat za lokale ustalają organy spółdzielni, a samorząd nie dysponuje kompetencją do ich weryfikacji. W zakresie wsparcia mieszkańców w trudnej sytuacji finansowej urząd wskazuje dostępne formy pomocy, takie jak dodatki mieszkaniowe, zasiłki celowe i pomoc w przypadku zadłużenia, oraz podaje konkretne punkty kontaktowe. Informuje także o istniejącym systemie obsługi mieszkańców, w tym wsparciu przy wypełnianiu wniosków, i nie przewiduje wprowadzania nowych procedur. Nie planuje także formalnych rozmów z zarządem spółdzielni ze względu na jej odrębność prawną.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Orlik-Jantar",
+"nazwa": "SM Orlik-Jantar"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "7ba1ed89b0db",
+"lokalizacje": [
+{
+"nazwa": "Jantar",
+"lat": 52.196615,
+"lon": 20.935619,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Włochy"
+],
+"obszary": [
+"Włochy"
+]
 },
 {
 "typ": "interpelacja",
@@ -731,7 +865,53 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "blotny-michal-interpelacja-nr-1172",
-"updated": "2026-12-18T03:28:18"
+"updated": "2026-12-19T06:19:42",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93953857/interpelacja.pdf/d6f8eb25-99f3-3dae-da5d-7c0c9f62d6b6?t=1796298026218",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953857/odpowied%C5%BA.pdf/d439be2e-e3b4-5841-7278-a5211305033b?t=1796913619214",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93953857/interpelacja.docx/35ebee09-91c9-3d29-1274-e4f4feaea924?t=1796298024822",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953857/odpowied%C5%BA.docx/762cead5-4248-9b54-6656-2c30ff6387a1?t=1796913619009",
+"radni": [
+"Błotny Michał"
+],
+"tresc": "Znak sprawy: UD-VI-WOD-RD.0003.193.2026\n(1172)\nWarszawa, 24 listopada 2026 r.\nMichał Błotny\nRadny Dzielnicy Praga-Południe\nm.st Warszawy\nZa pośrednictwem Przewodniczącej\nRady Dzielnicy Praga-Południe\nm.st Warszawy\nSz.P. Tomasz Kucharski\nBurmistrz Dzielnicy Praga-Południe\nm.st. Warszawy\nInterpelacja\nw sprawie utrzymania ekranów Trasy Łazienkowskiej w czystości oraz zapobieganiu aktom wandalizmu.\nSzanowny Panie Burmistrzu,\nNiedawno zakończona inwestycja prowadzona przez Stołeczny Zarząd Rozbudowy Miasta, tj. budowa nowych wiaduktów Trasy Łazienkowskiej oraz montaż ekranów pochłaniających i odbijających dźwięk stała się miejscem zaspokajania potrzeby niszczenia mienia publicznego. Praktycznie na całej linii ekranów po obu stronach Trasy ekrany są pobrudzone graffiti i tagami.\nZwracam się z uprzejmą prośbą o:\nprzeznaczenie stałej kwoty budżetu przez Zarząd Oczyszczania Miasta lub inną odpowiednią jednostkę miasta na cykliczne czyszczenie ekranów;\npokrycie ekranów (szczególnie w dolnych częściach narażonych na akty wandalizmu) substancją przeźroczystą, która umożliwi służbom oczyszczania miasta łatwe czyszczenie ekranów (np. KTX 30);\nzamontowanie stałego monitoringu przy ekranach w celu wykrywania i karania sprawców;\nzamontowanie tabliczek z informacją „teren monitorowany” przy ekranach.\nWierzę, że zaproponowane rozwiązania pomogą chronić mienie publiczne.\nZ wyrazami szacunku\n/-/ Michał Błotny",
+"ocr_engine": "docx",
+"ocr_quality": 0.9,
+"tresc_odpowiedzi": "Warszawa, 03 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.193.2026\nPan\nMichał Błotny\nRadny Dzielnicy Praga-Południe\nm.st. Warszawy\nDotyczy: interpelacji nr UD-VI-WOD-RD.0003.193.2026 w sprawie utrzymania ekranów\nTrasy Łazienkowskiej w czystości oraz zapobieganiu aktom wandalizmu.\nSzanowny Panie Radny,\nodpowiadając na interpelację zarejestrowaną pod numerem UD-VI-WOD-RD.0003.193.2026 złożoną 24 listopada 2026 r. w sprawie utrzymania ekranów Trasy Łazienkowskiej w czystości oraz zapobieganiu aktom wandalizmu informuję, iż odpowiedź na przedmiotową interpelację zostanie niezwłocznie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.83,
+"podsumowanie_pismo": "Radny wnioskuje o przeznaczenie stałej kwoty budżetu na cykliczne czyszczenie ekranów Trasy Łazienkowskiej oraz o pokrycie ich substancją ułatwiającą usuwanie graffiti. Prosi także o montaż monitoringu i tabliczek informacyjnych przy ekranach.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi, informując o jej udzieleniu po otrzymaniu informacji od innych jednostek.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Trasa Łazienkowska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "ffb4b3b7313a",
+"lokalizacje": [
+{
+"nazwa": "Łazienkowska",
+"lat": 52.221507,
+"lon": 21.041817,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -743,7 +923,79 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "podgorzak-magdalena-interpelacja-nr-1171",
-"updated": "2026-12-18T03:28:18"
+"updated": "2026-12-19T06:18:08",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93953854/interpelacja.pdf/58578934-82ab-1f18-156b-9d55ff57f52e?t=1796298008264",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953854/odpowied%C5%BA.pdf/3862c2cb-46fc-505b-a9b6-318d2b8b0cac?t=1796990183318",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93953854/interpelacja.docx/9ba61ba1-4ae3-1bd5-5671-731f9dfb9001?t=1796298006782",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953854/odpowied%C5%BA.docx/3dc9aa18-5ba3-83b3-3a9c-a7e63bf04ca2?t=1796990182054",
+"radni": [
+"Podgórzak Magdalena"
+],
+"tresc": "Znak sprawy: UD-VI-WOD-RD.0003.192.2026\n(1171)\nWarszawa, 24 listopada 2026 r.\nMagdalena Podgórzak\nRadna Dzielnicy Praga-Południe\nm.st. Warszawy\nmpodgorzak@um.warszawa.pl\nTomasz Kucharski\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\nza pośrednictwem\nPrzewodniczącej Rady Dzielnicy\nPraga-Południe\nInterpelacja\nDotyczy: powtarzających się awarii sieci wodociągowej na terenie osiedla Gocław oraz stanu technicznego infrastruktury wodociągowej\nSzanowny Panie Burmistrzu,\nw ostatnim czasie na terenie osiedla Gocław dochodziło do awarii sieci wodociągowej, m.in. w rejonie ulic gen. R. Abrahama, W. Umińskiego oraz Gen. T. Bora-Komorowskiego.\nZdarzenia te powodują nie tylko czasowe przerwy w dostawie wody i utrudnienia w funkcjonowaniu mieszkańców, ale również konieczność prowadzenia kolejnych prac ziemnych, rozkopywania nawierzchni ulic, chodników i parkingów oraz ingerencji w zagospodarowaną zieloną przestrzeń osiedla.\nPowtarzające się awarie rodzą pytania o stan techniczny infrastruktury wodociągowej na Gocławiu, przyczyny występujących uszkodzeń oraz zasadność podejmowania działań o charakterze doraźnym zamiast kompleksowej modernizacji najbardziej awaryjnych odcinków sieci.\nW związku z powyższym zwracam się z prośbą o uzyskanie od Miejskiego Przedsiębiorstwa Wodociągów i Kanalizacji następujących informacji:\nIle awarii sieci wodociągowej odnotowano na terenie osiedla Gocław w 2025 r. oraz 2026 r .?\nJakie były przyczyny tych awarii i czy można wskazać odcinki sieci szczególnie narażone na uszkodzenia?\nCzy przeprowadzono analizę powtarzalności awarii i czy jej wyniki wskazują na konieczność wymiany lub modernizacji określonych odcinków sieci?\nCzy MPWiK posiada plan modernizacji infrastruktury wodociągowej na terenie Gocławia? Jeśli tak, jakie zadania i w jakim terminie będą realizowane?\nCzy prowadzone są działania mające na celu koordynację robót awaryjnych z planowanymi remontami dróg i chodników, aby ograniczyć wielokrotne ingerowanie w tę samą przestrzeń?\nProszę o udzielenie odpowiedzi na każde z zadanych pytań.\nZ poważaniem\nDokument podpisany elektronicznie\nMagdalena Podgórzak\nRadna Dzielnicy Praga-Południe",
+"ocr_engine": "docx",
+"ocr_quality": 0.86,
+"tresc_odpowiedzi": "Warszawa, 03 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.192.2026\nPani\nMagdalena Podgórzak\nRadna Dzielnicy Praga-Południe\nm.st. Warszawy\nDotyczy: interpelacji nr UD-VI-WOD-RD.0003.192.2026 w sprawie powtarzających się awarii sieci wodociągowej na terenie osiedla Gocław oraz stanu technicznego infrastruktury wodociągowej.\nSzanowna Pani Radna,\nodpowiadając na interpelację zarejestrowaną pod numerem UD-VI-WOD-RD.0003.192.2026, złożoną 24 listopada 2026 r. w sprawie powtarzających się awarii sieci wodociągowej na terenie osiedla Gocław oraz stanu technicznego infrastruktury wodociągowej informuję, iż odpowiedź na przedmiotową interpelację zostanie niezwłocznie udzielona po otrzymaniu informacji od innych jednostek\nm.st. Warszawy.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.86,
+"podsumowanie_pismo": "Radna pyta o liczbę awarii sieci wodociągowej na osiedlu Gocław w latach 2025 i 2026, przyczyny uszkodzeń, odcinki szczególnie narażone, wyniki analiz powtarzalności awarii oraz plany modernizacji infrastruktury wodociągowej. Interesuje ją także koordynacja robót awaryjnych z remontami dróg i chodników.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że odpowiedź na interpelację zostanie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "gen. R. Abrahama"
+},
+{
+"rodzaj": "ulica",
+"ulica": "W. Umińskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Gen. T. Bora-Komorowskiego"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Gocław"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "0efc7e830dd3",
+"lokalizacje": [
+{
+"nazwa": "Generała Romana Abrahama",
+"lat": 52.22804,
+"lon": 21.08752,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Władysława Umińskiego",
+"lat": 52.226279,
+"lon": 21.099894,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Generała Tadeusza Bora-Komorowskiego",
+"lat": 52.22492,
+"lon": 21.093272,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -755,7 +1007,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "podgorzak-magdalena-interpelacja-nr-1170",
-"updated": "2026-12-18T03:28:18"
+"updated": "2026-12-19T06:18:14",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93953851/interpelacja.pdf/eb8790b2-adca-2499-7b50-c43e4bca6a5b?t=1796297982212",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953851/odpowied%C5%BA.pdf/1fe0e634-f39e-cb78-d902-03ae08f260a0?t=1796990236781",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93953851/interpelacja.docx/2e742dfb-6838-c7a8-af30-3e67705f8cce?t=1796297980799",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953851/odpowied%C5%BA.docx/475e6e64-789e-3bf8-c768-089697616eee?t=1796990236580",
+"radni": [
+"Podgórzak Magdalena"
+],
+"tresc": "Znak sprawy: UD-VI-WOD-RD.0003.191.2026\n(1170)\nWarszawa, 24 listopada 2026 r.\nMagdalena Podgórzak\nRadna Dzielnicy Praga-Południe\nm.st. Warszawy\nmpodgorzak@um.warszawa.pl\nTomasz Kucharski\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\nza pośrednictwem\nPrzewodniczącej Rady Dzielnicy\nPraga-Południe\nInterpelacja\nDotyczy: w sprawie pilnej poprawy bezpieczeństwa pieszych w rejonie przystanku autobusowego Umińskiego 03 – montażu słupków blokujących wjazd na chodnik i drogę rowerową\nSzanowny Panie Burmistrzu,\nw nawiązaniu do mojej interpelacji z dnia 22 kwietnia 2026 r. dotyczącej montażu słupków blokujących wjazd na chodnik i drogę rowerową w rejonie przystanku autobusowego Umińskiego 03, a także w związku z odpowiedzią Zarządu Dróg Miejskich znak sprawy: SKS.053.384.2026.MKW z 15 maja\n2026 r., w której poinformowano o uwzględnieniu przedmiotowego zadania w planach jednostki, ponownie zwracam uwagę na utrzymujący się problem nieprawidłowego parkowania pojazdów w tym miejscu.\nSytuacja stanowi poważne utrudnienie dla pieszych. Samochody parkujące na ciągu pieszym blokują przejście, zmuszając mieszkańców do omijania pojazdów i poszukiwania alternatywnej drogi poruszania się. Jest to szczególnie uciążliwe dla osób starszych, osób z niepełnosprawnościami, rodziców z wózkami dziecięcymi oraz osób poruszających się z małymi dziećmi.\nDodatkowym problemem jest niewystarczające oświetlenie tego obszaru. Parkujące pojazdy oraz ograniczona widoczność powodują, że miejsce to staje się szczególnie niebezpieczne po zmroku. Brak odpowiedniego doświetlenia zwiększa ryzyko niezauważenia pieszych i innych uczestników ruchu, a tym samym może prowadzić do niebezpiecznych zdarzeń.\nW poprzedniej odpowiedzi ZDM wskazał, że realizacja zadania wymaga opracowania i zatwierdzenia projektu organizacji ruchu, a ze względu na liczbę zgłoszeń nie jest obecnie możliwe określenie terminu jego wykonania. W mojej ocenie, wobec utrzymującego się zagrożenia bezpieczeństwa pieszych, sprawa wymaga ponownej analizy i podjęcia działań, które pozwolą ograniczyć problem jeszcze przed docelową realizacją inwestycji.\nW związku z powyższym zwracam się z następującymi pytaniami:\nNa jakim etapie znajduje się obecnie realizacja zadania polegającego na montażu słupków blokujących wjazd na chodnik i drogę rowerową w rejonie przystanku Umińskiego 03?\nCzy został już opracowany projekt organizacji ruchu, a jeżeli nie, kiedy planowane jest rozpoczęcie prac nad jego przygotowaniem?\nCzy ZDM może wskazać przewidywany termin montażu słupków oraz określić, czy istnieje możliwość przyspieszenia realizacji tego zadania ze względu na zagrożenie bezpieczeństwa pieszych?\nCzy do czasu wykonania docelowych zabezpieczeń możliwe jest zastosowanie rozwiązań tymczasowych uniemożliwiających parkowanie pojazdów na ciągu pieszym, np. poprzez zastosowanie tymczasowych elementów zabezpieczających lub wzmożone kontrole Straży Miejskiej?\nProszę o potraktowanie sprawy jako wymagającej pilnej interwencji. Bezpieczeństwo pieszych i zapewnienie możliwości swobodnego korzystania z chodnika powinny stanowić priorytet. Nie można uzależniać podjęcia podstawowych działań zabezpieczających wyłącznie od odległego terminu realizacji docelowej organizacji ruchu.\nProszę o udzielenie szczegółowej odpowiedzi na każde z zadanych pytań oraz wskazanie konkretnych działań i terminów ich realizacji.\nZ poważaniem\nDokument podpisany elektronicznie\nMagdalena Podgórzak\nRadna Dzielnicy Praga-Południe",
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc_odpowiedzi": "Warszawa, 03 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.191.2026\nPani\nMagdalena Podgórzak\nRadna Dzielnicy Praga-Południe\nm.st. Warszawy\nDotyczy: interpelacji nr UD-VI-WOD-RD.0003.191.2026 w sprawie pilnej poprawy bezpieczeństwa pieszych w rejonie przystanku autobusowego Umińskiego 03 – montażu słupków blokujących wjazd\nna chodnik i drogę rowerową.\nSzanowna Pani Radna,\nodpowiadając na interpelację zarejestrowaną pod numerem UD-VI-WOD-RD.0003.191.2026,\nzłożoną 24 listopada 2026 r. w sprawie pilnej poprawy bezpieczeństwa pieszych w rejonie przystanku autobusowego Umińskiego 03 – montażu słupków blokujących wjazd na chodnik i drogę rowerową informuję, iż odpowiedź na przedmiotową interpelację zostanie niezwłocznie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.8,
+"podsumowanie_pismo": "Radna dzielnicy pyta o postęp prac dotyczących montażu słupków blokujących wjazd na chodnik i drogę rowerową w rejonie przystanku autobusowego Umińskiego 03, mających poprawić bezpieczeństwo pieszych. Zauważa utrzymujący się problem nieprawidłowego parkowania pojazdów na ciągu pieszym oraz niewystarczające oświetlenie tego obszaru.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na pytania radnej, informując jedynie, że odpowiedź zostanie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Umińskiego",
+"nazwa": "przystanek autobusowy Umińskiego 03"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "c4c462183030",
+"lokalizacje": [
+{
+"nazwa": "Umińskiego 03",
+"lat": 52.227324,
+"lon": 21.094391,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -767,7 +1066,55 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "borkowski-marek-interpelacja-nr-1169",
-"updated": "2026-12-18T03:28:18"
+"updated": "2026-12-19T06:19:21",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93953848/interpelacja.pdf/073abf03-3a97-2c41-baa8-37c20c12e6ee?t=1796297966501",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953848/odpowied%C5%BA.pdf/3de7b4fc-61bb-7fec-715a-bd5252541969?t=1796988512242",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93953848/interpelacja.docx/3ebd3439-52f0-3431-6655-2cb89a86909c?t=1796297964982",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953848/odpowied%C5%BA.docx/5c7f680b-4125-20ef-f49f-4dcd21dd3f71?t=1796988511013",
+"radni": [
+"Borkowski Marek"
+],
+"tresc": "Znak sprawy: UD-VI-WOD-RD.0003.190.2026\n(1169)\nWarszawa, 24.11.2026 r.\nMarek Borkowski\nRadny Dzielnicy Praga Południe\nm. st. Warszawy\nwww.marekborkowski.pl\nPan\nTomasz Kucharski\nBurmistrz Dzielnicy Praga Południe\nza pośrednictwem\nPani Bożeny Manarczyk\nPrzewodniczącej Rady Dzielnicy Praga Południe\nInterpelacja\nw sprawie: możliwości utworzenia sezonowego lodowiska plenerowego w Parku Polińskiego\nSzanowny Panie Burmistrzu,\nZwracam się z propozycją rozważenia możliwości uruchomienia sezonowego lodowiska plenerowego na terenie Parku Polińskiego na Grochowie.\nPark ten cieszy się dużą popularnością wśród mieszkańców, szczególnie w sezonie wiosenno-letnim. Uważam, że warto wykorzystać jego potencjał również zimą, oferując mieszkańcom dodatkową atrakcję rekreacyjną.\nLodowisko plenerowe mogłoby stać się miejscem aktywnego wypoczynku dla dzieci, młodzieży i całych rodzin, a jednocześnie przyczynić się do ożywienia parku w miesiącach zimowych.\nW mojej ocenie taka inwestycja mogłaby spotkać się z dużym zainteresowaniem mieszkańców Grochowa, zwłaszcza że dostępność zimowych atrakcji sportowych w najbliższej okolicy jest ograniczona.\nW związku z powyższym proszę o odpowiedź na następujące pytania:\nCzy Zarząd Dzielnicy rozważał możliwość uruchomienia sezonowego lodowiska plenerowego w Parku Polińskiego? Jeżeli tak, jakie były wyniki tych analiz?\nCzy istnieją techniczne i przestrzenne możliwości zainstalowania w parku tymczasowego lodowiska, bez ingerencji w istniejącą zieleń i infrastrukturę?\nJaki byłby szacunkowy koszt uruchomienia oraz utrzymania takiego lodowiska przez cały sezon zimowy?\nCzy możliwe byłoby zorganizowanie lodowiska już w sezonie zimowym 2026/2027 lub ewentualnie 2027/2028?\nCzy Zarząd Dzielnicy rozważy możliwość udostępnienia lodowiska bezpłatnie lub na preferencyjnych warunkach dla dzieci i młodzieży, w szczególności uczniów dzielnicowych szkół?\nCzy Zarząd Dzielnicy jest gotowy przeprowadzić konsultacje z mieszkańcami dotyczące zasadności utworzenia takiej atrakcji oraz jej ewentualnej lokalizacji?\nPark Polińskiego nie musi być miejscem rekreacji wyłącznie w cieplejszych miesiącach roku. Sezonowe lodowisko mogłoby skutecznie ożywić tę przestrzeń zimą, zachęcając mieszkańców do aktywności fizycznej i wspólnego spędzania czasu.\nWnoszę zatem o przeanalizowanie tej propozycji oraz przedstawienie możliwości jej realizacji w najbliższych sezonach zimowych.\nŁączę wyrazy szacunku i poważania\n/-/ Marek Borkowski",
+"ocr_engine": "docx",
+"ocr_quality": 0.88,
+"tresc_odpowiedzi": "Warszawa, 07 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.190.2026.\nUD-VI-WIR-OAF.1610.3.2026\nPan\nMarek Borkowski\nRadny Dzielnicy\nPraga-Południe\nDotyczy: interpelacji w sprawie utworzenia sezonowego lodowiska plenerowego w Parku im. Józefa Polińskiego.\nSzanowny Panie Radny,\nw odpowiedzi na interpelację z 24 listopada 2026 r. informuję, że nie planuję utworzenia sezonowego lodowiska plenerowego w Parku im. Józefa Polińskiego, gdyż zgodnie z projektem zagospodarowania przestrzennego parku, brak w nim wolnej powierzchni na tego typu inwestycje.\nUtworzenie lodowiska plenerowego wiąże się z posiadaniem utwardzonego terenu, zapewnienia dostępu do energii elektrycznej niezbędnej do zasilania systemów chłodniczych oraz miejsca na zaplecze techniczno-socjalne (agregaty chłodnicze, szatnia, kasa i wypożyczalnia sprzętu łyżwiarskiego).\nJednocześnie informuję, że na terenie dzielnicy funkcjonuje ogólnodostępne sezonowe bezpłatne lodowisko w Zespole Szkół Łączności przy Alei Stanów Zjednoczonych 24 w Warszawie, czynne codziennie od 6 grudnia 2026 r. do 10 marca 2027 r. w godzinach od 10.00 do 21.00.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.79,
+"podsumowanie_pismo": "Radny dzielnicy wnioskuje o rozważenie możliwości utworzenia sezonowego lodowiska plenerowego w Parku Polińskiego, wskazując na jego potencjał rekreacyjny i ograniczoną dostępność zimowych atrakcji w okolicy. Pyta o analizy techniczne i przestrzenne, szacunkowe koszty, terminy realizacji oraz możliwość bezpłatnego lub preferencyjnego udostępnienia dla dzieci i młodzieży.",
+"podsumowanie_odpowiedz": "Burmistrz dzielnicy informuje, że zgodnie z projektem zagospodarowania przestrzennego parku, brak w nim wolnej powierzchni na lodowisko plenerowe. Dodaje, że na terenie dzielnicy funkcjonuje bezpłatne sezonowe lodowisko w Zespole Szkół Łączności.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Grochowska",
+"numer": "19",
+"nazwa": "Park Polińskiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "8139596fbb33",
+"lokalizacje": [
+{
+"nazwa": "Grochowska 19",
+"lat": 52.237338,
+"lon": 21.119019,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -779,7 +1126,53 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "borkowski-marek-interpelacja-nr-1168",
-"updated": "2026-12-18T03:28:18"
+"updated": "2026-12-19T06:19:27",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93953843/interpelacja.pdf/22cd175f-6296-c8b2-f322-61e49a248903?t=1796297945089",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953843/odpowied%C5%BA.pdf/b623004b-f060-daac-eb49-39e30eb10a41?t=1796990456520",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93953843/interpelacja.docx/5971a20e-725c-6a4d-9067-58feaae21603?t=1796297943547",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953843/odpowied%C5%BA.docx/14da96d3-fd6b-7208-189e-7c0397c73ec8?t=1796990456309",
+"radni": [
+"Borkowski Marek"
+],
+"tresc": "Znak sprawy: UD-VI-WOD-RD.0003.189.2026\n(1168)\nWarszawa, 24.11.2026 r.\nMarek Borkowski\nRadny Dzielnicy Praga Południe\nm. st. Warszawy\nwww.marekborkowski.pl\nPan\nTomasz Kucharski\nBurmistrz Dzielnicy Praga Południe\nza pośrednictwem\nPani Bożeny Manarczyk\nPrzewodniczącej Rady Dzielnicy Praga Południe\nInterpelacja\nw sprawie: usunięcia oznakowania poziomego na drodze rowerowej wzdłuż ulicy Szaserów\nSzanowny Panie Burmistrzu,\nZwracam się z prośbą o wyjaśnienie powodów usunięcia oznakowania poziomego z drogi rowerowej biegnącej wzdłuż ulicy Szaserów.\nDotychczas wymalowane na nawierzchni oznakowanie zostało usunięte, co rodzi pytania o cel tych działań oraz ich wpływ na bezpieczeństwo pieszych.\nPragnę przypomnieć, że zgodnie z przepisami Prawa o ruchu drogowym pieszy korzystający z prawidłowo oznakowanego przejścia ma pierwszeństwo przed rowerzystą.\nZnając zapewne ten przepis Zarząd Dróg Miejskich nie przewidział ani jednego oznakowanego przejścia przez tą ścieżkę, nawet przed Szkoła Podstawową nr 141, czy przy przystankach.\nPowstaje zatem pytanie, czemu usunięcie dotychczasowego oznakowania ma służyć? Poprawie bezpieczeństwa, czy w praktyce oznacza dalsze uprzywilejowanie ruchu rowerowego kosztem pieszych jak miało to miejsce do tej pory?\nW związku z powyższym proszę o odpowiedź na następujące pytania:\nDlaczego zdecydowano o usunięciu oznakowania na drodze rowerowej przy ulicy Szaserów? Kto podjął tę decyzję i jaki jest jej cel?\nCzy usunięte oznakowanie zostanie przywrócone, czy też jest to zmiana trwała? Czy planowane jest wprowadzenie nowego oznakowania poziomego i pionowego, w szczególności znaków D-6, wyznaczających pełnoprawne przejścia dla pieszych? Jeśli tak to w których miejscach?\nCzy prawdą jest, że piesi nie mieli pierwszeństwa przed rowerzystami, ponieważ brakowało odpowiedniego oznakowania pionowego? Jeśli tak, dlaczego przez lata utrzymywano oznakowanie mogące wprowadzać pieszych w błąd?\nCzy po usunięciu oznakowania poziomego rowerzyści mają pierwszeństwo przed pieszymi przekraczającymi drogę rowerową w tych miejscach? Jakie dokładnie zasady pierwszeństwa obowiązywały wcześniej, a jakie obowiązują obecnie?\nCzy przed podjęciem decyzji przeprowadzono analizę bezpieczeństwa pieszych, w szczególności dzieci, seniorów i osób z niepełnosprawnościami? Czy uwzględniono ryzyko kolizji z rowerzystami poruszającymi się z dużą prędkością lub na ciężkich rowerach elektrycznych?\nCzy Zarząd Dzielnicy wystąpi do właściwych jednostek miejskich o wyznaczenie pełnoprawnych, odpowiednio oznakowanych przejść dla pieszych przez drogę rowerową przy ul. Szaserów, w miejscach szczególnie intensywnego ruchu pieszego?\nRozwój infrastruktury rowerowej nie powinien odbywać się kosztem bezpieczeństwa pieszych, ani kierowców. Tymczasem można odnieść wrażenie, że na ulicy Szaserów znacznie łatwiej jest usunąć namalowane znaki, niż zapewnić pieszym przejścia spełniające obowiązujące wymagania.\nProszę o szczegółowe wyjaśnienie przyczyn podjętych działań oraz przedstawienie planów zapewnienia pieszym bezpiecznych warunków przekraczania drogi rowerowej.\nŁączę wyrazy szacunku i poważania\n/-/ Marek Borkowski",
+"ocr_engine": "docx",
+"ocr_quality": 0.91,
+"tresc_odpowiedzi": "Warszawa, 03 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.189.2026\nPan\nMarek Borkowski\nRadny Dzielnicy Praga-Południe\nm.st. Warszawy\nDotyczy: interpelacji nr UD-VI-WOD-RD.0003.189.2026 w sprawie usunięcia oznakowania poziomego na drodze rowerowej wzdłuż ulicy Szaserów.\nSzanowny Panie Radny,\nodpowiadając na interpelację zarejestrowaną pod numerem UD-VI-WOD-RD.0003.189.2026, złożoną 24 listopada 2026 r. w sprawie usunięcia oznakowania poziomego na drodze rowerowej wzdłuż ulicy Szaserów informuję, iż odpowiedź na przedmiotową interpelację zostanie niezwłocznie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.85,
+"podsumowanie_pismo": "Radny pyta o powody usunięcia oznakowania poziomego z drogi rowerowej wzdłuż ulicy Szaserów oraz o plany przywrócenia go lub wprowadzenia nowego oznakowania, w tym znaków D-6 wyznaczających przejścia dla pieszych. Interesuje go także, kto podjął decyzję, jaki jest jej cel oraz czy przeprowadzono analizę bezpieczeństwa pieszych.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi, informując jedynie, że odpowiedź zostanie przekazana po otrzymaniu informacji od innych jednostek miejskich.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Szaserów"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "6856da1b6712",
+"lokalizacje": [
+{
+"nazwa": "Szaserów",
+"lat": 52.246883,
+"lon": 21.102407,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -791,7 +1184,59 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "borkowski-marek-interpelacja-nr-1167",
-"updated": "2026-12-18T03:28:18"
+"updated": "2026-12-19T06:19:34",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93953834/interpelacja.pdf/570c86a6-f208-3954-a953-38c34831f0ee?t=1796297906819",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953834/odpowied%C5%BA.pdf/1322dac0-7d66-be0a-1b98-175d90679a39?t=1796988780727",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93953834/interpelacja.docx/01bc4b41-ee3e-bd8c-bca5-a06c5087603f?t=1796297904453",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93953834/odpowied%C5%BA.docx/7dfa9a3f-198e-8a35-752b-51f103c75e58?t=1796988780522",
+"radni": [
+"Borkowski Marek"
+],
+"tresc": "Znak sprawy: UD-VI-WOD-RD.0003.188.2026\n(1167)\nWarszawa, 24.11.2026 r.\nMarek Borkowski\nRadny Dzielnicy Praga Południe\nm. st. Warszawy\nwww.marekborkowski.pl\nPan\nTomasz Kucharski\nBurmistrz Dzielnicy Praga Południe\nza pośrednictwem\nPani Bożeny Manarczyk\nPrzewodniczącej Rady Dzielnicy Praga Południe\nInterpelacja\nw sprawie: narastającego problemu występowania dzików na Grochowie, bezpieczeństwa mieszkańców oraz odpowiedzialności za wyrządzane szkody\nSzanowny Panie Burmistrzu,\nZwracam się z prośbą o przedstawienie aktualnej sytuacji dotyczącej występowania dzików na terenie Dzielnicy Praga-Południe, w szczególności na Grochowie i w okolicach Parku Leśnika.\nOtrzymuję liczne sygnały od mieszkańców zaniepokojonych coraz częstszą obecnością tych zwierząt w bezpośrednim sąsiedztwie budynków mieszkalnych, chodników i terenów rekreacyjnych. Mieszkańcy niemal każdego ranka obserwują skutki nocnych wizyt dzików w postaci zrytych trawników, zniszczonych klombów i terenów zielonych.\nNajwiększe obawy dotyczą jednak bezpieczeństwa dzieci, które mogą napotkać dziki podczas drogi do szkoły, przedszkola czy zabawy na osiedlu.\nSkala problemu w Warszawie jest poważna. Według danych miasta tylko do końca sierpnia 2026 roku odnotowano ponad 18 tysięcy zgłoszeń dotyczących dzików oraz 186 zgłoszeń ataków na ludzi.\nW związku z powyższym proszę o odpowiedź na następujące pytania:\nIle zgłoszeń dotyczących obecności dzików na terenie Pragi-Południe odnotowano w latach 2024, 2025 i 2026? Proszę o podanie liczby zgłoszeń z podziałem na poszczególne lata i rejony dzielnicy.\nJakie działania podejmowano dotychczas w celu ograniczenia obecności dzików na Grochowie, szczególnie w rejonie Parku Leśnika? Ile przeprowadzono interwencji, odłowów i innych działań ograniczających populację tych zwierząt?\nCzy władze miasta i dzielnicy planują podjęcie kolejnych skutecznych działań zmierzających do ograniczenia liczby dzików pojawiających się na terenach mieszkalnych? Jeżeli tak, kiedy i w jakich lokalizacjach?\nCzy w związku z uchwałą Sejmiku Województwa Mazowieckiego z 22 września 2026 roku, umożliwiającą podejmowanie działań wobec dzików stwarzających nadzwyczajne zagrożenie, planowane są konkretne interwencje na terenie Pragi-Południe?\nCzy przeprowadzono analizę zagrożeń dla bezpieczeństwa mieszkańców, w szczególności dzieci, wynikających z obecności dzików w pobliżu szkół, przedszkoli, placów zabaw i budynków mieszkalnych? Czy odnotowano przypadki agresywnego zachowania tych zwierząt wobec ludzi na terenie dzielnicy?\nIle kosztowało w latach 2024-2026 usuwanie szkód wyrządzonych przez dziki w zieleni miejskiej na terenie Pragi-Południe? Kto ponosi koszty odtwarzania zniszczonych trawników, klombów i innych terenów zielonych?\nGdzie mieszkańcy, wspólnoty mieszkaniowe, spółdzielnie oraz inne podmioty poszkodowane przez dziki mogą występować z roszczeniami odszkodowawczymi? Proszę o wskazanie właściwych instytucji, podstaw prawnych i procedur, z rozróżnieniem szkód w uprawach rolnych oraz szkód w trawnikach, ogrodach i pozostałym mieniu.\nCzy miasto przewiduje jakąkolwiek formę pomocy lub rekompensaty dla mieszkańców i zarządców nieruchomości, których mienie zostało zniszczone przez dziki, a którzy nie mogą skorzystać z ustawowej procedury odszkodowań za szkody łowieckie?\nMieszkańcy Grochowa mają prawo czuć się bezpiecznie w swoim najbliższym otoczeniu. Trudno zaakceptować sytuację, w której dziki regularnie pojawiają się na osiedlach, niszczą zieleń, a rodzice obawiają się o bezpieczeństwo swoich dzieci.\nOczywiście podejmowane działania powinny być zgodne z obowiązującymi przepisami i zasadami ochrony zwierząt. Nie zmienia to jednak faktu, że bezpieczeństwo mieszkańców musi pozostawać priorytetem.\nProszę o przedstawienie konkretnych działań, które władze miasta i dzielnicy zamierzają podjąć, aby skutecznie ograniczyć ten problem, zamiast poprzestawać na doraźnych interwencjach.\nŁączę wyrazy szacunku i poważania\n/-/ Marek Borkowski",
+"ocr_engine": "docx",
+"ocr_quality": 0.86,
+"tresc_odpowiedzi": "Warszawa, 08 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.188.2026\nPan Marek Borkowski\nRadny Dzielnicy\nPraga-Południe m.st. Warszawy\nW sprawie: narastającego problemu występowania dzików na Grochowie, bezpieczeństwa mieszkańców oraz odpowiedzialności za wyrządzone szkody.\nSzanowny Panie Radny,\nw odpowiedzi na Pana interpelację z 24 listopada 2026 r. zarejestrowaną pod nr UD-VI-WOD-RD.0003.188.2026(1167) w sprawie narastającego problemu występowania dzików na Grochowie, bezpieczeństwa mieszkańców oraz odpowiedzialności za wyrządzone szkody, informuję, została ona przekazana do Biura Ochrony Środowiska Urzędu m.st. Warszawy, Lasów Miejskich - Warszawa, Straży Miejskiej m.st. Warszawy oraz Zarządu Zieleni m.st. Warszawy celem udzielenia odpowiedzi w zakresie pytań pozostających w ich kompetencji.\nOdpowiedzi tych jednostek zostaną Panu przekazane bez zbędnej zwłoki w oddzielnej korespondencji.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.85,
+"podsumowanie_pismo": "Radny pyta o aktualną liczbę zgłoszeń dotyczących dzików na terenie Pragi-Południe w latach 2024–2026, podział na rejony dzielnicy oraz działania podejmowane dotychczas w celu ograniczenia ich obecności, w tym interwencje, odłowy i plany kolejnych działań. Interesuje go także analiza zagrożeń dla mieszkańców, koszty usuwania szkód oraz procedury składania roszczeń odszkodowawczych.",
+"podsumowanie_odpowiedz": "Została przekazana do Biura Ochrony Środowiska Urzędu m.st. Warszawy, Lasów Miejskich - Warszawa, Straży Miejskiej m.st. Warszawy oraz Zarządu Zieleni m.st. Warszawy celem udzielenia odpowiedzi w zakresie ich kompetencji. Odpowiedzi zostaną przekazane radnemu w oddzielnej korespondencji.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Grochów"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Park Leśnika"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "497d3178e6d1",
+"lokalizacje": [
+{
+"nazwa": "Grochów",
+"lat": 52.245055,
+"lon": 21.086272,
+"precyzja": "obszar",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznany obiekt: Park Leśnika"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -803,7 +1248,11 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-03",
 "slug": "borkowski-marek-interpelacja-nr-1166-wycofana-1",
-"updated": "2026-12-18T03:28:18"
+"updated": "2026-12-19T06:43:51",
+"kadencja": "2024-2029",
+"radni": [
+"Borkowski Marek"
+]
 },
 {
 "typ": "interpelacja",
@@ -815,7 +1264,47 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-01",
 "slug": "terlecka-miroslawa-interpelacja-nr-1165",
-"updated": "2026-12-18T03:28:18"
+"updated": "2026-12-19T06:34:08",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93890760/interpelacja.pdf/c456e26f-7ef7-6886-9004-bdf5bb05c127?t=1796133328202",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93890760/interpelacja.docx/663aedc8-8c82-99b5-11e3-2d4141bcfc89?t=1796133327914",
+"radni": [
+"Terlecka Mirosława"
+],
+"tresc": "Warszawa, dnia 15.11.2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.176.2026\n(1165)\nMirosława Terlecka\nWiceprzewodnicząca\nRady Dzielnicy Praga Południe\nSz.Pan Tomasz Kucharski\nBurmistrz Dzielnicy Praga Południe\n\nInterpelacja\nw sprawie: podwyżek czynszów w lokalach komunalnych na Saskiej Kępie oraz zróżnicowania obciążeń finansowych mieszkańców zajmujących lokale w tych samych budynkach\nSzanowny Panie Burmistrzu,\nw ostatnim czasie mieszkańcy lokali komunalnych na Saskiej Kępie zostali poinformowani o podwyżkach czynszów, których jedną z przyczyn jest zaliczenie budynków do strefy śródmiejskiej (centralnej).\nDecyzja ta wywołała zaniepokojenie mieszkańców, którzy zwracają uwagę na istotną kwestię dotyczącą równego traktowania osób zamieszkujących te same budynki.\nMieszkańcy wskazują bowiem na sytuacje, w których w jednym budynku znajdują się zarówno lokale komunalne, należące do zasobu m.st. Warszawy, jak i lokale wykupione na własność. W konsekwencji osoby mieszkające pod tym samym adresem, korzystające z tej samej infrastruktury, otoczenia i przestrzeni wspólnych, ponoszą zupełnie różne obciążenia finansowe związane z zajmowaniem swoich mieszkań.\nCo szczególnie budzi wątpliwości mieszkańców, w niektórych przypadkach osoby zajmujące lokale komunalne ponoszą wyższe miesięczne koszty niż właściciele mieszkań znajdujących się w tym samym budynku.\nOczywiście należy mieć na uwadze, że sytuacja prawna właściciela lokalu i najemcy lokalu komunalnego jest odmienna, a zasady naliczania opłat wynikają z różnych regulacji. Nie zmienia to jednak faktu, że zastosowanie kryterium lokalizacji jako podstawy podwyższenia czynszu w lokalach komunalnych rodzi uzasadnione pytania o proporcjonalność przyjętych rozwiązań i ich społeczne konsekwencje.\nSama atrakcyjność lokalizacji nie powinna przesłaniać sytuacji materialnej mieszkańców, rzeczywistego standardu lokali ani stanu technicznego budynków. Szczególnie istotne jest to w przypadku osób starszych, emerytów i mieszkańców, którzy od wielu lat związani są z Saską Kępą.\nW związku z powyższym proszę o udzielenie odpowiedzi na następujące pytania:\nJakie konkretne przesłanki zdecydowały o zaliczeniu budynków komunalnych na Saskiej Kępie do strefy śródmiejskiej (centralnej)? Czy przy podejmowaniu tej decyzji analizowano również stan techniczny budynków, standard lokali oraz sytuację materialną ich najemców?\nCzy przed wprowadzeniem podwyżek przeprowadzono analizę porównawczą rzeczywistych miesięcznych obciążeń finansowych właścicieli lokali oraz najemców lokali komunalnych w tych samych budynkach?\nJak miasto uzasadnia sytuację, w której najemca lokalu komunalnego w budynku, w którym znajdują się również lokale własnościowe, może ponosić wyższe miesięczne koszty związane z zamieszkiwaniem niż właściciel lokalu?\nCzy w ocenie miasta samo położenie budynku w atrakcyjnej lokalizacji powinno być wystarczającym argumentem do podwyższenia czynszu najemcom lokali komunalnych, niezależnie od ich sytuacji dochodowej i standardu zajmowanego mieszkania?\nCzy miasto rozważa wprowadzenie dodatkowych mechanizmów ochronnych dla wieloletnich najemców lokali komunalnych, w szczególności seniorów' i osób o niskich dochodach, których podwyżki mogą istotnie obciążyć domowe budżety?\nCzy istnieje możliwość ponownej analizy zasad kwalifikowania budynków' na Saskiej Kępie do poszczególnych stref czynszowych, tak aby uwzględniały one nie tylko lokalizację, ale również rzeczywisty standard i stan techniczny nieruchomości?\nCzy miasto rozważa zastosowanie rozwiązań pozwalających ograniczyć skalę podwyżek dla dotychczasowych, wieloletnich najemców, którzy nie mają realnego wpływu na zmianę zasad polityki czynszowej?\nProszę również o przedstawienie zestawienia wysokości stawek czynszu za 1 m2 przed podwyżką i po podwyżce dla lokali komunalnych na Saskiej Kępie, z uwzględnieniem poszczególnych stref oraz czynników wpływających na wysokość naliczanego czynszu.\nPodkreślam, że przedmiotem niniejszej interpelacji nie jest kwestionowanie prawa miasta do prowadzenia określonej polityki gospodarowania zasobem mieszkaniowym. Chodzi jednak o to, aby polityka ta była racjonalna, przejrzysta i uwzględniała sytuację mieszkańców, a nie opierała się wyłącznie na atrakcyjności lokalizacji nieruchomości.\nSaska Kępa to miejsce, w którym od dziesięcioleci mieszkają warszawiacy, również osoby zajmujące lokale komunalne. Nie można pomijać faktu, że wielu z nich współtworzyło tę część Warszawy, a dziś, często w podeszłym wieku, staje przed koniecznością ponoszenia coraz wyższych kosztów utrzymania mieszkania.\nOczekuję zatem szczegółowego wyjaśnienia przyjętych zasad oraz informacji, czy miasto dostrzega problem dysproporcji w obciążeniach finansowych mieszkańców tych samych budynków i zamierza podjąć działania w celu jego ograniczenia.\nZ poważaniem\n/-/ Mirosława Terlecka",
+"ocr_engine": "docx",
+"ocr_quality": 0.9,
+"podsumowanie_pismo": "Radna dzielnicy pyta o przyczyny zaliczenia budynków komunalnych na Saskiej Kępie do strefy śródmiejskiej (centralnej) oraz o kryteria uwzględniane przy podwyżkach czynszów. Interesuje ją, czy analizowano stan techniczny budynków, standard lokali i sytuację materialną najemców. Pyta również o porównanie obciążeń finansowych najemców lokali komunalnych i właścicieli mieszkań w tych samych budynkach oraz o mechanizmy ochronne dla seniorów i osób o niskich dochodach.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na interpelację.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Saska Kępa"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "94dfd3275c2d",
+"lokalizacje": [
+{
+"nazwa": "Saska Kępa",
+"lat": 52.229405,
+"lon": 21.061674,
+"precyzja": "obszar",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -827,7 +1316,75 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "terlecka-miroslawa-interpelacja-nr-1164",
-"updated": "2026-12-18T03:28:18"
+"updated": "2026-12-19T06:34:15",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93890628/interpelacja.pdf/08951924-62a0-68c9-6a08-2900e2aef66d?t=1796133107426",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93890628/odpowied%C5%BA.pdf/50c767fc-3d67-2e54-40cf-ee81dff76a15?t=1796912646069",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93890628/interpelacja.docx/34cd1305-22aa-6c5a-5cc8-bcaca7438a51?t=1796133107186",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93890628/odpowied%C5%BA.docx/3241663c-6590-f51a-1791-5070ef978540?t=1796912645825",
+"radni": [
+"Terlecka Mirosława"
+],
+"tresc": "Warszawa, dnia 15.11.2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.175.2026\n(1164)\nMirosława Terlecka\nWiceprzewodnicząca\nRady Dzielnicy Praga Południe\nSz.Pan Tomasz Kucharski\nBurmistrz Dzielnicy Praga Południe\n\nInterpelacja\nw sprawie: zaniedbań w zakresie utrzymania czystości i porządku w rejonie al. Waszyngtona, ul. Niekłańskiej oraz ul. Międzynarodowej\n Szanowny Panie Burmistrzu,\nzwracam się z interpelacją w sprawie niewystarczającego utrzymania czystości i porządku w rejonie al. Waszyngtona, ul. Niekłańskiej oraz ul. Międzynarodowej.\nOd mieszkańców docierają sygnały dotyczące niezadowalającego stanu czystości w tej części dzielnicy. Problem dotyczy w szczególności zaśmieconych chodników, terenów zielonych, zalegających odpadów oraz niewystarczającej częstotliwości sprzątania przestrzeni publicznej.\nStan czystości ulic, chodników i terenów ogólnodostępnych ma bezpośredni wpływ na komfort życia mieszkańców, estetykę okolicy oraz poczucie bezpieczeństwa. Mieszkańcy mają prawo oczekiwać, że przestrzeń publiczna będzie regularnie sprzątana i utrzymywana w należytym stanie.\nW związku z powyższym zwracam się z prośbą o udzielenie odpowiedzi na następujące pytania:\nJak często odbywa się sprzątanie chodników, ulic i terenów zielonych w rejonie al. Waszyngtona, ul. Niekłańskiej oraz ul. Międzynarodowej?\nKto odpowiada za utrzymanie czystości na wskazanych obszarach i czy realizacja tych obowiązków jest na bieżąco kontrolowana?\nCzy Urząd Dzielnicy przeprowadza regularne kontrole stanu czystości w tym rejonie? Jeżeli tak, proszę o informację, kiedy odbyły się ostatnie kontrole i jakie były ich wyniki.\nCzy planowane jest zwiększenie częstotliwości sprzątania wskazanych ulic i terenów przyległych?\nCzy możliwe jest przeprowadzenie kompleksowego sprzątania tego obszaru, w tym chodników, poboczy, terenów zielonych oraz miejsc szczególnie narażonych na gromadzenie się odpadów?\nCzy Urząd Dzielnicy zamierza wdrożyć rozwiązania, które zapewnią systematyczne utrzymanie czystości w tym rejonie, a nie jedynie doraźne interwencje?\nWnoszę o podjęcie niezbędnych działań w celu poprawy stanu czystości i porządku w rejonie al. Waszyngtona, ul. Niekłańskiej oraz ul. Międzynarodowej, a także o przedstawienie konkretnych działań naprawczych wraz z terminami ich realizacji.\nUtrzymanie czystości w przestrzeni publicznej jest jednym z podstawowych obowiązków związanych z zarządzaniem dzielnicą. Oczekuję zatem rzetelnego odniesienia się do przedstawionych problemów oraz podjęcia skutecznych działań odpowiadających na potrzeby mieszkańców.\nZ poważaniem\n/-/ Mirosława Terlecka",
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc_odpowiedzi": "Warszawa, 03 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.175.2026\nPismo w sprawie:    .PAJ.UD-VI-WOŚ\nPani\nMirosława Terlecka\nWiceprzewodnicząca Rady Dzielnicy\nPraga-Południe m.st. Warszawy\nw sprawie: zaniedbań w zakresie utrzymania czystości i porządku w rejonie al. Waszyngtona,\nul. Niekłańskiej oraz ul. Międzynarodowej\nSzanowna Pani Przewodnicząca,\nw związku z Pani interpelacją z 15 listopada 2026 r. zarejestrowaną pod nr UD-VI-WOD-RD.0003.175.2026 w sprawie zaniedbań w zakresie utrzymania czystości i porządku w rejonie Al. Waszyngtona, ul. Niekłańskiej oraz ul. Międzynarodowej informuję, że pasy drogowe Al. Waszyngtona oraz ul. Międzynarodowej nie są w utrzymaniu dzielnicy, a Zarządu Oczyszczania Miasta oraz Zarządu Zieleni m.st. Warszawy. Kopię interpelacji przekazano do ww. jednostek w celu zajęcia stanowiska. Uzyskane odpowiedzi zostaną Pani przekazane niezwłocznie w odrębnej korespondencji.\nW odniesieniu do zaniedbań w zakresie utrzymania czystości i porządku w rejonie ul. Niekłańskiej przekazuję odpowiedzi na poniższe pytania:\nAd. 1. Uprzątanie chodników jak i podrzutów większych odpadów następuje interwencyjnie, jezdnia jest uprzątana cyklicznie w ramach realizacji oczyszczania mechanicznego 2-3 razy w miesiącu. Odpady z pasów zieleni są sprzątane 2 razy w tygodniu.\nAd. 2 i 3. Dzielnica Praga-Południe m.st. Warszawy odpowiada za pasy drogowe dróg gminnych tj. ulicy Niekłańskiej. Realizacja obowiązków przez wykonawców działających na zlecenie Dzielnicy jest weryfikowana w miarę posiadanych zasobów kadrowych. Zarząd Oczyszczania Miasta odpowiada za drogi powiatowe.\nAd. 4 i 6. Harmonogramy prac porządkowych są ściśle powiązane z zapisami obowiązujących umów oraz budżetem Dzielnicy na bieżący rok. W chwili obecnej nie jest rozważane zwiększenie częstotliwości uprzątania, wprowadzenia dodatkowych objazdów interwencyjnych.\nAd. 5. W odpowiedzi na Państwa postulat oraz głosy mieszkańców, Wydział Ochrony Środowiska zlecił wykonawcy przeprowadzenie dodatkowego, kompleksowego sprzątania interwencyjnego na drodze gminnej ul. Niekłańskiej. Prace te zostaną zrealizowane do dnia 23 grudnia 2026 r.\n\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.82,
+"podsumowanie_pismo": "Radna wnioskuje o informacje dotyczące częstotliwości sprzątania, odpowiedzialności za utrzymanie czystości oraz planowanych działań naprawczych w rejonie al. Waszyngtona, ul. Niekłańskiej i ul. Międzynarodowej, w tym zwiększenia częstotliwości sprzątania i przeprowadzenia kompleksowego sprzątania.",
+"podsumowanie_odpowiedz": "Urzad informuje, że pasy drogowe al. Waszyngtona i ul. Międzynarodowej nie są w utrzymaniu dzielnicy, a przekazano sprawę do Zarządu Oczyszczania Miasta oraz Zarządu Zieleni m.st. Warszawy. Dla ul. Niekłańskiej podano częstotliwość sprzątania: interwencyjne uprzątanie chodników i większych odpadów, cykliczne oczyszczanie jezdni 2-3 razy w miesiącu oraz sprzątanie pasów zieleni 2 razy w tygodniu. Dodatkowe kompleksowe sprzątanie ul. Niekłańskiej zaplanowano do 23 grudnia 2026 r.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Waszyngtona"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Niekłańska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Międzynarodowa"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "5e4cc1b20bcc",
+"lokalizacje": [
+{
+"nazwa": "Aleja Jerzego Waszyngtona",
+"lat": 52.240587,
+"lon": 21.063735,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Niekłańska",
+"lat": 52.235026,
+"lon": 21.061173,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Międzynarodowa",
+"lat": 52.237196,
+"lon": 21.064235,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -839,7 +1396,77 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "terlecka-miroslawa-interpelacja-nr-1163",
-"updated": "2026-12-18T03:28:19"
+"updated": "2026-12-19T06:34:22",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93890443/interpelacja.pdf/19a48361-4649-cc11-a3f8-4e8ff0e4acc3?t=1796132870689",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93890443/odpowied%C5%BA.pdf/28eb1d3b-72b8-6094-22f9-0901d45809a8?t=1796912666762",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93890443/interpelacja.docx/a7209324-96fe-4de2-d5dd-31552b5b64f6?t=1796132870448",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93890443/odpowied%C5%BA.docx/8ea6cd83-47a7-1acb-3830-bc6d76056e33?t=1796912666531",
+"radni": [
+"Terlecka Mirosława"
+],
+"tresc": "Warszawa, dnia 15.11.2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.174.2026\n(1163)\nMirosława Terlecka\nWiceprzewodnicząca\nRady Dzielnicy Praga Południe\nSz.Pan Tomasz Kucharski\nBurmistrz Dzielnicy Praga Południe\n\nSzanowny Panie Burmistrzu,\nInterpelacja\nw sprawie: utrzymania porządku oraz przycięcia gałęzi utrudniających przejście chodnikiem na ul. Katowickiej, na odcinku od ul. Obrońców do ul. Walecznych\nzwracam się z interpelacją dotyczącą stanu porządku i utrzymania zieleni w pasie drogowym ul. Katowickiej, szczególnie na odcinku od ul. Obrońców do ul. Walecznych.\nMieszkańcy zwracają uwagę na potrzebę przeprowadzenia prac porządkowych na wskazanym odcinku ulicy. Stan czystości wymaga poprawy, dlatego zasadne jest podjęcie działań mających na celu uporządkowanie chodników oraz przyległego terenu.\nDrugą, równie istotną kwestią, jest problem wystających gałęzi krzewów i drzew, które wchodzą w przestrzeń chodnika i utrudniają swobodne poruszanie się pieszym. Problem ten jest szczególnie widoczny w rejonie budynków nr 29 i 31.\nRozrastające się gałęzie ograniczają przestrzeń przeznaczoną dla pieszych, zmuszając ich do omijania przeszkód. Jest to szczególnie uciążliwe dla osób starszych, rodziców z wózkami dziecięcymi oraz osób z niepełnosprawnościami. Chodnik powinien zapewniać bezpieczne i komfortowe przejście wszystkim użytkownikom.\nW związku z powyższym zwracam się z prośbą o:\nPrzeprowadzenie prac porządkowych na ul. Katowickiej, na odcinku od ul. Obrońców do ul. Walecznych.\nDokonanie przeglądu zieleni wzdłuż wskazanego odcinka ulicy.\nPrzycięcie gałęzi wystających na chodnik i utrudniających ruch pieszych, ze szczególnym uwzględnieniem rejonu budynków nr 29 i 31.\nPodjęcie działań zapewniających utrzymanie chodników w należytym stanie oraz zagwarantowanie pieszym odpowiedniej przestrzeni do bezpiecznego poruszania się.\nProszę również o informację, kiedy wskazane prace mogłyby zostać przeprowadzone oraz jaka jednostka jest odpowiedzialna za ich realizację.\nUważam, że zarówno utrzymanie czystości, jak i właściwa pielęgnacja zieleni w pasie drogowym mają bezpośredni wpływ na bezpieczeństwo i komfort życia mieszkańców.\nProszę o podjęcie stosownych działań i udzielenie odpowiedzi na niniejszą interpelację.\nZ poważaniem\n/-/ Mirosława Terlecka",
+"ocr_engine": "docx",
+"ocr_quality": 0.88,
+"tresc_odpowiedzi": "Warszawa, 03 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.174.2026\nPani\nMirosława Terlecka\nWiceprzewodnicząca\nRady Dzielnicy Praga-Południe\nm.st. Warszawy\nW sprawie: utrzymania porządku oraz przycięcia gałęzi utrudniających przejście chodnikiem\nna ul. Katowickiej, na odcinku od ul. Obrońców do ul. Walecznych.\nSzanowna Pani Przewodnicząca,\nodpowiadając na Pani interpelację datowaną na 15 listopada 2026 r., zarejestrowaną pod numerem UD-VI-WOD-RD.0003.174.2026, w sprawie utrzymania porządku oraz przycięcia gałęzi utrudniających przejście chodnikiem na ul. Katowickiej, informuję, że:\n• za utrzymanie techniczne ciągów pieszych i jezdnych, w tym realizację remontów oraz napraw infrastruktury drogowej, odpowiada Wydział Infrastruktury. Natomiast zadania związane z utrzymaniem czystości i porządku w pasach drogowych oraz utrzymaniem zieleni we właściwym stanie fitosanitarnym realizowane są przez Wydział Ochrony Środowiska,\n• realizacja kompleksowych prac porządkowych obejmujących oczyszczenie jezdni, chodników oraz terenów pozostających we właściwości Dzielnicy została wykonana 1 grudnia 2026 r.,\n• roślinność zlokalizowana na terenach stanowiących własność m.st. Warszawy, pozostających w zarządzie Dzielnicy, podlega bieżącej pielęgnacji. Przegląd pod kątem konieczności wykonania kolejnych zabiegów utrzymaniowych planowany jest na I kwartał 2027 r. Jednocześnie nadmieniam, że we wskazanej przez Panią lokalizacji utrzymanie zieleni ograniczającej bezpieczeństwo lub utrudniającej korzystanie z ciągów komunikacyjnych, w większości pozostaje po za moją właściwością. Zieleń ta znajduje się w zarządach lub administracjach innych podmiotów. Stąd też zostaną podjęte działania w celu przypomnienia właściwym zarządcom lub administratorom nieruchomości bezpośrednio przylegających do ciągu pieszego ul. Katowickiej o konieczności pielęgnacji zieleni w sposób zapewniający odpowiednią przestrzeń do bezpiecznego poruszania się pieszych.\nDodatkowo nadmieniam, że w 2027 r. planowany jest remont chodników na wskazanym przez Panią odcinku ul. Katowickiej . Realizacja zadania uzależniona jest od zabezpieczenia środków finansowych na ten cel w budżecie Dzielnicy.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.86,
+"podsumowanie_pismo": "Radna wnioskuje o przeprowadzenie prac porządkowych na odcinku ul. Katowickiej od ul. Obrońców do ul. Walecznych oraz przycięcie gałęzi utrudniających przejście chodnikiem, ze szczególnym uwzględnieniem rejonu budynków nr 29 i 31.",
+"podsumowanie_odpowiedz": "Urzad informuje, że kompleksowe prace porządkowe na wskazanym odcinku zostały wykonane 1 grudnia 2026 r. Przegląd zieleni planowany jest na I kwartał 2027 r., natomiast remont chodników zaplanowano na 2027 rok, uzależniony od zabezpieczenia środków finansowych. Urząd podejmie działania wobec zarządców nieruchomości w celu pielęgnacji zieleni ograniczającej bezpieczeństwo pieszych.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Katowicka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Obrońców",
+"ulica2": "Walecznych"
+},
+{
+"rodzaj": "adres",
+"ulica": "Katowicka",
+"numer": "29"
+},
+{
+"rodzaj": "adres",
+"ulica": "Katowicka",
+"numer": "31"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "79d16709c547",
+"lokalizacje": [
+{
+"nazwa": "Katowicka",
+"lat": 52.232817,
+"lon": 21.05184,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Katowicka 29",
+"lat": 52.23409,
+"lon": 21.05076,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"brak skrzyżowania Obrońców / Walecznych"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -851,7 +1478,65 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "borkowski-marek-interpelacja-nr-1162",
-"updated": "2026-12-18T03:28:19"
+"updated": "2026-12-19T06:37:31",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93890268/interpelacja.pdf/c78e37bc-b3cb-7870-e9e7-a8b5962101bf?t=1796132660464",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93890268/odpowied%C5%BA.pdf/51566408-9063-665b-186f-cc5967742dcf?t=1796373662788",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93890268/interpelacja.docx/e9da9e0a-0ba5-68a8-e655-ec4a45166a99?t=1796132660212",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93890268/odpowied%C5%BA.docx/de539b32-a89b-a803-0523-449305ec6a86?t=1796373661573",
+"radni": [
+"Borkowski Marek"
+],
+"tresc": "Warszawa 18.11.2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.173.2026\n(1162)\nMarek Borkowski\nRadny Dzielnicy Praga-Południe\nm. st. Warszawy\nwww.marekborkowski.pl\nPan\nTomasz Kucharski\nBurmistrz Dzielnicy Praga Południe\nza pośrednictwem\nPani Bożeny Manarczyk\nPrzewodniczącej Rady Dzielnicy Praga Południe\nInterpelacja\nw sprawie: likwidacji zatok parkingowych oraz ograniczenia liczby miejsc postojowych przy ulicy Żupniczej\nSzanowny Panie Burmistrzu,\nNa podstawie § 32 Statutu Dzielnicy Praga-Południe m.st. Warszawy oraz § 24 Ustawy o samorządzie gminnym składam interpelacje dotyczącą likwidacji dwóch zatok parkingowych oraz ograniczenia liczby miejsc postojowych przy ulicy Żupniczej, w rejonie skrzyżowania z ulicą Bliską na Ramionku.\nZwrócili się do mnie mieszkańcy Kamionka, w szczególności okolic ulic Żupniczej i Bliskiej, zaniepokojeni likwidacją dotychczasowych miejsc parkingowych, w tym dwóch zatok parkingowych znajdujących się przy ulicy Żupniczej, w pobliżu skrzyżowania z ulicą Bliską.\nMieszkańcy pytają o powody tych zmian, ich rzeczywisty cel oraz o to, kto podjął decyzję o ograniczeniu możliwości parkowania samochodów w tej części Kamionka.\nIch zdziwienie jest tym bardziej zrozumiałe, że w ostatnich latach okolice ulicy Żupniczej przeszły intensywną zabudowę mieszkaniową, co wiąże się również ze zwiększonym zapotrzebowaniem na miejsca postojowe. Tymczasem zamiast informacji o tworzeniu kolejnych możliwości parkowania mieszkańcy otrzymują wiadomości o likwidacji dotychczasowej infrastruktury parkingowej.\nZ informacji przekazanych przez Zarząd Dróg Miejskich wynika, że przebudowa ulicy Żupniczej realizowana jest przez prywatnego inwestora i obejmuje m.in. wyznaczenie pasów rowerowych, remont nawierzchni oraz chodników. Nie wyjaśnia to jednak, dlaczego przyjęto akurat takie rozwiązania parkingowe, jaki jest ich bilans oraz czy rozważono warianty pozwalające zachować dotychczasowe miejsca postojowe.\nPragnę przypomnieć, że od 4 listopada 2024 r. na Kamionku funkcjonuje Strefa Płatnego Parkowania Niestrzeżonego, której jednym z deklarowanych celów była poprawa dostępności miejsc parkingowych dla mieszkańców.\nPowstaje zatem zasadnicze pytanie: czy realizowana obecnie polityka parkingowa rzeczywiście służy mieszkańcom, czy też prowadzi do sytuacji, w której z jednej strony pobiera się opłaty za parkowanie, a z drugiej systematycznie ogranicza liczbę dostępnych miejsc?\nNie kwestionuję potrzeby remontowania ulic, poprawy bezpieczeństwa pieszych czy rozwoju infrastruktury rowerowej. Uważam jednak, że takie działania powinny być poprzedzone rzetelną analizą ich skutków, a interesy różnych grup użytkowników przestrzeni publicznej powinny być należycie wyważone.\nNiepokój budzi także kwestia udziału mieszkańców i przedstawicieli lokalnego samorządu w procesie podejmowania decyzji. Czy osoby na co dzień korzystające z tej ulicy miały rzeczywisty wpływ na planowane zmiany, czy jedynie postawiono je przed faktami dokonanymi?\nW związku z powyższym proszę o udzielenie szczegółowych odpowiedzi na następujące pytania:\nDlaczego zdecydowano o likwidacji dwóch zatok parkingowych przy ulicy Żupniczej, w rejonie skrzyżowania z ulicą Bliską? Jakie konkretne przesłanki uzasadniały podjęcie tej decyzji?\nCzy likwidacja przedmiotowych zatok parkingowych ma charakter trwały, czy też wynika jedynie z czasowej organizacji mchu na okres prowadzonych prac? Jeżeli jest to zmiana trwała, proszę o jednoznaczne potwierdzenie tego faktu.\nKto był pomysłodawcą likwidacji tych miejsc parkingowych? Która jednostka miejska przygotowała lub zaakceptowała takie rozwiązanie i kto ostatecznie zatwierdził projekt? Proszę o wskazanie imienia, nazwiska oraz stanowiska służbowego osoby lub osób odpowiedzialnych za zatwierdzenie decyzji.\nIle dokładnie miejsc parkingowych zostało lub zostanie zlikwidowanych w wyniku przebudowy ulicy Żupniczej, w szczególności w rejonie ulicy Bliskiej? Proszę o podanie liczby miejsc w każdej z dwóch likwidowanych zatok oraz łącznego bilansu dla całej przebudowywanej ulicy.\nIle legalnych, ogólnodostępnych miejsc postojowych znajdowało się na ulicy Żupniczej, na odcinku od Bliskiej do Chodakowskiej, przed rozpoczęciem przebudowy, a ile będzie dostępnych po jej zakończeniu? Proszę o przedstawienie dokładnego bilansu, z uwzględnieniem miejsc przeznaczonych dla osób z niepełnosprawnościami oraz ewentualnych miejsc wyłącznie dla mieszkańców.\nCzy przed podjęciem decyzji o likwidacji zatok parkingowych przeprowadzono analizę zapotrzebowania mieszkańców tej części Kamionka na miejsca postojowe? Jeżeli tak, proszę o przedstawienie jej wyników. Jeżeli nie, na jakiej podstawie uznano, że ograniczenie liczby miejsc parkingowych jest zasadne?\nCzy rozważano alternatywne warianty przebudowy ulicy Żupniczej, które pozwoliłyby zachować istniejące zatoki parkingowe przy jednoczesnej realizacji pozostałych elementów inwestycji? Jeśli tak, dlaczego z nich zrezygnowano? Jeśli nie, dlaczego takich rozwiązań nie przeanalizowano?\nCzy usunięcie miejsc postojowych było niezbędne ze względów bezpieczeństwa ruchu drogowego, wymogów technicznych lub przepisów prawa, czy stanowiło wyłącznie wybór projektowy? Proszę o wskazanie konkretnych przepisów, dokumentów i analiz uzasadniających zastosowane rozwiązanie.\nCzy projekt likwidacji dwóch zatok parkingowych był konsultowany z mieszkańcami ulic Żupniczej, Bliskiej i okolicznych budynków? Jeśli tak, kiedy odbyły się konsultacje, w jakiej formie, ilu mieszkańców wzięło w nich udział i jakie zgłoszono uwagi? Jeżeli konsultacji nie przeprowadzono, proszę o wskazanie powodów.\nCzy planowane zmiany były przedstawiane Samorządowi Mieszkańców Osiedla Kamionek? Czy Rada Osiedla Kamionek opiniowała projekt i likwidację miejsc parkingowych? Jeśli tak, proszę o przekazanie opinii lub stanowiska samorządu osiedlowego.\nCzy o planowanej likwidacji miejsc parkingowych informowano Radę Dzielnicy Praga- Południe lub właściwą komisję Rady Dzielnicy? Czy radnym przedstawiono bilans miejsc parkingowych przed przebudową i po jej zakończeniu? Jeżeli nie, dlaczego zrezygnowano z takiej formy informowania przedstawicieli mieszkańców?\nCzy Zarząd Dzielnicy Praga-Południe opiniował projekt przebudowy ulicy Żupniczej, w tym rozwiązania dotyczące parkowania? Jakie stanowisko zajął w tej sprawie? Czy zgłaszano uwagi dotyczące zachowania miejsc postojowych?\nW jaki konkretnie sposób likwidacja przedmiotowych zatok parkingowych ma poprawić jakość życia mieszkańców Kamionka? Jakie korzyści wynikające z tej decyzji zostały zidentyfikowane i w jaki sposób mają one zrekompensować utratę miejsc parkingowych?\nCzy przewidziano utworzenie nowych miejsc postojowych w bezpośrednim sąsiedztwie likwidowanych zatok? Jeżeli tak, gdzie dokładnie, w jakiej liczbie i w jakim terminie? Jeżeli nie, gdzie zdaniem urzędników mają parkować mieszkańcy korzystający dotychczas z tych miejsc?\nCzy w związku z realizowaną przebudową analizowano wpływ planowanych zmian na dostępność miejsc parkingowych dla mieszkańców nowych inwestycji mieszkaniowych oraz starszej zabudowy w rejonie ulic Żupniczej i Bliskiej?\nJaki jest całkowity koszt przebudowy ulicy Żupniczej na odcinku od Bliskiej do Chodakowskiej? Kto finansuje inwestycję i czyjej realizacja wiąże się z jakimikolwiek wydatkami ze środków budżetu m.st. Warszawy lub Dzielnicy Praga-Południe? Proszę również o wskazanie zakresu obowiązków inwestora prywatnego wynikających z zawartych porozumień lub umów.\nCzy ostateczny projekt organizacji ruchu, w tym likwidacja miejsc postojowych, został opracowany na wniosek prywatnego inwestora? Jeżeli tak, czy właściwe jednostki miejskie przeprowadziły niezależną ocenę skutków proponowanych rozwiązań dla mieszkańców? Czy interes prywatnego inwestora został odpowiednio wyważony z interesem lokalnej społeczności?\nIle łącznie legalnych miejsc parkingowych zlikwidowano na terenie Kamionka od 1 stycznia 2024 r. do dnia udzielenia odpowiedzi, a ile nowych miejsc w tym okresie utworzono? Proszę o przedstawienie zestawienia z podziałem na ulice, przyczyny zmian oraz liczbę miejsc.\nCzy Zarząd Dzielnicy posiada aktualną analizę bilansu miejsc parkingowych na Kamionku, uwzględniającą rozwój zabudowy mieszkaniowej i zmiany organizacji ruchu? Jeżeli tak, proszę ojej udostępnienie. Jeżeli nie, czy planuje jej wykonanie?\nCzy Zarząd Dzielnicy wystąpi do Zarządu Dróg Miejskich oraz pozostałych właściwych jednostek miejskich o ponowne przeanalizowanie zasadności likwidacji dwóch zatok parkingowych przy ulicy Żupniczej i możliwości ich zachowania lub odtworzenia?\nW mojej ocenie szczególnie niepokojące jest to, że mieszkańcy Kamionka muszą zwracać się do radnych z pytaniami o podstawowe powody zmian zachodzących w ich najbliższym otoczeniu.\nTrudno uznać za właściwy model zarządzania przestrzenią publiczną sytuację, w której mieszkańcy dowiadują się o likwidacji dotychczasowych miejsc parkingowych dopiero wtedy, gdy fizycznie tracą możliwość pozostawienia tam swoich samochodów.\nCzy naprawdę tak powinna wyglądać współpraca samorządu z mieszkańcami? Czy mieszkańcy mają być jedynie biernymi obserwatorami decyzji podejmowanych przez urzędników i projektantów?\nPrzebudowa ulicy powinna służyć poprawie warunków życia lokalnej społeczności, a nie prowadzić do kolejnych konfliktów wynikających z braku informacji, przejrzystości i rzeczywistego dialogu.\nDlatego oczekuję nie tylko przedstawienia formalnego uzasadnienia przyjętych rozwiązań, lecz także wykazania, że przy ich projektowaniu uwzględniono potrzeby mieszkańców oraz rozważono możliwość zachowania istniejących miejsc parkingowych.\nProszę również o przekazanie zatwierdzonego projektu stałej organizacji ruchu wraz z uzasadnieniem, dokumentacji dotyczącej zatwierdzenia zmian, bilansu miejsc postojowych przed przebudową i po niej, a także kopii ewentualnych opinii, analiz i protokołów konsultacji.\nLiczę na wyczerpujące odpowiedzi na wszystkie przedstawione pytania, ze wskazaniem konkretnych danych, dat i podmiotów odpowiedzialnych za podejmowane decyzje.\nŁącze wyrazy szacunku i poważania\n/-/ Marek Borkowski",
+"ocr_engine": "docx",
+"ocr_quality": 0.9,
+"tresc_odpowiedzi": "Warszawa, 30 listopada 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.173.2026\nPan\nMarek Borkowski\nRadny Dzielnicy\nPraga-Południe m.st. Warszawy\nDotyczy: interpelacji nr UD-VI-WOD-RD.0003.173.2026 w sprawie likwidacji zatok parkingowych oraz ograniczenia liczby miejsc postojowych przy ulicy Żupniczej.\nSzanowny Panie Radny,\nodpowiadając na interpelację zarejestrowaną pod numerem UD-VI-WOD-RD.0003.173.2026, złożoną 18 listopada 2026 r. w sprawie likwidacji zatok parkingowych oraz ograniczenia liczby miejsc postojowych przy ulicy Żupniczej informuję, iż odpowiedź na przedmiotową interpelację zostanie niezwłocznie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.85,
+"podsumowanie_pismo": "Radny pyta o powody likwidacji dwóch zatok parkingowych oraz ograniczenia miejsc postojowych przy ulicy Żupniczej w rejonie skrzyżowania z ulicą Bliską, w tym o cel zmian, podmiot decyzyjny, bilans miejsc parkingowych przed i po przebudowie oraz udział mieszkańców w procesie decyzyjnym.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi w terminie, informując jedynie o konieczności uzyskania informacji od innych jednostek miejskich.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Żupnicza",
+"ulica2": "Bliska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Żupnicza"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "09e24d58547c",
+"lokalizacje": [
+{
+"nazwa": "Żupnicza / Bliska",
+"lat": 52.249721,
+"lon": 21.055908,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Żupnicza",
+"lat": 52.252058,
+"lon": 21.065135,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -863,7 +1548,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "borkowski-marek-interpelacja-nr-1161",
-"updated": "2026-12-18T03:28:19"
+"updated": "2026-12-19T06:37:37",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93890189/interpelacja.pdf/c94024c2-8b24-d7ac-789f-440ada85256a?t=1796132487955",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93890189/odpowied%C5%BA.pdf/a784faf1-6991-4465-1053-a93c2e8ec5a5?t=1796373626543",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93890189/interpelacja.docx/ae4130f9-c581-2d0e-d7f4-e96b4a4cc48c?t=1796132486765",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93890189/odpowied%C5%BA.docx/39bc59cd-2e35-f792-1c80-c82de13b3d33?t=1796373624333",
+"radni": [
+"Borkowski Marek"
+],
+"tresc": "Warszawa 18.11.2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.172.2026\n(1161)\nMarek Borkowski\nRadny Dzielnicy Praga-Południe\nm. st. Warszawy\nwww.marekborkowski.pl\nPan\nTomasz Kucharski\nBurmistrz Dzielnicy Praga Południe\nza pośrednictwem\nPani Bożeny Manarczyk\nPrzewodniczącej Rady Dzielnicy Praga Południe\nInterpelacja\nw sprawie: kolejnej likwidacji miejsc parkingowych i montażu słupków na ulicy Międzynarodowej\nSzanowny Panie Burmistrzu,\nNa podstawie § 32 Statutu Dzielnicy Praga-Południe m.st. Warszawy oraz § 24 Ustawy o samorządzie gminnym składam interpelacje dotyczącą montażu słupków likwidujących zatoczkę parkingowa przy ulicy Międzynarodowej.\nZwrócili się do mnie zbulwersowani mieszkańcy Saskiej Kępy, którzy poinformowali o rozpoczęciu montażu słupków uniemożliwiających parkowanie samochodów w funkcjonującej od wielu lat zatoce parkingowej u zbiegu ulic Międzynarodowej i Brazylijskiej.\nSytuacja ta budzi moje poważne zdziwienie, tym bardziej że zaledwie 7 września 2026 r. w tym rejonie rozszerzono Strefę Płatnego Parkowania Niestrzeżonego. Według informacji przekazanych przez mieszkańców w pobliżu zatoki ustawiono parkomat, a sama zatoka przeszła niedawno remont nawierzchni. Obecnie natomiast ustawiane są słupki, które uniemożliwiają korzystanie z dotychczasowych miejsc parkingowych.\nTrudno nie dostrzec pewnego kuriozum w sytuacji, w której miasto najpierw przeznacza publiczne pieniądze na remont infrastruktury parkingowej, następnie organizuje system płatnego parkowania, aby niedługo później fizycznie zablokować możliwość pozostawiania w tym miejscu samochodów.\nCzy jest to przykład racjonalnego gospodarowania pieniędzmi warszawskich podatników, czy może kolejny przypadek braku koordynacji działań poszczególnych miejskich jednostek?\nMieszkańcy mają prawo oczekiwać, że wprowadzane zmiany będą przemyślane, logiczne i poprzedzone analizą rzeczywistych potrzeb lokalnej społeczności. Tymczasem kolejne ograniczenia możliwości parkowania na Saskiej Kępie rodzą pytania o celowość takich działań, zwłaszcza w sytuacji, gdy znalezienie wolnego miejsca postojowego stanowi dla wielu mieszkańców codzienny problem.\nW związku z powyższym proszę o udzielenie szczegółowych odpowiedzi na następujące pytania:\nKto podjął decyzję o ustawieniu słupków i likwidacji możliwości parkowania w zatoce przy skrzyżowaniu ulic Międzynarodowej i Brazylijskiej? Proszę o wskazanie jednostki odpowiedzialnej, daty podjęcia decyzji oraz imienia, nazwiska i stanowiska służbowego osoby, która ją zatwierdziła.\nJakie były konkretne przesłanki podjęcia tej decyzji? Czy wynika ona ze względów bezpieczeństwa, obowiązujących przepisów, zmiany organizacji ruchu, czy też innych okoliczności? Proszę o przedstawienie szczegółowego uzasadnienia.\nIle dokładnie miejsc parkingowych zostanie zlikwidowanych w wyniku zasłupkowania przedmiotowej zatoki? Ile samochodów mogło dotychczas legalnie parkować w tym miejscu?\nDlaczego zdecydowano się na likwidację możliwości parkowania w zatoce właśnie teraz, niedługo po rozszerzeniu Strefy Płatnego Parkowania Niestrzeżonego? Czy likwidacja tych miejsc była przewidziana już na etapie projektowania strefy?\n Czy w momencie remontowania nawierzchni przedmiotowej zatoki urzędnicy wiedzieli, że w niedalekiej przyszłości zostanie ona wyłączona z możliwości parkowania? Jeśli tak, to jaki był sens przeprowadzania tego remontu?\nKiedy przeprowadzono remont nawierzchni przedmiotowej zatoki, jaki był dokładny zakres prac, kto był ich wykonawcą i jaki był całkowity koszt remontu?\nIle kosztuje montaż słupków przy przedmiotowej zatoce? Proszę o podanie liczby montowanych słupków, kosztu ich zakupu, montażu oraz ewentualnych prac towarzyszących.\nCzy parkomat ustawiony w pobliżu zatoki miał służyć również kierowcom parkującym w likwidowanych obecnie miejscach? Jeżeli tak, czy przed jego instalacją przewidywano późniejsze ograniczenie parkowania w tym miejscu? Jaki był koszt instalacji tego urządzenia?\nIle miejsc parkingowych na terenie Saskiej Kępy zostało zlikwidowanych lub fizycznie wyłączonych z użytkowania poprzez montaż słupków od początku 2024 r. do dnia udzielenia odpowiedzi? Proszę o zestawienie z podziałem na poszczególne ulice oraz lata.\nIle słupków drogowych zamontowano w tym okresie na terenie Saskiej Kępy i jaki był łączny koszt ich zakupu, montażu oraz utrzymania? Proszę o przedstawienie szczegółowych danych, z uwzględnieniem poszczególnych lokalizacji.\nCzy decyzja o likwidacji możliwości parkowania w przedmiotowej zatoce była konsultowana z mieszkańcami pobliskich budynków, samorządem osiedlowym Saskiej Kępy lub radnymi Dzielnicy Praga-Południe? Jeżeli tak, kiedy odbyły się konsultacje, kto w nich uczestniczył i jakie zgłoszono uwagi? Jeżeli nie. dlaczego zrezygnowano z zasięgnięcia opinii lokalnej społeczności?\nCzy Zarząd Dzielnicy Praga-Południe był wcześniej informowany o planowanej likwidacji tych miejsc parkingowych? Czy zajmował w tej sprawie stanowisko? Jeżeli tak, proszę o jego przedstawienie.\nCzy przeprowadzono analizę wpływu likwidacji miejsc parkingowych w tej zatoce na dostępność parkowania dla mieszkańców okolicznych budynków? Jeśli tak, proszę o udostępnienie wyników tej analizy. Czy przewidziano jakiekolwiek miejsca zastępcze?\nW jaki konkretnie sposób zasłupkowanie przedmiotowej zatoki ma poprawić jakość życia mieszkańców Saskiej Kępy? Jakie mierzalne korzyści mają wynikać z tej decyzji i na jakiej podstawie zostały one oszacowane?\nCzy przed rozpoczęciem montażu słupków sprawdzono, czy w zatoce znajdują się zaparkowane samochody? Czy prawdą jest, że montaż słupków może uniemożliwić wyjazd pojazdom już tam zaparkowanym? Jeśli tak, kto dopuścił do takiej sytuacji i w jaki sposób oraz w jakim terminie zostanie zapewniony ich bezpieczny wyjazd?\nJaki jest bilans miejsc parkingowych na obszarze Saskiej Kępy objętym rozszerzeniem SPPN z 7 września 2026 r.? Ile miejsc było dostępnych przed wprowadzeniem strefy, ile przewidziano w zatwierdzonym projekcie, a ile jest faktycznie dostępnych obecnie? Proszę o uwzględnienie miejsc zlikwidowanych po uruchomieniu SPPN.\nJakie wpływy z opłat za parkowanie odnotowano od dnia rozszerzenia SPPN w rejonie ulicy Międzynarodowej? Czy oszacowano utratę potencjalnych wpływów z powodu likwidacji miejsc parkingowych w przedmiotowej zatoce?\nCzy zdaniem Zarządu Dzielnicy racjonalne jest najpierw ponoszenie wydatków na remont nawierzchni zatoki parkingowej oraz wdrażanie infrastruktury płatnego parkowania, a następnie ograniczanie możliwości korzystania z tej infrastruktury? Jak Zarząd Dzielnicy ocenia gospodarność i koordynację tych działań?\nCzy w najbliższych miesiącach planowane są kolejne likwidacje miejsc parkingowych poprzez montaż słupków na Saskiej Kępie, w szczególności w rejonie ulicy Międzynarodowej? Jeżeli tak, proszę o przedstawienie pełnej listy lokalizacji, planowanej liczby słupków, liczby miejsc przeznaczonych do likwidacji oraz kosztów tych działań.\nCzy Zarząd Dzielnicy wystąpi do właściwych jednostek miejskich o ponowną analizę zasadności likwidacji miejsc parkingowych przy skrzyżowaniu ulic Międzynarodowej i Brazylijskiej oraz o rozważenie odstąpienia od montażu słupków i przywrócenia dotychczasowej funkcji zatoki?\nW mojej ocenie mieszkańcy Saskiej Kępy zasługują na wyjaśnienie, dlaczego w tak krótkim czasie podejmowane są działania, które mogą sprawiać wrażenie wzajemnie sprzecznych.\nNajpierw organizuje się i remontuje przestrzeń przeznaczoną do parkowania, a następnie wydaje kolejne publiczne pieniądze, aby uniemożliwić korzystanie z niej.\nTrudno oczekiwać od mieszkańców zrozumienia dla podobnych decyzji bez przedstawienia przekonujących argumentów i konkretnych korzyści, jakie miałyby z nich wynikać.\nW związku z powyższym wnoszę również o pilne zweryfikowanie sytuacji na miejscu, w szczególności zapewnienie możliwości wyjazdu samochodom, które mogły zostać zablokowane przez ustawiane słupki, oraz o wstrzymanie dalszych prac do czasu wyjaśnienia zasadności przyjętego rozwiązania, o ile pozwalają na to przepisy i względy bezpieczeństwa.\nProszę ponadto o przekazanie kopii zatwierdzonego projektu organizacji ruchu, dokumentacji dotyczącej decyzji o montażu słupków, kosztorysów remontu zatoki i montażu słupków oraz ewentualnych analiz i opinii uzasadniających przyjęte rozwiązanie.\nLiczę na udzielenie konkretnych i wyczerpujących odpowiedzi na wszystkie przedstawione pytania, a nie ograniczenie się do ogólnego stwierdzenia, że działania realizowane są zgodnie z zatwierdzonym projektem organizacji ruchu.\nŁącze wyrazy szacunku i poważania\n/-/ Marek Borkowski",
+"ocr_engine": "docx",
+"ocr_quality": 0.89,
+"tresc_odpowiedzi": "Warszawa, 30 listopada 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.172.2026\nPan\nMarek Borkowski\nRadny Dzielnicy\nPraga-Południe m.st. Warszawy\nDotyczy: interpelacji nr UD-VI-WOD-RD.0003.172.2026 w sprawie likwidacji miejsc parkingowych i montażu słupków na ulicy Międzynarodowej.\nSzanowny Panie Radny,\nodpowiadając na interpelację zarejestrowaną pod numerem UD-VI-WOD-RD.0003.172.2026, złożoną 18 listopada 2026 r. w sprawie likwidacji miejsc parkingowych i montażu słupków na ulicy Międzynarodowej informuje, iż odpowiedź na przedmiotową interpelację zostanie niezwłocznie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.82,
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Południe pyta o powody likwidacji zatoczki parkingowej przy skrzyżowaniu ulic Międzynarodowej i Brazylijskiej poprzez montaż słupków oraz o uzasadnienie tej decyzji, w kontekście niedawnego remontu zatoczki i wprowadzenia płatnego parkowania w okolicy.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na interpelację, informując jedynie o konieczności uzyskania informacji od innych jednostek miejskich.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Międzynarodowa",
+"ulica2": "Brazylijska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "05e6fd186f1b",
+"lokalizacje": [
+{
+"nazwa": "Międzynarodowa / Brazylijska",
+"lat": 52.231572,
+"lon": 21.067637,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -875,7 +1607,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "borkowski-marek-interpelacja-nr-1160",
-"updated": "2026-12-18T03:28:19"
+"updated": "2026-12-19T06:37:45",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93889890/interpelacja.pdf/0a927485-5dda-7da1-3da2-24153af12c32?t=1796131768562",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93889890/odpowied%C5%BA.pdf/91e8c115-dea5-7568-c41f-c3c3f5647c23?t=1796912727881",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93889890/interpelacja.docx/bf19a6f6-2b85-8288-69f6-f4d930a6586a?t=1796131767309",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93889890/odpowied%C5%BA.docx/7bdc832f-b5be-a611-59aa-3ce14e4c9176?t=1796912727627",
+"radni": [
+"Borkowski Marek"
+],
+"tresc": "Warszawa 18.11.2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.171.2026\n(1160)\nMarek Borkowski\nRadny Dzielnicy Praga-Południe\nm. st. Warszawy\nwww.marekborkowski.pl\nPan\nTomasz Kucharski\nBurmistrz Dzielnicy Praga Południe\nza pośrednictwem\nPani Bożeny Manarczyk\nPrzewodniczącej Rady Dzielnicy Praga Południe\nInterpelacja\nw sprawie: liczby, zakresu, częstotliwości i kosztów remontów prowadzonych w budynku Urzędu Dzielnicy Praga-Południe przy ul. Grochowskiej 274 w latach 2022-2026, ze szczególnym uwzględnieniem III piętra\nSzanowny Panie Burmistrzu,\nNa podstawie § 32 Statutu Dzielnicy Praga-Południe m.st. Warszawy oraz § 24 Ustawy o samorządzie gminnym składam interpelacje dotyczącą liczby, zakresu, częstotliwości i kosztów remontów prowadzonych w budynku Urzędu Dzielnicy Praga-Południe przy ul. Grochowskiej 274 w latach 2022-2026, ze szczególnym uwzględnieniem III piętra\nJako radny Dzielnicy Praga-Południe, a jednocześnie osoba regularnie odwiedzająca siedzibę Urzędu Dzielnicy przy ulicy Grochowskiej 274, od dłuższego czasu z rosnącym zdziwieniem obserwuję kolejne remonty prowadzone w tym budynku, w szczególności na jego trzecim piętrze.\nOdnoszę wręcz wrażenie, że od kilku lat trwa tam jeden permanentny remont, przerywany jedynie krótkimi okresami, w których urzędnicy i interesanci mogą korzystać z pomieszczeń bez towarzystwa ekip remontowych.\nCo szczególnie zastanawiające, jeszcze kilka miesięcy temu obserwowałem na III piętrze prace związane z malowaniem ścian, natomiast obecnie ponownie prowadzone są tam szeroko zakrojone roboty remontowe.\nTaka częstotliwość prac rodzi uzasadnione pytania o ich planowanie, koordynację, celowość oraz racjonalność wydatkowania środków publicznych.\nOczywiście nie kwestionuję potrzeby utrzymywania budynku Urzędu Dzielnicy w odpowiednim stanie technicznym i estetycznym. Zarówno pracownicy, jak i mieszkańcy załatwiający swoje sprawy mają prawo korzystać z bezpiecznych, funkcjonalnych i zadbanych pomieszczeń.\nNie oznacza to jednak, że kolejne remonty powinny być przeprowadzane bez należytej koordynacji, a niedawno wykonane prace mogą być ponawiane bez przekonującego uzasadnienia.\nCo więcej, analiza publicznie dostępnych informacji o zamówieniach wskazuje, że w 2024 roku przeprowadzono remont korytarzy na III piętrze, za który wypłacono wykonawcy 508 094,80 zł. Z kolei w 2026 roku zawarto umowę na remont toalet ogólnodostępnych oraz pomieszczenia socjalno-sanitarnego na tym samym piętrze, o wartości 563 000 zł.\nOznacza to, że łączna wartość tylko tych dwóch przedsięwzięć przekracza milion złotych, przy czym jedno z nich nie musi być jeszcze zakończone i ostatecznie rozliczone.\nNie przesądzając o zasadności poszczególnych robót, trudno nie postawić pytania, czy wszystkie prace remontowe na III piętrze rzeczywiście zostały zaplanowane w sposób kompleksowy, czy też mamy do czynienia z kolejnymi, następującymi po sobie przedsięwzięciami, które można było lepiej skoordynować.\nCzy rzeczywiście nie można było zaplanować remontów tak, aby uniknąć wielokrotnego angażowania wykonawców, ponownego zabezpieczania pomieszczeń i ewentualnego ingerowania w niedawno odnowione powierzchnie?\nCzy mieszkańcy Pragi-Południe mogą mieć pewność, że każda złotówka przeznaczona na remont urzędu jest wydawana w sposób przemyślany i gospodarny?\nW związku z powyższym proszę o szczegółowe odpowiedzi na następujące pytania:\nIle remontów, modernizacji, adaptacji oraz innych robót budowlanych i wykończeniowych przeprowadzono w całym budynku Urzędu Dzielnicy Praga- Południe przy ul. Grochowskiej 274 od 1 stycznia 2022 r. do dnia udzielenia odpowiedzi? Proszę o zestawienie wszystkich przedsięwzięć z podziałem na poszczególne lata, z określeniem zakresu prac, dokładnej lokalizacji, terminów realizacji, wykonawców oraz kosztów brutto.\nJaki był łączny koszt wszystkich remontów i modernizacji przeprowadzonych w tym budynku we wskazanym okresie? Proszę o przedstawienie wydatków osobno dla każdego roku oraz kwoty całkowitej za cały okres, bez podwójnego ujmowania tych samych wydatków.\nIle oddzielnych remontów przeprowadzono na III piętrze budynku Urzędu Dzielnicy w latach 2022-2026? Proszę o szczegółowe zestawienie każdego z nich, obejmujące datę rozpoczęcia i zakończenia, dokładny zakres rzeczowy, remontowane pomieszczenia, koszt planowany, koszt ostateczny oraz nazwę wykonawcy.\nIle łącznie środków finansowych wydano we wskazanym okresie wyłącznie na remonty i modernizacje III piętra? Jaki procent wszystkich wydatków remontowych w budynku stanowiły nakłady na tę kondygnację?\nKiedy dokładnie przeprowadzano w ostatnich pięciu latach prace polegające na malowaniu ścian, sufitów oraz innych powierzchni na III piętrze? Proszę o wskazanie dat, lokalizacji, powierzchni objętych pracami, wykonawców i kosztów każdego z tych przedsięwzięć.\nCzy prawdą jest, że zaledwie kilka miesięcy temu na III piętrze przeprowadzano prace malarskie, a obecnie ponownie prowadzone są tam roboty remontowe? Jeśli tak, jaki był zakres wcześniejszych prac, ile kosztowały oraz czy obecny remont obejmuje jakiekolwiek powierzchnie lub elementy infrastruktury, które niedawno zostały odnowione?\nCzy w wyniku obecnie prowadzonych prac konieczne było lub będzie usunięcie, uszkodzenie, demontaż bądź ponowne wykonanie jakichkolwiek elementów wyremontowanych w ciągu ostatnich dwóch lat? Jeżeli tak, proszę o szczegółowe wskazanie tych elementów oraz wartości wcześniejszych prac.\nDlaczego nie zdecydowano się na przeprowadzenie wszystkich niezbędnych robót na III piętrze w ramach jednego kompleksowego przedsięwzięcia lub odpowiednio skoordynowanego harmonogramu? Czy przeanalizowano możliwość ograniczenia kosztów poprzez łączenie zakresów robót?\nCzy przed rozpoczęciem remontu korytarzy na III piętrze w 2024 roku posiadano wiedzę o potrzebie przeprowadzenia kolejnych prac remontowych na tej kondygnacji, w szczególności remontu toalet i pomieszczenia socjalno-sanitarnego? Jeżeli tak, dlaczego nie przewidziano wspólnej realizacji lub odpowiedniej kolejności prac?\nW odniesieniu do remontu korytarzy na III piętrze zakończonego w 2024 roku proszę o przedstawienie szczegółowego zakresu wykonanych robót oraz wyjaśnienie, z jakich powodów zwiększono zakres zamówienia i dlaczego umowa nie została wykonana w pierwotnie przewidzianym terminie. Jakie konkretnie roboty dodatkowe wykonano i dlaczego nie przewidziano ich na etapie przygotowania inwestycji?\nJakie konkretnie roboty obejmuje realizowany w 2026 roku remont toalet ogólnodostępnych oraz pomieszczenia socjalno-sanitarnego na III piętrze? Jaki jest harmonogram tych prac, ich aktualny stan zaawansowania, termin zakończenia oraz przewidyczny ostateczny koszt?\nCzy przed rozpoczęciem poszczególnych remontów przeprowadzano szczegółowe analizy stanu technicznego pomieszczeń, ocenę zasadności planowanych robót oraz kalkulację ich kosztów? Proszę o udostępnienie dokumentacji dotyczącej remontów III piętra z lat 2022-2026.\nKto odpowiadał za przygotowanie i koordynację harmonogramu remontów w budynku Urzędu Dzielnicy? Kto zatwierdzał poszczególne przedsięwzięcia na III piętrze? Proszę o wskazanie właściwych jednostek organizacyjnych oraz imion, nazwisk i stanowisk służbowych osób zatwierdzających zakres i realizację poszczególnych remontów.\nCzy sporządzono wieloletni plan remontów i modernizacji budynku Urzędu Dzielnicy przy ul. Grochowskiej 274? Jeśli tak, proszę o jego udostępnienie wraz z informacją o kolejnych aktualizacjach. Jeżeli takiego planu nie ma, na jakiej podstawie ustalana jest kolejność i zakres remontów?\nCzy przed zleceniem kolejnych prac sprawdzano, czy poszczególne pomieszczenia lub elementy wyposażenia nie były już remontowane w ostatnich latach oraz czy nie pozostają objęte gwarancją lub rękojmią? Czy w latach 2022-2026 występowały przypadki ponownego remontowania tych samych powierzchni w związku z wadami wcześniej wykonanych robót?\nW jakich trybach udzielano zamówień na remonty i modernizacje III piętra w latach 2022-2026? Czy wszystkie prace realizowano w ramach postępowań konkurencyjnych, czy też część zlecano bez ich przeprowadzania? Proszę o wskazanie wartości zamówień, trybów ich udzielenia, liczby złożonych ofert oraz wykonawców.\nCzy w trakcie realizacji remontów III piętra dochodziło do zwiększania pierwotnie ustalonych wynagrodzeń wykonawców, rozszerzania zakresu robót lub przedłużania terminów? Jeżeli tak, proszę o zestawienie wszystkich takich przypadków wraz z uzasadnieniem i wskazaniem dodatkowych kosztów.\nCzy prowadzono analizę wpływu częstych remontów na funkcjonowanie Urzędu Dzielnicy, komfort pracy urzędników oraz obsługę mieszkańców? Ile dni w poszczególnych latach pomieszczenia III piętra były częściowo lub całkowicie wyłączone z użytkowania z powodu prowadzonych prac?\nCzy w 2027 roku oraz kolejnych latach planowane są następne remonty, modernizacje lub prace wykończeniowe w budynku przy ul. Grochowskiej 274?\nJeśli tak, proszę o przedstawienie wykazu planowanych inwestycji, ich zakresu, przewidywanych terminów oraz szacunkowych kosztów.\nCzy w najbliższych trzech latach przewidywane są kolejne remonty na III piętrze?\nJeśli tak, jakie dokładnie pomieszczenia mają zostać objęte pracami, z jakich powodów oraz jaki będzie ich koszt? Czy planowane roboty będą dotyczyć powierzchni remontowanych już w ostatnich pięciu latach?\nCzy Zarząd Dzielnicy przeprowadził lub zamierza przeprowadzić analizę gospodarności wydatków remontowych ponoszonych na utrzymanie budynku urzędu, ze szczególnym uwzględnieniem częstotliwości oraz koordynacji prac na III piętrze? Jeżeli taka analiza została wykonana, proszę o przedstawienie jej wyników.\nCzy zdaniem Zarządu Dzielnicy częstotliwość remontów prowadzonych na III piętrze jest uzasadniona i świadczy o właściwym planowaniu wydatków publicznych? Jak Zarząd Dzielnicy ocenia celowość oraz efektywność finansową dotychczasowych działań?\nZdaję sobie sprawę, że budynek Urzędu Dzielnicy wymaga bieżącego utrzymania, a niektóre prace remontowe wynikają z konieczności dostosowania pomieszczeń do aktualnych potrzeb lub wymagań technicznych.\nNiemniej jednak trudno nie odnieść wrażenia, że w przypadku III piętra remontowanie stało się niemal stałym elementem funkcjonowania urzędu.\nMieszkańcy Pragi-Południe mają prawo wiedzieć, czy tak częste prace rzeczywiście wynikają z obiektywnych potrzeb technicznych, czy może są konsekwencją niewystarczającego planowania i braku właściwej koordynacji kolejnych przedsięwzięć.\nCzy naprawdę nie da się zaplanować remontów w taki sposób, aby raz odnowione pomieszczenia mogły służyć przez dłuższy czas, bez konieczności ponownego angażowania ekip remontowych?\nW okresie, w którym wiele potrzeb mieszkańców dzielnicy pozostaje niezaspokojonych, każdy wydatek publiczny powinien być szczególnie starannie uzasadniony.\nNie twierdzę, że przeprowadzone remonty były niepotrzebne. Oczekuję jednak przedstawienia konkretnych dokumentów, kosztów i argumentów pozwalających ocenić, czy wszystkie te działania były odpowiednio zaplanowane i czy środki publiczne zostały wydatkowane w sposób racjonalny.\nWnoszę o przekazanie szczegółowych zestawień finansowych w formie tabelarycznej, z podziałem na lata, zakresy robót i wykonawców, a także o udostępnienie planów remontowych, kosztorysów powykonawczych, protokołów odbioru oraz dokumentów dotyczących zmian wartości i zakresu umów odnoszących się do III piętra.\nLiczę na wyczerpującą odpowiedź na wszystkie postawione pytania. W szczególności proszę o wskazanie konkretnych kwot, dat i zakresów poszczególnych remontów, a nie jedynie ogólne zapewnienie, że wszystkie prace były konieczne i prowadzone zgodnie z obowiązującymi procedurami.\nŁącze wyrazy szacunku i poważania\n/-/ Marek Borkowski",
+"ocr_engine": "docx",
+"ocr_quality": 0.88,
+"tresc_odpowiedzi": "Warszawa, 2 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.171.2026\nPan\nMarek Borkowski\nRadny Dzielnicy Praga-Południe\nm.st. Warszawy\nDotyczy: interpelacji z dnia 18 listopada 2026 r. dot. liczby, zakresu, częstotliwości i kosztów remontów prowadzonych w budynku Urzędu Dzielnicy Praga-Południe przy ul. Grochowskiej 274 w latach\n2022-2026, ze szczególnym uwzględnieniem III piętra.\nSzanowny Panie Radny,\nw odpowiedzi na Pana interpelację dotyczącą remontów prowadzonych w budynku Urzędu Dzielnicy Praga-Południe przy ul. Grochowskiej 274 przedstawiam poniższe informacje.\nUtrzymanie budynku Urzędu w odpowiednim stanie technicznym i użytkowym wymaga prowadzenia bieżących prac remontowych, modernizacyjnych i dostosowawczych. Zakres tych prac wynika zarówno ze stopnia zużycia poszczególnych elementów budynku, jak i z konieczności dostosowania pomieszczeń do zmieniających się potrzeb organizacyjnych Urzędu.\nBudynek został oddany do użytkowania w latach 90. ubiegłego wieku, a wiele jego elementów od tamtego czasu nie było modernizowanych. Chcemy, aby budynek był bardziej dostępny dla mieszkańców, również tych z niepełnosprawnościami, aby był przyjazny, a mieszkańcy i pracownicy dobrze się w nim czuli.\nRemonty realizowane są tam, gdzie istnieje uzasadniona potrzeba, a więc tam, gdzie wymagają tego szczególne warunki użytkowania (intensywność, częstość odwiedzin, natężenie ruchu), a także ze względu na dostosowanie budynku do potrzeb i zmieniającej się sytuacji.\nBudynek przy ul. Grochowskiej 274 jest obiektem stale użytkowanym. Codziennie przebywają w nim pracownicy, mieszkańcy załatwiający sprawy urzędowe, a także uczestnicy spotkań i wydarzeń organizowanych przez Urząd. Nie wszystkie części budynku są eksploatowane w takim samym stopniu. Szczególnie intensywnie użytkowane jest III piętro, gdzie odbywają się m.in. sesje Rady Dzielnicy, spotkania, wizyty oraz inne wydarzenia wymagające zapewnienia odpowiednich warunków lokalowych i sanitarnych zarówno dla pracowników, radnych, mieszkańców czy gości uczestniczących w wydarzeniach organizowanych na sali obrad Rady Dzielnicy. Trudno zatem uznać za zaskakujące, że powierzchnie o tak dużym natężeniu użytkowania wymagają okresowych prac konserwacyjnych i remontowych. Sam fakt ponownego prowadzenia prac na tej samej kondygnacji nie oznacza, że ponownie remontowane są te same powierzchnie lub elementy wyposażenia.\nRemonty bieżące:\nRok\nZakres prac\nWykonawca\nKoszty brutto\nKary umowne\n2022\nRemont toalety pracowniczej w piwnicy (blok D)\nATOZ BUDOWNICTWO sp. z o.o.\n45 018,00 zł\n–\n2023\nRemont pomieszczenia archiwum nr 013 w piwnicy budynku\nPRO INVEST Jarosław Doncer\n79 950,00 zł\n–\n2023\nRemont korytarzy na pierwszym piętrze (wymiana wykładziny pcv i stolarki drzwiowej)\nTMB MAAT sp. z o.o.\n728 093,84 zł\n–\n2024\nRemont pomieszczeń Zarządu (nr 101-107)\nUsługi Remontowo-Budowlane Przemysław Ciok\n104 000,00 zł\n–\n2024\nRemont korytarzy na trzecim piętrze wraz z robotami dodatkowymi (wymiana wykładziny pcv i stolarki drzwiowej)\nACTIV HOME sp. z o.o.\n517 144,82 zł (w tym roboty dodatkowe: 67 294,82 zł)\n15 744,75 zł\n2025\nRemont toalet ogólnodostępnych i pomieszczenia dla opiekuna z dzieckiem na parterze\nEWENTO sp. z o.o.\n474 993,52 zł\n24 070,00 zł\n2025\nRemont dwóch pomieszczeń archiwum wraz z dostawą regałów\nDOCIEPLENIA.PL sp. z o.o.\n139 500,00 zł\n4 200,00 zł\n2026\nRemont pomieszczeń na potrzeby EZD (pomieszczenia nr od 45 do 50)\nPRO INVEST Jarosław Doncer\n159 777,00 zł\n–\n2026\nRemont dwóch toalet ogólnodostępnych i pomieszczenia socjalno-sanitarnego na III piętrze\nKonsorcjum MERGES sp. z o.o. i Artur Kucharek Usługi Remontowo-Budowlane ISKRA\n563 000,00 zł\n–\n\nRAZEM remonty bieżące:\n\n2 811 477,18 zł\n44 014,75 zł\nW odniesieniu do III piętra należy wyraźnie rozróżnić dwa odrębne przedsięwzięcia z 2024 i 2026 r.\nŁączna wartość tych dwóch przedsięwzięć wynosi 1 080 144,82 zł brutto (bez pomniejszenia kwoty za zwłokę w wykonaniu przedmiotu umowy). Były to dwa odrębne zamówienia, obejmujące różne pomieszczenia i różne zakresy robót. Remont korytarzy nie obejmował kompleksowego remontu toalet ani pomieszczenia socjalno-sanitarnego. Z kolei remont przeprowadzony w 2026 r. dotyczył pomieszczeń sanitarnych i socjalnych, a nie ponownego remontowania korytarzy. Fakt, że oba przedsięwzięcia realizowane były na tej samej kondygnacji, nie oznacza tożsamości ich zakresów rzeczowych.\nPrace budowlane i remontowe prowadzone na III piętrze realizowane były na podstawie dokumentacji projektowej, której element stanowiły kosztorysy inwestorskie. Dokumentacja ta określała przewidziany zakres rzeczowy i stanowiła podstawę przygotowania oraz przeprowadzenia poszczególnych zamówień.\nW ramach remontów korytarzy wymieniane były także drzwi do pomieszczeń. Drzwi o szerokości 80 cm zostają zastępowane drzwiami o szerokości 90 cm, m.in. po to, aby zapewnić szerszą dostępność budynku dla osób z niepełnosprawnościami.\nJednocześnie należy zauważyć, że w trakcie realizacji remontu korytarzy na III piętrze w 2024 r. stwierdzono, że część pomieszczeń wymaga dodatkowych napraw z uwagi na ich zły stan techniczny. Zakres tych prac nie był pierwotnie objęty zamówieniem podstawowym.\nRoboty dodatkowe obejmowały:\n– odnowienie pomieszczeń i wymianę wykładzin w pokojach nr 313, 314, 315 i 316 wraz z wymianą dwóch drzwi wewnętrznych,\n– odnowienie pomieszczeń i wymianę wykładzin w pokojach nr 337, 338 i 339,\n– wymianę drzwi wewnętrznych do pomieszczenia nr 329,\n– pomalowanie toalet oraz pomieszczenia socjalnego,\n– odnowienie pomieszczenia nr 311, w tym wykonanie nowego tynku i wymianę wykładziny.\nWartość uzgodnionych robót dodatkowych wyniosła 67 294,82 zł brutto. Zmiana zakresu została przeprowadzona w formie aneksu do umowy, na podstawie ustawy Prawo zamówień publicznych.\nRemont dwóch toalet ogólnodostępnych oraz pomieszczenia socjalno-sanitarnego na III piętrze był bezpośrednim następstwem uzyskania w 2026 r. części środków z Centrum Komunikacji Społecznej w ramach wsparcia finansowego przeznaczonego na remonty i wyposażenie toalet publicznych w m.st. Warszawie. Podkreślić należy, że toalety ogólnodostępne remontowane są przede wszystkim dla mieszkańców odwiedzających Urząd, m.in. dlatego znajdują się w nich szereg udogodnień, aby każdy odwiedzający Urząd mógł poczuć się w nich swobodnie i nieskrępowanie. Remont trwał osiem tygodni i został zakończony. Roboty zostały odebrane protokołem odbioru z dnia 16 listopada 2026 r.\nNależy zauważyć, że bieżące remonty budynku przy ul. Grochowskiej 274 planowane są etapami, z uwzględnieniem możliwości finansowych Wydziału Administracyjno-Gospodarczego oraz priorytetów inwestycyjnych Urzędu.\nPierwotnie remonty poszczególnych pięter planowano realizować sukcesywnie, rok po roku. Sytuacja związana z budynkiem przy ul. Podskarbińskiej 6 wymusiła jednak zmianę przyjętych założeń i przesunięcie części zaplanowanych prac. Do realizacji remontu II piętra, Urząd najprawdopodobniej powróci po oddaniu do użytkowania budynku przy ul. Mycielskiego 20.\nOdrębnie należy traktować zadania finansowane ze środków inwestycyjnych. Zadanie pn. „Termomodernizacja budynku Urzędu Dzielnicy Praga-Południe przy ul. Grochowskiej 274 w Warszawie” zostało zaplanowane do realizacji w latach 2023-2027 i obejmuje szerszy zakres prac modernizacyjnych, wykraczający poza bieżące remonty pomieszczeń.\nZadania inwestycyjne (termomodernizacja budynku)\nRok\nZakres prac\nWykonawca\nKoszty brutto\nKary umowne\n2025\nTermomodernizacja budynku - ściany i stolarka\nFASADA POLSKA sp. z o.o.\n4 846 302,02 zł\n–\n2026\nTermomodernizacja budynku - etap II - ocieplenie dachu wymiana pokrycia, wykonanie systemów klimatyzacyjnych dla III piętra\nDOCIEPLENIA.PL sp. z o.o.\n3 852 040,00 zł (w trakcie realizacji)\n–\n\nRAZEM inwestycje:\n\n8 698 342,02 zł\n\nPrzed przystąpieniem do termomodernizacji budynek przeszedł audyt energetyczny, a po zakończeniu II etapu zostanie zgłoszony do uzyskania tzw. białego certyfikatu. Instalacja fotowoltaiczna wykonywana w ramach II etapu została zgłoszona wnioskiem Biura Infrastruktury o dofinansowanie i takie dofinansowanie uzyskała. Staramy się pozyskiwać środki zewnętrzne na remonty i inwestycje w budynku, czego przykładem są środki z Centrum Komunikacji Społecznej na remont toalet oraz dofinansowanie instalacji fotowoltaicznej.\nZa przygotowanie i realizację zadań związanych z bieżącym utrzymaniem oraz remontami budynku odpowiada Referat Administracyjny w Wydziale Administracyjno-Gospodarczym.\nWszystkie zamówienia są udzielane na zasadach określonych w Regulaminie udzielania zamówień publicznych m.st. Warszawy oraz w ustawie Prawo zamówień publicznych.\nDokumentacja postępowań przekraczających ustawowy próg (na dziś 170 000,00 zł netto), w tym ogłoszenia, specyfikacje warunków zamówienia, opisy przedmiotu zamówienia, wzory umów, informacje o wyborze wykonawców oraz dokumenty dotyczące wyników postępowań, jest udostępniana na platformie zakupowej m.st. Warszawy: https://zamowienia.um.warszawa.pl/\nOdnosząc się do przedstawionych w interpelacji wątpliwości dotyczących częstotliwości i zasadności remontów, należy zwrócić uwagę, że ocena tych przedsięwzięć powinna uwzględniać rzeczywisty zakres wykonanych robót, stan techniczny poszczególnych pomieszczeń, czas ich eksploatacji oraz sposób finansowania.\nTrudno nie odnieść wrażenia, że sposób sformułowania części pytań sugeruje z góry przyjętą tezę, iż na III piętrze dochodzi do wielokrotnego odnawiania tych samych powierzchni w krótkich odstępach czasu. Należy bowiem odróżnić bieżące utrzymanie budynku i wykonywanie kolejnych, niezależnych etapów remontowych od ponownego remontowania tych samych elementów. Odnawianie korytarzy po kilkunastu latach eksploatacji, a także wymiana wykładzin i stolarki drzwiowej użytkowanych przez około 30 lat, nie mogą być traktowane jako ponawianie remontu po krótkim okresie od jego wykonania. Są to naturalne działania wynikające ze zużycia technicznego i eksploatacyjnego budynku.\nNie sposób również pominąć, że budynek Urzędu pozostaje w ciągłym użytkowaniu, a jego utrzymanie i dostosowywanie wymaga systematycznych nakładów finansowych.\nZ wyrazami szacunku\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.82,
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Południe pyta o liczbę, zakres, częstotliwość i koszty remontów w budynku Urzędu Dzielnicy Praga-Południe przy ul. Grochowskiej 274 w latach 2022–2026, ze szczególnym uwzględnieniem III piętra. Interesuje go łączny koszt remontów, liczba oddzielnych remontów na III piętrze, łączne wydatki na tę kondygnację oraz powody częstych prac remontowych.",
+"podsumowanie_odpowiedz": "Urzędnicy przedstawiają zestawienie remontów w budynku od 2022 roku, łącznie o wartości 2 811 477,18 zł brutto. Na III piętrze przeprowadzono dwa odrębne remonty: w 2024 roku (korytarze, 517 144,82 zł) i w 2026 roku (toalety i pomieszczenie socjalno-sanitarne, 563 000 zł). Łączne wydatki na III piętro wyniosły 1 080 144,82 zł. Remonty były realizowane z uwagi na intensywne użytkowanie, konieczność dostosowania do potrzeb osób z niepełnosprawnościami oraz zmieniające się wymogi organizacyjne. Prace dodatkowe w 2024 roku wynikały z ujawnionego złego stanu technicznego części pomieszczeń.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Grochowska",
+"numer": "274"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "53353c4c6a05",
+"lokalizacje": [
+{
+"nazwa": "Grochowska 274",
+"lat": 52.246724,
+"lon": 21.068695,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -887,7 +1666,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "borkowski-marek-interpelacja-nr-1159",
-"updated": "2026-12-18T03:28:19"
+"updated": "2026-12-19T06:38:21",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93888840/interpelacja.pdf/e1714075-4eb6-7f0e-133f-558dac5326d3?t=1796130281504",
+"pdf_pismo_nazwa": "interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93888840/odpowied%C5%BA.pdf/5115dddb-b7e9-0e3e-a039-87d3cf15398f?t=1796912702109",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93888840/interpelacja.docx/adebc967-fc02-3a62-e695-bb90c5958d57?t=1796130280186",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93888840/odpowied%C5%BA.docx/d2305fbf-595c-925a-2aed-9392a95735bb?t=1796912701813",
+"radni": [
+"Borkowski Marek"
+],
+"tresc": "Warszawa 18.11.2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.170.2026\n(1159)\nMarek Borkowski\nRadny Dzielnicy Praga-Południe\nm. st. Warszawy\nwww.marekborkowski.pl\nPan\nTomasz Kucharski\nBurmistrz Dzielnicy Praga Południe\nza pośrednictwem\nPani Bożeny Manarczyk\nPrzewodniczącej Rady Dzielnicy Praga Południe\nInterpelacja\nw sprawie: modernizacji budynku przy ul. Mycielskiego 20 i terminu jego pełnego zagospodarowania\nZwracam się z prośbą o przedstawienie szczegółowych informacji dotyczących remontu i modernizacji budynku przy ulicy Mycielskiego 20, przeznaczonego częściowo na potrzeby Urzędu Dzielnicy Praga-Południe.\nPrzypomnę, że w maju 2026 roku przeprowadziłem w tym obiekcie kontrolę radnego, podczas której zapoznałem się ze stanem zaawansowania prowadzonych prac remontowych. W trakcie wizyty odniosłem wrażenie, że znaczna część robót znajduje się już na końcowym etapie realizacji, a udostępnienie kolejnych pomieszczeń pracownikom urzędu jest kwestią stosunkowo niedługiego czasu.\nTymczasem mamy już listopad 2026 roku, a według docierających do mnie informacji wydziały Urzędu Dzielnicy, dla których przygotowywano pomieszczenia, wciąż nie rozpoczęły tam pracy w docelowym zakresie.\nSytuacja ta budzi moje zdziwienie oraz pytania o rzeczywisty harmonogram inwestycji, efektywność jej realizacji i sposób gospodarowania majątkiem publicznym.\nCo więcej, z publicznie dostępnych informacji o zamówieniach publicznych wynika, że 21 października 2026 roku zawarto kolejną umowę na modernizację części biurowej budynku przy ulicy Mycielskiego 20, oznaczoną jako część II, o wartości 5 631 542,05 zł i przewidywanym okresie realizacji wynoszącym aż 385 dni!\nOznacza to, że pomimo prowadzonych od kilku lat działań modernizacyjnych kolejne roboty budowlane mogą być realizowane jeszcze przez znaczną część 2027 roku.\nWarto również przypomnieć, że przedsięwzięcie dotyczące modernizacji części biurowej budynku przy ulicy Mycielskiego 20 było ujmowane w dokumentach budżetowych miasta jako zadanie realizowane w latach 2022-2025.\nPowstaje zatem pytanie, dlaczego inwestycja, której realizację planowano zakończyć w 2025 roku, wymaga kolejnego etapu prac zakontraktowanego dopiero pod koniec 2026 roku.\nCzy rzeczywiście mamy do czynienia z właściwym planowaniem inwestycji, czy też kolejne lata przynoszą następne prace, następne wydatki i kolejne terminy oddania pomieszczeń do użytkowania?\nNie kwestionuję potrzeby dostosowania budynku do potrzeb urzędników, zapewnienia odpowiednich warunków pracy i poprawy obsługi mieszkańców. Uważam jednak, że tak znaczące przedsięwzięcie, finansowane ze środków publicznych, powinno posiadać przejrzysty harmonogram, określony budżet oraz konkretny termin osiągnięcia zakładanych celów.\nW związku z powyższym proszę o udzielenie szczegółowych odpowiedzi na następujące pytania:\nKiedy dokładnie m.st. Warszawa łub Dzielnica Praga-Południe przejęły do dyspozycji pomieszczenia budynku przy ul. Mycielskiego 20 przeznaczone na potrzeby urzędu? Na jakiej podstawie prawnej nastąpiło ich nabycie lub przekazanie? Proszę o wskazanie dat, dokumentów oraz wyjaśnienie aktualnej struktury własnościowej nieruchomości.\nJaka jest całkowita powierzchnia użytkowa budynku, jaka część stanowi własność m.st. Warszawy, a jaka pozostaje we władaniu innych właścicieli? Ile metrów kwadratowych przeznaczono na potrzeby Urzędu Dzielnicy i podległych mu jednostek?\nKiedy rozpoczęto pierwsze prace związane z modernizacją i adaptacją części biurowej budynku? Jak długo trwa już całe przedsięwzięcie, licząc od rozpoczęcia pierwszych robót, oraz jakie były pierwotnie zakładane terminy jego zakończenia?\nCzy obecnie w budynku przy ul. Mycielskiego 20 nadal prowadzone są prace remontowe i modernizacyjne? Jeżeli tak, jaki jest ich aktualny zakres, które kondygnacje i pomieszczenia są nimi objęte oraz jaki jest procentowy stopień zaawansowania inwestycji?\nKiedy definitywnie zakończą się wszystkie prace remontowe i modernizacyjne w części budynku przeznaczonej na potrzeby Urzędu Dzielnicy? Proszę o wskazanie konkretnej daty lub harmonogramu zakończenia poszczególnych etapów, wraz z planowanymi terminami odbiorów technicznych.\nCzy prawdą jest, że pomieszczenia, które podczas mojej kontroli radnego w maju 2026 roku wyglądały na niemal gotowe do użytkowania, w listopadzie nadal nie są w pełni wykorzystywane przez docelowe wydziały urzędu? Jeżeli tak, jakie są tego przyczyny?\nCzy jakakolwiek część remontowanych pomieszczeń została już formalnie odebrana od wykonawców? Jeśli tak, kiedy dokonano poszczególnych odbiorów, jaką powierzchnię one obejmowały oraz czy pomieszczenia zostały dopuszczone do użytkowania?\nKtóre dokładnie wydziały Urzędu Dzielnicy lub inne miejskie jednostki mają docelowo funkcjonować przy ul. Mycielskiego 20? Proszę o przedstawienie pełnego wykazu jednostek, planowanej liczby stanowisk pracy oraz liczby pracowników, którzy mają zostać przeniesieni do tej lokalizacji.\nKtóre komórki organizacyjne obecnie funkcjonują już w budynku i jaką powierzchnię zajmują? Ile pomieszczeń pozostaje nieużytkowanych pomimo zakończenia prac remontowych lub ich częściowego odbioru?\nKiedy dokładnie nastąpi przeprowadzka wszystkich planowanych wydziałów i pracowników do budynku przy ul. Mycielskiego 20? Proszę o przedstawienie harmonogramu z podziałem na poszczególne wydziały i konkretne terminy rozpoczęcia pracy w nowej lokalizacji.\nCzy od momentu rozpoczęcia inwestycji zmieniano harmonogram przeprowadzek urzędników? Jeżeli tak, ile razy, jakie były pierwotne terminy i z jakich powodów kolejne daty ulegały przesunięciu?\nDlaczego modernizację budynku podzielono na kolejne etapy? Czy taki podział był planowany od początku, czy też wynikał z późniejszych zmian koncepcji, zwiększenia zakresu robót, ograniczeń finansowych bądź problemów technicznych?\nJakie dokładnie prace obejmuje umowa zawarta 21 października 2026 roku, dotycząca drugiej części modernizacji budynku, o wartości 5 631 542,05 zł? Proszę o wskazanie zakresu rzeczowego, harmonogramu, terminu zakończenia oraz wyjaśnienie, dlaczego realizacja tego etapu okazała się konieczna dopiero po wykonaniu wcześniejszych robót.\nCzy w ramach obecnie zakontraktowanej modernizacji przewiduje się ingerencję w pomieszczenia lub elementy infrastruktury, które były remontowane w poprzednich etapach? Czy zaistnieje konieczność ponownego wykonywania jakichkolwiek prac, za które wcześniej zapłacono już ze środków publicznych?\nIle łącznie kosztowały wszystkie dotychczasowe remonty, modernizacje, adaptacje i prace projektowe przy ul. Mycielskiego 20 od 1 stycznia 2022 roku? Proszę o szczegółowe zestawienie wydatków z podziałem na lata, poszczególne przedsięwzięcia, wykonawców, zakres prac oraz kwoty planowane, zakontraktowane i faktycznie wypłacone.\nJaki jest przewidywany całkowity koszt dostosowania budynku do docelowych potrzeb urzędu, uwzględniający wszystkie dotychczasowe wydatki, realizowane umowy oraz koszty prac zaplanowanych w kolejnych latach? Czy całkowity budżet przedsięwzięcia wzrósł w stosunku do pierwotnych założeń i o jaką kwotę?\nCzy w trakcie realizacji poszczególnych etapów modernizacji dochodziło do opóźnień, zmian wykonawców, rozszerzania zakresu robót lub zwiększania wynagrodzeń? Jeżeli tak, proszę o przedstawienie wszystkich takich przypadków, wraz z ich przyczynami i skutkami finansowymi.\nJakie koszty ponosi miasto w związku z utrzymywaniem pomieszczeń budynku przy ul. Mycielskiego 20, które nie zostały jeszcze zajęte przez docelowe jednostki organizacyjne? Proszę o podanie kosztów ogrzewania, energii elektrycznej, ochrony, sprzątania, administrowania i pozostałych opłat, w miarę możliwości z podziałem na poszczególne lata.\nCzy opóźnienie pełnego zagospodarowania budynku powoduje konieczność dalszego wykorzystywania lub wynajmowania innych pomieszczeń przez jednostki, które docelowo mają zostać przeniesione na ulicę Mycielskiego? Jeżeli tak, jakie są roczne koszty utrzymywania tych lokalizacji i jakie oszczędności miała pierwotnie przynieść przeprowadzka?\nKto odpowiada za nadzór nad całością przedsięwzięcia, koordynację poszczególnych etapów remontu oraz przygotowanie budynku do użytkowania przez wydziały urzędu? Proszę o wskazanie odpowiedzialnych jednostek organizacyjnych, a także imion, nazwisk i stanowisk służbowych osób zatwierdzających harmonogramy inwestycji.\nCzy Zarząd Dzielnicy przeprowadził analizę efektywności finansowej całego przedsięwzięcia, obejmującą zestawienie wszystkich poniesionych nakładów z korzyściami wynikającymi z przeniesienia urzędników do budynku przy ul. Mycielskiego 20? Jeżeli tak, proszę o udostępnienie wyników tej analizy.\nOsobną kwestią, którą chciałbym poruszyć, jest przyszłość znajdującego się w budynku pomieszczenia podziemnego określanego jako schron.\nW aktualnej sytuacji międzynarodowej, wobec rosnącego znaczenia ochrony ludności i obrony cywilnej, szczególnie ważne wydaje się właściwe wykorzystanie istniejącej infrastruktury, która mogłaby służyć bezpieczeństwu mieszkańców.\nUważam, że kompleksowy remont budynku stanowi naturalną okazję do rozważenia także przywrócenia funkcjonalności istniejącego schronu, oczywiście pod warunkiem potwierdzenia możliwości technicznych, wymogów bezpieczeństwa oraz zasadności takiego przedsięwzięcia.\nW związku z powyższym proszę również o odpowiedź na następujące pytania:\nCzy w budynku przy ul. Mycielskiego 20 znajduje się pomieszczenie lub zespół pomieszczeń pierwotnie przeznaczonych na schron? Jaki jest obecnie ich formalny status, przeznaczenie oraz stan techniczny? Czy obiekt figuruje w odpowiednich ewidencjach budowli ochronnych lub miejsc schronienia?\nCzy w ostatnich latach przeprowadzono ocenę stanu technicznego tej infrastruktury oraz możliwości jej wykorzystania na potrzeby ochrony ludności? Jeżeli tak, jakie były najważniejsze wnioski i zalecenia?\nCzy Zarząd Dzielnicy planuje remont, rewitalizację lub modernizację istniejącego schronu i przywrócenie mu funkcji ochronnej? Jeżeli tak, kiedy przewidywane jest rozpoczęcie i zakończenie prac oraz jaki byłby ich szacunkowy koszt? Jeśli nie, jakie są przyczyny rezygnacji z takiego przedsięwzięcia?\nCzy podczas opracowywania dokumentacji dotyczącej modernizacji budynku przy ul. Mycielskiego 20 rozważano jednoczesne dostosowanie istniejącej infrastruktury podziemnej do współczesnych wymagań ochrony ludności? Czy obecnie prowadzone prace uwzględniają możliwość jej przyszłego wykorzystania?\nCzy Dzielnica Praga-Południe występowała do właściwych organów miejskich lub administracji rządowej o przyznanie środków na modernizację tego schronu, w szczególności w ramach programów dotyczących ochrony ludności i obrony cywilnej? Jeżeli tak, kiedy, o jakie kwoty wnioskowano i z jakim rezultatem?\nCzy istnieje możliwość udostępnienia schronu w przyszłości również mieszkańcom okolicznych budynków? Czy określono potencjalną liczbę osób, które mogłyby korzystać z obiektu po ewentualnym dostosowaniu go do aktualnych wymagań?\nPanie Burmistrzu, przedłużające się przedsięwzięcia remontowe finansowane ze środków publicznych wymagają szczególnej przejrzystości.\nW mojej ocenie sytuacja, w której kolejne pomieszczenia są remontowane przez lata, a mieszkańcy i radni nie dysponują jednoznaczną informacją o terminie pełnego zakończenia inwestycji i rozpoczęcia ich użytkowania, wymaga szczegółowego wyjaśnienia.\nTrudno bowiem uznać za satysfakcjonującą sytuację, w której w maju można odnieść wrażenie, że remont zbliża się do końca, natomiast w październiku podpisywana jest kolejna wielomilionowa umowa przewidująca ponad rok dalszych prac.\nCzy na przestrzeni ostatnich lat zmieniła się koncepcja zagospodarowania obiektu? Czy wcześniejsze prace nie obejmowały wszystkich niezbędnych elementów? A może problemem okazało się niewłaściwe oszacowanie zakresu i kosztów całej inwestycji?\nOczekuję przedstawienia spójnego obrazu przedsięwzięcia, jego historii, rzeczywistych kosztów oraz harmonogramu zakończenia.\nJednocześnie zwracam się o potraktowanie kwestii istniejącego schronu jako istotnego elementu analizy przyszłego wykorzystania budynku. Skoro przeznaczamy znaczące środki publiczne na modernizację obiektu, warto ustalić, czy przy tej okazji możliwe jest także poprawienie bezpieczeństwa mieszkańców dzielnicy.\nWnoszę o przekazanie szczegółowego harmonogramu wszystkich etapów modernizacji, zestawienia poniesionych kosztów, kopii dokumentów odbiorowych, aktualnego planu przeprowadzek oraz informacji o stanie technicznym i planach dotyczących istniejącego schronu, w zakresie możliwym do udostępnienia zgodnie z obowiązującymi przepisami.\nProszę o udzielenie konkretnych odpowiedzi, zawierających daty, kwoty oraz wskazanie jednostek odpowiedzialnych za realizację poszczególnych działań.\nŁącze wyrazy szacunku i poważania\n/-/ Marek Borkowski",
+"ocr_engine": "docx",
+"ocr_quality": 0.9,
+"tresc_odpowiedzi": "Warszawa, 2 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.170.2026\nPan\nMarek Borkowski\nRadny Dzielnicy Praga-Południe\nm.st Warszawy\nDotyczy: interpelacji z dnia18 listopada 2026 r. dot. modernizacji budynku przy\nul. Mycielskiego 20 i terminu jego pełnego zagospodarowania\nSzanowny Panie Radny,\nw odpowiedzi na interpelację z dnia 18 listopada 2026 r. przedstawiam informacje dotyczące stanu przygotowania i realizacji modernizacji budynku przy ul. Mycielskiego 20, kosztów utrzymania nieruchomości oraz planowanego sposobu jej wykorzystania.\nLokal użytkowy U-1 przy ul. Mycielskiego 20 ma powierzchnię całkowitą 2 449,00 m2. Stanowi własność m.st. Warszawy i pozostaje w administrowaniu Zakładu Gospodarowania Nieruchomościami w Dzielnicy Praga-Południe. Dzielnica włada lokalem na podstawie protokołu przekazania z 2 grudnia 2024 r. oraz aneksu z 19 sierpnia 2025 r. Uchwałą nr 2863/2026 z 4 marca 2026 r. Zarząd Dzielnicy przeznaczył lokal na potrzeby własne Urzędu. Warunki korzystania z lokalu U-1 zostaną określone w odrębnym porozumieniu. W budynku funkcjonuje wspólnota mieszkaniowa, a ingerencja w części wspólne wymaga jej uprzedniej pisemnej zgody.\nUmowę na realizację zadania pn. „Modernizacja części biurowej budynku przy ul. Mycielskiego 20 - część II” zawarto 21 października 2026 r. z konsorcjum Probud 1 sp. z o.o. (lider) oraz PB Probud 1 Tadeusz Pawłowski. Wartość umowy wynosi 5 631 542,05 zł brutto, a termin zakończenia objętych nią robót określono na 10 listopada 2027 r. Zakres obejmuje roboty budowlane, sanitarne i elektryczne,\na także instalacje przeciwpożarowe i teletechniczne.\nAktualnie prowadzone są roboty rozbiórkowe i wyburzeniowe na IV piętrze oraz poddaszu. Prace wykonywane są na podstawie pozwolenia na budowę nr 186/PPD/PB/2025 z 19 grudnia 2025 r. Zadanie prowadzi Wydział Infrastruktury dla Dzielnicy Praga-Południe, a nadzór nad inwestycją sprawuje Zastępca Burmistrza Dzielnicy, Pan Łukasz Polinceusz.\nNa dzień sporządzenia odpowiedzi roboty przebiegają zgodnie z harmonogramem. Wykonawca nie zgłosił opóźnień i nie wystawił dotychczas faktury. Wydział Infrastruktury nie dokonał jeszcze odbioru żadnych pomieszczeń objętych modernizacją. Na kondygnacjach, na których wykonano część prac, pozostają m.in. przebicia pod wentylację mechaniczną, dostosowanie budynku do wymagań przeciwpożarowych oraz roboty w instalacjach elektrycznych i teletechnicznych. Nie ma zatem podstaw do traktowania tych pomieszczeń jako gotowych do użytkowania ani do planowania przeniesienia tam pracowników przed zakończeniem i odbiorem robót.\nModernizacja jest prowadzona etapami. Aktualna umowa obejmuje część zaplanowanego zakresu. Nie należy utożsamiać jej wartości z całkowitym kosztem docelowego dostosowania całego budynku. Zakres i tempo kolejnych etapów są uzależnione od wyników realizowanych prac.\nKoszty utrzymania lokalu wynoszą obecnie około 67,4 tys. zł miesięcznie. Obejmują opłaty rozliczane z ZGN w wysokości około 23, 3 tyś. zł, całodobową ochronę budynku - około 34,6 tys. zł, energię elektryczną - około 5 tyś. zł oraz sprzątanie - około 4,5 tyś zł,\nNależy zauważyć, że przeniesienie pracowników z ul. Podskarbińskiej 6 miało charakter pilny. W pomieszczeniach biurowych tego budynku stwierdzono obecność pluskiew. Pomimo podejmowanych działań nie udało się trwale wyeliminować zagrożenia. Konieczne było zatem podjęcie działań organizacyjnych, które pozwoliły zapewnić ciągłość pracy Urzędu oraz obsługi mieszkańców. W tych okolicznościach priorytetem było przeniesienie komórek organizacyjnych Urzędu z budynku przy ul. Podskarbińskiej 6. Do budynku przy ul. Mycielskiego 20 zostały przeniesione: Wydział Zasobów Lokalowych oraz Wydział Działalności Gospodarczej i Zezwoleń. . Pozostałe komórki organizacyjne przeniesiono do budynków przy ul. Walewskiej 4 oraz ul. Wąwolnickiej 3.\nNie było przy tym możliwe skierowanie do budynku przy ul. Mycielskiego 20 wszystkich komórek organizacyjnych opuszczających ul. Podskarbińską 6. Między innymi z powodu funkcjonowania w tym budynku komórek organizacyjnych ZGN, ale również zapewnienia jak największego terenu prac dla planowanego remontu.\nNa dzień sporządzenia odpowiedzi nie podjęto decyzji, które kolejne komórki organizacyjne Urzędu zostaną docelowo przeniesione do budynku przy ul. Mycielskiego 20. Wskazanie ich teraz byłoby przedwczesne, ponieważ ostateczny układ i funkcjonalność pomieszczeń będą znane po zakończeniu zasadniczych robót i ocenie możliwości użytkowych poszczególnych kondygnacji. Decyzje te zostaną podjęte, gdy realizacja modernizacji będzie zbliżała się ku końcowi. Poprzedzi je analiza aktualnych potrzeb lokalowych Urzędu, funkcjonalności pomieszczeń w odniesieniu do potrzeb Wydziałów oraz wymagań związanych z obsługą mieszkańców. Pełne zagospodarowanie budynku będzie możliwe po zakończeniu i odbiorze robót, wykonaniu niezbędnych prac instalacyjnych i dostosowawczych oraz przeprowadzeniu ustaleń organizacyjnych.\nJednocześnie informuję, że budynek przy ul. Mycielskiego 20 został wskazany jako Punkt Schronienia. Projekt modernizacji nie przewiduje jednak nadania mu szerszej funkcji w tym zakresie.\nZ wyrazami szacunku\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.84,
+"podsumowanie_pismo": "Radny pyta o szczegóły modernizacji budynku przy ul. Mycielskiego 20, w tym harmonogram prac, zakres umowy z października 2026 roku, strukturę własnościową nieruchomości oraz przyczyny opóźnień w zagospodarowaniu budynku przez urząd.",
+"podsumowanie_odpowiedz": "Budynek o powierzchni 2 449 m² należy do m.st. Warszawy i jest administrowany przez ZGN Praga-Południe. Modernizacja części biurowej trwa etapami; aktualna umowa (5 631 542,05 zł) obejmuje roboty na IV piętrze i poddaszu, z terminem zakończenia 10 listopada 2027 roku. Prace są prowadzone zgodnie z harmonogramem, ale pomieszczenia nie są gotowe do użytkowania ze względu na brak odbiorów technicznych. Koszty utrzymania budynku wynoszą około 67,4 tys. zł miesięcznie.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Mycielskiego",
+"numer": "20"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "7eaa08be92ab",
+"lokalizacje": [
+{
+"nazwa": "Ludwika Mycielskiego 20",
+"lat": 52.251569,
+"lon": 21.082709,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -899,7 +1725,97 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "spyrka-dorota-interpelacja-nr-1158",
-"updated": "2026-12-18T03:28:19"
+"updated": "2026-12-19T06:38:37",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93683210/Interpelacja.pdf/59fc1ced-be16-6e8b-812c-fa0d0545c769?t=1795511469832",
+"pdf_pismo_nazwa": "Interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93683210/odpowied%C5%BA.pdf/a2b66e95-1539-1c6a-267b-03f42ffe3029?t=1796912614732",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93683210/Interpelacja.docx/8c760cb5-4a23-e70c-0337-4ed43c852ec7?t=1795511468422",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93683210/odpowied%C5%BA.docx/d5858527-2179-9c07-9e54-a59ae0d7369e?t=1796912614484",
+"radni": [
+"Spyrka Dorota"
+],
+"tresc": "Warszawa, 17 listopada 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.169.2026\n(1158)\nDorota Spyrka\nRadna Dzielnicy\nPraga-Południe m.st. Warszawy\nradnaspyrka@gmail.com\nSzanowny Pan Tomasz Kucharski\nBurmistrz Dzielnicy Praga-Południe\nm.st. Warszawy\nDane osobowe podlegające ochronie\nInterpelacja\nW sprawie: zieleni na ulicach Kickiego i Kobielskiej\nSzanowny Panie Burmistrzu,\nw imieniu mieszkańców pragnę zwrócić Pańską uwagę na kwestię pielęgnacji zieleni na ulicy Kickiego i Kobielskiej. Na ul. Kickiego na odcinku od ulicy Grochowskiej do Kobielskiej w tym roku usunięto kilka drzew. Nowe nasadzenia mają pojawić się do 31 grudnia 2026 roku. Zarówno przed wycięciem drzew, jak i teraz, kierowcy parkują w miejscu nasadzenia. Proszę o umieszczenie barierek odgradzających wokół drzew nowo nasadzonych, a także starszych.\nBarierki jak na zdjęciu poniżej\n\nPowyższe zdjęcie także zostało wykonane na ul. Kickiego. Proszę o uzupełnienie barierek wokół tego drzewa, by uniemożliwić widoczne na zdjęciu najeżdżanie na korzenie drzewa, które może skutkować poważnym osłabieniem i uszkodzeniem drzewa.\nPoniżej kolejny przykład kierowców najeżdżających na korzenie drzewa (z tyłu) i na miejsce oczekujące na nasadzenie. Wnoszę, by wszystkie takie miejsca zabezpieczać przed rozjeżdżaniem przez kierowców.\n\nStare drzewa w tej części ulicy Kickiego są intensywnie obrośnięte jemiołą, której nikt nie usuwa. To także tu, w bezpośrednim sąsiedztwie adresu Kickiego 3 stoi uschnięte, obwieszone jemiołą drzewo, o którego usunięcie upominam się na wniosek mieszkańców od kwietnia 2024 roku. Interpelację w tej sprawie ponowiłam w lipcu 2026 roku. W odpowiedzi informuje się dokładnie o tym samym, o czym informowano w roku 2024. W związku z powyższym proszę o odpowiedź na pytanie:\nJakie działania przeprowadzono od kwietnia 2024 roku do lipca 2026 roku w kwestii uschniętego, stwarzającego zagrożenie dla bezpieczeństwa drzewa przy ul. Kickiego 3?\nMieszkańcy okolic ulicy Kickiego i Kobielskiej skarżą się także, że nowe nasadzenia są podlewane zbyt rzadko i usychają. Wnoszę o dokładanie należytej staranności także w tej kwestii.\nNa ul. Kobielskiej, na odcinku od Kaleńskiej w stronę Wiatracznej, występuje wiele miejsc jak na zdjęciach poniżej:\n\nPojawia się zatem kolejne pytanie:\nCzy w tych i tym podobnych miejscach możemy liczyć na nasadzenia drzew i odpowiednie zabezpieczenie przed najeżdżaniem samochodami?\nNa tym samym odcinku, w pobliżu nieruchomości Kaleńska 12 znajduje się długi pas zieleni bez nasadzeń.\n\nPytanie:\nProszę o wskazanie, czy i kiedy możliwe są nowe nasadzenia w tym miejscu.\nPoza odpowiedzią na 3 powyższe pytania proszę także o uwzględnienie apelu o zabezpieczanie nowych i starych nasadzeń przed rozjeżdżaniem samochodami.\nZ poważaniem\nDokument podpisany elektronicznie\nPodpisem zaufanym\nDorota Spyrka",
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"tresc_odpowiedzi": "Warszawa, 01 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.169.2026\nPani\nDorota Spyrka\nRadna Dzielnicy Praga-Południe\nm.st. Warszawy\nW sprawie: zieleni na ulicach Kickiego i Kobielskiej.\nSzanowna Pani Radna,\nw odpowiedzi na Pani interpelację z 17 listopada 2026 r. zarejestrowaną pod nr UD-VI-WOD-RD.0003.169.2026, informuję, że zgodnie z warunkami określonymi w decyzji nr 701/2026-PE-ZD-II z 3 czerwca 2026 r. Marszałka Województwa Mazowieckiego, realizacja nowych nasadzeń drzew wzdłuż ul. Kickiego będzie realizowana do końca 2027 r.\nWw. decyzją zawieszone zostało postępowanie administracyjne w sprawie wydania zezwolenia na usunięcie dwóch klonów srebrzystych porośniętych jemiołą. Zawieszenie postępowania obowiązuje do czasu uzyskania stosownego odstępstwa od zakazów dotyczących gatunków chronionych, w związku z występowaniem na przedmiotowych drzewach siedliska stanowiącego obszar rozrodu sikory bogatki.\nMając na uwadze powyższe oraz fakt, że przedmiotowe drzewa zostały zakwalifikowane do usunięcia w wyniku uzyskania wszystkich wymaganych prawem decyzji i zezwoleń, Dzielnica nie planuje obecnie wykonywania dodatkowych zabiegów polegających na usuwaniu jemioły. Podejmowanie takich działań byłoby nieuzasadnione zarówno pod względem gospodarności jak i efektywności prowadzenia prac, wobec planowanej, docelowej wycinki drzew.\nJednocześnie informuję, że w ostatnim czasie zostały uzupełnione nasadzenia drzew wzdłuż ul. Kobielskiej. Po zakończeniu jesiennych nasadzeń oraz przy sprzyjających warunkach pogodowych planujemy, w miarę posiadanych środków finansowych sukcesywnie uzupełniać brakujące wygrodzenia oraz zabezpieczać przed uszkodzeniami nowo posadzone drzewa.\nOdnosząc się do kwestii pielęgnacji zieleni, wyjaśniam, że zabiegi pielęgnacyjne prowadzone są zgodnie z obowiązującym harmonogramem i obejmują m.in. kontrolę stanu drzew, podlewanie, odchwaszczanie oraz inne niezbędne prace utrzymaniowe.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.87,
+"podsumowanie_pismo": "Radna pyta o działania podjęte od kwietnia 2024 roku w sprawie uschniętego drzewa przy ul. Kickiego 3 oraz o terminy realizacji nowych nasadzeń i zabezpieczeń drzew na ulicach Kickiego i Kobielskiej. Wnioskuje o umieszczenie barierek wokół nowych i starych nasadzeń, regularne podlewanie nowo posadzonych drzew oraz wskazanie terminów i możliwości nowych nasadzeń na ul. Kobielskiej.",
+"podsumowanie_odpowiedz": "Zgodnie z decyzją Marszałka Województwa Mazowieckiego realizacja nowych nasadzeń na ul. Kickiego przewidziana jest do końca 2027 roku. Postępowanie dotyczące usunięcia dwóch klonów srebrzystych porośniętych jemiołą zawieszono do czasu uzyskania odstępstwa od zakazów dotyczących gatunków chronionych. Na ul. Kobielskiej uzupełniono nasadzenia, a w miarę posiadanych środków planuje się sukcesywnie uzupełniać brakujące wygrodzenia i zabezpieczać nowe drzewa. Pielęgnacja zieleni obejmuje kontrolę stanu drzew, podlewanie, odchwaszczanie i inne prace utrzymaniowe.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Kickiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kobielska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Grochowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kaleńska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wiatraczna"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "f043dec1978c",
+"lokalizacje": [
+{
+"nazwa": "Ludwika Kickiego",
+"lat": 52.249309,
+"lon": 21.079647,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kobielska",
+"lat": 52.247427,
+"lon": 21.081715,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Grochowska",
+"lat": 52.244058,
+"lon": 21.094354,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kaleńska",
+"lat": 52.246525,
+"lon": 21.081218,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wiatraczna",
+"lat": 52.250179,
+"lon": 21.084564,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -911,7 +1827,58 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "ciukta-kinga-interpelacja-nr-1157",
-"updated": "2026-12-18T03:28:19"
+"updated": "2026-12-19T06:39:20",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93683279/Interpelacja.pdf/fdb3bfce-0ffe-9760-2086-9732da8b5970?t=1795511503987",
+"pdf_pismo_nazwa": "Interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93683279/odpowied%C5%BA.pdf/c3c2b53b-4ff3-8576-3e62-a6974543a507?t=1796913502290",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93683279/Interpelacja.docx/4b089c22-5866-c8f5-54d9-66d4b90e6f54?t=1795511503721",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93683279/odpowied%C5%BA.docx/c5ae9d5e-173a-6388-240a-30f50e0c95b9?t=1796913502026",
+"radni": [
+"Ciukta Kinga"
+],
+"tresc": "Znak sprawy: UD-VI-WOD-RD.0003.168.2026\n(1157)\nKinga Ciukta\nRadna Dzielnicy Praga-Południe m.st. Warszawy\nWarszawa, 16 listopada 2026 r.\nPani Bożena Manarczyk\nPrzewodnicząca Rady Dzielnicy Praga-Południe m.st. Warszawy\nInterpelacja\nDotyczy: zasad najmu terenu Plażówki nad Wisłą, jego ewentualnego udostępniania podmiotom trzecim oraz głośnych imprez nocnych\nSzanowna Pani Przewodnicząca,\nZwracam się z prośbą o pilne wyjaśnienie zasad korzystania z terenu Plażówki nad Wisłą na Pradze-Południe oraz o podjęcie działań w związku z informacjami o organizacji bardzo głośnych imprez muzycznych w soboty, od około godz. 22.00 do nawet 5.00 rano.\nZ przekazanych materiałów przez Panią Hannę Tarczyńską - członkinię Rady Osiedla Saska Kępa wynika, że wydarzenia odbywają się w dużych namiotach, z wykorzystaniem nagłośnienia i oświetlenia. W przestrzeni internetowej są promowane m.in. na profilu Instagram „ukraiński_vechornytsi_\". Pojawiły się również informacje o możliwym udostępnieniu lub podnajęciu terenu kolejnemu podmiotowi, ponieważ ww. wydarzenia nie są prawdopodobnie organizowane przez podmiot dzierżawiący teren od Zarządu Zieleni. Informacje te wymagają urzędowej weryfikacji. Sama dokumentacja zdjęciowa oraz relacje mieszkańców nie przesądzają a o charakterze stosunków umownych ani o naruszeniu przepisów.\nProszę o udzielenie odpowiedzi na następujące pytania:\nKto jest formalnym właścicielem nieruchomości i kto zarządza terenem zajmowanym przez Plażówkę nad Wisłą? Chodzi o adres Plażówka Saska Kępa Wał Miedzeszyński 389.\nOd kogo teren jest formalnie dzierżawiony podmiotowi i przez kogo? Proszę o podanie pełnej nazwy wynajmującego (wydzierżawiającego) daty zawarcia i okresu obowiązywania umowy, a także celu, na jaki teren został oddany do używania.\nCzy dzierżawca/najemca może dalej podnajmować teren? Proszę o przedstawienie pełnego łańcucha podmiotów korzystających z terenu oraz podstawy prawnej każdego udostępnienia.\n Czy umowa dopuszcza organizowanie imprez nocnych?\nKto jest faktycznym organizatorem sobotnich imprez promowanych jako „Ukraiński Vechornytsi\"? Czy podmiot ten posiada umowę z najemcą lub operatorem Plażówki, a jeśli tak-jaki jest jej zakres i czas obowiązywania?\nJakie godziny funkcjonowania i rodzaje działalności dopuszcza umowa dotycząca terenu? Czy organizowanie wydarzeń od godz. 22.00 do 5.00 jest zgodne z jej postanowieniami i innymi obowiązującymi regulacjami?\nCzy ustawione namioty oraz sposób ich użytkowania zostały zweryfikowane pod kątem wymogów budowlanych, przeciwpożarowych, ewakuacyjnych i bezpieczeństwa uczestników? Jak ustalana jest maksymalna liczba uczestników?\nCzy podmiot organizujący wydarzenia „Ukraiński Vechornytsi\" posiada zgodę na sprzedaż alkoholu?\n10. Jakie działania zostaną podjęte w razie stwierdzenia naruszeń warunków umowy, nieuprawnionego podnajmu lub zakłócania miru?\nProszę o kontrolę w porze nocnej podczas trwania imprezy, ponieważ oględziny dzienne nie pozwolą zweryfikować zgłaszanej uciążliwości. Po sezonie „letnim\" odbywają się teraz wyłącznie imprezy „Ukraiński Vechornytsi\". Mieszkańcy uskarżają się na hałas przez całą noc.\nZ poważaniem,\n/-/ Kinga Ciukta\nRadna Dzielnicy Praga-Południe m.st. Warszawy\nZałączniki: dokumentacja fotograficzna terenu i materiałów promocyjnych; profil:\nhttps://www.instagram.com/ukrainski_vechornytsi_/\n\nMateriały poglądowe dotyczące namiotów oraz wydarzeń promowanych na Instagramie, nie stanowią samodzielnego dowodu tożsamości najemcy ani poziomu hałasu.\nlefttop\n\nFot. 1. Namiot – widok z zewnątrz\tFot. 2. Materiał z wydarzenia\nlefttop\n\nFot. 3. Materiał z wydarzenia\tFot. 4. Materiał z wydarzenia",
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc_odpowiedzi": "Warszawa, 01 grudnia 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.168.2026\nPani\nKinga Ciukta\nRadna Dzielnicy\nPraga-Południe m.st. Warszawy\nW sprawie: interpelacji Pani Kingi Ciukty Radnej Dzielnicy Praga-Południe m.st. Warszawy w sprawie zasad najmu terenu Plażówki nad Wisłą, jego ewentualnego udostępniania podmiotom trzecim oraz głośnych imprez nocnych\nSzanowna Pani Radna,\nw odpowiedzi na interpelację z 16 listopada 2026 r., zarejestrowaną pod nr UD-VI-WOD-RD.0003.168.2026 w sprawie zasad najmu terenu Plażówki nad Wisłą, jego ewentualnego udostępniania podmiotom trzecim oraz głośnych imprez nocnych przekazuję poniższe informacje.\nTeren Plażówki nad Wisłą położony w dzielnicy Praga-Południe m.st. Warszawy przy ulicy Wał Miedzeszyński 389 stanowiący działki ewidencyjne nr: 6/1, 6/2 i 7 z obrębu 3-01-21 jest własnością m.st. Warszawy. Działka ewidencyjna nr 6/1 pozostaje w użytkowaniu wieczystym osób fizycznych, działki ewidencyjne nr: 6/2 i 7 pozostają w zarządzaniu i administracji Zarządu Zieleni.\nW związku z powyższym informuję, że Pani interpelacja została przekazana do Zarządu Zieleni, celem zajęcia stanowiska w sprawie.\nPonadto informuję, że dla punktu zlokalizowanego przy ul. Wał Miedzeszyński 389 w Warszawie wydano zezwolenie na sprzedaż i podawanie napojów alkoholowych. Jednocześnie informuję,\nże Wydział Działalności Gospodarczej i Zezwoleń nie posiada informacji pozwalających na ustalenie, kto jest organizatorem wydarzeń „Ukrainski Vechornytsi” oraz czy organizator jest podmiotem, na rzecz którego wydano wskazane wyżej zezwolenie.\nDodatkowo wyjaśniam, że przedsiębiorca organizujący wydarzenia może prowadzić sprzedaż napojów alkoholowych na podstawie zezwolenia przeznaczonego do sprzedaży podczas organizacji przyjęć. Zezwolenie takie uprawnia do sprzedaży napojów alkoholowych przeznaczonych do spożycia podczas imprez zamkniętych organizowanych w czasie i miejscu wyznaczonym przez klienta, na podstawie zawartej z nim umowy. Organem właściwym do wydania tego rodzaju zezwolenia jest organ właściwy ze względu na siedzibę lub stałe miejsce wykonywania działalności gospodarczej przedsiębiorcy.\nOsoba do kontaktu: Magdalena Bukowska, tel. 22 44 35 377, e-mail: magdalena.bukowska@um.warszawa.pl, adres do korespondencji: ul. Grochowska 274, 03-841 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE:AE:PL-79408-50689-FDSVF-21.\n\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.85,
+"podsumowanie_pismo": "Radna pyta o zasady najmu terenu Plażówki nad Wisłą, możliwość podnajmu oraz organizację głośnych imprez nocnych, w tym wydarzeń promowanych jako „Ukraiński Vechornytsi”. Interesuje ją także kwestia zgodności imprez z umową, wymogów bezpieczeństwa oraz sprzedaży alkoholu.",
+"podsumowanie_odpowiedz": "Teren Plażówki nad Wisłą należy do m.st. Warszawy, a działki ewidencyjne nr 6/2 i 7 są zarządzane przez Zarząd Zieleni. Interpelacja została przekazana do tej jednostki w celu zajęcia stanowiska. Zezwolenie na sprzedaż alkoholu zostało wydane, jednak nie ustalono organizatora imprez „Ukraiński Vechornytsi” ani jego statusu prawnego.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Wał Miedzeszyński",
+"numer": "389"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Saska Kępa"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "179837a7fc3e",
+"lokalizacje": [
+{
+"nazwa": "Wał Miedzeszyński 389",
+"lat": 52.223999,
+"lon": 21.057273,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
@@ -923,7 +1890,61 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "ciukta-kinga-interpelacja-nr-1156",
-"updated": "2026-12-18T03:28:19"
+"updated": "2026-12-19T06:39:27",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/93683356/Interpelacja.pdf/921bfce3-69e3-72bb-5f12-b570bb86d4d1?t=1795511529875",
+"pdf_pismo_nazwa": "Interpelacja.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93683356/odpowied%C5%BA.pdf/185074a4-afec-956e-b07d-82408a07f054?t=1796380925338",
+"pdf_odpowiedz_nazwa": "odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48927/93683356/Interpelacja.docx/eb15942b-0925-3418-0459-0dd65d87d0a2?t=1795511530127",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48927/93683356/odpowied%C5%BA.docx/ed6ef8ee-934c-db7b-cbb9-88daf79e7fbd?t=1796380922698",
+"radni": [
+"Ciukta Kinga"
+],
+"tresc": "Znak sprawy: UD-VI-WOD-RD.0003.167.2026\n(1156)\nKinga Ciukta\nRadna Dzielnicy Praga-Południe m.st. Warszawy\nWarszawa, 15 listopada 2026 r.\nPani Bożena Manarczyk\nPrzewodnicząca Rady Dzielnicy\nPraga-Południe m.st. Warszawy\nInterpelacja\nDotyczy: pilnej naprawy uszkodzonej nawierzchni wiaduktu w rejonie przystanku autobusowego Saska 04\nSzanowna Pani Przewodnicząca,\nZwracam się z prośbą o pilną interwencję w sprawie uszkodzenia nawierzchni wiaduktu w bezpośrednim sąsiedztwie przystanku autobusowego Saska 04. Jak wynika z załączonej dokumentacji fotograficznej, w nawierzchni powstał głęboki ubytek, w którym gromadzi się woda. Uszkodzenie znajduje się przy krawędzi jezdni, w miejscu szczególnie narażonym na ruch pojazdów, w tym autobusów komunikacji miejskiej.\nZ poważaniem,\n/-/ Kinga Ciukta\nRadna Dzielnicy Praga-Południe\nZałącznik - dokumentacja fotograficzna\nUszkodzenie nawierzchni wiaduktu w rejonie przystanku Saska 04\nlefttop",
+"ocr_engine": "docx",
+"ocr_quality": 0.81,
+"tresc_odpowiedzi": "Warszawa, 23 listopada 2026 r.\nZnak sprawy: UD-VI-WOD-RD.0003.167.2026\nPani\nKinga Ciukta\nRadna Dzielnicy Praga-Południe\nm.st. Warszawy\nDotyczy: interpelacji nr UD-VI-WOD-RD.0003.167.2026 w sprawie pilnej naprawy uszkodzonej nawierzchni wiaduktu w rejonie przystanku autobusowego Saska 04.\nSzanowna Pani Radna,\nodpowiadając na interpelację zarejestrowaną pod numerem UD-VI-WOD-RD.0003.167.2026 złożoną 15 listopada 2026 r. w sprawie pilnej naprawy uszkodzonej nawierzchni wiaduktu w rejonie przystanku autobusowego Saska 04 informuję, iż odpowiedź na przedmiotową interpelację zostanie niezwłocznie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.\nZ poważaniem\nBurmistrz\nDzielnicy Praga-Południe\nm.st. Warszawy\n/-/ Tomasz Kucharski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.81,
+"podsumowanie_pismo": "Radna wnioskuje o pilną interwencję w sprawie uszkodzonej nawierzchni wiaduktu przy przystanku autobusowym Saska 04, wskazując na głęboki ubytek z gromadzącą się wodą w newralgicznym miejscu ruchu pojazdów.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Praga-Południe informuje, że odpowiedź na interpelację zostanie udzielona po otrzymaniu informacji od innych jednostek m.st. Warszawy.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Saska",
+"numer": "04",
+"nazwa": "przystanek autobusowy Saska 04"
+},
+{
+"rodzaj": "ulica",
+"nazwa": "Saska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "8e727d286cbd",
+"lokalizacje": [
+{
+"nazwa": "Saska 04",
+"lat": 52.228714,
+"lon": 21.063157,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"wzmianka bez miejsca"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+]
 },
 {
 "typ": "interpelacja",
