@@ -4,7 +4,7 @@
 # Użycie:  powershell -NoProfile -ExecutionPolicy Bypass -File scripts\update-windows.ps1 [-MaxProcess 250] [-NoPush]
 # Log:     %LOCALAPPDATA%\interpelacje-warszawa\update.log
 #
-# -MaxProcess ogranicza lokalny OCR. Metadane obejmuja cala kadencje.
+# Bez -MaxProcess kolejne partie lokalne ida przez maks. 5 godzin. Jawny limit oznacza jedna partie. Metadane obejmuja cala kadencje.
 param(
     [int]$MaxProcess = 250,
     [switch]$NoPush,
@@ -66,8 +66,11 @@ try {
 
     $env:PYTHONIOENCODING = "utf-8"
     $env:PYTHONUNBUFFERED = "1"
-    # platny etap tylko dla pism z ostatnich 60 dni; starsze lata idą trybem wsadowym (pipeline.wsad)
-    $code = Invoke-Logged $Py @("-m", "pipeline.run", "--max-process", "$MaxProcess", "--mode", "local")
+    $pipelineArgs = @("-m", "pipeline.run", "--max-process", "$MaxProcess", "--mode", "local")
+    if (-not $PSBoundParameters.ContainsKey("MaxProcess")) {
+        $pipelineArgs += "--drain-local"
+    }
+    $code = Invoke-Logged $Py $pipelineArgs
     if ($code -ne 0) { throw "pipeline.run zakonczyl sie kodem $code (stan zapisany - kolejny przebieg dokonczy)" }
 
     Invoke-Logged $Git @("add", "data", "docs") | Out-Null

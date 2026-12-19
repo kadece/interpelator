@@ -14,6 +14,32 @@ class Archive(unittest.TestCase):
         self.doc = dict(id="old", data="07.05.2024", pdf_pismo_url="p",
                         status="udzielono", pdf_odpowiedz_url="a")
 
+    def test_drain_skips_failed_and_busy(self):
+        catalog = {k: dict(self.doc, id=k, pdf_pismo_url=k, status="oczekuje")
+                   for k in ("a", "b", "c", "busy", "outside")}
+        scope = {"a", "b", "c", "busy"}
+        def read(url, docx, *, local_only):
+            self.assertTrue(local_only)
+            if url == "c":
+                raise RuntimeError("timeout")
+            return "Treść pisma " * 20, "docx", 1
+        with patch("pipeline.ocr.document_text", side_effect=read) as mock:
+            changed = run._drain_local(catalog, {"c"}, scope, 1, Mock(), float("inf"))
+        self.assertEqual(changed, {"a", "b"})
+        self.assertEqual(mock.call_count, 3)
+        self.assertEqual(run.select_ocr(list(catalog.values()), scope, None, "local"), {"c"})
+        self.cloud.assert_not_called()
+
+    def test_drain_stops_inside_batch(self):
+        catalog = {k: dict(self.doc, id=k, status="oczekuje") for k in ("a", "b")}
+        checkpoint = Mock()
+        with patch("pipeline.run.time.monotonic", side_effect=[0, 1, 5]), \
+                patch("pipeline.ocr.document_text", return_value=("Tekst", "docx", 1)):
+            changed = run._drain_local(catalog, set(catalog), None, 2, checkpoint, 5)
+        checkpoint.assert_called_once()
+        self.assertEqual(changed, {"a"})
+        self.assertEqual(run.select_ocr(list(catalog.values()), None, None, "local"), {"b"})
+
     def test_queue(self):
         rows = [self.doc, dict(self.doc, id="busy"), dict(self.doc, id="new", data="2026-01-01")]
         self.assertEqual(run.select_ocr(rows, None, 1, "local"), {"new"})
