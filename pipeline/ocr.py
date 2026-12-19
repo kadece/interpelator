@@ -49,6 +49,10 @@ def local_tools():
         tesseract = shutil.which(os.path.join(os.environ.get("ProgramFiles", r"C:\Program Files"),
                                                "Tesseract-OCR", "tesseract.exe"))
     poppler = shutil.which("pdftoppm")
+    # Harmonogram Windows nie dziedziczy PATH z sesji Codex.
+    if not poppler and os.name == "nt":
+        poppler = shutil.which(os.path.expanduser(
+            r"~\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin\pdftoppm.exe"))
     if not tesseract or not poppler:
         raise RuntimeError("Potrzebne sa Tesseract i pdftoppm (Poppler)")
     return tesseract, poppler

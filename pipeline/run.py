@@ -21,8 +21,11 @@ def load_documents() -> list:
 def save_documents(documents: list) -> None:
     config.DATA_DIR.mkdir(parents=True, exist_ok=True)
     documents.sort(key=lambda d: (kluby.iso_date(d.get("data")) or "", d.get("id") or ""), reverse=True)
-    with open(config.DATA_DIR / "interpelacje.json", "w", encoding="utf-8") as handle:
+    path = config.DATA_DIR / "interpelacje.json"
+    pending = path.with_suffix(".json.tmp")
+    with open(pending, "w", encoding="utf-8") as handle:
         json.dump(documents, handle, ensure_ascii=False, indent=1)
+    pending.replace(path)
 
 
 def load_radni() -> list:
@@ -52,9 +55,11 @@ def _merge(existing, fields: dict, today: str) -> dict:
         document["created"] = today
         return document
     if existing.get("pdf_pismo_url") != fields.get("pdf_pismo_url"):
+        existing.pop("ocr_review", None)
         existing["tresc"] = None
         existing["tematy_llm_proba"] = False  # nowa treść -> kategorie z modelu od nowa
     if existing.get("pdf_odpowiedz_url") != fields.get("pdf_odpowiedz_url"):
+        existing.pop("ocr_odpowiedz_review", None)
         existing["tresc_odpowiedzi"] = None
         existing["podsumowanie_odpowiedz"] = None
     if existing.get("status") != "udzielono" and fields.get("status") == "udzielono":
@@ -130,6 +135,68 @@ def needs_classify(document: dict, refreshed_ids, paid: bool) -> bool:
     if paid and document.get("tresc") and not document.get("tematy_llm_proba"):
         return True
     return document["id"] in refreshed_ids and document.get("tematy_zrodlo") != "llm"
+
+
+def _attachments(doc, mode):
+    """W trybie lokalnym omijaj słabe skany, w review wybieraj tylko je."""
+    for kind, field, prefix, needed in (
+        ("pismo", "tresc", "ocr", _needs_ocr_pismo),
+        ("odpowiedz", "tresc_odpowiedzi", "ocr_odpowiedz", _needs_ocr_odpowiedz),
+    ):
+        if needed(doc) and bool(doc.get(prefix + "_review")) == (mode == "review"):
+            yield kind, field, prefix
+
+
+def select_ocr(documents, scope_ids, limit, mode):
+    from . import wsad
+    busy = wsad.pending_ids()
+    waiting = [d for d in documents if d["id"] not in busy
+               and (scope_ids is None or d["id"] in scope_ids)
+               and any(_attachments(d, mode))]
+    waiting.sort(key=lambda d: (-d.get("ocr_retries", 0), kluby.iso_date(d.get("data")) or "",
+                                d["id"]), reverse=True)
+    return {d["id"] for d in waiting[:limit]}
+
+
+def _process_ocr(catalog, ids, mode, checkpoint):
+    if ids and mode == "local":
+        ocr.check_local()
+    changed = set()
+    for i, key in enumerate(sorted(ids), 1):
+        doc = catalog[key]
+        for kind, field, prefix in _attachments(doc, mode):
+            pdf = doc["pdf_" + kind + "_url"]
+            if mode == "review":
+                # Zatrzymaj partię po błędzie API i zachowaj wcześniejsze wyniki.
+                try:
+                    text = ocr._ocr_mistral(pdf)
+                    if not text.strip():
+                        raise RuntimeError("Pusty wynik Mistral OCR")
+                except Exception:
+                    checkpoint()
+                    raise
+                engine, quality = "mistral-ocr", ocr.ocr_quality(text)
+            else:
+                try:
+                    text, engine, quality = ocr.document_text(
+                        pdf, doc.get("docx_" + kind + "_url"), local_only=True)
+                except Exception as error:
+                    doc["ocr_retries"] = doc.get("ocr_retries", 0) + 1
+                    print("  ! OCR %s %s: %s" % (key, kind, error))
+                    continue
+            doc[prefix + "_engine"] = engine
+            doc[prefix + "_quality"] = quality
+            if engine == "tesseract" and ocr.needs_review(text):
+                doc[prefix + "_review"] = True
+                continue
+            doc[field] = text
+            doc.pop(prefix + "_review", None)
+            changed.add(key)
+        if not any(_attachments(doc, mode)):
+            doc.pop("ocr_retries", None)
+        if i % CHECKPOINT_EVERY == 0:
+            checkpoint()
+    return changed
 
 
 def _ocr_documents(catalog: dict, paid_ids: set, checkpoint=None) -> None:
@@ -260,6 +327,8 @@ def write_review(documents: list, today: str, failed: list = None) -> str:
 
 def _main() -> None:
     parser = argparse.ArgumentParser(description="Aktualizacja danych: interpelacje Rady m.st. Warszawy")
+    parser.add_argument("--mode", choices=("local", "review", "api"), default="local",
+                        help="local: bez API, review: tylko słabe skany, api: dawny tryb z modelem")
     parser.add_argument("--full", action="store_true", help="pelny reskan stron szczegolow")
     parser.add_argument("--no-ocr", action="store_true", help="pomin OCR skanow")
     parser.add_argument("--no-llm", action="store_true", help="pomin model jezykowy (tagi, miejsca, podsumowania)")
@@ -267,7 +336,7 @@ def _main() -> None:
     parser.add_argument("--max-docs", type=int, default=None,
                         help="limit dokumentow z BIP (proba); OCR i model tylko dla nich")
     parser.add_argument("--max-process", type=int, default=None,
-                        help="najwyzej tyle pism z platnym OCR/modelem w tym przebiegu (reszta w kolejnych)")
+                        help="najwyzej tyle pism z OCR/modelem w tym przebiegu (reszta w kolejnych)")
     parser.add_argument("--plan", action="store_true",
                         help="tylko pokaz, ile PDF-ow pojdzie do OCR i ile pism do modelu (bez kosztow)")
     parser.add_argument("--build-only", action="store_true", help="tylko przebudowa stron (bez BIP)")
@@ -294,7 +363,14 @@ def _main() -> None:
     radni = load_radni()
     clubs_cfg = kluby.load_clubs()
     radni_cfg = kluby.load_radni()
-    use_llm = not args.no_llm and llm.available()
+    if args.max_process is not None and args.max_process < 1:
+        parser.error("--max-process musi być dodatni")
+    if args.mode != "local" and not args.plan and not args.build_only:
+        if args.max_process is None:
+            parser.error("Dla API podaj limit --max-process")
+        if args.mode == "review" and not ocr.mistral_available():
+            parser.error("Brak MISTRAL_API_KEY")
+    use_llm = args.mode == "api" and not args.no_llm and llm.available()
 
     if args.refresh_geo:
         gazetteer.refresh()
@@ -330,12 +406,20 @@ def _main() -> None:
     # zakres płatnej pracy: próbka (--max-docs) -> tylko pisma z próbki
     scope_ids = {entry["id"] for entry in listing} if args.max_docs else None
 
+    def choose(rows):
+        if args.mode == "api":
+            return select_paid(rows, scope_ids, args.max_process, not args.no_geo, since)
+        # --nowsze-niz-dni ogranicza płatny model, nie lokalne uzupełnianie archiwum.
+        return select_ocr(rows, scope_ids, args.max_process, args.mode)
+
     if args.plan:
         known = list(catalog.values())
         new = [e for e in listing if e["id"] not in catalog]
-        plan = paid_plan(known, select_paid(known, scope_ids, args.max_process, not args.no_geo, since), not args.no_geo)
+        plan = paid_plan(known, choose(known), not args.no_geo)
+        if not use_llm:
+            plan["do_modelu"] = 0
         print("PLAN (bez kosztow): nowych pism z BIP: %d (ich PDF-y dojda do OCR)" % len(new))
-        print("  z bazy: pism z platnym etapem: %(pisma)d, OCR pism: %(ocr_pism)d, "
+        print("  z bazy: pism w partii: %(pisma)d, OCR pism: %(ocr_pism)d, "
               "OCR odpowiedzi: %(ocr_odpowiedzi)d, do modelu: %(do_modelu)d" % plan)
         print("  model: %s" % (llm.provider() if use_llm else "wylaczony"))
         return
@@ -367,15 +451,20 @@ def _main() -> None:
             fields["typ"] = entry["typ"]
         catalog[entry["id"]] = _merge(existing, fields, today)
         refreshed_ids.append(entry["id"])
+        if len(refreshed_ids) % 50 == 0:
+            save_documents(list(catalog.values()))
         print("+ %s: %s" % (entry["id"], fields.get("temat") or "?"))
 
     documents = list(catalog.values())
     for document in documents:
         kluby.assign(document, clubs_cfg, radni_cfg)
 
-    paid_ids = select_paid(documents, scope_ids, args.max_process, not args.no_geo, since)
+    paid_ids = choose(documents)
     plan = paid_plan(documents, paid_ids, not args.no_geo)
-    print("Platny etap: %(pisma)d pism, OCR pism: %(ocr_pism)d, OCR odpowiedzi: %(ocr_odpowiedzi)d, "
+    if not use_llm:
+        plan["do_modelu"] = 0
+    print("Tryb: %s" % args.mode)
+    print("Partia: %(pisma)d pism, OCR pism: %(ocr_pism)d, OCR odpowiedzi: %(ocr_odpowiedzi)d, "
           "do modelu: %(do_modelu)d" % plan, flush=True)
 
     def checkpoint():
@@ -384,7 +473,13 @@ def _main() -> None:
         print("  (zapisano stan)", flush=True)
 
     if not args.no_ocr:
-        _ocr_documents(catalog, paid_ids, checkpoint)
+        checkpoint()
+        if args.mode == "api":
+            _ocr_documents(catalog, paid_ids, checkpoint)
+        else:
+            changed = _process_ocr(catalog, paid_ids, args.mode, checkpoint)
+            refreshed_ids.extend(changed.difference(refreshed_ids))
+            print("Do weryfikacji OCR: %d pism" % len(select_ocr(documents, None, None, "review")))
         checkpoint()
 
     for document in documents:
@@ -416,7 +511,7 @@ def _main() -> None:
         "- nowych/pobranych w tym przebiegu: %d\n"
         "- slaby OCR (do kontroli): %d\n"
         "- model jezykowy: %s\n\n"
-        % (len(documents), answered, len(refreshed_ids), len(weak), llm.provider())
+        % (len(documents), answered, len(refreshed_ids), len(weak), llm.provider() if use_llm else "wyłączony")
     ) + review.split("## Nierozpoznane")[0]
     print(report)
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
