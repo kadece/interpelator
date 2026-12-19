@@ -3887,7 +3887,92 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "folta-anna-interpelacja-nr-708",
-"updated": "2026-12-18T03:31:31"
+"updated": "2026-12-19T08:06:29",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/708_AFolta.pdf/5ded442c-d810-ea2f-a74d-69e6d9403704?t=1792399986023",
+"pdf_pismo_nazwa": "708_AFolta.pdf",
+"radni": [
+"Folta Anna"
+],
+"tresc": "UD-IX-NOR-RD.0003.48.2026\n\nnr rej. 408\n\nWarszawa, 13 października 2026 r.\n\n**Anna Folta**\n**Radna Dzielnicy Śródmieście**\n\n**Szanowny Pan**\n**Aleksander Ferens**\n**Burmistrz Dzielnicy Śródmieście**\n**M. St. Warszawy**\nZa pośrednictwem Przewodniczącego\nRady Dzielnicy Pana Marcina Rolnika\n\n### **Interpelacja w sprawie zakazu wjazdu dla motocykli w rejonie ul. Tamka**\n\nJako radna otrzymuje liczne prośby o interwencję od mieszkańców rejonu ul. Tamka dotyczące nocnego hałasu generowanego przez samochody i motocykle z ekstremalnie głośnym układem wydechowym. Problem dotyczy nocnych rajdów i celowego hałasowania. Na przekazanych mi nagraniach widać m.in. grupy motocyklistów, jeżdżących nocą w górę i w dół, także slalomem pomiędzy samochodami, z „piłowaniem” silnika, ulicą Tamka na stromym odcinku od ul. Topiel do ul. Kopernika, a następnie Kopernika i dalej Świętokrzyską, obok szpitala dziecięcego. Ryk silników jest zatrważający. Mieszkańcy informują o hałasie ponad 100 dB, mierzonym na górnych piętrach budynków mieszkalnych. Ulica Tamka, stanowiąca stromy wąski kanion pośrodku starej zabudowy, stała się niestety ulubionym „torem wyścigowym” dla motocyklistów. Układ ulicy Tamka na jej odcinku pomiędzy ul. Topiel a Kopernika tworzy tzw. kanion akustyczny, który wzmacnia dźwięk. Ekstremalnie głośne przejazdy motocykli odbywają się głównie w nocy, pozbawiając mieszkańców możliwości snu i odpoczynku. Dotarły też do mnie sygnały od rodziców pacjentów i członków personelu miejskiego szpitala dziecięcego przy ul. Kopernika, że ryk silników jest mocno słyszalny także w szpitalu i stanowi problem.\n\nStołeczna Komenda Policji była wielokrotnie informowana o problemie na Tamce przeze mnie w interpelacjach i przez mieszkańców podczas Komisji Bezpieczeństwa Rady Dzielnicy Śródmieście, z prośbą o interwencje w tym miejscu, ale niestety do tej pory mieszkańcy nie odnotowali żadnej poprawy sytuacji.\n\nSami mieszkańcy składali też w ostatnich latach do władz M. St. Warszawy wnioski i petycje o wprowadzenie w ciągu ul. Tamka, Kopernika i Świętokrzyska, w tym obok szpitala dziecięcego, zakazu wjazdu dla motocykli (co najmniej w porze nocnej). Odpowiedzi, jakie otrzymali, były pozytywne, jednak zakaz nie został wprowadzony.\n\nW związku z tym chciałabym za pośrednictwem Pana Burmistrza skierować następujące pytanie do Dyrektora Biura Zarządzania Ruchem Drogowym Pana Michała Lejka oraz Dyrektora Zarządu Dróg Miejskich Pana Łukasza Puchalskiego: czy jest możliwe pilne wprowadzenie zakazu wjazdu dla motocykli w ciągu ulic Tamka (pomiędzy ul. Topiel a Kopernika), Kopernika i Świętokrzyska w pobliżu szpitala dziecięcego przy ul. Kopernika? Czy mogliby Panowie zaproponować jeszcze inne rozwiązania ww. problemu hałasu i zagrożeń dla bezpieczeństwa ruchu drogowego, które dotyczyłyby także samochodów urządzających sobie rajdy na tych ulicach?\n\nZ wyrazami szacunku",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.87,
+"podsumowanie_pismo": "Radna pyta, czy możliwe jest pilne wprowadzenie zakazu wjazdu dla motocykli w ciągu ulic Tamka (pomiędzy ul. Topiel a Kopernika), Kopernika i Świętokrzskiej w pobliżu szpitala dziecięcego, oraz czy zaproponowane zostały inne rozwiązania problemu hałasu i zagrożeń dla bezpieczeństwa ruchu drogowego.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Tamka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kopernika"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Świętokrzyska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Tamka",
+"ulica2": "Topiel"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Tamka",
+"ulica2": "Kopernika"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "4f93d1e3074e",
+"lokalizacje": [
+{
+"nazwa": "Tamka",
+"lat": 52.237448,
+"lon": 21.026374,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Mikołaja Kopernika",
+"lat": 52.236732,
+"lon": 21.020574,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Świętokrzyska",
+"lat": 52.234769,
+"lon": 21.006431,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Tamka / Topiel",
+"lat": 52.237353,
+"lon": 21.026066,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Tamka / Mikołaja Kopernika",
+"lat": 52.236446,
+"lon": 21.020591,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -3899,7 +3984,38 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-18",
 "slug": "suchecki-krystian-interpelacja-nr-707",
-"updated": "2026-12-18T03:31:31"
+"updated": "2026-12-19T08:05:16",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/707_KSuchecki.pdf/d79ecfaa-dad7-46dc-6a75-836541aa5738?t=1792399982505",
+"pdf_pismo_nazwa": "707_KSuchecki.pdf",
+"radni": [
+"Suchecki Krystian"
+],
+"tresc": "Krystian Sudecki\nRadny Dzielny Śródmieście\nm.st. Warszawy\n\nWarszawa, 14.10.2026\n\nUD-IX-WOR-RD.0003.47.2016\nnr rej. 707\nURZĄD m.st. WARSZAWY\nUrząd Dzielnicy Śródmieście\nWydział Otwarty Płat i Aspekty dla Dzielnicy Śródmieście\n2026-10-14\nl.dz.\n\nSzanowny Pan\nAleksander Forens\nBurmista Dzielny Śródmieście\nm.st. Warszawy\n\nInterpelacja\nnr 41 w kadencji 2024-2029\n\nSzanowny Panie Rumistów,\n\nw związku z nagminnym poruszeniem się po terenie\nDzielnicy Śródmieście pojazdów elektrycznych rozwijających\nznaczne prędkości na ciągach pieszych, drogach dla rowerów oraz\ndrogach z pojazdami, zwanym się z prośbą o przedstawienie informacji\no działaniach podejmowanych w tej sprawie przez Policję\noraz Straż Miejska.\n\nProblem dotyczy m.in. pojazdów określonych potocznie jako „surowy”\noraz inicjencyi ciekawiczne. Istnieje potreba ustalenia, czy pojazdy\nte spełniają wymagania właściwe dla obowiązujących przepisów\no małym drogowym\n\nW związku z powyższym proszą o udzielenie odpowiedzi\nna następujące pytania, za okres od 1 stycznia do 30 września\n2026 r.:\n\n1. Ile przeprowadzono kontroli i interwencji, ile stwierdzono namysłów\nprepisów oraz ile nabożono mandatów, zastosowano powyżej i\nskierowano wniosków o nabożenie do rędu?\n\n2. He pojazdou zabezpieczono lub uzyazono z ruchu z pododu podejnenia niespetniania wymagan technicydi i formalnydl?\n3. He interenego myukuto z dziatani wizanydu Poligi lub Starykugbej a ile ze zglosnen?\n4. W jakim wielu byy osdy n latnydu stnierdzo, ze ide pojazd lub sposio jazdy numra prepiy o muh drogonyn?\n\nZ poważaniem\nKrystian Sudecki",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.82,
+"podsumowanie_pismo": "Radny pyta o działania podejmowane przez Policję i Straż Miejską wobec poruszania się po terenie dzielnicy pojazdów elektrycznych rozwijających znaczne prędkości na ciągach pieszych, drogach dla rowerów oraz drogach z pojazdami, w tym pojazdów określonych jako „scootery” i hulajnogi elektryczne.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "415b753a3cea",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -3911,7 +4027,38 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "suchecki-krystian-interpelacja-nr-706",
-"updated": "2026-12-18T03:31:31"
+"updated": "2026-12-19T08:05:24",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/706_KSuchecki.pdf/ae8dd7be-b23f-2296-c35a-015476838dbf?t=1792399979514",
+"pdf_pismo_nazwa": "706_KSuchecki.pdf",
+"radni": [
+"Suchecki Krystian"
+],
+"tresc": "Krystian Sudecki\nRadny Dzielnicy Słodmieście\nm.st. Warszawy\n\nWarszawa, 14.10.2026\n\nUD-IX-NOR-RD.0003.46.2026\nnr rej. 406\n\n![img-0.jpeg](img-0.jpeg)\n\nSzanowny Pan\nAleksander Ferens\nBurmistrz Dzielnicy Słodmieście\nm.st. Warszawy\n\n# Interpelacja\n\nnr 42 w kadencji 2024-2025\n\nSzanowny Panie Burmistrz\n\nZawiadam się z prośbą o predatamienie informacji dotyczących\nsłodni nielegalnego graffiti derastującego elewacje kamienic, bliskich\nmierskowych i budynków użyteczności publicznej na terenie\nDzielnicy Słodmieście oraz działani potęjnowanych w celu\npreci-działania temu zjawisku.\n\nProszę o odponieść na następujące pytania:\n\n1. Ile interwencji z własnej inicjatywy wyhodną Policją i Stasi\nMiejską w latach 2023, 2024, 2025 i 2026 (do prężenia)\noraz ile osób ukarano lub skierowano prężne nim wnioski\ndo sądu o ukońcie?\n\n2. Ile interwencji po zgłoszeniu przez Śniadków wyhodną Policją i\nStasi Miejską w latach 2023, 2024, 2025 i 2026 (do prężenia)\noraz ile osób ukarano lub skierowano wnioski do sądu?\n\n3. Jakie koszty pomiędzy już miasto Warszawa na usuwanie\nnielegalnego graffiti z przetem publicznej i miejskich\nobiectów w Dzielnej Śródmieście w latach 2023, 2024,\n2025 ; 2026 (do arêcia)?\n\nZ powrotem\nKrystian Sudecki",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.75,
+"podsumowanie_pismo": "Radny pyta o liczbę interwencji Policji i Straży Miejskiej w latach 2023–2026 (zarówno z inicjatywy służb, jak i na zgłoszenia mieszkańców) dotyczących nielegalnego graffiti na terenie dzielnicy oraz liczbę ukaranych osób lub skierowanych wniosków do sądu. Pyta także o koszty usuwania graffiti z obiektów publicznych i miejskich w latach 2023–2026.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "08efade91841",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -3919,11 +4066,42 @@
 "data": "2026-10-15",
 "temat": "programu przedszkoli parkowych",
 "radny": "Zimmermann Julia",
-"klub": "",
+"klub": "-",
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "zimmermann-julia-interpelacja-nr-705",
-"updated": "2026-12-18T03:31:31"
+"updated": "2026-12-19T08:04:55",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/705_JZimmermann.pdf/8be4e0fc-e78e-e6c3-5000-828d23472f2a?t=1792399975214",
+"pdf_pismo_nazwa": "705_JZimmermann.pdf",
+"radni": [
+"Zimmermann Julia"
+],
+"tresc": "UD-IX-NOR-RD. 0003. 45. 2026\nnr rej. 405\n\n**Julia Zimmermann**\nradna dzielnicy Śródmieście\nm.st. Warszawy\nklub radnych\nRazem, Miasto Jest Nasze i Wspólne Jutro\n\nWarszawa, 14 października 2026 r.\n\n**Szanowny Pan**\n**Aleksander Ferens**\n**Burmistrz Dzielnicy Śródmieście**\n**m.st. Warszawy**\nza pośrednictwem\n**Pana**\n**Marcina Rolnika**\n**Przewodniczącego Rady Dzielnicy**\n**Śródmieście m. st. Warszawy**\n\n## INTERPELACJA\nw sprawie programu przedszkoli parkowych\n\nW związku z informacjami przekazywanymi przez Pana Burmistrza Aleksandra Ferensa na posiedzeniach Komisji Oświaty na temat programu przedszkoli parkowych, zwracam się z prośbą o odpowiedź na poniższe pytania:\n\n1. Jakie były kryteria dołączenia placówek do programu?\n2. Które placówki do niego dołączyły?\n3. Czy istnieją placówki, które spełniają kryteria, ale nie dołączyły do programu?\n4. Jakie działania podjęto do tej pory w ramach programu?\n\nZ wyrazami szacunku",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.83,
+"podsumowanie_pismo": "Radna pyta o kryteria włączenia placówek do programu przedszkoli parkowych, listę placówek objętych programem, informację o placówkach spełniających kryteria, które nie zostały objęte programem, oraz podjęte dotychczas działania w ramach programu.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "4c0fd3277bff",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -3935,7 +4113,80 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "zimmermann-julia-interpelacja-nr-704",
-"updated": "2026-12-18T03:31:31"
+"updated": "2026-12-19T08:05:03",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/704_JZimmermann.pdf/2defb2e3-94d0-713d-b058-ed14d1bbcc3d?t=1792399972571",
+"pdf_pismo_nazwa": "704_JZimmermann.pdf",
+"radni": [
+"Zimmermann Julia"
+],
+"tresc": "UD-IX-NOR-RD. 0003.44.2026\npr rej. 704\n\n**Julia Zimmermann**\nradna dzielnicy Śródmieście\nm.st. Warszawy\nklub radnych\nRazem, Miasto Jest Nasze i Wspólne Jutro\n\nWarszawa, 14 października 2026 r.\n\n**Szanowny Pan**\n**Aleksander Ferens**\n**Burmistrz Dzielnicy Śródmieście**\n**m.st. Warszawy**\nza pośrednictwem\n**Pana**\n**Marcina Rolnika**\n**Przewodniczącego Rady Dzielnicy**\n**Śródmieście m. st. Warszawy**\n\n## **INTERPELACJA**\n**w sprawie zmiany trasy linii 171**\n\nW związku z planami kolejnej zmiany trasy linii 171 przez ZTM w wyniku przedłużania drugiej linii metra i uwagami zgłaszanymi przez mieszkańców, proszę o ponowne rozpatrzenie możliwości utrzymania skróconej trasy linii 171 (chodzi o odcinek między Torwarem a placem Bankowym) lub wydłużenie np. linii 108.\n\nLinia 171 przy swoim obecnym przebiegu, mimo rzadkiego kursowania, stanowi bardzo istotny łącznik między Powiślem a placem Bankowym. Jest on szczególnie ważny dla osób z niepełnosprawnościami - dorosłych i dzieci - oraz ich opiekunów. To właśnie w bezpośredniej okolicy placu Bankowego znajdują się bowiem m. in. Stołeczne Centrum Osoby Niepełnosprawnej, Zespół Szkół Specjalnych przy ul. Elektoralnej czy Przedszkole nr 38 na Placu Bankowym (w ramach zmian organizacyjnych w tym roku przemianowane z integracyjnego na specjalne).\n\nZ uwag mieszkańców wiem, że niestety, zgłaszane przez nich do ZTM uwagi odnośnie generowanych przez proponowane zmiany utrudnień zbywane są twierdzeniem, że \"można się przesiąść\". Uderza w tym brak wrażliwości na fakt, że dla osób z niepełnosprawnością ruchową przesiadki mogą być wyzwaniem znacznie większym niż dla \"przeciętnego\" użytkownika transportu miejskiego wg wizji ZTM.\n\nApeluję również do Pana Burmistrza Ferensa o wsparcie mieszkańców w walce o zachowanie bezpośrednich połączeń między Powiślem a Placem Bankowym.\n\nZ wyrazami szacunku",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.84,
+"podsumowanie_pismo": "Radna pyta o ponowne rozpatrzenie możliwości utrzymania skróconej trasy linii 171 między Torwarem a placem Bankowym lub wydłużenia linii 108, wskazując na jej znaczenie dla osób z niepełnosprawnościami korzystających z placówek w okolicy placu Bankowego.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał wniosek do Zarządu Transportu Miejskiego w celu ponownego rozpatrzenia trasy linii 171.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Plac Bankowy"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Elektoralna"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Stołeczne Centrum Osoby Niepełnosprawnej"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Elektoralna",
+"nazwa": "Zespół Szkół Specjalnych"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Plac Bankowy",
+"nazwa": "Przedszkole nr 38"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "483ba642479c",
+"lokalizacje": [
+{
+"nazwa": "Plac Bankowy",
+"lat": 52.243204,
+"lon": 21.002208,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Elektoralna",
+"lat": 52.240254,
+"lon": 20.997723,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przedszkole Integracyjne nr 38",
+"lat": 52.242357,
+"lon": 21.000576,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznany obiekt: Stołeczne Centrum Osoby Niepełnosprawnej"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -3947,7 +4198,90 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "zimmermann-julia-interpelacja-nr-703",
-"updated": "2026-12-18T03:31:31"
+"updated": "2026-12-19T08:05:10",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/703_JZimmermann.pdf/47ad3bd6-52a3-418b-0cf8-ccfb13b0362a?t=1792399969611",
+"pdf_pismo_nazwa": "703_JZimmermann.pdf",
+"radni": [
+"Zimmermann Julia"
+],
+"tresc": "UD-IX-NOR-RD.0003.43.2026\n\nnr rej. 703\n\n**Julia Zimmermann**\n\nradna dzielnicy Śródmieście\n\nm.st. Warszawy\n\nklub radnych\n\nRazem, Miasto Jest Nasze i Wspólne Jutro\n\nWarszawa, 14 października 2026 r.\n\n**Szanowny Pan**\n\n**Aleksander Ferens**\n\n**Burmistrz Dzielnicy Śródmieście**\n\n**m.st. Warszawy**\n\nza pośrednictwem\n\n**Pana**\n\n**Marcina Rolnika**\n\n**Przewodniczącego Rady Dzielnicy**\n\n**Śródmieście m. st. Warszawy**\n\n## INTERPELACJA\n\n**w sprawie sytuacji osób zatrudnionych w zlikwidowanych przedszkolach**\n\nW związku z likwidacją z końcem roku szkolnego 2025/2026 przedszkoli nr nr 30 \"Zielona Łódeczka\" przy ul. Rozbrat 10/14, nr 32 przy ul. Nowogrodzkiej 17, nr 34 przy ul. Emilii Plater 25, nr 36 \"Odkrywcy Nowego Świata\" przy ul. Nowy Świat 41A oraz informacjami przekazywanymi przez władze dzielnicy i miejskie odnośnie zatrudnienia dla osób pracujących w tych placówkach, uprzejmie proszę o odpowiedź na poniższe pytania:\n\n1. Jaka część z dotychczas zatrudnionej kadry pedagogicznej znalazła podjęła pracę w innych placówkach publicznych w dzielnicy Śródmieście (proszę o odpowiedź z podziałem na placówki)?\n2. Jaka część z pozostałych osób zatrudnionych w tych przedszkolach podjęła pracę w placówkach publicznych na terenie dzielnicy Śródmieście (proszę o odpowiedź z podziałem na placówki)?\n3. Ile wyniosły odprawy wypłacane pracownikom likwidowanych przedszkoli?\n\nZ wyrazami szacunku",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.79,
+"podsumowanie_pismo": "Radna pyta o liczbę osób z kadry pedagogicznej i pozostałych pracowników zlikwidowanych przedszkoli, którzy podjęli pracę w innych placówkach publicznych na terenie dzielnicy Śródmieście, z podziałem na placówki, oraz o wysokość wypłaconych odpraw.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na pismo.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Rozbrat",
+"numer": "10/14",
+"nazwa": "Przedszkole nr 30 \"Zielona Łódeczka\""
+},
+{
+"rodzaj": "adres",
+"ulica": "Nowogrodzka",
+"numer": "17"
+},
+{
+"rodzaj": "adres",
+"ulica": "Emilii Plater",
+"numer": "25"
+},
+{
+"rodzaj": "adres",
+"ulica": "Nowy Świat",
+"numer": "41A"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "1c58f0dd8a2a",
+"lokalizacje": [
+{
+"nazwa": "Przedszkole nr 30 \"Zielona Łódeczka\"",
+"lat": 52.22301,
+"lon": 21.035614,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Nowogrodzka 17",
+"lat": 52.229481,
+"lon": 21.016243,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Emilii Plater 25",
+"lat": 52.225282,
+"lon": 21.006878,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Nowy Świat 41A",
+"lat": 52.234467,
+"lon": 21.018101,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -3959,7 +4293,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-27",
 "slug": "gorski-krzysztof-interpelacja-nr-702",
-"updated": "2026-12-18T03:31:31"
+"updated": "2026-12-19T08:05:31",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/702_KG%C3%B3rski.pdf/0014d4bf-2cb5-3be6-9bb5-4d26df7605e8?t=1792399966545",
+"pdf_pismo_nazwa": "702_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-NOR-RD. 0003. 48. 2026\n\nnr rej. 402\n\nWarszawa, 11.10.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrzów,\n\nZwracam się z prośbą o podanie konkretnych i wiążących informacji dotyczących tego jak ma wyglądać realizacja planu władz Miasta st.Warszawy jeśli chodzi o projekt „Historycznego Centrum Warszawy”. Chciałbym spytać, w jakim horyzoncie czasowym projekt ten będzie realizowany. Wiemy, że projekt dotyczyć ma Starego i Nowego Miasta oraz Mariensztatu.\n\nCzy powyższe plany związane będą z remontami kamienic, nową organizacją ruchu, parkingami, nowa zieleni czy też nowym oświetleniem.\n\nMieszkańcy tego obszaru zaniepokojeni są brakiem wiedzy nt. planów związanych z wyżej wymienionym przedsięwzięciem.",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.87,
+"podsumowanie_pismo": "Radny pyta o konkretne i wiążące informacje dotyczące sposobu realizacji projektu \"Historyczne Centrum Warszawy\", w tym horyzontu czasowego, zakresu prac (remonty kamienic, organizacja ruchu, parkingi, zieleń, oświetlenie) oraz planów dla Starego i Nowego Miasta oraz Mariensztatu.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Stare Miasto"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Nowe Miasto"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Mariensztat"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "7b93bf18639e",
+"lokalizacje": [
+{
+"nazwa": "Mariensztat",
+"lat": 52.246106,
+"lon": 21.016556,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -3971,7 +4352,46 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-18",
 "slug": "gorski-krzysztof-interpelacja-nr-701",
-"updated": "2026-12-18T03:31:31"
+"updated": "2026-12-19T08:05:37",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/701_KG%C3%B3rski.pdf/1e5eef8e-ba3f-064e-59f7-522acefeefa7?t=1792399963056",
+"pdf_pismo_nazwa": "701_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-K-NOR-RD.0003.41.2026\n\nnr rej. 701\n\nWarszawa, 13.10.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzacowy Panie Bartelskim,\n\nPo kolejnych „zawirowaniach” związanych z budową stadionu KSP Polonia przy ulicy Konwiktorskiej, po niewpłynię ciu ofert związanych z budową stadionu w formule partnerstwa prywatno-publicznego oraz po informacjach, że władze Miasta mają jakiś plan zapasowy, chciałbym dopytać jaki to plan. Przez wiele lat mimo kolejnych koncepcji, planów i obietnic na ul. Konwiktorskiej stadionu nie ma. Powstają nowe inwestycje deweloperskie, natomiast Polonia nie może doczekać się swojego stadionu. W sercu Warszawy, jeden z najbardziej zasłużonych polskich Klubów sportowych wciąż musi grać na stadionie substandardowym. Myślę, że sytuacja ta stanowi powód do wielkiego wstydu stołecznych władz.",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.91,
+"podsumowanie_pismo": "Radny pyta o dalsze plany związane z budową stadionu KS Polonia przy ulicy Konwiktorskiej, w tym o ewentualny plan zapasowy władz miasta po niewpłynięciu ofert w formule partnerstwa prywatno-publicznego.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Konwiktorska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "d1334aa39038",
+"lokalizacje": [
+{
+"nazwa": "Konwiktorska",
+"lat": 52.254661,
+"lon": 21.002305,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -3983,7 +4403,46 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "gorski-krzysztof-interpelacja-nr-700",
-"updated": "2026-12-18T03:31:33"
+"updated": "2026-12-19T08:05:43",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/700_KG%C3%B3rski.pdf/18c94d75-1758-209b-2642-7edb46605fd8?t=1792399960119",
+"pdf_pismo_nazwa": "700_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-NOR-RD. 0003. 40. 2026\nnr rej. 700\n\nWarszawa, 13.10.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrzów\n\nZwracam się z w imieniu mieszkańców Mariensztatu o umieszczenie na tabliczkach Systemu Informacji Miejskiej (chodzi o miejski system nazewnictwa), nazwy Mariensztat. Mieszkańcy zwracają uwagę, że aktualnie widniejąca informacja o tym, że jest to Powiśle, nie odpowiada stanowi rzeczywistemu.\n\nz poważaniem,",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.82,
+"podsumowanie_pismo": "Radny wnioskuje o zastąpienie na tabliczkach Miejskiego Systemu Informacji nazwy \"Powiśle\" nazwą \"Mariensztat\", wskazując, że obecna nazwa nie odpowiada stanowi faktycznemu.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Mariensztat"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "c216335c625c",
+"lokalizacje": [
+{
+"nazwa": "Mariensztat",
+"lat": 52.246106,
+"lon": 21.016556,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -3995,7 +4454,44 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-18",
 "slug": "gorski-krzysztof-interpelacja-nr-699",
-"updated": "2026-12-18T03:31:33"
+"updated": "2026-12-19T08:05:49",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/699_KG%C3%B3rski.pdf/f58e7384-8512-de5b-8793-2a7ee5c4159a?t=1792399953750",
+"pdf_pismo_nazwa": "699_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-NOR-RD. 0003. 39. 2026\n\nnr rej. 699\n\nWarszawa, 13.10.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrzu,\n\nChciałbym zapytać, ponieważ minęło już sporo czasu, jaka jest reakcja władz Miasta w odniesieniu do przyjętych przez radę Dzielnicy Śródmieście uchwał i stanowisk w następujących sprawach. Chodzi o kwestię związaną z fizycznym oznakowaniem miejsc schronienia na wypadek wojny oraz o reakcje władz na postulat i zalecenie mówiące o potrzebie uwzględnienia głosu mieszkańców Osiedla Centrum naszej Dzielnicy jeśli chodzi o wypracowywanie zasad ruchu, parkowania i kwestii logistycznych na tym obszarze.\n\nz prosiem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.82,
+"podsumowanie_pismo": "Radny pyta o reakcję władz Miasta na przyjęte przez Radę Dzielnicy Śródmieście uchwały dotyczące fizycznego oznakowania miejsc schronienia oraz o stanowisko w sprawie uwzględnienia głosu mieszkańców Osiedla Centrum przy ustalaniu zasad ruchu, parkowania i kwestii logistycznych na tym obszarze.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Osiedle Centrum"
+},
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "49ab00c6b294",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Osiedle Centrum"
+],
+"dzielnice_tekst": [
+"Śródmieście"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -4007,7 +4503,46 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-27",
 "slug": "gorski-krzysztof-interpelacja-nr-698",
-"updated": "2026-12-18T03:31:33"
+"updated": "2026-12-19T08:05:56",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/698_KG%C3%B3rski.pdf/53598380-1399-fded-2bfa-5aaf755ae014?t=1792399950503",
+"pdf_pismo_nazwa": "698_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-WOR-RD.0003.38.2026\nnr rej. 638\n\nWarszawa, 13.10.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrzów,\n\nChciałbym zapytać, czy przy okazji planów związanych z pracami nad rewitalizacją Historycznego Centrum Warszawy, gdzie najprawdopodobniej jako pierwsze poddane temu procesowi będzie Osiedle Mariensztat, mieszkańcy pytają czy mogą liczyć na remonty znajdujących się tam w złym stanie technicznym budynków. Chodzi tu o wiele znajdujących się na Mariensztacie kamienic oraz piwnic i fundamentów, mieszkańcy zwracają uwagę, że część z nich jest w tak złym stanie, że grozi to nawet katastrofa budowlaną.\n\nz prosiem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.88,
+"podsumowanie_pismo": "Radny pyta, czy w ramach rewitalizacji Historycznego Centrum Warszawy, która obejmie Osiedle Mariensztat, planowane są remonty kamienic oraz piwnic i fundamentów budynków znajdujących się w złym stanie technicznym, w tym zagrożonych katastrofą budowlaną.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Mariensztat"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "2ea28a6d0f06",
+"lokalizacje": [
+{
+"nazwa": "Mariensztat",
+"lat": 52.246106,
+"lon": 21.016556,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -4019,7 +4554,60 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "gorski-krzysztof-interpelacja-nr-697",
-"updated": "2026-12-18T03:31:33"
+"updated": "2026-12-19T08:06:02",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/697_KG%C3%B3rski.pdf/cedb99f0-55f3-7774-01f8-97393168bcdc?t=1792399946554",
+"pdf_pismo_nazwa": "697_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IK-NOR-RD. 0003. 37. 2026\nnr rej. 697\n\nWarszawa, 13.10.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrzów,\nMieszkańcy z obszaru Starego i Nowego Miasta, ponownie zobligowali mnie do\nkonieczności zadania pytania o przyszłość północnego, przylegającdgo do ulicy\nSŁOnimskiego odcinka ulicy Bonifraterskiej. Od blisko 2-ch dekad ulica ta jest\nwyłączona z ruchu, nie są tu czynione żadne nie tylko prace remontowe czy\nkonserwatorskie, od lat nie ma równie,z żadnych badań ani archeologiczno-\nhistorycznych prac czy zabezpieczeń tego odcinka tej ulicy.\n\nPytanie dotyczy tego, czy władze Miasta zamierzają już na zawsze zachować\nistniejącą w tym miejscu „prowizorkę”?\n\nz założeniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.89,
+"podsumowanie_pismo": "Radny pyta o plany dotyczące przyszłości północnego odcinka ul. Bonifraterskiej, który od dwóch dekad jest wyłączony z ruchu, nie poddawany remontom ani badaniom archeologiczno-historycznym, oraz czy władze miasta zamierzają utrzymać obecny stan.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Bonifraterska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Słonimskiego"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Stare Miasto"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Nowe Miasto"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "a1f5d3808428",
+"lokalizacje": [
+{
+"nazwa": "Bonifraterska",
+"lat": 52.253616,
+"lon": 21.000072,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Słonimskiego"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -4031,7 +4619,47 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-17",
 "slug": "gorski-krzysztof-interpelacja-nr-696",
-"updated": "2026-12-18T03:31:33"
+"updated": "2026-12-19T08:06:08",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/696_KG%C3%B3rski.pdf/de63769c-573e-ce47-c843-119d2f134384?t=1792399942943",
+"pdf_pismo_nazwa": "696_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-NUR-RD. 0003. 36. 2026\n\nnr rej. 636\n\nWarszawa, 13.10.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrzów,\n\nPo raz kolejny zwracam się z prośbą o uporządkowanie Skweru przy ul. Niżyńskiego róg Traugutta. W tym niezwykle reprezentacyjnym miejscu naszego Miasta rosną chaszcze a teren jest nieuporządkowany i mocno zaśmiecony. Nie stanowi on godnej wizytówki naszego Miasta. Okoliczni mieszkańcy zwracają również uwagę na hałasy dobiegające również z sąsiedztwa Pałacu w którym mieści się Akademia Sztuk Pięknych, na jego tyłach w późnych godzinach wieczornych, w okresie letno-jesiennym odbywają się koncerty utrudniające funkcjonowanie okolicznym mieszkańcom. Pytają oni również o to czy prawdziwa jest informacja mówiąca o planowanych podobno nasadzeniach nowych drzew przy ul.Królewskiej w kierunku Krakowskiego Przedmieścia.",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.85,
+"podsumowanie_pismo": "Radny wnioskuje o uporządkowanie skweru przy ul. Niżyńskiego róg Traugutta, który jest zarośnięty i zaśmiecony, oraz pyta o planowane nasadzenia nowych drzew przy ul. Królewskiej w kierunku Krakowskiego Przedmieścia.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Niżyńskiego",
+"ulica2": "Traugutta"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "6580605c2e13",
+"lokalizacje": [
+{
+"nazwa": "Pasaż Wacława Niżyńskiego / Romualda Traugutta",
+"lat": 52.238968,
+"lon": 21.014528,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -4043,7 +4671,47 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "gorski-krzysztof-interpelacja-nr-695",
-"updated": "2026-12-18T03:31:33"
+"updated": "2026-12-19T08:06:15",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/695_KG%C3%B3rski.pdf/62ac0b33-307a-4ee3-e99d-23269b8558f3?t=1792399939405",
+"pdf_pismo_nazwa": "695_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "VD-IX-NOR-RD. 0003. 35. 2026\nnr rej. 635\n\nWarszawa, 13.10.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrzów,\n\nZwracam się z prośbą o doświetlenie poprzez umieszczenie dodatkowych lamp, skweru znajdującego się przy zbiegu ulic Sapieżyńskiej oraz Franciszkańskiej. Jest to miejsce bardzo często uczęszczane przez okolicznych mieszkańców, często osoby starsze. Zwłaszcza w okresie jesienno-zimowym, osoby te mogą obawiać się przechodzenia i przebywania na tym skwerze. Jednocześnie przypominam, że prosiłem o działania związane z naprawieniem znajdujących się w pobliżu tego skweru chodników.\n\nZ przesłaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.84,
+"podsumowanie_pismo": "Radny dzielnicy wnioskuje o doświetlenie skweru przy zbiegu ulic Sapieżyńskiej i Franciszkańskiej poprzez umieszczenie dodatkowych lamp oświetleniowych. Zwraca uwagę na częste użytkowanie tego miejsca przez mieszkańców, w tym osoby starsze, oraz na problemy z bezpieczeństwem w okresie jesienno-zimowym.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Sapieżyńska",
+"ulica2": "Franciszkańska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "9c25aa8650af",
+"lokalizacje": [
+{
+"nazwa": "Sapieżyńska / Franciszkańska",
+"lat": 52.252962,
+"lon": 21.005265,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -4055,7 +4723,36 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-27",
 "slug": "gorski-krzysztof-interpelacja-nr-694",
-"updated": "2026-12-18T03:31:33"
+"updated": "2026-12-19T08:06:21",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/694_KG%C3%B3rski.pdf/985cb1a0-3fa0-ce9b-002b-82e22a8bdb9f?t=1792399934983",
+"pdf_pismo_nazwa": "694_KGórski.pdf",
+"radni": [
+"Górski Krzysztof"
+],
+"tresc": "UD-IX-NOR-RD.0003.34.2026\n\nnr rej. 634\n\nWarszawa, 11.10.2026\n\nKrzysztof R. Górski\n\nRadny Dz.Śródmieście\n\nM.st.Warszawy\n\nPan Aleksander Ferens\n\nBurmistrz Dzielnicy Śródmieście\n\nM.st.Warszawy\n\nSzanowny Panie Burmistrzów,\n\nZwracam się z prośbą o podanie informacji na temat reakcji władz Miasta i stosownych jednostek miejskich na kwestię która poruszana była na ostatniej sierpniowej Sesji Rady Dzielnicy a dotyczyła uwzględnienia głosów mieszkańców co do rozwiązania kwestii organizacji ruchu, parkowania czy wjazdu na teren tzw. Nowego Centrum Warszawy.\n\nNiepokój mieszkańców tego terenu, wielokrotnie przez nich sygnalizowany na Sesjach Rady czy spotkaniach właściwych Komisji merytorycznych jest już na niezwykle wysokim poziomie.\n\nSprawa ta wymaga niezwłocznego, pozytywnego dla mieszkańców i ostatecznego zrealizowania. Musi to odbyć się w taki sposób, że w pełni zabezpieczą one możliwości życiowe mieszkających tam ludzi.\n\nz poważaniem",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.9,
+"podsumowanie_pismo": "Radny pyta o reakcję władz Miasta i jednostek miejskich na kwestię organizacji ruchu, parkowania i wjazdu na teren tzw. Nowego Centrum Warszawy, poruszoną na sesji Rady Dzielnicy, oraz o uwzględnienie głosów mieszkańców w tym zakresie.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Nowe Centrum Warszawy"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "b537d85024e7",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Nowe Centrum Warszawy"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -4067,7 +4764,38 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "salach-piotr-interpelacja-nr-693",
-"updated": "2026-12-18T03:31:33"
+"updated": "2026-12-19T08:26:17",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/693_PSalach.pdf/9dbed38a-7cca-fea3-2f37-b65de05268de?t=1791973800572",
+"pdf_pismo_nazwa": "693_PSalach.pdf",
+"radni": [
+"Salach Piotr"
+],
+"tresc": "UD-IX-KOR-RD. 0003.33.2026\n\nnr rej. 63.3\n\nWarszawa, 09.10.2026\n\nPiotr Salach\nRadny Dzielnicy Śródmieście m.st. Warszawy\n\nSzanowny Pan\nAleksander Ferens\nBurmistrz Dzielnicy\nŚródmieście m.st. Warszawy\n\n# INTERPELACJA\n\nw sprawie bezpieczeństwa dzieci w śródmiejskich szkołach i przedszkolach\n\nW związku z pojawiającymi się w ostatnim czasie informacjami o zagrożeniach w placówkach oświatowych zwracam się z prośbą o podjęcie działań mających na celu przypomnienie i ujednolicenie zasad bezpieczeństwa obowiązujących w szkołach i przedszkolach na terenie Dzielnicy Śródmieście.\n\nBezpieczeństwo dzieci jest jednym z naszych najważniejszych priorytetów. Istotne jest zarówno odpowiednie przygotowanie pracowników placówek do reagowania w sytuacjach zagrożenia, jak i właściwe zabezpieczenie wejść do budynków oraz współpraca z rodzicami i opiekunami.\n\nZwracam się z następującymi pytaniami:\n\n1. Czy we wszystkich szkołach i przedszkolach prowadzonych przez Dzielnicę Śródmieście obowiązują aktualne procedury postępowania w sytuacjach zagrożenia bezpieczeństwa dzieci?\n2. Czy pracownicy placówek są regularnie zapoznawani z tymi procedurami i przypomina się im zasady reagowania w sytuacjach niebezpiecznych?\n3. Czy w placówkach przypomina się rodzicom i opiekunom o konieczności zamykania furtek drzwi wejściowych oraz zwracania uwagi na osoby zachowujące się w sposób mogący budzić uzasadnione obawy?\n4. Czy wprowadzono lub rekomenduje się rozwiązania ograniczające dostęp do budynków osobom postronnym, w tym obsługę interesantów niebędących rodzicami lub opiekunami dzieci poza częścią budynku, w której przebywają wychowankowie?\n5. Czy Zarząd Dzielnicy może przygotować jednolity materiał informacyjny dotyczący zasad bezpieczeństwa w szkołach i przedszkolach, który dyrektorzy mogliby przekazywać rodzicom, np. za pośrednictwem dzienników elektronicznych?\n6. Czy planowane są dodatkowe działania informacyjne lub szkoleniowe dla dyrektorów i pracowników placówek, dotyczące rozpoznawania zagrożeń, właściwego reagowania oraz komunikacji z rodzicami w sytuacjach kryzysowych?\n\nCelem interpelacji jest wzmocnienie działań profilaktycznych, zwiększenie świadomości rodziców i pracowników oraz zapewnienie dzieciom możliwie bezpiecznych warunków nauki i opieki.",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.83,
+"podsumowanie_pismo": "Radny pyta o aktualne procedury bezpieczeństwa w szkołach i przedszkolach Dzielnicy Śródmieście, regularne zapoznawanie personelu z nimi oraz o działania ograniczające dostęp osób postronnych do budynków. Interesuje się także wprowadzeniem jednolitych materiałów informacyjnych dla rodziców i planowaniem dodatkowych szkoleń dla dyrektorów i pracowników.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy poinformował, że we wszystkich placówkach obowiązują aktualne procedury postępowania w sytuacjach zagrożenia. Pracownicy są regularnie szkoleni, a rodzicom przypomina się o konieczności zabezpieczania wejść. Wprowadzono ograniczenia dostępu do części budynków dla osób postronnych. Przygotowano jednolity materiał informacyjny dla rodziców, który przekazywany jest za pośrednictwem dzienników elektronicznych. Planowane są dodatkowe szkolenia dla dyrektorów i pracowników dotyczące rozpoznawania zagrożeń i reagowania.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "54f26a04bd52",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -4079,7 +4807,36 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "salach-piotr-interpelacja-nr-692",
-"updated": "2026-12-18T03:31:33"
+"updated": "2026-12-19T08:26:24",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/692_PSalach.pdf/bb51901e-6a5a-0642-18e7-ed8f648bc3f1?t=1791973794684",
+"pdf_pismo_nazwa": "692_PSalach.pdf",
+"radni": [
+"Salach Piotr"
+],
+"tresc": "UD-11-NO2-RD. 0003. 32. 2026\n\nnr rej. 692\n\nWarszawa, dnia 06.10.2026\n\nPiotr Salach - Radny Dzielnicy Śródmieście m.st. Warszawy\nSylwia Mróz - Radna Dzielnicy Ochota m.st. Warszawy\n\nSzanowny Pan\nAleksander Ferens\nBurmistrz Dzielnicy\nŚródmieście m.st. Warszawy\n\n# Interpelacja\n\nSzanowny Panie Burmistrzu,\n\nW sprawie reaktywacji ślizgawki w Saskim Ogrodzie według znanej ryciny przedstawiająca dawne lodowisko w Warszawie „Miasto w Ruchu - kultura sportów miejskich Warszawy” to opowieść o tym, jak krajobraz, architektura i historia stolicy wpływają na aktywność fizyczną jej mieszkanki i mieszkańców.\n\nEkspozycja łączy archiwalne fotografie, mapy, obiekty, projekty architektoniczne i współczesne badania. Pokazuje zarówno wielkie inwestycje sportowe, jak i nieformalne miejsca aktywności tworzone przez same warszawianki i warszawiaków.\n\nW dzisiejszych czasach coraz więcej osób mierzy się ze skutkami stresu, samotności i siedzącego trybu życia. Ruch staje się więc jednym z najważniejszych zasobów zdrowia i dobrostanu.\n\nUważamy, że nasza Warszawa ma wyjątkowy potencjał do ruchu. Wisła, Skarpa Warszawska, parki, lasy i miejskie wzgórza od ponad stu lat inspirują mieszkańców do pływania, wiosłowania, jazdy na rowerze, biegania i wielu innych aktywności.\n\nDlatego prosimy o rozważenie reaktywacji ślizgawki w Saskim Ogrodzie według znanej ryciny przedstawiająca dawne lodowisko w Warszawie, z rysunku Józefa Eismonda z 1884 roku. Jest to też zaproszenie do rozmowy o tym, jak stworzyć Warszawę, która jeszcze skuteczniej zachęca mieszkanki i mieszkańców do aktywnego trybu życia\n\n![img-0.jpeg](img-0.jpeg)\n\n![img-1.jpeg](img-1.jpeg)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.85,
+"podsumowanie_pismo": "Radny i radna wnioskują o rozważenie reaktywacji ślizgawki w Saskim Ogrodzie na podstawie historycznej ryciny Józefa Eismonda z 1884 roku, jako formy aktywności fizycznej mieszkańców.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Saski Ogród"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "58395daf4579",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Saski Ogród"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",

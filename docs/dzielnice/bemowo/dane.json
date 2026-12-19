@@ -1,7 +1,7 @@
 {
 "dzielnica": "Bemowo",
 "slug": "bemowo",
-"stan": "2026-12-19T07:43:53",
+"stan": "2026-12-19T08:44:10",
 "radni_meta": {
 "Bartosiak Maciej": "KO",
 "Ciszkowski Maksymilian": "KO",
@@ -38,8 +38,8 @@
 "data": "2026-12-08",
 "temat": "zabezpieczenia środków w budżecie Dzielnicy Bemowo na remont boiska do piłki nożnej oraz boiska wielofunkcyjnego w SP nr 150.",
 "radni": [
-"Przychodzień-Schmidt Ewa",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Przychodzień-Schmidt Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
@@ -787,8 +787,8 @@
 "data": "2026-11-03",
 "temat": "uzupełnienia liczby stacji Veturilo na terenie dzielnicy Bemowo o punkt na terenie Chrzanowa.",
 "radni": [
-"Ojrzanowski Mikołaj",
 "Kaczmarek Piotr",
+"Ojrzanowski Mikołaj",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -1098,6 +1098,8 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/laszko-tomasz-interpelacja-nr-1079",
+"pyt": "Radny pyta o zasady doboru wykonawców i współpracę z agencjami artystycznymi przy wydarzeniu \"Back to School\", w tym o procedury weryfikacji repertuaru artystów, dokumentację procesu wyboru oraz kwoty kar umownych nałożonych na wykonawcę.",
+"odp": "Wydział Kultury nie posiada pisemnej procedury weryfikacji repertuaru artystów. Weryfikacja nie jest dokumentowana, a kary umowne na wykonawcę \"Back to School\" w 2026 roku wyniosły 6000 zł i zostały wyegzekwowane. Podmioty z nazwą \"Oskar Litwin\" to L-Management Oskar Litwin i Koncert.pl Sp. z o.o., których dane rejestrowe zostały podane.",
 "pts": []
 },
 {
@@ -1113,7 +1115,22 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/grupa-radnych-interpelacja-nr-1078",
-"pts": []
+"pyt": "Radni zwracają uwagę na wyniki badań hałasu wzdłuż ul. Lazurowej, które wykazały przekroczenia dopuszczalnych poziomów hałasu w porze dziennej i nocnej, w tym 60,1 dB w nocy przy ul. Aleksandra Świętochowskiego 3. Wnioskują o informację na temat planowanych działań Miasta, lokalizacji punktów pomiarowych, kryteriów ich wyboru oraz ewentualnych kolejnych badań hałasu na tej ulicy.",
+"odp": "Zastępca Burmistrza przekazał interpelację do Stołecznego Zarządu Rozbudowy Miasta w celu uzyskania odpowiedzi i niezwłocznego udzielenia radnym szczegółowych informacji.",
+"pts": [
+[
+52.235095,
+20.897963
+],
+[
+52.232199,
+20.89575
+],
+[
+52.232267,
+20.896693
+]
+]
 },
 {
 "id": "grupa-radnych-interpelacja-nr-1077",
@@ -1123,28 +1140,39 @@
 "temat": "podjęcia działań na rzecz przeniesienia siedziby Urzędu Skarbowego Warszawa - Bemowo na teren Dzielnicy Bemowo",
 "radni": [
 "Ojrzanowski Mikołaj",
-"Lipiński Marek",
-"Ślusarczyk Monika",
-"Ciszkowski Maksymilian",
-"Przychodzień-Schmidt Ewa",
-"Zawitkowska Monika",
 "Wyganowska-Krzynówek Anna",
-"Wosińska Anna",
-"Bartosiak Maciej",
-"Dąbrowski Jarosław",
-"Faliszewska Judyta",
-"Kaczmarek Piotr",
-"Wróblewska Sylwia",
-"Łoboda Iwona",
-"Olejnik Katarzyna",
+"Ciszkowski Maksymilian",
 "Stańko Adam",
+"Lipiński Marek",
+"Przychodzień-Schmidt Ewa",
+"Wróblewska Sylwia",
+"Olejnik Katarzyna",
 "Ryszkowski Maciej",
-"Leszczyńska Aleksandra"
+"Zawitkowska Monika",
+"Kaczmarek Piotr",
+"Leszczyńska Aleksandra",
+"Łoboda Iwona",
+"Faliszewska Judyta",
+"Wosińska Anna",
+"Ślusarczyk Monika",
+"Dąbrowski Jarosław",
+"Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/grupa-radnych-interpelacja-nr-1077",
-"pts": []
+"pyt": "Radni Koalicji Obywatelskiej wnioskują o podjęcie działań mających na celu przeniesienie siedziby Urzędu Skarbowego Warszawa-Bemowo na teren Dzielnicy Bemowo poprzez rozważenie zamiany lokalizacji z Urzędem Skarbowym Warszawa-Wola. Wnioskodawcy wskazują na nieintuicyjne rozmieszczenie obu urzędów względem nazwy i obszaru działania oraz trudności w dostępie do usług dla mieszkańców Bemowa.",
+"odp": "Zarząd Dzielnicy Bemowo przekazał interpelację do odpowiednich organów administracji skarbowej celem rozpatrzenia wniosku w trybie właściwym dla sprawy.",
+"pts": [
+[
+52.219626,
+20.977056
+],
+[
+52.222729,
+20.918359
+]
+]
 },
 {
 "id": "grupa-radnych-interpelacja-nr-1076",
@@ -1153,13 +1181,20 @@
 "data": "2026-10-14",
 "temat": "nieprawidłowego parkowania, utrudnień w ruchu pieszym, pielęgnacji zieleni oraz zaśmiecania rejonu ul. Andyjskiej",
 "radni": [
-"Ślusarczyk Monika",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/grupa-radnych-interpelacja-nr-1076",
-"pts": []
+"pyt": "Radni dzielnicy wnioskują o podjęcie działań w rejonie ul. Andyjskiej dotyczących: nieprawidłowego parkowania pojazdów na chodnikach i terenach zieleni, utrudnień w ruchu pieszym, zaśmiecania przestrzeni publicznej oraz pielęgnacji zieleni. Proszą o wzmożenie kontroli Straży Miejskiej w godzinach 8:00–16:00, wprowadzenie rozwiązań ograniczających nieprawidłowe parkowanie, skierowanie sprawy do Wydziału Ochrony Środowiska w celu przeglądu stanu zieleni oraz przeprowadzenie kontroli w zakresie nielegalnego pozostawiania odpadów.",
+"odp": "Zastępca Burmistrza przekazał interpelację do Straży Miejskiej m.st. Warszawy w celu uzyskania informacji i niezwłocznego udzielenia odpowiedzi.",
+"pts": [
+[
+52.255034,
+20.911123
+]
+]
 },
 {
 "id": "grupa-radnych-interpelacja-nr-1075",
@@ -1175,7 +1210,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/grupa-radnych-interpelacja-nr-1075",
-"pts": []
+"pyt": "Radni wnioskują o podjęcie działań przez Zarząd Dzielnicy Bemowo w celu zwrócenia się do Zarządu Transportu Miejskiego o zwiększenie liczby tramwajów niskopodłogowych na linii nr 24, szczególnie w godzinach porannych, ze względu na sygnały mieszkańców dotyczące utrudnień w podróżowaniu osobom starszym i o ograniczonej mobilności.",
+"odp": "Zarząd Dzielnicy Bemowo przekazał interpelację do Tramwaje Warszawskie Sp. z o.o. w celu uzyskania informacji i po otrzymaniu odpowiedzi udzieli radnym szczegółowej informacji.",
+"pts": [
+[
+52.246054,
+20.941081
+]
+]
 },
 {
 "id": "grupa-radnych-interpelacja-nr-1074",
@@ -1184,14 +1226,29 @@
 "data": "2026-10-12",
 "temat": "przygotowania dokumentacji oraz podjęcia działań zmierzających do realizacji drogi dla rowerów wzdłuz ul. Człuchowskiej na odcinku od ul. Powstańców Śląskich do Lazurowej",
 "radni": [
-"Zawitkowska Monika",
 "Kaczmarek Piotr",
+"Zawitkowska Monika",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/grupa-radnych-interpelacja-nr-1074",
-"pts": []
+"pyt": "Radni wnioskują o informację dotyczącą postępów w przygotowaniu dokumentacji projektowej drogi dla rowerów wzdłuż ul. Człuchowskiej na odcinku od ul. Powstańców Śląskich do ul. Lazurowej, w tym o zabezpieczenie środków w budżecie dzielnicy oraz terminach rozpoczęcia i zakończenia prac projektowych.",
+"odp": "Zastępca Burmistrza informuje, że planowane jest spotkanie z Zarządem Dróg Miejskich w celu omówienia możliwości realizacji inwestycji i uwarunkowań technicznych. Działania zmierzające do realizacji przedsięwzięcia będą kontynuowane, mając na uwadze poprawę bezpieczeństwa i komfortu mieszkańców.",
+"pts": [
+[
+52.228423,
+20.906568
+],
+[
+52.244272,
+20.912267
+],
+[
+52.232267,
+20.896693
+]
+]
 },
 {
 "id": "siwik-kacper-interpelacja-nr-1073",
@@ -1205,7 +1262,14 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/siwik-kacper-interpelacja-nr-1073",
-"pts": []
+"pyt": "Radny Dzielnicy zwraca uwagę na zły stan techniczny nawierzchni jezdni na skrzyżowaniu ulic Kocjana i Przy Fosie, wskazując na liczne ubytki, spękania i nierówności zagrażające bezpieczeństwu uczestników ruchu. Wnioskuje o podjęcie pilnych działań naprawczych, w tym kontroli technicznej i usunięcia widocznych uszkodzeń.",
+"odp": "Zastępca Burmistrza Dzielnicy informuje, że dysponuje dokumentacją dotyczącą stanu nawierzchni ul. Przy Fosie. W maju 2026 roku przeprowadzono przegląd techniczny, określając stan drogi jako zły. Prace remontowe planowane są na wiosnę 2027 roku. Zarządcą drogi jest Burmistrz Dzielnicy Bemowo.",
+"pts": [
+[
+52.249725,
+20.894443
+]
+]
 },
 {
 "id": "grupa-radnych-interpelacja-nr-1072",
@@ -1220,6 +1284,8 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/grupa-radnych-interpelacja-nr-1072",
+"pyt": "Radne wnioskują o rozważenie możliwości udzielenia wsparcia finansowego na zakup wykrywaczy metali dla szkół podstawowych i ponadpodstawowych na terenie Dzielnicy Bemowo, mając na uwadze bezpieczeństwo uczniów i pracowników. Pytają, czy istnieje możliwość zabezpieczenia środków finansowych na ten cel w budżecie Dzielnicy Bemowo jeszcze w 2026 roku lub wystąpienia o ich przyznanie z budżetu m.st. Warszawy.",
+"odp": "Burmistrz informuje, że za wdrożenie dodatkowych rozwiązań służących poprawie bezpieczeństwa w placówkach oświatowych odpowiada dyrektor każdej placówki. Nie przewiduje się przekazania placówkom oświatowym dodatkowych środków finansowych na zakup wykrywaczy metali w bieżącym roku budżetowym. Możliwość wsparcia zakupu rozpatrzy się w 2027 roku, w zależności od posiadanych środków finansowych.",
 "pts": []
 },
 {
@@ -1234,6 +1300,8 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/sosnowski-andrzej-interpelacja-nr-1069",
+"pyt": "Radny pyta o utrzymanie linii autobusowej 171 po otwarciu nowych stacji II linii metra na Bemowie, wskazując na jej znaczenie dla mieszkańców i konieczność zachowania bezpośredniego połączenia z Wolą.",
+"odp": "Została przesłana do Zarządu Transportu Miejskiego w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
 "pts": []
 },
 {
@@ -1248,7 +1316,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/ciszkowski-maksymilian-interpelacja-nr-1068",
-"pts": []
+"pyt": "Radny wnioskuje o wprowadzenie zakazu postoju pojazdów nienależących do mieszkańców na ulicy Popiołka, wskazując na problem masowego parkowania i blokowania wjazdów do posesji przez osoby zewnętrzne.",
+"odp": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że nie widzi uzasadnienia dla wprowadzenia zakazu, gdyż ulica Popiołka jest drogą wewnętrzną ogólnodostępną. Wskazuje na konieczność zgłaszania konkretnych wykroczeń drogowych do Straży Miejskiej lub Policji.",
+"pts": [
+[
+52.263593,
+20.922284
+]
+]
 },
 {
 "id": "grupa-radnych-interpelacja-nr-1067",
@@ -1263,7 +1338,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/grupa-radnych-interpelacja-nr-1067",
-"pts": []
+"pyt": "Radni wnioskują o interwencję w Biurze Architektury i Planowania Przestrzennego Urzędu m.st. Warszawy w celu przyspieszenia prac nad Miejscowym Planem Zagospodarowania Przestrzennego dla rejonu ul. Krasnodębskiego. Pytają, na kiedy planowane jest wyłożenie projektu planu do publicznego wglądu.",
+"odp": "Zastępca Burmistrza informuje, że projekt planu wraz z uzasadnieniem został już sporządzony, a obecnie opracowywana jest prognoza oddziaływania na środowisko. Dokumenty zostaną przekazane do opiniowania i uzgadniania na początku listopada 2026 r. Konsultacje społeczne planowane są na grudzień 2026 r.",
+"pts": [
+[
+52.265117,
+20.933314
+]
+]
 },
 {
 "id": "oborski-jaroslaw-interpelacja-nr-1066",
@@ -1277,7 +1359,18 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/oborski-jaroslaw-interpelacja-nr-1066",
-"pts": []
+"pyt": "Radny wnioskuje o przeprowadzenie generalnego remontu Szkoły Podstawowej 301 przy ul. Brygadzistów, obejmującego m.in. nową elewację, remont boisk, placu zabaw, łazienek, dachu, instalację klimatyzacji oraz zagospodarowanie terenu po wyburzonym basenie.",
+"odp": "Zastępca Burmistrza informuje, że trwa remont dachu szkoły. Biuro Ochrony Powietrza prowadzi audyty energetyczne, których wyniki będą podstawą do określenia zakresu termomodernizacji, w tym elewacji i klimatyzacji. Pozostałe postulaty zostaną uwzględnione przy planowaniu kolejnych działań remontowych i inwestycyjnych, zależnie od ich zasadności i możliwości finansowych.",
+"pts": [
+[
+52.22305,
+20.91274
+],
+[
+52.244272,
+20.912267
+]
+]
 },
 {
 "id": "bartosiak-maciej-interpelacja-nr-1065",
@@ -1291,7 +1384,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/bartosiak-maciej-interpelacja-nr-1065",
-"pts": []
+"pyt": "Radny pyta o podjęcie pilnych działań w związku ze złym stanem nawierzchni jezdni ul. Kopalnianej 20 B, obejmującym studzienkę i zapadnięcie, które utrudnia poruszanie się pojazdów i stwarza zagrożenie bezpieczeństwa. Wnioskuje o przeprowadzenie wizji lokalnej, trwałe usunięcie uszkodzenia, weryfikację przyczyny ponownego zapadania się oraz wskazanie terminu prac naprawczych.",
+"odp": "Zastępca Burmistrza informuje, że do końca bieżącego roku zostaną podjęte prace naprawcze w zakresie likwidacji zapadnięcia w ww. lokalizacji.",
+"pts": [
+[
+52.217959,
+20.893148
+]
+]
 },
 {
 "id": "interpelacja-nr-1064",
@@ -1305,6 +1405,8 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/interpelacja-nr-1064",
+"pyt": "Radny wnioskuje o kontynuację programu artystycznego polegającego na malowaniu graffiti na studzienkach oligoceńskich na terenie Dzielnicy Bemowo, w tym zabezpieczenie środków finansowych w budżecie na kolejne realizacje oraz objęcie projektem wskazanych lokalizacji.",
+"odp": "Zastępca Burmistrza informuje, że ze względu na ograniczone środki budżetowe na 2027 rok, nie przewidziano rezerwacji funduszy na ten cel. Ewentualna realizacja zostanie rozpatrzona w drugim półroczu 2027 na podstawie oszczędności poprzetargowych, z priorytetem dla rewitalizacji ujęć przy ul. Sterniczej 125 i ul. Obrońców Tobruku.",
 "pts": []
 },
 {
@@ -1319,6 +1421,8 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/niedzialek-adam-interpelacja-nr-1071",
+"pyt": "Radny pyta o podjęte działania dotyczące zapewnienia mieszkańcom Bemowa dostępu do łączności Starlink, w tym o zainstalowane terminale, plany ich rozszerzenia oraz ewentualną współpracę z miejskimi jednostkami w tym zakresie.",
+"odp": "Urząd Dzielnicy poinformował, że w grudniu 2025 roku zakupiono dwa terminale Starlink, które są w dyspozycji Zarządu Dzielnicy i służą celom zarządzania kryzysowego. Nie planuje się kolejnych zakupów ani współpracy z jednostkami miejskimi ze względu na koszty utrzymania i ograniczenia dostawcy.",
 "pts": []
 },
 {
@@ -1333,7 +1437,18 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/niedzialek-adam-interpelacja-nr-1070",
-"pts": []
+"pyt": "Radny Dzielnicy Bemowo zwraca się z prośbą o poprawę oświetlenia ścieżki wzdłuż ul. Połczyńskiej w rejonie Glinianek Sznajdra, która po zmroku jest miejscami słabo oświetlona z powodu zacienienia przez rosnące drzewa. Prosi o sprawdzenie stanu oświetlenia i rozważenie możliwości jego poprawy, np. poprzez przycięcie zieleni lub montaż dodatkowych opraw.",
+"odp": "Została przekazana do Zarządu Dróg Miejskich w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"pts": [
+[
+52.216974,
+20.901026
+],
+[
+52.217978,
+20.911159
+]
+]
 },
 {
 "id": "oborski-jaroslaw-interpelacja-nr-1063",
@@ -1347,7 +1462,14 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/oborski-jaroslaw-interpelacja-nr-1063",
-"pts": []
+"pyt": "Radny wnioskuje o wymianę ławki na ul. Drzeworytników przy nr 95 oraz zadbanie o przyległy ciąg pieszy.",
+"odp": "Zastępca Burmistrza informuje, że w bieżącym roku planowane jest ustawienie kilku nowych ławek na terenach komunalnych, w tym wymiana wskazanej ławki. Przewidywany termin realizacji to przełom listopada i grudnia 2026 r. Dodatkowo, w 2027 r. zostanie podjęta decyzja o remoncie zniszczonych fragmentów nawierzchni ciągu pieszego na tej ulicy.",
+"pts": [
+[
+52.226797,
+20.906359
+]
+]
 },
 {
 "id": "oborski-jaroslaw-interpelacja-nr-1062",
@@ -1361,6 +1483,8 @@
 "klub": "Niezrzeszeni",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/oborski-jaroslaw-interpelacja-nr-1062",
+"pyt": "Radny wnioskuje o przeznaczenie jednej strony lokalnego informatora na edukację dotyczącą przygotowania do sytuacji kryzysowych, proponując publikację treści z książeczki Ministerstwa Spraw Wewnętrznych i Administracji.",
+"odp": "Zastępca Burmistrza informuje, że na ostatniej stronie listopadowego numeru informatora „Twoje Bemowo” zamieszczona zostanie infografika dotycząca zawartości plecaka ewakuacyjnego. Publikacja wpisuje się w działania edukacyjne Dzielnicy Bemowo w zakresie bezpieczeństwa, w tym szkolenia i organizację Krajowego Treningu Rodzinnego.",
 "pts": []
 },
 {
@@ -1375,6 +1499,8 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/siwik-kacper-interpelacja-nr-1061",
+"pyt": "Radny Dzielnicy pyta o funkcjonowanie Szkoły Podstawowej nr 82 im. Jana Pawła II przy ul. Konarskiego 20, w tym o kwestie finansowe, zachowania kadry, mobbing, spóźnienia pracowników, nierówne traktowanie, relacje z rodzicami oraz funkcjonowanie nieformalnych grup wśród kadry pedagogicznej.",
+"odp": "Zarząd Dzielnicy informuje, że wybór wykonawców i realizacja zamówień w szkole odbywają się zgodnie z obowiązującymi procedurami. W sprawie zachowań kadry prowadzone są działania profilaktyczne, w tym szkolenia z etyki i przeciwdziałania mobbingowi. Kontrole punktualności pracowników prowadzone są przez dyrektora szkoły, a stwierdzone spóźnienia uznano za incydentalne. Zarzuty nierównego traktowania pracowników uznano za bezpodstawne. Klimatyzacja montowana jest etapowo, z uwzględnieniem potrzeb i warunków technicznych. Nie zgłoszono przypadków wprowadzania rodziców w błąd.",
 "pts": []
 },
 {
@@ -1389,6 +1515,8 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/bemowo/-/siwik-kacper-interpelacja-nr-1060",
+"pyt": "Radny pyta o planowane zmiany w rozkładzie jazdy linii autobusowej nr 149, proponując utrzymanie częstotliwości kursowania co 15 minut lub zwiększenie do co 10 minut zamiast planowanego wydłużenia odstępów do 20 minut.",
+"odp": "Zastępca Burmistrza przekazał interpelację do Zarządu Transportu Miejskiego w celu uzyskania informacji i udzielenia szczegółowej odpowiedzi.",
 "pts": []
 },
 {
@@ -1398,8 +1526,8 @@
 "data": "2026-10-05",
 "temat": "zapewnienia mieszkańcom Nowego Bemowa dojazdu komunikacją miejską do Żłobka nr 63",
 "radni": [
-"Ślusarczyk Monika",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -1497,8 +1625,8 @@
 "data": "2026-09-24",
 "temat": "organizacji ruchu na ul. Telewizyjnej pomiędzy ul. Ebro i ul. Thommego oraz remontów chodników na Boernerowie",
 "radni": [
-"Przychodzień-Schmidt Ewa",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Przychodzień-Schmidt Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -1512,8 +1640,8 @@
 "data": "2026-09-24",
 "temat": "organizacji ruchu na ul. Kaliskiego w okolicy skrzyżowania z ul. Westerplatte",
 "radni": [
-"Przychodzień-Schmidt Ewa",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Przychodzień-Schmidt Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -1654,9 +1782,9 @@
 "temat": "zapewnienia finansowania dodatkowych prac niezbędnych do sfinalizowania remontu w Szkole Podstawowej nr 82 im. Jana Pawła II przy ul. Konarskiego 20.",
 "radni": [
 "Ojrzanowski Mikołaj",
+"Łoboda Iwona",
 "Zawitkowska Monika",
-"Lipiński Marek",
-"Łoboda Iwona"
+"Lipiński Marek"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -1924,8 +2052,8 @@
 "data": "2026-09-03",
 "temat": "stanu nawierzchni w rejonie ul. Kartezjusza u ul. Ciołkowskiego",
 "radni": [
-"Ślusarczyk Monika",
-"Zawitkowska Monika"
+"Zawitkowska Monika",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -1967,14 +2095,14 @@
 "data": "2026-08-31",
 "temat": "organizacji wydarzenia ,,Różowy Październik - Bemowo w walce z rakiem piersi\"",
 "radni": [
-"Zawitkowska Monika",
-"Przychodzień-Schmidt Ewa",
-"Wróblewska Sylwia",
-"Łoboda Iwona",
-"Ślusarczyk Monika",
+"Leszczyńska Aleksandra",
 "Wyganowska-Krzynówek Anna",
+"Łoboda Iwona",
+"Wróblewska Sylwia",
 "Wosińska Anna",
-"Leszczyńska Aleksandra"
+"Przychodzień-Schmidt Ewa",
+"Zawitkowska Monika",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -2326,8 +2454,8 @@
 "data": "2026-08-06",
 "temat": "współpracy dzielnicy Bemowo z partnerami zagranicznymi",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -2538,8 +2666,8 @@
 "data": "2026-07-20",
 "temat": "problemu hulajnóg elektrycznych w Dzielnicy Bemowo",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -2609,8 +2737,8 @@
 "data": "2026-07-13",
 "temat": "dokonywania oceny pracy nauczycieli (uzupełnienie interpelacji nr 377)",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -2793,11 +2921,11 @@
 "data": "2026-06-24",
 "temat": "działań osłonowych dla mieszkańców i zwierząt w związku z falą upałów na terenie Dzielnicy Bemowo",
 "radni": [
-"Zawitkowska Monika",
 "Kaczmarek Piotr",
-"Przychodzień-Schmidt Ewa",
+"Bartosiak Maciej",
 "Wosińska Anna",
-"Bartosiak Maciej"
+"Przychodzień-Schmidt Ewa",
+"Zawitkowska Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -2966,8 +3094,8 @@
 "data": "2026-06-16",
 "temat": "zabezpieczenia środków w budżecie Dzielnicy Bemowo na realizację remontu i wyposażenia czytelni w SP nr 150",
 "radni": [
-"Olejnik Katarzyna",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Olejnik Katarzyna"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -3163,8 +3291,8 @@
 "data": "2026-06-01",
 "temat": "przeprowadzenia kontroli bezpieczeństwa ruchu drogowego na ul. Lazurowej",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -3264,8 +3392,8 @@
 "data": "2026-05-28",
 "temat": "poprawy bezpieczeństwa oraz doświetlenia przejść dla pieszych przy ul. Bolkowskiej",
 "radni": [
-"Zawitkowska Monika",
 "Kaczmarek Piotr",
+"Zawitkowska Monika",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -3381,8 +3509,8 @@
 "data": "2026-05-18",
 "temat": "rozpoczęcia prac nad miejscowym planem zagospodarowania przestrzennego dla rejonu Boernerowa",
 "radni": [
-"Lipiński Marek",
 "Kaczmarek Piotr",
+"Lipiński Marek",
 "Przychodzień-Schmidt Ewa"
 ],
 "klub": "Koalicja Obywatelska",
@@ -3398,8 +3526,8 @@
 "temat": "rozpoczęcia prac nad miejscowym planem zagospodarowania przestrzennego dla części osiedla Górce",
 "radni": [
 "Ojrzanowski Mikołaj",
-"Zawitkowska Monika",
 "Lipiński Marek",
+"Zawitkowska Monika",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -3442,8 +3570,8 @@
 "data": "2026-05-12",
 "temat": "organizacji warsztatów dla seniorów z zakresu cyberbezpieczeństwa",
 "radni": [
-"Ślusarczyk Monika",
-"Zawitkowska Monika"
+"Zawitkowska Monika",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -3485,8 +3613,8 @@
 "data": "2026-05-06",
 "temat": "zaśmiecania i rozpalania ognisk na polanie leśnej z domkami",
 "radni": [
-"Przychodzień-Schmidt Ewa",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Przychodzień-Schmidt Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -3879,8 +4007,8 @@
 "data": "2026-04-16",
 "temat": "bezpieczeństwa w pobliżu szkół na Bemowie",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4302,8 +4430,8 @@
 "data": "2026-03-26",
 "temat": "zwiększenia działań edukacyjnych dotyczących ochrony seniorów przed oszustwami",
 "radni": [
-"Ślusarczyk Monika",
-"Zawitkowska Monika"
+"Zawitkowska Monika",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4486,9 +4614,9 @@
 "temat": "zalegającego na ulicach piasku pozostałego po zimowym utrzymaniu dróg",
 "radni": [
 "Kaczmarek Piotr",
-"Przychodzień-Schmidt Ewa",
+"Bartosiak Maciej",
 "Wosińska Anna",
-"Bartosiak Maciej"
+"Przychodzień-Schmidt Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -4770,18 +4898,18 @@
 "temat": "minimalnych wskaźników parkowania",
 "radni": [
 "Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian",
-"Przychodzień-Schmidt Ewa",
-"Zawitkowska Monika",
 "Wyganowska-Krzynówek Anna",
-"Dąbrowski Jarosław",
-"Faliszewska Judyta",
-"Kaczmarek Piotr",
-"Łoboda Iwona",
-"Olejnik Katarzyna",
+"Ciszkowski Maksymilian",
 "Stańko Adam",
-"Leszczyńska Aleksandra",
+"Przychodzień-Schmidt Ewa",
 "Ryszkowski Maciej",
+"Zawitkowska Monika",
+"Olejnik Katarzyna",
+"Kaczmarek Piotr",
+"Leszczyńska Aleksandra",
+"Łoboda Iwona",
+"Faliszewska Judyta",
+"Dąbrowski Jarosław",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -4796,9 +4924,9 @@
 "data": "2026-03-04",
 "temat": "remontu nawierzchni ul. Radiowej",
 "radni": [
+"Ciszkowski Maksymilian",
 "Kaczmarek Piotr",
-"Przychodzień-Schmidt Ewa",
-"Ciszkowski Maksymilian"
+"Przychodzień-Schmidt Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5065,8 +5193,8 @@
 "data": "2026-02-18",
 "temat": "sprzętu komputerowego w bemowskich szkołach (uzupełnienie interpelacji nr 763)",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5318,8 +5446,8 @@
 "data": "2026-02-11",
 "temat": "ulicy Gąsiorowskiego",
 "radni": [
-"Olejnik Katarzyna",
-"Stańko Adam"
+"Stańko Adam",
+"Olejnik Katarzyna"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5333,8 +5461,8 @@
 "data": "2026-02-11",
 "temat": "bezpieczeństwa na jezdni ulicy Serwisowej",
 "radni": [
-"Olejnik Katarzyna",
-"Stańko Adam"
+"Stańko Adam",
+"Olejnik Katarzyna"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5348,8 +5476,8 @@
 "data": "2026-02-11",
 "temat": "poprawy bezpieczeństwa na ciągach pieszych w okresie zimowym na Bemowie",
 "radni": [
-"Zawitkowska Monika",
 "Kaczmarek Piotr",
+"Zawitkowska Monika",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -5364,9 +5492,9 @@
 "data": "2026-02-11",
 "temat": "budowy trasy S7 na Bemowie",
 "radni": [
-"Ojrzanowski Mikołaj",
+"Ciszkowski Maksymilian",
 "Lipiński Marek",
-"Ciszkowski Maksymilian"
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5549,8 +5677,8 @@
 "data": "2026-01-13",
 "temat": "budowy ścieżki rowerowej wzdłuż ul. Człuchowskiej od ul. Powstańców Śląskich do ul. Lazurowej",
 "radni": [
-"Zawitkowska Monika",
 "Kaczmarek Piotr",
+"Zawitkowska Monika",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -5621,8 +5749,8 @@
 "data": "2026-01-09",
 "temat": "sprzętu komputerowego w bemowskich szkołach",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5678,10 +5806,10 @@
 "data": "2025-12-15",
 "temat": "przyspieszenia prac nad budową nowej pływalni",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5695,10 +5823,10 @@
 "data": "2025-12-15",
 "temat": "harmonogramu budowy nowej hali sportowej z lodowiskiem i skateparkiem przy ul. Obrońców Tobruku",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5712,10 +5840,10 @@
 "data": "2025-12-15",
 "temat": "liczby wydanych skierowań do zawarcia umowy najmu",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5729,10 +5857,10 @@
 "data": "2025-12-15",
 "temat": "struktury wypłaconych dodatków mieszkaniowych wg tytułu prawnego",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5746,10 +5874,10 @@
 "data": "2025-12-15",
 "temat": "liczby gospodarstw domowych otrzymujących dodatek mieszkaniowy",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5763,10 +5891,10 @@
 "data": "2025-12-15",
 "temat": "organizacji obchodów 30 rocznicy historycznego koncertu Michaela Jacksona",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5864,10 +5992,10 @@
 "data": "2025-12-12",
 "temat": "skali remontów w zasobie mieszkaniowym Dzielnicy Bemowo (2024-2025)",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5881,10 +6009,10 @@
 "data": "2025-12-12",
 "temat": "aktualnej liczby osób oczekujących na pomoc mieszkaniową",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5898,10 +6026,10 @@
 "data": "2025-12-12",
 "temat": "realizacji wyroków eksmisyjnych 2024-2025",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5915,10 +6043,10 @@
 "data": "2025-12-12",
 "temat": "remontów zasobu komunalnego na terenie Boernerowa",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -5932,10 +6060,10 @@
 "data": "2025-12-12",
 "temat": "wydatków finansowych na remonty lokali komunalnych",
 "radni": [
-"Dąbrowski Jarosław",
+"Ryszkowski Maciej",
 "Faliszewska Judyta",
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Dąbrowski Jarosław",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -6019,9 +6147,9 @@
 "data": "2025-12-04",
 "temat": "budowy parkingów Park & Ride przy stacjach metra Lazurowa oraz Karolin",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Kaczmarek Piotr",
 "Przychodzień-Schmidt Ewa",
+"Kaczmarek Piotr",
+"Ojrzanowski Mikołaj",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -6571,8 +6699,8 @@
 "data": "2025-10-31",
 "temat": "siedziby Centrum Kultury Bemowa",
 "radni": [
-"Lipiński Marek",
-"Wróblewska Sylwia"
+"Wróblewska Sylwia",
+"Lipiński Marek"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -6656,8 +6784,8 @@
 "data": "2025-10-24",
 "temat": "zwiększenia bezpieczeństwa na skrzyżowaniu ul. Powstańców Śląskich i ul. Połczyńskiej",
 "radni": [
-"Zawitkowska Monika",
 "Kaczmarek Piotr",
+"Zawitkowska Monika",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -7570,23 +7698,23 @@
 "temat": "rewitalizacji Fortu Bema",
 "radni": [
 "Ojrzanowski Mikołaj",
-"Lipiński Marek",
-"Ślusarczyk Monika",
-"Ciszkowski Maksymilian",
-"Przychodzień-Schmidt Ewa",
-"Zawitkowska Monika",
 "Wyganowska-Krzynówek Anna",
-"Wosińska Anna",
-"Bartosiak Maciej",
-"Dąbrowski Jarosław",
-"Faliszewska Judyta",
-"Kaczmarek Piotr",
-"Wróblewska Sylwia",
-"Łoboda Iwona",
-"Olejnik Katarzyna",
+"Ciszkowski Maksymilian",
 "Stańko Adam",
+"Lipiński Marek",
+"Przychodzień-Schmidt Ewa",
+"Wróblewska Sylwia",
+"Olejnik Katarzyna",
 "Ryszkowski Maciej",
-"Leszczyńska Aleksandra"
+"Zawitkowska Monika",
+"Kaczmarek Piotr",
+"Leszczyńska Aleksandra",
+"Łoboda Iwona",
+"Faliszewska Judyta",
+"Wosińska Anna",
+"Ślusarczyk Monika",
+"Dąbrowski Jarosław",
+"Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -7782,8 +7910,8 @@
 "data": "2025-08-29",
 "temat": "uwzględnienia odnawialnych źródeł energii w planowanych pracach aktualizacyjnych projektu budowy pływalni przy ul. Lazurowej.",
 "radni": [
-"Kaczmarek Piotr",
 "Gogol Magdalena",
+"Kaczmarek Piotr",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -7840,9 +7968,9 @@
 "data": "2025-08-13",
 "temat": "przeglądu małej infrastruktury sportowej w szkołach znajdujących się na terenie Dzielnicy Bemowo.",
 "radni": [
-"Zawitkowska Monika",
 "Kaczmarek Piotr",
 "Bartosiak Maciej",
+"Zawitkowska Monika",
 "Łoboda Iwona"
 ],
 "klub": "Koalicja Obywatelska",
@@ -7871,8 +7999,8 @@
 "data": "2025-08-12",
 "temat": "Edukacji dzieci i młodzieży w dziedzinie BHPe (Bezpieczeństwa na Hulajnogach i Pojazdach elektrycznych).",
 "radni": [
-"Stańko Adam",
-"Ryszkowski Maciej"
+"Ryszkowski Maciej",
+"Stańko Adam"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -8474,8 +8602,8 @@
 "data": "2025-06-09",
 "temat": "wprowadzenia szkolnych budżetów obywatelskich w Dzielnicy Bemowo",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -8756,17 +8884,17 @@
 "temat": "drzew w lesie na osiedlu Groty okolice ul. Spychowskiej",
 "radni": [
 "Ojrzanowski Mikołaj",
-"Lipiński Marek",
-"Ślusarczyk Monika",
-"Ciszkowski Maksymilian",
-"Zawitkowska Monika",
-"Faliszewska Judyta",
-"Wróblewska Sylwia",
-"Olejnik Katarzyna",
-"Stańko Adam",
 "Wyganowska-Krzynówek Anna",
+"Ciszkowski Maksymilian",
 "Ryszkowski Maciej",
-"Leszczyńska Aleksandra"
+"Olejnik Katarzyna",
+"Leszczyńska Aleksandra",
+"Faliszewska Judyta",
+"Stańko Adam",
+"Wróblewska Sylwia",
+"Lipiński Marek",
+"Zawitkowska Monika",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -8808,8 +8936,8 @@
 "data": "2025-05-14",
 "temat": "wydarzenia z okazji 30 rocznicy powstania Biblioteki Publicznej w Dzielnicy Bemowo m.st. Warszawy",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -8823,8 +8951,8 @@
 "data": "2025-05-14",
 "temat": "budowy ścieżki rowerowej wzdłuż ul. Człuchowskiej od ul. Powstańców Śląskich do ul. Lazurowej",
 "radni": [
-"Zawitkowska Monika",
 "Kaczmarek Piotr",
+"Zawitkowska Monika",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -8952,8 +9080,8 @@
 "data": "2025-05-07",
 "temat": "wprowadzenia Młodzieżowego Budżetu Obywatelskiego na Bemowie.",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -9163,9 +9291,9 @@
 "data": "2025-04-16",
 "temat": "niepokojących prac na działce nr 180 w Lesie Bemowskim",
 "radni": [
-"Przychodzień-Schmidt Ewa",
 "Ciszkowski Maksymilian",
-"Wróblewska Sylwia"
+"Wróblewska Sylwia",
+"Przychodzień-Schmidt Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -9179,8 +9307,8 @@
 "data": "2025-04-16",
 "temat": "zabudowy działki przy ul. Pirenejskiej",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -9208,8 +9336,8 @@
 "data": "2025-04-16",
 "temat": "zagospodarowania terenu wokół nowych stacji metra",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -9971,21 +10099,21 @@
 "temat": "wniosków o ustanowienie pomników przyrody w rejonie ul. Szeligowskiej na terenie Chrzanowa w Dzielnicy Bemowo.",
 "radni": [
 "Ojrzanowski Mikołaj",
-"Lipiński Marek",
-"Ślusarczyk Monika",
-"Ciszkowski Maksymilian",
-"Przychodzień-Schmidt Ewa",
-"Zawitkowska Monika",
 "Wyganowska-Krzynówek Anna",
-"Dąbrowski Jarosław",
-"Faliszewska Judyta",
-"Kaczmarek Piotr",
-"Wróblewska Sylwia",
-"Łoboda Iwona",
-"Olejnik Katarzyna",
+"Ciszkowski Maksymilian",
 "Stańko Adam",
+"Lipiński Marek",
+"Przychodzień-Schmidt Ewa",
+"Wróblewska Sylwia",
 "Ryszkowski Maciej",
-"Leszczyńska Aleksandra"
+"Zawitkowska Monika",
+"Olejnik Katarzyna",
+"Kaczmarek Piotr",
+"Leszczyńska Aleksandra",
+"Łoboda Iwona",
+"Faliszewska Judyta",
+"Dąbrowski Jarosław",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -9999,8 +10127,8 @@
 "data": "2025-02-19",
 "temat": "przejęcia i wyremontowania ul. Borowej Góry przez Dzielnicę Bemowo",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -10014,8 +10142,8 @@
 "data": "2025-02-19",
 "temat": "utwardzenia przedeptu przy ul. Powstańców Śląskich 24 i 24a",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -10227,8 +10355,8 @@
 "data": "2025-02-13",
 "temat": "Systemu Informacji Pasażerskiej na stacji metra Bemowo.",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -10746,9 +10874,9 @@
 "data": "2025-01-10",
 "temat": "problemu parkowania na ulicy Hery",
 "radni": [
+"Ciszkowski Maksymilian",
 "Wróblewska Sylwia",
-"Ślusarczyk Monika",
-"Ciszkowski Maksymilian"
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -10972,8 +11100,8 @@
 "data": "2024-12-18",
 "temat": "drzew na ulicy Szeligowskiej",
 "radni": [
-"Ojrzanowski Mikołaj",
 "Kaczmarek Piotr",
+"Ojrzanowski Mikołaj",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -10988,8 +11116,8 @@
 "data": "2024-12-18",
 "temat": "Fortu Chrzanów",
 "radni": [
-"Ojrzanowski Mikołaj",
 "Kaczmarek Piotr",
+"Ojrzanowski Mikołaj",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -11018,8 +11146,8 @@
 "data": "2024-12-16",
 "temat": "ogromnego bałaganu na ul. Szeligowskiej",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -11146,8 +11274,8 @@
 "data": "2024-12-11",
 "temat": "oceny pracy nauczycieli",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -11203,8 +11331,8 @@
 "data": "2024-12-06",
 "temat": "wdrożenia we wszystkich szkołach na Bemowie programu walki z próchnicą",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -11867,8 +11995,8 @@
 "data": "2024-11-14",
 "temat": "Systemu Informacji Pasażerskiej na stacji metra Bemowo",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -11882,8 +12010,8 @@
 "data": "2024-11-14",
 "temat": "ewaluacji procesu dydaktycznego",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -11925,8 +12053,8 @@
 "data": "2024-11-14",
 "temat": "ekranów multimedialnych na stacji metra Bemowo",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -11940,8 +12068,8 @@
 "data": "2024-11-14",
 "temat": "parkingów Park&Ride przy budowanych stacjach linii metra M2 na Bemowie",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -12155,8 +12283,8 @@
 "data": "2024-11-07",
 "temat": "poprawy komunikacji na Chrzanowie po zapadnięciu się ul. Szeligowskiej",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -12170,8 +12298,8 @@
 "data": "2024-11-07",
 "temat": "montażu lustra drogowego na skrzyżowaniu ul. Strzelców i ul. Gabriela",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -12185,8 +12313,8 @@
 "data": "2024-11-07",
 "temat": "braku kanalizacji na osiedlu przy ul. Szeligowskiej 25A",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -12200,8 +12328,8 @@
 "data": "2024-11-07",
 "temat": "zmiany obwodu wyborczego",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -12215,8 +12343,8 @@
 "data": "2024-11-07",
 "temat": "nieutwardzonego odcinka ul. Batalionów Chłopskich",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -12230,8 +12358,8 @@
 "data": "2024-11-07",
 "temat": "braku koszy na śmieci na ul. Brygadzistów",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -12413,8 +12541,8 @@
 "data": "2024-10-28",
 "temat": "koszy na śmieci na ul. Lustrzanej, Tkaczy, Sterniczej i Słomianej",
 "radni": [
-"Ślusarczyk Monika",
-"Stańko Adam"
+"Stańko Adam",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -12597,8 +12725,8 @@
 "data": "2024-10-16",
 "temat": "nieracjonalnego wydłużenia trasy linii 105 przez dodatkowe skierowanie autobusu na ul. Jana Kazimierza",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -12612,8 +12740,8 @@
 "data": "2024-10-16",
 "temat": "remontu ul. Moździerzy",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -12627,8 +12755,8 @@
 "data": "2024-10-16",
 "temat": "ul. Siemiatyckiej",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -12642,8 +12770,8 @@
 "data": "2024-10-16",
 "temat": "wprowadzenia Młodzieżowego Budżetu Obywatelskiego w Dzielnicy Bemowo",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -12657,8 +12785,8 @@
 "data": "2024-10-16",
 "temat": "linii 105",
 "radni": [
-"Ojrzanowski Mikołaj",
 "Kaczmarek Piotr",
+"Ojrzanowski Mikołaj",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -12673,10 +12801,10 @@
 "data": "2024-10-16",
 "temat": "przyszłej trasy S7",
 "radni": [
+"Ciszkowski Maksymilian",
+"Kaczmarek Piotr",
 "Ojrzanowski Mikołaj",
 "Lipiński Marek",
-"Kaczmarek Piotr",
-"Ciszkowski Maksymilian",
 "Wosińska Anna",
 "Bartosiak Maciej"
 ],
@@ -12692,9 +12820,9 @@
 "data": "2024-10-16",
 "temat": "MPZP dla Jelonek Północnych",
 "radni": [
+"Kaczmarek Piotr",
 "Ojrzanowski Mikołaj",
 "Lipiński Marek",
-"Kaczmarek Piotr",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -13229,8 +13357,8 @@
 "data": "2024-10-01",
 "temat": "niebezpiecznej sytuacji drogowej występującej przy Połczyńskiej",
 "radni": [
-"Zawitkowska Monika",
 "Kaczmarek Piotr",
+"Zawitkowska Monika",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -13528,8 +13656,8 @@
 "data": "2024-09-19",
 "temat": "Wieloletniej Prognozy Finansowej",
 "radni": [
-"Ojrzanowski Mikołaj",
 "Kaczmarek Piotr",
+"Ojrzanowski Mikołaj",
 "Bartosiak Maciej"
 ],
 "klub": "Koalicja Obywatelska",
@@ -13544,8 +13672,8 @@
 "data": "2024-09-19",
 "temat": "rewitalizacji wieży kontroli lotów na Bemowie",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -13629,8 +13757,8 @@
 "data": "2024-09-18",
 "temat": "budowy ścieżek rowerowych",
 "radni": [
-"Ślusarczyk Monika",
-"Wyganowska-Krzynówek Anna"
+"Wyganowska-Krzynówek Anna",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
@@ -13644,8 +13772,8 @@
 "data": "2024-09-18",
 "temat": "zorganizowania Miejskiego Wyzwania Rowerowego",
 "radni": [
-"Ślusarczyk Monika",
-"Wyganowska-Krzynówek Anna"
+"Wyganowska-Krzynówek Anna",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -13855,8 +13983,8 @@
 "data": "2024-09-10",
 "temat": "braku pasów na skrzyżowaniu Batalionów Chłopskich i Rayskiego",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -13870,8 +13998,8 @@
 "data": "2024-09-10",
 "temat": "bałaganu przy pojemnikach na odzież używaną przy ul. Puszczy Solskiej 7 i ul. Rodzinnej",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -13885,8 +14013,8 @@
 "data": "2024-09-10",
 "temat": "braku organizacji przy zapisach na zajęcia dla seniorów",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -13956,8 +14084,8 @@
 "data": "2024-09-09",
 "temat": "renowacji budynków studni pobrań wody oligoceńskiej",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -13971,8 +14099,8 @@
 "data": "2024-09-09",
 "temat": "fatalnych skutków niedrożnej kanalizacji przy pawilonach na ul. Wyki 2",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14224,8 +14352,8 @@
 "data": "2024-09-05",
 "temat": "wyznaczenia priorytetu ruchu dla pieszych w stosunku do rowerzystów przy skrzyżowaniu ul. Borowej Góry i Powstańców Śląskich",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14239,8 +14367,8 @@
 "data": "2024-09-05",
 "temat": "wyznaczenia przejścia dla pieszych na ul. Siemiatyckiej oraz ul. Drzeworytów",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14381,8 +14509,8 @@
 "data": "2024-08-27",
 "temat": "urządzeń przeznaczonych dla dzieci z niepełnosprawnościami na placach zabaw.",
 "radni": [
-"Ślusarczyk Monika",
-"Wyganowska-Krzynówek Anna"
+"Wyganowska-Krzynówek Anna",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -14438,8 +14566,8 @@
 "data": "2024-08-19",
 "temat": "zaproszenia wybitnych postaci polskiego tenisa na otwarcie kortów tenisowych w Parku Górczewska",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14453,8 +14581,8 @@
 "data": "2024-08-19",
 "temat": "montażu ekranów akustycznych na ul. Lazurowej - od ul. Chrzanowskiej do ul. Połczyńskiej",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14468,8 +14596,8 @@
 "data": "2024-08-16",
 "temat": "montażu ekranów akustycznych oddzielających Chrzanów i trasę S8",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14483,8 +14611,8 @@
 "data": "2024-08-14",
 "temat": "znaku nakazu jazdy w prawo przy ul. Szeligowskiej 32",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14738,8 +14866,8 @@
 "data": "2024-08-05",
 "temat": "drugiej Pływalni dla Bemowa",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14753,8 +14881,8 @@
 "data": "2024-08-05",
 "temat": "przejazdu dla rowerów na Wrocławskiej",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14768,8 +14896,8 @@
 "data": "2024-08-05",
 "temat": "Budżetu Obywatelskiego",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14783,8 +14911,8 @@
 "data": "2024-08-05",
 "temat": "kompleksowej dyskusji na temat grillowania w parku Górczewska",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14798,8 +14926,8 @@
 "data": "2024-08-05",
 "temat": "planów wobec kortów tenisowych",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14813,8 +14941,8 @@
 "data": "2024-08-05",
 "temat": "ławek i ścieżki rowerowej w parku Górczewska",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14828,8 +14956,8 @@
 "data": "2024-08-05",
 "temat": "stacji Kolei na Bemowie",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14843,8 +14971,8 @@
 "data": "2024-08-05",
 "temat": "dostosowania długości świateł",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14858,8 +14986,8 @@
 "data": "2024-08-05",
 "temat": "Świętochowskiego",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14873,8 +15001,8 @@
 "data": "2024-08-05",
 "temat": "szpitala dla Bemowa",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14888,8 +15016,8 @@
 "data": "2024-08-05",
 "temat": "stacji Veturilo-rowerów miejskich na Bemowie",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -14903,8 +15031,8 @@
 "data": "2024-08-05",
 "temat": "dodatkowej wiaty przystankowej na przystanku Metro Bemowo",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15100,8 +15228,8 @@
 "data": "2024-07-25",
 "temat": "zwiększenia ilości nasadzeń drzew oraz zielenie przy budowie nowej szkoły na Chrzanowie",
 "radni": [
-"Ojrzanowski Mikołaj",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Ojrzanowski Mikołaj"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -15213,8 +15341,8 @@
 "data": "2024-07-02",
 "temat": "terminu remontu ul. Borowej Góry",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15228,8 +15356,8 @@
 "data": "2024-07-02",
 "temat": "bezodpływowej uliczki przy szkole na ul. Brygadzistów",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15243,8 +15371,8 @@
 "data": "2024-06-28",
 "temat": "zabudowy terenów zielonych przez deweloperów na Chrzanowie",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15272,8 +15400,8 @@
 "data": "2024-06-26",
 "temat": "sprawie progów zwalniających na ul. Rotundy",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15287,8 +15415,8 @@
 "data": "2024-06-26",
 "temat": "braku kosza do koszykówki przy Lazurowej 2",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15316,8 +15444,8 @@
 "data": "2024-06-26",
 "temat": "autobusu nr 349",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15331,8 +15459,8 @@
 "data": "2024-06-26",
 "temat": "Boernerowa",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15346,8 +15474,8 @@
 "data": "2024-06-26",
 "temat": "koszy przy stawie Jeziorzec",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15361,8 +15489,8 @@
 "data": "2024-06-26",
 "temat": "robót na ul. Lazurowej",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15376,8 +15504,8 @@
 "data": "2024-06-26",
 "temat": "koncertów na Lotnisku Bemowo",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15391,8 +15519,8 @@
 "data": "2024-06-26",
 "temat": "monitoringu w Parku Górczewska",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15406,8 +15534,8 @@
 "data": "2024-06-26",
 "temat": "ronda przy ul. Osmańczyka",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15421,8 +15549,8 @@
 "data": "2024-06-25",
 "temat": "budowy infrastruktury sportowej dla mieszkańców Chrzanowa na Bemowie",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15436,8 +15564,8 @@
 "data": "2024-06-25",
 "temat": "remontu boisk szkolnych przy ul. Tkaczy i ul. Czumy na Jelonkach",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -15495,20 +15623,20 @@
 "temat": "budowy drugiej pływalni na Bemowie",
 "radni": [
 "Ojrzanowski Mikołaj",
-"Ślusarczyk Monika",
-"Ciszkowski Maksymilian",
-"Przychodzień-Schmidt Ewa",
-"Zawitkowska Monika",
 "Wyganowska-Krzynówek Anna",
-"Faliszewska Judyta",
-"Kaczmarek Piotr",
-"Wróblewska Sylwia",
-"Łoboda Iwona",
-"Olejnik Katarzyna",
+"Ciszkowski Maksymilian",
 "Stańko Adam",
-"Wosińska Anna",
+"Przychodzień-Schmidt Ewa",
 "Ryszkowski Maciej",
-"Bartosiak Maciej"
+"Olejnik Katarzyna",
+"Kaczmarek Piotr",
+"Bartosiak Maciej",
+"Łoboda Iwona",
+"Faliszewska Judyta",
+"Wróblewska Sylwia",
+"Wosińska Anna",
+"Zawitkowska Monika",
+"Ślusarczyk Monika"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -15522,8 +15650,8 @@
 "data": "2024-06-19",
 "temat": "problemu nielegalnego parkowania na pasie zieleni przy ul. Kartezjusza",
 "radni": [
-"Przychodzień-Schmidt Ewa",
-"Ciszkowski Maksymilian"
+"Ciszkowski Maksymilian",
+"Przychodzień-Schmidt Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -15537,8 +15665,8 @@
 "data": "2024-06-19",
 "temat": "dodatkowego wyposażenia terenu przy SP 150",
 "radni": [
-"Przychodzień-Schmidt Ewa",
-"Olejnik Katarzyna"
+"Olejnik Katarzyna",
+"Przychodzień-Schmidt Ewa"
 ],
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
@@ -15678,8 +15806,8 @@
 "data": "2024-06-10",
 "temat": "otwartych boisk",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16086,8 +16214,8 @@
 "data": "2024-05-27",
 "temat": "harmonogramu Imprez w sezonie 2024",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16115,8 +16243,8 @@
 "data": "2024-05-23",
 "temat": "grillowania w parku Górczewska",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16130,8 +16258,8 @@
 "data": "2024-05-23",
 "temat": "frezowania Czumy",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16159,8 +16287,8 @@
 "data": "2024-05-23",
 "temat": "boiska przy Szobera",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16174,8 +16302,8 @@
 "data": "2024-05-23",
 "temat": "cukierni przy Raginisa",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16189,8 +16317,8 @@
 "data": "2024-05-23",
 "temat": "Leśnego Biegu",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16204,8 +16332,8 @@
 "data": "2024-05-23",
 "temat": "boiska przy Muszlowej",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16219,8 +16347,8 @@
 "data": "2024-05-23",
 "temat": "autobusu 201",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16346,8 +16474,8 @@
 "data": "2024-05-23",
 "temat": "potrzeb bemowskich szkół",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16361,8 +16489,8 @@
 "data": "2024-05-23",
 "temat": "Osiedla Przyjaźń",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16376,8 +16504,8 @@
 "data": "2024-05-23",
 "temat": "przesunięcia przystanku przy Batalionów Chłopskich",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",
@@ -16391,8 +16519,8 @@
 "data": "2024-05-23",
 "temat": "stojaków na rowery przy metrze",
 "radni": [
-"Sylwestrzak Marta",
-"Oborski Jarosław"
+"Oborski Jarosław",
+"Sylwestrzak Marta"
 ],
 "klub": "Niezrzeszeni",
 "status": "udzielono",

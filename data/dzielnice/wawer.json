@@ -2064,7 +2064,75 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "popiolek-jerzy-interpelacja-nr-318",
-"updated": "2026-12-18T03:39:41"
+"updated": "2026-12-19T07:59:53",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49781/92739660/ID-318-JPO.pdf/d21da685-d051-b86d-81c7-b4d11271a5cd?t=1792416510799",
+"pdf_pismo_nazwa": "ID-318-JPO.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49781/92739660/ID-318-JPO.docx/273dc392-31ae-f1e2-fbb9-0538ada25aa3?t=1792416512187",
+"radni": [
+"Popiołek Jerzy"
+],
+"tresc": "Warszawa, dn. 19 października 2026 r.\n\nZnak sprawy: UD-XIII-WOR.0003………202….\n\nJerzy Popiołek\nRadny Dzielnicy Wawer m.st. Warszawy\ne-mail: jpopiolek@um.warszawa.pl\nZarząd Dzielnicy Wawer m.st Warszawy\nul. Żegańska 1; 04-713 Warszawa\nza pośrednictwem\nPrzewodniczącego Rady Dzielnicy Wawer\nPana Michała Tomasza Żebrowskiego\n\nINTERPELACJA NR: …………………\n\nW sprawie: Utworzenia odrębnego przejścia na terenie Liceum Ogólnokształcącego im. Juliana Tuwima przy ul. Alpejskiej 16 w osiedlu Anin.\n\nNa terenie Liceum Ogólnokształcącego im. Juliana Tuwima przy ul. Alpejskiej 16 znajduje się znacznych rozmiarów ogólnodostępna przestrzeń z boiskami sportowymi, z których korzystają uczniowie i młodzież pozaszkolna. Poza godzinami funkcjonowania szkoły wskazany teren wykorzystywany jest do spotkań starszej młodzieży, podczas których często dochodzi do głośnych zachowań, spożywania alkoholu, pozostawiania śmieci oraz załatwiania potrzeb fizjologicznych.\n\nW związku z powyższym, na wniosek dyrekcji szkoły oraz okolicznych mieszkańców, zwracam się z prośbą o utworzenie odrębnego przejścia, które umożliwi zamykanie części terenu w wyznaczonych godzinach, przy jednoczesnym zachowaniu dostępu do boisk sportowych.\n\nProponuję, aby wzdłuż wschodniej części terenu, w miejscu zużytej, praktycznie nieistniejącej i od wielu lat nieużywanej bieżni, utworzyć ogólnodostępną alejkę pieszą łączącą ul. Alpejską z ul. Zorzy.\n\nAlejka powinna posiadać wejścia od strony obu ulic. Należy również zapewnić bezpośredni dostęp z alejki do boisk sportowych poprzez utworzenie dodatkowych bramek, aby młodzież mogła z nich korzystać także poza godzinami zajęć szkolnych. Wzdłuż alejki proponuję ustawić ławki oraz zainstalować oświetlenie.\n\nLiczę na poważne potraktowanie przedstawionej propozycji. Powyższe rozwiązanie pozwoli ograniczyć niewłaściwe wykorzystywanie terenu szkoły, poprawić bezpieczeństwo, a jednocześnie zachować dostępność boisk sportowych dla naszej utalentowanej młodzieży.\n\nPodstawa prawna: Art. 24 ust. 3-7 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (t.j. Dz. U. z 2025 r. poz. 1153, 1436)  w związku z § 32 Statutu Dzielnicy Wawer m.st. Warszawy, stanowiącym załącznik Nr 13 do uchwały Nr LXX/2182/2010 Rady m.st. Warszawy w sprawie nadania statutów dzielnicom miasta stołecznego Warszawy z dnia 14 stycznia 2010 r. (Dz. Urz. Woj. Maz. z 2022 r. poz. 9305).\n\n                                                                                                       Z poważaniem,\n\n                                                                                                        Jerzy Popiołek",
+"ocr_engine": "docx",
+"ocr_quality": 0.83,
+"podsumowanie_pismo": "Radny wnioskuje o utworzenie odrębnego przejścia wzdłuż wschodniej części terenu Liceum Ogólnokształcącego im. Juliana Tuwima przy ul. Alpejskiej 16, łączącego ul. Alpejską z ul. Zorzy. Propozycja obejmuje budowę alejki pieszej z wejściami od obu ulic, dodatkowych bramek do boisk sportowych, ławek oraz oświetlenia, aby ograniczyć niewłaściwe wykorzystywanie terenu szkoły poza godzinami zajęć.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wawer przekazał wniosek do Wydziału Architektury i Budownictwa Urzędu m.st. Warszawy celem rozpatrzenia możliwości realizacji inwestycji.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Alpejska",
+"numer": "16",
+"nazwa": "Liceum Ogólnokształcące im. Juliana Tuwima"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Alpejska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Zorzy"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Anin"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "d2fdd2e0c35a",
+"lokalizacje": [
+{
+"nazwa": "Alpejska 16",
+"lat": 52.217769,
+"lon": 21.169186,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Alpejska",
+"lat": 52.218406,
+"lon": 21.170866,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Zorzy",
+"lat": 52.217397,
+"lon": 21.180325,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wawer"
+],
+"obszary": [
+"Wawer"
+]
 },
 {
 "typ": "interpelacja",
@@ -2076,7 +2144,66 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-09",
 "slug": "popiolek-jerzy-interpelacja-nr-317",
-"updated": "2026-12-18T03:39:41"
+"updated": "2026-12-19T08:00:00",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49781/92739610/ID-317-JPO.pdf/1461f554-fae2-236c-0c51-6456561681e2?t=1792416506168",
+"pdf_pismo_nazwa": "ID-317-JPO.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49781/92739610/ID-317-JPO+ODP.pdf/ce3f747a-1eb8-b2a0-e824-62cc284647e6?t=1794216612934",
+"pdf_odpowiedz_nazwa": "ID-317-JPO+ODP.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49781/92739610/ID-317-JPO.docx/d90ac02f-7d79-3842-19b5-299763f5715f?t=1792416506411",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49781/92739610/ID-317-JPO+ODP.docx/b69b2eb1-cfcd-01aa-407a-5138474b09f6?t=1794216613166",
+"radni": [
+"Popiołek Jerzy"
+],
+"tresc": "Warszawa, dn.19 października 2026 r.\n\nZnak sprawy: UD-XIII-WOR.0003………202….\n\nJerzy Popiołek\nRadny Dzielnicy Wawer m.st. Warszawy\ne-mail: jpopiolek@um.warszawa.pl\nZarząd Dzielnicy Wawer m.st Warszawy\nul. Żegańska 1; 04-713 Warszawa\nza pośrednictwem\nPrzewodniczącego Rady Dzielnicy Wawer\nPana Michała Tomasza Żebrowskiego\n\nINTERPELACJA NR: …………………\n\nW sprawie: Uruchomienia dodatkowych postojów mobilnego Punktu Selektywnej Zbiórki Odpadów Komunalnych (MPSZOK) na terenie dzielnicy Wawer.\n\nZwracam się z wnioskiem o rozszerzenie harmonogramu funkcjonowania mobilnego Punktu Selektywnej Zbiórki Odpadów Komunalnych (MPSZOK) poprzez wprowadzenie jego regularnych, comiesięcznych postojów w dwóch lokalizacjach na terenie osiedla Anin.\n\nProblem dotyczy osób, które nie zawsze mają możliwość samodzielnego transportu zużytego ciężkiego sprzętu AGD do odległego punktu przy Urzędzie Dzielnicy w Międzylesiu. W efekcie część mieszkańców Anina nie może pozbyć się z mieszkań elektronicznych gratów w sposób zgodny z zasadami gospodarki odpadami.\n\nW związku z powyższym proponuję, aby w jedną sobotę w miesiącu mobilny PSZOK zatrzymywał się w dwóch poniżej wskazanych lokalizacjach na terenie Anina:\n\nW osiedlu IBJ, na parkingu w rejonie sklepu Kulfon przy ul. Zambrowskiej 8 - przez jedną godzinę\nNa parkingu przy pływalni Ośrodka Sportu i Rekreacji przy ul. V Poprzecznej 22 - przez kolejną godzinę tego samego dnia\n\nProszę o poważne rozważenie przedstawionej propozycji i podjęcie działań zmierzających do poprawy dostępności omawianych usług dla mieszkańców osiedla Anin.\n\nPodstawa prawna: Art. 24 ust. 3-7 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (t.j. Dz. U. z 2025 r. poz. 1153, 1436)  w związku z § 32 Statutu Dzielnicy Wawer m.st. Warszawy, stanowiącym załącznik Nr 13 do uchwały Nr LXX/2182/2010 Rady m.st. Warszawy w sprawie nadania statutów dzielnicom miasta stołecznego Warszawy z dnia 14 stycznia 2010 r. (Dz. Urz. Woj. Maz. z 2022 r. poz. 9305).\n\n                                                                                                       Z poważaniem,\n\n                                                                                                        Jerzy Popiołek",
+"ocr_engine": "docx",
+"ocr_quality": 0.78,
+"tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Wawer Miasta Stołecznego Warszawy\nul. Žegańska 1, 04-713 Warszawa, tel. 22 4 68 03, faks 22 443 69 22 wawer.sekretariat@um.warszawa.pl, um.warszawa.pl, wawer.um-warszawa.pl\nWarszawa, 6 listopada 2026 r.\nUD-Xlll-WOR.0003.13.2026\nPan\nJerzy Popiołek\nRadny Dzielnicy Wawer\nm.st. Warszawy\ne-mail: jpopiolek@um.warszawa.pl\nDotyczy: interpelacji nr 317 z 19 października 2026 r.\nSzanowny Panie Radny,\nw odpowiedzi na interpelację w sprawie uruchomienia dodatkowych punków postojów Mobilnego Punktu Selektywnej Zbiórki Odpadów Komunalnych (dalej: MPSZOK) na terenie dzielnicy Wawer m.st. Warszawy informuję, że za ich organizację odpowiada Biuro Gospodarki Odpadami Urzędu m.st. Warszawy. Z informacji uzyskanych od tom. Biura wynika, że korekty harmonogramu funkcjonowania punktów będą możliwe dopiero na etapie przygotowywania kolejnego postępowania o udzielenie zamówienia publicznego na prowadzenie MPSZOK na terenie m.st. Warszawy. Najwcześniej może to nastąpić w Il połowie 2027 r. chociaż Biuro zastrzega sobie prawo do aneksowania aktualnie obowiązującej umowy do końca 2028 r. Wówczas też odbędzie się analiza ewentualnych nowych lokalizacji.\nBiuro Gospodarki Odpadami wskazało, że punkty MPSZOK mogą być zlokalizowane wyłącznie na terenach, do których Miasto posiada tytuł prawny. Przy ustalaniu ich lokalizacji będą brane pod uwagę w szczególności: dostępność terenów, możliwości organizacyjne, potrzeba zapewnienia mieszkańcom całej dzielnicy możliwie dogodnego dostępu do tych punktów oraz możliwość zaparkowania samochodu dla osób, które dowożą odpady.\nOsoba do kontaktu: Marcin Kulesza, m.kulesza@um.warszawa.pl, telefon: 22 443 68 63, adres do korespondencji: ul. Žegańska 1, 04-713 Warszawa, ADE: AE:PL-59771-19267-VAWUU-24.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.84,
+"podsumowanie_pismo": "Radny wnioskuje o wprowadzenie comiesięcznych postojów mobilnego Punktu Selektywnej Zbiórki Odpadów Komunalnych (MPSZOK) w dwóch lokalizacjach na terenie osiedla Anin w celu ułatwienia mieszkańcom pozbywania się zużytego sprzętu AGD.",
+"podsumowanie_odpowiedz": "Urząd informuje, że organizacja postojów MPSZOK leży w kompetencjach Biura Gospodarki Odpadami Urzędu m.st. Warszawy. Możliwe korekty harmonogramu będą rozpatrywane dopiero przy przygotowywaniu nowego postępowania o udzielenie zamówienia publicznego, najwcześniej w drugiej połowie 2027 roku. Decyzja uwzględni dostępność terenów oraz możliwości organizacyjne.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Zambrowska",
+"numer": "8"
+},
+{
+"rodzaj": "adres",
+"ulica": "V Poprzeczna",
+"numer": "22"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "34f06527bd41",
+"lokalizacje": [
+{
+"nazwa": "Zambrowska 8",
+"lat": 52.215308,
+"lon": 21.171653,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "V Poprzeczna 22",
+"lat": 52.219132,
+"lon": 21.162773,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wawer"
+],
+"obszary": [
+"Wawer"
+]
 },
 {
 "typ": "zapytanie",
@@ -2088,7 +2215,58 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-07",
 "slug": "czerwonka-rafal-zapytanie-nr-191",
-"updated": "2026-12-18T03:39:41"
+"updated": "2026-12-19T08:06:37",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49781/92619155/ZD-191-RCZ.pdf/dc1eb4d1-fd3d-790d-2772-1381ca63b0a6?t=1792056521858",
+"pdf_pismo_nazwa": "ZD-191-RCZ.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49781/92619155/ZD-191-RCZ+ODP.pdf/dc9ffe93-02a0-1a17-0011-a973e9898e49?t=1793112754472",
+"pdf_odpowiedz_nazwa": "ZD-191-RCZ+ODP.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49781/92619155/ZD-191-RCZ.docx/7ae0896b-111d-269e-ee54-a7e1e4de34ba?t=1792056522143",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49781/92619155/ZD-191-RCZ+ODP.docx/d9b38026-1d8e-e6bd-4123-7ba6d564ec1d?t=1793112757885",
+"radni": [
+"Czerwonka Rafał"
+],
+"tresc": "Warszawa, 14 października 2026 r.\nZnak sprawy: UD-XIII-WOR.0003………202………..\nRafał Czerwonka\nRadny Dzielnicy Wawer m.st. Warszawy\ne-mail: HYPERLINK \"mailto:rczerwonka@um.warszawa.pl\"rczerwonka@um.warszawa.pl,\ntel. + 48 697 030 782\nwww.rafalczerwonka.pl\n\nZarząd Dzielnicy Wawer m.st. Warszawy\nul. Żegańska 1\n04-713 Warszawa\nza pośrednictwem\nPrzewodniczącego Rady Dzielnicy Wawer\nPana Michała Tomasza Żebrowskiego\nZapytanie Nr ……\n\nw sprawie: \tpoprawy bezpieczeństwa i porządku publicznego na terenie pumptracka\nprzy ul. Paczkowskiej na osiedlu Sadul\n\nZwracam się z prośbą o podjęcie działań zmierzających do poprawy bezpieczeństwa i porządku publicznego na terenie pumptracka przy ul. Paczkowskiej na osiedlu Sadul.\n\nZ przekazywanych przez mieszkańców sygnałów wynika, że miejsce to regularnie staje się miejscem spotkań dużych grup młodzieży, których zachowanie budzi niepokój okolicznych mieszkańców i innych użytkowników tego terenu. Zgłaszane problemy obejmują m.in. używanie wulgaryzmów, zaczepianie przechodniów oraz odpalanie petard. Sytuacje te powodują poczucie zagrożenia i dyskomfort,\na w konsekwencji zniechęcają mieszkańców do korzystania z tego miejsca, a nawet do przechodzenia w jego pobliżu. Co szczególnie niepokojące, z obiektu, który powinien służyć rekreacji i aktywności sportowej, nie mogą swobodnie korzystać niektórzy młodzi mieszkańcy, dla których został on przeznaczony.\n\nOpisany problem wskazuje na potrzebę podjęcia działań, które pozwolą przywrócić temu miejscu bezpieczny i ogólnodostępny charakter. Celem nie jest ograniczanie możliwości spotykania się młodzieży, lecz zapewnienie przestrzegania zasad współżycia społecznego oraz ochrony wszystkich użytkowników przestrzeni publicznej przed zachowaniami zakłócającymi spokój i wywołującymi poczucie zagrożenia.\n\nW związku z powyższym proszę o udzielenie odpowiedzi na następujące pytania:\nJakie działania urząd zamierza podjąć w celu poprawy bezpieczeństwa i przywrócenia porządku publicznego na terenie pumptracka przy ul. Paczkowskiej?\nCzy możliwe jest zwrócenie się do Policji oraz Straży Miejskiej m.st. Warszawy o zwiększenie częstotliwości patroli, w szczególności w godzinach i dniach, w których najczęściej dochodzi do opisanych incydentów?\nCzy istnieje możliwość objęcia tego terenu miejskim monitoringiem wizyjnym? Jeśli tak, jakie działania i formalności byłyby niezbędne do realizacji takiego rozwiązania? Jeśli nie, proszę o wskazanie przyczyn oraz ewentualnych rozwiązań alternatywnych.\nCzy urząd odnotował wcześniej zgłoszenia dotyczące zakłócania porządku lub zagrożeń bezpieczeństwa w tym miejscu? Jeśli tak, jakie działania zostały dotychczas podjęte i z jakim skutkiem?\nCzy możliwe jest przeprowadzenie analizy bezpieczeństwa tego terenu, we współpracy z właściwymi służbami, oraz wypracowanie konkretnych działań zapobiegawczych?\n\nProszę o potraktowanie sprawy jako istotnej z punktu widzenia bezpieczeństwa mieszkańców oraz zapewnienia im możliwości swobodnego i bezpiecznego korzystania z ogólnodostępnej infrastruktury rekreacyjnej.\n\nPodstawa prawna:\nArt. 24 ust. 3-7 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (t.j. Dz. U. z 2024 r. poz. 609, 721) w związku z § 32 Statutu Dzielnicy Wawer m.st. Warszawy, stanowiącym załącznik Nr 13 do uchwały Nr LXX/2182/2010 Rady m.st. Warszawy w sprawie nadania statutów dzielnicom miasta stołecznego Warszawy z dnia 14 stycznia 2010 r. (Dz. Urz. Woj. Maz. z 2022 r. poz. 9305).\n\nZ poważaniem\n\nRafał Czerwonka",
+"ocr_engine": "docx",
+"ocr_quality": 0.83,
+"tresc_odpowiedzi": "Warszawa, 27 października 2026\n\nPan\nRafał Czerwonka\nRadny Dzielnicy Wawer m.st. Warszawy\nDotyczy: zapytania nr 191 w sprawie poprawy bezpieczeństwa i porządku publicznego na terenie pumptracka przy ul. Paczkowskiej na osiedlu Sadul\nSzanowny Panie,\nbezpieczeństwo osób korzystających z obiektu oraz utrzymanie go w dobrym stanie są dla Zarządu Dzielnicy Wawer m.st. Warszawy ważne. Sygnały mieszkańców w tej sprawie traktujemy poważnie.\nUrząd podejmie działania w zakresie swoich możliwości. Kopię niniejszej odpowiedzi przekażemy właściwej jednostce Policji oraz Straży Miejskiej m.st. Warszawy z prośbą o ocenę sytuacji i objęcie rejonu pumptracka szczególną uwagą podczas realizowanych działań. Decyzje dotyczące organizacji służby oraz sposobu reagowania na zgłaszane zdarzenia należą do właściwych formacji.\nW przypadku zakłócania porządku, odpalania petard, aktów wandalizmu, zaczepiania przechodniów lub innych niepokojących zachowań prosimy o bieżące zgłaszanie zdarzeń pod numerem alarmowym 112 albo do Straży Miejskiej m.st. Warszawy pod numerem 986. Takie zgłoszenia pozwalają służbom szybko reagować, oceniać skalę występujących zjawisk i kierować działania tam, gdzie są najbardziej potrzebne.\nInformacje o zgłoszeniach i interwencjach dotyczących zakłócania porządku publicznego gromadzą Policja oraz Straż Miejska m.st. Warszawy. W strukturze Urzędu Dzielnicy nie ma komórki odpowiedzialnej za przyjmowanie takich zgłoszeń, prowadzenie ich ewidencji oraz podejmowanie interwencji. Dlatego ocena sytuacji w tym zakresie wymaga informacji, którymi dysponują właściwe służby.\nEwentualne objęcie terenu monitoringiem wizyjnym powinno być poprzedzone analizą liczby i rodzaju zgłaszanych zdarzeń oraz skuteczności innych działań. Monitoring jest jednym z możliwych rozwiązań, ale decyzja o jego zastosowaniu powinna wynikać z potwierdzonych potrzeb i oceny służb. Na obecnym etapie, bez takiej analizy, przesądzanie o instalacji monitoringu byłoby przedwczesne\nZwróciliśmy się do Policji i Straży Miejskiej o ocenę sytuacji w tej lokalizacji. Chcemy, aby działania podejmowane w tej sprawie odpowiadały rzeczywistej sytuacji i potrzebom użytkowników obiektu. Zależy nam, aby pumptrack przy ul. Paczkowskiej pozostał bezpiecznym, zadbanym i dostępnym dla wszystkich mieszkańców miejscem rekreacji.\nZ wyrazami szacunku\nPaweł Michalec\nBurmistrz Dzielnicy\nUrząd Dzielnicy Wawer\n27 października 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym) 2/2",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.88,
+"podsumowanie_pismo": "Radny Dzielnicy Wawer zwraca się z prośbą o podjęcie działań mających na celu poprawę bezpieczeństwa i porządku publicznego na terenie pumptracka przy ul. Paczkowskiej na osiedlu Sadul. Sygnalizuje problemy z zakłócaniem spokoju, używaniem wulgaryzmów, zaczepianiem przechodniów oraz odpalaniem petard, co powoduje dyskomfort mieszkańców i ogranicza korzystanie z obiektu.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Wawer informuje, że urząd podejmie działania w zakresie swoich możliwości. Kopię odpowiedzi przekazano Policji oraz Straży Miejskiej z prośbą o objęcie rejonu pumptracka szczególną uwagą podczas patroli. W przypadku zakłócania porządku zaleca się zgłaszanie zdarzeń pod numerem 112 lub 986. Decyzja o ewentualnym monitoringu wizyjnym wymaga wcześniejszej analizy zgłoszeń i skuteczności innych działań.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Paczkowska",
+"numer": "brak numeru w treści pisma"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Sadul"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "e2d4623ca4f5",
+"lokalizacje": [
+{
+"nazwa": "Paczkowska",
+"lat": 52.211414,
+"lon": 21.154073,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wawer"
+],
+"obszary": [
+"Wawer"
+]
 },
 {
 "typ": "interpelacja",
@@ -2100,7 +2278,43 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "buczynska-joanna-malgorzata-interpelacja-nr-316",
-"updated": "2026-12-18T03:39:41"
+"updated": "2026-12-19T08:33:13",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49781/92417265/ID-316-JBU.pdf/06d6c879-28b0-92f8-01bb-cac3948e4430?t=1791446123795",
+"pdf_pismo_nazwa": "ID-316-JBU.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49781/92417265/ID-316-JBU-ODP.pdf/7c8e7ef0-0371-3ff8-901d-ff91a5ada668?t=1792482247016",
+"pdf_odpowiedz_nazwa": "ID-316-JBU-ODP.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49781/92417265/ID-316-JBU.docx/0b462ac9-c981-dffb-ef1c-286367da043d?t=1791446156937",
+"radni": [
+"Buczyńska Joanna Małgorzata"
+],
+"tresc": "Warszawa, 7.10.2026 r.\nZnak sprawy:UD-XIII-WOR.0003………202………..\nJoanna Buczyńska\nRadna Dzielnicy Wawer m.st. Warszawy\ne-mail: jbuczynska@um.warszawa.pl\ntel.: 662-051-118\n\nZarząd Dzielnicy Wawer\nm.st. Warszawy\nul. Żegańska 1\n04-713 Warszawa\nza pośrednictwem\nPrzewodniczącego Rady Dzielnicy Wawer\nPana Michała Tomasza Żebrowskiego\nInterpelacja Nr ……\nW sprawie: przywrócenia oświetlenia na łączniku ulic Łasaka i Sęczkowej.\nZwracam się z prośbą o podjęcie kroków mających na celu przywrócenie oświetlenia na drodze łączącej ulicę Sęczkową z ulicą Łasaka (rejon Łasaka 47).\nPragnę dodać, że droga ta jest bardzo często uczęszczana przez okolicznych mieszkańców, a zwłaszcza przez dzieci udające się tędy do szkoły, na plac zabaw i pobliskie boisko.\n\nPodstawa prawna:\nArt. 24 ust. 3-7 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym\t(t.j. Dz. U. z 2025 r.\npoz. 1153, 1436)  w związku z § 32 Statutu Dzielnicy Wawer m.st. Warszawy, stanowiącym załącznik Nr 13 do uchwały Nr LXX/2182/2010 Rady m.st. Warszawy w sprawie nadania statutów dzielnicom miasta stołecznego Warszawy z dnia 14 stycznia 2010 r. (Dz. Urz. Woj. Maz. z 2022 r. poz. 9305).\nZ poważaniem\n Joanna Buczyńska",
+"ocr_engine": "docx",
+"ocr_quality": 0.75,
+"tresc_odpowiedzi": "**Zastępca Burmistrza Dzielnicy Wawer Miasta Stołecznego Warszawy**\n\nul. Żegańska 1, 04-713 Warszawa, tel. 22 443 68 03, faks 22 443 69 22\nwawer.sekretariat@um.warszawa.pl, um.warszawa.pl, wawer.um.warszawa.pl\n\nWarszawa, 19 października 2026 r.\n\n**Znak Sprawy:** UD-XIII-WOR.0003.11.2026\n\n![img-0.jpeg](img-0.jpeg)\n\n**Pani**\n**Joanna Buczyńska**\n**Radna Dzielnicy Wawer**\n**m.st. Warszawy**\n\n**Dotyczy:** interpelacji nr 316, w sprawie przywrócenia oświetlenia na łączniku ulic Łasaka i Sęczkowej.\n\nSzanowna Pani Redne\n\nw odpowiedzi na Pani interpelację nr 316 z dnia 7 października 2026 r. w sprawie przywrócenia oświetlenia na łączniku ulic Łasaka i Sęczkowej informuję, że nie ma możliwości ponownego uruchomienia przedmiotowego oświetlenia.\n\nOświetlenie zostało odłączone przez Zarząd Dróg Miejskich z uwagi na to, iż nie jest ono ujęte w inwentaryzacji ZDM jako oświetlenie uliczne kwalifikujące się do eksploatacji i konserwacji zgodnie z obowiązującymi wymogami dla lokalizacji urządzeń oświetlenia ulicznego na terenie m.st. Warszawy.\n\nOświetlenie zlokalizowane jest na drodze niepublicznej (działce będącej użytkiem drogowym), co uniemożliwia eksploatację i konserwację przez m.st. Warszawa.\n\n**Osoba do kontaktu:** Aleksy Strzelecki, astrzelecki@um.warszawa.pl, +48 224436877\n\nZ wyrazami siacunku\n\nZASTĘPCA BURMISTRZA\nDZIELNICY WAWER M.ST. WARSZAWY\n\nRadna Barmistrza",
+"ocr_odpowiedz_engine": "mistral-ocr",
+"ocr_odpowiedz_quality": 0.8,
+"podsumowanie_pismo": "Radna Dzielnicy pyta o podjęcie działań w celu przywrócenia oświetlenia na łączniku ulic Łasaka i Sęczkowej, często uczęszczanym przez mieszkańców, w tym dzieci.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Wawer informuje, że nie ma możliwości ponownego uruchomienia oświetlenia, gdyż zostało ono odłączone przez Zarząd Dróg Miejskich. Powodem jest brak ujęcia oświetlenia w inwentaryzacji ZDM jako kwalifikującego się do eksploatacji oraz lokalizacja na drodze niepublicznej.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Łasaka",
+"ulica2": "Sęczkowa"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "2044b3c78a53",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Henryka Łasaka / Sęczkowa"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "zapytanie",

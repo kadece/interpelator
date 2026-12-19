@@ -2028,7 +2028,7 @@
 "status": "",
 "data_udostepnienia": "2026-12-15",
 "slug": "grudzien-wanda-interpelacja-nr-187",
-"updated": "2026-12-19T07:54:19",
+"updated": "2026-12-19T08:42:09",
 "radni": [
 "Grudzień Wanda"
 ]
@@ -3314,7 +3314,7 @@
 "status": "",
 "data_udostepnienia": "2026-12-15",
 "slug": "grudzien-wanda-zapytanie-nr-169",
-"updated": "2026-12-19T07:54:20",
+"updated": "2026-12-19T08:42:11",
 "radni": [
 "Grudzień Wanda"
 ]
@@ -3719,7 +3719,7 @@
 "status": "",
 "data_udostepnienia": "2026-12-02",
 "slug": "michalski-krzysztof-interpelacja-nr-162-1",
-"updated": "2026-12-19T07:54:26",
+"updated": "2026-12-19T08:42:17",
 "radni": [
 "Michalski Krzysztof"
 ]
@@ -9498,7 +9498,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-06",
 "slug": "michalski-krzysztof-zapytanie-nr-67",
-"updated": "2026-12-18T03:50:19"
+"updated": "2026-12-19T08:00:27",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie67.pdf/ee8fc4a1-7dcb-9ca4-d175-ee766a83efc3?t=1792416430209",
+"pdf_pismo_nazwa": "zapytanie67.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+67_2026+%281%29.pdf/edeba4f2-f0bf-fd93-e26b-ddfe54eb3366?t=1793962413128",
+"pdf_odpowiedz_nazwa": "Odpowiedź+67_2026+(1).pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie67.docx/a424c8c1-83aa-1896-a49c-e942d3677bd1?t=1792416438289",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+67_2026+%281%29.docx/c6f12473-55e4-50c9-73c4-8a52b2fc4924?t=1793962419066",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o wystąpienie do ZZW z prośbą o informacje, kiedy rozpocznie się remont zabytkowego ogrodzenia skweru przy Markowskiej. Od kilku lat takie zadanie inwestycyjne jest w budżecie ZZW, ale do dziś nie rozpoczęto prac. Jaki jest aktualny status, harmonogram i budżet?",
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc_odpowiedzi": "informuję, że w 2024 roku oddaliśmy do użytkowania mieszkańcom Pragi-Północ nowy skwer zlokalizowany przy ul. Markowskiej. W ramach realizacji inwestycji wykonano nowe nasadzenia roślin ozdobnych, wybudowano alejki spacerowe, fontannę posadzkową oraz plac zabaw dla dzieci. Teren został również wyposażony w nowe kosze, ławki oraz pozostałe elementy małej architektury.\nW celu podniesienia poziomu bezpieczeństwa użytkowników skweru oraz poprawy walorów estetycznych przestrzeni publicznej, w ramach zadania inwestycyjnego  w kwietniu 2025 roku zleciliśmy opracowanie kompletnej dokumentacji projektowej remontu zabytkowego ogrodzenia skweru. Dokumentacja uzyskała wszystkie wymagane decyzje administracyjne, uzgodnienia i opinie, w tym decyzję właściwego Konserwatora Zabytków oraz pozwolenie na budowę. Odbiór końcowy dokumentacji nastąpił w marcu 2026 roku. W ramach opracowania sporządzono również kosztorysy inwestorskie, zgodnie z którymi szacunkowy koszt realizacji zadania wynosi 1,37 min zł. Wysokość nakładów finansowych wynika ze specyfiki prac konserwatorskich i restauratorskich prowadzonych przy obiektach objętych ochronną konserwatorską.\nZ uwagi na brak zabezpieczonych środków finansowych umożliwiających realizację przedmiotowego działania, w sierpniu 2026 roku wystąpiliśmy do Biura Polityki Lokalowej m.st. Warszawy z wnioskiem o przyznanie dofinansowania ze środków z Gminnego Programu Rewitalizacji Pragi-Północ. W przypadku uzyskania dofinasowania planujemy, realizację robót budowalnych w latach 2027-2028.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.86,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące terminu rozpoczęcia remontu zabytkowego ogrodzenia skweru przy ulicy Markowskiej, aktualnego statusu, harmonogramu oraz budżetu zadania.",
+"podsumowanie_odpowiedz": "Urząd informuje, że w kwietniu 2025 roku zlecono opracowanie dokumentacji projektowej remontu ogrodzenia, która uzyskała wszystkie wymagane decyzje administracyjne i pozwolenie na budowę. Odbiór dokumentacji nastąpił w marcu 2026 roku, a szacunkowy koszt realizacji wynosi 1,37 mln zł. Z uwagi na brak zabezpieczonych środków finansowych, w sierpniu 2026 roku wystąpiono o dofinansowanie ze środków Gminnego Programu Rewitalizacji Pragi-Północ. W przypadku jego uzyskania, prace planowane są na lata 2027-2028.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Markowska",
+"nazwa": "skwer przy Markowskiej"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "99307d820fbc",
+"lokalizacje": [
+{
+"nazwa": "Markowska",
+"lat": 52.253649,
+"lon": 21.044366,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9510,7 +9557,84 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-30",
 "slug": "michalski-krzysztof-interpelacja-nr-66",
-"updated": "2026-12-18T03:50:19"
+"updated": "2026-12-19T08:00:35",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja66+%281%29.pdf/87855930-e7e7-4208-993a-7572601873bc?t=1792416351457",
+"pdf_pismo_nazwa": "interpelacja66+(1).pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+66_2026.pdf/77e4aec4-9a36-7128-93ca-b09861fcba0e?t=1793357398773",
+"pdf_odpowiedz_nazwa": "Odpowiedź+66_2026.pdf",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+66_2026.docx/89f61478-20a7-ccbb-015b-ef7631839b27?t=1793357405185",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "|  Wiceprzewodniczący Rady Dzielnicy Praga-Północ m. st. Warszawy **Krzysztof Michalski** (imię i nazwisko radnego) Rada Dzielnicy Praga-Północ Kadencja 2024-2029 ul. Kłopotowskiego 15 | Warszawa Praga-Północ | Wpłynęło do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ m.st. Warszawy 19-10-2025 w dniu ... r.  |\n| --- | --- | --- |\n|  W ramach wykonywania mandatu radnego przekładam **INTERPELACJĘ** w następującej sprawie: Szanowni Państwo, zwracam się z wnioskiem o realizację remontu chodnika biegnącego na działkach miejskich wzdłuż terenu posesji Radzymińska 82 i 82A, od strony wału kolejowego (od Jadowskiej do Radzymińskiej). Istniejący tam chodnik jest zarośnięty, wymaga też naprawy. Jest to miejsce, którądy przemieszcza się wielu mieszkańców i mieszkanek Szmulowizny i Targówka. Proszę również o dostawienie tam 2-3 latarni solarnych przeniesionych ze skweru Kępna.  |   |   |\n|  Warszawa, dnia 07.10.2026 r. | Krzysztof Michalski  |   |\n|  Po wypełnieniu interpelacji, należy ją przekazać do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ m. st. Warszawy. Zarejestrowano pod nr. UD-VII-WOR.0003.66.2026  |   |   |\n|  Przewodniczący Rady Dzielnicy Praga-Północ m.st. Warszawy Dnia 19-10-2025 Podpis PRZEWODNICZĄCY RADY DZIELNICY PRAGA-PÓŁNOC M.ST. WARSZAWY  |   |   |\n\nMarcin Dąbrowski\n\n**Odpowiedź (w 2 egzemplarzach)** na zgłoszoną interpelację powinna być udzielona pisemnie nie później niż **w terminie 14 dni od daty otrzymania\\***.\n\n* Art. 24 ust. 6 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz.U.2019.506 j.t.)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.71,
+"tresc_odpowiedzi": "W odpowiedzi na interpelację w sprawie remontu chodnika w rejonie ul. Radzymińskiej 82 i 82a informuję, że Urząd Dzielnicy posiada wstępną wycenę remontu chodnika. Remont chodnika został wpisany do planu remontów.\nUrząd Dzielnicy jest w trakcie ustalania możliwości przeniesienia słupów oświetleniowych z modernizowanego skweru przy ul. Kępnej. Realizacja nastąpi nie wcześniej niż w 2027 r.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.8,
+"podsumowanie_pismo": "Radny wnioskuje o remont zarośniętego i uszkodzonego chodnika przy posesjach Radzymińska 82 i 82a oraz o dostawienie 2-3 latarni solarnych przeniesionych ze skweru Kępna.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy posiada wstępną wycenę remontu chodnika, który został wpisany do planu remontów. Realizacja remontu nie nastąpi przed 2027 rokiem. Przeniesienie latarni solarnych zmodernizowanego skweru Kępna jest w trakcie ustalania.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Radzymińska",
+"numer": "82"
+},
+{
+"rodzaj": "adres",
+"ulica": "Radzymińska",
+"numer": "82a"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Radzymińska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Jadwiszyńska"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Szmulowizna"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "d008041f11ae",
+"lokalizacje": [
+{
+"nazwa": "Radzymińska 82",
+"lat": 52.262784,
+"lon": 21.05573,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Radzymińska 82a",
+"lat": 52.262623,
+"lon": 21.05638,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Radzymińska",
+"lat": 52.278171,
+"lon": 21.067818,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9522,7 +9646,53 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-12",
 "slug": "michalski-krzysztof-interpelacja-nr-65",
-"updated": "2026-12-18T03:50:19"
+"updated": "2026-12-19T08:00:54",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja65.pdf/44d35b8b-191b-b349-a2ec-f12b5e9a9c8a?t=1792416261288",
+"pdf_pismo_nazwa": "interpelacja65.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+65_2026.pdf/4c30dbc5-89d5-108c-3f52-9463cbf29268?t=1794485914808",
+"pdf_odpowiedz_nazwa": "Odpowiedź+65_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja65.docx/1595f2fe-df0a-ae23-71be-136fa153bfee?t=1792416270093",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+65_2026.docx/b547763d-9ce5-734e-e36e-26a242a09f3a?t=1794485920377",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o informacje jaki był łączny koszt prac prowadzonych przez firmę Tombruk w tym roku na ulicy Siedleckiej.\nProszę też o rozbicie kosztów na poszczególne zlecenia udzielane Tombrukowi (chodniki, asfalt, poprawki, rozpłytowania itp.) oraz kopie tych zleceń.\nProszę również o kopie protokołów odbioru prac.",
+"ocr_engine": "docx",
+"ocr_quality": 0.9,
+"tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Praga-Północ Miasta Stołecznego Warszawy\n\nul. Księdza Ignacego Kłopotowskiego 15, 03-708 Warszawa, tel. 22 443 79 02\npragopolnoc.sekretariat@um.warszawa.pl, um.warszawa.pl, pragopn.um.warszawa.pl\n\nWarszawa, dnia\n\n10 - 11 2026\n\nZnak sprawy: UD-VII-WOR.0003.65.2026\n\nPan Krzysztof Michalski\nRadny Dzielnicy Praga-Północ m.st.\nWarszawy\nw miejscu\n\nDotyczy: odpowiedzi na interpelację\n\nw odpowiedzi na interpelację w sprawie remontu ul. Siedleckiej informuję, że koszt wykonanych prac wyniósł 3 095 819,47 zł.\n\nW załączeniu zlecenia oraz protokoły odbioru.\n\nOsoba do kontaktu: Agnieszka Paśnik, tel. 22 443 80 13, email: apasnik@um.warszawa.pl\n\nZASTĘPCA BURMISTRZA  \nDZIELNICY PRAGA-PÓŁNOC M.ST. WARSZAWY  \nSylwester Klimuk\n\n## PROTOKÓŁ ODBIORU\n\nrobót drogowych wykonanych przez Firmę:\n\nTOMBRUK Sp. z o.o.\n\nul. Grodzieńska 20/12\n\n03-750 Warszawa\n\nspisany w dniu 04.09.2026 r.\n\n**OBIEKT: ulice gminne na terenie Dzielnicy Praga-Północ**\n**zgodnie ze zleceniem nr 1/2026-2027 z dnia 27.08.2026 r.**\n\n### KOMISJA W SKŁADZIE:\n\n1. Agnieszka Paśnik – Wydział Infrastruktury dla Dzielnicy Praga-Północ\n2. Agnieszka Korzeniewska – Wydział Infrastruktury dla Dzielnicy Praga-Północ\n3. Marcin Osiński – Wykonawca\n\n**Po wizji w terenie komisja ustaliła, że dokonuje odbioru ww. robót bez uwag.**\n\nOkres gwarancji i rękojmi ustala się zgodnie z § 10 Umowy nr PRN/VII/WIR/B/I/2/1/1/990/2026-2027/11/381 z dnia 27.08.2026 r.\n\nWartość wykonanych robót wynosi: 923 768,44 (łącznie z podatkiem VAT)\n\n(słownie: dziewięćset dwadzieścia trzy siedemset sześćdziesiąt osiem 44/100 zł) na podstawie kosztorysu powykonawczego.\n\nRoboty zostały wykonane w terminie zgodnym ze zleceniem nr 1/2026-2027 z dnia 27.08.2026 r., odbiór nie jest opóźniony w stosunku do obowiązującego terminu.\n\nRoboty wykonane zgodnie z umową nr PRN/VII/WIR/B/I/2/1/1/990/2026-2027/11/381 z dnia 27.08.2026 r.\n\nNa tym protokół zakończono i podpisano:\n\n1.\n\n2.\n\n3.\n\n## PROTOKÓŁ ODBIORU\n\nrobót drogowych wykonanych przez Firmę:\n\nTOMBRUK Sp. z o.o.\n\nul. Grodzieńska 20/12\n\n03-750 Warszawa\n\nspisany w dniu 03.11.2026 r.\n\n**OBIEKT: ulice gminne na terenie Dzielnicy Praga-Północ**\n**zgodnie ze zleceniem nr 2/2026-2027 z dnia 07.09.2026 r.**\n\n### KOMISJA W SKŁADZIE:\n\n1. Agnieszka Paśnik – Wydział Infrastruktury dla Dzielnicy Praga-Północ\n2. Agnieszka Korzeniewska – Wydział Infrastruktury dla Dzielnicy Praga-Północ\n3. Marcin Osiński – Wykonawca\n\n**Po wizji w terenie komisja ustaliła, że dokonuje odbioru ww. robót bez uwag.**\n\nOkres gwarancji i rękojmi ustala się zgodnie z § 10 Umowy nr PRN/VII/WIR/B/I/2/1/1/990/2026-2027/11/381 z dnia 27.08.2026 r.\n\nWartość wykonanych robót wynosi: 610 933,72 (łącznie z podatkiem VAT)\n\n(słownie: sześćset dziesięć tysięcy dziewięćset trzydzieści trzy 72/100 zł) na podstawie kosztorysu powykonawczego.\n\nRoboty zostały wykonane w terminie zgodnym ze zleceniem nr 2/2026-2027 z dnia 07.09.2026 r., odbiór nie jest opóźniony w stosunku do obowiązującego terminu.\n\nRoboty wykonane zgodnie z umową nr PRN/VII/WIR/B/I/2/1/1/990/2026-2027/11/381 z dnia 27.08.2026 r.\n\nNa tym protokół zakończono i podpisano:\n\n1.\n\n2.\n\n3.\n\n## PROTOKÓŁ ODBIORU\n\nrobót drogowych wykonanych przez Firmę:\n\nTOMBRUK Sp. z o.o.\n\nul. Grodzieńska 20/12\n\n03-750 Warszawa\n\nspisany w dniu 10.08.2026 r.\n\n**OBIEKT: ulice gminne na terenie Dzielnicy Praga-Północ**\n**zgodnie ze zleceniem nr 6/2025-2026 z dnia 11.05.2026 r.**\n\nKOMISJA W SKŁADZIE:\n\n1. Agnieszka Paśnik – Wydział Infrastruktury dla Dzielnicy Praga-Północ\n2. Krzysztof Cmiel – Wydział Infrastruktury dla Dzielnicy Praga-Północ\n3. Marcin Osiński – Wykonawca\n\n**Po wizji w terenie komisja ustaliła, że dokonuje odbioru ww. robót bez uwag.**\n\nOkres gwarancji i rękojmi ustala się zgodnie z § 10 Umowy nr PRN/VII/WIR/B/I/2/1/1/1313/2025-2026/11/617 z dnia 07.10.2025 r.\n\nWartość wykonanych robót wynosi.: 881 223,66 zł (łącznie z podatkiem VAT)\n\n(słownie: osiemset osiemdziesiąt jeden dwieście dwadzieścia trzy 66/100 zł) na podstawie kosztorysu powykonawczego.\n\nRoboty zostały wykonane w terminie zgodnym ze zleceniem nr 6/2025-2026 z dnia 11.05.2026 r., odbiór nie jest opóźniony w stosunku do obowiązującego terminu.\n\nRoboty wykonane zgodnie z umową nr PRN/VII/WIR/B/I/2/1/1/1313/2025-2026/11/617 z dnia 07.10.2025 r.\n\nNa tym protokół zakończono i podpisano:\n\n1. ...\n\n2. ...\n\n3. ...\n\n**Urząd Miasta Stołecznego Warszawy**\nWydział Infrastruktury dla Dzielnicy Praga-Północ\nul. Księdza Ignacego Kłopotowskiego 15, 03-708 Warszawa, tel. 22 443 80 12\nprogopolnoc.wir@um.warszawa.pl, um.warszawa.pl, progopn.um.warszawa.pl\n\nWarszawa, 11.05.2026 r.\n\n**TOMBRUK Sp. z o.o.**\nul. Grodzieńska 20/12\n03-750 Warszawa\n\n# **ZLECENIE NR 6/2025-2026**\n\nUrząd Miasta Stołecznego Warszawy Dzielnica Praga Północ zleca na podstawie Umowy nr PRN/VII/WIR/B/I/2/1/1/1313/2025-2026/11/617 z dnia 07.10.2025 r. wykonanie następujących prac związanych z bieżącym utrzymaniem ulic na terenie Dzielnicy Praga-Północ:\n\n|  Ulica / nr | Zakres robót  |\n| --- | --- |\n|  ul. Siedlecka odc.Otwocka/Łochowska | Rozebranie chodników z kostki betonowej na podsypce cementowo-piaskowej – 2434 m² Koryta wykonywane mechanicznie gł. 10 cm w gruncie kat. II-VI na całej szerokości jezdni i chodników – 2434 m² Warstwa górna podbudowy z kruszyw łamanych gr. 10 cm – 2434 m² Chodniki z płyt betonowych o wymiarach 50x50x7 cm na podsypce piaskowej, spoiny wypełnione piaskiem – 2434 m² Chodniki z kostki brukowej betonowej grubości 8 cm na podsypce cementowo-piaskowej z wypełnieniem spoin piaskiem – 290 m² Wywóz ziemi samochodami samowyładowczymi na odległość do 1 km grunt. kat. III – 200 m³ Wywóz ziemi samochodami samowyładowczymi - za każdy następny 1 km – 200 m³ Wywiezienie samochodami samowyładowczymi gruzu z rozbieranych konstrukcji zwirobetonowych i żelbetowych na odległość do 1 km – 59 m³ Wywiezienie samochodami samowyładowczymi gruzu z rozbieranych konstrukcji - za każdy następny 1 km - 59 m³  |\n\nOrientacyjna wartość zlecenia wynosi 881 223,66 zł (brutto). Wartość zlecenia nie może wynieść więcej niż wartość umowy. Rozliczenie powyższych robót nastąpi kosztorysem powykonawczym wraz ze szkicem powykonawczym robót. Termin zakończenia robót ustala się na dzień 07.08.2026 r.\n\nDYREKTOR OFEKTÓWANIA  \nI PRZYGOTOWANIA PODUKCJI  \nArchiwum Dziński\n\nNACZELNIK\nWYDZIAŁU INFRASTRUKTURY\nDLA DZIENNICY PRAGA-PÓŁNOC\n\nDyrektor ofektora\n\n## PROTOKÓŁ ODBIORU\n\nrobót drogowych wykonanych przez Firmę:\n\nTOMBRUK Sp. z o.o.\n\nul. Grodzieńska 20/12\n\n03-750 Warszawa\n\nspisany w dniu 10.08.2026 r.\n\n**OBIEKT: ulice gminne na terenie Dzielnicy Praga-Północ**\n**zgodnie ze zleceniem nr 7/2025-2026 z dnia 09.07.2026 r.**\n\n### KOMISJA W SKŁADZIE:\n\n1. Agnieszka Paśnik – Wydział Infrastruktury dla Dzielnicy Praga-Północ\n2. Krzysztof Cmiel – Wydział Infrastruktury dla Dzielnicy Praga-Północ\n3. Marcin Osiński – Wykonawca\n\n**Po wizji w terenie komisja ustaliła, że dokonuje odbioru ww. robót bez uwag.**\n\nOkres gwarancji i rękojmi ustala się zgodnie z § 10 Umowy nr PRN/VII/WIR/B/I/2/1/1/1313/2025-2026/11/617 z dnia 07.10.2025 r.\n\nWartość wykonanych robót wynosi.: 365 619,22 zł (łącznie z podatkiem VAT)\n\n(słownie: trzysta sześćdziesiąt pięć sześćset dziewiętnaście 22/100 zł) na podstawie kosztorysu powykonawczego.\n\nRoboty zostały wykonane w terminie zgodnym ze zleceniem nr 7/2025-2026 z dnia 09.07.2026 r., odbiór nie jest opóźniony w stosunku do obowiązującego terminu.\n\nRoboty wykonane zgodnie z umową nr PRN/VII/WIR/B/I/2/1/1/1313/2025-2026/11/617 z dnia 07.10.2025 r.\n\nNa tym protokół zakończono i podpisano:\n\n1.\n\n2.\n\n3.\n\n**Urząd Miasta Stołecznego Warszawy**\nWydział Infrastruktury dla Dzielnicy Praga-Północ\nul. Księdza Ignacego Kłopotowskiego 15, 03-708 Warszawa, tel. 22 443 80 12\npragapolnoc.wir@um.warszawa.pl, um.warszawa.pl, pragapn.um.warszawa.pl\n\nWarszawa, 09.07.2026 r.\n\n**TOMBRUK Sp. z o.o.**\nul. Grodzieńska 20/12\n03-750 Warszawa\n\n# **ZLECENIE NR 7/2025-2026**\n\nUrząd Miasta Stołecznego Warszawy Dzielnica Praga Północ zleca na podstawie Umowy nr PRN/VII/WIR/B/I/2/1/1/1313/2025-2026/11/617 z dnia 07.10.2025 r. wykonanie następujących prac związanych z bieżącym utrzymaniem ulic na terenie Dzielnicy Praga-Północ:\n\n|  Ulica / nr | Zakres robót  |\n| --- | --- |\n|  ul. Siedlecka odc. Otwocka/Lochowska | Rozebranie krawężników betonowych 15x30 cm na podsypce cementowo-piaskowej – 715 m² Rozebranie ław pod krawężniki z betonu – 25 m³ Krawężniki betonowe wystające o wymiarach 15x30 cm bez ław na podsypce cementowo-piaskowej – 715 m² Wywóz ziemi samochodami samowyładowczymi na odległość do 1 km grunt. kat. III – 134,50 m³ Wywóz ziemi samochodami samowyładowczymi - za każdy następny 1 km – 134 m³ Wywiezienie samochodami samowyładowczymi gruzu z rozbieranych konstrukcji żwirobetonowych i żelbetowych na odległość do 1 km – 57,32 m³ Wywiezienie samochodami samowyładowczymi gruzu z rozbieranych konstrukcji - za każdy następny 1 km – 57,32 m³ Regulacja pionowa studzienek dla urządzeń podziemnych przy objętości betonu w jednym miejscu od 0,1 do 0,2 – 28,70 m³ Frezowanie powierzchni betonowych frezarką o szerokości wałka 20 cm na głębokość 4 mm – 2 105 m²  |\n\nOrientacyjna wartość zlecenia wynosi 365 619,22 zł (brutto). Wartość zlecenia nie może wynieść więcej niż wartość umowy. Rozliczenie powyższych robót nastąpi kosztorysem powykonawczym wraz ze szkicem powykonawczym robót. Termin zakończenia robót ustala się na dzień 07.08.2026 r.\n\nDYREKTOR ds. OFERTYWANIA  \n I PRZYGOTOWANIA PROPOKCJI  \n *Otycarta*  \n *Mariusz Kozłowski*\n\nNACZELNIK  \n WYDZIAŁU INFRASTRUKTURY  \n DLA DZIENNICY PRAGA-PÓŁNOC  \n *Agnieszka Korzeniewska*\n\nodchodzili 27.08.2026\n\nOznaczenia wartości zlecenia wynosi 935 500,00 zł (brutto). Wartość zlecenia nie może wynosić więcej niż wartość umowy. Rozliczenie powyższych szkół naszego konsorcjonu powyższym, Termin zakonczania szkół zostali się na 5 lat 10.09.2026 r.[{\"box_2d\": [196, 44, 904, 899], \"label\": \"table\", \"caption\": \"<table><thead><tr><th>Obraz</th><th>Zaw370</th><th>STP</th><th>Wartość naszego zostania</th><th>STP</th><th>Zachowanie zostania</th><th>STP</th><th>Wartość podmiotu</th><th>Wartość podmiotu do obrotu</th><th>Powolność obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wartość podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiotu do obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiot o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu o obrotu</th><th>Wart. podmiotu\n\nZLECENIE NR.2/2026-2027 z dnia 07.09.2026 r. Urząd Miasta Stołecznego Warszawy Dzielnica Praga Północ zleca na podstawie Umowy nr PPN/VII/WR/8/1/2/1/1/990/2026-2027/11/381 z dnia 27.08.2026 r. wykonane wykazanych w tabeli prac związanych z bieżącym utrzymaniem ulic na terenie Dzielnicy Praga-Północ\n\n|  Udział | Wypusty odwiedzi na innowacje typ ciągłe D400 oraz z ruchom żelowym | Kanały z n.r. PVC łączonych na węzła o 6 znam. 160 mm | Rozłożenie podbudowy z betonu gr. 15 cm mechanicznie | Warstwa górna podbudowy z truszyw łamanych o grubości po zagęszczeniu 10 cm | Mechaniczne oczyszczenia i skrapienie emułują archiwą na zlece podbudowy lub nawierzchni betonowej/lub uważnej, zużycie emułcji 0,5 kg/m2 | Nawierzchnia z mieszanech mineralno-bitumicznych warstwa ścierania o gr. 4 cm; wydajność rozładania 200 t/dzień | Nawierzchnia z mieszanech mineralno-bitumicznych warstwa ścierania o gr. 4 cm; wydajność rozładania 200 t/dzień | Transport mieszanki mineralno-bitumicznej i wyładnie do miejsca wbudowania na odległość do 0,5 km środkami transportu o lodowności ponad 5,0 do 10,0 t | Dodatek ze transportem mieszanki mineralno-bitumicznej i wyładnie do miejsca wbudowania na odległość powyżej 0,5 km środkami transportu o lodowności ponad 5,0 do 10,0 t - za każde 0,5 km | Podsypka cementowa-piaskowa z zagęszczeniem mechanicznych i cm grubości warstwy po zagęszczeniu | Podsypka cementowa-piaskowa z zagęszczeniem mechanicznych i cm grubości warstwy po zagęszczeniu | Chodniki z kostki brukowej betonowej grubości 8 cm na podsypce cementowo-piaskowej i wypełnianiem spoin piaskiem | Ustężenie bezpieczeństwa na to - punktowe elementy odkierowane (PEO) naciśnieniem naklejane | Prostowanie pionowych smaków - drogowych - skupić z n.r. stalowych | Remonty rządowe chodników z płyt betonowych o wym. 92x50x7 cm na podsypce cementowo-piaskowej ze spółkami wypełnianymi zagotową cementową | Remonty cząstkowe nawierzchni bitumicznych mieszankami mineralno-zalabowymi z obcinawieniem brzegużki mechanicznie  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  L.p. | 10 | 11 | 16 | 18 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 29 | 30 | 41 | 60 | 61  |\n|  jednostko rozliczeniowe | mb | mb | m2 | m2 | m2 | m2 | m2 | t | t | m2 | m2 | m2 | set. | set. | m2 | t  |\n|  cena jednostkowa netto | 4 850,00 | 150,00 | 55,00 | 40,00 | 4,00 | 115,00 | 110,00 | 49,00 | 65,00 | 7,00 | 13,00 | 160,00 | 25,00 | 25,00 | 80,00 | 1 150,00  |\n|  w. Średnieka odc. Otwocka - kochowska | 17,92 | 6,72 | 79,52 | 79,52 | 2157,6 | 1201,2 | 1414,56 | 345,52 | 651,04 | 79,52 | 79,52 | 88,48 | 22,4 | 68 | 17,92 | 5,04  |\n|   | 17,92 | 6,72 | 79,52 | 79,52 | 2157,6 | 1201,2 | 1414,56 | 345,52 | 651,04 | 79,52 | 79,52 | 88,48 | 22,4 | 68 | 17,92 | 5,04  |\n\nOrientacyjna wartość zlecenia wynosi 610 933,72 zł (brutto). Wartość zlecenia nie może wynieść więcej niż wartość umowy. Rozliczenie powyższych rabid nastąpi kosztorysem powykonawczym. Termin zakończenia robót ustala się na dzień 02.11.2026 r.\n\nNACZELNIK\nPYDZIAŁU INFRASTRUKTURY\nUŁĄDZIENICY PRAGA PÓŁNOC\n\nPiotr Korzeniowska\n\nWYKŁADY GDAŁO\nWYKŁADY GDAŁO\nDLA DZIEŃSKA PRAGA PÓŁNOC\n\n2014.10.31 2014.10.31 2014.10.31 2014.10.31 2014.10.31 2014.10.31 2014.10.31 2014.10.31 2014.10.31 2014.10.31 2\n\n|  № | Наименование показателя | Вид拖м | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора | Вид подбора  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  1 | Нормативно-правовая система | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1  |\n|  2 | Нормативно-правовая система | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2  |\n|  3 | Нормативно-правовая система | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3  |\n|  4 | Нормативно-правовая система | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4  |\n|  5 | Нормативно-правовая система | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5  |\n|  6 | Нормативно-правовая система | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6  |\n|  7 | Нормативно-правовая система | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7  |\n|  8 | Нормативно-правовая система | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8  |\n|  9 | Нормативно-правовая система | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9  |\n|  10 | Нормативно-правовая система | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10  |\n|  11 | Нормативно-правовая система | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11 | 11  |\n|  12 | Нормативно-правовая система | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12 | 12  |\n|  13 | Нормативно-правовая система | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13  |\n|  14 | Нормативно-правовая система | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14  |\n|  15 | Нормативно-правовая система | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15 | 15  |\n|  16 | Нормативно-правовая система | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16 | 16  |\n|  17 | Нормативно-правовая система | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17 | 17  |\n|  18 | Нормативно-правовая система | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18 | 18  |\n|  19 | Нормативно-правовая система | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19 | 19  |\n|  20 | Нормативно-правовая система | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20 | 20  |\n|  21 | Нормативно-правовая система | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21 | 21  |\n|  22 | Нормативно-правовая система | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22  |\n|  23 | Нормативно-правовая система | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23 | 23  |\n|  24 | Нормативно-правовая система | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24  |\n|  25 | Нормативно-правовая система | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25  |\n|  26 | Нормативно-правовая система | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 26  |\n|  27 | Нормативно-правовая система | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27 | 27  |\n|  28 | Нормативно-правовая система | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28  |\n|  29 | Нормативно-правовая система | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29 | 29  |\n|  30 | Нормативно-правовая система | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30  |\n\nMICZELNIK\nINFRASTRUKTURY\nICTPRAGA POLNOC\n\nS. R. v. S.\nSOLK KOTZENOWER\n\n![img-0.jpeg](img-0.jpeg)\n\n![img-1.jpeg](img-1.jpeg)",
+"ocr_odpowiedz_engine": "mistral-ocr",
+"ocr_odpowiedz_quality": 0.44,
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o łączny koszt prac wykonanych przez firmę Tombruk w tym roku na ulicy Siedleckiej oraz o rozbicie kosztów na poszczególne zlecenia i kopie zleceń oraz protokołów odbioru prac.",
+"podsumowanie_odpowiedz": "Łączny koszt prac wykonanych przez firmę Tombruk na ulicy Siedleckiej wyniósł 3 095 819,47 zł. W załączeniu przekazano kopie zleceń oraz protokołów odbioru.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Siedlecka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "4dd98971c846",
+"lokalizacje": [
+{
+"nazwa": "Siedlecka",
+"lat": 52.258517,
+"lon": 21.056861,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9534,7 +9704,45 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-09",
 "slug": "michalski-krzysztof-interpelacja-nr-64",
-"updated": "2026-12-18T03:50:19"
+"updated": "2026-12-19T08:01:01",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja64.pdf/1b83727e-13a1-96ee-8b78-28989749e2a7?t=1792416135834",
+"pdf_pismo_nazwa": "interpelacja64.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+64_2026.pdf/cf473595-ae73-0076-808a-a99661527479?t=1793619267730",
+"pdf_odpowiedz_nazwa": "Odpowiedź+64_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja64.docx/fdd814d2-94de-b443-fee5-f72b7181df93?t=1792416143673",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+64_2026.docx/597a12a0-7b55-8701-6e02-cfc0c59b0c0d?t=1793619275673",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nZwracam się z wnioskiem o udostępnienie zestawienia zawartych przez Miasto Stołeczne Warszawę (ZDM, inne jednostki), a dotyczących obszaru dzielnicy Praga-Północ, umów z inwestorami prywatnymi z art. 16 ustawy o drogach gminnych (dotyczy umów czekających na realizację – zawartych do chwili obecnej, tj. października 2026). Proszę o zestawienie w formie tabeli z następującymi kolumnami:\nZ kim umowa\nJaki zakres\nJaka wartość umowy\nJakie terminy realizacji\nCzy były aneksy – kiedy\nCzy są opóźnienia – jakie kroki podjęto\nLink do projektu organizacji ruchu",
+"ocr_engine": "docx",
+"ocr_quality": 0.82,
+"tresc_odpowiedzi": "W odpowiedzi na interpelację radnego Krzysztofa Michalskiego z 7 października br. (przekazaną pismem o numerze UD-VII-WOR.0003.64.2026 z 21 października br. - data wpływu do ZDM 21 października br.) w sprawie udostępnienia zestawienia umów zawartych z inwestorami prywatnymi na podstawie art. 16 ustawy o drogach publicznych, Zarząd Dróg Miejskich przesyła zestawienie umów. W zakresie udostępnienia projektów organizacji ruchu jednostką właściwą jest Biuro Zarządzania Ruchem Drogowym.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.78,
+"podsumowanie_pismo": "Radny wnioskuje o udostępnienie zestawienia umów zawartych przez Miasto Stołeczne Warszawa z prywatnymi inwestorami na podstawie art. 16 ustawy o drogach gminnych dotyczących obszaru dzielnicy Praga-Północ. Wnioskuje o podanie danych w formie tabeli, w tym informacji o stronach umowy, zakresie, wartości, terminach realizacji, aneksach, opóźnieniach oraz linku do projektu organizacji ruchu.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich przesłał zestawienie umów. Biuro Zarządzania Ruchem Drogowym jest właściwe do udostępnienia projektów organizacji ruchu.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "7b4864257b6d",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Praga-Północ"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9546,7 +9754,36 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-30",
 "slug": "michalski-krzysztof-interpelacja-nr-63",
-"updated": "2026-12-18T03:50:19"
+"updated": "2026-12-19T08:01:07",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja63.pdf/d3cdfc21-ce1b-8952-5055-4677c34975b3?t=1792416052733",
+"pdf_pismo_nazwa": "interpelacja63.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+63_2026+%281%29.pdf/accfaf85-462c-d068-0d93-bf8ed86617b4?t=1793279227244",
+"pdf_odpowiedz_nazwa": "Odpowiedź+63_2026+(1).pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja63.docx/0748c92a-ef79-ac6a-5118-d48f8a5887bd?t=1792416061326",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+63_2026+%281%29.docx/40689888-1941-b00f-76f1-14fbcc07c415?t=1793279232229",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem do Zarządu o wskazanie pomieszczenia na potrzeby Rady Seniorów w budynku UD. Nie chodzi przy tym o salę na spotkania tylko pomieszczenie z komputerem, drukarką, szafkami itp., jakie było we wcześniejszych latach udostępnianie na potrzeby Rady.",
+"ocr_engine": "docx",
+"ocr_quality": 0.88,
+"tresc_odpowiedzi": "odpowiadając na Pana interpelację w sprawie pomieszczenia dla Rady Seniorów w budynku Urzędu Dzielnicy Praga - Północ m.st. Warszawy, wyjaśniam, że Rada Seniorów Dzielnicy Praga-Północ m.st. Warszawy korzysta z pomieszczenia w Urzędzie Dzielnicy Praga-Północ m.st. Warszawy w postaci sali konferencyjnej nr 210.\nRada Seniorów Dzielnicy Praga-Północ m.st. Warszawy m.st. Warszawy jest podmiotem kolegialnym, zgodnie z § 3 ust. 1 Statutu Rady Dzielnicy Praga-Północ m.st. Warszawy „W skład Rady wchodzi nie więcej piętnaście osób (...)”, sala konferencyjna nr 210 jest pomieszczeniem, w którym Rada Seniorów ma zapewnione komfortowe warunki, żeby się spotykać i swobodnie obradować.\nBez wątpienia więc, Rada Seniorów Dzielnicy Praga-Północ m.st. Warszawy ma zapewnione miejsce spotkań oraz obsługę administracyjno-biurową, którą zapewnia komórka organizacyjna Urzędu wskazana przez Burmistrza Dzielnicy.\nInformuję, że nie jest możliwe udostępnienie na potrzeby Rady Seniorów innego pomieszczenia niż sala konferencyjna nr 210.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.88,
+"podsumowanie_pismo": "Radny wnioskuje o wskazanie pomieszczenia z wyposażeniem biurowym (komputer, drukarka, szafki) dla Rady Seniorów w budynku Urzędu Dzielnicy, a nie jedynie sali konferencyjnej.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że Rada Seniorów korzysta z sali konferencyjnej nr 210, która zapewnia warunki do spotkań i obsługę administracyjną. Nie przewiduje się udostępnienia innego pomieszczenia.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "c00908e27ea2",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -9558,7 +9795,44 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "michalski-krzysztof-interpelacja-nr-62",
-"updated": "2026-12-18T03:50:19"
+"updated": "2026-12-19T08:15:15",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja62.pdf/d01422a3-8e5f-62c8-2074-9d0cb120d35d?t=1791971875922",
+"pdf_pismo_nazwa": "interpelacja62.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+62_2026.pdf/4329a7a2-9b0e-b674-e932-9555339beaef?t=1792763527522",
+"pdf_odpowiedz_nazwa": "Odpowiedź+62_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja62.docx/224d5a92-92bf-08de-bed7-85b6d29c3626?t=1791971884482",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+62_2026.docx/112a9ef8-b695-1820-f9c1-067cb617ded2?t=1792763535680",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o informacje jaki jest status powstałych ze środków BO trzech mini skwerów przy Kosmowskiej i Białostockiej. Jaka jednostka za nie odpowiada? Jak wyglądają kwestie utrzymania, sprzątania, nowych nasadzeń? Proszę też o poprawę wygrodzeń na skwerze Białostocka, wymianę i oczyszczenie tablic z graffiti na obu skwerach przy Kosmowskiej, nowe nasadzenia na każdym ze skwerów.",
+"ocr_engine": "docx",
+"ocr_quality": 0.9,
+"tresc_odpowiedzi": "w odpowiedzi na Pana interpelację dotyczącą terenów zieleni przy ul. I. Kosmowskiej, ul. Grodzieńskiej oraz ul. Białostockiej uprzejmie informuję, że utrzymanie czystości i porządku na terenach w zarządzie dzielnicy leży w kompetencji Zarządu Praskich Terenów Publicznych Wygrodzenie zieleni na skwerze przy ul. Białostockiej jest tymczasowe i po spełnieniu swojej funkcji zostanie zdemontowane\nEwentualne wykonanie nowych nasadzeń będzie możliwe w kolejnych łatach, przy czym na terenie skweru przy ul. Białostockiej nie ma już miejsca na dosadzenie drzew.\nJednocześnie informuję, że gwarancja udzielona przy realizacji projektu BO 2024 pn. Nowe zielone skwery Pragi nie obejmuje aktów wandalizmu (zniszczone tablice informacyjne). Ewentualne czyszczenie lub wymiana tablic jest możliwa w ramach bieżącej konserwacji.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.92,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące statusu trzech mini skwerów powstałych ze środków BO przy ulicach Kosmowskiej i Białostockiej. Pyta o jednostkę odpowiedzialną za ich utrzymanie, kwestie sprzątania, nowych nasadzeń oraz o poprawę wygrodzeń na skwerze Białostocka, wymianę i oczyszczenie tablic z graffiti oraz nowe nasadzenia na każdym ze skwerów.",
+"podsumowanie_odpowiedz": "Urząd informuje, że utrzymanie czystości i porządku na terenach w zarządzie dzielnicy leży w kompetencji Zarządu Praskich Terenów Publicznych. Wygrodzenie na skwerze przy ul. Białostockiej jest tymczasowe i zostanie zdemontowane. Nowe nasadzenia będą możliwe w kolejnych latach, jednak na skwerze przy ul. Białostockiej nie ma już miejsca na dosadzenie drzew. Gwarancja udzielona przy realizacji projektu BO 2024 nie obejmuje aktów wandalizmu – ewentualne czyszczenie lub wymiana tablic jest możliwa w ramach bieżącej konserwacji.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Kosmowska",
+"ulica2": "Białostocka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "78e0de5b8dfe",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Kosmosu / Białostocka"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -9570,7 +9844,84 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-26",
 "slug": "michalski-krzysztof-interpelacja-nr-61",
-"updated": "2026-12-18T03:50:21"
+"updated": "2026-12-19T08:15:24",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja61.pdf/f82f3ed7-cdfe-9e4c-8431-db0a79d97da0?t=1791971784234",
+"pdf_pismo_nazwa": "interpelacja61.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+61_2026.pdf/b7de15b3-ddfa-c12e-c1af-0a9c2bb5ad51?t=1793176014391",
+"pdf_odpowiedz_nazwa": "Odpowiedź+61_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja61.docx/dd4817b9-4dff-8315-8a4e-096981d2ed4e?t=1791971793929",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+61_2026.docx/dfe8d9dd-39a4-fbb6-a914-fbe04fa0b335?t=1793176019649",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o informacje jaki jest aktualny status budowy ciągu pieszo-rowerowego na cmentarz choleryczny? Jakie działania są podejmowane (poza rolowaniem środków na kolejne lata) aby ten ciąg powstał? Jak wyglądają ustalenia z PKP PLK i innymi podmiotami grupy PKP, a jak z ZDM? Czy możliwe jest chociaż wybudowanie chodnika od przejścia przez Starzyńskiego do bramy w wale kolejowym?",
+"ocr_engine": "docx",
+"ocr_quality": 0.89,
+"tresc_odpowiedzi": "Odpowiadając na Pana interpelację przekazuję informacje na temat budowy ciągu pieszo-rowerowego prowadzącego na cmentarz choleryczny.\nCmentarz choleryczny usytuowany jest na gruncie stanowiącym własność Skarbu Państwa w użytkowaniu wieczystym Polskich Kolei Państwowych S.A. Działka, na której mieści się cmentarz nie ma dostępu do drogi publicznej. Realizacja inwestycji polegającej na wybudowaniu dojścia do niego uzależniona jest od pozyskania gruntu od PKP S.A.\nZasady i warunki współpracy przy budowie bezpiecznego dojścia do cmentarza i adaptacji terenu wokół niego określone zostały w porozumieniu zawartym 21 listopada 2018 r. pomiędzy m.st. Warszawą oraz spółkami PKP PLK S.A. i PKP S.A. Zgodnie z porozumieniem PKP S.A. ma darować m.st. Warszawie prawo użytkowania wieczystego gruntów, na których znajduje się cmentarz (działka ewidencyjna 6/10 z obrębu 4-18-09) i droga do niego prowadząca (działka ewidencyjna nr 6/11), a także ustanowić nieodpłatną służebność przejścia i przejazdu na swojej działce (działka ewidencyjna 6/12} w celu zapewnienia dostępu do drogi publicznej.\nZe względu na plany związane z realizacją inwestycji pn.: „Zwiększenie przepustowości na odcinku Warszawa Wschodnia - Nasielsk (Kątne/Świercze)\" w ramach projektu pn.: „Prace przygotowawcze dla wybranych projektów”, równolegle z przeniesieniem na Miasto prawa użytkowania wieczystego, PKP S.A. ustanowi ograniczone prawo rzeczowe - prawo użytkowania terenu stanowiącego działkę ewidencyjną nr 6/11 - na rzecz PKP PLK S.A.\nBiorąc powyższe pod uwagę przedmiotem darowizny na rzecz m.st. Warszawy będzie prawo użytkowania wieczystego gruntów obciążonych ograniczonym prawem rzeczowym, tj. prawem użytkowania. Zgodnie z kodeksem cywilnym użytkownik ma prawo do korzystania z cudzej rzeczy oraz pobierania jej pożytków.\nNieodpłatne nabycie gruntu obciążonego innym prawem podlega ograniczeniom. Zgodnie z Uchwałą Rady m.st. Warszawy nr XXVIII/534/2004 z 15 kwietnia 2004 r. ze zmianami w sprawie zasad nabywania, zbywania i obciążania nieruchomości m.st. Warszawy oraz ich wydzierżawiania powyżej lat trzech gdy nabycie następuje w drodze darowizny lub pod innym nieodpłatnym tytułem a nieruchomość jest obciążana lub obciążona ograniczonymi prawami rzeczowymi, innymi ciężarami lub obowiązkami, które ograniczają lub przewyższają przysporzenie, to do dokonania takiej, czynności wymagana jest zgoda Rady m.st. Warszawy.\nNie mamy informacji na temat treści prawa użytkowania, którym obciążone ma być prawo użytkowania wieczystego. Nie jesteśmy zatem w stanie oszacować jak prawo użytkowania wpłynie na wartość darowanej nieruchomości. Nie mamy również informacji wystarczających do oszacowania wartości służebności gruntowej przejścia, której ustanowienie warunkuje możliwość nabycia przez Miasto prawa użytkowania gruntów stanowiących działki ewidencyjne nr 6/10 i 6/11 z obrębu 4-18-09 i zrealizowania inwestycji polegającej na budowie kładki pieszo-rowerowej. Brak konkretnych i szczegółowych informacji nie pozwala na doprowadzenie procedury nabycia do końca.\n3 marca 2026 r. wystąpiliśmy do PKP S.A. z prośbą o wskazanie okresu, na jaki ma zostać ustanowione prawo użytkowania, na jakiej powierzchni będzie wykonywane, na czym polegać będzie korzystanie przez PKP PLK S.A. z nieruchomości, a także doprecyzowanie informacji dotyczących ustanowienia służebności przejścia i wskazanie powierzchni pasa służebnego w mkw.\n5 marca 2026 r. otrzymaliśmy informację od PKP S. A., że spółka zwróciła się do PKP PLK SA z prośbą o niezwłoczne przekazanie ww. informacji. W czerwcu 2026 r. ponowiliśmy prośbę. Do dzisiaj nie otrzymaliśmy informacji ani z PKP S.A. ani z PKP PLK S.A.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.87,
+"podsumowanie_pismo": "Radny wnioskuje o informacje na temat aktualnego statusu budowy ciągu pieszo-rowerowego na cmentarz choleryczny oraz podejmowanych działań przyspieszających realizację inwestycji. Pyta o ustalenia z PKP PLK, PKP S.A. i ZDM, a także możliwość budowy chodnika od przejścia przez Starzyńskiego do bramy w wale kolejowym.",
+"podsumowanie_odpowiedz": "Urząd informuje, że realizacja inwestycji uzależniona jest od pozyskania gruntu od PKP S.A., który ma darować m.st. Warszawie prawo użytkowania wieczystego gruntów i ustanowić służebność przejścia. Brak dotychczasowych informacji od PKP S.A. i PKP PLK S.A. uniemożliwia dokończenie procedury nabycia.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Starzyńskiego",
+"nazwa": "Cmentarz choleryczny"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Starzyńskiego"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Przejście przez Starzyńskiego"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Brama w wale kolejowym"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "ffc9de07f691",
+"lokalizacje": [
+{
+"nazwa": "Cmentarz choleryczny",
+"lat": 52.268548,
+"lon": 21.029764,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Stefana Starzyńskiego",
+"lat": 52.265596,
+"lon": 21.026036,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przejście",
+"lat": 52.218753,
+"lon": 21.02441,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznany obiekt: Brama w wale kolejowym"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ",
+"Śródmieście"
+],
+"obszary": [
+"Praga-Północ",
+"Śródmieście"
+]
 },
 {
 "typ": "interpelacja",
@@ -9582,7 +9933,65 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-06",
 "slug": "michalski-krzysztof-interpelacja-nr-60",
-"updated": "2026-12-18T03:50:21"
+"updated": "2026-12-19T08:15:31",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja60.pdf/7294c5bd-b7d6-39b1-54c9-1bd05e385978?t=1791971702647",
+"pdf_pismo_nazwa": "interpelacja60.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+60_2026.pdf/a9b201cd-7615-8daf-5d84-0d12cdef0e47?t=1793619317761",
+"pdf_odpowiedz_nazwa": "Odpowiedź+60_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja60.docx/23825dd7-686a-a555-a51c-58d4625f04db?t=1791971712852",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+60_2026.docx/c06b76ec-7923-3836-5df7-f90f506eb40d?t=1793619322940",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nZwracam się z wnioskiem do ZDM o podjęcie prac nad montażem fotoradaru wzdłuż ulicy Starzyńskiego/skrzyżowanie z Namysłowską, w kierunku Ronda Żaba.\nZ prośbą o takie działania zwrócili się do mnie mieszkańcy zaniepokojeni wzrastającą liczbą pojazdów przekraczających prędkość w tym miejscu.",
+"ocr_engine": "docx",
+"ocr_quality": 0.83,
+"tresc_odpowiedzi": "Odpowiadając na radnego Krzysztofa Michalskiego z 7 października br. (przekazaną pismem o numerze UD-VII-WOR.0003.60.2026z 15 października br. - data wpływu do ZDM 15 października br.) w sprawie podjęcia prac nad montażem fotoradaru wzdłuż ul. Starzyńskiego przy skrzyżowaniu z ul. Namysłowską w kierunku Ronda Żaba, Zarząd Dróg Miejskich informuje, że zgodnie z przepisami1 ujawnianie wykroczeń za pomocą stacjonarnych urządzeń rejestrujących, a także zakup, eksploatacja i obsługa urządzeń rejestrujących są kompetencją Inspekcji Transportu Drogowego. Zgodnie z ustawą o drogach publicznych zarządcy dróg instalują lub usuwają stacjonarne urządzenia rejestrujące lub obudowy na te urządzenia na wniosek Głównego Inspektora Transportu Drogowego. Wniosek ten wymaga również uprzedniego zasięgnięcia opinii Policji.\nW związku z tym, wniosek przekazujemy w celu rozpatrzenia do GITD. Zwracamy się z prośbą o zajęcie stanowiska i udzielenie odpowiedzi bezpośrednio Wnioskodawcy z kopią do naszej wiadomości. W przypadku pozytywnego rozpatrzenia postulatu, prosimy o dalsze postępowanie w trybie określonym w art. 129g ust. 2. pkt. 3) i 4). ustawy Prawo o ruchu drogowym.\nInformujemy, że w omawianej lokalizacji w przeciągu ostatnich 3 lat nie odnotowaliśmy żadnego wypadku. W załączeniu przekazujemy posiadane wyniki pomiarów prędkości pojazdów.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.8,
+"podsumowanie_pismo": "Radny wnioskuje o podjęcie prac nad montażem fotoradaru na ul. Starzyńskiego przy skrzyżowaniu z ul. Namysłowską w kierunku Ronda Żaba, motywując to wzrastającą liczbą pojazdów przekraczających prędkość w tym miejscu.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich przekazuje wniosek do Głównego Inspektoratu Transportu Drogowego w celu rozpatrzenia, zgodnie z obowiązującymi przepisami.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Starzyńskiego",
+"ulica2": "Namysłowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Starzyńskiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "8d3b60fdb35d",
+"lokalizacje": [
+{
+"nazwa": "Stefana Starzyńskiego / Namysłowska",
+"lat": 52.266626,
+"lon": 21.03047,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Stefana Starzyńskiego",
+"lat": 52.265596,
+"lon": 21.026036,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9594,7 +10003,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-27",
 "slug": "michalski-krzysztof-interpelacja-nr-59",
-"updated": "2026-12-18T03:50:21"
+"updated": "2026-12-19T08:15:39",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja59.pdf/bfa5b3be-c709-50cc-ffd7-2617de926c73?t=1791971616488",
+"pdf_pismo_nazwa": "interpelacja59.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+59_2026.pdf/649e05b9-2be6-44cc-2afb-cde80911e54f?t=1793025957232",
+"pdf_odpowiedz_nazwa": "Odpowiedź+59_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja59.docx/ea149dc5-09d0-496f-6048-a8fd27754fe2?t=1791971627685",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+59_2026.docx/56f385fc-729f-1d0f-3baf-667f9bf16db4?t=1793025962222",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "|  Wiceprzewodniczący Rady Dzielnicy Praga-Północ m. st. Warszawy **Krzysztof Michalski** (imię i nazwisko radnego) Rada Dzielnicy Praga-Północ Kadencja 2024-2029 ul. Kłopotowskiego 15 | Warszawa Praga-Północ | Wpłynęło do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ m.st. Warszawy w dniu 13.10.2026 r.  |\n| --- | --- | --- |\n|  W ramach wykonywania mandatu radnego przekładam **INTERPELACJĘ** w następującej sprawie: Szanowni Państwo, Zwracam się z wnioskiem do ZGN o montaż porządnej, zamykanej, z przestrzenią na gabaryty, altany śmietnikowej dla Radzymińskiej 8.  |   |   |\n|  Warszawa, dnia 07.10.2026 r. | Krzysztof Michalski  |   |\n|  Po wypełnieniu interpelacji, należy ją przekazać do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ m. st. Warszawy. Zarejestrowano pod nr. UD-VII-WOR.0003.59.2026  |   |   |\n|  Przewodniczący Rady Dzielnicy Praga-Północ m.st. Warszawy DZIELNICY PRAGA-PÓŁNOC M.ST. WARSZAWY dnia 13.10.2026 Podpis *Dz. U. 2019.506*  |   |   |\n\n**Odpowiedź (w 2 egzemplarzach)** na zgłoszoną interpelację powinna być udzielona pisemnie nie później niż **w terminie 14 dni od daty otrzymania\\***.\n\n* Art. 24 ust. 6 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz.U.2019.506 j.t.)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.66,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację Nr 59 Pana Krzysztofa Michalskiego Radnego Dzielnicy Praga-Północ m.st. Warszawy w sprawie montażu altany śmietnikowej przy ul. Radzymińskiej 8 uprzejmie informuję, że modernizacja altany śmietnikowej dla przedmiotowego budynku jest ujęta w zadaniu „Zagospodarowanie terenu podwórek wraz z doposażeniem w brakujące altany śmietnikowe\" na rok 2027.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.84,
+"podsumowanie_pismo": "Radny wnioskuje o montaż zamykanej altany śmietnikowej z przestrzenią na gabaryty przy ul. Radzymińskiej 8.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że modernizacja altany śmietnikowej dla budynku przy ul. Radzymińskiej 8 jest ujęta w zadaniu na rok 2027.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Radzymińska",
+"numer": "8"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "837e38fc13d0",
+"lokalizacje": [
+{
+"nazwa": "Radzymińska 8",
+"lat": 52.256237,
+"lon": 21.05034,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9606,7 +10062,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-27",
 "slug": "michalski-krzysztof-interpelacja-nr-58",
-"updated": "2026-12-18T03:50:21"
+"updated": "2026-12-19T08:15:47",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja58.pdf/d013c673-43b1-f955-ded0-75da6c3a4d1d?t=1791971535944",
+"pdf_pismo_nazwa": "interpelacja58.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+58_2026.pdf/c9d1d1fd-0c5f-33a9-3578-79784be9f04c?t=1793025916939",
+"pdf_odpowiedz_nazwa": "Odpowiedź+58_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja58.docx/70cd21ef-b410-8901-6b27-0003f5fbad05?t=1791971543280",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+58_2026.docx/7ff03a5e-f523-5991-983f-1556149951a4?t=1793025921844",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "|  Wiceprzewodniczący Rady Dzielnicy Praga-Północ m. st. Warszawy **Krzysztof Michalski** (imię i nazwisko radnego) Rada Dzielnicy Praga-Północ Kadencja 2024-2029 ul. Kłopotowskiego 15 | Warszawa Praga-Północ | Wpłynęło do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ m.st. Warszawy w dniu 13 -10- 2026 r.  |\n| --- | --- | --- |\n|  W ramach wykonywania mandatu radnego przekładam **INTERPELACJĘ** w następującej sprawie: Szanowni Państwo, Zwracam się z wnioskiem do ZGN o montaż porządnej, zamykanej, z przestrzenią na gabaryty, altany śmietnikowej dla Łomżyńskiej 6.  |   |   |\n|  Warszawa, dnia 07.10.2026 r. | Krzysztof Michalski  |   |\n|  Po wypełnieniu interpelacji, należy ją przekazać do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ m. st. Warszawy. Zarejestrowano pod nr. UD-VII-WOR.0003.58.2026  |   |   |\n|  Przewodniczący Rady Dzielnicy Praga-Północ m.st. Warszawy PRZEWODNICZĄCY RADY DZIELNICY PRAGA-PÓŁNOC M.ST. WARSZAWY dnia 13 -10- 2026 Podpis *[Signature]* Marcin Dąbrowski  |   |   |\n\n**Odpowiedź (w 2 egzemplarzach)** na zgłoszoną interpelację powinna być udzielona pisemnie nie później niż **w terminie 14 dni od daty otrzymania\\***.\n\n* Art. 24 ust. 6 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz.U.2019.506 j.t.)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.66,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację Nr 58 Pana Krzysztofa Michalskiego Radnego Dzielnicy Praga-Północ m.st. Warszawy w sprawie montażu altany śmietnikowej przy ul. Łomżyńskiej 6 uprzejmie informuję, że aktualnie trwają procedury przygotowawcze do realizacji zadania polegającego na odtworzeniu altany śmietnikowej dla omawianego budynku.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.9,
+"podsumowanie_pismo": "Radny wnioskuje o montaż zamykanej altany śmietnikowej z przestrzenią na gabaryty przy ul. Łomżyńskiej 6.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że trwają procedury przygotowawcze do realizacji odtworzenia altany śmietnikowej dla budynku przy ul. Łomżyńskiej 6.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Łomżyńska",
+"numer": "6"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "2a8c5fbd08a4",
+"lokalizacje": [
+{
+"nazwa": "Łomżyńska 6",
+"lat": 52.259286,
+"lon": 21.053106,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9618,7 +10121,47 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "michalski-krzysztof-interpelacja-nr-57",
-"updated": "2026-12-18T03:50:21"
+"updated": "2026-12-19T08:15:53",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja57.pdf/4cc6cf85-e99c-210a-71a4-f90a6b49a744?t=1791971456608",
+"pdf_pismo_nazwa": "interpelacja57.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja57.docx/416ba4db-56d7-dc0f-0993-1d7f13c9d307?t=1791971463698",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o informacje jaki jest status realizacji zadania polegającego na modernizacji ulicy Łomżyńskiej?\nJaka firma projektuje? Na jakim etapie są uzgodnienia? Jaki jest koszt prac? Jakie działania dzielnica podejmowała, aby przyspieszyć proces przygotowywania dokumentacji? Jakie były, a jakie są terminy oddania projektu i planowany harmonogram dalszych prac? Czy opóźnienia zostały przekazane do jednostek miejskich odpowiedzialnych za realizację GPR?",
+"ocr_engine": "docx",
+"ocr_quality": 0.94,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące stanu realizacji modernizacji ul. Łomżyńskiej, w tym statusu prac, firmy projektującej, etapów uzgodnień, kosztów, działań dzielnicy przyspieszających przygotowanie dokumentacji, terminów oddania projektu oraz harmonogramu dalszych prac. Pyta także, czy opóźnienia zostały przekazane do jednostek odpowiedzialnych za realizację GPR.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że modernizacja ul. Łomżyńskiej jest w fazie projektowej. Firma projektująca nie została jeszcze wybrana. Uzgodnienia są na etapie wstępnym. Koszt prac nie został jeszcze określony. Dzielnica podejmuje działania mające na celu przyspieszenie procesu przygotowania dokumentacji. Terminy oddania projektu oraz harmonogram dalszych prac nie zostały jeszcze ustalone. Opóźnienia nie zostały przekazane do jednostek odpowiedzialnych za realizację GPR.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Łomżyńska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "49bac6edaab2",
+"lokalizacje": [
+{
+"nazwa": "Łomżyńska",
+"lat": 52.260739,
+"lon": 21.05642,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9630,7 +10173,53 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "michalski-krzysztof-interpelacja-nr-56",
-"updated": "2026-12-18T03:50:21"
+"updated": "2026-12-19T08:16:01",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja56.pdf/5bdce100-7b62-8b6f-d9d2-d609725e57d9?t=1791971353379",
+"pdf_pismo_nazwa": "interpelacja56.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+56_2026.pdf/96aaf990-2986-5a01-54cb-7461540987d1?t=1792741671760",
+"pdf_odpowiedz_nazwa": "Odpowiedź+56_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja56.docx/4d28ad11-d7a1-aefc-43c1-2329661f5270?t=1791971360332",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+56_2026.docx/4030de75-7b04-7d79-bc06-1321ca34073a?t=1792741677488",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o informacje jaki jest status realizacji zadania polegającego na modernizacji ulicy Jasińskiego?\nJaka firma projektuje? Na jakim etapie są uzgodnienia? Jaki jest koszt prac? Jakie działania dzielnica podejmowała, aby przyspieszyć proces przygotowywania dokumentacji? Jakie były, a jakie są terminy oddania projektu i planowany harmonogram dalszych prac? Czy opóźnienia zostały przekazane do jednostek miejskich odpowiedzialnych za realizację GPR?",
+"ocr_engine": "docx",
+"ocr_quality": 0.94,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację w sprawie modernizacji ul. Jasińskiego w ramach Gminnego Programu Rewitalizacji informuję jak niżej:\n1.\tWykonawca - Prota Polska Sp. z o.o.\n2.\tUzgodnienia oraz postęp prac Wykonawcy wg stanu na dzień 14.09.2026 r.:\n-\tzaakceptowana koncepcja projektowa;\n-\tuzyskano opinię komunikacyjną z uwagami Biura Zarządzania Ruchem Drogowym;\n-\tuzyskano warunki techniczne PSGAZ, Stoen, Orange;\n-\tuzyskano uzgodnienie ZDM;\n-\tuzyskano opinię z uwagami ZPTP w sprawie projektu zieleni;\n-\tuzyskano opinię Urzędu Dzielnicy do projektu stałej organizacji ruchu;\n-\tuzyskano opinię Zarządu Dróg Miejskich do projektu stałej organizacji ruchu;\n-\tzłożono projekt stałej organizacji ruchu do Biura Zarządzania Ruchem Drogowym;\n-\tuzyskano uzgodnienie Konserwatora Zabytków;\n-\tuzyskano mapę z aktualizacją wysokościową;\n-\twarunki techniczne MPWiK- w toku;\n-\tuzgodnienie BAiPP - w toku;\n-             uzgodnienie projektu elektrycznego - w toku;\n-\tuzgodnienie projektu telekomunikacyjnego - w toku.\n3.\tKoszt wykonania dokumentacji projektowej wynosi 98 000,00 zł.\n4.\tUrząd Dzielnicy wezwał Wykonawcę do przedstawienia harmonogramu czynności z dokonanych prac oraz wskazania przewidywanych terminów zakończenia realizacji prac. Po wskazaniu przez nowych terminów Urząd Dzielnicy wystosował pismo do Wykonawcy w celu otrzymania informacji o podtrzymaniu stanowiska gotowości do zakończenia prac projektowych.\n5.\tTermin przekazania dokumentacji projektowej określony w umowie - 09.04.2026 r. Termin zadeklarowany przez Wykonawcę - 28.02.2027 r.\n6.\tUrząd Dzielnicy poinformował Biuro Polityki Lokalowej - organu nadzorującego realizację Gminnego Programu Rewitalizacji - o zaistniałej sytuacji.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.77,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące stanu realizacji modernizacji ulicy Jasińskiego, w tym nazwy firmy projektującej, etapów uzgodnień, kosztów prac, działań podejmowanych przez dzielnicę w celu przyspieszenia procesu oraz terminów oddania projektu i harmonogramu dalszych prac.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że wykonawcą jest Prota Polska Sp. z o.o., a dokumentacja projektowa kosztuje 98 000,00 zł. Uzyskano część uzgodnień, w tym akceptację koncepcji projektowej, opinie komunikacyjną, techniczne od PSGAZ, Stoen, Orange, ZDM oraz opinię Urzędu Dzielnicy. Pozostałe uzgodnienia są w toku. Termin przekazania dokumentacji projektowej określony w umowie upłynął 09.04.2026 r., a nowy termin zadeklarowany przez Wykonawcę to 28.02.2027 r. Urząd Dzielnicy poinformował Biuro Polityki Lokalowej o opóźnieniach.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Jasińskiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "7e5a43fc9f58",
+"lokalizacje": [
+{
+"nazwa": "Jakuba Jasińskiego",
+"lat": 52.2504,
+"lon": 21.029535,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9642,7 +10231,41 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "michalski-krzysztof-interpelacja-nr-55",
-"updated": "2026-12-18T03:50:21"
+"updated": "2026-12-19T08:16:54",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja55.pdf/2e11f229-47d1-6e3d-94fe-591932b22e51?t=1791971271140",
+"pdf_pismo_nazwa": "interpelacja55.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+55_2026.pdf/954e01c6-ec10-0022-09d6-a6f3bdc1b0dd?t=1792741596546",
+"pdf_odpowiedz_nazwa": "Odpowiedź+55_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja55.docx/9d879971-627e-4653-9cef-4cbfb4b43abc?t=1791971278149",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+55_2026.docx/d38216b7-16d9-7478-b19a-a0ab7c8dda00?t=1792741601440",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o informacje jaki jest status realizacji zadania polegającego na modernizacji ulicy Jadowskiej?\nJaka firma projektuje? Na jakim etapie są uzgodnienia? Jaki jest koszt prac? Jakie działania dzielnica podejmowała, aby przyspieszyć proces przygotowywania dokumentacji? Jakie były, a jakie są terminy oddania projektu i planowany harmonogram dalszych prac? Czy opóźnienia zostały przekazane do jednostek miejskich odpowiedzialnych za realizację GPR?",
+"ocr_engine": "docx",
+"ocr_quality": 0.94,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację w sprawie modernizacji ul. Jadowskiej w ramach Gminnego Programu Rewitalizacji informuję, że postępowanie na opracowanie dokumentacji projektowej zostało unieważnione z powodu ofert przekraczających wartość środków finansowych zabezpieczonych przez Urząd Dzielnicy na ten cel. Przeprowadzenie postępowania zostanie powtórzone.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.9,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące stanu realizacji modernizacji ulicy Jadowskiej, w tym statusu prac, firmy projektującej, etapów uzgodnień, kosztów, działań dzielnicy przyspieszających przygotowanie dokumentacji, terminów oraz ewentualnych opóźnień przekazanych do jednostek miejskich odpowiedzialnych za realizację GPR.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że postępowanie na opracowanie dokumentacji projektowej zostało unieważnione z powodu ofert przekraczających wartość środków finansowych zabezpieczonych na ten cel. Przeprowadzenie postępowania zostanie powtórzone.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Jadwowska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "31a72a93913d",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -9654,7 +10277,53 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "michalski-krzysztof-interpelacja-nr-54",
-"updated": "2026-12-18T03:50:21"
+"updated": "2026-12-19T08:17:02",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja54.pdf/0c6f86d4-7111-f81a-a5b9-f0cff79004dc?t=1791971193449",
+"pdf_pismo_nazwa": "interpelacja54.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+54_2026.pdf/3bbe1e6f-7fc4-9d09-96b7-678e5d0ff72a?t=1792741562533",
+"pdf_odpowiedz_nazwa": "Odpowiedź+54_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja54.docx/590252f6-4cd5-b0ba-b370-4b03601e74ca?t=1791971200837",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+54_2026.docx/4ce8ba94-aaf4-5a79-546a-de966aba92c5?t=1792741568164",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o informacje jaki jest status realizacji zadania polegającego na modernizacji ulicy Nieporęckiej?\nJaka firma projektuje? Na jakim etapie są uzgodnienia? Jaki jest koszt prac? Jakie działania dzielnica podejmowała, aby przyspieszyć proces przygotowywania dokumentacji? Jakie były, a jakie są terminy oddania projektu i planowany harmonogram dalszych prac? Czy opóźnienia zostały przekazane do jednostek miejskich odpowiedzialnych za realizację GPR?",
+"ocr_engine": "docx",
+"ocr_quality": 0.94,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację w sprawie modernizacji ul. Nieporęckiej w ramach Gminnego Programu Rewitalizacji informuję jak niżej:\n1.\tWykonawca - Prota Polska Sp. z o.o.\n2.\tUzgodnienia oraz postęp prac Wykonawcy wg stanu na dzień 14,09.2026 r.:\n-\tzaakceptowana koncepcja projektowa;\n-\tuzyskano opinię komunikacyjną z uwagami Biura Zarządzania Ruchem Drogowym;\n-\tuzyskano warunki techniczne PSGAZ, Stoen, Orange;\n-\tuzyskano uzgodnienie ZDM;\n-             uzyskano opinię Urzędu Dzielnicy do projektu stałej organizacji ruchu;\n-\tuzyskano opinię Zarządu Dróg Miejskich do projektu stałej organizacji ruchu;\n-\tzłożono projekt stałej organizacji ruchu do Biura Zarządzania Ruchem Drogowym;\n-\tuzyskano mapę z aktualizacją wysokościową;\n-\twarunki techniczne MPWiK, Veolia - w toku;\n-\tuzgodnienie BAiPP - w toku.\n3.\tKoszt wykonania dokumentacji projektowej wynosi - 83 750,00 zł.\n4.\tUrząd Dzielnicy wezwał Wykonawcę do przedstawienia harmonogramu czynności z dokonanych prac oraz wskazania przewidywanych terminów zakończenia realizacji prac. Po wskazaniu przez nowych terminów Urząd Dzielnicy wystosował pismo do Wykonawcy w celu otrzymania informacji o podtrzymaniu stanowiska gotowości do zakończenia prac projektowych.\n5.\tTermin przekazania dokumentacji projektowej określony w umowie - 22.04.2026 r. Termin zadeklarowany przez Wykonawcę - 28.02.2027 r.\n6.\tUrząd Dzielnicy poinformował Biuro Polityki Lokalowej - organu nadzorującego realizację Gminnego Programu Rewitalizacji - o zaistniałej sytuacji.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.78,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące stanu realizacji modernizacji ul. Nieporęckiej, w tym statusu prac, firmy projektującej, etapów uzgodnień, kosztów, działań podejmowanych przez dzielnicę oraz terminów realizacji i ewentualnych opóźnień.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że wykonawcą jest Prota Polska Sp. z o.o., a postęp prac obejmuje m.in. zaakceptowaną koncepcję projektową, uzgodnienia z ZDM, PSGAZ, Stoen, Orange oraz złożenie projektu stałej organizacji ruchu. Koszt dokumentacji projektowej wynosi 83 750,00 zł. Termin przekazania dokumentacji określony w umowie to 22.04.2026 r., natomiast termin zadeklarowany przez wykonawcę to 28.02.2027 r. Urząd wezwał wykonawcę do przedstawienia harmonogramu i podtrzymania gotowości do zakończenia prac. Dzielnica poinformowała Biuro Polityki Lokalowej o opóźnieniach.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Nieporęcka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "47752d03d55e",
+"lokalizacje": [
+{
+"nazwa": "Nieporęcka",
+"lat": 52.255602,
+"lon": 21.046864,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9666,7 +10335,53 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "michalski-krzysztof-interpelacja-nr-53",
-"updated": "2026-12-18T03:50:21"
+"updated": "2026-12-19T08:17:10",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja53.pdf/cf69cf71-a483-3da6-5fa0-9abac7ad9c08?t=1791971101202",
+"pdf_pismo_nazwa": "interpelacja53.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+53_2026+%281%29.pdf/917982e9-a85e-efd6-d455-77b3195229be?t=1792741525908",
+"pdf_odpowiedz_nazwa": "Odpowiedź+53_2026+(1).pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja53.docx/f7dcce7e-3757-e872-9c20-400d4f1be1f5?t=1791971110291",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+53_2026+%281%29.docx/c0523b72-8eab-f8cf-c1cf-94f35744a036?t=1792741531106",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o informacje jaki jest status realizacji zadania polegającego na modernizacji ulicy Łochowskiej?\nJaka firma projektuje? Na jakim etapie są uzgodnienia? Jaki jest koszt prac? Jakie działania dzielnica podejmowała, aby przyspieszyć proces przygotowywania dokumentacji? Jakie były, a jakie są terminy oddania projektu i planowany harmonogram dalszych prac? Czy opóźnienia zostały przekazane do jednostek miejskich odpowiedzialnych za realizację GPR?",
+"ocr_engine": "docx",
+"ocr_quality": 0.94,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację w sprawie modernizacji ul. Łochowskiej i Łomżyńskiej w ramach Gminnego Programu Rewitalizacji informuję jak niżej:\n1.\tWykonawca - Prota Polska Sp. z o.o.\n2.\tUzgodnienia oraz postęp prac Wykonawcy wg stanu na dzień 14.09.2026 r.:\n-\tzaakceptowana koncepcja projektowa;\n-\tuzyskano warunki techniczne PSGAZ, Stoen, Orange;\n-\tuzyskano uzgodnienie ZDM;\n-\tuzyskano opinię Urzędu Dzielnicy do projektu stałej organizacji ruchu;\n-\tuzyskano opinię Zarządu Dróg Miejskich do projektu stałej organizacji ruchu;\n-\tzłożono projekt stałej organizacji ruchu do Biura Zarządzania Ruchem Drogowym;\n-\tuzyskano mapę z aktualizacją wysokościową;\n-\twykonano opinię geotechniczną;\n-\twarunki techniczne MPWiK, Veolia - w toku.\n3.\tKoszt wykonania dokumentacji projektowej wynosi - 244 000,00 zł.\n4.\tUrząd Dzielnicy wezwał Wykonawcę do przedstawienia harmonogramu czynności z dokonanych prac oraz wskazania przewidywanych terminów zakończenia realizacji prac. Po wskazaniu przez nowych terminów Urząd Dzielnicy wystosował pismo do Wykonawcy w celu otrzymania informacji o podtrzymaniu stanowiska gotowości do zakończenia prac projektowych.\n5.\tTermin przekazania dokumentacji projektowej określony w umowie - 22.04.2026 r. Termin zadeklarowany przez Wykonawcę - 28.02.2027 r.\n6.\tUrząd Dzielnicy poinformował Biuro Polityki Lokalowej - organu nadzorującego realizację Gminnego Programu Rewitalizacji - o zaistniałej sytuacji.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.78,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące stanu realizacji modernizacji ulicy Łochowskiej, w tym statusu prac, nazwy firmy projektującej, etapów uzgodnień, kosztów, działań podejmowanych przez dzielnicę w celu przyspieszenia procesu oraz terminów realizacji i harmonogramu prac.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że wykonawcą jest Prota Polska Sp. z o.o., a dokumentacja projektowa jest na etapie uzgodnień. Koszt dokumentacji wynosi 244 000 zł. Termin przekazania dokumentacji określony w umowie upłynął 22.04.2026, a nowy termin zadeklarowany przez wykonawcę to 28.02.2027. Urząd wezwał wykonawcę do przedstawienia harmonogramu i wystosował pismo w sprawie gotowości do zakończenia prac. Informacja o opóźnieniach przekazana została do Biura Polityki Lokalowej.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Łochowska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "16cca5bf3876",
+"lokalizacje": [
+{
+"nazwa": "Łochowska",
+"lat": 52.259764,
+"lon": 21.05658,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9678,7 +10393,53 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "michalski-krzysztof-interpelacja-nr-52",
-"updated": "2026-12-18T03:50:21"
+"updated": "2026-12-19T08:17:17",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja52.pdf/ea1a0d58-3e79-155e-ff8f-e6b9f528e428?t=1791971001961",
+"pdf_pismo_nazwa": "interpelacja52.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+52_2026.pdf/2a634244-ce7e-9083-93d4-0a10ef5585f3?t=1792741482071",
+"pdf_odpowiedz_nazwa": "Odpowiedź+52_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja52.docx/d2cd42b4-aede-59ec-512a-3ca8d52e4f93?t=1791971008957",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+52_2026.docx/a66feb66-ac23-a198-27ed-bd82135910f3?t=1792741488270",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o informacje jaki jest status realizacji zadania polegającego na modernizacji ulicy Markowskiej?\nJaka firma projektuje? Na jakim etapie są uzgodnienia? Jaki jest koszt prac? Jakie działania dzielnica podejmowała, aby przyspieszyć proces przygotowywania dokumentacji? Jakie były, a jakie są terminy oddania projektu i planowany harmonogram dalszych prac? Czy opóźnienia zostały przekazane do jednostek miejskich odpowiedzialnych za realizację GPR?",
+"ocr_engine": "docx",
+"ocr_quality": 0.94,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację w sprawie modernizacji ul. Markowskiej w ramach Gminnego Programu Rewitalizacji informuję, że dokumentacja projektowa została wykonana i odebrana przez Urząd Dzielnicy w lutym 2026r. Koszt wykonania dokumentacji projektowej wyniósł 120 417 zł. Dokumentacja została wykonana bez opóźnień.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.8,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące stanu realizacji modernizacji ulicy Markowskiej, w tym statusu dokumentacji, firmy projektującej, etapów uzgodnień, kosztów, działań podejmowanych przez dzielnicę w celu przyspieszenia prac oraz terminów oddania projektu i harmonogramu dalszych prac, a także przekazania ewentualnych opóźnień do odpowiednich jednostek miejskich.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że dokumentacja projektowa została wykonana i odebrana w lutym 2026 roku. Koszt dokumentacji wyniósł 120 417 zł. Prace zostały zrealizowane bez opóźnień.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Markowska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "12dfb36ea6fc",
+"lokalizacje": [
+{
+"nazwa": "Markowska",
+"lat": 52.253649,
+"lon": 21.044366,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9690,7 +10451,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "michalski-krzysztof-interpelacja-nr-51",
-"updated": "2026-12-18T03:50:22"
+"updated": "2026-12-19T08:17:23",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja51.pdf/6ae29a05-9500-abea-30a8-5d21b11bf08e?t=1791970820604",
+"pdf_pismo_nazwa": "interpelacja51.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+51_2026+%281%29.pdf/02a88091-f9f0-910d-acd0-23073da526b7?t=1792759451479",
+"pdf_odpowiedz_nazwa": "Odpowiedź+51_2026+(1).pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja51.docx/fcc8aa58-fe9a-5b9a-9855-7decfb6116ec?t=1791970833505",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+51_2026+%281%29.docx/e7d3ec38-eb14-ae1d-14e7-8a20d1f97783?t=1792759457973",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem do ZGN o informacje nt planów dla kamienicy Łochowskiej 52. Budynek jest częściowo wykwaterowany. Jaki jest jego status prawny i dalsze plany wobec tej nieruchomości?",
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację Nr 51 Pana Krzysztofa Michalskiego Radnego Dzielnicy Praga-Północ m.st. Warszawy w sprawie planów wobec kamienicy przy ul. Łochowskiej 52 uprzejmie informuję, że budynek frontowy jest w trakcie wykwaterowywania w związku z Decyzją Powiatowego Inspektora Nadzoru Budowlanego Nr IIWT/112/2025 z dnia 14.03.2025 r. i Uchwałą Nr 2282/2025 Zarządu Dzielnicy Praga-Północ m.st. Warszawy z dnia 7.05.2025 r.\nZakład Gospodarowania Nieruchomościami w Dzielnicy Praga-Północ m.st. Warszawy nie posiada informacji odnośnie zgłoszonych roszczeń zwrotowych.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.77,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące planów wobec kamienicy przy ulicy Łochowskiej 52, która jest częściowo wykwaterowana, pytając o jej status prawny oraz dalsze plany wobec nieruchomości.",
+"podsumowanie_odpowiedz": "Urząd informuje, że budynek frontowy jest w trakcie wykwaterowywania na podstawie decyzji organu nadzoru budowlanego i uchwały zarządu dzielnicy. Zakład Gospodarowania Nieruchomościami nie posiada informacji o zgłoszonych roszczeniach zwrotowych.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Łochowska",
+"numer": "52"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "37c5361617e0",
+"lokalizacje": [
+{
+"nazwa": "Łochowska 52",
+"lat": 52.260294,
+"lon": 21.059557,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9702,7 +10510,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "michalski-krzysztof-interpelacja-nr-50",
-"updated": "2026-12-18T03:50:22"
+"updated": "2026-12-19T08:17:30",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja50.pdf/86e16904-06d2-5d56-7144-cdaf7b914be2?t=1791970705044",
+"pdf_pismo_nazwa": "interpelacja50.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+50_2026.pdf/f52ad8f6-507f-47e4-18dc-e01e1c276fe5?t=1792741447536",
+"pdf_odpowiedz_nazwa": "Odpowiedź+50_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja50.docx/22faea25-f86d-0e7a-63fe-3afdcc16193e?t=1791970715922",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+50_2026.docx/7d247223-c293-89dc-d37c-17433cf0aead?t=1792741452607",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem do ZGN o informacje nt planów dla kamienicy Siedlecka 39. Budynek jest częściowo wykwaterowany. Jaki jest jego status prawny i dalsze plany wobec tej nieruchomości?",
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację Nr 50 Pana Krzysztofa Michalskiego Radnego Dzielnicy Praga-Północ m.st. Warszawy w sprawie planów wobec kamienicy przy ul. Siedleckiej 39 uprzejmie informuję, że budynek jest w trakcie wykwaterowywania w związku z Decyzją Powiatowego Inspektora Nadzoru Budowlanego Nr III OT/64/2023 z dnia 30.01.2023 r.\nZakład Gospodarowania Nieruchomościami w Dzielnicy Praga-Północ posiada informację, ze wobec nieruchomości istnieją zgłoszone roszczenia zwrotowe\nWskazanie budynku do wykonania kompleksowej modernizacji będzie możliwe po wyjaśnieniu stanu prawnego omawianej nieruchomości.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.84,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące planów wobec kamienicy przy ulicy Siedleckiej 39, która jest częściowo wykwaterowana, oraz o jej status prawny i dalsze plany wobec tej nieruchomości.",
+"podsumowanie_odpowiedz": "Urząd informuje, że budynek jest w trakcie wykwaterowywania na podstawie decyzji organu nadzoru budowlanego. Stan prawny nieruchomości wymaga wyjaśnienia ze względu na zgłoszone roszczenia zwrotowe. Modernizacja budynku będzie możliwa po ustaleniu stanu prawnego.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Siedlecka",
+"numer": "39"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "f5c40d5f56b8",
+"lokalizacje": [
+{
+"nazwa": "Siedlecka 39",
+"lat": 52.259593,
+"lon": 21.059863,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9714,7 +10569,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "michalski-krzysztof-interpelacja-nr-49",
-"updated": "2026-12-18T03:50:22"
+"updated": "2026-12-19T08:27:07",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja49.pdf/ac8a22ab-b1b9-3043-5fcc-324818f62cda?t=1791804056291",
+"pdf_pismo_nazwa": "interpelacja49.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+49_2026.pdf/a0b6c699-e073-2100-7b1b-c6cbeab6e22d?t=1792503097659",
+"pdf_odpowiedz_nazwa": "Odpowiedź+49_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja49.docx/f47a1d03-334f-6db5-b64f-9ce84683a3a7?t=1791804064146",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+49_2026.docx/5dfd4617-b27f-eaeb-cb73-6486b10a159b?t=1792503110845",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem do ZGN o informacje nt planów dla kamienicy Białostocka 53? Budynek jest częściowo wykwaterowany. Jaki jest jego status prawny i dalsze plany wobec tej nieruchomości?",
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację Nr 49 Pana Krzysztofa Michalskiego Radnego Dzielnicy Praga-Północ m.st. Warszawy w sprawie planów wobec kamienicy przy ul. Białostockiej 53 uprzejmie informuję, że budynek jest w trakcie wykwaterowywania w związku z Decyzją Powiatowego Inspektora Nadzoru Budowlanego Nr III OT/328/2022 z dnia 23.05.2022 r.\nZakład Gospodarowania Nieruchomościami w Dzielnicy Praga-Północ posiada informację, że wobec nieruchomości istnieją zgłoszone roszczenia następców prawnych byłych właścicieli.\nWskazanie budynku do wykonania kompleksowej modernizacji będzie możliwe po wyjaśnieniu stanu prawnego omawianej nieruchomości.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.85,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące planów wobec kamienicy przy ulicy Białostockiej 53, która jest częściowo wykwaterowana, oraz o jej status prawny i dalsze plany.",
+"podsumowanie_odpowiedz": "Urząd informuje, że budynek jest w trakcie wykwaterowywania na podstawie decyzji organu nadzoru budowlanego. Zgłoszone zostały roszczenia następców prawnych byłych właścicieli, co uniemożliwia obecnie wskazanie go do modernizacji.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Białostocka",
+"numer": "53"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "d346a9bd9f83",
+"lokalizacje": [
+{
+"nazwa": "Białostocka 53",
+"lat": 52.259135,
+"lon": 21.051358,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9723,10 +10625,13 @@
 "temat": "planów dotyczących kamienicy Białostocka 55",
 "radny": "Michalski Krzysztof",
 "klub": "Porozumienie dla Pragi/Nowa Lewica",
-"status": "udzielono",
+"status": "",
 "data_udostepnienia": "2026-10-20",
 "slug": "michalski-krzysztof-interpelacja-nr-48",
-"updated": "2026-12-18T03:50:22"
+"updated": "2026-12-19T08:42:28",
+"radni": [
+"Michalski Krzysztof"
+]
 },
 {
 "typ": "interpelacja",
@@ -9738,7 +10643,96 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "michalski-krzysztof-interpelacja-nr-47",
-"updated": "2026-12-18T03:50:22"
+"updated": "2026-12-19T08:27:18",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja47.pdf/c1c751a8-33f2-99a8-c70f-ccf868c835d7?t=1791803897276",
+"pdf_pismo_nazwa": "interpelacja47.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/odpowied%C5%BA+47_2026+%281%29.pdf/944c7a47-bc6e-a6fa-3efb-d9b312f6e69c?t=1792141697939",
+"pdf_odpowiedz_nazwa": "odpowiedź+47_2026+(1).pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja47.docx/5632e993-caf9-a715-2022-ab2204083b7a?t=1791803907474",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o podjęcie pilnych działań na rzecz likwidacji punktów z nielegalnym hazardem. To znane lokalizacje:\n- Brzeska (2 punkty przy bramie prowadzącej na Bazar Różyckiego)\n- Kawęczyńska – kiosk przy przystanku Kawęczyńska-Bazylika\n- Szymanowskiego (pawilon za kwiaciarnią na skwerze)\n- Skoczylasa – kiosk na gruncie miejskim przy pętli autobusowej\n- Inżynierska (pawilon przy przystanku)\n- Konopacka/róg Małej (lokal prywatny w budynku WM)\n- Rondo Starzyńskiego (dawna toaleta)",
+"ocr_engine": "docx",
+"ocr_quality": 0.81,
+"tresc_odpowiedzi": "Burmistrz Dzielnicy Praga-Północ Miasta Stołecznego Warszawy\n\nul. Księdza Ignacego Kłopotowskiego 15, 03-708 Warszawa, tel. 22 443 79 01\nprogapolnoc.sekretariat@um.warszawa.pl, um.warszawa.pl, pragapn.um.warszawa.pl\n\nWarszawa, 15 października 2026\n\nUD-VII-WOR.0003.47.2026\n\nPan\nKrzysztof Michalski\nRadny Dzielnicy Praga-Północ\nm. st. Warszawy\n\nW sprawie: odpowiedzi na interpelację\n\nSzanowny Panie,\n\nw związku z Pana interpelacją w sprawie podjęcia działań na rzecz likwidacji punktów gier na automatach, w załączeniu przekazuję odpowiedź jakiej udzielił Pan Ireneusz Rajski – Zastępca Dyrektora Biura Stołecznego Centrum Bezpieczeństwa.\n\nOsoba do kontaktu: Magdalena Gauk, mgauk@um.warszawa.pl, tel. kontaktowy 22 443 7909, adres do korespondencji: ul. Ks. I. Kłopotowskiego 15, 03-890 Warszawa.\n\nZ wyrazami szacunku\n\nGabriela Szustek\nBurmistrz Dzielnicy\nUrząd Dzielnicy Praga-Północ\n15 października 2026\n\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\n\n**Urząd Miasta Stołecznego Warszawy**\n\n**Stołeczne Centrum Bezpieczeństwa**\n\nul. Młynarska 43/45, 01-170 Warszawa, tel. 22 443 11 20, faks 22 443 11 22\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\nSekretariat.CB@um.warszawa.pl, um.warszawa.pl\n\nWarszawa, 13 października 2026\n\nCB-WII-BP.1610.8.2026.JGO\n\nPani\nGabriela Szustek\nBurmistrz\nDzielnicy Praga-Północ\nm.st. Warszawy\n\n**W sprawie:** interpelacji nr 47 Pana Krzysztofa Michalskiego Radnego Dzielnicy Praga-Północ m.st. Warszawy, w sprawie podjęcia działań na rzecz likwidacji punktów gier na automatach.\n\nSzanowna Pani Burmistrz,\n\nw nawiązaniu do interpelacji Pana Krzysztofa Michalskiego Radnego Dzielnicy Praga-Północ z 7 października 2026 r., w sprawie podjęcia działań na rzecz likwidacji nielegalnych punktów gier na automatach, położonych w lokalizacjach wymienionych w treści interpelacji, poniżej przedstawiam stanowisko w przedmiotowej sprawie.\n\nUprzejmie informuję, że treść interpelacji została przekazana Dyrektorowi Izby Administracji Skarbowej w Warszawie oraz do wiadomości Komendantowi Rejonowemu Policji Warszawa VI z prośbą o przeprowadzenie kontroli legalności prowadzenia punktów gier na automatach, położonych na trenie Dzielnicy Praga-Północ m.st. Warszawy.\n\n**Osoba do kontaktu:** Jacek Gołębiewski jgolebiewski@um.warszawa.pl, telefon 22 443 11 40,\nadres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa, ADE: AE:PL-79408-50689-FDSVF-21.\n\nZ wyrazami szacunku\n\nIreneusz Rajski\nZastępca Dyrektora Biura\nStołeczne Centrum Bezpieczeństwa\n13 października 2026\n\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\n\n**Załącznik:**\n\n1. Kopia pisma skierowanego do Pana Dariusza Hys Dyrektora Izby Administracji Skarbowej w Warszawie oraz do Pana podinsp. Roberta Matusika Komendanta Rejonowego Policji Warszawa VI.\n\nUrząd Miasta Stołecznego Warszawy\n\nStołeczne Centrum Bezpieczeństwa\n\nul. Młynarska 43/45, 01-170 Warszawa, tel. 22 443 11 20, faks 22 443 11 22\n\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\n\nSekretariat.CB@um.warszawa.pl, um.warszawa.pl\n\nWarszawa, 13 października 2026\n\nCB-WII-BP.1610.8.2026.JGO\n\nPan\n\nDariusz Hys\n\nDyrektor\n\nIzby Administracji Skarbowej\n\nw Warszawie\n\nDotyczy: interpelacji Pana Krzysztofa Michalskiego Radnego Dzielnicy Praga-Północ m.st. Warszawy, w sprawie nielegalnych punktów gier na automatach.\n\nSzanowny Panie Dyrektorze,\n\nuprzejmie informuję, że do Stołecznego Centrum Bezpieczeństwa 12 października 2026 r. wpłynęła interpelacja Pana Krzysztofa Michalskiego Radnego Dzielnicy Praga-Północ m.st. Warszawy (w załączeniu), w sprawie podjęcia działań na rzecz likwidacji nielegalnych punktów gier na automatach.\n\nMając na uwadze powyższe, zwracam się z uprzejmą prośbą o przeprowadzenie kontroli punktów z automatami do gier, położonych w lokalizacjach wymienionych w treści interpelacji na terenie Dzielnicy Praga-Północ m.st. Warszawy, pod względem legalności ich prowadzenia.\n\nOsoba do kontaktu: Jacek Gołębiewski jgolebiewski@um.warszawa.pl, telefon 22 443 11 40, adres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa, ADE: AE:PL-79408-50689-FDSVF-21.\n\nZ wyrazami szacunku\n\nIreneusz Rajski\n\nZastępca Dyrektora Biura\n\nStołeczne Centrum Bezpieczeństwa\n\n13 października 2026\n\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\n\n# Do wiadomości:\n\n1. Pani Gabriela Szustek Burmistrz Dzielnicy Praga-Polnoc m.st. Warszawy.\n2. Pan podinsp. Robert Matusik Komendant Rejonowy Policji Warszawa VI.",
+"ocr_odpowiedz_engine": "mistral-ocr",
+"ocr_odpowiedz_quality": 0.8,
+"podsumowanie_pismo": "Radny wnioskuje o podjęcie pilnych działań w celu likwidacji punktów z nielegalnym hazardem na terenie dzielnicy, wskazując konkretne lokalizacje.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał interpelację do Stołecznego Centrum Bezpieczeństwa, które skierowało sprawę do Izby Administracji Skarbowej oraz Komendy Rejonowej Policji w celu przeprowadzenia kontroli legalności prowadzenia punktów.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Brzeska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kawęczyńska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Szymanowskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Skoczylasa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Inżynierska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "3101d3a825cd",
+"lokalizacje": [
+{
+"nazwa": "Brzeska",
+"lat": 52.25259,
+"lon": 21.041947,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kawęczyńska",
+"lat": 52.257473,
+"lon": 21.056608,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Karola Szymanowskiego",
+"lat": 52.262135,
+"lon": 21.032586,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Władysława Skoczylasa",
+"lat": 52.25974,
+"lon": 21.027331,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Inżynierska",
+"lat": 52.257733,
+"lon": 21.035737,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9750,7 +10744,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-19",
 "slug": "michalski-krzysztof-interpelacja-nr-46",
-"updated": "2026-12-18T03:50:22"
+"updated": "2026-12-19T08:27:25",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja46.pdf/7facf599-8a9c-3d84-993b-99627a5979cc?t=1791803814499",
+"pdf_pismo_nazwa": "interpelacja46.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/odpowied%C5%BA+46_2026.pdf/3798a138-59b5-a479-b853-a5722b26252f?t=1795082036287",
+"pdf_odpowiedz_nazwa": "odpowiedź+46_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja46.docx/2b3529a5-f987-80f5-80b9-eef5b5bfa6d6?t=1791803821979",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/odpowied%C5%BA+46_2026.docx/17a8fc52-03c0-73ec-9b57-b457e0b6f843?t=1795082041682",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nZwracam się z wnioskiem o wystąpienie do ZDM o podjęcie działań na rzecz pilnej przebudowy chodnika i DDR na wysokości Okrzei 2, przy przystanku. Miejsce to jest bardzo konfliktogenne. Jednocześnie proszę o wyłożenie istniejącego przedeptu płytami chodnikowymi.",
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"tresc_odpowiedzi": "Odpowiadając na interpelację radnego Krzysztofa Michalskiego z 7 października br. (przekazaną pismem o numerze UD-VII-WOR.0003.46.2026.JPI z 14 października br. - data wpływu do ZDM 15 października br.) w sprawie przebudowy chodnika i drogi rowerowej na wysokości ul. Okrzei 2, Zarząd Dróg Miejskich informuje, że obecnie realizuje zadanie inwestycyjne pn. „Przebudowa ul. Okrzei\", które zostało nam powierzone przez Radę m.st. Warszawy.\nZakres tej inwestycji oraz jej szczegółowy projekt są publicznie dostępne i prezentowane na specjalnie do tego celu utworzonej stronie internetowej: okrzei.waw.pl. Na obecnym etapie, prace związane z przebudową są na ukończeniu. Zdecydowanie nie jest to moment, aby zmieniać zakres inwestycji lub zaprojektowane, uzgodnione i realizowane w terenie rozwiązania. Nasze zaskoczenie budzi fakt, że uwagi na tym etapie prac kieruje Wiceprzewodniczący Rady Dzielnicy, szczególnie zaangażowany i zainteresowany tematem tej inwestycji od samego początku.\nDocelowo, ZDM widzi zasadność wprowadzenia zmian również na odcinku pomiędzy mostem pieszo- rowerowym a przebudowanym odcinkiem ul. Okrzei. Tak jak już informowaliśmy na etapie przygotowania przebudowy ul. Okrzei, na tym obszarze potrzebne są kolejne zmiany, aby jak najlepiej połączyć most z ul. Okrzei. Nie powinno to dotyczyć tylko samego skrzyżowania, wpłynie także na okoliczne ulice oraz na zagospodarowanie zaniedbanego dziś terenu w pobliżu. W szczególności dotyczy to terenu między Wybrzeżem Szczecińskim a ul. Panieńską, który zgodnie z koncepcją „Traktu Książęcego\" przygotowaną przez Urząd Dzielnicy Praga-Północ miał przejść znaczne przekształcenia, a sama infrastruktura drogowa miała być dostosowana do tego, w jaki sposób przekształcony będzie teren bezpośrednio przyległy do drogi. Takie podejście zostało przez nas wypracowane wspólnie z władzami dzielnicy, w naszej ocenie projektowanie rozwiązań drogowych w oderwaniu od koncepcji zmiany terenów przyległych byłoby gorszym rozwiązaniem. ZDM nie posiada aktualnych informacji na temat działań Urzędu Dzielnicy w tej sprawie.\nJednocześnie informujemy, że ZDM przesłał do pismo IPR.4205.97.2025.AKI(235) z 29 października br. adresowane do pana Sylwestera Klimiuka, Zastępcy Burmistrza dotyczące m.in. realizacji prac na ul. Okrzei. Pisaliśmy w nim m.in.:\nPrzypominamy też, że rozwiązania w zakresie układu komunikacyjnego i zagospodarowania przestrzeni ulicy Okrzei, na odcinku od Wybrzeża Szczecińskiego do ulicy Panieńskiej, są wynikiem przekazanej nam przez Urząd Dzielnicy Praga Północ koncepcji, którą przyjęto jako wytyczne do projektowania. To opracowanie zakładało wiele zmian w zakresie ruchowym i przestrzennym na terenach będących w zarządzie Państwa jednostki, np. zamknięcie wlotu ulicy Panieńskiej w ulicę Okrzei czy wzniesienie budynku w narożniku ulic Okrzei i Panieńskiej, gdzie obecnie jest zlokalizowany parking dla mieszkańców bloku mieszkalnego Kłopotowskiego 2. Mając na uwadze, że Urząd Dzielnicy Praga Północ nie rozpoczął żadnych działań, aby tę koncepcję na zarządzanym przez siebie terenie zrealizować, projekt przebudowy ulicy Okrzei na tym odcinku musiał zakładać utrzymanie stanu istniejącego.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.9,
+"podsumowanie_pismo": "Radny wnioskuje o podjęcie działań przez ZDM w sprawie przebudowy chodnika i drogi rowerowej na wysokości Okrzei 2 oraz o wyłożenie istniejącego przedeptu płytami chodnikowymi.",
+"podsumowanie_odpowiedz": "ZDM informuje, że realizuje inwestycję „Przebudowa ul. Okrzei",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Okrzei",
+"numer": "2"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "e80a2f2d6d97",
+"lokalizacje": [
+{
+"nazwa": "Stefana Okrzei 2",
+"lat": 52.248576,
+"lon": 21.030118,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9762,7 +10803,94 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-28",
 "slug": "michalski-krzysztof-interpelacja-nr-45-1",
-"updated": "2026-12-18T03:50:22"
+"updated": "2026-12-19T08:27:33",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja45.pdf/5239d95a-3623-892b-11b6-a74a0368ea9d?t=1791803733970",
+"pdf_pismo_nazwa": "interpelacja45.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+45_2026.pdf/9da61729-8ebf-e89a-df12-d7b66c713f26?t=1793107287034",
+"pdf_odpowiedz_nazwa": "Odpowiedź+45_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja45.docx/dffc4ca4-ae9c-5183-73d9-894677225dd0?t=1791803743753",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+45_2026.docx/f9704e08-b603-ce99-c1be-ec6ea50a5698?t=1793107293360",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nZwracam się z wnioskiem do ZZW o podjęcie prac estetyzacyjnych na placu/skwerze Jadowska/Łomżyńska poprzez:\nObsadzenie muru wzdłuż Małej Warszawy pnączami\nPoprawę trawnika wzdłuż Jadowskiej 2/Łomżyńskiej 31\nPowiększenie mis na zieleń – są możliwości ku temu przy Małej Warszawie i na wysokości Łomżyńskiej 29\nDostawienie 2 stojaków rowerowych przy piekarni Jadowska 2\nDostawienie słupa ogłoszeniowego – był w projekcie\nBieżące naprawy wygrodzeń, zniszczonych siedzisk itp.",
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"tresc_odpowiedzi": "informuję, że w kwietniu 2026 roku oddaliśmy do użytku mieszkańcom Pragi-Północ nowy plac miejski na skrzyżowaniu ulic Łomżyńskiej i Jadowskiej.\ninwestycja została zrealizowana na podstawie dokumentacji projektowej, która uzyskała wszystkie wymagane decyzje administracyjne, uzgodnienia oraz opinie. Z uwagi na fakt, że zadanie obejmowało przebudowę pasa drogowego, integralnym elementem dokumentacji projektowej było opracowanie oraz wdrożenie stałej organizacji ruchu.\nProces przygotowania i realizacji inwestycji prowadzony był w ścisłej współpracy  z zarządcą i administratorem terenu, tj. Urzędem Dzielnicy Praga-Północ m.st. Warszawy (dalej: „Dzielnica\") oraz Zarządem Praskich Terenów Publicznych w Dzielnicy Praga Północ (dalej: IPZPTP“), na podstawie Porozumienia nr 461 z dnia 13 września 2024 r.\nPo dokonaniu odbioru końcowego inwestycji1, co nastąpiło na podstawie protokołu końcowego z dnia 22 kwietnia 2026 r., zmodernizowany teren został przekazany Dzielnicy oraz ZPTP do bieżącego utrzymania i pielęgnacji. Powstałe w ramach zadania składniki majątkowe zostaną natomiast przekazane odrębnym zarządzeniem Prezydenta m.st. Warszawy.\nJednocześnie informuję, że wykonane roboty budowlane objęte są 3-letnim okresem gwarancji udzielonej przez Wykonawcę W związku z powyższym udzielam odpowiedzi na pytania zawarte w interpelacji:\nPytanie nr 1. Obsadzenie muru wzdłuż Małej Warszawy pnączami.\nOdpowiedź: dokumentacja projektowa nie przewidywała wykonania nasadzeń pnączy wzdłuż muru. Wnioski dotyczące realizacji dodatkowych nasadzeń należy kierować do ZPTP. \nPytanie nr 2. Poprawę trawnika wzdłuż Jadowskiej 2/Łomżyńskiej 31.\nOdpowiedź: utrzymanie i pielęgnacja terenów zieleni, w tym trawników, pozostają w kompetencjach ZPTP.\nPytanie nr 3. Powiększenie mis na zieleń są możliwości ku temu przy Małej Warszawie i na wysokości Łomżyńskiej 29.\nOdpowiedź: powiększenie mis wiązałoby się z ingerencją w zakres robót objętych gwarancją udzieloną przez Wykonawcę. Ponadto zmiana ich wymiarów powodowałaby modyfikację geometrii pasa drogowego, a tym samym naruszenie zatwierdzonego projektu stałej organizacji ruchu.\nPytanie nr 4. Dostawienie 2 stojaków rowerowych przy piekarni Jadowska 2.\nOdpowiedź: montaż dodatkowych stojaków rowerowych wymagałby ingerencji w wykonaną nawierzchnię, co skutkowałoby naruszeniem gwarancji udzielonej przez Wykonawcę na zrealizowane roboty budowlane. Jednocześnie wprowadzenie nowych elementów wyposażenia pasa drogowego wiązałoby się ze zmianą jego geometrii oraz naruszeniem zatwierdzonego projektu stałej organizacji ruchu.\nPytanie nr 5. Dostawienie słupa ogłoszeniowego - był w projekcie.\nOdpowiedź: na terenie m.st. Warszawy za montaż nośników reklamowych, w tym słupów ogłoszeniowych oraz reklam na wiatach przystankowych, odpowiada spółka miejska WAREXPO Sp. z o.o., działająca we współpracy z zarządcą terenu. W związku z koniecznością przeprowadzenia dodatkowych procedur formalno-prawnych odstąpiono od montażu słupa ogłoszeniowego w tej lokalizacji.\nPytanie nr 6. Bieżące naprawy wygrodzeń, zniszczonych siedzisk itp.\nOdpowiedź: uszkodzenia powstałe w wyniku aktów wandalizmu nie są objęte gwarancją Wykonawcy. Zgłoszenia dotyczące konieczności napraw tego rodzaju szkód należy kierować do ZPTP lub Urzędu Dzielnicy Praga Północ.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.88,
+"podsumowanie_pismo": "Radny wnioskuje o podjęcie prac estetyzujących na placu/skwerze Jadowska/Łomżyńska, w tym obsadzenie muru pnączami, poprawę trawnika, powiększenie mis na zieleń, dostawienie stojaków rowerowych i słupa ogłoszeniowego oraz bieżące naprawy ogrodzeń i siedzisk.",
+"podsumowanie_odpowiedz": "Urzędnik informuje, że inwestycja na skrzyżowaniu Łomżyńskiej i Jadowskiej została zakończona w kwietniu 2026 roku i przekazana do utrzymania. Obsadzenie muru pnączami i poprawa trawnika należą do kompetencji ZPTP. Powiększenie mis na zieleń i montaż stojaków rowerowych naruszyłoby gwarancję Wykonawcy. Słup ogłoszeniowy nie został zamontowany z powodu procedur formalnych. Naprawy uszkodzeń wandalicznych należy zgłaszać do ZPTP lub Urzędu Dzielnicy Praga Północ.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Jadowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Łomżyńska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Mała Warszawy"
+},
+{
+"rodzaj": "adres",
+"ulica": "Jadowska",
+"numer": "2"
+},
+{
+"rodzaj": "adres",
+"ulica": "Łomżyńska",
+"numer": "29"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "78ba51ac888b",
+"lokalizacje": [
+{
+"nazwa": "Jadowska",
+"lat": 52.26188,
+"lon": 21.057123,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Łomżyńska",
+"lat": 52.260739,
+"lon": 21.05642,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Jadowska 2",
+"lat": 52.261648,
+"lon": 21.057554,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Łomżyńska 29",
+"lat": 52.261374,
+"lon": 21.057122,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Mała Warszawy"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9774,7 +10902,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "michalski-krzysztof-interpelacja-nr-44-1",
-"updated": "2026-12-18T03:50:22"
+"updated": "2026-12-19T08:27:40",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja44.pdf/7cab831d-24ba-3b1e-3547-57f12d4eeeee?t=1791803646923",
+"pdf_pismo_nazwa": "interpelacja44.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/odpowied%C5%BA+44_2026+%281%29.pdf/174a4e2e-79f0-ff04-57fa-f92405c82345?t=1792491797108",
+"pdf_odpowiedz_nazwa": "odpowiedź+44_2026+(1).pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja44.docx/be3e35b1-a60a-69dc-ab6f-df89fc901fb8?t=1791803654830",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/odpowied%C5%BA+44_2026+%281%29.docx/36e2d89f-c07e-c805-36e2-9ec7a561a6f8?t=1792491803899",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo, Szanowni Państwo,\nzwracam się z wnioskiem o wystąpienie do SZRM o remont zabytkowego schronu w ogrodzeniu szpitala Praskiego (róg Panieńskiej i Jasińskiego). Budowa centrum Re:start to dobry moment żeby zadbać i o ten budynek.",
+"ocr_engine": "docx",
+"ocr_quality": 0.81,
+"tresc_odpowiedzi": "odpowiadając na pismo znak UD-VII-WOR.003.44.2026 Burmistrza Dzielnicy Praga - Północ m.st. Warszawy z dnia 13 października 2026 r., przy którym została przesłana interpelacja Pana Krzysztofa Michalskiego - Radnego Dzielnicy Praga - Północ informuję, że Stołeczny Zarząd Rozbudowy Miasta realizuje obecnie zadanie inwestycyjne pn.: „Rozbudowa i adaptacja budynku na potrzeby utworzenia Praskiego Centrum RE-START - etap II\", polegające na zaprojektowaniu oraz wykonaniu robót budowlanych w zakresie dostosowania pomieszczeń na potrzeby Biura Pomocy i Projektów Społecznych. Zakres rzeczowy niniejszego zadania, a tym samym uzyskana Decyzja nr 93/PPN/PB/2026 z dnia 18 sierpnia 2026 r. dotycząca zatwierdzenia projektu architektoniczno-budowlanego i udzielenia pozwolenia na wykonanie robót budowlanych nie obejmuje jakichkolwiek prac związanych z obiektem bunkra znajdującego się poza zakresem inwestycji.\nJednocześnie informujemy, że Stołeczny Zarząd Rozbudowy Miasta realizuje wyłącznie zadania inwestycyjne uchwalone w Planie Inwestycyjnym m.st. Warszawy na lata 2026-2055. W obowiązującym Planie, w zakresie przedsięwzięć przydzielonych do realizacji przez SZRM, nie zostało przewidziane zadanie polegające na remoncie zabytkowego bunkra zlokalizowanego przy ogrodzeniu na narożniku ulic Panieńskiej i Jasińskiego.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.85,
+"podsumowanie_pismo": "Radny wnioskuje o podjęcie działań przez Stołeczny Zarząd Rozbudowy Miasta w celu remontu zabytkowego schronu znajdującego się w ogrodzeniu szpitala praskiego, argumentując koniecznością zadbania o ten budynek w trakcie realizacji inwestycji centrum Re:start.",
+"podsumowanie_odpowiedz": "Zarząd Rozbudowy Miasta informuje, że aktualny zakres inwestycji „Rozbudowa i adaptacja budynku na potrzeby utworzenia Praskiego Centrum RE-START - etap II” nie obejmuje prac przy schronie. Ponadto w Planie Inwestycyjnym m.st. Warszawy na lata 2026-2055 nie przewidziano remontu tego obiektu.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Panieńska",
+"ulica2": "Jasińskiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "bff6ae50cb59",
+"lokalizacje": [
+{
+"nazwa": "Panieńska / Jakuba Jasińskiego",
+"lat": 52.249828,
+"lon": 21.02823,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9786,7 +10961,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "michalski-krzysztof-interpelacja-nr-43",
-"updated": "2026-12-18T03:50:22"
+"updated": "2026-12-19T08:27:46",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja43.pdf/4dee98de-e958-aa16-6d81-aa47fef01e95?t=1791803564293",
+"pdf_pismo_nazwa": "interpelacja43.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+43_2026.pdf/79d91b10-24bb-437e-57d5-b784be6ff8c1?t=1793692631944",
+"pdf_odpowiedz_nazwa": "Odpowiedź+43_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja43.docx/eacdf884-02d5-7c08-2ed2-dff946e16d8e?t=1791803573891",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+43_2026.docx/b4b61021-cb26-683f-9c9f-ae0a0e661e46?t=1793692637503",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o wystąpienie do ZZW o podjęcie działań na rzecz stworzenia ogólnodostępnego terenu zielonego na miejskiej działce przy ul. Marcinkowskiego, na tyłach straży pożarnej (działka 71, obręb 41506). Takie zadanie jest ujęte w GPR i jest to dobry moment, żeby ten teren zmodernizować i udostępnić mieszkańcom i mieszkankom okolicy.",
+"ocr_engine": "docx",
+"ocr_quality": 0.83,
+"tresc_odpowiedzi": "informuję, że przedmiotowe zadanie znajduje się obecnie na etapie opracowywania szczegółowej koncepcji projektowej. W ramach prac przygotowawczych przeprowadzono inwentaryzację zieleni wraz z wykonaniem dokumentacji fotograficznej terenu objętego planowaną inwestycją. Uzyskane materiały stanowią podstawę do opracowania rozwiązań projektowych uwzględniających zarówno zachowanie i ochronę istniejącego drzewostanu, jak również realizację nowych nasadzeń oraz lokalizację elementów małej architektury. Przewidywany termin zakończenia prac związanych z opracowaniem przedmiotowego etapu dokumentacji przypada na IV kwartał 2026 r. Koszt inwestycji zostanie oszacowany po sporządzeniu dokumentacji co umożliwi nam podjęcie działań zmierzających do pozyskania środków finansowych na jego realizację, w tym skorzystanie z Gminnego Programu Rewitalizacji.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.92,
+"podsumowanie_pismo": "Radny wnioskuje o podjęcie działań przez Zarząd Zieleni Miejskiej w celu stworzenia ogólnodostępnego terenu zielonego na miejskiej działce przy ul. Marcinkowskiego, na tyłach straży pożarnej.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że zadanie znajduje się na etapie opracowywania koncepcji projektowej, z przewidywanym zakończeniem prac w IV kwartale 2026 roku. Koszt inwestycji zostanie oszacowany po sporządzeniu dokumentacji.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Marcinkowskiego",
+"numer": "71"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "489d84d2c838",
+"lokalizacje": [
+{
+"nazwa": "Karola Marcinkowskiego",
+"lat": 52.248941,
+"lon": 21.040643,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9798,7 +11020,43 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "michalski-krzysztof-interpelacja-nr-42",
-"updated": "2026-12-18T03:50:22"
+"updated": "2026-12-19T08:27:54",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja42.pdf/b498bb11-b7c1-36fe-bed7-9687a60e5eab?t=1791803469825",
+"pdf_pismo_nazwa": "interpelacja42.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+42_2026.pdf/6642109c-97d8-f97b-5865-32396395b2ea?t=1792761006511",
+"pdf_odpowiedz_nazwa": "Odpowiedź+42_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja42.docx/d9f8f7ed-5761-34bb-2660-68b6a5da2b5b?t=1791803477459",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+42_2026.docx/83bfda84-18a2-0900-7f74-87d65dffa3e0?t=1792761011195",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "|  Wiceprzewodniczący Rady Dzielnicy Praga-Północ m. st. Warszawy **Krzysztof Michalski** (imię i nazwisko radnego) Rada Dzielnicy Praga-Północ Kadencja 2024-2029 ul. Kłopotowskiego 15 | Warszawa Praga-Północ | Wpłynęło do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ m.st. Warszawy w dniu 09-10-2023 r.  |\n| --- | --- | --- |\n|  W ramach wykonywania mandatu radnego przekładam **INTERPELACJĘ** w następującej sprawie: Szanowni Państwo, Zwracam się z wnioskiem o przeprowadzenie prac polegających na poprawie czytelności tablicy pamiątkowej na głązie na skwerze Żurowskiego. Napisy są słabo widoczne.  |   |   |\n|  Warszawa, dnia 07.10.2026 r. | Krzysztof Michalski  |   |\n|  Po wypełnieniu interpelacji, należy ją przekazać do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ m. st. Warszawy. Zarejestrowano pod nr. UD-VII-WOR.0003.42.2026  |   |   |\n|  Przewodniczący Rady Dzielnicy Praga-Północ m.st. Warszawy Działu Obsługi Rady dla Dzielnicy Praga-Północ Działu Obsługi Rady dla Dzielnicy Praga-Północ dnia 09-10-2023 Podpis *[Signature]*  |   |   |\n\nMarcin Dąbrowski\n\n**Odpowiedź (w 2 egzemplarzach)** na zgłoszoną interpelację powinna być udzielona pisemnie nie później niż **w terminie 14 dni od daty otrzymania\\***.\n\n* Art. 24 ust. 6 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz.U.2019.506 j.t.)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.7,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację Pana Krzysztofa Michalskiego, radnego Rady Dzielnicy Praga- Północ m. st. Warszawy, uprzejmie informuję, że zostaną podjęte działania zmierzające do poprawy czytelności napisów na pomniku zlokalizowanym na Skwerze A.W. Żurowskiego, w miarę istniejących możliwości technicznych oraz posiadanych środków finansowych przeznaczonych na ten cel.\nJednocześnie pragnę nadmienić, że obiekt nie jest wpisany do rejestru zabytków. Niemniej jednak, przed przystąpieniem do jakichkolwiek działań, konieczne jest uzyskanie wytycznych od konserwatora zabytków. Pozwoli to określić dopuszczalny zakres prac oraz ustalić odpowiedni sposób ich przeprowadzenia - z poszanowaniem historycznego i pamiątkowego charakteru obiektu oraz z zachowaniem jego oryginalnej formy.\nRealizacja planowanych działań nastąpi z uwzględnieniem wytycznych konserwatorskich, a ich ostateczny zakres będzie uzależniony od aktualnych możliwości finansowych.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.92,
+"podsumowanie_pismo": "Radny wnioskuje o przeprowadzenie prac mających na celu poprawę czytelności tablicy pamiątkowej na głazie na skwerze Żurowskiego, gdyż napisy są słabo widoczne.",
+"podsumowanie_odpowiedz": "Zostaną podjęte działania zmierzające do poprawy czytelności napisów, jednak konieczne jest uzyskanie wytycznych konserwatora zabytków przed przystąpieniem do prac. Realizacja zależy od możliwości finansowych i wytycznych konserwatorskich.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "skwer Żurowskiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "2a056f7abd4a",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: skwer Żurowskiego"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -9810,7 +11068,53 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "michalski-krzysztof-interpelacja-nr-41",
-"updated": "2026-12-18T03:50:24"
+"updated": "2026-12-19T08:28:00",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/0/interpelacja41.pdf/6ca8eb07-584a-b97a-f041-e55439cf4284?t=1791803386856",
+"pdf_pismo_nazwa": "interpelacja41.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+41_2026.pdf/20f26420-0fc4-2bc9-3852-b9bcb5df1fdf?t=1792741376837",
+"pdf_odpowiedz_nazwa": "Odpowiedź+41_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja41.docx/b0777391-3600-79ae-e34d-c787b4cd30e1?t=1791803395047",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+41_2026.docx/08468f10-4871-7ed7-0dd6-a84d472518de?t=1792741381981",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nzwracam się z wnioskiem o informacje jaki jest status modernizacji ulicy Otwockiej? Jakie środki są zabezpieczone? Jaki jest harmonogram? Jakie prace przygotowawcze wykonano do tej pory? Czy uwzględniono koordynację z działaniami ZPTP na 2027 (budżet obywatelski)?",
+"ocr_engine": "docx",
+"ocr_quality": 0.89,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację w sprawie modernizacji ul. Otwockiej informuję, Urząd Dzielnicy wystąpił do Biura Infrastruktury o wydanie warunków do realizowanej inwestycji. Aktualnie występuje kolizja w związku z pracami budowlanymi w zakresie wymiany przewodu wodociągowego ulicy Otwockiej przez MPWIK (planowany termin zakończenia prac -12.01.2027 r.). W budżecie Dzielnicy zabezpieczono 868 255 zł w 2027 roku.\nUrząd Dzielnicy uwzględnił koordynację prac z ZPTP z uwagi na realizację budżetu obywatelskiego, który to będzie wykonany w pierwszej kolejności.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.79,
+"podsumowanie_pismo": "Radny wnioskuje o informacje dotyczące statusu modernizacji ulicy Otwockiej, zabezpieczonych środków, harmonogramu, wykonanych prac przygotowawczych oraz koordynacji z budżetem obywatelskim ZPTP na 2027 rok.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy wystąpił do Biura Infrastruktury o wydanie warunków inwestycji. Występuje kolizja z pracami wymiany przewodu wodociągowego przez MPWIK (planowane zakończenie 12.01.2027). W budżecie Dzielnicy zabezpieczono 868 255 zł na 2027 rok. Prace budżetu obywatelskiego ZPTP będą wykonane w pierwszej kolejności.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Otwocka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "3c91e02362b7",
+"lokalizacje": [
+{
+"nazwa": "Otwocka",
+"lat": 52.258966,
+"lon": 21.058172,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9822,7 +11126,55 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "michalski-krzysztof-interpelacja-nr-40",
-"updated": "2026-12-18T03:50:24"
+"updated": "2026-12-19T08:28:08",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja40.pdf/09da2fe0-9fbd-3e62-be9f-30b36b66900e?t=1791803294887",
+"pdf_pismo_nazwa": "interpelacja40.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+40_2026.pdf/f15cf5de-5177-b292-af75-dbec56ca443d?t=1792416831196",
+"pdf_odpowiedz_nazwa": "Odpowiedź+40_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja40.docx/a91b4baf-3272-eb8e-1454-a8115f7cd712?t=1791803309063",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+40_2026.docx/565d04ff-4d5b-e39d-cca6-7bf6f1fa39c5?t=1792416835606",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nZwracam się z wnioskiem o usunięcie z otoczenia pomnika Kościuszkowców (w zarządzie ZPTP) bazgrołów, graffiti i wulgaryzmów o seksualnym charakterze. Tego typu zniszczenia są widoczne szczególnie na części z napisami Berlin, Warszawa. Mają na to widok dzieci z przedszkolnego placu zabaw. Proszę o pilne działania.",
+"ocr_engine": "docx",
+"ocr_quality": 0.81,
+"tresc_odpowiedzi": "w odpowiedzi na interpelację Pana Krzysztofa Michalskiego, radnego Rady Dzielnicy Praga- Północ m. st. Warszawy, dotyczącą wniosku o usunięcie z otoczenia Pomnika Kościuszkowców bazgrołów i graffiti, uprzejmie informuję że są one usuwane w miarę możliwości na bieżąco, w zależności od zakresu zniszczeń oraz możliwości finansowych i technicznych.\nJednocześnie informuję, że we wrześniu bieżącego roku usunięto wszystkie napisy z cokołu oraz rzeźby. Ponadto pomalowano ściany w otoczeniu pomnika. Niestety, pomimo podjętych działań, na dzień dzisiejszy ściany ponownie zostały pokryte graffiti.\nPonowne usunięcie napisów zostanie zlecone, w możliwie najbliższym terminie, po ustaleniu zakresu niezbędnych prac.\nNależy podkreślić, że przypadki dewastacji pomnika i jego otoczenia były wielokrotnie zgłaszane Policji oraz Straży Miejskiej m. st. Warszawy. Występowano również o zwiększenie częstotliwości patroli w tym rejonie oraz podjęcie działań zmierzających do ustalenia i pociągnięcia do odpowiedzialności osób dopuszczających się tych czynów.\nPowtarzający się charakter aktów wandalizmu wskazuje, że samo usuwanie napisów nie jest wystarczającym rozwiązaniem. Konieczne są również działania prewencyjne i skuteczniejsze przeciwdziałanie tego rodzaju zachowaniom.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.89,
+"podsumowanie_pismo": "Radny wnioskuje o usunięcie zniszczeń w postaci graffiti, bazgrołów i wulgaryzmów o seksualnym charakterze z otoczenia pomnika Kościuszkowców, które są widoczne szczególnie na części z napisami Berlin, Warszawa i stanowią zagrożenie dla dzieci z pobliskiego przedszkola.",
+"podsumowanie_odpowiedz": "Urząd informuje, że zniszczenia są usuwane na bieżąco w zależności od zakresu prac, możliwości finansowych i technicznych. We wrześniu usunięto wszystkie napisy z cokołu i rzeźby oraz pomalowano ściany w otoczeniu pomnika. Ponowne usunięcie graffiti zostanie zlecone w najbliższym terminie. Zgłaszano przypadki dewastacji Policji i Straży Miejskiej oraz wnioskowano o zwiększenie częstotliwości patroli w rejonie.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Puławska",
+"numer": "10/12",
+"nazwa": "Pomnik Kościuszkowców"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "948ecdbe94b5",
+"lokalizacje": [
+{
+"nazwa": "Puławska 10/12",
+"lat": 52.209643,
+"lon": 21.02084,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "interpelacja",
@@ -9834,7 +11186,45 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-30",
 "slug": "michalski-krzysztof-interpelacja-nr-39-1",
-"updated": "2026-12-18T03:50:24"
+"updated": "2026-12-19T08:28:16",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja39.pdf/5fa791d7-141e-5e35-362b-1f52c0e60569?t=1791803211157",
+"pdf_pismo_nazwa": "interpelacja39.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/654550/Odpowied%C5%BA+39_2026.pdf/c60634b7-b6d6-4512-65d0-d15a964526a4?t=1793278214873",
+"pdf_odpowiedz_nazwa": "Odpowiedź+39_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja39.docx/b47c8335-0aeb-3518-1dd8-41f592756680?t=1791803218440",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/654550/Odpowied%C5%BA+39_2026.docx/a1cdb860-beb3-ec45-aab3-4c89df118a3b?t=1793278226211",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "|  Wiceprzewodniczący Rady Dzielnicy Praga-Północ m. st. Warszawy **Krzysztof Michalski** (imię i nazwisko radnego) Rada Dzielnicy Praga-Północ Kadencja 2024-2029 ul. Kłopotowskiego 15 | Warszawa Praga-Północ | Wpłynęło do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ m.st. Warszawy w dniu 09.09.2025 r.  |\n| --- | --- | --- |\n|  W ramach wykonywania mandatu radnego przekładam **INTERPELACJĘ** w następującej sprawie: Szanowni Państwo, zwracam się z wnioskiem o wystąpienie do ZGN Praga-Północ i ZPTP o wskazanie miejsc do legalnego graffiti na terenie Pragi-Północ.  |   |   |\n|  Warszawa, dnia 07.10.2026 r. | Krzysztof Michalski  |   |\n|  Po wypełnieniu interpelacji, należy ją przekazać do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ m. st. Warszawy. Zarejestrowano pod nr. UD-VII-WOR.0003.39.2026  |   |   |\n|  Przewodniczący Rady Dzielnicy Praga-Północ m.st. Warszawy 06-10-2025 DZIELNICY PRAGA-PÓŁNOC M.ST. WARSZAWY dnia ... Podpis *Dyrektor Rady Dzielnicy Praga-Północ* Marcin Dąbrowski  |   |   |\n\n**Odpowiedź (w 2 egzemplarzach)** na zgłoszoną interpelację powinna być udzielona pisemnie nie później niż **w terminie 14 dni od daty otrzymania\\***.\n\n* Art. 24 ust. 6 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz.U.2019.506 j.t.)",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.67,
+"tresc_odpowiedzi": "w związku z Pana interpelacją w sprawie wskazania nowych miejsc do legalnego graffiti, w załączeniu przekazuję odpowiedź jakiej udzieliła Pani Bożena Salich - Dyrektor Zakładu Gospodarowania Nieruchomościami w Dzielnicy Praga-Północ m.st. Warszawy oraz Pani Katarzyna Bełdowska - p.o. Dyrektora Zarządu Praskich Terenów Publicznych w Dzielnicy Praga Północ m.st. Warszawy.\n\nW sprawie: interpelacji znak UD-VII-WOR.0003.39.2026 z dnia 12.10.2026 r.\nKrzysztofa Michalskiego Radnego Dzielnicy Praga-Północ m.st. Warszawy w sprawie wskazania miejsc do legalnego malowania graffiti uprzejmie informuję, że Zakład Gospodarowania Nieruchomościami w Dzielnicy Praga-Północ m.st. Warszawy, w ramach zarządzanego zasobu nie dysponuje miejscem, które mógłby wskazać osobom chcącym wykonać graffiti.\nWiększość zasobu zarządzanego przez ZGN objęta jest formami ochrony konserwatorskiej.\n\nw odpowiedzi na otrzymaną w dniu 13.10.2026 roku interpelację Pana Krzysztofa Michalskiego Radnego Dzielnicy Praga-Północ m.st. Warszawy, uprzejmie informuję, że Zarząd Praskich Terenów Publicznych w Dzielnicy Praga-Północ m.st. Warszawy nie administruje miejscami do organizowania legalnego graffiti na terenie Dzielnicy Praga-Północ.\nZarząd Praskich Terenów Publicznych działa w granicach kompetencji określonych w Statucie jednostki. Do podstawowych zadań ZPTP należy utrzymanie, konserwacja oraz zarządzanie wyznaczonymi terenami zieleni, wybranymi ciągami pieszo-jezdnymi, placami zabaw, Stacjami Uzdatniania Wody oraz infrastrukturą rekreacyjną na obszarze Dzielnicy Praga-Północ.\nCharakterystyka oraz przeznaczenie obiektów i gruntów znajdujących się w trwałym zarządzie ZPTP uniemożliwiają wyznaczenie w ich obrębie bezpiecznych i ogólnodostępnych stref przeznaczonych do uprawiania sztuki graffiti.\nMając na uwadze powyższe, kwestia wskazania i ewentualnego udostępniania miejsc pod legalne graffiti leży poza zakresem kompetencji rzeczowych Zarządu Praskich Terenów Publicznych.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.89,
+"podsumowanie_pismo": "Radny wnioskuje o wystąpienie do Zakładu Gospodarowania Nieruchomościami Praga-Północ oraz Zarządu Praskich Terenów Publicznych o wskazanie miejsc do legalnego graffiti na terenie dzielnicy.",
+"podsumowanie_odpowiedz": "Zarząd Praskich Terenów Publicznych informują, że nie dysponują miejscami do legalnego graffiti w zarządzanym zasobie. Większość gruntów objęta jest ochroną konserwatorską, a charakterystyka zarządzanych obiektów uniemożliwia wyznaczenie takich stref.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "2cfa5c7416df",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Praga-Północ"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9846,7 +11236,45 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "michalski-krzysztof-interpelacja-nr-38-1",
-"updated": "2026-12-18T03:50:24"
+"updated": "2026-12-19T08:28:22",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja38.pdf/d10a0a1f-4586-c64c-b461-86c10bc3cf47?t=1791803111269",
+"pdf_pismo_nazwa": "interpelacja38.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+38_2026.pdf/42bcf312-bd0b-4998-fea1-763c3ee41afe?t=1792759406259",
+"pdf_odpowiedz_nazwa": "Odpowiedź+38_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja38.docx/cbf8fd24-eaac-27c1-5c7d-948692d4803e?t=1791803119105",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+38_2026.docx/a2d25083-8be3-e228-a960-c12d86ead27b?t=1792759415056",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nZwracam się z wnioskiem o udostępnienie zestawienia zawartych przez dzielnicę Praga-Północ umów z inwestorami prywatnymi z art. 16 ustawy o drogach gminnych (dotyczy umów czekających na realizację – zawartych do chwili obecnej, tj. października 2026). Proszę o zestawienie w formie tabeli z następującymi kolumnami:\nZ kim umowa\nJaki zakres\nJaka wartość umowy\nJakie terminy realizacji\nCzy były aneksy – kiedy\nCzy są opóźnienia – jakie kroki podjęto\nLink do projektu organizacji ruchu",
+"ocr_engine": "docx",
+"ocr_quality": 0.81,
+"tresc_odpowiedzi": "w odpowiedzi na Interpelację w sprawie zawartych umów z Inwestorami prywatnymi z art 16 ustawy o drogach publicznych w załączeniu przekazuje zestawienie - wykaz umów Dodatkowo informuję, że inwestorzy nie Informują nas o podejmowanych krokach w przypadkach opóźnień. Nie posiadamy linku do organizacji ruchu.\n\nlp.\nInwestor\nutka\nZakres prac\nKwota zastępczego wykonania\nData Zawarcia\nTermin\nwykonania\nAneksy\n1\nDrucianka sp. 2 o.o.\n1KDD, 2K0D, 3KDD ul. Wojnickiej ul. Otwockiej\nBudowa ul. Projektowanej 1KDD. ul Projektowanej 2K0D 1 Projektowanej 3KDD oraz rozbudowa ul. Wojnickiej i ul Otwockiej\n30000 000,00\n2021.11.02\n2032.12.31\naneks 1 28.04.2022. aneks 2 29.04.2024, aneks 3 17.06.2025, aneks  4     04.12.2025.\n2\nHome Factory sp. z.o.o\nKotsisa\nRozbudowa ul. Kotsisa\n7 500 000,00\n2023.03 01\n2033.12.31\naneks 1 03.07.2023,  aneks 2 24.11.2024.\n3\nHome Factory sp. z.o.o\nBatalionu Platerówek\nRozbudowa ul. Batalionu Platerówek\n6 500000,00\n2023.03.01\n2037 12 31\nbrak\n4\nWarsaw 1 FRONTIER Estates Polska Managment sp. z.o.o\nBrechta, Groszkowskiego\nWymiana nawierzchni jezdni w ul. Groszkowskiego i modernizacja oświetlenia w ul Brechta (odcinek Borowskiego Groszkowskiego) oraz w ul. Groszkowskiego\n700000,00\n2022.07 29\n2028.12.31\naneks 1 13.09.2023, aneks 2 30.12.2025.\nS\nKarlsson sp. z.o.o\nObjazdowa\nDoświetlenie 1 przejścia dla pieszych w ul. Objazdowej\n60000,00\n2024.08.26\n2025.09.30\naneks 1 30.06.2025.\n6\nSMP Inyest sp. z.o.o. sp.k\nŁochowska\nWymiana warstwy Ścieralnej jezdni ul Łochowskiej na odcinku od ul. Folwarcznej do ul Siedleckiej, wymiana nawierzchni chodnika po stronie projektowanego budynku, wymiany slupów oświetlenia ulicznego wraz 2 oprawami\n450 000,00\n2023.0131\n2025.06 30\naneks 1 05.01.2024.\n7\nMOR Warszawa Ratuszowa sp. z o.o.\nBrechta, Borowskiego\nPrzebudowa ul. Brechta i ul Borowskiego\n2400 000,00\n2022 11.17\n2027 12 31\nbrak\nB\nOeve'ia Warszawa sp. z o.o\nObjazdowa\nWymiana nawierzchni chodników, wymiana nawierzchni zatok postojowych, remont zjazdu;\nwymiana nawierzchni wyniesionego przejścia dla pieszych; odtworzenie barier u 12a, frezowanie istniejące, nawierzchni jezdni wraz z ułożeniem siatki wzmacniającej i nowej warstwy ścieralnej zagospodarowania pasów zieleni, wymiana ścieku przykrawążnikowego; odtworzenie oznakowania pionowego i poziomego;\nwymiana slupów oświetleniowych wraz z wysięgnikami oraz linią zasilającą\n1000000,00\n2024.11 21\n2027 12.31\nbrak\n9\nWarsaw Bricks Kawalec Bil sp.k\nBrzeska ode. Ząbkowska/Kjjowska\nModernizacja oświetlenia w pasie drogowym ul. Brzeskiej tj. wymiany sieci zasilającej, wymiany kompletnych latami wraz i oprawami oraz doświetlenia przejścia dla pieszych w rejonie budynku Brzeska 8\n800 000,00\n2024 10.30\n2031 12 31\naneks 1 01,12 2025\n10\nVINC! fmmob Ker Polska sp. z 0,0.\nSiedlecka\nBudowa przedłużenia ul. Siedleckiej\n1 380 000,00\n2026 09.2S\n2029.11.30\nbrak",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.69,
+"podsumowanie_pismo": "Radny wnioskuje o udostępnienie zestawienia umów z prywatnymi inwestorami zawartych na podstawie art. 16 ustawy o drogach gminnych, w tym informacji o zakresie, wartości, terminach realizacji, aneksach, opóźnieniach oraz linku do projektu organizacji ruchu.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał zestawienie umów z inwestorami prywatnymi. Nie posiada informacji o podejmowanych krokach w przypadkach opóźnień oraz nie dysponuje linkiem do projektu organizacji ruchu.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "c7d80f136ae8",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Praga-Północ"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",
@@ -9858,7 +11286,66 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-30",
 "slug": "michalski-krzysztof-interpelacja-nr-37-1",
-"updated": "2026-12-18T03:50:24"
+"updated": "2026-12-19T08:28:29",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja37.pdf/89086b0f-0d09-07ad-6ba1-27d659d7606e?t=1791802939933",
+"pdf_pismo_nazwa": "interpelacja37.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+37_2026.pdf/5e840eae-3331-b0a6-f3d0-c5e494738155?t=1793360118408",
+"pdf_odpowiedz_nazwa": "Odpowiedź+37_2026.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja37.docx/af3a9813-c754-478d-7fba-f1d13e6bda9f?t=1791802952531",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49049/0/Odpowied%C5%BA+37_2026.docx/2244225e-8f54-b080-ea64-d31787a05745?t=1793360124743",
+"radni": [
+"Michalski Krzysztof"
+],
+"tresc": "Szanowni Państwo,\nZwracam się z wnioskiem o wystąpienie do ZDM o wskazanie dodatkowych miejsc do legalnego graffiti na terenie Pragi-Północ.\nZe swojej strony proponuję estakady Mostu Grota oraz tunele pod torami na ul. Kijowskiej (Trasa Świętokrzyska).",
+"ocr_engine": "docx",
+"ocr_quality": 0.92,
+"tresc_odpowiedzi": "W odpowiedzi na interpelację radnego Krzysztofa Michalskiego z 7 października br. (przekazaną pismem o numerze UD-VII-WOR.0003.37.2026 z 13 października br. - data wpływu do ZDM 13 października br.) w sprawie wskazania dodatkowych miejsc do legalnego graffiti na terenie Pragi- Północ, zaznaczamy że strefy „free graffiti\" mogą być lokalizowane wyłącznie w miejscach spełniających wymogi bezpieczeństwa. ZDM nie widzi na terenie Pragi-Północ lokalizacji, które mogłyby być włączone do tego programu.\nMost Grota-Roweckiego nie pozostaje w utrzymaniu Zarządu Dróg Miejskich. Obiekt ten zarządzany jest przez Generalną Dyrekcję Dróg Krajowych i Autostrad, w związku z czym wszelkie wnioski lub pytania dotyczące możliwości utworzenia w tym miejscu legalnej przestrzeni do wykonywania graffiti należy kierować bezpośrednio do zarządcy.",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.86,
+"podsumowanie_pismo": "Radny wnioskuje o wskazanie przez ZDM dodatkowych miejsc do legalnego graffiti na terenie dzielnicy, proponując estakady Mostu Grota oraz tunele pod torami na ul. Kijowskiej.",
+"podsumowanie_odpowiedz": "ZDM informuje, że strefy „free graffiti” mogą być lokalizowane wyłącznie w miejscach spełniających wymogi bezpieczeństwa. Na terenie Pragi-Północ nie zidentyfikowano takich lokalizacji. Most Grota-Roweckiego nie należy do ZDM, lecz do GDDKiA – wnioski dotyczące tego obiektu należy kierować do jego zarządcy.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Kijowska",
+"nazwa": "tunele pod torami"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "estakady Mostu Grota"
+},
+{
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "63b239b24767",
+"lokalizacje": [
+{
+"nazwa": "Kijowska",
+"lat": 52.254792,
+"lon": 21.056103,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"nieznany obiekt: estakady Mostu Grota"
+],
+"dzielnice_tekst": [
+"Praga-Północ"
+],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+]
 },
 {
 "typ": "interpelacja",

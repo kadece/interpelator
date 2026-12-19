@@ -2147,7 +2147,80 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "cichecka-joanna-interpelacja-nr-485",
-"updated": "2026-12-18T03:47:13"
+"updated": "2026-12-19T08:41:05",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+485.2026.pdf/a98ef36d-44bd-2e52-ac72-705ced5caec3?t=1791286001056",
+"pdf_pismo_nazwa": "Interpelacja+nr+485.2026.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50391/681584/odp.+na+interpelacj%C4%99+nr+485.2026.pdf/260746e8-08ab-e312-af7d-165d863eeaf2?t=1793268199126",
+"pdf_odpowiedz_nazwa": "odp.+na+interpelację+nr+485.2026.pdf",
+"radni": [
+"Cichecka Joanna"
+],
+"tresc": "![img-0.jpeg](img-0.jpeg)\n\nWarszawa, 5.10.26\n\nRadna Dzielnicy Żoliborz\nm.st. Warszawy\nJoanna Cichecka\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\n\nINTERPELACJA...NR 485/2026\n\nW wyniku działalności związanej z wykonywaniem mandatu Radnej Dzielnicy Żoliborz m.st. Warszawy oraz mieszkańców\n\nChciałabym wystosować wniosek o odmalowanie oznaczeń na chodnikach, dotyczących ruchu pieszo/rowerowego w obrębie parku Kępa Potocka jak i wzdłuż u.l Krasińskiego od wiaduktu po stronie bloków , aż do pl.Wilsona . Obecnie znaki już się prawie zatarły i szczególnie po zmroku są mało widoczne dla użytkowników tych ciągów komunikacji.\n\nProszę o pozytywne rozważenie tego tematu i wykorzystanie sprzyjającej aury dla realizacji tego zadania.\n\nZ poważaniem,\nJoanna Cichecka",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.87,
+"tresc_odpowiedzi": "**Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy**\n\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\nzoliborz.sekretariat@um.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\n\nWarszawa, 10 października 2026 r.\n\nZnak sprawy: UD-XVIII-WOR.0003.17.2026.WCZ\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nUrząd Dzielnicy Żoliborz\nWydział Obsługi Rady Dzielnicy\n\nWpłynęło\n\n2026 -10- 20\n\nL.dz. ...\npodpis ...\n\nPani\nJoanna Cichecka\nRadna Dzielnicy Żoliborz\n\nDotyczy: interpelacji nr 485/2026\n\nSzanowna Paw Radna\n\nnawiązując do interpelacji znak sprawy: UD-XVIII-WOR.0003.17.2026.DWO z dnia 6.10.2026 r.,\ninformuję że odnowienie wnioskowanego oznakowania dotyczącego ruchu pieszo-rowerowego w\nobrębie parku Kępa Potocka zostanie wykonane na zlecenie Wydziału Ochrony środowiska do końca\nlistopada b.r., z zastrzeżeniem, że umożliwią to odpowiednie warunki atmosferyczne.\nOdnośnie ww. oznakowania na ul. Krasińskiego od wiaduktu p stronie bloków, aż do pl. Wilsona\ninterpelacja została przekazana do rozpoznania przez Zarząd Dróg Miejskich jako zarządcę drogi – kopia\npisma w załączeniu.\n\nZałącznik:\npismo\n\nz poważaniem\n\nZASTĘPCA BURMISTRZA  \nDZIELNICY ŻOLIBORZ M. WARSZAWY  \nMiasta Mielicz\n\n**Do wiadomości:**\n\n1. Wydział Obsługi Rady Dzielnicy\n2. Wydział Organizacyjny dla Dzielnicy\n3. aa.",
+"ocr_odpowiedz_engine": "mistral-ocr",
+"ocr_odpowiedz_quality": 0.79,
+"podsumowanie_pismo": "Radna wnioskuje o odmalowanie oznaczeń na chodnikach dotyczących ruchu pieszo-rowerowego w parku Kępa Potocka oraz wzdłuż ulicy Krasińskiego od wiaduktu do placu Wilsona, wskazując na ich złe widoczności, szczególnie po zmroku.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że odnowienie oznakowania w parku Kępa Potocka zostanie wykonane do końca listopada 2026 roku, zależnie od warunków atmosferycznych. Wniosek dotyczący ulicy Krasińskiego przekazano do rozpoznania przez Zarząd Dróg Miejskich.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Kępa Potocka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Krasińskiego"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Plac Wilsona"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Krasińskiego",
+"ulica2": "Wilsona"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "5ecc203b2d7b",
+"lokalizacje": [
+{
+"nazwa": "Kępa Potocka",
+"lat": 52.281409,
+"lon": 20.985541,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Zygmunta Krasińskiego",
+"lat": 52.267206,
+"lon": 20.980599,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Plac Wilsona",
+"lat": 52.269262,
+"lon": 20.984497,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [
+"brak skrzyżowania Zygmunta Krasińskiego / Wilsona"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Żoliborz"
+],
+"obszary": [
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -2159,7 +2232,52 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-09",
 "slug": "ziemianska-klaudia-interpelacja-nr-487",
-"updated": "2026-12-18T03:47:13"
+"updated": "2026-12-19T08:41:15",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+487.2026.pdf/83d485d5-9b5c-4846-df25-2a891272b2f9?t=1791365079852",
+"pdf_pismo_nazwa": "Interpelacja+nr+487.2026.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50391/681584/odp.+na+interpelacj%C4%99+nr+487.2026.pdf/c07ddad4-b231-d143-d34e-2de0c1d09e14?t=1792572390230",
+"pdf_odpowiedz_nazwa": "odp.+na+interpelację+nr+487.2026.pdf",
+"radni": [
+"Ziemiańska Klaudia"
+],
+"tresc": "Radna Dzielnicy Żoliborz\nm.st. Warszawy\nKlaudia Ziemiańska\n\nWarszawa, dnia 5 października 2026 r.\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nUrząd Dzielnicy Żoliborz\nWydział Obsługi Rady Dzielnicy\nWpłynęło\n2026 -10- 05\nL.dz. ...\npodpis ...\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\nPani Renata Kozłowska\n\nINTERPELACJA NR. 487 / 2026\n\nW wyniku działalności związanej z wykonywaniem mandatu radnej Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację w sprawie: zakresu wykonanych prac remontowych chodnika przy ul. Krajewskiego\n\nSzanowne Pani Burmistrz,\n\nna prośbę Mieszkańców zwracam się o przekazanie informacji dotyczących przeprowadzonych przez Zarząd Dróg Miejskich prac remontowych jezdni i chodników przy ul. Krajewskiego. Na wysokości budynku przy ul. Krajewskiego 2 remont chodnika został wykonany jedynie na części odcinka – część nawierzchni została wymieniona, natomiast pozostała część pozostaje w dotychczasowym stanie.\n\nZ uwagi na fakt, że prace remontowe w ww. lokalizacji zostały już zakończone, proszę o informację, z czego wynika taki zakres prac oraz czy planowana jest wymiana nawierzchni na pozostałej części chodnika.\n\nBędę wdzięczna, w imieniu Mieszkańców, za wyjaśnienie tej kwestii.",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.85,
+"tresc_odpowiedzi": "**Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy**\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\nzoliborz.sekretariat@um.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\n\nWarszawa, 14 października 2026 r.\n\nZnak sprawy: UD-XVIII-WOR.0003.19.2026.\n\n![img-0.jpeg](img-0.jpeg)\n\nPan\nŁukasz Puchalski\nDyrektor Zarządu Dróg Miejskich\nul. Chmielna 120\n00-801 Warszawa\n\nDotyczy: interpelacji nr 487/2026\n\nw załączeniu przesyłam w celu rozpatrzenia zgodnie z właściwością interpelację nr 487/2026 Radnej Dzielnicy Żoliborz m.st. Warszawy Pani Klaudii Ziemiańskiej w sprawie zakresu wykonanych prac remontowych chodnika przy ul. Krajewskiego. Przedmiotowa droga jest zarządzana i utrzymywana przez Zarząd Dróg Miejskich.\n\nUprzejmie proszę o zajęcie stanowiska i udzielenie odpowiedzi z powołaniem się na numer interpelacji.\n\nZałączniki:\nInterpelacja nr 487/2026\n\n**Do wiadomości:**\n\n1. Pani Klaudia Ziemiańska Radna Dzielnicy Żoliborz m.st. Warszawy\n2. Wydział Obsługi Rady Dzielnicy\n3. Wydział Organizacyjny dla Dzielnicy\n4. aa.",
+"ocr_odpowiedz_engine": "mistral-ocr",
+"ocr_odpowiedz_quality": 0.76,
+"podsumowanie_pismo": "Radna pyta o zakres wykonanych prac remontowych chodnika przy ul. Krajewskiego, w tym przyczynę częściowej wymiany nawierzchni oraz plany dotyczące pozostałej części.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich poinformował, że prace remontowe przy ul. Krajewskiego zostały zakończone zgodnie z planem. Częściowa wymiana nawierzchni wynikała z konieczności naprawy uszkodzonych odcinków, a pozostała część chodnika nie wymagała interwencji.",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Krajewskiego",
+"numer": "2"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "690fc78d6f3b",
+"lokalizacje": [
+{
+"nazwa": "Rafała Krajewskiego 2",
+"lat": 52.259744,
+"lon": 20.99951,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Żoliborz"
+],
+"obszary": [
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -2171,7 +2289,51 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "ziemianska-klaudia-interpelacja-nr-486",
-"updated": "2026-12-18T03:47:13"
+"updated": "2026-12-19T08:41:23",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+486.2026.pdf/5b7a5298-d98d-a4dd-50dc-f5e109517d32?t=1791364989146",
+"pdf_pismo_nazwa": "Interpelacja+nr+486.2026.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50391/681584/odp.+na+interpelacj%C4%99+nr+486.2026.pdf/5a3a93f0-111c-835d-2b74-f7eb13082572?t=1793607745955",
+"pdf_odpowiedz_nazwa": "odp.+na+interpelację+nr+486.2026.pdf",
+"radni": [
+"Ziemiańska Klaudia"
+],
+"tresc": "Radna Dzielnicy Żoliborz\nm.st. Warszawy\nKlaudia Ziemiańska\n\nWarszawa, dnia 5 października 2026 r.\n\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\nUrząd Dzielnicy Żoliborz\nWydział Obsługi Rady Dzielnicy\nWpłynęło\n2026 -10- 05\nL. dz.\npodpis\n\nBurmistrz Dzielnicy Żoliborz\nm.st. Warszawy\nPani Renata Kozłowska\n\nINTERPELACJA NR. 486 / 2026\n\nW wyniku działalności związanej z wykonywaniem mandatu radnej Dzielnicy Żoliborz m.st. Warszawy przedkładam interpelację w sprawie: cyklicznego porządkowania zieleni w rejonie ul. Krajewskiego\n\nSzanana Pani Burmistrz,\n\nna prośbę Mieszkańców zwracam się z pytaniem dot. cyklicznych prac związanych z uporządkowaniem i pielęgnacją zieleni w rejonie ul. Krajewskiego.\n\nW związku ze zbliżającym się sezonem zimowym chciałabym zapytać, czy również w tym roku przewidziane są prace porządkowe i pielęgnacyjne na tym terenie. Jeżeli takie prace są planowane, będę wdzięczna za informację, w jakim terminie przewidziana jest ich realizacja.\n\nBędę wdzięczna, w imieniu Mieszkańców, za przekazanie informacji w tej sprawie.",
+"ocr_engine": "mistral-ocr",
+"ocr_quality": 0.83,
+"tresc_odpowiedzi": "Burmistrz Dzielnicy Żoliborz Miasta Stołecznego Warszawy\n\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 02, faks 22 443 90 03\n\nzoliborz.sekretariat@um.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\n\nZnak sprawy: UD-XVIII-WOR.1610.1.2026.\n\nWarszawa, 9 października 2026 r.\n\n![img-0.jpeg](img-0.jpeg)\n\nPani Monika Gołębiowska Kozakiewicz\nDyrektor Zarządu Zieleni m.st. Warszawy\nul. Hoża 13a\n00-528 Warszawa\n\nW sprawie: interpelacji nr 486/2026 z dnia 5.10.2026 r.\n\nPani Klaudia Ziemiańska, Radna Dzielnicy Żoliborz m.st. Warszawy przedłożyła interpelację w sprawie cyklicznego porządkowania zieleni w rejonie ul. Krajewskiego na Żoliborzu.\n\nW związku z powyższym, zwracam się z prośbą o przekazanie do dnia 16.10.2025 r. odpowiedzi do Urzędu Dzielnicy Żoliborz m.st. Warszawy z powołaniem się na numer interpelacji.\n\nOsoba do kontaktu: Jacek Strus, j.strus@um.warszawa.pl, telefon: 22 443 89 58,\nadres do korespondencji: ul. Słowackiego 6/8, 01-627 Warszawa,\nePUAP:/UMSTWarszawa/SkrytkaESP, ADE: AE:PL-49895-66319-BGVHD-21.\n\nZ wyrazami szacunku\n\nBurmistrz Dzielnicy Żoliborz\n\nMiasta Stołecznego Warszawy\n\nRenata Kozłowska\n\n(pismo podpisane kwalifikowanym podpisem elektronicznym)\n\nZałącznik:\n\n1. Interpelacja nr 486/2026",
+"ocr_odpowiedz_engine": "mistral-ocr",
+"ocr_odpowiedz_quality": 0.72,
+"podsumowanie_pismo": "Radna pyta o termin i zakres planowanych cyklicznych prac porządkowych i pielęgnacyjnych zieleni w rejonie ul. Krajewskiego, w kontekście zbliżającego się sezonu zimowego.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Krajewskiego"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "8d87a4ea30a6",
+"lokalizacje": [
+{
+"nazwa": "Rafała Krajewskiego",
+"lat": 52.259354,
+"lon": 21.0013,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Żoliborz"
+],
+"obszary": [
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
