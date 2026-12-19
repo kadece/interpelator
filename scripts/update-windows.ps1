@@ -1,13 +1,12 @@
 ﻿# Aktualizacja na Windows: BIP -> data/ -> docs/ -> git push (GitHub Pages publikuje sam).
 # Odpowiednik scripts/update.sh dla Harmonogramu zadań (deploy/windows/).
 #
-# Użycie:  powershell -NoProfile -ExecutionPolicy Bypass -File scripts\update-windows.ps1 [-MaxProcess 60] [-NoPush]
+# Użycie:  powershell -NoProfile -ExecutionPolicy Bypass -File scripts\update-windows.ps1 [-MaxProcess 250] [-NoPush]
 # Log:     %LOCALAPPDATA%\interpelacje-warszawa\update.log
 #
-# -MaxProcess ogranicza płatny etap (OCR + model) do N pism na przebieg - zabezpieczenie
-# kredytów Mistrala, gdyby coś poszło nie tak. Tygodniowo przybywa ok. 15-25 pism.
+# -MaxProcess ogranicza lokalny OCR. Metadane obejmuja cala kadencje.
 param(
-    [int]$MaxProcess = 60,
+    [int]$MaxProcess = 250,
     [switch]$NoPush,
     [string]$GitCmd = ""
 )
@@ -62,14 +61,13 @@ try {
 
     $Py = Join-Path $Repo ".venv\Scripts\python.exe"
     if (-not (Test-Path $Py)) { throw "Brak .venv - utworz: python -m venv .venv; .venv\Scripts\pip install -r pipeline\requirements.txt" }
-    if (-not (Test-Path (Join-Path $Repo "secrets.env"))) { Write-Log "UWAGA: brak secrets.env - przebieg bez Mistrala (tylko slowniki)" }
 
     if ((Invoke-Logged $Git @("pull", "--rebase", "--autostash", "-q")) -ne 0) { throw "git pull nie powiodl sie" }
 
     $env:PYTHONIOENCODING = "utf-8"
     $env:PYTHONUNBUFFERED = "1"
     # platny etap tylko dla pism z ostatnich 60 dni; starsze lata idą trybem wsadowym (pipeline.wsad)
-    $code = Invoke-Logged $Py @("-m", "pipeline.run", "--max-process", "$MaxProcess", "--nowsze-niz-dni", "60")
+    $code = Invoke-Logged $Py @("-m", "pipeline.run", "--max-process", "$MaxProcess", "--mode", "local")
     if ($code -ne 0) { throw "pipeline.run zakonczyl sie kodem $code (stan zapisany - kolejny przebieg dokonczy)" }
 
     Invoke-Logged $Git @("add", "data", "docs") | Out-Null

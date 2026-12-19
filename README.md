@@ -77,27 +77,34 @@ zwykły `python -m pipeline.run --build-only` (build miasta wywołuje build dzie
 
 Dane pochodzą w całości z [BIP m.st. Warszawy](https://bip.warszawa.pl/web/rada-warszawy/interpelacje-zapytania-rada-warszawy). Mapa korzysta z danych © autorów OpenStreetMap (ODbL).
 
-## Zakres i przenoszenie lat poprzednich
+## Rada Warszawy od początku kadencji
 
-Baza obejmuje pisma od daty z `config/zakres.yml` (pole `od`). Start: **rok 2026** (ok. 740 pism). Starsze lata kadencji dochodzą partiami, żeby rozłożyć koszt OCR:
+BIP jest filtrowany po kadencji 2024–2029 i dacie od 1 maja 2024.
+Automat Windows pobiera metadane z całego okresu i domyślnie odczytuje
+lokalnie do 250 pism na przebieg, od najnowszych. Pierwsze uruchomienie
+starego skryptu po aktualizacji może zachować poprzedni limit 60 pism.
+Pobieranie zapisuje postęp co 50 szczegółów, a OCR co 10 pism.
+Wymagania lokalne są takie jak dla dzielnic. W Windows skrypt sprawdza
+też katalog Popplera w lokalnym środowisku Codex.
 
-| krok | `od` | pism (ok.) | koszt Mistrala (ok.) |
-|---|---|---|---|
-| 1 | `2026-01-01` | 748 | ok. 17 € (faktycznie, XII 2026) |
-| 2 | `2025-07-01` | 450 | ok. 10 € |
-| 3 | `2025-01-01` | 450 | ok. 10 € |
-| 4 | `2024-05-01` | 650 | ok. 15 € |
+```bash
+python -m pipeline.run --plan
+python -m pipeline.run --max-process 250
+```
 
-Budżet: 25 € kredytów Mistrala miesięcznie (abonament). Automat tygodniowy zużywa ok. 2 € miesięcznie, więc na starsze lata zostaje ok. 20 € miesięcznie, czyli ok. 800 pism (ok. 2,3 centa na pismo). Plan: styczeń 2027 — rok 2025 (kroki 2–3, jeśli zmieszczą się w budżecie; inaczej krok 3 w lutym), luty 2027 — rok 2024 (krok 4).
-
-Każdy krok: zmień `od`, uruchom `python -m pipeline.run --plan` (bez kosztów), potem przebiegi `--max-process 100–250`, aż plan pokaże zero. Automat tygodniowy płaci tylko za pisma z ostatnich 60 dni (`--nowsze-niz-dni 60`), więc starszych lat sam nie ruszy.
+Powtórne uruchomienie omija gotowe załączniki oraz słabe skany
+oznaczone do weryfikacji. Po odnowieniu limitu Mistrala można uruchomić
+`python -m pipeline.run --mode review --max-process 5` wyłącznie dla tych
+skanów. Limit dotyczy pism, każde może mieć także odpowiedź.
+Dawny płatny tryb OCR i modelu wymaga jawnego `--mode api --max-process N`.
+Filtr `--nowsze-niz-dni` dotyczy tego trybu.
 
 Moduł `pipeline/wsad.py` (tryb wsadowy Mistrala, o połowę taniej) jest gotowy, ale **nieużywany**: wymaga włączenia płatności kartą w konsoli Mistrala, a projekt korzysta wyłącznie z kredytów z abonamentu.
 ## Jak to działa
 
 ```
 BIP (lista z filtrem kadencji, od daty z zakres.yml) → strony szczegółów (metadane + PDF) → klub (pole „Klub” z BIP)
-  → OCR skanów (Mistral OCR) → kategorie → miejsca → streszczenia → docs/ (mapa) → git push → GitHub Pages
+  → DOCX lub Tesseract → kategorie → miejsca → streszczenia → docs/ (mapa) → git push → GitHub Pages
 ```
 
 | moduł | rola |
@@ -125,25 +132,19 @@ BIP (lista z filtrem kadencji, od daty z zakres.yml) → strony szczegółów (m
 
 Po każdym przebiegu `data/do_sprawdzenia.md` zawiera pisma z nierozpoznanym miejscem. Poprawki: `overrides.yml` albo `config/miejsca.yml`.
 
-## Harmonogram OCR (uzgodniony 2026-12-18)
+## Harmonogram OCR
 
-Budżet: 25 €/mies. (abonament Mistrala), z czego ~20 € na starsze pisma
-=> ~850 pism/mies. łącznie (dzielnice ~750 + miasto ~100–150).
-Kolejność: najpierw 2026, potem starsze lata — dla obu rad równolegle.
-Miasto 2026 jest już w całości po OCR; dzielnice czekają w całości.
+Rada Warszawy obejmuje całą kadencję przy każdym przebiegu tygodniowym.
+Poniższy orientacyjny podział dotyczy lokalnej kolejki dzielnic.
 
 | Okres | Zakres | Jak |
 |---|---|---|
 | I–VII 2027 | dzielnice 2026 (5226 pism) | co miesiąc `python -m pipeline.dzielnice process --since 2026-01-01 --do 2026-12-31 --max-process 750` |
-| II–X 2027 | miasto: kroki 2–4 z `config/zakres.yml` (~1550 pism) | przesuń `od` w zakres.yml (2025-07-01, potem 2025-01-01, potem 2024-05-01) + `python -m pipeline.run --max-process 150` |
 | VIII 2027–II 2028 | dzielnice 2025 (4910 pism) | `process --since 2025-01-01 --do 2025-12-31 --max-process 750` |
 | III–IX 2028 | dzielnice 2024 (4568 pism) | `process --since 2024-01-01 --do 2024-12-31 --max-process 750` |
 
 Postęp co miesiąc: `python -m pipeline.dzielnice harmonogram --temp 850`.
-Pierwsza partia po wpisaniu `MISTRAL_API_KEY` do `secrets.env`: mała próbka
-(`--max-process 50`) do weryfikacji faktycznego kosztu na pismo, potem
-miesięczne partie wg tabeli. Automat tygodniowy miasta (`--nowsze-niz-dni 60`)
-działa niezależnie i nie rusza starych lat.
+Płatna weryfikacja słabszych skanów jest uruchamiana osobno.
 
 **Wersja z OCR = mapa obowiązkowa.** Od pierwszej partii OCR strony dzielnic
 dostają mapę (Leaflet) **obok listy** — nie zamiast niej. Punkty biorą się
@@ -204,7 +205,7 @@ To osobny moduł od `pipeline/kluby.py` (radni Rady m.st. Warszawy).
 python -m venv .venv; .venv\Scripts\pip install -r pipeline\requirements.txt
 .venv\Scripts\python -m pipeline.run --refresh-geo --no-llm --no-ocr   # słownik OSM + metadane z BIP (bez kosztów)
 .venv\Scripts\python -m pipeline.run --plan                            # ile PDF-ów do OCR i pism do modelu
-.venv\Scripts\python -m pipeline.run --max-process 100                 # partia płatna: najwyżej 100 pism (najnowsze najpierw)
+.venv\Scripts\python -m pipeline.run --max-process 100                 # lokalny OCR: najwyżej 100 pism (najnowsze najpierw)
 .venv\Scripts\python -m pipeline.run --relocate --no-llm               # bez BIP i kosztów: przelicz punkty i stronę
 .venv\Scripts\python -m pytest tests
 ```
