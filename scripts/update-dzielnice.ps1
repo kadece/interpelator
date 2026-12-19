@@ -51,6 +51,7 @@ try {
 }
 
 $status = 1
+$paidFailed = $false
 try {
     Write-Log "== start dzielnice (MaxProcess=$MaxProcess Since=$Since Do=$Do SkipMeta=$SkipMeta) =="
 
@@ -83,7 +84,12 @@ try {
     if ($Since) { $procArgs += @("--since", $Since) }
     if ($Do) { $procArgs += @("--do", $Do) }
     $code = Invoke-Logged $Py $procArgs
-    if ($code -ne 0) { throw "pipeline.dzielnice process zakonczyl sie kodem $code (stan zapisany - kolejny przebieg dokonczy)" }
+    if ($code -ne 0) {
+        # Tryb do oporu: brak kredytow / blad platnego etapu nie moze blokowac publikacji.
+        # Stan zapisuje sie per pismo, wiec kolejny przebieg dokona reszty.
+        $paidFailed = $true
+        Write-Log "UWAGA: etap platny przerwany (kod $code) - publikuje przetworzone pisma; kolejny przebieg dokona reszty"
+    }
 
     $code = Invoke-Logged $Py @("-m", "pipeline.dzielnice", "build")
     if ($code -ne 0) { throw "pipeline.dzielnice build zakonczyl sie kodem $code" }
@@ -108,6 +114,7 @@ try {
         }
     }
     $status = 0
+    if ($paidFailed) { $status = 2; Write-Log "status 2 = opublikowano, ale etap platny przerwany (np. brak kredytow)" }
 } catch {
     Write-Log ("BLAD: " + $_.Exception.Message)
 } finally {
