@@ -83,3 +83,51 @@ class DistrictOCR(unittest.TestCase):
 
     def test_readable_heading_is_not_enough(self):
         self.assertTrue(ocr.needs_review("Urząd Dzielnicy Warszawa " * 80 + "w sprawie: ? 3"))
+
+    def test_docx_only_and_two_responses(self):
+        html = """
+        <a aria-label="Pobierz interpelację lub zapytanie o nazwie int 8 RIZ 198.docx"
+           href="/documents/int+8+RIZ+198.docx/id">Pobierz</a>
+        <a aria-label="Pobierz odpowiedź o nazwie 1659-1-odpowiedź.docx"
+           href="/documents/1659-1-odpowied%C5%BA.docx/id">Pobierz</a>
+        <a aria-label="Pobierz odpowiedź o nazwie 1659-2-odpowiedź.docx"
+           href="/documents/1659-2-odpowied%C5%BA.docx/id">Pobierz</a>"""
+        d.save_documents("ursus", [dict(slug="test", status="udzielono", ocr_retries=1)])
+        with patch("pipeline.http.get_text", return_value=html), \
+                patch("pipeline.ocr.text_from_docx", side_effect=[
+                    ("Pismo", "docx", 1), ("Pierwsza", "docx", 1), ("Druga", "docx", 1)]) as read:
+            doc = self.batch()
+            self.batch()
+        self.assertEqual(read.call_count, 3)
+        self.assertEqual(doc["tresc"], "Pismo")
+        self.assertEqual(doc["tresc_odpowiedzi"], "Pierwsza\n\nDruga")
+        self.assertNotIn("ocr_retries", doc)
+        self.local.assert_not_called()
+        self.cloud.assert_not_called()
+
+    def test_preexisting_scan_only_reads_answer(self):
+        html = """
+        <a aria-label="Pobierz interpelację lub zapytanie" href="/1659-interpelacja-skan.pdf/id">Pobierz</a>
+        <a aria-label="Pobierz interpelację lub zapytanie" href="/1659-interpelacja.docx/id">Pobierz</a>
+        <a aria-label="Pobierz odpowiedź" href="/1659-1-odpowiedz.docx/id">Pobierz</a>"""
+        d.save_documents("ursus", [dict(slug="test", status="udzielono", tresc="Zachowaj")])
+        with patch("pipeline.http.get_text", return_value=html), \
+                patch("pipeline.ocr.text_from_docx", return_value=("Odpowiedź", "docx", 1)) as read:
+            doc = self.batch()
+        self.assertEqual(doc["tresc"], "Zachowaj")
+        self.assertIn("1659-interpelacja.docx", doc["docx_pismo_url"])
+        self.assertEqual(doc["tresc_odpowiedzi"], "Odpowiedź")
+        read.assert_called_once_with(doc["docx_odpowiedz_url"])
+        self.local.assert_not_called()
+
+    def test_missing_attachments_wait_until_tomorrow(self):
+        for error in (None, RuntimeError("HTTP 404 dla BIP")):
+            d.save_documents("ursus", [dict(slug="test", status="nie udzielono")])
+            with patch("pipeline.http.get_text", return_value="<article></article>", side_effect=error):
+                with self.assertRaises(SystemExit):
+                    self.batch()
+            doc = d.load_documents("ursus")[0]
+            self.assertFalse(d._pending(doc, "local"))
+            doc["ocr_retry_after"] = "2024-05-01"
+            self.assertTrue(d._pending(doc, "local"))
+            self.assertFalse(d._pending(doc, "review"))

@@ -12,7 +12,7 @@ def _text(element) -> str:
     return " ".join(element.get_text(" ", strip=True).split())
 
 
-def parse_detail(html: str, url: str) -> dict:
+def parse_detail(html: str, url: str, *, district=False) -> dict:
     soup = BeautifulSoup(html, "html.parser")
     article = soup.select_one("article.bip-article") or soup
 
@@ -31,6 +31,12 @@ def parse_detail(html: str, url: str) -> dict:
             continue
         tile = link.find_parent(class_="sublist-container") or link.find_parent(class_="sublist-item") or link.find_parent(class_="bip-article-data-tile")
         label = _text(tile.find(["dt", "h3"])) if tile else ""
+        if district:
+            action = _normalize(link.get("aria-label", ""))
+            if action.startswith("pobierz odpowiedz"):
+                label = "Odpowiedź"
+            elif action.startswith(("pobierz interpelac", "pobierz zapytanie")):
+                label = "Interpelacja/zapytanie"
         filename = _text(link)
         if not filename.lower().endswith((".pdf", ".docx")):
             # nazwa pliku z adresu: /documents/53790/1628178/2292_int_..._Borowska.pdf/<uuid>?t=...
@@ -65,7 +71,7 @@ def parse_detail(html: str, url: str) -> dict:
     else:
         status = "nie udzielono" if status_raw else ""
     numer = re.sub(r"\D", "", fields.get("Numer", ""))
-    return {
+    result = {
         "typ": (fields.get("Interpelacja/zapytanie") or "").strip().lower() or None,
         "numer": int(numer) if numer else None,
         "data": fields.get("Data"),
@@ -82,6 +88,31 @@ def parse_detail(html: str, url: str) -> dict:
         "docx_odpowiedz_url": _text_version(odpowiedz, docxs),
         "pdf_przedluzenie_url": extensions[0][1] if extensions else None,
     }
+    if district:
+        # BIP publikuje również dokumenty wyłącznie w DOCX, czasem w kilku częściach.
+        for kind, pdf in (("pismo", pismo), ("odpowiedz", odpowiedz)):
+            group = []
+            for label, href, name in docxs:
+                role = _normalize(label)
+                if kind == "odpowiedz":
+                    if "odpowiedz" not in role or _is_extension(name):
+                        continue
+                elif "interpelac" not in role and "zapytan" not in role:
+                    continue
+                if href not in group:
+                    group.append(href)
+            if not group:
+                continue
+            if not pdf:
+                result["docx_" + kind + "_url"] = group[0]
+                if len(group) > 1:
+                    result["docx_" + kind + "_urls"] = group
+            elif len(group) == 1 and not result["docx_" + kind + "_url"]:
+                # np. 1659-interpelacja-skan.pdf i 1659-interpelacja.docx
+                stem = re.sub(r"[-_ +]skan$", "", _stem(pdf[2]))
+                if any(href == group[0] and _stem(name) == stem for _, href, name in docxs):
+                    result["docx_" + kind + "_url"] = group[0]
+    return result
 
 
 def _is_extension(filename: str) -> bool:
