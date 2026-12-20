@@ -18149,7 +18149,81 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-04-07",
 "slug": "krasniewicz-dariusz-interpelacja-nr-523",
-"updated": "2026-12-18T03:36:20"
+"updated": "2026-12-20T17:51:14",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-16_523.pdf/7e07d27e-aaf5-c4cc-763e-943ab22a4689?t=1774345215767",
+"pdf_pismo_nazwa": "2026-03-16_523.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-16_523a.pdf/e7fc4d13-33b1-ac4d-00af-43d791e33891?t=1775552629921",
+"pdf_odpowiedz_nazwa": "2026-03-16_523a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-16_523.docx/b2fc303a-de0d-c5de-ae88-05bbb3a65767?t=1774345223315",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-16_523a.docx/73c3fc84-bfd7-c7de-9e7e-03a075c8e046?t=1775552635195",
+"radni": [
+"Kraśniewicz Dariusz"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.83,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.59.2026.MOC\nWarszawa, 16.03.2026 r.\nDariusz Kraśniewicz\nRadny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nPl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan Bogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana Dariusza Pastora\nPrzewodniczącego\nRady Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nInterpelacja 523\nDotyczy: zamontowania spowalniacza na przejściu dla pieszych.\nZwracam się z prośbą o zamontowanie spowalniacza na przejściu dla pieszych które znajduje się na ul. Wojciechowskiego między blokami 54 a 56.\nZ przejścia korzystają zarówno mieszkańcy jak i dzieci uczęszczające do Szkoły Podstawowej nr 11, jak i przedszkola Niezapominajka.\nBardzo często mają utrudnione przedostanie się na drugą stronę ulicy ze względu na duży ruch i szybkość jadących pojazdów.\nProszę o podjęcie stosownych działań w ww. temacie.\nZ poważaniem\nDariusz Kraśniewicz",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.84,
+"tresc_odpowiedzi": "Warszawa, 27 marca 2026 r.\nZnak sprawy: UD-XI-WOR.0003.59.2026.MOC\n(2.LKO.UD-XI-WIR)\nPan\nDariusz Kraśniewicz\nRadny Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nW sprawie: zamontowania progu zwalniającego na przejściu dla pieszych\nW odpowiedzi na Interpelację nr 523 z dnia 16 marca 2026 r. Pana Dariusza Kraśniewicza, Radnego Dzielnicy Ursus, uprzejmie informuję, że obecnie trwają prace projektowe z przygotowaniem projektu remontu ulicy Wojciechowskiego.\nDodatkowo informuję, że zlecono również przygotowanie projektu stałej organizacji ruchu na istniejącym przejściu dla pieszych pomiędzy budynkami wielorodzinnymi przy ul. Wojciechowskiego 54 i 56. Projekt zakłada poprawę bezpieczeństwa użytkowników poprzez zastosowanie odpowiednich rozwiązań uspokajających ruch, w tym budowę progu zwalniającego.\nPlanuje się także rozbetonowanie powierzchni utwardzonej przy zjeździe na parking wewnętrzny pomiędzy posesjami przy ul. Wojciechowskiego 54 i 56, która często zastawiona jest przez pojazdy, co pozwoli na poprawę widoczności dla kierowców wyjeżdżających z parkingu wewnętrznego, a tym samym zwiększy bezpieczeństwo. W miejsce usuniętej powierzchni zostanie wprowadzona zieleń oraz wygrodzenie ZOM.\nOsoba do kontaktu: Łukasz Kozub, lkozub@um.warszawa.pl, telefon: 22-443-61-55,\nadres do korespondencji: Pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, ADE Urzędu m. st. Warszawy: AE: PL-79408-50689-FDSVF-21.\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński\nDo wiadomości:\nWOR",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Plac Czerwca 1976 roku",
+"numer": "1"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Stanisława Wojciechowskiego"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Szkoła Podstawowa nr 11 im. Żołnierzy I Dywizji Kościuszkowskiej"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Druga Strefa"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "ea1908d61e26",
+"lokalizacje": [
+{
+"nazwa": "Stanisława Wojciechowskiego",
+"lat": 52.195424,
+"lon": 20.875248,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Szkoła Podstawowa nr 11 im. Żołnierzy I Dywizji Kościuszkowskiej",
+"lat": 52.196622,
+"lon": 20.868327,
+"precyzja": "obiekt",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Druga Strefa",
+"lat": 52.186184,
+"lon": 21.005564,
+"precyzja": "obiekt",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [
+"pominięty adres (nagłówek/urząd): Plac Czerwca 1976 roku 1"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów",
+"Ursus"
+],
+"obszary": [
+"Mokotów",
+"Ursus"
+]
 },
 {
 "typ": "interpelacja",
@@ -18161,7 +18235,50 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-03-24",
 "slug": "chmielewski-adam-interpelacja-nr-522",
-"updated": "2026-12-18T03:36:20"
+"updated": "2026-12-20T18:06:06",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_522.pdf/094335f5-2b29-6187-2bcf-1b5a23802068?t=1773759563414",
+"pdf_pismo_nazwa": "2026-03-12_522.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_522a.pdf/97564323-e0e5-5979-bdac-1ce686e13b12?t=1774345215585",
+"pdf_odpowiedz_nazwa": "2026-03-12_522a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_522.docx/827d6034-52e5-3ecc-bb4c-b305b486ec1a?t=1773759574222",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_522a.docx/b6d32d4c-2116-81a9-a04d-7d6db76803e0?t=1774345223140",
+"radni": [
+"Chmielewski Adam"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.52.2026.MOC\nWarszawa, 12.03.2026 r.\nAdam Chmielewski\nRadna / Radny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nINTERPELACJA 522\nw sprawie: czasowej zmiany organizacji ruchu na ul. Warszawskiej przy bazarku w Dzielnicy Ursus\nZwracam się z prośbą o wprowadzenie czasowego zawieszenia obowiązywania znaku B36 (zakaz zatrzymywania i postoju) na ulicy Warszawskiej od ul. Gierdziejewskiego do ul. Rakuszanki, w każdą sobotę w godz. 6:00 – 15:00. ​W tym dniu na zlokalizowanym przy ul. Warszawskiej bazarku odbywa się targ, na który przyjeżdża bardzo wielu mieszkańców Dzielnicy. Ilość miejsc parkingowych na terenie bazarku oraz na parkingu od strony ul. Gierdziejewskiego jest zdecydowanie niewystarczająca. Przez wiele lat mieszkańcy korzystali z możliwości parkowania na ul. Warszawskiej na przeciwko bazarku. Wobec istniejącej obecnie organizacji ruchu na ulicy – znak B-36, tej możliwości w tej chwili nie ma. Nadmieniam, że ww. temat był poruszony na Komisji GPiK w obecności przedstawicieli ZDM m. st. Warszawy.\nAdam Chmielewski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.83,
+"tresc_odpowiedzi": "Warszawa, 18 marca 2026 r.\nZnak sprawy: UD-XI-WOR.0003.52.2026.MOC\n(2.LKO.UD-XI-WIR)\nPan\nAdam Chmielewski\nRadny Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nW sprawie: czasowej zmiany organizacji ruchu na ul. Warszawskiej przy bazarku w Dzielnicy Ursus\nW odpowiedzi na Interpelację nr 522 z dnia 12 marca 2026 r. Pana Adama Chmielewskiego, Radnego Dzielnicy Ursus, uprzejmie informuję, że to dzierżawca tymczasowego targowiska powinien przygotować projekt zmiany stałej organizacji ruchu wprowadzający możliwość parkowania w dni targowe i wystąpić do zarządcy drogi oraz Biura Zarządzania Ruchem Drogowym o jego zatwierdzenie. Urząd Dzielnicy Ursus w tej kwestii wystąpi do dzierżawcy targowiska.\nOsoba do kontaktu: Łukasz Kozub, lkozub@um.warszawa.pl, telefon: 22-443-61-55,\nadres do korespondencji: Pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, ADE Urzędu m. st. Warszawy: AE: PL-79408-50689-FDSVF-21.\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński\nDo wiadomości:\nWydział Obsługi Rady Dzielnicy\nWydział Gospodarowania Nieruchomościami",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Warszawska"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "357e6bed92ba",
+"lokalizacje": [
+{
+"nazwa": "Warszawska",
+"lat": 52.19661,
+"lon": 20.866366,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "interpelacja",
@@ -18173,7 +18290,49 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-05-20",
 "slug": "kurzynska-magdalena-interpelacja-nr-521",
-"updated": "2026-12-18T03:36:20"
+"updated": "2026-12-20T17:58:19",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_521.pdf/4c5d48f1-f018-6dfb-6fba-91545151f046?t=1773759567300",
+"pdf_pismo_nazwa": "2026-03-12_521.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_521a.pdf/cee6d5e3-cc0b-d7bd-5a01-eec7f4326d1f?t=1778663943080",
+"pdf_odpowiedz_nazwa": "2026-03-12_521a.pdf",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_521a.docx/10e5667a-f7ef-ec30-b59c-23db49374163?t=1779279963510",
+"radni": [
+"Kurzyńska Magdalena"
+],
+"ocr_engine": "tesseract",
+"ocr_quality": 0.85,
+"tresc": "Warszawa, 12.03.2026 r.\r\nMagdalena Kurzyńska\r\nRadna Dzielnicy Ursus m. st. Warszawy\r\nPlac Czerwca 1976 nr 1\r\n02-495 Warszawa\r\nwww.twojaradna.pl\r\nPan Bogdan Olesiński\r\nBurmistrz Dzielnicy Ursus m. st. Warszawy\r\nZa pośrednictwem\r\nPana Dariusza Pastora\r\n\r\nPrzewodniczącego Rady Dzielnicy Ursus m. st.\r\nWarszawy\r\n\r\nInterpelacja\r\n\r\nW sprawie: analizy organizacji ruchu na skrzyżowaniu ul. Połczyńskiej i ul. Nowolazurowej\r\n\r\nZwracam się z prośbą o przeprowadzenie analizy organizacji ruchu oraz rozważenie wprowadzenia\r\nzmian na skrzyżowaniu ul. Połczyńskiej z ul. Nowolazurową w Warszawie, w szczególności w\r\nzakresie możliwości montażu tzw. „zielonej strzatki” umożliwiającej wykonanie manewru skrętu w\r\nprawo, podczas gdy świeci się światło czerwone dla osób które jadą na wprost.\r\n\r\nNa wskazanym skrzyżowaniu wyznaczone zostały oddzielne pasy do skrętu w prawo na każdej z\r\nczterech relacji. Pomimo ich istnienia obecna sygnalizacja Świetlna nie przewiduje fazy\r\numożliwiającej wykonanie tego manewru. W efekcie kierowcy chcący skręcić w prawo muszą\r\noczekiwać na zielone światło do jazdy na wprost. W praktyce powoduje to wydłużenie czasu\r\noczekiwania na skrzyżowaniu oraz tworzenie się zatorów na pasach przeznaczonych do skrętu w\r\nprawo.\r\n\r\nW związku z powyższym zwracamy się z prośbą o:\r\n\r\n« przeprowadzenie analizy obecnej organizacji ruchu oraz programu sygnalizacji świetlnej na\r\nskrzyżowaniu ul. Połczyńskiej i ul. Nowolazurowej,\r\n\r\n« rozważenie wprowadzenia zmiany polegającej na dołożeniu tzw. zielonej strzatki\r\n(sygnalizatora kierunkowego) umożliwiającej wykonanie skrętu w prawo.\r\n\r\nWprowadzenie takiego rozwiązania mogłoby znacząco poprawić płynność ruchu dla kierowców\r\nporuszających się pomiędzy dzielnicami — m.in. z Woli na Bemowo, z Bemowa do Ursusa, z Ursusa\r\nna Włochy oraz z Włoch na Wolę. Jednocześnie byłoby to wykorzystanie istniejącej infrastruktury w\r\npostaci wydzielonych pasów do skrętu w prawo, co mogłoby poprawić zarówno płynność ruchu, jak\r\ni bezpieczeństwo uczestników ruchu drogowego w tym miejscu.\r\n\r\nZ wyrazami szacunku,\r\n\r\nMagdalena Kurzyńska\r\nRadna Dzielnicy Ursus m. st. Warszawy\r\n\r\n(Anynke",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.82,
+"tresc_odpowiedzi": "Warszawa, 28 kwietnia 2026 r.\nUD-XI-WOR.0003.48.2026.MOC\n(4.MGR.UD-XI-WIR-RD)\nPani\nMagdalena Kurzyńska\nRadna Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus\nmiasta stołecznego Warszawy\nW sprawie: analizy organizacji ruchu na skrzyżowaniu ul. Połczyńskiej i ul. Nowolazurowej.\nW załączeniu przekazuję odpowiedź Biura Zarządzania Ruchem Drogowym w sprawie treści interpelacji nr 521 z dnia 12 marca 2026 r. Pani Magdaleny Kurzyńskiej Radnej Dzielnicy Ursus, dotyczącej analizy organizacji ruchu na skrzyżowaniu ul. Połczyńskiej i ul. Nowolazurowej..\nOsoba do kontaktu: Marcin Grzęda tel. 22 443-61-96, e-mail: ext.mgrzeda@um.warszawa.pl, ADE Urzędu m. st. Warszawy : AE:PL-79408-50689-FDSVF-21, adres do korespondencji w formie papierowej: Plac Czerwca 1976 roku 1, 02-495 Warszawa.\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński\nZałączniki:\nPismo ZR-EA.0003.28.EST\nDo wiadomości:\nPani Magdalena Kurzyńska Radna Dzielnicy Ursus\n\nUrząd Miasta Stołecznego Warszawy\nBiuro Zarządzania Ruchem Drogowym\nWarszawa, 2026 KWI 17\nZnak sprawy: ZR-EA.0003.28.2026.EST\nUD-XI-WOR.0003.402.2024.MOC\nSKS.053.240.2026.JPI\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus m.st. Warszawy\nPl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nursus.urzad@um.warszawa.pl\nDotyczy: analizy organizacji ruchu na skrzyżowaniu ul. Połczyńskiej i ul. Nowolazurowej\nW odpowiedzi na interpelację nr 521/2026 Pani Magdaleny Kurzyńskiej Radnej Dzielnicy Ursus m.st. Warszawy informuję, że na wlocie skrzyżowania Połczyńska - Lazurowa - Al. 4 Czerwca 1989 r. jest zamontowany sygnalizator S-2 (tzw. \"strzałka skrętu warunkowego\"). Kontrola wykazała prawidłowe jego funkcjonowanie w terenie. Wniosek o dołożenie sygnalizatora kierunkowego jest więc niezasadny. Ze względu na liczne uwarunkowania (przepisy, obsługa innych kolizyjnych grup pieszych/rowerowych oraz obciążenie innych wlotów) zwiększenie przepustowości relacji skrętu w prawo poprzez ingerencję w sygnalizację świetlną nie jest możliwa.\np.o. ZASTĘPCY DYREKTORA\nBIURA ZARZĄDZANIA\nRUCHEM DROGOWYM\nMarcin Olszewski\nDo wiadomości:\nZarząd Dróg Miejskich\nSprawę prowadzi: Strzelec Ewa (224430572, estrzelec@um.warszawa.pl)\nOpracowane przez: Rożek Tomasz",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Połczyńska"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "f207268f27c3",
+"lokalizacje": [
+{
+"nazwa": "Połczyńska",
+"lat": 52.216974,
+"lon": 20.901026,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Bemowo"
+],
+"obszary": [
+"Bemowo"
+]
 },
 {
 "typ": "interpelacja",
@@ -18185,7 +18344,40 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-04-21",
 "slug": "kurzynska-magdalena-interpelacja-nr-520",
-"updated": "2026-12-18T03:36:20"
+"updated": "2026-12-20T17:58:26",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_520.pdf/066f4c80-d522-2ee8-1d2f-518ec16ad3b3?t=1773759566440",
+"pdf_pismo_nazwa": "2026-03-12_520.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_520a.pdf/6975ecdf-b983-6859-8b5f-c32e7644d405?t=1776764956188",
+"pdf_odpowiedz_nazwa": "2026-03-12_520a.pdf",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_520a.docx/bbed886b-b468-c091-a1c0-ae12e38ac6d2?t=1776764977510",
+"radni": [
+"Kurzyńska Magdalena"
+],
+"ocr_engine": "tesseract",
+"ocr_quality": 0.86,
+"tresc": "Krak pray UD-XF WOŁWOE. 42 20%, Joc\r\n\r\nWarszawa, 12.03.2026 r.\r\nMagdalena Kurzyńska\r\nRadna Dzielnicy Ursus m. st. Warszawy o,\r\n\r\n„A\r\n\r\nPlac Czerwca 1976 nr 1 ; PO\r\n02-495 Warszawa |\r\nwww.twojaradna.pl\r\nPan Bogdan Olesiński\r\n\r\nBurmistrz Dzielnicy Ursus m. st. Warszawy\r\nZa pośrednictwem\r\n\r\nPana Dariusza Pastora\r\n\r\nPrzewodniczącego Rady Dzielnicy Ursus m. st.\r\nWarszawy\r\n\r\nInterpelacja\r\n\r\nW sprawie: w sprawie aktualizacji oznakowania kierunkowego na terenie Dzielnicy Ursus\r\n\r\nZwracam się z prośbą o przeprowadzenie analizy oraz podjęcie działań w zakresie aktualizacji\r\noznakowania kierunkowego na terenie Dzielnicy Ursus, w szczególności dużych zielonych tablic\r\ninformacyjnych zlokalizowanych przy drogach pozostających głównie w zarządzie Zarządu Dróg\r\nMiejskich.\r\n\r\nNa części tablic kierunkowych znajdujących się na terenie dzielnicy widniała nazwa „ZPC Ursus”,\r\nadnosząca się do nieistniejących już Zakładów Przemysłu Ciągnikowego Ursus. Część z tych\r\noznaczeń została już zaklejona zielonym tłem, jednak nadal pozostają jeszcze tablice, na których\r\nwidnieje dawna nazwa.\r\n\r\nW związku z tym zasadne wydaje się dokończenie rozpoczętych działań i ujednolicenie\r\noznakowania w tej części Ursusa poprzez zastąpienie pozostałych oznaczeń „ZPC Ursus” nazwą „os.\r\nSzamoty”.\r\n\r\nOsiedle Szamoty jest obecnie jednym z najdynamiczniej rozwijających się obszarów\r\nmieszkaniowych w Ursusie i stanowi ważny punkt na mapie dzielnicy. Tym bardziej obecne\r\noznakowanie powinno odpowiadać aktualnemu stanowi zagospodarowania przestrzennego oraz\r\nbyć czytelne zarówno dla mieszkańców, jak i osób spoza dzielnicy.\r\n\r\nW związku z powyższym proszę o odpowiedź na następujące pytania, czy planowana jest dalsza\r\naktualizacja tablic kierunkowych, na których nadal widnieje oznaczenie „ZPC Ursus” oraz czy\r\nmożliwe jest zastąpienie nieaktualnej już informacji nazwą „os. Szamoty”?\r\n\r\nZ wyrazami szacunku,\r\n\r\ncook\r\n\r\nMagdalena Kurzyńska\r\nRadna Dzielnicy Ursus m. st. Warszawy",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.78,
+"tresc_odpowiedzi": "Warszawa, 10 kwietnia 2026 r.\nZnak sprawy: UD-XI-WOR.0003.47.2026.MOC\n(6.LKO.UD-XI-WIR)\nPani\nMagdalena Kurzyńska\nRadny Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nW sprawie: aktualizacji oznakowania kierunkowego na terenie Dzielnicy Ursus\nW odpowiedzi na Interpelację nr 520 z dnia 12 marca 2026 r. Pani Magdaleny Kurzyńskiej, Radnej Dzielnicy Ursus, przekazuję odpowiedź Zarządu Dróg Miejskich w przedmiotowej sprawie.\nOsoba do kontaktu: Łukasz Kozub, lkozub@um.warszawa.pl, telefon: 22-443-61-55,\nadres do korespondencji: Pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, ADE Urzędu m. st. Warszawy: AE: PL-79408-50689-FDSVF-21.\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński\nDo wiadomości:\nWOR\n\nZarząd Dróg Miejskich\nul. Chmielna 120, 00-801 Warszawa, tel. 22 55 89 000, faks 22 620 06 08\nkancelaria@zdm.waw.pl, zdm.waw.pl, facebook.pl/zdm.warszawa\nWarszawa, 7 kwietnia 2026 r.\nZnak sprawy: SKS.053.238.2026.JPI\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\npl. Czerwca 1976 r. 1\n02-495 Warszawa\nOdpowiadając na interpelację radnej Magdaleny Kurzyńskiej z 12 marca br. (przekazaną pismem o numerze UD-Xl-WOR.0003.47.2026.MOC z 20 marca br.) w sprawie aktualizacji oznakowania kierunkowego na terenie Dzielnicy Ursus, Zarząd Dróg Miejskich informuje, że inwentaryzacja oznakowania kierunkowego została przeprowadzona dla wszystkich ulic będących w zarządzie ZDM. Aktualizacja tablicach kierunkowych przeprowadzana jest systematycznie dla wszystkich dzielnic i będzie również kontynuowana w 2026 r. W przypadku Dzielnicy Ursus oznaczenie „ZPC Ursus” jest likwidowane lub zastępowane oznaczeniem „Os. Gołąbki\". Zmiana w zakresie wprowadzenia oznaczenia „Os. Szamoty” nie jest obecnie przewidziana, lecz nie wykluczamy jej w przyszłości.\nPodpisano elektronicznie\nŁukasz Puchalski\nDyrektor\nZarząd Dróg Miejskich\nDo wiadomości:\nSOR ZDM",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Plac Czerwca 1976 roku",
+"numer": "1"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "82fbfb2fb6be",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"pominięty adres (nagłówek/urząd): Plac Czerwca 1976 roku 1"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -18197,7 +18389,50 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-03-24",
 "slug": "krasniewicz-dariusz-interpelacja-nr-519",
-"updated": "2026-12-18T03:36:20"
+"updated": "2026-12-20T17:58:31",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_519.pdf/515c2dc5-1f1c-f654-cb69-9d82b85a816d?t=1773759565857",
+"pdf_pismo_nazwa": "2026-03-12_519.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_519a.pdf/eebf1ede-72ab-22c8-52e6-3428e0dd7374?t=1774345215400",
+"pdf_odpowiedz_nazwa": "2026-03-12_519a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_519.docx/d65e29e6-3b3a-b957-c521-1fc0e7a8ea7e?t=1773759576540",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-12_519a.docx/80a5fd0c-a5cf-99b1-d4f5-89b964456f1e?t=1774345222921",
+"radni": [
+"Kraśniewicz Dariusz"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.86,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.46.2026.MOC\nWarszawa, 12.03.2026 r.\nDariusz Kraśniewicz\nRadny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nPl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan Bogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana Dariusza Pastora\nPrzewodniczącego\nRady Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nInterpelacja 519\nDotyczy: Zmiany oznakowania dotyczącego ruchu wewnątrz parkingów przy Placu Zabaw Hasanka.\nZwracam się z prośbą o zmianę organizacji ruchu wewnątrz parkingów znajdujących się przy Placu Zabaw Hasanka (od ul. Orląt Lwowskich).\nAktualne oznakowanie powoduje zablokowanie wyjazdu pojazdom z drugiego parkingu na ulicę.\nW miejscu wyjazdu wyznaczone są omyłkowo  miejsca postojowe dla pojazdów z parkingu pierwszego.\nProszę o podjęcie stosownych działań w ww. temacie.\nZ poważaniem\nDariusz Kraśniewicz",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.81,
+"tresc_odpowiedzi": "Warszawa, 18 marca 2026 r.\nZnak sprawy: UD-XI-WOR.0003.46.2026.MOC\n(2.LKO.UD-XI-WIR)\nPan\nDariusz Kraśniewicz\nRadny Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nW sprawie: zmiany oznakowania dotyczącego ruchu wewnątrz parkingów przy Placu Zabaw Hasanka\nW odpowiedzi na Interpelację nr 519 z dnia 12 marca 2026 r. Pana Dariusza Kraśniewicza, Radnego Dzielnicy Ursus, uprzejmie informuję, że zlecono przygotowanie projektu stałej organizacji ruchu na terenie parkingu przy Placu Zabaw Hasanka. Po zatwierdzeniu projektu zostanie wprowadzony w teren w 2026 r.\nOsoba do kontaktu: Łukasz Kozub, lkozub@um.warszawa.pl, telefon: 22-443-61-55,\nadres do korespondencji: Pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, ADE Urzędu m. st. Warszawy: AE: PL-79408-50689-FDSVF-21.\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński\nDo wiadomości:\nWOR",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Zabawna"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "0b63bba9fc82",
+"lokalizacje": [
+{
+"nazwa": "Zabawna",
+"lat": 52.166236,
+"lon": 21.212957,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wawer"
+],
+"obszary": [
+"Wawer"
+]
 },
 {
 "typ": "zapytanie",
@@ -18209,7 +18444,41 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-04-07",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-78",
-"updated": "2026-12-18T03:36:20"
+"updated": "2026-12-20T18:06:02",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_78.pdf/592b00d2-ef6d-546f-969b-87182820b392?t=1775552583981",
+"pdf_pismo_nazwa": "Z-2026-03-12_78.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-17_78a.pdf/7dbb4e9b-1c58-0abf-cc83-2dc404ff3608?t=1775552582994",
+"pdf_odpowiedz_nazwa": "Z-2026-03-17_78a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_78.docx/89be5139-846a-0f06-62cf-b52bc74b47a3?t=1775552586977",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-17_78a.docx/945cdf84-f6fa-5922-c228-7768400a02e3?t=1775552587245",
+"radni": [
+"Daukszewicz Krzysztof"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.86,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.57.2026.MOC\nWarszawa, dn. 12.03.2026 r.\nKrzysztof Daukszewicz\nRadny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nZAPYTANIE 78\nw sprawie: statystyk dotyczących drogi uczniów do szkół w Ursusie.\nCzy zbieramy dane dotyczące tego jak docierają do szkół dzieci w Ursusie? Jeżeli nie, to wnioskuję o przeprowadzenie takiego badania żeby przekonać się jak powinniśmy urządzać infrastrukturę dookoła szkół.\nKrzysztof Daukszewicz\npodpis radnej / radnego",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.83,
+"tresc_odpowiedzi": "Warszawa, 1 kwietnia 2026 r.\nZnak sprawy: UD-XI-WOR.0003.57.2026.MOC\n(2.KCI.UD-XI-WOW)\nPan\nKrzysztof Daukszewicz\nRadny Dzielnicy Ursus\nza pośrednictwem\nPana Dariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus m.st. Warszawy\nDotyczy: zapytania nr 78\nW odpowiedzi na Pana zapytanie wyjaśniam, że dane dotyczące tego jakim środkiem transportu uczniowie w Dzielnicy Ursus docierają do szkół nie są zbierane.\nW celu sprawdzenia statystyk została przeprowadzona ankieta wśród uczniów szkół podstawowych, w której odpowiedzi udzieliło 85 % uczniów. W wyniku ankiety najwięcej uczniów do szkoły chodzi pieszo (44,6%), 23,3% korzysta z roweru, hulajnogi lub innego sprzętu, 14,8% jeździ środkami komunikacji miejskiej, a 17,3%  uczniów jest dowożonych samochodem przez rodziców.\nZ-ca Burmistrza\nDzielnicy Ursus m.st. Warszawy\n/-/ Anna Lewandowska",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Plac Czerwca 1976 roku",
+"numer": "1"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "be0f595e90c7",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"pominięty adres (nagłówek/urząd): Plac Czerwca 1976 roku 1"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "zapytanie",
@@ -18221,7 +18490,61 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "kurzynska-magdalena-zapytanie-nr-73",
-"updated": "2026-12-18T03:36:20"
+"updated": "2026-12-20T17:57:56",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_73.pdf/27501764-a8ea-bc42-dbed-62b92869e19e?t=1773759629256",
+"pdf_pismo_nazwa": "Z-2026-03-12_73.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_73a.pdf/7e118b52-a61c-7ec4-f04c-1e5d367defed?t=1776765039790",
+"pdf_odpowiedz_nazwa": "Z-2026-03-12_73a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_73.docx/1032d3ca-e4c3-a432-2184-3bdc1f991556?t=1773759638560",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_73a.docx/1904e8e0-a276-b6b9-bcf3-392ace7b4696?t=1776784653908",
+"radni": [
+"Kurzyńska Magdalena"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.51.2026.MOC\nWarszawa, 12.03.2026 r.\nMagdalena Kurzyńska\nRadna / Radny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nZAPYTANIE 73\nw sprawie: zabezpieczenia chodnika na rondzie „Marcysi” w rejonie projektowanej ulicy H. Wilka.\nOd wielu miesięcy kierowcy wjeżdżają przez chodnik we wspomnianym miejscu niszcząc go, powodując utrudnienia oraz blokując płynność ruchu. Proszę o zabezpieczenie tego miejsca poprzez ustawienie np. kosza na śmieci lub donic z roślinnością. Dziękuje.\nMagdalena Kurzyńska",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.78,
+"tresc_odpowiedzi": "Warszawa, 13 kwietnia 2026 r.\nZnak sprawy: UD-XI-WOR.0003.51.2026.MOC\n(5.LKO.UD-XI-WIR)\nPani\nMagdalena Kurzyńska\nRadna Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nW sprawie: zabezpieczenia chodnika na rondzie „Marcysi” w rejonie skrzyżowania projektowanej ulicy H. Wilka\nW odpowiedzi na zapytanie 73 z dnia 12 marca 2026 r. Pani Magdaleny Kurzyńskiej, Radnej Dzielnicy Ursus, przekazuje odpowiedź Zarządu Dróg Miejskich w przedmiotowej sprawie. Jednocześnie informuję, że ponownie wystąpię do ZDM o zabezpieczenie chodnika oraz zieleni przed niszczeniem na wspomnianym wyżej rondzie.\nOsoba do kontaktu: Łukasz Kozub, lkozub@um.warszawa.pl, telefon: 22-443-61-55,\nadres do korespondencji: Pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, ADE Urzędu m. st. Warszawy: AE: PL-79408-50689-FDSVF-21.\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński\nDo wiadomości:\nWOR\n\nZarząd Dróg Miejskich\nul. Chmielna 120, 00-801 Warszawa, tel. 22 55 89 000, faks 22 620 06 08\nkancelaria@zdm.waw.pl, zdm.waw.pl, facebook.pl/zdm.warszawa\nWarszawa, 3 kwietnia 2026 r.\nZnak sprawy: SKS.053.211.2026.JPI\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\npl. Czerwca 1976 r. 1\n02-495 Warszawa\nOdpowiadając na zapytanie radnej Magdaleny Kurzyńskiej z 12 marca br. (przekazane pismem o numerze UD-Xl-WOR.0003.51.2026.MOC z 20 marca br.) w sprawie zabezpieczenia chodnika w okolicy ronda Emilii Malessy „Marcysi” w rejonie projektowanej ul. Wilka, Zarząd Dróg Miejskich informuje, że na działce ewidencyjnej nr 121/9 (obręb 209-09) jest prowadzona przez Państwa jednostkę inwestycja — budowa Domu Kultury. W związku z prowadzoną budową działka jest w znacznej części ogrodzona.\nObok znajduje się działka 121/11 (powstała z podziału działki 121). Na tę działkę wjeżdżają pojazdy (przez chodnik przy rondzie Emilii Malessy „Marcysi”) w sposób niedozwolony. W związku z tym ZDM prosi o fizyczne zabezpieczenie działek nr 121/9 i nr 121/11 przed nielegalnym przejeżdżeniem przez pojazdy. Wskazane powyżej działki są w użytkowaniu wieczystym Państwa jednostki.\nW przypadku zamiaru wykonania zjazdu do działki od strony ronda należy złożyć stosowne dokumenty.\nPodpisano elektronicznie\nŁukasz Puchalski\nDyrektor\nZarząd Dróg Miejskich\nDo wiadomości:\nSOR ZDM",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Rondo Emilii Malessy „Marcysi”"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Henryka Wilka"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "93872a8c752a",
+"lokalizacje": [
+{
+"nazwa": "Rondo Emilii Malessy „Marcysi”",
+"lat": 52.197725,
+"lon": 20.882335,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Henryka Wilka",
+"lat": 52.198654,
+"lon": 20.882068,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "zapytanie",
@@ -18233,7 +18556,50 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-04-07",
 "slug": "kurzynska-magdalena-zapytanie-nr-72",
-"updated": "2026-12-18T03:36:20"
+"updated": "2026-12-20T17:58:01",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_72.pdf/991f168c-e7ca-2ebb-09c0-83dcb51945dc?t=1773759628622",
+"pdf_pismo_nazwa": "Z-2026-03-12_72.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_72a.pdf/ef42a9a2-d87e-109a-048d-9e52395cbc4c?t=1775552583800",
+"pdf_odpowiedz_nazwa": "Z-2026-03-12_72a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_72.docx/b48dda0a-b132-d584-41d6-79dc4690fcb0?t=1773759637726",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_72a.docx/945e300d-125f-d9ea-1640-db418c5ae4a1?t=1775552588286",
+"radni": [
+"Kurzyńska Magdalena"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.50.2026.MOC\nWarszawa, 12.03.2026 r.\nMagdalena Kurzyńska\nRadna / Radny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nZAPYTANIE 72\nw sprawie: zapadliska na ulicy Posag 7 Panien przy inwestycji EQVILIS (osiedle Focus)\nNa ulicy P7P po budowie przyłączy powstało zapadlisko. Uprzejmie proszę o upomnienie inwestora o jak najszybsze naprawienie nawierzchni jezdni na wspomnianym miejscu. Dziękuje.\nMagdalena Kurzyńska",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.77,
+"tresc_odpowiedzi": "Warszawa,20 marca 2026 r.\nZnak sprawy: UD-XI-WOR.0003.50.2026.MOC\n(2.SCE.UD-XI-WIR)\nPani\nMagdalena Kurzyńska\nRadny Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nW sprawie: zapadlisko na ul. Posag 7 Panien przy inwestycji Equilis ( osiedle Focus)\nW odpowiedzi na zapytanie nr 72 z dnia 16 marca 2026 r. Pani Magdaleny Kurzyńskiej, Radnej Dzielnicy Ursus m.st. Warszawy, uprzejmie informuję, że firma Equilis Poland została zobowiązana do usunięcia niewielkiego zapadliska w nawierzchni tymczasowej, powstałego w wyniku budowy sieci ciepłowniczej w ul. Posag 7 Panien, w terminie do dnia 30 kwietnia 2026 r.\nOsoba do kontaktu: Sławomir Cesarek, scesarek@um.warszawa.pl, telefon: 22 443 61 68, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE Urzędu m. st. Warszawy: AE:PL-79408-50689-FDSVF-21 adres do korespondencji: Plac Czerwca 1976 r. nr 1, 02-495 Warszawa\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński\nDo wiadomości:\nWOR",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Posag 7 Panien"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "1a8c5ff61f42",
+"lokalizacje": [
+{
+"nazwa": "Posag 7 Panien",
+"lat": 52.204311,
+"lon": 20.88044,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "zapytanie",
@@ -18245,7 +18611,49 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-05-05",
 "slug": "kurzynska-magdalena-zapytanie-nr-71",
-"updated": "2026-12-18T03:36:20"
+"updated": "2026-12-20T17:58:13",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_71.pdf/9987f9ea-883d-cf24-077b-4f3d6b3fc459?t=1773759627828",
+"pdf_pismo_nazwa": "Z-2026-03-12_71.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-12_71a.pdf/85bfa163-d771-055f-7fef-9184fb0097cb?t=1777984758812",
+"pdf_odpowiedz_nazwa": "Z-2026-03-12_71a.pdf",
+"radni": [
+"Kurzyńska Magdalena"
+],
+"ocr_engine": "tesseract",
+"ocr_quality": 0.86,
+"tresc": "Warszawa, 12.03.2026 r.\r\nMagdalena Kurzyńska\r\n\r\nRadna Dzielnicy Ursus m. st. Warszawy\r\nPlac Czerwca 1976 nr 1 4\r\n02-495 Warszawa\r\n\r\nwww.twojaradna.pl\r\n\r\nPan Bogdan Olesiński\r\n\r\nBurmistrz Dzielnicy Ursus m. st. Warszawy\r\n\r\nZa pośrednictwem\r\n\r\nPana Dariusza Pastora\r\n\r\nPrzewodniczącego Rady Dzielnicy Ursus m. st.\r\nWarszawy\r\n\r\nZapytanie\r\n\r\nW sprawie: ustawienia słupków uniemożliwiających parkowanie na chodniku przy uł. Kazimierza\r\nPłużaka 1i3\r\n\r\nZwracam się z uprzejmą prośbą o analizę możliwości ustawienia dodatkowych słupków drogowych\r\nuniemożliwiających parkowanie na chodniku przy ul. Płużaka, w rejonie skrzyżowania z ul.\r\nWapowskiego, na wysokości budynków przy ul. Płużaka 1 i 3.\r\n\r\nKilka lat temu, znaczna część tego rejonu została zabezpieczona przed nielegalnym parkowaniem\r\npoprzez montaż słupków. Rozwiązanie to znacząco poprawiło bezpieczeństwo oraz dostępność\r\nchodnika dla pieszych. Niestety pozostawiono krótki odcinek chodnika tuż przed przejściem dla\r\npieszych, na wysokości wspomnianych budynków.\r\n\r\nPozostawiona luka powoduje, że kierowcy wykorzystują ten fragment chodnika do nielegalnego\r\nparkowania. Zaparkowane pojazdy ograniczają widoczność w rejonie przejścia dla pieszych oraz\r\nutrudniają swobodne poruszanie się pieszych, w tym osób z wózkami dziecięcymi czy osób z\r\nniepełnosprawnościami.\r\n\r\nW związku z powyższym zwracam się z pytaniem, czy istnieje możliwość ustawienia słupków\r\nrównież na tym krótkim odcinku chodnika przed wyznaczonym przejściem dla pieszych, tak aby w\r\npełni zabezpieczyć tą przestrzeń i zapobiec dalszemu nielegalnemu parkowaniu.\r\n\r\nZ poważaniem,\r\n\r\nR\r\n\r\nMagdalena Kurzyńska\r\nRadna Dzielnicy Ursus m. st. Warszawy",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.77,
+"tresc_odpowiedzi": "Plac Czerwca 1976 r. nr 1,02-495 Warszawa, tel. 22 443 60 60, faks 2244360 11\r\nursus.sekretariatQOum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nBurmistrz Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 21 kwietnia 2026 r.\r\n\r\nUD-XI-WOR.0003.049.2026.MOC\r\n(/).MGR.UD-XI-WIR-RD)\r\n\r\nPani\r\n\r\nMagdalena Kurzyńska\r\n\r\nRadna Dzielnicy Ursus\r\n\r\nmiasta stołecznego Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nDariusza Pastora\r\nPrzewodniczącego Rady\r\nDzielnicy Ursus\r\n\r\nmiasta stołecznego Warszawy\r\n\r\nW sprawie: ustawienia słupków uniemożliwiających parkowanie na chodniku przy ul. Kazimierza\r\nPużaka 1i3.\r\n\r\nW załączeniu przekazuję odpowiedź Zarządu Dróg Miejskich w sprawie treści treścią zapytania 71 z\r\ndnia 12 marca 2026 r. dotyczącej ustawienia słupków uniemożliwiających parkowanie na chodniku\r\nprzy ul. Kazimierza Pużaka 1 i3.\r\n\r\nOsoba do kontaktu: Marcin Grzęda tel. 22 443-61-96, e-mail: ext.mgrzedaQ© um.warszawa.pl, ADE\r\nUrzędu m. st. Warszawy : AE:PL-79408-50689-FDSVF-21, adres do korespondencji w formie\r\npapierowej: Plac Czerwca 1976 roku 1, 02-495 Warszawa.\r\n\r\nZałączniki: DZIELNICY UR. tĄ p” ABZAWY\r\n1. Pismo SKS.053.266.2026.IPI ł |\r\n'h|\r\nBogda esi\r\nDo wiadomości: / ski\r\n1. Pani Magdalena Kurzyńska Radna Dzielnicy Ursus /\r\n\n\nZarząd Dróg Miejskich\r\nul. Chmielna 120, 00-801 Warszawa, tel. 22 55 89 000, faks 22620 06 08\r\nkancelariaQzdm.waw.pl, zdm.waw.pi, facebook.pi/zdm.warszawa\r\n\r\nWarszawa, 13 kwietnia 2026 r.\r\n\r\nZnak sprawy: 5KS.053.266.2026.JPI\r\n\r\nPan\r\n\r\nBogdan Olesiński\r\nBurmistrz Dzielnicy Ursus\r\npl. Czerwca 1976 r.1\r\n02-495 Warszawa\r\n\r\nOdpowiadając na interpelację radnej Magdaleny Kurzyńskiej z 12 marca br. (przekazaną pismem o\r\nnumerze UD-XI-WOR.0003.49.2026.MOC z 20 marca br.) w sprawie montażu słupków na ul. Pużaka 1\r\ni3, Zarząd Dróg Miejskich informuje, że zadanie polegające na wprowadzeniu postulowanych zmian\r\n\r\nzostało uwzględnione w planach ZDM.\r\n\r\nRealizacja tego zadania wymaga opracowania i zatwierdzenia projektu organizacji ruchu. Informujemy,\r\nże ZDM otrzymuje wiele wniosków od instytucji miejskich oraz mieszkańców, ponadto realizuje wiele\r\nwłasnych zadań mających wpływ na poprawę bezpieczeństwa ruchu drogowego. Ustalając kolejność\r\nrealizacji, priorytetowo traktujemy projekty wpływające na poprawę bezpieczeństwa drogowego, w\r\ntym wynikające z prowadzonego na zlecenie ZDM audytu bezpieczeństwa przejść dla pieszych.\r\nWszystkie pozostałe zgłoszenia realizujemy zgodnie z kolejnością ich wpływania w ramach dostępnych\r\n\r\nzasobów czasowych, kadrowych i finansowych.\r\n\r\nPodpisano elektronicznie\r\nŁukasz Puchalski\r\nDyrektor\r\nZarząd Dróg Miejskich\r\n\r\nDo wiadomości:\r\nSOR ZDM",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Kazimierza Pużaka",
+"numer": "1"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "9604383dfe53",
+"lokalizacje": [
+{
+"nazwa": "Kazimierza Pużaka 1",
+"lat": 52.190599,
+"lon": 20.893111,
+"precyzja": "adres",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "zapytanie",
@@ -18257,7 +18665,44 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-03-18",
 "slug": "kurzynska-magdalena-zapytanie-nr-70",
-"updated": "2026-12-18T03:36:20"
+"updated": "2026-12-20T18:17:52",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-10_70.pdf/21116ea5-cd1a-fff4-aa00-c2be04788994?t=1773759627193",
+"pdf_pismo_nazwa": "Z-2026-03-10_70.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-10_70.docx/6dcfb473-16aa-797b-c14f-99a2e7c208ca?t=1773759636127",
+"radni": [
+"Kurzyńska Magdalena"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.86,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.45.2026.MOC\nWarszawa, 10.03.2026 r.\nMagdalena Kurzyńska\nRadna / Radny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nZAPYTANIE 70\nw sprawie: spalonego kosza na śmieci przy wejściu do UDU.\nUprzejmie proszę o wymianę kosza na śmieci znajdującego się przy wejściu do Urzędu Dzielnicy Ursus. Kosz jest spalony, śmieci bardzo często wysypują się z niego na chodnik. Jego wygląd kontrastuje z otoczeniem Urzędu.\nMagdalena Kurzyńska",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Urząd Dzielnicy Ursus"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "8cc26c031a79",
+"lokalizacje": [
+{
+"nazwa": "Urząd Dzielnicy Ursus",
+"lat": 52.200787,
+"lon": 20.893542,
+"precyzja": "obiekt",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "zapytanie",
@@ -18269,7 +18714,41 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-03-24",
 "slug": "kurzynska-magdalena-zapytanie-nr-69",
-"updated": "2026-12-18T03:36:21"
+"updated": "2026-12-20T18:17:56",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-10_69.pdf/265969d1-315d-ddb7-93e6-d8a770ef5934?t=1773759626417",
+"pdf_pismo_nazwa": "Z-2026-03-10_69.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-10_69a.pdf/0890baf8-989e-0e7d-591a-a34e22b935c3?t=1774345152107",
+"pdf_odpowiedz_nazwa": "Z-2026-03-10_69a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-10_69.docx/7389296f-e30c-b50c-a0cd-97a0566f2fc0?t=1773759644967",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-10_69a.docx/073d6d9f-a728-9f14-943b-26e4cba0c411?t=1774345154461",
+"radni": [
+"Kurzyńska Magdalena"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.83,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.44.2026.MOC\nWarszawa, 10.03.2026 r.\nMagdalena Kurzyńska\nRadna / Radny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nZAPYTANIE 69\nw sprawie: stypendium w wysokości rocznych składek członkowskich dla najbardziej uzdolnionych dzieci lub dzieci z rodzin wielodzietnych / potrzebujących.\nUprzejmie proszę o rozważenie możliwości udzielenia stypendium dla dzieci, które umożliwią im udział w klubach sportowych w Ursusie. Stypendia w zależności od potrzeb dla dzieci najbardziej uzdolnionych lub tych z rodzin wielodzietnych lub potrzebujących. Przykładowo w wysokości jako roczna wysokość składek członkowskich.\nMagdalena Kurzyńska",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.92,
+"tresc_odpowiedzi": "Warszawa, 16.03.2026r.\nZnak sprawy: UD-XI-WOR.0003.44.2025.MOC\n(2.SSA.UD-XI-WSR)\nPani\nMagdalena Kurzyńska\nRadna Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nDotyczy: przyznawania stypendiów sportowych.\nW odpowiedzi na zapytanie dotyczące możliwości przyznawania stypendiów sportowych uprzejmie informuję, że kwestie związane z przyznawaniem stypendiów sportowych nie należą do kompetencji Wydziału Sportu dla Dzielnicy Ursus m.st. Warszawy. Zgodnie z obowiązującym podziałem zadań w Urzędzie m.st. Warszawy, sprawy związane z przyznawaniem stypendiów sportowych, w tym prowadzenie procedur, rozpatrywanie wniosków oraz realizacja programu stypendialnego dla zawodników osiągających wysokie wyniki sportowe, pozostają w zakresie właściwości Biura Sportu Urzędu m.st. Warszawy. Jednocześnie informuję, że szczegółowe zasady przyznawania stypendiów sportowych, kryteria oraz tryb składania wniosków dostępne są na stronie internetowej Biura Sportu m.st. Warszawy pod adresem: https://sport.um.warszawa.pl/stypendia-sportowe1. W związku z powyższym wszelkie zapytania oraz wnioski dotyczące przyznawania stypendiów sportowych powinny być kierowane bezpośrednio do Biura Sportu Urzędu m.st. Warszawy, które jest jednostką właściwą do prowadzenia spraw.\nOsoba do kontaktu: Sandra Sadowska, s.sadowska@um.warszawa.pl, telefon: 22-443-61-73.\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Plac Czerwca 1976 roku",
+"numer": "1"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "eb99e5da3c85",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"pominięty adres (nagłówek/urząd): Plac Czerwca 1976 roku 1"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "zapytanie",
@@ -18281,7 +18760,50 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-04-07",
 "slug": "puchalski-grzegorz-zapytanie-nr-68",
-"updated": "2026-12-18T03:36:21"
+"updated": "2026-12-20T18:21:04",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_68.pdf/daed1865-cf56-9016-035b-0a0802a9acbb?t=1773759625670",
+"pdf_pismo_nazwa": "Z-2026-03-09_68.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_68a.pdf/d519f170-94a7-b0aa-fa29-5b46b167d799?t=1775552583614",
+"pdf_odpowiedz_nazwa": "Z-2026-03-09_68a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_68.docx/dc5aadd9-43e9-0790-e251-ea9e3adbd406?t=1773759644118",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_68a.docx/70d8dcca-ba67-3ef1-571b-432bee8a9577?t=1775552588018",
+"radni": [
+"Puchalski Grzegorz"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.83,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.43.2026.MOC\nWarszawa, 09.03.2026 r.\nGrzegorz Puchalski\nRadna / Radny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nZAPYTANIE 68\nw sprawie: przebudowy ul. Mariana Keniga\nZwracam się do Zarządu Dzielnicy Ursus o przesłanie projektu przebudowy ul. Mariana Keniga w Warszawie.\nGrzegorz Puchalski",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.76,
+"tresc_odpowiedzi": "Warszawa, 26 marca 2026 r.\nZnak sprawy: UD-XI-WOR.0003.43.2026.MOC (2.UMA)\nPan Grzegorz Puchalski\nRadny Dzielnicy Ursus m.st. Warszawy\nza pośrednictwem\nPana Dariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus m.st. Warszawy\nW odpowiedzi na zapytanie nr 68 z dnia 10.03.2026 r. informuję, że Urząd Dzielnicy Ursus nie zlecał opracowania dokumentacji projektowej dla przebudowy ul. M. Keniga w Warszawie.\nOsoba do kontaktu: Urszula Mazur, umazur@um.warszawa.pl, telefon: 22 443 61 34,\nADE Urzędu m. st. Warszawy: AE:PL-79408-50689-FDSVF-21\nadres do korespondencji: pl. Czerwca 1976 r. nr 1, 02-495 Warszawa.\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński\nDo wiadomości:\nAdresat\na/a",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Mariana Keniga"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "3914eb40b9a6",
+"lokalizacje": [
+{
+"nazwa": "Mariana Keniga",
+"lat": 52.194403,
+"lon": 20.867753,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "zapytanie",
@@ -18293,7 +18815,44 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-03-18",
 "slug": "grylak-dariusz-zapytanie-nr-67",
-"updated": "2026-12-18T03:36:21"
+"updated": "2026-12-20T18:24:01",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_67.pdf/48c3c11d-a0c9-9094-2ebb-4277ccd32523?t=1773759633498",
+"pdf_pismo_nazwa": "Z-2026-03-09_67.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_67.docx/46e55bb6-1178-ea99-2024-3e905712c3e0?t=1773759643320",
+"radni": [
+"Grylak Dariusz"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.86,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.42.2026.MOC\nWarszawa, 9.03.2026 r.\nDariusz Grylak\nRadna / Radny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nZAPYTANIE 67\nw sprawie: naprawy ogrodzenia PKP przy ul. Kajetańskiej.\nProszę o naprawę ogrodzenia uniemożliwiającego wejście na tory kolejowe przy ekranie dźwiękochłonnym przy ul. Kajetańskiej. Wniosek proszę skierować do PKP.\nDariusz Grylak",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Kajetańska"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "1152cd8b2dd8",
+"lokalizacje": [
+{
+"nazwa": "Kajetańska",
+"lat": 52.192138,
+"lon": 20.87516,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "zapytanie",
@@ -18305,7 +18864,41 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-04-07",
 "slug": "kurzynska-magdalena-zapytanie-nr-66",
-"updated": "2026-12-18T03:36:21"
+"updated": "2026-12-20T18:21:43",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_66.pdf/5a6954cf-f5a1-721f-f732-2c6e613e33ca?t=1773759632454",
+"pdf_pismo_nazwa": "Z-2026-03-09_66.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_66a.pdf/335bf4ec-1759-7f98-3851-ba6ee55ccecc?t=1775552583427",
+"pdf_odpowiedz_nazwa": "Z-2026-03-09_66a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_66.docx/8dc3725b-67d2-8212-35b5-a10be5467cd3?t=1773759642464",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_66a.docx/4ed64b10-f331-916a-f7c5-1443d93a556b?t=1775552587754",
+"radni": [
+"Kurzyńska Magdalena"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.41.2026.MOC\nWarszawa, 09.03.2026 r.\nMagdalena Kurzyńska\nRadna / Radny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nZAPYTANIE 66\nw sprawie: śmietnika przy pływalni Albatros\nDziękuje za szybkie uprzątnięcie terenu wokół śmietnika i objęcie terenu monitoringiem. Czy w okresie letnim śmietnik zostanie także odmalowany? (obecnie pokryty jest graffiti).\nMagdalena Kurzyńska",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.84,
+"tresc_odpowiedzi": "Warszawa, 20 marca 2026 r.\nznak sprawy: UD-XI-WOR.0003.41.2026.MOC\n(2.ATC-UD-XI-WOŚ)\nPani Magdalena Kurzyńska\nRadna Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana Dariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nDotyczy: altany śmietnikowej przy pływalni Albatros\nW odpowiedzi na  zapytanie nr 66  informuję, że zarządcą altany śmietnikowej zlokalizowanej obok pływalni Albatros przy ul. Orląt Lwowskich jest Ośrodek Sportu i Rekreacji m. st. Warszawy w Dzielnicy Ursus. Zgodnie z informacją uzyskaną od zarządcy obiektu, czynności związane z malowaniem altany są w trakcie realizacji.\nosoba do kontaktu:\nAneta Tchórzewska, tel. 22 44 36157, atchorzewska@um.warszawa.pl , Wydział Ochrony Środowiska;\nZ-ca Burmistrza\nDzielnicy Ursus m.st. Warszawy\n/-/ Anna Lewandowska",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Plac Czerwca 1976 roku",
+"numer": "1"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "21fd8cd4780d",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"pominięty adres (nagłówek/urząd): Plac Czerwca 1976 roku 1"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "zapytanie",
@@ -18317,7 +18910,61 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-04-07",
 "slug": "sowinska-karolina-zapytanie-nr-65",
-"updated": "2026-12-18T03:36:21"
+"updated": "2026-12-20T18:20:55",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_65.pdf/c3d72795-4f9f-39d1-71dd-b3b1102c4770?t=1773759631130",
+"pdf_pismo_nazwa": "Z-2026-03-09_65.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_65a.pdf/c26e07bf-dff3-87af-4d60-4f657c65e803?t=1773759631788",
+"pdf_odpowiedz_nazwa": "Z-2026-03-09_65a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_65.docx/e23103cb-82c5-5913-2ddb-5bd548d3be12?t=1773759640827",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_65a.docx/9c3d38d9-8d8b-48b8-2f7d-09f3c57de000?t=1773759641629",
+"radni": [
+"Sowińska Karolina"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.83,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.40.2026.MOC\nWarszawa, 09.03.2026 r.\nKarolina Sowińska\nRadna / Radny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nZAPYTANIE 65\nw sprawie: zieleni na ul. Spisaka między ul. Kompanii Kordian a ul. Robinii\nProśba o naprawę zniszczonej zieleni przy ulicy Spisaka.\nKarolina Sowińska",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.85,
+"tresc_odpowiedzi": "Warszawa, 13 marca 2026 r.\nZnak sprawy: UD-XI-WOR.0003.40.2026.MOC\n(2.HDE.UD-XI-WOŚ)\nPani\nKarolina Sowińska\nRadna Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nDotyczy: zieleni na ul. Spisaka miedzy ul. Kampanii Kordian a ul. Robinii\nW odpowiedzi na zapytanie nr 65 zgłoszone w dniu 09.03.2026 r. w sprawie zieleni na ul. Spisaka miedzy ul. Kampanii AK „Kordian” a ul. Robinii, informuję, że ww. teren jest zarządzany i utrzymywany przez Zarząd Zieleni m.st. Warszawy. Mając na uwadze powyższe, Pani zapytanie zostanie przekazane zgodnie z właściwością.\nZ-ca Burmistrza\nDzielnicy Ursus m.st. Warszawy\n/-/ Anna Lewandowska",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Michała Spisaka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Robinii"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "5277f9b06461",
+"lokalizacje": [
+{
+"nazwa": "Michała Spisaka",
+"lat": 52.188727,
+"lon": 20.884075,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Robinii",
+"lat": 52.186922,
+"lon": 20.882048,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "zapytanie",
@@ -18329,7 +18976,50 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-04-22",
 "slug": "sowinska-karolina-zapytanie-nr-64",
-"updated": "2026-12-18T03:36:21"
+"updated": "2026-12-20T18:20:59",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_64.pdf/931d4eb5-54e3-ac71-b0a7-3640d619ad04?t=1773759630519",
+"pdf_pismo_nazwa": "Z-2026-03-09_64.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_64a.pdf/9bda3d53-58c5-034d-7ee7-213cc7053fb6?t=1776765039549",
+"pdf_odpowiedz_nazwa": "Z-2026-03-09_64a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_64.docx/a5f7c808-881e-2636-6c14-1de020211e7c?t=1773759640027",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/84870688/Z-2026-03-09_64a.docx/2c86019a-1ea8-046d-81dc-3bb4ed273b4f?t=1776784634325",
+"radni": [
+"Sowińska Karolina"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.39.2026.MOC\nWarszawa, 09.03.2026 r.\nKarolina Sowińska\nRadna / Radny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\npl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus Miasta Stołecznego Warszawy\nZAPYTANIE 64\nw sprawie: kostki na rondzie Tadeusza Kifera i na przystanku autobusowym\nKostka na wskazanych wyżej miejscach wymaga naprawy. Brak spoiny betonowej powoduje, że kostki będą wypadać.\nKarolina Sowińska",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.75,
+"tresc_odpowiedzi": "Warszawa, 15 kwietnia 2026 r.\nZnak sprawy: UD-XI-WOR.0003.39.2026.MOC\n(5.SCE.UD-XI-WIR)\nPani\nKarolina Sowińska\nRadna Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nW sprawie: kostki na rondzie Tadeusza Kifera w Warszawie\nSzanowna Pani Radna,\nW załączeniu przekazuję odpowiedź Zarządu Dróg Miejskich w sprawie przesłanego zapytania nr 64 z dnia 13 marca 2026 r.\nOsoba do kontaktu: Sławomir Cesarek, scesarek@um.warszawa.pl, telefon: 22 443 61 68, ePUAP:\n/UMSTWarszawa/SkrytkaESP, ADE Urzędu m. st. Warszawy: AE:PL-79408-50689-FDSVF-21 adres do korespondencji: Plac Czerwca 1976 r. nr 1, 02-495 Warszawa\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński\nZałącznik:\nPismo SZPZLO Warszawa-Ochota\n\nZarząd Dróg Miejskich\nul. Chmielna 120, 00-801 Warszawa, tel. 22 55 89 000, faks 22 620 06 08\nkancelaria@zdm.waw.pl, zdm.waw.pl, facebook.pl/zdm.warszawa\nWarszawa, 9 kwietnia 2026 r.\nZnak sprawy: SKS.053.255.2026.JPI\nPan\nBogdan Olesiński\nBurmistrz Dzielnicy Ursus\npl. Czerwca 1976 r. 1\n02-495 Warszawa\nOdpowiadając na zapytanie radnej Karoliny Sowińskiej z 9 marca br. (przekazane pismem o numerze UD-Xl-WOR.0003.39.2026.MOC z 27 marca br. data wpływu do ZDM 2 kwietnia br.) w sprawie naprawy nawierzchni z kostki na rondzie Tadeusza Kifera oraz przystanku autobusowym, Zarząd Dróg Miejskich informuje, że zlecił wykonanie naprawy Zakładowi Remontów i Konserwacji Dróg. Prace zostaną wykonane w najbliższym możliwym terminie.\nPodpisano elektronicznie\nŁukasz Puchalski\nDyrektor\nZarząd Dróg Miejskich\nDo wiadomości:\nIRD ZDM",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Pana Tadeusza"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "c7edf67da84e",
+"lokalizacje": [
+{
+"nazwa": "Pana Tadeusza",
+"lat": 52.198767,
+"lon": 20.92291,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Włochy"
+],
+"obszary": [
+"Włochy"
+]
 },
 {
 "typ": "interpelacja",
@@ -18341,7 +19031,50 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-03-24",
 "slug": "smereczynski-pawel-interpelacja-nr-518",
-"updated": "2026-12-18T03:36:21"
+"updated": "2026-12-20T18:28:27",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-05_518.pdf/4a7d3d98-a613-74ea-a1b2-f80d99ca6ecf?t=1773759565344",
+"pdf_pismo_nazwa": "2026-03-05_518.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-05_518a.pdf/de44e5fc-e270-14cb-5009-0ef7cb8df914?t=1774345215202",
+"pdf_odpowiedz_nazwa": "2026-03-05_518a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-05_518.docx/61079ed2-6cfd-6993-1abe-fde7bfe78903?t=1773759575977",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-05_518a.docx/26022ef9-7a37-f977-1c2f-5657e36fee19?t=1774345222652",
+"radni": [
+"Smereczyński Paweł"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.84,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.38.2026.MOC\nWarszawa, 05.03.2026 r.\nPaweł Smereczyński\nRadny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nPl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan Bogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana Dariusza Pastora\nPrzewodniczącego\nRady Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nInterpelacja 518\nDotyczy: W sprawie parkowania w soboty na ul. Warszawskiej przy bazarku.\nUprzejmie proszę o zniesienie zakazu parkowania i zamknięcia ścieżki rowerowej na ul. Warszawskiej na odcinku od Gierdziejewskiego do ul. Rakuszanki w soboty w czasie pracy bazarku. Na tym odcinku ulicy w soboty zwyczajowo parkują samochody mieszkańców robiących zakupy na bazarku. Zakaz zatrzymywania stwarza niepotrzebne kłótnie i spory pomiędzy mieszkańcami.\nZ poważaniem\nPaweł Smereczyński",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.83,
+"tresc_odpowiedzi": "Warszawa, 13 marca 2026 r.\nZnak sprawy: UD-XI-WOR.0003.38.2026.MOC\n(2.LKO.UD-XI-WIR)\nPan\nPaweł Smereczyński\nRadny Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nW sprawie: parkowania w soboty na ul. Warszawskiej przy bazarku\nW odpowiedzi na Interpelację nr 518 z dnia 5 marca 2026 r. Pana Pawła Smereczyńskiego, Radnego Dzielnicy Ursus, uprzejmie informuję, że to dzierżawca tymczasowego targowiska powinien przygotować projekt zmiany stałej organizacji ruchu wprowadzający możliwość parkowania w dni targowe i wystąpić do zarządcy drogi oraz Biura Zarządzania Ruchem Drogowym o jego zatwierdzenie. Urząd Dzielnicy Ursus w tej kwestii wystąpi do dzierżawcy targowiska.\nOsoba do kontaktu: Łukasz Kozub, lkozub@um.warszawa.pl, telefon: 22-443-61-55, adres do korespondencji: Pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, ADE Urzędu m. st. Warszawy: AE: PL-79408-50689-FDSVF-21.\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński\nDo wiadomości:\nWydział Obsługi Rady Dzielnicy\nWydział Gospodarowania Nieruchomościami",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Warszawska"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "4a08a25252ca",
+"lokalizacje": [
+{
+"nazwa": "Warszawska",
+"lat": 52.19661,
+"lon": 20.866366,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "interpelacja",
@@ -18353,7 +19086,50 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-03-24",
 "slug": "smereczynski-pawel-interpelacja-nr-517",
-"updated": "2026-12-18T03:36:21"
+"updated": "2026-12-20T18:28:32",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-05_517.pdf/81f04886-c64a-cb77-d9b2-063c78878a31?t=1773759564614",
+"pdf_pismo_nazwa": "2026-03-05_517.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-05_517a.pdf/18cabed8-3d5c-7a6b-8b23-444633720371?t=1774345214833",
+"pdf_odpowiedz_nazwa": "2026-03-05_517a.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-05_517.docx/c99b2327-c6de-991d-40c3-d4dcc509684b?t=1773759575393",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/49537/83257388/2026-03-05_517a.docx/ddcb2b68-0919-66d7-6059-b825c91f88f4?t=1774345222436",
+"radni": [
+"Smereczyński Paweł"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.83,
+"tresc": "Znak sprawy: UD-XI-WOR.0003.37.2026.MOC\nWarszawa, 05.03.2026 r.\nPaweł Smereczyński\nRadny Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nPl. Czerwca 1976 r. nr 1\n02-495 Warszawa\nPan Bogdan Olesiński\nBurmistrz Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nza pośrednictwem\nPana Dariusza Pastora\nPrzewodniczącego\nRady Dzielnicy Ursus\nMiasta Stołecznego Warszawy\nInterpelacja 517\nDotyczy: Udostępnienia pływalni OSiR przy ul. Sosnkowskiego.\nW imieniu Rady Seniorów uprzejmie proszę o udostępnienie i przeprowadzenie zawodów pływackich na pływalni OSiR przy ul. Sosnkowskiego w Ursusie w ramach olimpiady seniorów która się odbędzie w miesiącu wrześniu br. Zawody w naszej dzielnicy zachęcą naszych seniorów do aktywności fizycznej. Będzie to również promocja naszej dzielnicy w Warszawie. W sprawach organizacyjnych proszę nawiązać kontakt z biurem organizacji olimpiady.\nZ poważaniem\nPaweł Smereczyński",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.86,
+"tresc_odpowiedzi": "Warszawa, 16.03.2026r.\nZnak sprawy: UD-XI-WOR.0003.37.2025.MOC\n(2.SSA.UD-XI-WSR)\nPan\nPaweł Smereczyński\nRadny Dzielnicy Ursus\nmiasta stołecznego Warszawy\nza pośrednictwem\nPana\nDariusza Pastora\nPrzewodniczącego Rady\nDzielnicy Ursus miasta stołecznego Warszawy\nDotyczy: Udostępnienia pływalni OSiR przy ul. Sosnkowskiego.\nOdpowiadając na Pana interpelację nr 517 dotyczącą udostępnienia pływalni OSiR przy ul. Sosnkowskiego w Ursusie na potrzeby przeprowadzenia zawodów pływackich w ramach olimpiady seniorów uprzejmie informuję, że organizatorem wydarzeń w ramach Warszawskiej Olimpiady Seniorów jest Aktywna Warszawa.\nW związku z powyższym ewentualne decyzje dotyczące organizacji poszczególnych konkurencji sportowych, w tym zawodów pływackich, pozostają w gestii organizatora wydarzenia. Jednocześnie informuję, że Ośrodek Sportu i Rekreacji w Dzielnicy Ursus m.st. Warszawy pozostaje w gotowości do udostępnienia pływalni przy ul. Sosnkowskiego, w przypadku gdy organizator – Aktywna Warszawa – wyrazi wolę skorzystania z tego obiektu przy organizacji zawodów.\nOsoba do kontaktu: Sandra Sadowska, s.sadowska@um.warszawa.pl, telefon: 22-443-61-73.\nBurmistrz\nDzielnicy Ursus m. st. Warszawy\n/-/ Bogdan Olesiński",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Generała Kazimierza Sosnkowskiego"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "9b25750dda45",
+"lokalizacje": [
+{
+"nazwa": "Generała Kazimierza Sosnkowskiego",
+"lat": 52.189376,
+"lon": 20.889395,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "interpelacja",
