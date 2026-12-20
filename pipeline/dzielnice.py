@@ -284,13 +284,16 @@ def cmd_meta(args) -> None:
 def cmd_plan(args) -> None:
     """Liczby pism, nie załączników. Kolejki mogą się pokrywać."""
     totals = [0, 0, 0, 0]
+    deferred = 0
     for d in load_dzielnice():
         documents = load_documents(d["slug"])
+        deferred += sum(_deferred(x) for x in documents)
         counts = [len(documents)] + [sum(bool(_pending(x, mode)) for x in documents)
                                       for mode in ("local", "review", "enrich")]
         totals = [a + b for a, b in zip(totals, counts)]
         print("%-16s pism: %5d  lokalnie: %5d  weryfikacja: %5d  model: %5d" %
               (d["nazwa"], *counts))
+    print("Odłożone do ponownego sprawdzenia BIP: %d" % deferred)
     print("RAZEM pism: %d, lokalnie: %d, weryfikacja: %d, model: %d" % tuple(totals))
 
 
@@ -359,7 +362,17 @@ def _district_prompt(base: str) -> str:
 ATTACHMENTS = (("pismo", "tresc", "ocr"), ("odpowiedz", "tresc_odpowiedzi", "ocr_odpowiedz"))
 
 
+class MissingAttachment(RuntimeError):
+    """Strona BIP nie zawiera obsługiwanego załącznika."""
+
+
+def _deferred(doc):
+    return (doc.get("ocr_retry_after") or "") > dt.date.today().isoformat()
+
+
 def _pending(doc, mode):
+    if mode == "local" and _deferred(doc):
+        return False
     if mode == "enrich":
         if not doc.get("tresc") or doc.get("ocr_odpowiedz_review"):
             return False
@@ -379,7 +392,7 @@ def _pending(doc, mode):
 
 def _details(doc):
     from . import parse
-    fields = parse.parse_detail(http.get_text(doc["url_bip"]), doc["url_bip"])
+    fields = parse.parse_detail(http.get_text(doc["url_bip"]), doc["url_bip"], district=True)
     for key, value in fields.items():
         if value and (not doc.get(key) or key.startswith(("pdf_", "docx_"))):
             doc[key] = value
@@ -387,18 +400,23 @@ def _details(doc):
 
 def _read_attachments(doc, mode):
     from . import ocr
-    if mode == "local" and (not doc.get("pdf_pismo_url") or
-                            (doc.get("status") == "udzielono" and not doc.get("pdf_odpowiedz_url"))):
+    if mode == "local" and any(
+        not doc.get(field) and not doc.get(prefix + "_review")
+        and (kind == "pismo" or doc.get("status") == "udzielono")
+        and not doc.get("pdf_" + kind + "_url") and not doc.get("docx_" + kind + "_url")
+        for kind, field, prefix in ATTACHMENTS
+    ):
         _details(doc)
     if not doc.get("radni"):
         doc["radni"] = [r for r in re.split(r",\s*", doc.get("radny") or "") if r] or None
     for kind, field, prefix in ATTACHMENTS:
         pdf = doc.get("pdf_" + kind + "_url")
         flag = prefix + "_review"
-        if not pdf or doc.get(field) or (kind == "odpowiedz" and doc.get("status") != "udzielono"):
+        docx = doc.get("docx_" + kind + "_url")
+        if not (pdf or docx) or doc.get(field) or (kind == "odpowiedz" and doc.get("status") != "udzielono"):
             continue
         if mode == "review":
-            if not doc.get(flag):
+            if not pdf or not doc.get(flag):
                 continue
             text = ocr._ocr_mistral(pdf)
             if not text.strip():
@@ -407,8 +425,15 @@ def _read_attachments(doc, mode):
         else:
             if doc.get(flag):
                 continue
-            text, engine, quality = ocr.document_text(
-                pdf, doc.get("docx_" + kind + "_url"), local_only=True)
+            if pdf:
+                text, engine, quality = ocr.document_text(pdf, docx, local_only=True)
+            else:
+                urls = doc.get("docx_" + kind + "_urls") or [docx]
+                parts = [ocr.text_from_docx(url)[0].strip() for url in urls]
+                if not all(parts):
+                    raise RuntimeError("Pusty DOCX: " + kind)
+                text = "\n\n".join(parts)
+                engine, quality = "docx", ocr.ocr_quality(text)
         doc[prefix + "_engine"] = engine
         doc[prefix + "_quality"] = quality
         if engine == "tesseract" and ocr.needs_review(text):
@@ -431,7 +456,6 @@ def _process_one(document, gaz, mode):
     if document.get("tresc") and gaz is not None and document.get("lok_wzmianki_zrodlo") != "llm":
         geo.locate(document, gaz, use_llm=enrich)
     document["updated"] = dt.datetime.now().isoformat(timespec="seconds")
-    print("  + %s %s" % (document["id"], (document.get("temat") or "")[:70]), flush=True)
 
 
 def cmd_process(args) -> None:
@@ -490,12 +514,19 @@ def cmd_process(args) -> None:
                 _process_one(document, gaz, mode)
                 if mode == "local":
                     if _pending(document, mode):
-                        raise RuntimeError("Brak załącznika w BIP")
+                        missing = [kind for kind, field, prefix in ATTACHMENTS
+                                   if not document.get(field) and not document.get(prefix + "_review")
+                                   and (kind == "pismo" or document.get("status") == "udzielono")]
+                        raise MissingAttachment("Brak PDF/DOCX w BIP: " + ", ".join(missing))
+                    document.pop("ocr_retry_after", None)
                     document.pop("ocr_retries", None)
                 done += 1
+                print("  + %s %s" % (doc_id, (document.get("temat") or "")[:70]), flush=True)
             except Exception as error:
                 if mode != "local":
                     raise
+                if isinstance(error, MissingAttachment) or str(error).startswith("HTTP 404 "):
+                    document["ocr_retry_after"] = (dt.date.today() + dt.timedelta(days=1)).isoformat()
                 document["ocr_retries"] = document.get("ocr_retries", 0) + 1
                 print("  ! %s: %s" % (doc_id, str(error)[:200]), flush=True)
             finally:
