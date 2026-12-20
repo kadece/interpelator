@@ -1722,7 +1722,59 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "puchalska-ewa-interpelacja-nr-417",
-"updated": "2026-12-18T03:41:38"
+"updated": "2026-12-20T09:06:42",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+417.pdf/16d0a7a6-f145-1465-dab1-7001f153bf72?t=1789568526380",
+"pdf_pismo_nazwa": "Interpelacja+417.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50025/1809761/Odpowied%C5%BA+417.pdf/21bd9bb5-a062-4af0-0448-9ff5fc946aa3?t=1791365422798",
+"pdf_odpowiedz_nazwa": "Odpowiedź+417.pdf",
+"radni": [
+"Puchalska Ewa"
+],
+"ocr_engine": "tesseract",
+"ocr_quality": 0.8,
+"tresc": "Radny Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n% ul. Franciszka Klimczaka 4, 02-797 Warszawa, tel. 22 443 49 51, faks 22 443 5098\r\n\r\nadres do korespondencji: ul. Franciszka Klimczaka 2, 02-797 Warszawa\r\n\r\nwilanow.worQum.warszawa.pl, um.warszawa.pl, wilianow.um.warszawa.pl\r\n\r\nWarszawa, 15 września 2026 r.\r\n\r\nEwa Puchalska\r\nRadna Dzielnicy Wilanów m.st. Warszawy\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY Burmistrz Dzielnicy Wilanów\r\n\r\nURZĄD DZIEŁNICY WILANÓW\r\nWYBZIAŁ OBSŁUGI RADY DZIELNICY m.st. Warszawy\r\n\r\ndla DZIELNICY WILANÓW a pośrednictwem\r\n15 -09- 2026 Przewodniczącego Rady\r\nWPŁYNĘŁO Dzielnicy Wilanów\r\nm.st. Warszawy\r\n\r\nInterpelacja nr 42\r\n\r\nW związku z wykonywaniem mandatu radnego Dzielnicy Wilanów m.st. Warszawy składam\r\ninterpelację w sprawie zagospodarowania terenu zielonego u zbiegu ulic Jana Ill Sobieskiego\r\ni Nałęczowskiej.\r\n\r\nPrzedmiotowy teren, ze względu na swoje położenie oraz dostępność dla mieszkańców, posiada\r\nistotny potencjał jako ogólnodostępna przestrzeń zielona i miejsce służące lokalnej społeczności.\r\n\r\nW związku z powyższym zwracam się z prośbą o rozważenie przygotowania koncepcji\r\nuporządkowania i zagospodarowania tego obszaru z uwzględnieniem potrzeb mieszkańców oraz\r\ncharakteru istniejącej zieleni.\r\n\r\nDeklaruję jednocześnie swoją gotowość do aktywnego włączenia się w przygotowanie koncepcji\r\nzagospodarowania tego terenu.",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.76,
+"tresc_odpowiedzi": "% Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22443 50 03, faks 22 443 50 04\r\nwilanow.sekretariatGum.warszawa.pl, um.warszowa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 6 października 2026 r.\r\nZnak sprawy: UD-XV-WOR.0003.17.2026.GGR\r\n\r\nPani\r\nEwa Puchalska\r\nRadna Dzielnicy Wilanów m.st. Warszawa\r\n\r\nDotyczy: interpelacji nr 417 w sprawie zagospodarowania terenu zieleni u zbiegu ulic Jana Ill\r\nSobieskiego i Nałęczowskiej.\r\n\r\nSzanowny Pani Radna,\r\n\r\nw odpowiedzi na ww. interpelację uprzejmie informuję, że Urząd Dzielnicy Wilanów wyłanit\r\nwykonawcę opracowania koncepcji zagospodarowania zieleńca przy ul. Nałęczowskiej. Koncepcja ma\r\nzakładać utworzenie przestrzeni wyposażonej w małą architekturę i zieleń korespondującą\r\n\r\nz otoczeniem, zgodnie z treścią interpelacji Pani Radnej.\r\n\r\nZ wyrazami szacujiku\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄO DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\n\r\ndła DZIELNICY WILANÓW\r\n\r\n07 -10- 2026\r\n\r\nWPŁYNĘŁO",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Jana III Sobieskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Nałęczowska"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "2745b64e9d1d",
+"lokalizacje": [
+{
+"nazwa": "Jana III Sobieskiego",
+"lat": 52.185811,
+"lon": 21.051334,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Nałęczowska",
+"lat": 52.177825,
+"lon": 21.067675,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów"
+],
+"obszary": [
+"Mokotów"
+]
 },
 {
 "typ": "zapytanie",
@@ -1730,11 +1782,99 @@
 "data": "2026-09-09",
 "temat": "liczby uczniów uczęszczających na lekcje religii w wilanowskich placówkach oświatowych",
 "radny": "Kość Daniel",
-"klub": "",
+"klub": "-",
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "kosc-daniel-zapytanie-nr-415",
-"updated": "2026-12-18T03:41:38"
+"updated": "2026-12-20T09:27:27",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Zapytanie+415.pdf/88a51dc6-6074-e2eb-be0e-e5eed87d4111?t=1789382658804",
+"pdf_pismo_nazwa": "Zapytanie+415.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50025/1809761/Odpowied%C5%BA+415.pdf/e62053ce-a74d-6bc7-7e11-af32a5df5268?t=1791277633719",
+"pdf_odpowiedz_nazwa": "Odpowiedź+415.pdf",
+"radni": [
+"Kość Daniel"
+],
+"ocr_engine": "tesseract",
+"ocr_quality": 0.76,
+"tresc": "ul. Franciszka Klimczaka 4, 02-797 Warszawa. tel. 22 443 49 51, foks 22443 5098\r\nadres do korespondencji: ui. Franciszka Klimczaka 2, 02-797 Warszawa\r\nwilanow.worQum.worszawa.pl, um.warsza wo.pl, wilanow.um.warszawa.pl\r\n\r\nRadny Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 9 września 2026 r.\r\n\r\nDaniel Kość\r\nRadny Dzielnicy Wiłanów m.st. Warszawy\r\n\r\nBurmistrz Dzielnicy Wilanów\r\n\r\nm.st. Warszawy\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY A .\r\nA URZĄD DZIELNICY WIŁANÓW za pośrednictwem\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY .\r\ndla DZIELNICY WILANÓW Przewodniczącego Rady\r\nDzielnicy Wilanów\r\n09 -09- 2026 m.st. Warszawy\r\n\r\nL.dz..\r\n\r\nWPŁYNĘŁO ;\r\nZapytanie nr 419\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Wilanów m.st.\r\nWarszawy przedkładam zapytanie w sprawie liczby uczniów uczęszczających na lekcje religii w\r\nwiłanowskich placówkach oświatowych.\r\n\r\nZwracam się z prośbą o udzielenie informacji dotyczącej liczby dzieci uczęszczających na zajęcia z\r\nreligii w placówkach oświatowych, w których organem prowadzącym jest Dzielnica Wilanów.\r\n\r\nW szczególności proszę o podanie następujących danych za ubiegły rok szkolny 2025/2026 i bieżący\r\nrok szkolny 2026/2027:\r\n\r\n1. Łiczby uczniów uczęszczających na zajęcia z religii w każdej z publicznych płacówek oświatowych w\r\nWiłanowie.\r\n\r\n2. Procentowego udziału uczniów uczęszczających na religię w stosunku do ogólnej liczby uczniów w\r\ndanej szkole.\r\n\r\nzwracam się z prośbą o przedstawienie danych w formie, jaką dysponuje Wydział Oświaty i\r\n\r\nWychowania dła Dzielnicy Wilanów. Bardzo dziękuję.\r\n(X \"saa\r\n|\r\n\r\npodpis radnego",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.6,
+"tresc_odpowiedzi": "ża\r\n\r\na Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 5002, 22 443 50 03, faks22 443 50 04\r\nwiłanow.sekretariatQGum.warszawa.pl. um.warszawa.pl, wilańow.um.warszawa.pl\r\n\r\nWarszawa, 6 października 2026\r\n\r\nZnak sprawy: UD-XV-WOR.0003.15.2026\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW Pan\r\nl ICY 2 zę\r\nWYDZIAŁ OBSŁUGI RADY DZIELNIC Daniel Kość\r\n\r\ndla DZIELNICY WILANÓW\r\nRadny Rady Dzielnicy Wilanów\r\n06 -10- 2026 m.st. Warszawy\r\n\r\nWPŁYNĘŁO\r\n\r\npolfssprawie: zapytania-nr-4.15-2.9 września 2026 r.\r\nSzanowny Panie,\r\n\r\nw odpowiedzi na zapytanie nr 415 z 9 września 2026 r. w sprawie „liczby uczniów uczęszczających\r\n\r\nna lekcje religii w wilanowskich placówkach oświatowych” informuję, że dane dotyczące liczby\r\nuczniów/ dzieci uczęszczających na lekcje religii w poszczególnych latach przedstawiono w poniższych\r\ntabelach:\r\n\r\n1) _ wroku szkolnym 2025/2026:\r\n\r\n2025/2026\r\nliczba uczniów/dzieci % udział uczniów/dzieci\r\nuczęszczających na religię uczęszczających na religię\r\nPrzedszkole nr 56 47 29%\r\nPrzedszkole nr 416 [o 0%\r\nPrzedszkole nr 420 174 78%\r\nPrzedszkole nr 424 100 45%\r\nPrzedszkole nr 427 29 17%\r\nPrzedszkole nr 436 106 74%\r\nPrzedszkole nr 440 0 0%\r\nSzkoła Podstawowa nr 104 240 72%\r\nSzkoła Podstawowa nr 169 353 49%\r\nSzkoła Podstawowa nr 261 244 49%\r\nSzkoła Podstawowa nr 300 379 42%\r\nSzkoła Podstawowa nr 358 779 57%\r\nSzkoła Podstawowa nr 400 647 50%\r\nLiceum Ogólnokształcące nr 42 9%\r\n\r\n\n\n2) — w roku szkolnym 2026/2027:\r\n\r\n2026/2027\r\nliczba uczniów/dzieci % udział uczniów/dzieci\r\nuczęszczających na religię uczęszczających na religię\r\nPrzedszkole nr 56 47 44%\r\nPrzedszkole nr 416 jo) 0%\r\nPrzedszkole nr 420 114 65%\r\nPrzedszkole nr 424 102 50%\r\nPrzedszkole nr 427 35 21%\r\nPrzedszkole nr 436 86 60%\r\nPrzedszkole nr 440 [0) 0%\r\nSzkoła Podstawowa nr 104 260 76%\r\nSzkoła Podstawowa nr 169 398 54%\r\nSzkoła Podstawowa nr 261 155 35%\r\nSzkoła Podstawowa nr 300 369 42%\r\nSzkoła Podstawowa nr 358 727 52%\r\nSzkoła Podstawowa nr 400 602 47%\r\nLiceum Ogólnokształcące nr 60 11%\r\n\r\nZ wyrazami szacunku\r\n\r\nArtur Buczyński\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wilanów\r\n\r\n6 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n2/2",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Franciszka Klimczaka",
+"numer": "4"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Aleja Wilanowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Radna"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Urząd Dzielnicy Wilanów"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Urząd Miasta Stołecznego Warszawy"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "acc043cf4bdc",
+"lokalizacje": [
+{
+"nazwa": "Franciszka Klimczaka 4",
+"lat": 52.164505,
+"lon": 21.081641,
+"precyzja": "adres",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Aleja Wilanowska",
+"lat": 52.174892,
+"lon": 21.044947,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Radna",
+"lat": 52.2409,
+"lon": 21.023921,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Urząd Dzielnicy Wilanów",
+"lat": 52.164609,
+"lon": 21.082653,
+"precyzja": "obiekt",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Urząd Miasta Stołecznego Warszawy",
+"lat": 52.243149,
+"lon": 21.000903,
+"precyzja": "obiekt",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście",
+"Wilanów"
+],
+"obszary": [
+"Śródmieście",
+"Wilanów"
+]
 },
 {
 "typ": "zapytanie",
@@ -1742,11 +1882,91 @@
 "data": "2026-09-09",
 "temat": "jesiennych nasadzeń realizowanych przez Wydział Ochrony Środowiska dla Dzielnicy Wilanów w roku 2026",
 "radny": "Kość Daniel",
-"klub": "",
+"klub": "-",
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "kosc-daniel-zapytanie-nr-414",
-"updated": "2026-12-18T03:41:38"
+"updated": "2026-12-20T09:27:35",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Zapytanie+414.pdf/8426a638-718a-6a02-b41d-b902803d2348?t=1789382368495",
+"pdf_pismo_nazwa": "Zapytanie+414.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50025/1809761/Odpowied%C5%BA+414.pdf/d7cb4332-a7d4-71b9-ffc3-6ad0ca376d24?t=1791365423466",
+"pdf_odpowiedz_nazwa": "Odpowiedź+414.pdf",
+"radni": [
+"Kość Daniel"
+],
+"ocr_engine": "tesseract",
+"ocr_quality": 0.8,
+"tresc": "ul. Franciszka Klimczaka 4, 02-797 Warszawa, tel. 22 443 49 51.faks 22 443 5098\r\nadres do korespondencji: ul. Franciszka Klimczaka 2, 02-797 Warszawa\r\nwiłanow.worQum.warszawa.pl, um.worszowa.pl, wilanow.um.warszawa.pl\r\n\r\n= Radny Dzielnicy Wiłanów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 9 września 2025 r.\r\n\r\nDanie! Kość\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nBurmistrz Dzielnicy Wilanów\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY cy\r\n\r\nURZĄD DZIELNICY WILANÓW m.st. Warszawy\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY ; .\r\ndla DZIELNICY WILANÓW za pośrednictwem\r\n09- 2026 Przewodniczącego Rady\r\n09- 2 Dzielnicy Wilanów\r\nWPŁYNĘŁO m.st. Warszawy\r\n\r\nZapytanie nr MUM\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Wilanów m.st.\r\nWarszawy przedkładam zapytanie w sprawie jesiennych nasadzeń realizowanych przez Wydział\r\nOchrony Środowiska dla Dzielnicy Wilanów w roku 2026.\r\n\r\nZwracam się z prośbą o informację na temat planów Wydziału Ochrony Środowiska Dzielnicy Wilanów\r\ndotyczących jesiennych nasadzeń drzew i krzewów w bieżącym sezonie.\r\n\r\n* Jakie lokalizacje w Dzielnicy Wilanów zostały wytypowane do jesiennych nasadzeń w tym roku?\r\n* laka jest planowana liczba i rodzaj nasadzeń (cebulki kwiatowe, drzewa, krzewy, żywopłoty)?\r\n\r\n* Jaki jest planowany termin realizacji nasadzeń oraz budżet przeznaczony na ten cel?\r\n\r\n[2\r\n\r\npodpis radnego",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.72,
+"tresc_odpowiedzi": "sad\r\n\r\n% Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22443 50 02, 22443 50 03,faks 22 443 50 04\r\nwilanow sekretarńatQOum.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\n7\r\nWarszawa, Ć a 4 © 2026 r.\r\n\r\nZnak sprawy: UD-XV-WOR.0003.14.2026.MWA\r\n\r\nPan Daniel Kość\r\nRadny Dzielnicy Wilanów\r\n\r\nDotyczy: interpelacji nr 414 w sprawie jesiennych nasadzeń realizowanych przez wydział Ochrony\r\nŚrodowiska dla dzielnicy Wilanów w roku 2026.\r\n\r\nW adpowiedzi na ww. interpelację informuję, że:\r\n\r\n1. Nasadzenia jesienne zostaną wykonane na działkach należących do m.st. Warszawy\r\nw następujących lokalizacjach: Wilanów Wysoki, Błonia Wilanowskie, Zawady, Kępa\r\n\r\nZawadowska, Powsin.\r\n2. Planowane jest nasadzenie ok. 80 drzew i 40 m*roślin sezonowych.\r\n\r\n3. Nasadzenia zostaną zrealizowane na przełomie listopada i grudnia 2026 r. Budżet\r\nprzeznaczony na ten cel to ok. 270 000 zł.\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\n0 7 -10- 2026\r\n\r\nWPŁYNĘŁO\r\nNT. AAC",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Franciszka Klimczaka",
+"numer": "4"
+},
+{
+"rodzaj": "adres",
+"ulica": "Franciszka Klimczaka",
+"numer": "2"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Aleja Wilanowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Radna"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Urząd Dzielnicy Wilanów"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "1794fe5fa532",
+"lokalizacje": [
+{
+"nazwa": "Franciszka Klimczaka 4",
+"lat": 52.164505,
+"lon": 21.081641,
+"precyzja": "adres",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Franciszka Klimczaka 2",
+"lat": 52.164609,
+"lon": 21.082653,
+"precyzja": "adres",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Aleja Wilanowska",
+"lat": 52.174892,
+"lon": 21.044947,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Radna",
+"lat": 52.2409,
+"lon": 21.023921,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wilanów"
+],
+"obszary": [
+"Wilanów"
+]
 },
 {
 "typ": "interpelacja",
@@ -1754,11 +1974,98 @@
 "data": "2026-09-09",
 "temat": "postępów w analizie zmiany organizacji ruchu na skrzyżowaniu ulic Sytej i Hektarowej",
 "radny": "Kość Daniel",
-"klub": "",
+"klub": "-",
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "kosc-daniel-interpelacja-nr-413",
-"updated": "2026-12-18T03:41:38"
+"updated": "2026-12-20T09:27:45",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+413.pdf/1d1143de-05c8-4e48-eed3-0c0e8e8f1c11?t=1789381317493",
+"pdf_pismo_nazwa": "Interpelacja+413.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50025/1809761/Odpowied%C5%BA+413.pdf/98996deb-dfcf-416f-d9a0-9587b0ab3d52?t=1791277634187",
+"pdf_odpowiedz_nazwa": "Odpowiedź+413.pdf",
+"radni": [
+"Kość Daniel"
+],
+"ocr_engine": "tesseract",
+"ocr_quality": 0.85,
+"tresc": "Radny Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n%e ul. Franciszka Klimczaka 4, 02-797 Warszawa, tel. 22 443 49 51, faks 22 443 5098\r\nadres do korespondencji: ul. Franciszka Klirmczaka 2,02-797 Warszawa\r\nwilanow.worQ©um.warszawa.pl, um.worszawa.pl, wilanow.um.vwarszawa.pł\r\n\r\nWarszawa, 9 września 2026 r\r\n\r\nDaniel Kość\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nBurmistrz Dzielnicy Wilanów\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY m.st. Warszawy\r\nĄD DZIELNICY WILANÓW .\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY za pośrednictwem\r\ndla DZIELNICY WILANÓW Przewodniczącego Rady\r\n0 9 -09- 2026 Dzielnicy Wilanów\r\n\r\nm.st. Warszawy\r\nWPŁYNĘŁO\r\n\r\nEZR RNA Interpelacja nr KM\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Wilanów m.st.\r\nWarszawy przedkładam interpelację w sprawie postępów w analizie zmiany organizacji ruchu na\r\nskrzyżowaniu ulic Sytej i Hektarowej.\r\n\r\nw odpowiedzi na moją interpelację nr 266 poinformowano, że Urząd Dzielnicy Wilanów zlecił analizę\r\nmożliwości zmiany stałej organizacji ruchu na skrzyżowaniu ul. Sytej z ul. Hektarową.\r\n\r\nPrzytoczę fragment wspomnianej mojej interpelacji z dn. 11 lipca, nakreślający sprawę: [...] Brakuje\r\ntam dedykowanego przejścia dla pieszych przez ul. Hektarową, nie ma żadnego chodnika, a\r\ndodatkowo obecne są miejsca parkingowe, które ograniczają widoczność kierowcom. Piesi zmuszeni\r\nsą poruszać się jezdnią, często w bardzo trudnych warunkach, co stwarza realne zagrożenie dla ich\r\nbezpieczeństwa.\r\n\r\nPytałem, czy Zarząd Dzielnicy Wilanów widzi możliwość realizacji innych, alternatywnych rozwiązań\r\ndla poprawy bezpieczeństwa na skrzyżowaniu Sytej i Hektarowej, które nie wymagałyby procedury\r\nZRID oraz czy faktycznie budowa przejścia dia pieszych w tym miejscu może być zrealizowana\r\nwyłącznie w trybie ZRID. Pytałem również czy istnieją mniej kosztowne lub formalnie prostsze\r\nwarianty oraz czy były prowadzone konsultacje z ZDM/BZRD w tym zakresie.\r\n\r\nOd tego czasu minął ponad rok i chciałbym zapytać o postępy w sprawie.\r\n\r\n1. Czy analiza możliwości zmiany organizacji ruchu na skrzyżowaniu ul. Sytej z ul. Hektarową została\r\nzakończona, a jeśli tak — jakie są jej wnioski? Czy na podstawie tej analizy planowana jest zmiana\r\nstałej organizacji ruchu na tym skrzyżowaniu?\r\n\r\n2. Jeśli zmiana jest planowana — w jakim terminie ma zostać wdrożona?\r\n\r\n/N\r\nClt",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.75,
+"tresc_odpowiedzi": "7\r\n\r\n% Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22 443 50 03, faks 22 443 5004\r\nwilanow.sekretariatQum.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, łOwrześnia 2026 r.\r\nZnak sprawy: UD-XV-WOR.0003.13.2026\r\n\r\nPan\r\nDaniel Kość\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nDotyczy: Interpelacji nr 413\r\n\r\nPeecnwanj ZP dasltz 4\r\n\r\nW odpowiedzi na interpelację nr 413 z dnia 9 września 2026 r., informuję, że wprowadzenie nowej\r\norganizacji ruchu, polegające na wyznaczeniu przejścia dla pieszych przez ulicę Hektarową, jest\r\nniemożliwe do zrealizowania w pobliżu skrzyżowania z ulicą Sytą z uwagi na kolizję z istniejącym\r\nzjazdem. W związku z powyższym, realizacja tego przejścia wymaga uprzedniego pozyskania\r\ndodatkowego terenu pod budowę chodnika po wschodniej stronie ulicy Hektarowej.\r\n\r\nEE jo Ja Ćonnien\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\n06 -10- 2026\r\n\r\nWPŁYNĘŁO\r\n| OE. EPEE",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Franciszka Klimczaka",
+"numer": "4"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Aleja Wilanowska"
+},
+{
+"rodzaj": "adres",
+"ulica": "Rondo Legii Warszawa",
+"numer": "9"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Hektarowa"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Urząd Dzielnicy Wilanów"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "d10e5aa52338",
+"lokalizacje": [
+{
+"nazwa": "Franciszka Klimczaka 4",
+"lat": 52.164505,
+"lon": 21.081641,
+"precyzja": "adres",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Aleja Wilanowska",
+"lat": 52.174892,
+"lon": 21.044947,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Rondo Legii Warszawa",
+"lat": 52.251758,
+"lon": 20.937894,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Hektarowa",
+"lat": 52.170796,
+"lon": 21.107347,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Urząd Dzielnicy Wilanów",
+"lat": 52.164609,
+"lon": 21.082653,
+"precyzja": "obiekt",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wilanów"
+],
+"obszary": [
+"Wilanów"
+]
 },
 {
 "typ": "interpelacja",
@@ -1766,11 +2073,52 @@
 "data": "2026-09-09",
 "temat": "driftów na ulicy Bruzdowej",
 "radny": "Kość Daniel",
-"klub": "",
+"klub": "-",
 "status": "udzielono",
 "data_udostepnienia": "2026-11-12",
 "slug": "kosc-daniel-interpelacja-nr-412",
-"updated": "2026-12-18T03:41:38"
+"updated": "2026-12-20T09:27:53",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+412.pdf/b514a656-51cc-7649-f782-1e8779c7378b?t=1789380669086",
+"pdf_pismo_nazwa": "Interpelacja+412.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50025/1809761/Odpowied%C5%BA+412.pdf/b3ba8ede-7926-9769-c79b-a92ee3f1af39?t=1790077579291",
+"pdf_odpowiedz_nazwa": "Odpowiedź+412.pdf",
+"radni": [
+"Kość Daniel"
+],
+"ocr_engine": "tesseract",
+"ocr_quality": 0.81,
+"tresc": "ul. Franciszka Klimczaka 4. 02-797 Worszawa, tel. 22443 49 51, faks 22 443 50 98\r\nadres do korespondencji: ul. Franciszka Klimczaka 2. 02-797 Warszawa\r\nwilonow.worQum.warszowa.pl, um.warszawa.pl. wilonow.um.warszawa.pl\r\n\r\nRadny Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 9 września 2026 r.\r\n\r\nDaniel Kość\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nBurmistrz Dzielnicy Wilanów\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY m.st. Warszawy\r\nURZĄD DZIELNICY WILANÓW , *\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY za pośrednictwem\r\n\r\ndla DZIELNICY WILANÓW\r\nPrzewodniczącego Rady\r\n\r\n09 -09- 2026 Dzielnicy Wilanów\r\nm.st. Warszawy\r\n\r\nWPŁYNĘŁO\r\n\r\ninterpelacja nr M\r\n\r\nW wyniku działałności związanej z wykonywaniem mandatu radnego Dzielnicy Wilanów m.st.\r\nWarszawy przedkładam interpelację w sprawie driftów na ulicy Bruzdowej.\r\n\r\nW interpelacji nr 320 z dnia 19 grudnia 2025 r. oraz w interpelacji nr 342 z dnia 16 marca 2026 r.\r\nwnioskowałem o instalację monitoringu na rondach: Bruzdowa/Calowa/Prętowa, Bruzdowa/Gratyny,\r\nwskazując na zgłoszenia mieszkańców Kępy Zawadowskiej dotyczące uciążliwego i niebezpiecznego\r\ndriftowania na wspomnianych rondach, szczególnie w godzinach nocnych. W obu przypadkach\r\notrzymałem odpowiedź odmowną.\r\n\r\nSkoro zatem - jak wynika z dotychczasowych odpowiedzi - monitoring staje się przedsięwzięciem\r\nwręcz porównywalnym do np. lotu w kosmos, zwracam się z pytaniem, czy Dzielnica jest w stanie\r\npodjąć jakiekolwiek inne, równie skuteczne dziatania, zamiast pozostawiać mieszkańców kępy\r\nzawadowskiej z problemem, na który od blisko roku zgłaszają skargi, a który wciąż pozbawia ich\r\nspokojnego snu.\r\n\r\nJakie rozwiązania infrastrukturalne (fizyczne separatory ruchu, betonowe zapory, zwężenie wyspy\r\nkanalizującej, zmiana geometrii ronda lub inne elementy uniemożliwiające driftowanie) Dzielnica jest\r\nw stanie wdrożyć na wskazanych trzech rondach? Tak aby jednocześnie umożliwić swobodny przejazd\r\nautobusów ZTM. Kiedy planowane byłoby wdrożenie takich zmian?\r\n\r\npodpis radnego",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.71,
+"tresc_odpowiedzi": "sie\r\n\r\n% Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22.443 50 02, 22.443 50 03, faks 22 443 50 04\r\nwilanow.sekretariat©um.warszawa.pl, um.warszawa.pl, wilonow.um.warszawa.pl\r\n\r\nWarszawa, / | września 2026 r.\r\n\r\nZnak sprawy: UD-XV-WOR.0003.12.2026\r\n\r\nPan\r\nDaniel Kość\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nDotyczy: Interpelacji nr 412\r\n\r\nW odpowiedzi na interpelację nr 412 z dnia 9 września 2026 r., informuję, że sprawa została\r\nskierowana do Zarządu Dróg Miejskich. Odpowiedź zostanie udzielona Panu Radnemu po uzyskaniu\r\n\r\nstanowiska tej jednostki.\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\n2 2 -09- 2026\r\n\r\nWPŁYNĘŁO",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Bruzdowa"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "26e3e9acc6d5",
+"lokalizacje": [
+{
+"nazwa": "Bruzdowa",
+"lat": 52.161496,
+"lon": 21.124858,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wilanów"
+],
+"obszary": [
+"Wilanów"
+]
 },
 {
 "typ": "interpelacja",
@@ -1778,11 +2126,54 @@
 "data": "2026-09-09",
 "temat": "frezowania nawierzchni ulicy Tuzinowej",
 "radny": "Kość Daniel",
-"klub": "",
+"klub": "-",
 "status": "udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "kosc-daniel-interpelacja-nr-411",
-"updated": "2026-12-18T03:41:38"
+"updated": "2026-12-20T09:28:03",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+411.pdf/41af3545-bdd6-5dca-9a93-127cea675308?t=1789380361542",
+"pdf_pismo_nazwa": "Interpelacja+411.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50025/1809761/Odpowied%C5%BA+411.pdf/fc09eeb5-7fbf-71c6-7769-02e86c6045ec?t=1790077578725",
+"pdf_odpowiedz_nazwa": "Odpowiedź+411.pdf",
+"radni": [
+"Kość Daniel"
+],
+"ocr_engine": "tesseract",
+"ocr_quality": 0.81,
+"tresc": "Radny Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n%e ul. Franciszka Klimczaka 4. 02-797 Warszawa, tel. 22 443 49 51, faks 22 443 5098\r\ny adres do korespondencji: ul. Franciszka Klimczaka 2, 02-797 Warszawa\r\nr wilanow.worQum.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 9 września 2026 r.\r\n\r\nDaniel Kość\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nBurmistrz Dzielnicy Wilanów\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY m.st. Warszawy\r\n\r\nURZĄD DZIELNICY WILANÓW A .\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY za pośrednictwem\r\ndla DZIELNICY WILANÓW Przewodniczącego Rady\r\n09 -09- 2026 Dzielnicy Wilanów\r\nm.st. Warszawy\r\nWPŁYNĘŁO\r\nGr ZN \"\"qiiterpelacja = 4 4 4\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Wilanów m.st.\r\nWarszawy przedkładam interpelację w sprawie frezowania nawierzchni ulicy Tuzinowej.\r\n\r\nZwracam się z interpelacją w sprawie fatalnego stanu nawierzchni ulicy Tuzinowej.\r\n\r\nNawierzchnia ulicy Tuzinowej znajduje się w bardzo złym stanie technicznym. Liczne ubytki, spękania i\r\nnierówności jezdni stanowią zagrożenie dla bezpieczeństwa ruchu drogowego, a także przyczyniają się\r\ndo przyspieszonego zużycia zawieszenia pojazdów oraz utrudniają swobodne poruszanie się pojazdów\r\nna jezdni ulicy. Sytuacja ta budzi uzasadnione skargi mieszkańców korzystających z tej drogi na co\r\ndzień.\r\n\r\nMając na uwadze powyższe, zwracam się z uprzejmą prośbą o ocenę stanu technicznego nawierzchni\r\nulicy Tuzinowej i odpowiedź na następujące pytania\r\n\r\n1. Czy Zarząd Dróg Miejskich mógłby przeprowadzić co najmniej frezowanie i wyrównanie\r\nnawierzchni jezdni ulicy Tuzinowej?\r\n\r\n2. Proszę o wskazanie planowanego terminu realizacji ww. prac oraz ewentualnych planów\r\nkompleksowego remontu ulicy w dłuższej perspektywie.\r\n\r\npodpis see",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.71,
+"tresc_odpowiedzi": "7\r\n\r\n% Zastępca Burmistrza Dzielnicy Wiłanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02,22 443 50 03, faks 22 443 50 04\r\nwilgnow.sekretariatQum.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, | września 2026 r.\r\n\r\nZnak sprawy: UD-XV-WOR.0003.11.2026\r\n\r\nPan\r\nDaniel Kość\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nDotyczy: Interpelacji nr 411\r\n\r\nw odpowiedzi na interpelację nr 411 z dnia 9 września 2026 r., informuję, że sprawa została\r\nskierowana do Zarządu Dróg Miejskich. Odpowiedź zostanie udzielona Panu Radnemu po uzyskani\r\n\r\nstanowiska tej jednostki.\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\n2 2 -09- 2026\r\n\r\nWPŁYNĘŁO\r\nF.A",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Tuzinowa"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "a79370d73ce4",
+"lokalizacje": [
+{
+"nazwa": "Tuzinowa",
+"lat": 52.185912,
+"lon": 21.097086,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Mokotów",
+"Wilanów"
+],
+"obszary": [
+"Mokotów",
+"Wilanów"
+]
 },
 {
 "typ": "interpelacja",
@@ -1790,11 +2181,93 @@
 "data": "2026-09-04",
 "temat": "Parku pokoleń i jego okolic",
 "radny": "Kuszłejko Tomasz",
-"klub": "",
+"klub": "-",
 "status": "udzielono",
 "data_udostepnienia": "2026-09-17",
 "slug": "kuszlejko-tomasz-interpelacja-nr-410",
-"updated": "2026-12-18T03:41:38"
+"updated": "2026-12-20T09:40:41",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+410.pdf/7a57fea8-d42a-57ff-fa44-a98dbc88e077?t=1788518277341",
+"pdf_pismo_nazwa": "Interpelacja+410.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50025/1809761/Odpowied%C5%BA+410.pdf/86d9ac21-f13c-47bf-f300-eac5f04ba38e?t=1789647998758",
+"pdf_odpowiedz_nazwa": "Odpowiedź+410.pdf",
+"radni": [
+"Kuszłejko Tomasz"
+],
+"ocr_engine": "tesseract",
+"ocr_quality": 0.85,
+"tresc": "Radny Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n\r\n%0 ui. Franciszka Klimczaka 4, 02-797 Warszawa, tel. 22 443 49 51,faks 22 443 50 98\r\n1 adres do korespondencji: ul. Franciszka Klimczaka 2. 02-797 Warszawa\r\n\r\nwilonow.worQum.warszawa.pl, ura.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 4 września 2026 r.\r\n\r\nImię i nazwisko\r\n\r\nTomasz Kuszłejko\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nBurmistrz Dzielnicy Wilanów\r\n\r\nm.st. Warszawy\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\n\r\nURZĄD DZIELNICY WILANÓW za pośrednictwem\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW Przewodniczącego Rady\r\n04 -09- 2026 Dzielnicy Wilanów\r\nm.st. Warszawy\r\nWPŁYNĘŁO\r\nL. dZ. .411-.1.... (\r\nPOJPIS 2.4.2... opona z anta aaa aza aaa annaa Interpelacja nr dO\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy Wilanów m.st.\r\nWarszawy przedkładam interpelację w sprawie Parku pokoleń i jego okolic.\r\n\r\nzwracam się z uprzejmą prośbą o wskazanie kiedy mieszkańcy mogą liczyć na swojega rodzaju\r\nrewitalizację Parku Pokoleń. Stan wyposażenia tego miejsca pozostawia wiele do życzenia. Miejsce to\r\n\r\nZdjęcie 1: Zdjęcie jednej z ławek, które wskazuje na zły stan wyposażenia\r\n\r\nwymaga odświeżenia i postawienia nowych ławek, koszy na odpadki. Przydałoby się również\r\n\r\ndokonanie miejscowych poprawek w drodze (tam gdzie najczęściej występuje błoto i zastoiny wody.\r\n\n\nJednocześnie proszę o wyjaśnienie, czy podmiot, który dopuścił się zimą wycinki częściowo na terenie\r\npublicznym, bez zgody na takie działanie (o czym informowano mnie uprzednio gdy prosiłem o\r\nsprawdzenie) poniósł jakieś konsekwencje. Czy Urząd podjął rozmowy dot. rekompensaty za\r\ndokonanie samowolnych wycinek na terenie miejskim? Czy można liczyć na zadośćuczynienie za to\r\n\r\ndziałanie? Może podmiot ten mógłby dołożyć się do rewitalizacji wyposażenia Parku pokaleń oraz ew.\r\n\r\nprac pielęgnacyjnych, czy nasadzeń?\r\n\r\nZdjęcie nr 2. Lubiana przez mieszkańców droga w kierunku zachodnim, w okolicy której dokonano zimą\r\n\r\nnielegalnych wycinek\r\n\r\nKorzystając z okazji proszę o przedstawienie koncepcji funkcjonowania tego miejsca w\r\nprzyszłości. Mam na myśli presję inwestycyjną w tej okolicy. Jak Urząd zamierza chronić ten cenny\r\nfragment terenów zieleni, lub podjąć działania o jego poszerzenie (czy podjęto np. rozmowy o przejęciu\r\nsąsiedniej działki na zasadzie zamiany — np. w odniesieniu do działki nr 172). Jak ma być zabezpieczone\r\nprzed presją inwestycyjną zlokalizowane nieopodal miejsce pamięci, które znajduje się na prywatnym\r\ngruncie? Czy istnieje szansa na zachowanie jego charakteru?\r\n\r\nProszę o podjęcie tych spraw i działań służących mieszkańcom.\r\n\r\n2/2",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.83,
+"tresc_odpowiedzi": "ze\r\n\r\nZastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22 443 50 03,faks 22 443 50 04\r\nej wilanow.sekretariatQ©um.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 2025 -09- 16\r\nUD-XV-WOR.0003.10.2026.PKO\r\n\r\nPani Tomasz Kuszłejko\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 410 dot. Parku Pokoleń i jego okolic.\r\n\r\nw odpowiedzi na ww. interpelację z 4 września 2026 r. uprzejmie informuję, że wskazany\r\nobiekt, w celu uzyskania spójności przestrzennej z otoczeniem, po konsultacji\r\n\r\nz Panem jako autorem projektu do ówczesnego Budżetu Partycypacyjnego, został\r\nzagospodarowany w stylu rustykalnym, tj. m.in. z zastosowaniem wyposażenia wykonanego\r\nz materiałów naturalnych. Jedną z cech charakterystycznych takich rozwiązań jest krótszy\r\nokres żywotności wprowadzanych elementów małej architektury, który w tym przypadku\r\ntrwa już od roku 2019, tj. powstania przedmiotowego obiektu. Dotychczas przeprowadzono\r\ndwa remonty generalne całego wyposażenia (ostatni w roku ubiegłym) oraz liczne jego\r\nnaprawy, w tym modernizacje istniejącej górki, w ramach bieżącego utrzymania wyposażenia\r\nbędącego w gestii Dzielnicy Wilanów m.st. Warszawy. Ewaluacja przedmiotowego obiektu,\r\nktórą objęty jest cały teren zarządzany przez tut. Urząd, wskazuje na postępujący stopień\r\nzużycia poszczególnych elementów wyposażenia, przybliżając do momentu podjęcia działań\r\nzwiązanych z gruntowną modernizacją obiektu, która planowana jest w dalszej perspektywie\r\nczasowej. Spowodowane jest to licznymi czynnikami determinującymi ostateczne urządzenie\r\nterenu, który wymaga całkowitego przeprojektowania względem rozwiązań obecnych,\r\nrównież z uwagi na fakt, iż nieruchomości sąsiednie podlegają konsekwentnej zabudowie\r\nniekorespondującej z obecnym zagospodarowaniem i przy jednoczesnym braku powierzchnia\r\nbiologicznie czynnej, która została już wykorzystana w całości.\r\n\r\nOdnośnie do dokonanej wycinki uprzejmie informuję, że w wyniku pilnej interwencji tut.\r\nUrzędu sprawa została zgłoszona do wszystkich właściwych organów, w kompetencjach\r\nktórych znajduje się prowadzenie spraw związanych w tym przypadku z potencjalnym\r\nnaruszeniem przepisów Kodeksu Cywilnego - Komenda Policji (prowadzenie prac na terenie\r\nmiejskim bez zgody właściciela) oraz Ustawy o ochronie przyrody — Regionalna Dyrekcja\r\nOchrony Środowiska w Warszawie (niszczenie siedlisk) i Urząd Marszałkowski Województwa\r\nMazowieckiego w Warszawie (nielegalna wycinka). Obecnie sprawy te są w toku.\r\n\r\nJednocześnie informuję, że nie były prowadzone żadne rozmowy o możliwym pozyskaniu do\r\nzasobu m.st. Warszawy którejkolwiek z działek położonych w rejonie tzw. Parku Pokoleń,\r\n\r\ncelem powiększenia jego-obszaraszawy\r\n\r\nĄD DZI Y WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\n17 -09- 2026\r\n\r\nWPŁYNĘŁO\r\n\r\npodpis ....",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Franciszka Klimczaka",
+"numer": "2"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Aleja Wilanowska"
+},
+{
+"rodzaj": "adres",
+"ulica": "Rondo Legii Warszawa",
+"numer": "4"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Urząd Dzielnicy Wilanów"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Urząd Miasta Stołecznego Warszawy"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "80ced191f7a6",
+"lokalizacje": [
+{
+"nazwa": "Franciszka Klimczaka 2",
+"lat": 52.164609,
+"lon": 21.082653,
+"precyzja": "adres",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Aleja Wilanowska",
+"lat": 52.174892,
+"lon": 21.044947,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Rondo Legii Warszawa",
+"lat": 52.251758,
+"lon": 20.937894,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Urząd Miasta Stołecznego Warszawy",
+"lat": 52.243149,
+"lon": 21.000903,
+"precyzja": "obiekt",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście",
+"Wilanów"
+],
+"obszary": [
+"Śródmieście",
+"Wilanów"
+]
 },
 {
 "typ": "interpelacja",
