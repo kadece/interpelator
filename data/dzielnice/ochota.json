@@ -14902,7 +14902,71 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "kallaur-urszula-interpelacja-nr-245",
-"updated": "2026-12-18T03:26:57"
+"updated": "2026-12-21T12:18:03",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/245.pdf/f37ae0f7-8b41-8aa0-03fa-63eb2677a761?t=1745394440993",
+"pdf_pismo_nazwa": "245.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/245+-+przekazanie.pdf/b5ece583-cc5a-d001-a3ed-87b1f717a1c5?t=1746614306647",
+"pdf_odpowiedz_nazwa": "245+-+przekazanie.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/245.docx/06977f21-960f-c3af-469e-09e54feb050b?t=1745394450553",
+"radni": [
+"Kałłaur Urszula"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.84,
+"tresc": "Warszawa, 18 kwietnia 2025 r.\nUrszula Kałłaur\nRadna Dzielnicy Ochota m.st. Warszawy\nAnna Folta\nRadna Dzielnicy Śródmieście m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.73.2025.ALA (245)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani Sylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nPan Aleksander Ferens\nBurmistrz Dzielnicy Śródmieście\nm.st. Warszawy\nza pośrednictwem\nPana Marcina Rolnika\nPrzewodniczącego Rady Dzielnicy\nŚródmieście m.st. Warszawy\nINTERPELACJA / ZAPYTANIE\nW sprawie: opóźnień w kursowaniu autobusu 127\nOpis: W ostatnim czasie zauważyłyśmy duże opóźnienia w kursowaniu autobusu 127. Autobus ten regularnie nabiera nawet kilkunastominutowych opóźnień przy wyjeździe z pętli przy ulicy Browarnej. Dotychczas ten problem nie występował, znana była natomiast opóźnień wynikających z korkowania się ulicy Niemcewicza. Dotychczas nie rzutowało to kwestię punktualnego odjazdu z ulicy Browarnej.\n\nAutobus linii 127 łączy Ursus z Ochotą i Śródmieściem i ma ważne znaczenie m.in dla studentów i studentek podróżujących tą linią do Biblioteki Uniwersyteckiej na Powiślu. W celu zapewnienia przewidywalności i punktualności komunikacji miejskiej prosimy o wyjaśnienie sprawy.\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy:\nProszę o wyjaśnienie przyczyn opóźnień w kursowaniu autobusu 127;\nProszę o przedstawienie kroków, które powinny zostać podjęte w celu przywrócenia punktualnego kursowania tego autobusu.\n/-/ Urszula Kałłaur\n/-/ Anna Flota",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.8,
+"tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 03\r\n\r\nochota.sekretariat2Qum.warszawa.pl, um.warszawa.pl, ochota.um.worszawa.pl\r\n\r\nZnak sprawy: UD-V-WOR.0003.73.2025.MGU (245)\r\n\r\nW sprawie: interpelacji nr 73.\r\n\r\noto, \"ak 2\r\n\r\nWarszawa, 30 kwietnia 2025 r.\r\n\r\nPani\r\n\r\nKatarzyna Strzegowska\r\nDyrektor\r\n\r\nZarządu Transportu Miejskiego\r\n\r\nw załączeniu przesyłam interpelację Pani Urszuli Kałłaur Radnej Dzielnicy Ochota m.st. Warszawy oraz\r\n\r\nPani Anny Folta Radnej Dzielnicy Śródmieście m.st. Warszawy w sprawie opóźnień w kursowaniu\r\n\r\nautobusu 127\r\n\r\nUprzejmie proszę o przygotowanie odpowiedzi zgodnie z procedurą odpowiadania na interpelacje\r\n\r\ni zapytania Radnych Dzielnic m.st. Warszawy oraz przesłanie jej drogą elektroniczną na adres\r\n\r\nochota.wirQum.warszawa.pl.\r\n\r\nOsoba do kontaktu: Marcin Turek, m.turekQ um.warszawa.pl, nr tel.: 22 443 98 08, adres do\r\n\r\nkorespondencji: ul. Grójecka 17A, 02-021 Warszawa.\r\n\r\nDo wiadomości:\r\nPani Urszula Kałłaur Radna Dzielnicy Ochota m.st. Warszawy\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy.",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Browarna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Juliana Ursyna Niemcewicza"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Biblioteka Uniwersytecka"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "7c06266f99a2",
+"lokalizacje": [
+{
+"nazwa": "Browarna",
+"lat": 52.241292,
+"lon": 21.021945,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Juliana Ursyna Niemcewicza",
+"lat": 52.221206,
+"lon": 20.984444,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Biblioteka Uniwersytecka",
+"lat": 52.242658,
+"lon": 21.025083,
+"precyzja": "obiekt",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "zapytanie",
@@ -14914,7 +14978,54 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "grupa-radnych-zapytanie-nr-244",
-"updated": "2026-12-18T03:26:58"
+"updated": "2026-12-21T12:19:42",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/244.pdf/e3ea7653-3959-e331-7503-8fbdc08fc8b5?t=1744884660387",
+"pdf_pismo_nazwa": "244.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/0/244+-+odpowied%C5%BA+%281%29.pdf/238cf5b9-f729-060d-0019-7d3d30b36840?t=1746020368831",
+"pdf_odpowiedz_nazwa": "244+-+odpowiedź+(1).pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/244.docx/e4eddbb6-ef1f-7d0a-f26a-70306b82b76a?t=1744884667875",
+"radni": [
+"Mróz Sylwia Nowakowska Magdalena"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.77,
+"tresc": "Warszawa, 16.04.2025 r.\nSylwia Mróz\nMagdalena Nowakowska\nRadne Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.72.2025.ALA (244)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nINTERPELACJA / ZAPYTANIE\n\nW sprawie: zabezpieczenia punktu leczenia lewometadonem w Przychodni Rejonowo-Specjalistycznej przy ul. Stanisława Skarżyńskiego 1\nOpis: W związku z otwarciem z dniem 01 kwietnia 2025 r. w Przychodni Rejonowo-Specjalistycznej przy ul. Stanisława Skarżyńskiego 1 Poradni Terapii Uzależnień - Leczenie Substytucyjne, w której będzie wydawany dla celów leczniczych lewometadon, zwracamy się z uprzejmą prośbą o informację w jaki sposób Biuro Bezpieczeństwa i Zarządzania Kryzysowego Urzędu m.st. Warszawy będzie zabezpieczać w oparciu o służby miejskie proces wydawania roztworu doustnego?\nWiemy, że preparat będzie wydawany od poniedziałku do piątku w godzinach 8:00 - 16:00, a w soboty i niedziele w godzinach 7:00 - 11:00. \nW powyższej sprawie zwracamy się do Zarządu Dzielnicy Ochota m.st. Warszawy:\no przeprowadzenie kompleksowej diagnozy bezpieczeństwa podejmującej współpracę z miastem oraz jednostkami zajmującymi się profilaktyką uzależnień na szerszą skalę, w celu konieczności zapewnienia skutecznej oraz zrównoważonej polityki w zakresie leczenia lewometadonem w dzielnicy Ochota m.st. Warszawy oraz odpowiedzi na zapytanie.\n/-/ Sylwia Mróz\n/-/ Magdalena Nowakowska",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.77,
+"tresc_odpowiedzi": "i\r\nwe Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A. 02-021 Warszawa. tel. 22 443 96 01, faks 223254700\r\nochota.sekretariatQum.warszawa.pl. um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa, ) kwietnia 2025 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.72.2025.ALA (244)\r\nPani\r\n——T | Sylwia Mróz\r\ns | Przewodnicząca Rady\r\n\r\nDzielnicy Ochota m.st. Warszawy\r\n\r\n|\r\nRo |. egaarići | Pani\r\n| Magdalena Nowakowska\r\naj =z—— Wiceprzewodnicząca Rady\r\n\r\nDzielnicy Ochota m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na zapytanie nr 244\r\n\r\nodpowiadając na zapytanie w sprawie zabezpieczenia punktu leczenia lewometadonem w Przychodni\r\nRejonowo — Specjalistycznej przy ul. Stanisława Skarżyńskiego 1 z informacji uzyskanych ze Stołecznego\r\nCentrum Bezpieczeństwa Urzędu m.st. Warszawy wynika, że podmiotami odpowiedzialnymi za\r\nzapewnienie bezpieczeństwa i porządku publicznego jest Policja i Straż Miejska m.st. Warszawy, które\r\nbędą podejmować działania zgodnie z posiadanymi kompetencjami oraz będą reagować między innymi\r\nna wpływające zgłoszenia od mieszkańców.\r\n\r\nBURMISTRZ\r\nDZIELNI SG M.ST. WARSZAWY\r\n\r\nPiotr Krasnodębski",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Stanisława Skarżyńskiego",
+"numer": "1"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Przychodnia Rejonowo-Specjalistyczna"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "900251a729c5",
+"lokalizacje": [
+{
+"nazwa": "Stanisława Skarżyńskiego 1",
+"lat": 52.209679,
+"lon": 20.973736,
+"precyzja": "adres",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ochota"
+],
+"obszary": [
+"Ochota"
+]
 },
 {
 "typ": "interpelacja",
@@ -14926,7 +15037,39 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "jonczyk-jerzy-interpelacja-nr-243",
-"updated": "2026-12-18T03:26:58"
+"updated": "2026-12-21T12:19:26",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/243.pdf/92ea523a-72f6-7231-eab3-06f336d43e55?t=1744884550225",
+"pdf_pismo_nazwa": "243.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/243+-+przekazanie.pdf/d12cb26c-3f0d-e8ad-b705-2a8850a989c6?t=1746537247477",
+"pdf_odpowiedz_nazwa": "243+-+przekazanie.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/243.docx/630d9cbc-9e03-08be-a740-fd8dd41bcd0b?t=1744884558485",
+"radni": [
+"Jończyk Jerzy"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.92,
+"tresc": "Warszawa, 16.04.2024\nJerzy Jończyk\nRadny Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.71.2025.ALA (243)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani\nSylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nINTERPELACJA\nW sprawie: Sygnalizacji świetlnej na przejściach dla pieszych na pl. Narutowicza\nOpis: Mieszkańcy zwracają uwagę na problemem sygnalizacji świetlnej na pl. Narutowicza: pewien czas temu został skrócony czas trwania światła zielonego dla pieszych - dotyczy to przejścia przy aptece Słoneczna, oraz przy bibliotece na pl. Narutowicza.\nBiorąc pod uwagę priorytet, jaki powinien być nadany komunikacji pieszej, dotyczącej najmniej chronionych uczestników ruchu, należy zapewnić im możliwość sprawnego korzystania z przejścia, nawet kosztem chwilowego obniżenia przepustowości skrzyżowania dla samochodów.\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy:\nO zwrócenie się do Biura Zarządzania Ruchem Drogowym w sprawie zmian w ustawieniach sygnalizacji świetlnej ułatwiające pieszym korzystanie ze wskazanych przejść.\n/-/ Jerzy Jończyk",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.74,
+"tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Ochota Miasta Stołecznego Warszawy\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22.443 96 03\r\n\r\nochota.sekretariat2Qum.warszowo.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\nWarszawa,k kwietnia 2025 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.71.2025.ALA\r\n(02.MTU.UD-V-WIR)\r\n\r\nJARSZ | Pan\r\na raenórał Tamśs Dombi\r\nA. | Dyrektor\r\nUŻ\r\n023 Drogowym\r\n\r\n| 2025 -05- Ua | | Biura Zarządzania Ruchem\r\nJ\r\n| | |\r\nUrzędu m.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 243.\r\n\r\nw załączeniu przesyłam interpelację nr 243 Pana Jerzego Jończyka Radnego Dzielnicy Ochota\r\nm.st. Warszawy w sprawie sygnalizacji świetlnej na przejściach dla pieszych na pl. Narutowicza.\r\n\r\nUprzejmie proszę o przygotowanie odpowiedzi zgodnie z procedurą odpowiadania na interpelacje\r\ni zapytania Radnych Dzielnic m.st. Warszawy i przesłanie jej drogą elektroniczną na adres\r\n\r\nochota.wodQum.warszawa.pl\r\n\r\nOsoba do kontaktu: Marcin Turek, m.turek©um.warszawa.pl, nr tel.: 22 443 98 08, adres do\r\nkorespondencji: ul. Grójecka 17A, 02-021 Warszawa.\r\n\r\nDo wiadomości:\r\n1. Wydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy.\r\n2. Pan Jerzy Jończyk Radny Dzielnicy Ochota m.st. Warszawy.\r\nSTARSZY INSPEKTOR\r\n\r\nW WYDZIALE INFRASTRUKTURY\r\nDLA DZIEJĄAC( OCHOTA\r\nPa\r\n\r\nM Turek h t ia",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Gabriela Narutowicza"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "747aee3475db",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"ulica Gabriela Narutowicza nie leży w Warszawie"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "nierozpoznane",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -14938,7 +15081,55 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "kallaur-urszula-interpelacja-nr-242",
-"updated": "2026-12-18T03:26:58"
+"updated": "2026-12-21T12:20:28",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/242.pdf/8338176f-4a45-ed58-9890-874c994e7dce?t=1744878927807",
+"pdf_pismo_nazwa": "242.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/242+-+przekazanie.pdf/692324f6-be43-c6b3-8d00-175d3321c4d8?t=1745326367932",
+"pdf_odpowiedz_nazwa": "242+-+przekazanie.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/242.docx/7181f82d-fd12-fddb-6895-9076e570163e?t=1744878938630",
+"radni": [
+"Kałłaur Urszula"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc": "Warszawa, 15 kwietnia 2025 r.\nUrszula Kałłaur\nRadna Dzielnicy Ochota m.st. Warszawy\nZnak sprawy:\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani Sylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nINTERPELACJA / ZAPYTANIE\nW sprawie: zamkniętej pływalni w Domu Studenckim Akademik\nOpis: Dom Studencki Politechniki Warszawskiej Akademik, który znajduje się Przy Placu Narutowicza to dobrze znany symbol Starej Ochoty i przykład architektury przedwojennej. Budynek ten, wzniesiony w latach 20 XX wieku, poza zapewnianiem funkcji mieszkaniowej dla studentów i studentek, dysponuje lokalami usługowymi oraz przestrzeniami przeznaczonymi na realizację funkcji sportowych. Projektowanie przestrzeni mieszkaniowych w taki sposób, by umożliwiały zaspokojenie różnych potrzeb życiowych człowieka i jego rozwój to myśl, która zanika we współczesnym budownictwie, a która świadczy o jego wysokiej jakości. Akademik  to zintegrowane osiedle mieszkaniowe (ang. mixed-use development), w obrębie którego, zgodnie z założeniem, można było skorzystać z usług mieszkaniowych, zdrowotnych i rekreacyjnych. Z tej przyczyny w podziemiach budynku zaprojektowano m.in pływalnię, która według moich informacji, jest obecnie nieczynna.\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy z wnioskiem o udzielenie informacji o:\nstanie technicznym pływalni znajdującej się w DS Akademik.\nprzyczynach zamknięcia pływalni.\nplanach związanych z potencjalnym otwarciem pływalni.\nszacowanych kosztach remontu pływalni\ndostępności pływalni dla osób spoza Akademika w czasach, gdy nie była ona zamknięta.\n/-/ Urszula Kałłaur",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.72,
+"tresc_odpowiedzi": "Ki\r\njo Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A, 02-021 Warszawa. tel. 22 443 96 01,faks 22 325 47 00\r\nochota.sekretariatQum.warszawa.pl. um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa, A) kwietnia 2025 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.70.2024.ALA (242)\r\n\r\nPani\r\nAREA — Dorota Sobol\r\n; aa p\" Zastępca kierownika\r\n\r\n| Zespołu Domów Studenckich\r\n\r\n| ĄHNSE\r\n\r\n| 2025 -04- 2 2 Politechniki Warszawskiej\r\nW sprawie: interpelacji nr 242 U\r\n\r\n» 4 A\r\n\r\n4 RZROPA cz. Kieo naj\r\n\r\nw załączeniu przesyłam interpelację Pani Urszuli Kałłaur Radnej Dzielnicy Ochota m.st. Warszawy,\r\nw sprawie zamkniętej pływalni w Domu Studenckim Politechniki Warszawskiej „Akademik”.\r\n\r\nUprzejmie proszę o przygotowanie odpowiedzi i przesłanie jej drogą elektroniczną na adres\r\nochota.wodQ©um.warszawa.pl.\r\n\r\nOsoba do kontaktu: Piotr Stępień, p.stepienQum.warszawa.pl, tel. +48224439609, adres do\r\nkorespondencji: ul. Grójecka 17A, 02-021 Warszawa.\r\n\r\nBURMISTRZ\r\nDZIELNICY OCHOTA M.ST. WARSZA\r\n\r\n——\r\n\r\nPiotr Krasnodębski\r\n\r\nDo wiadomości:\r\n1. Pani Urszula Kałłaur, Radna Dzielnicy Ochota m.st. Warszawy,\r\n2. Wydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy.",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Gabriela Narutowicza"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Politechnika Warszawska"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "15c78f1ba430",
+"lokalizacje": [
+{
+"nazwa": "Politechnika Warszawska",
+"lat": 52.220187,
+"lon": 21.009208,
+"precyzja": "obiekt",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [
+"ulica Gabriela Narutowicza nie leży w Warszawie"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+]
 },
 {
 "typ": "zapytanie",
@@ -14950,7 +15141,67 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "stegienka-dorota-zapytanie-nr-241",
-"updated": "2026-12-18T03:26:58"
+"updated": "2026-12-21T12:24:15",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/241.pdf/2ab6b564-dcbd-db21-9925-9f1ecf958de8?t=1744787364567",
+"pdf_pismo_nazwa": "241.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/241+-+odpowied%C5%BA.pdf/ded47fd2-5b1c-e5c3-c524-e9f04e795395?t=1745848198273",
+"pdf_odpowiedz_nazwa": "241+-+odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/241.docx/5232cbdc-0350-19e3-92d4-01ff6e6cdceb?t=1744787374911",
+"radni": [
+"Stegienka Dorota"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.85,
+"tresc": "Warszawa, 15.04.2025 r\nDorota Stegienka\nRadna Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.69.2025.ALA (241)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani Sylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nINTERPELACJA / ZAPYTANIE\nW sprawie: niekompletnej odpowiedzi na zapytanie nr 225\nOpis: Kolejny raz po terminie otrzymałam odpowiedź na zapytanie nr 225 i niestety nie wyczerpuje ona wszystkich pytań i tematów w nim przedstawionych. W mojej ocenie w znacznej części jest to odpowiedź niestety o niczym. Nie dotyka ona odpowiedzi na to co najistotniejsze było w moim zapytaniu i być może zaważy na przyszłym funkcjonowaniu placówek i instytucji znajdujących się w budynku przy ul. Grójeckiej 109. Na wszystkich komisjach i spotkaniach bardzo dużo opowiada się o zmianach w bibliotece, jej funkcjonalności, pięknych wnętrzach, wycieczkach do innych placówek czy lokalizacjach zastępczych. Niestety mam wrażenie, że szeroko omijany jest problem znalezienia lokalizacji dla Domu Dziennego Pobytu z Ochotą, MALu oraz w szczególności Środowiskowego Domu Samopomocy pod Skrzydłami. Szczególnie dla ostatniego z wymienionego podmiotu przeniesienie do właściwego miejsca ma ogromne znaczenie a być może dla tej instytucji jest to być albo nie być. Z pewnością remont jednego z większych budynków w zasobie dzielnicy jest bardzo ważny, ale zdecydowanie ważniejsi są w tym procesie ludzie. Związani z miejscem, zintegrowani z lokalną społecznością, często w kryzysach, w procesie leczenia czy terapii. Dla tych podmiotów ważna jest zarówno lokalizacja jak i dostosowanie obiektów. W przypadku ŚDS równie ważne są koszty utrzymania nowych pomieszczeń. O ile Zarząd będzie mógł wspomóc w tej kwestii OPS czy OKO to już w przypadku dofinansowania ŚDS będzie to niemożliwe. Chyba nikt nie chciałby sytuacji, że dzielnica wyremontuje budynek a dany podmiot nie przetrwa jego remontu. Ciężko uwierzyć, że planowana tak poważna inwestycja, z rozstrzygniętym postepowaniem na dokumentację, przyjętym harmonogramem działań nie ma zabezpieczonych odpowiedniej wielkości pomieszczeń zastępczych, które z pewnością będą wymagały remontu i dostosowania.\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy: o uzupełnienie wszystkich odpowiedzi z zapytania 225. Ze szczególnym uwzględnieniem podmiotów wskazanych w opisie.\n/-/ Dorota Stegienka",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.78,
+"tresc_odpowiedzi": "w\r\n+ Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 01, faks 22 325 47 00\r\nochota.sekretariatQum.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa, kwietnia 2025 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.69.2025.ALA (242)\r\n\r\n| Pani\r\nDorota Stegienka\r\n\r\noo\r\n\r\nRadna Dzielnicy Ochota\r\n4 | m.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na zapytanie nr 69\r\n\r\nSZWED | Gui Peueochu! 1ęc QL\r\n\r\nodpowiadając na Pani zapytanie w sprawie uzupełnienia odpowiedzi na zapytanie nr 69 informuję, że\r\nUrząd Dzielnicy Ochota m.st. Warszawy intensywnie poszukuje właściwych lokali zastępczych na czas\r\nremontu budynku przy ul. Grójecka 109.\r\n\r\nWybór tych lokali, a przede wszystkim lokalu w którym SDŚ typu A „Pod Skrzydłami” mógłby\r\nrealizować swoje zadania podczas remontu jest wyzwaniem dla Urzędu Dzielnicy Ochota, gdyż\r\nznalezienie zastępczego lokalu o powierzchni około 400 mkw. i spełniającego standardy regulowane\r\nRozporządzeniem Ministra Pracy i Polityki Społecznej z 9 grudnia 2010 r. w sprawie środowiskowych\r\ndomów samopomocy jest bardzo trudne.\r\n\r\nObecnie prowadzone jest postępowanie ws. wykonania dokumentacji projektowo — kosztorysowej\r\ntermomodernizacji budynku przy ul. Grójeckiej 109 i dopiero po jego przyjęciu możliwe będzie\r\nprzyjęcie harmonogramu robót i planu przemieszczenia obecnych użytkowników do innych lokali.\r\n\r\n_ Rz z\r\n\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy.\r\n\r\nDo wiadomości:",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Grójecka",
+"numer": "109"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Dom Dziennego Pobytu „Z Ochotą”"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Środowiskowy Dom Samopomocy"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "46f5ea2e9c64",
+"lokalizacje": [
+{
+"nazwa": "Grójecka 109",
+"lat": 52.206088,
+"lon": 20.973275,
+"precyzja": "adres",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Środowiskowy Dom Samopomocy",
+"lat": 52.260203,
+"lon": 20.986433,
+"precyzja": "obiekt",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ochota",
+"Żoliborz"
+],
+"obszary": [
+"Ochota",
+"Żoliborz"
+]
 },
 {
 "typ": "interpelacja",
@@ -14962,7 +15213,49 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "jonczyk-jerzy-interpelacja-nr-240",
-"updated": "2026-12-18T03:26:58"
+"updated": "2026-12-21T12:25:30",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/240.pdf/94332dde-2d87-0edf-8d31-12ff3bee0bb2?t=1744787118038",
+"pdf_pismo_nazwa": "240.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/0/240+-+odpowied%C5%BA.pdf/edee2555-e220-5e80-14a4-debe542e0aeb?t=1746019974095",
+"pdf_odpowiedz_nazwa": "240+-+odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/240.docx/3f6feb30-bf1d-8fbd-08b2-018b53e76ac9?t=1744787127144",
+"radni": [
+"Jończyk Jerzy"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.88,
+"tresc": "Warszawa, 14.04.2025\nJerzy Jończyk\nRadny Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.68.2025.ALA (240)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani\nSylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nINTERPELACJA\nW sprawie: prac ogrodniczych wykonywanych na zlecenie Zakładu Gospodarowania Nieruchomościami\nOpis: Duże poruszenie mieszkańców wzbudzają prace ogrodnicze podejmowane na zlecenie Zakładu Gospodarowania Nieruchomościami Dzielnicy Ochota. Ostatnio dotyczyło to podwórka przy ul. Kopińskiej, gdzie mieszkańcy sami zadbali o swoje zielone otoczenie, jednak efekty ich pracy zostały w ostatnim czasie zniszczone (załączam zdjęcia przekazane mi przez mieszkańców) - wycięto róże, krzewy, zdemontowano pergolę. Dzielnica Ochota z jednej strony zachęca mieszkańców do zaangażowania na rzecz lokalnej zieleni, z drugiej - w niektórych przypadkach - niweczy efekty ich wysiłków. W tym przypadku dotyczyło to zarówno nasadzeń, jak i elementów małej architektury.\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy:\nO zwrócenie się do Zakładu Gospodarowania Nieruchomościami Dzielnicy Ochota o konsultowanie każdorazowo zmian dotyczących zieleni, szczególnie w sytuacji, w której mieszkańcy sami podejmują działania w tym obszarze. Należy także rozważyć zasadność podejmowania prac ogrodniczych na podwórkach zamkniętych dla osób niebędących mieszkańcami budynków otaczających dany teren - korzysta z niego relatywnie wąska grupa osób, a potrzeby na terenach ogólnodostępnych często nie są w wystarczającym stopniu zaspokajane.\n/-/ Jerzy Jończyk\n\nstan sprzed interwencji ZGN (rok 2024):\n\nstan po interwencji ZGN (2025):",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.78,
+"tresc_odpowiedzi": "z\r\na Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A. 02-021 Warszawa. tel. 22 443 96 01, faks 223254700\r\nochota.sekretariatQ©um.warszawa.pl. um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa, 2() kwietnia 2025 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.68.2025.ALA (240)\r\n\r\nVARSZ 1 | Pan\r\nŁA DZIELNICY OCHOTA | Jerzy Jończyk\r\nRadny Dzielnicy Ochota\r\n\r\nm.st. Warszawy\r\n\r\nw sprawie: odpowiedzi na interpelację nr 68\r\n\r\n— © (\r\n\r\nodpowiadając na Pana interpelację w sprawie prac ogrodniczych wykonywanych na zlecenie Zakładu\r\nGospodarowania Nieruchomościami, uprzejmie informuję, że do 31 stycznia 2025 r. teren był\r\nutrzymywany przez Wspólnotę Mieszkaniową przy ul. Kopińskiej 36A, na podstawie porozumienia\r\n\r\nz 22 kwietnia 2021 r., zawartego z m.st. Warszawa — Zakładem Gospodarowania Nieruchomościami\r\nw Dzielnicy Ochota.\r\n\r\nPorozumienie zostało wypowiedziane 21 października 2024 r. przez Zakład Gospodarowania\r\nNieruchomościami z uwagi na skargi właścicieli dotyczące kosztów utrzymania zieleni ponoszonych\r\n\r\nbez ich zgody oraz zajęcia części wspólnych budynku na przechowywanie sprzętu ogrodniczego.\r\n\r\nZakład Gospodarowania Nieruchomościami oraz Spółka GGKO - Zarządzanie Nieruchomościami\r\nSp.z.0.0. nie prowadziły żadnych prac ogrodniczych na wskazanym terenie. Sprawca usunięcia roślin i\r\npergoli pozostaje nieznany. Miasto potępia tego typu działania i wspiera wszelkie inicjatywy związane\r\nz dbałością o zieleń miejską.\r\n\r\n2 l NE CZEECZENNJ\r\n\r\n\"BURMISTRZ\r\nDZIELNICY OCHOTA M.ST. WARSZAWY\r\n\r\nTY\r\n\r\nDo wiadomości: Piotr Krasnodębski\r\n\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Kopińska"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "275e4f88244c",
+"lokalizacje": [
+{
+"nazwa": "Kopińska",
+"lat": 52.217485,
+"lon": 20.977396,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ochota"
+],
+"obszary": [
+"Ochota"
+]
 },
 {
 "typ": "interpelacja",
@@ -14974,7 +15267,81 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "kallaur-urszula-interpelacja-nr-239-1",
-"updated": "2026-12-18T03:26:58"
+"updated": "2026-12-21T12:26:23",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/239.pdf/dd4d2402-4bb0-9f39-f9c0-638fa2fd743b?t=1750148840896",
+"pdf_pismo_nazwa": "239.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/62543853/239+-+przekazanie.pdf/44b7dcf3-1083-0224-a149-bfe3cea5b10f?t=1750148887521",
+"pdf_odpowiedz_nazwa": "239+-+przekazanie.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/239.docx/c910334b-ee2c-c825-e3b2-148997276fa4?t=1750148861226",
+"radni": [
+"Kałłaur Urszula"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc": "Warszawa, 12 kwietnia 2025\nUrszula Kałłaur\nRadna Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.67.2025.ALA (239)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani Sylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nINTERPELACJA / ZAPYTANIE\nW sprawie: komunikacji zastępczej na Ochocie\nOpis: Nadchodzące miesiące to okres wielu remontów i utrudnień w kursowaniu komunikacji miejskiej na Ochocie. Tramwaje Warszawskie ogłosiły, że w okresie czerwiec - październik wyłączony zostanie ruch tramwajów na trasie Plac Narutowicza - P+R Aleja Krakowska. Mimo tak dużej zmiany, nie ogłoszono dotychczas planu funkcjonowania komunikacji zastępczej.\nW naszej dzielnicy prowadzone są też drobniejsze prace. Dla przykładu, remont torowiska na ulicy Nowowiejskiej w dniach 12-13 kwietnia również wymaga zorganizowania alternatywnych przejazdów. Linia Z15 uruchomiona na ten okres kursuje na trasie Plac Narutowicza - Nowowiejska. Tymczasem, dla wielu pasażerów i pasażerek z Ochoty linie 14 i 15 to kluczowy dojazd do stacji metra na Politechnice. Zakończenie trasy na przystanku Nowowiejska powoduje konieczność przejścia pieszo ok. 700 metrów, aby dostać się do najbliższej stacji metra. Z tego względu proponuję, aby w razie przyszłych ograniczeń w kursowaniu tramwajów wzdłuż ulicy Filtrowej komunikacja zastępcza kursowała do przystanku Metro Politechnika.\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy:\nProszę o udostępnienie informacji na temat planowanej komunikacji zastępczej w okresie zamknięcia torowiska tramwajowego na linii Plac Narutowicza - P+R Aleja Krakowska.\nNa przyszłość, w razie konieczności zamknięcia torowiska na Filtrowej uprzejmie proszę o zorganizowanie komunikacji zastępczej, która zamiast do ulicy Nowowiejskiej wydłuży kurs do stacji Metro Politechnika.\n/-/ Urszula Kałłaur",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.8,
+"tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 03\r\nochota.sekretariot2Qum warszawa.pl. um warszawa pl, ochota.um.warszawa.pl\r\n\r\nWarszawa, (kwietnia 2025 r.\r\nZnak sprawy: UD-V-WOR.0003.67.2025.ALA\r\n(.24MTU.UD-V-WiIR)\r\n\r\nPREM RNREEARKCNJCHEJĄ | Pani\r\n0ZSLUGI RADY DLA DZIELI Katarzyna Strzegowska\r\nDyrektor\r\nZarządu Transportu Miejskiego\r\n\r\n= Dotyczy: odpowiedzi na interpelację nr 239.\r\n\r\nJA kr\r\n\r\nw załączeniu przesyłam interpelacjęłir 239 Pani Urszuli Kałłaur Radnej Dzielnicy Ochota m.st. Warszawy w\r\nsprawie komunikacji zastępczej na Ochocie.\r\n\r\nUprzejmie proszę o przygotowanie odpowiedzi zgodnie z procedurą odpowiadania na interpelacje\r\ni zapytania Radnych Dzielnic m.st. Warszawy i przesłanie jej drogą elektroniczną na adres\r\nochota.wirQum.warszawa.pl.\r\n\r\nJednocześnie informuję, że termin udzielenia odpowiedzi upływa 25.04.2025 r.\r\n\r\nOsoba do kontaktu: Marcin Turek, m.turekQ© um.warszawa.pl, nr tel.: 22 443 98 08, adres\r\ndo korespondencji: ul. Grójecka 17A, 02-021 Warszawa.\r\n\r\nDo wiadomości:\r\n1. Wydział Obsługi Rady Dzielnicy Ochota m.st. Warszawy\r\n\r\n2. Wydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Gabriela Narutowicza"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Aleja Krakowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Nowowiejska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Filtrowa"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "97c2ab8c663b",
+"lokalizacje": [
+{
+"nazwa": "Aleja Krakowska",
+"lat": 52.179699,
+"lon": 20.947539,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Nowowiejska",
+"lat": 52.220019,
+"lon": 21.00884,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Filtrowa",
+"lat": 52.218957,
+"lon": 20.995988,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [
+"ulica Gabriela Narutowicza nie leży w Warszawie"
+],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ochota",
+"Śródmieście",
+"Włochy"
+],
+"obszary": [
+"Ochota",
+"Śródmieście",
+"Włochy"
+]
 },
 {
 "typ": "interpelacja",
@@ -14986,7 +15353,33 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "grupa-radnych-interpelacja-nr-238",
-"updated": "2026-12-18T03:26:58"
+"updated": "2026-12-21T12:28:42",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/238.pdf/c996182d-ced7-4772-c506-49b737ea6044?t=1744358959168",
+"pdf_pismo_nazwa": "238.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/238+-+przekazanie.pdf/4113662a-93bc-b2b9-9e95-58d1fc23cadc?t=1744636889537",
+"pdf_odpowiedz_nazwa": "238+-+przekazanie.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/238.docx/3c8f4bcb-23d6-1116-3189-f58fca2d453f?t=1744636905897",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/238+-+przekazanie.docx/fad163a0-81cc-4586-c520-ae104ed1e5a2?t=1749457647415",
+"radni": [
+"Domeradzka Magdalena Mróz Sylwia Poręba Mira Szwed Aleksandra Szymańska Anita Kaczprzak Nikodem"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.87,
+"tresc": "Warszawa, 10.04.2025 r.\nNikodem Kaczprzak\nMira Poręba\nAleksandra Szwed\nMagdalena Domeradzka\nAnita Szymańska\nSylwia Mróz\nRadny i Radne Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.………………….\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\n\nINTERPELACJA\nW sprawie: Punktów Obsługi Pasażera Zarządu Transportu Miejskiego na Ochocie\nOpis: Punkty Obsług Pasażera ZTM to nie tylko miejsce, w którym można załatwić sprawy związane z komunikacją miejską, ale także punkty wydawania Abonamentów Mieszkańca Strefy Płatnego Parkowania Niestrzeżonego. Z racji obowiązywania w całej dzielnicy Ochota SPPN, jak i struktury demograficznej naszej dzielnicy, w której znaczną grupę mieszkańców stanowią osoby starsze, konieczne w naszej opinii jest ponowne utworzenie POP ZTM działającego w naszej Dzielnicy. Ostatni Ochocki POP, znajdujący się w CH Blue City, został zamknięty z dniem 10.03.2025 r., co budzi nasze zdziwienie, biorąc pod uwagę jego popularność wśród mieszkańców Dzielnicy i nie tylko.\nW powyższej sprawie zwracamy się do Zarządu Dzielnicy Ochota m.st. Warszawy: O porozumienie się z Zarządem Transportu Miejskiego i jak najszybsze ponowne utworzenie Punktu Obsługi Pasażera na Ochocie oraz o podanie przyczyn zamknięcia dotychczasowych POP działających na terenie Ochoty, tj. punku na dw. Zachodnim oraz punktu w CH Blue City.\n………………………………………\nPodpisy radnych",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.83,
+"tresc_odpowiedzi": "Warszawa, 14 kwietnia 2025 r.\nZnak sprawy: UD-V-WOR.0003.66.2025.ALA (238)\nPani\nKatarzyna Strzegowska\nDyrektor\nZarządu Transportu Miejskiego\nDotyczy: odpowiedzi na interpelację nr 66/238\nw załączeniu przesyłam interpelację nr 66/238 Pani Sylwii Mróz Przewodniczącej Rady Dzielnicy Ochota m.st. Warszawy, Pana Nikodema Kaczprzaka, Pani Miry Poręby, Pani Aleksandry Szwed,\nPani Magdaleny Domeradzkiej oraz Pani Anity Szymańskiej Radnych Dzielnicy Ochota m.st. Warszawy\nw sprawie Punktów Obsługi Pasażera Zarządu Transportu Miejskiego na Ochocie.\nUprzejmie proszę o przygotowanie odpowiedzi zgodnie z procedurą odpowiadania na interpelacje\ni zapytania Radnych Dzielnic m.st. Warszawy i przesłanie jej drogą elektroniczną na adres ochota.wod@um.warszawa.pl\nJednocześnie informuję, że termin udzielenia odpowiedzi upływa 23.04.2025 r.\nOsoba do kontaktu: Piotr Stępień p.stepien@um.warszawa.pl , nr tel. 22 443 96 09,\nadres do korespondencji: ul. Grójecka 17A, 02-021 Warszawa.\n\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski\nDo wiadomości:\n1. Wydział Obsługi Rady Dzielnicy Ochota m.st. Warszawy",
+"lok_wzmianki": [],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "46297484a338",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -14998,7 +15391,33 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "stegienka-dorota-interpelacja-nr-237",
-"updated": "2026-12-18T03:26:58"
+"updated": "2026-12-21T12:29:34",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/237.pdf/fec81666-3664-5736-7440-3a9c167e30ad?t=1744284876292",
+"pdf_pismo_nazwa": "237.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/237+-+przekazanie.pdf/73116f36-640b-32c7-5d0e-53e9e06505e0?t=1744636855628",
+"pdf_odpowiedz_nazwa": "237+-+przekazanie.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/237.docx/3fc4e98d-d894-662b-463d-463504a22e56?t=1744284887019",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/237+-+przekazanie.docx/82914fd3-7f19-f8ee-edb7-4c4e5a91c34a?t=1749457618929",
+"radni": [
+"Stegienka Dorota"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.86,
+"tresc": "Warszawa, 09.04.2025\nDorota Stegienka\nRadna Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.65.2025.ALA (237)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani Sylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nINTERPELACJA / ZAPYTANIE\nW sprawie: Utworzenia/przywrócenia na Ochocie Punktu Obsługi Klienta ZTM.\nOpis: Do tej pory na Ochocie działały dwa punkty ZTM. Jeden w Blue City a drugi na Dworcu Zachodnim.  Z obserwacji i doświadczenia oba były oblegane. Odkąd Ochota jest objęta w całości strefą SPPN dostępność i dobra lokalizacja tych punktów szczególnie dla starszych Mieszkańców Ochoty jest bardzo ważna.\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy: z prośbą o wystąpienie do ZTM o przywrócenie w dogodnej lokalizacji Punktu Obsługi Klienta ZTM.\n/-/ Dorota Stegienka",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.81,
+"tresc_odpowiedzi": "Warszawa, 11 kwietnia 2025 r.\nZnak sprawy: UD-V-WOR.0003.65.2025.ALA (237)\nPani\nKatarzyna Strzegowska\nDyrektor\nZarządu Transportu Miejskiego\nDotyczy: odpowiedzi na interpelację nr 65/237\nW załączeniu przesyłam interpelację nr 65/237 Pani Doroty Stegienki Radnej Dzielnicy Ochota m.st. Warszawy w sprawie utworzenia/przywrócenia na Ochocie Punktu Obsługi Klienta ZTM.\n\nUprzejmie proszę o przygotowanie odpowiedzi zgodnie z procedurą odpowiadania na interpelacje\ni zapytania Radnych Dzielnic m.st. Warszawy i przesłanie jej drogą elektroniczną na adres ochota.wod@um.warszawa.pl.\n\nJednocześnie informuję, że termin udzielenia odpowiedzi upływa 22.04.2025 r.\n\nOsoba do kontaktu: Piotr Stępień p.stepien@um.warszawa.pl, nr tel. 22 443 96 09, adres\ndo korespondencji: ul. Grójecka 17A, 02-021 Warszawa.\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski\nDo wiadomości:\n1.Pani Dorota Stegienka Radna Dzielnicy Ochota m.st. Warszawy",
+"lok_wzmianki": [],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "dcef52abc02b",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -15010,7 +15429,32 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "stegienka-dorota-interpelacja-nr-236",
-"updated": "2026-12-18T03:26:58"
+"updated": "2026-12-21T12:42:59",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/236.pdf/404a3aba-8cc9-adb6-8a1a-c6c5e73b72f3?t=1744117150882",
+"pdf_pismo_nazwa": "236.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/236+-+odpowied%C5%BA.pdf/bf932eec-ceac-ac3d-3dd7-26eba0361697?t=1753350259970",
+"pdf_odpowiedz_nazwa": "236+-+odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/236.docx/6faaa1c3-a8c5-48f7-9c46-24c6e5c5fb77?t=1744117159726",
+"radni": [
+"Stegienka Dorota"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.83,
+"tresc": "Warszawa, 06.04.2025 r.\nDorota Stegienka\nRadna Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.64.2025.ALA (236)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani Sylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nINTERPELACJA / ZAPYTANIE\nW sprawie: Wpisania do miejskiego informatora dotyczącego tegorocznych obchodów rocznicy Powstania Warszawskiego wydarzeń upamiętniających bój pod Pęcicami.\nOpis: Bój pod Pęcicami i walka stoczona tam w dniu 2 sierpnia 1944 przez jednostki Armii Krajowej należące do IV Obwodu Ochota z wojskiem niemieckim w okresie Powstania Warszawskiego podobnie jak i upamiętnienie tego wydarzenia mają dla naszych Powstańców od lat szczególne znaczenie.  Zawsze wybrzmiewa, że Pęcice to kawałek Ochoty w Michałowicach. Każdego roku uczestniczymy w uroczystościach organizowanych przez Gminę Michałowice.  W imieniu środowiska IV Obwodu AK zostałam upoważniona m.in. do zadbania, aby podobnie jak w ubiegłym roku informacja o obchodach została umieszczona w miejskim informatorze. Zgodnie z informacją jaką uzyskałam z Gminy Michałowice tegoroczne uroczystości planowane są dokładnie w rocznicę bitwy to znaczy 2 sierpnia (w sobotę) a w uzgodnieniu z Księdzem Proboszczem program prawdopodobnie przedstawiać się będzie następująco:\n10.00- koncert w kościele\n11.00- msza święta\n12.00-przemarsz\n12.20- apel pamięci i składanie wieńców a następnie grochówka żołnierska.\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy: z prośbą, aby po uzgodnieniu z Gminą Michałowice i potwierdzeniu terminu i harmonogramu uroczystości wpisać je do miejskiego informatora spinającego tegoroczne obchody.\n/-/ Dorota Stegienka",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.74,
+"tresc_odpowiedzi": "+\r\n\r\ne\r\n\r\nTo Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 01, faks 22 32547 00\r\nochota.sekretariatQ©um.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa,|S kwietnia 2025 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.64.2025.ALA\r\n\r\nzm A Pani\r\n2025 -04- 15 Dorota Stegienka\r\n\r\nRadna Dzielnicy Ochota\r\n\r\nW sprawie: odpowiedzi na zapytanie 236\r\n> 4 LL LL\r\nGannA PM « RT. LDL LULGLQ\r\n\r\nodpowiadając na Pani interpelację w sprawie wpisania do miejskiego informatora dotyczącego\r\ntegorocznych obchodów rocznicy Powstania Warszawskiego wydarzeń upamiętniających bój pod\r\nPęcicami uprzejmie informuję, że kiedy tylko odpowiednie służby zbierać będą informacje do jego\r\nstworzenia zostaną dodane do niego uroczystości z 2 sierpnia 2025 roku. Oczywiście wraz ze\r\nwszystkimi innymi uroczystościami upamiętniającymi 81. rocznicy wybuchu Powstania\r\nWarszawskiego.\r\n\r\no pu\r\n\r\nBURMISI R\r\nDZIELNI M.ST. WARSZAWY\r\n\r\nman 4 -—— -\r\n\r\nPiotr Krasnodębski\r\n\r\nSprawę prowadzi: Grażyna Hodun, tel. 22443 96 79, ghodunQ© um.warszawa.pl",
+"lok_wzmianki": [],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "ffe4be99adbd",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
@@ -15022,7 +15466,62 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "stegienka-dorota-interpelacja-nr-235",
-"updated": "2026-12-18T03:26:58"
+"updated": "2026-12-21T12:46:42",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/235.pdf/be4ec64d-dba9-bfe7-1302-16367a158085?t=1743773096102",
+"pdf_pismo_nazwa": "235.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/235+-+informacja.pdf/653817c5-e598-d6da-41b0-7899940f9746?t=1744810321739",
+"pdf_odpowiedz_nazwa": "235+-+informacja.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/235.docx/02c7008b-0412-95fd-1909-210f779b7cb5?t=1743773105363",
+"radni": [
+"Stegienka Dorota"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.89,
+"tresc": "Warszawa, 04.04.2025\nDorota Stegienka\nRadna Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.63.2025.ALA (235)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani Sylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nINTERPELACJA / ZAPYTANIE\nW sprawie: podpalenia i odtworzenia placu zabaw w Parku przy ul. Korotyńskiego.\nOpis: W październiku 2024 roku w Parku Korotyńskiego podpalony został plac zabaw. Dość szybko pod różnymi postami pojawiły się wpisy Radnych, że uzyskali deklarację Zarządu o sprawnym jego wyremontowaniu. Mamy wiosnę, coraz cieplejsze dni i co za tym idzie coraz więcej pytań, kiedy zostanie odtworzone spalone miejsce? Dwa dni temu pod jednym z postów czytamy wpis Pani Burmistrz i Radnego Nikodema Kaczprzaka, że po rozmowie z Burmistrzem ,,informuje, że najdłużej zajmuje kwestia uzyskania odszkodowania” oraz Czekamy na informację od ubezpieczyciela”. Biorąc pod uwagę czas brzmi to niepokojąco.\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy: O udzielenie odpowiedzi na następujące pytania:\nCzy dokonano zgłoszenia szkody na Policję i do Ubezpieczyciela? Czy i kiedy zakończyło się postępowanie likwidacji szkody?\nCzy ubezpieczyciel wypłacił urzędowi odszkodowanie? Jeśli tak to, kiedy i w jakiej kwocie?\nCzy Wydział Ochrony Środowiska posiada już dokumentację na odtworzenie placu zabaw? Jakiej wysokości środki zostały zabezpieczone na ten cel?\nCzy rozpoczęto już procedurę wyłonienia wykonawcy?\n/-/ Dorota Stegienka=",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.74,
+"tresc_odpowiedzi": "sz\r\njo Zastępca Burmistrza Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A. 02-021 Warszawa, tel. 22 443 96 03\r\nochota.sekretariat2Qum.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa, 16 kwietnia 2025 r.\r\n\r\nY OCHOTA Pani\r\n\r\nDorota Stegienka\r\n\r\n2025 -04- | 6 Radna Dzielnicy\r\nOchota m.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na interpelację nr 63.\r\n\r\nJowon- fa  Komleee\r\n\r\nw związku z koniecznością głębszej analizy posiadanych dokumentów odpowiedź na Pani interpelację\r\nzostanie udzielona do 7 maja 2025 r.\r\n\r\nDo wiadomości:\r\n\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Zabawna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Władysława Korotyńskiego"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "57ef60ba1456",
+"lokalizacje": [
+{
+"nazwa": "Zabawna",
+"lat": 52.166236,
+"lon": 21.212957,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+},
+{
+"nazwa": "Władysława Korotyńskiego",
+"lat": 52.20129,
+"lon": 20.973259,
+"precyzja": "ulica",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ochota",
+"Wawer"
+],
+"obszary": [
+"Ochota",
+"Wawer"
+]
 },
 {
 "typ": "interpelacja",
@@ -15034,7 +15533,51 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "stegienka-dorota-interpelacja-nr-234",
-"updated": "2026-12-18T03:27:00"
+"updated": "2026-12-21T12:46:46",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/234.pdf/67efdc3c-4437-340e-9751-b9b035abca2b?t=1743772994798",
+"pdf_pismo_nazwa": "234.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/234+-+informacja.pdf/343e5d4f-a2c8-c825-2dc7-be2276590538?t=1744897954919",
+"pdf_odpowiedz_nazwa": "234+-+informacja.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/234.docx/214253cf-1f2a-3078-3d8c-e827668f15e3?t=1743773004550",
+"docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/234+-+informacja.docx/400854dd-4d4c-2979-e446-a98059ff565c?t=1749131320149",
+"radni": [
+"Stegienka Dorota"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.84,
+"tresc": "Warszawa, 04.04.2025 r.\nDorota Stegienka\nRadna Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.62.2025.ALA (234)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani Sylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nINTERPELACJA / ZAPYTANIE\nW sprawie: aktualizacji miejsc na ogłoszenia komitetów wyborczych\nOpis: Od 31 marca w budynku przy ulicy Hankiewicza 2 działa placówka oświatowa Ogniska Pracy Pozaszkolnej a na ogrodzeniu z każdym dniem przybywa plakatów wyborczych.\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy: Z zapytaniem czy płot przy ulicy Hankiewicza 2 nadal znajduje się w wykazie miejsc przeznaczonych na ogłoszenia komitetów wyborczych?  Jeśli tak, to czy urząd zamierza dokonać stosownej weryfikacji wykazu w związku z powstaniem w budynku placówki oświatowej?\n/-/ Dorota Stegienka",
+"ocr_odpowiedz_engine": "docx",
+"ocr_odpowiedz_quality": 0.77,
+"tresc_odpowiedzi": "Warszawa, 17 kwietnia 2025 r.\nZnak sprawy: UD-V-WOR.0003.62.2025.ALA (234)\nPani\nDorota Stegienka\nRadna Dzielnicy\nOchota m.st. Warszawy\nDotyczy: odpowiedzi interpelacji nr 62.\nW związku z koniecznością przeprowadzenia analizy prawnej statutu Ogniska Pracy Pozaszkolnej przy ul. Hankiewicza 2 udzielenie odpowiedzi na Pani interpelację nastąpi najpóźniej do 3 czerwca 2025 r.\n\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Stefana Kazimierza Hankiewicza",
+"numer": "2"
+}
+],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "91da2ddb2b5b",
+"lokalizacje": [
+{
+"nazwa": "Stefana Kazimierza Hankiewicza 2",
+"lat": 52.209123,
+"lon": 20.978648,
+"precyzja": "adres",
+"zrodlo": "slownik"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ochota"
+],
+"obszary": [
+"Ochota"
+]
 },
 {
 "typ": "interpelacja",
@@ -15046,7 +15589,32 @@
 "status": "udzielono",
 "data_udostepnienia": "2025-07-24",
 "slug": "stegienka-dorota-interpelacja-nr-233",
-"updated": "2026-12-18T03:27:00"
+"updated": "2026-12-21T12:46:53",
+"kadencja": "2024-2029",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/233.pdf/3602e01d-36e5-fa49-bf1b-02c622ae59a7?t=1743772834342",
+"pdf_pismo_nazwa": "233.pdf",
+"pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/48805/650176/233+-+odpowied%C5%BA.pdf/fa69c30d-3542-c6b0-0856-b797718fd240?t=1744810302593",
+"pdf_odpowiedz_nazwa": "233+-+odpowiedź.pdf",
+"docx_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/233.docx/d6a95c6b-a316-2bfc-7f16-dc1bf208ea48?t=1743772846455",
+"radni": [
+"Stegienka Dorota"
+],
+"ocr_engine": "docx",
+"ocr_quality": 0.84,
+"tresc": "Warszawa, 04.04.2025\nDorota Stegienka\nRadna Dzielnicy Ochota m.st. Warszawy\nZnak sprawy: UD-V-WOR.0003.61.2025.ALA (233)\nPan\nPiotr Krasnodębski\nBurmistrz Dzielnicy Ochota\nm.st. Warszawy\nza pośrednictwem\nPani Sylwii Mróz\nPrzewodniczącej Rady Dzielnicy Ochota m.st. Warszawy\nINTERPELACJA / ZAPYTANIE\nW sprawie:  utrzymania czystości i pielęgnacji  zieleni na terenach zieleni przyulicznej  i terenach parkowych.\nOpis: W ślad za toczącymi się różnymi dyskusjami, postami i zapytaniami  zwracam się z prośbą o udzielenie  Informacji   jaka firma/firmy  na dzień dzisiejszy zajmują  się utrzymaniem zieleni  oraz porządku na terenach zieleni  przyulicznej i terenach  parkowych?\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy:  Z prośbą o udzielenie odpowiedzi na powyższe pytania  i  udostępnienie umów wraz z załącznikami.\n/-/ Dorota Stegienka",
+"ocr_odpowiedz_engine": "tesseract",
+"ocr_odpowiedz_quality": 0.8,
+"tresc_odpowiedzi": "i\r\nje Zastępca Burmistrza Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A. 02-021 Warszawa, tel. 22 443 96 03\r\nochota.sekretariat2Qum.warszawa.pl. um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa, 16 kwietnia 2025 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.61.2025.ALA (233)\r\n\r\nPani\r\n\r\nDorota Stegienka\r\nRadna Dzielnicy\r\nOchota m.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na interpelację nr 61.\r\n\r\ndęzucam ow anim,\r\n\r\nodpowiadając na Pani interpelację w sprawie utrzymania czystości i pielęgnacji zieleni na terenach\r\nzieleni przyulicznej i terenach parkowych, informuję, że obecnie utrzymaniem zieleni oraz\r\nporządkami na terenach zieleni przyulicznej i terenach parkowych na terenie Dzielnicy Ochota m.st.\r\nWarszawy zajmują się:\r\n\r\n1. AGAdendron sp. zo.o., ul. Droga Hrabska 9, 05-090 Falenty Nowe;\r\n2. Spółdzielnia Socjalna Ochota, ul. Szczęśliwiecka 36, 02-353 Warszawa.\r\n\r\nDo wiadomości:\r\n\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
+"lok_wzmianki": [],
+"lok_wzmianki_zrodlo": "slownik",
+"lok_hash": "4fc8a4e6481a",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "interpelacja",
