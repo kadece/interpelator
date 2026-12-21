@@ -345,3 +345,19 @@ a { color: #1d4ed8; }
   .panel-head .brand { width: min(100%, 192px); margin: 0; }
   .panel-head .panel-toggle { top: clamp(14px, 6vw, 28px); }
 }
+
+/* ---------- styl daukszu.pl (płaski, niebieski) ---------- */
+:root { --accent: #0a72b7; --ink: #14202b; --muted: #5b6875; --line: #dde4ea; --bg: #edf1f4; }
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a, .link { color: #0a72b7; }
+#q, .field select, .field input, .item, .stats, .legend, .only-bez, .static-card,
+.chip, .site-nav-btn, .dz-btn, .panel-head .site-nav-btn { border-radius: 4px; }
+.tag, .pop-tags span, .club-tag { border-radius: 3px; }
+.legend, .tooltip { box-shadow: none; }
+.item:hover, .item.focus { background: #f3f8fc; }
+.dk-links { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 8px 0 4px; }
+.static-head .dk-links { justify-content: flex-start; }
+.dk-links a { font-size: 12px; font-weight: 600; text-decoration: none; color: #0a72b7;
+  border: 1.5px solid #0a72b7; border-radius: 4px; padding: 2px 9px; }
+.dk-links a:hover { background: #0a72b7; color: #fff; }
+.panel-head { border-top: 5px solid #0a72b7; }
