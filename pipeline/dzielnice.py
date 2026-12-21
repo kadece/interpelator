@@ -553,14 +553,18 @@ def _version() -> str:
     return digest.hexdigest()[:10]
 
 
-def _payload(nazwa: str, slug: str, documents: list) -> dict:
+def _payload(nazwa: str, slug: str, documents: list, gaz=None) -> dict:
+    from . import geo
     skroty = radni_dzielnice.skroty_klubow()
     meta = {p["nazwa"]: skroty.get(p["klub"], "")
             for p in radni_dzielnice.load_radni().get(slug) or []}
     meta = {k: v for k, v in meta.items() if v}
     docs = []
     for d in documents:
-        points = [[p["lat"], p["lon"]] for p in d.get("lokalizacje") or [] if p.get("lat") is not None]
+        locations = d.get("lokalizacje") or []
+        if gaz and locations:
+            locations = geo.verified_points(d, locations, gaz)
+        points = [[p["lat"], p["lon"]] for p in locations if p.get("lat") is not None]
         radni, leftover = radni_dzielnice.parse_radny((d.get("radny") or "").strip(), slug)
         record = {
             "id": d.get("id"), "typ": d.get("typ"), "numer": d.get("numer"),
@@ -586,7 +590,8 @@ def build(env, gaz_data=None) -> None:
     gaz_data (gazetteer) daje granica.geojson per dzielnica; bez niego strony dzialaja bez granicy."""
     if not DZIELNICE_PATH.exists():
         return
-    from . import build as city_build
+    from . import build as city_build, geo
+    gaz = geo.Gazetteer(gaz_data) if gaz_data else None
     site = config.load_site()
     strona = (site.get("adres") or "").rstrip("/")
     wersja = _version()
@@ -611,7 +616,7 @@ def build(env, gaz_data=None) -> None:
                 with open(out / "granica.geojson", "w", encoding="utf-8", newline="\n") as handle:
                     json.dump(granica, handle, ensure_ascii=False, separators=(",", ":"))
         with open(out / "dane.json", "w", encoding="utf-8", newline="\n") as handle:
-            json.dump(_payload(x["nazwa"], x["slug"], x["documents"]),
+            json.dump(_payload(x["nazwa"], x["slug"], x["documents"], gaz),
                       handle, ensure_ascii=False, indent=0)
         html = env.get_template("dzielnica.html").render(
             nazwa=x["nazwa"], slug=x["slug"], strona=strona, wersja=wersja)
