@@ -408,3 +408,42 @@ def test_locate_drops_letterhead_only_mentions(gaz):
     geo.locate(doc, gaz, use_llm=False)
     assert doc["lokalizacje"] == []
     assert doc["lokalizacja_status"] == "brak"
+
+
+def test_skarpa_is_not_warszawska():
+    from tests.conftest import FAKE
+    data = dict(FAKE, ulice={"Warszawska": [[[20.88, 52.19], [20.90, 52.19]]]})
+    gaz = geo.Gazetteer(data)
+    for kind, field in (("ulica", "ulica"), ("obszar", "nazwa"), ("obiekt", "nazwa")):
+        point, _ = geo.resolve_mention({"rodzaj": kind, field: "Skarpa Warszawska"}, gaz, "llm")
+        assert point is None
+    assert locate(gaz, "remont ul. Warszawskiej w Ursusie")["lokalizacje"][0]["nazwa"] == "Warszawska"
+    assert not locate(gaz, "parking przy metrze", "Do Warszawy ulicą Warszawską dojeżdżają kierowcy")["lokalizacje"]
+
+
+def test_ursus_and_ursynow_are_different(gaz):
+    points = [{"nazwa": "Urząd Dzielnicy Ursus", "lat": 52.2, "lon": 20.89},
+              {"nazwa": "Urząd Dzielnicy Ursynów", "lat": 52.15, "lon": 21.05}]
+    assert geo.verified_points({"temat": "Urząd Dzielnicy Ursynów"}, points, gaz) == points[1:]
+    assert geo.verified_points({"temat": "Ursus i Ursynów"}, points, gaz) == points
+
+
+def test_old_district_points_and_manual_override(gaz):
+    doc = {"dzielnica": "Ursus", "tresc": "Pl. Czerwca 1976 r. nr 1", "temat": "remont placu zabaw"}
+    pts = [{"nazwa": "Czerska 1", "lat": 52.2, "lon": 21.04},
+           {"nazwa": "Zabawna", "lat": 52.17, "lon": 21.16}]
+    assert not geo.verified_points(doc, pts, gaz)
+    assert geo.verified_points(dict(doc, lokalizacja_status="reczna"), pts, gaz) == pts
+    assert geo.verified_points(dict(doc, temat="remont ul. Czerskiej 1 i Zabawnej"), pts, gaz) == pts
+
+
+def test_local_object_requires_unique_match():
+    from tests.conftest import FAKE
+    def resolve(local_count):
+        local = {"nazwa": "Tężnia solankowa", "lat": 52.19, "lon": 20.88}
+        far = dict(local, lat=52.22, lon=21.16)
+        gaz = geo.Gazetteer(dict(FAKE, msi={"Ursus": FAKE["granica"]},
+                                 obiekty=[far] + [local] * local_count))
+        return geo.verified_points({"dzielnica": "Ursus"}, [far], gaz)
+    assert resolve(1)[0]["lon"] == 20.88
+    assert not resolve(2)

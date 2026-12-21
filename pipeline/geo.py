@@ -909,6 +909,9 @@ def resolve_mention(mention: dict, gaz: Gazetteer, source: str, exclude_msi=()):
     """Zwraca (punkt albo None, problem albo None)."""
     # model bywa niekonsekwentny: "skrzyżowanie"/"Skrzyzowanie" -> "skrzyzowanie"
     kind = normalize(mention.get("rodzaj") or "") or ("adres" if mention.get("numer") else "ulica")
+    # Skarpa Warszawska nie jest ani ulicą Warszawską, ani barem „Warszawska”.
+    if re.fullmatch(r"skarp\w* warszawsk\w*", normalize(mention.get("ulica") or mention.get("nazwa") or "")):
+        return None, "niejednoznaczny przebieg Skarpy Warszawskiej"
     street = gaz.match_street(mention["ulica"]) if mention.get("ulica") else None
     street2 = gaz.match_street(mention["ulica2"]) if mention.get("ulica2") else None
     label_street = gaz.streets[street]["nazwa"] if street else mention.get("ulica")
@@ -996,6 +999,63 @@ def text_hash(document: dict) -> str:
     return hashlib.sha1(raw.encode("utf-8")).hexdigest()[:12]
 
 
+# Niektóre etykiety obiektów OSM powtarzają się w wielu dzielnicach.
+# Dla obiektu lokalnego wymagamy jednej pasującej pozycji w granicach dzielnicy.
+def _local_object(gaz, district, key, source):
+    rings = next((rings for name, rings in gaz.msi if name == district), None)
+    if not rings:
+        return None
+    matches = [item for item in gaz.objects if item["klucz"] == key
+               and _point_in_rings(*item["xy"], rings)]
+    if len(matches) == 1:
+        item = matches[0]
+        return _point(item["xy"], item["nazwa"], "obiekt", source)
+    return None
+
+
+def verified_points(document, points, gaz):
+    """Weryfikacja również starszych punktów przy budowie stron dzielnic."""
+    if document.get("lokalizacja_status") == "reczna" or not points:
+        return points
+    district = document.get("dzielnica")
+    text = normalize((document.get("temat") or "") + "\n" + (document.get("tresc") or ""))
+    result = []
+    for point in points:
+        name = point.get("nazwa")
+        source = point.get("zrodlo", "slownik")
+        if name == "Warszawska" and re.search(r"\bdo warszawy ulic(?:a|y) warszawsk\w*\b", text):
+            # Wzmianka o dojeździe spoza miasta nie wskazuje ulicy w Ursusie.
+            if not re.search(r"\bursus\w*|\bul warszawsk\w*", text) and "warszawsk" not in normalize(document.get("temat") or ""):
+                continue
+        if name in ("Urząd Dzielnicy Ursus", "Urząd Dzielnicy Ursynów"):
+            if name.endswith("Ursus") and "ursynow" in text and "ursus" not in text:
+                continue
+            if name.endswith("Ursynów") and "ursus" in text and "ursynow" not in text:
+                continue
+        if district == "Ursus" and source == "slownik":
+            if name in ("Czerska 1", "Czerska") and "czersk" not in text:
+                continue
+            if name == "Warszawa 31" and not re.search(r"\b(?:poczta|urzad pocztowy) warszawa 31\b", text):
+                continue
+            if name == 'stary "Dzik"' and not re.search(r"\bstary dzik\b", text):
+                continue
+            if name == "Dom Kultur" and "brzesk" not in text and "prag" not in text:
+                continue
+            if name in ("Plac Miejski", "Miejska") and "wilanow" not in text and "ul miejsk" not in text:
+                continue
+            if name == "Zabawna" and "zabawn" not in text and re.search(r"\bplac\w* zabaw\b", text):
+                if "hasank" not in text:
+                    continue
+                point = _local_object(gaz, district, "hasanka", source)
+            if name == "Aleja Tysiąclecia" and re.search(r"\b(?:pl|plac\w*) tysiaclecia\b", text):
+                point = _local_object(gaz, district, "plac tysiaclecia", source)
+        if name == "Tężnia solankowa" and district == "Ursus" and "wawer" not in text:
+            point = _local_object(gaz, district, "teznia solankowa", source)
+        if point and not any((p.get("lat"), p.get("lon")) == (point.get("lat"), point.get("lon")) for p in result):
+            result.append(point)
+    return result
+
+
 def locate(document: dict, gaz: Gazetteer, *, use_llm: bool) -> None:
     """Uzupełnia lok_wzmianki (raz) i lokalizacje (za każdym razem)."""
     if document.get("lokalizacja_status") == "reczna":
@@ -1040,6 +1100,7 @@ def locate(document: dict, gaz: Gazetteer, *, use_llm: bool) -> None:
         if not duplicate:
             points.append(point)
     # obszar (osiedle) tylko wtedy, gdy nie ma nic dokładniejszego
+    points = verified_points(document, points, gaz)
     precise = [p for p in points if p["precyzja"] != "obszar"]
     document["lokalizacje"] = precise or points
     document["lokalizacja_problemy"] = problems
