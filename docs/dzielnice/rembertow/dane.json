@@ -1,7 +1,7 @@
 {
 "dzielnica": "Rembertów",
 "slug": "rembertow",
-"stan": "2026-12-22T11:34:29",
+"stan": "2026-12-22T13:23:02",
 "radni_meta": {
 "Chmielewska Marta": "KO",
 "Filipowicz Ewa": "KO",
@@ -3386,7 +3386,20 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/rembertow/-/interpelacja-nr-3",
-"pts": []
+"pts": [
+[
+52.259001,
+21.161876
+],
+[
+52.252973,
+21.163978
+],
+[
+52.243149,
+21.000903
+]
+]
 },
 {
 "id": "interpelacja-nr-2",
@@ -3400,7 +3413,12 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/rembertow/-/interpelacja-nr-2",
-"pts": []
+"pts": [
+[
+52.2589,
+21.16184
+]
+]
 },
 {
 "id": "interpelacja-nr-1",
@@ -3414,7 +3432,12 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/rembertow/-/interpelacja-nr-1",
-"pts": []
+"pts": [
+[
+52.258828,
+21.125015
+]
+]
 }
 ]
 }

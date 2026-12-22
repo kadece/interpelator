@@ -1,7 +1,7 @@
 {
 "dzielnica": "Wawer",
 "slug": "wawer",
-"stan": "2026-12-22T12:37:43",
+"stan": "2026-12-22T13:50:26",
 "radni_meta": {
 "Buczyńska Joanna Małgorzata": "KO",
 "Czerwonka Rafał": "RdW",
@@ -11565,7 +11565,12 @@
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zapytanie-nr-2",
-"pts": []
+"pts": [
+[
+52.229175,
+21.144337
+]
+]
 },
 {
 "id": "zapytanie-nr-1",
@@ -11579,7 +11584,16 @@
 "klub": "Razem dla Wawra",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/zapytanie-nr-1",
-"pts": []
+"pts": [
+[
+52.212993,
+21.159941
+],
+[
+52.223354,
+21.14961
+]
+]
 },
 {
 "id": "interpelacja-nr-4",
@@ -11635,7 +11649,12 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/wawer/-/interpelacja-nr-1",
-"pts": []
+"pts": [
+[
+52.199088,
+21.168723
+]
+]
 }
 ]
 }
