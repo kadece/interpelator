@@ -1,8 +1,8 @@
-# Do sprawdzenia (stan na 2026-12-21)
+# Do sprawdzenia (stan na 2026-12-28)
 
-Dokumentów: 2333 · na mapie: 1652 · bez miejsca: 636 · nierozpoznane: 45
+Dokumentów: 2334 · na mapie: 1653 · bez miejsca: 636 · nierozpoznane: 45
 
-Kluby: KO 696, Lewica-MJN 612, Lewica-Razem 279, PiS 747, inne 4
+Kluby: KO 696, Lewica-MJN 612, Lewica-Razem 279, PiS 748, inne 4
 
 Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `config/miejsca.yml`.
 
@@ -28,7 +28,7 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-1877](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1877) — pomnika gen. Józefa Hallera na Pl. Hallera. — nieznany obiekt: Plac Hallera
 - [interpelacja-1852](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1852) — zabezpieczeń przeciwpowodziowych w rejonie Potoku Służewieckiego. — nieznany obszar: rejon Potoku Służewieckiego
 - [interpelacja-1848](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1848) — możliwości "morsowania" w Wiśle w okresie letnim. — nieznany obiekt: Praska Plaża Miejska; nieznany obiekt: Plaża Saska
-- [interpelacja-1846](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1846) — możliwości utworzenia na terenie m.st. Warszawy pieszego szlaku edukacyjnego prowadzącego po skarpie warszawskiej. — nieznany obszar: Skarpie warszawskiej
+- [interpelacja-1846](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1846) — możliwości utworzenia na terenie m.st. Warszawy pieszego szlaku edukacyjnego prowadzącego po skarpie warszawskiej. — niejednoznaczny przebieg Skarpy Warszawskiej
 - [interpelacja-1843](https://bip.warszawa.pl/web/rada-warszawy/-/luczak-melania-interpelacja-nr-1843) — wglądu do protokołów zespołu ds.. Kompleksowego rozwiązania problemów związanych z użytkowaniem gruntu położonego przy u — nieznana ulica (spoza Warszawy?): Meriliego
 - [interpelacja-1814](https://bip.warszawa.pl/web/rada-warszawy/-/mazurek-piotr-pis-interpelacja-nr-1814) — zagrożenia dla życia i zdrowia mieszkańców spowodowanego przez dziki. — nieznany obszar: osiedla mieszkaniowe; nieznany obszar: dzielnice mieszkaniowe
 - [interpelacja-1653](https://bip.warszawa.pl/web/rada-warszawy/-/kowalczyk-damian-interpelacja-nr-1653) — uruchomienia od kwietnia 2026 r. systemu monitoringu tablic rejestracyjnych w SCT w Warszawie. — nieznany obszar: Strefa Czystego Transportu
@@ -90,7 +90,7 @@ Poprawki wpisuj w `overrides.yml` (pole `lokalizacje`) albo dopisz miejsce do `c
 - [interpelacja-1847](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1847) — nieznany obiekt: Pałac Saski; nieznany obszar: Ogrodzie Saskim
 - [interpelacja-1849](https://bip.warszawa.pl/web/rada-warszawy/-/mencwel-jan-interpelacja-nr-1849) — nieznany obszar: Gassy
 - [interpelacja-1842](https://bip.warszawa.pl/web/rada-warszawy/-/zablocki-wojciech-interpelacja-nr-1842) — nieznany obszar: Żoliborz Artystyczny
-- [interpelacja-1840](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1840) — nieznany obszar: rów Wolickiego
+- [interpelacja-1840](https://bip.warszawa.pl/web/rada-warszawy/-/szczepanska-marta-interpelacja-nr-1840) — nieznany obszar: rów Wolickiego; niejednoznaczny przebieg Skarpy Warszawskiej
 - [interpelacja-1838](https://bip.warszawa.pl/web/rada-warszawy/-/ziolo-puzuk-karolina-interpelacja-nr-1838) — nieznany obiekt: mostek na Wilanówce
 - [interpelacja-1806](https://bip.warszawa.pl/web/rada-warszawy/-/diduszko-zyglewska-agata-interpelacja-nr-1806) — nieznany obiekt: Pomnik Poległych Niepokonanych
 - [interpelacja-1777](https://bip.warszawa.pl/web/rada-warszawy/-/binkowski-maciej-interpelacja-nr-1777) — nieznany obiekt: wiadukt trasy Prymasa Tysiąclecia
