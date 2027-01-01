@@ -1,6 +1,10 @@
 # Próba Mistrala w GitHub Actions
 
-Workflow **Interpelator - proba Mistrala** ma wyłącznie ręczny wyzwalacz.
+Workflow **Interpelator - proba Mistrala** nie ma harmonogramu. Można uruchomić go ręcznie w Actions. Dodatkowy
+jednorazowy wyzwalacz jest ograniczony do znacznika
+`reports/start-mistral-trial-2027-01.json` na gałęzi
+`codex/start-mistral-trial-2027-01-1000` zapisanego przez właściciela
+`kadece` po pomiarze limitu.
 W ustawieniach repozytorium należy skonfigurować sekret Actions
 `MISTRAL_API_KEY`. Nie należy wprowadzać klucza ani danych rozliczeniowych
 do pliku, polecenia, logu czy publicznego opisu uruchomienia.
