@@ -1,7 +1,7 @@
 {
 "dzielnica": "Ursus",
 "slug": "ursus",
-"stan": "2026-12-22T13:53:55",
+"stan": "2027-01-01T07:13:12",
 "radni_meta": {
 "Bąkowski Karol": "BiZU",
 "Cegiełka Krzysztof": "SOwU",
@@ -30,6 +30,74 @@
 },
 "dokumenty": [
 {
+"id": "grupa-radnych-interpelacja-nr-652",
+"typ": "interpelacja",
+"numer": 652,
+"data": "2026-12-17",
+"temat": "pilnej weryfikacji planowanych zmian funkcjonowania komunikacji miejskiej w Dzielnicy Ursus po uruchomieniu nowych stacji metra, w tym obsługi linii 716 i 177 oraz zapewnienia połączeń pomiędzy osiedlami Szamoty, Gołąbki i Niedźwiadek",
+"radni": [
+"Chmielewski Adam",
+"Cegiełka Krzysztof",
+"Dilis Paweł",
+"Kraśniewicz Dariusz",
+"Krzemień Wiesław"
+],
+"klub": "Stowarzyszenie Obywatelskie w Ursusie",
+"status": "nie udzielono",
+"url": "https://bip.warszawa.pl/web/ursus/-/grupa-radnych-interpelacja-nr-652",
+"pts": [
+[
+52.192005,
+20.869483
+],
+[
+52.194403,
+20.867753
+],
+[
+52.200841,
+20.86897
+],
+[
+52.217036,
+20.886218
+]
+]
+},
+{
+"id": "faliszewski-robert-interpelacja-nr-651",
+"typ": "interpelacja",
+"numer": 651,
+"data": "2026-12-09",
+"temat": "zniesienia zakazu parkowania i wyznaczenia miejsc postojowych przy ul. Gen. Kazimierza Sosnkowskiego 8",
+"radni": [
+"Faliszewski Robert"
+],
+"klub": "Koalicja Obywatelska",
+"status": "nie udzielono",
+"url": "https://bip.warszawa.pl/web/ursus/-/faliszewski-robert-interpelacja-nr-651",
+"pts": []
+},
+{
+"id": "bakowski-karol-zapytanie-nr-270",
+"typ": "zapytanie",
+"numer": 270,
+"data": "2026-12-04",
+"temat": "stanu własności fragmentów drogi ulicy Żywieckiej",
+"radni": [
+"Bąkowski Karol"
+],
+"klub": "Bezpieczny i Zielony Ursus",
+"status": "udzielono",
+"url": "https://bip.warszawa.pl/web/ursus/-/bakowski-karol-zapytanie-nr-270",
+"pts": [
+[
+52.185028,
+20.907462
+]
+]
+},
+{
 "id": "dratkiewicz-stanislaw-interpelacja-nr-650",
 "typ": "interpelacja",
 "numer": 650,
@@ -57,6 +125,76 @@
 20.910118
 ]
 ]
+},
+{
+"id": "smereczynski-pawel-zapytanie-nr-269",
+"typ": "zapytanie",
+"numer": 269,
+"data": "2026-12-03",
+"temat": "ul. Ryżowej",
+"radni": [
+"Smereczyński Paweł"
+],
+"klub": "Prawo i Sprawiedliwość",
+"status": "nie udzielono",
+"url": "https://bip.warszawa.pl/web/ursus/-/smereczynski-pawel-zapytanie-nr-269",
+"pts": []
+},
+{
+"id": "dilis-pawel-zapytanie-nr-268",
+"typ": "zapytanie",
+"numer": 268,
+"data": "2026-12-03",
+"temat": "funkcjonowania nocnej i świątecznej opieki lekarskiej w Dzielnicy Ursus",
+"radni": [
+"Dilis Paweł"
+],
+"klub": "Stowarzyszenie Obywatelskie w Ursusie",
+"status": "nie udzielono",
+"url": "https://bip.warszawa.pl/web/ursus/-/dilis-pawel-zapytanie-nr-268",
+"pts": []
+},
+{
+"id": "krasniewicz-dariusz-zapytanie-nr-267",
+"typ": "zapytanie",
+"numer": 267,
+"data": "2026-12-03",
+"temat": "wyznaczenia Szkoły Podstawowej nr 11 jako punkt schronienia",
+"radni": [
+"Kraśniewicz Dariusz"
+],
+"klub": "Stowarzyszenie Obywatelskie w Ursusie",
+"status": "udzielono",
+"url": "https://bip.warszawa.pl/web/ursus/-/krasniewicz-dariusz-zapytanie-nr-267",
+"pts": []
+},
+{
+"id": "kurzynska-magdalena-zapytanie-nr-266",
+"typ": "zapytanie",
+"numer": 266,
+"data": "2026-12-03",
+"temat": "wykonania dodatkowego oświetlenie na rondzie J. Cierlickiego oraz Kruszynki",
+"radni": [
+"Kurzyńska Magdalena"
+],
+"klub": "Koalicja Obywatelska",
+"status": "nie udzielono",
+"url": "https://bip.warszawa.pl/web/ursus/-/kurzynska-magdalena-zapytanie-nr-266",
+"pts": []
+},
+{
+"id": "kurzynska-magdalena-zapytanie-nr-265",
+"typ": "zapytanie",
+"numer": 265,
+"data": "2026-12-03",
+"temat": "remontu ul. Kadłubka od ul. Zielonej Gęsi do ul. Konotopskiej",
+"radni": [
+"Kurzyńska Magdalena"
+],
+"klub": "Koalicja Obywatelska",
+"status": "udzielono",
+"url": "https://bip.warszawa.pl/web/ursus/-/kurzynska-magdalena-zapytanie-nr-265",
+"pts": []
 },
 {
 "id": "sowinska-karolina-interpelacja-nr-649",
@@ -130,6 +268,25 @@
 [
 52.191629,
 20.907605
+]
+]
+},
+{
+"id": "daukszewicz-krzysztof-zapytanie-nr-264",
+"typ": "zapytanie",
+"numer": 264,
+"data": "2026-12-02",
+"temat": "uzupełnienia drobnym żwirkiem pustych miejsc i uzupełnienia nasadzeń roślin w pasie zieleni przy ul. Habicha 18",
+"radni": [
+"Daukszewicz Krzysztof"
+],
+"klub": "Bezpieczny i Zielony Ursus",
+"status": "udzielono",
+"url": "https://bip.warszawa.pl/web/ursus/-/daukszewicz-krzysztof-zapytanie-nr-264",
+"pts": [
+[
+52.205231,
+20.880577
 ]
 ]
 },
