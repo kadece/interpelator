@@ -3092,7 +3092,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-05",
 "slug": "ziemianska-klaudia-interpelacja-nr-482",
-"updated": "2026-12-20T09:46:18",
+"updated": "2027-01-02T10:19:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+482.2026.pdf/dd2031dd-0b1c-1d22-7e11-7ec57086ef54?t=1789549967646",
 "pdf_pismo_nazwa": "Interpelacja+nr+482.2026.pdf",
@@ -3109,30 +3109,20 @@
 "tresc_odpowiedzi": "Gs\r\na Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy\r\n\r\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\r\nzoliborz.sekretariatQum.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\r\n\r\nWarszawa, 15 września 2026 r.\r\nZnak sprawy: UD-XVIII-WOR.0003.14.2026.\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\n\r\nUrzad Dzielnicy Żoliborz\r\nWydział Obsługi Rady Dzielnicy Pan\r\n\r\nŁukasz Puchalski\r\n\r\nH 2026 -09- 25 Dyrektor Zarządu Dróg Miejskich\r\nS ul. Chmielna 120\r\n00-801 Warszawa\r\nLAZIO IE\r\nPORI SS kawek W AA GA R taaa\r\n\r\nDotyczy: interpelacji nr 482/2026\r\n\r\n) ZEN\r\n= anie Jo,\r\n\r\nw załączeniu przesyłam w celu f»zpatrzenia zgodnie z właściwością interpelację nr 482/2026 Radnej\r\nDzielnicy Żoliborz m.st. Warszawy Pani Klaudii Ziemiańskiej w sprawie sygnalizacji świetlnej na\r\n\r\nul. Broniewskiego przy ul. Braci Załuskich. Ulica Broniewskiego jest drogą powiatową zarządzaną\r\n\r\ni utrzymywaną przez Zarząd Dróg Miejskich.\r\n\r\nUprzejmie proszę o zajęcie stanowiska i udzielenie odpowiedzi z powołaniem się na numer\r\ninterpelacji.\r\n\r\nKLD „b\r\nZałączniki: s a\r\nInterpelacja nr 482/2026\r\n[RURWĘTRZA\r\nSAN OLIĄORĄ sf. WARSZAWY\r\n„MAĆ\r\nasź Mielcarz\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Klaudia Ziemiańska Radna Dzielnicy Żoliborz m.st. Warszawy\r\n2. Wydział Obsługi Rady Dzielnicy\r\n\r\n3. Wydział Organizacyjny dla Dzielnicy\r\n\r\n4.aa.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Władysława Broniewskiego"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Braci Załuskich"
+"rodzaj": "skrzyzowanie",
+"ulica": "Broniewskiego",
+"ulica2": "Braci Załuskich"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c69ff7867c20",
 "lokalizacje": [
 {
-"nazwa": "Władysława Broniewskiego",
-"lat": 52.268026,
-"lon": 20.959191,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Braci Załuskich",
-"lat": 52.268319,
-"lon": 20.968527,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Władysława Broniewskiego / Braci Załuskich",
+"lat": 52.265205,
+"lon": 20.968902,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3140,13 +3130,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
 "Żoliborz"
 ],
 "obszary": [
-"Bielany",
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Żoliborz zwraca się z prośbą o przekazanie odpowiedzi na złożoną 21 maja 2026 roku interpelację dotyczącą sygnalizacji świetlnej przy przejściu dla pieszych na skrzyżowaniu ul. Broniewskiego z ul. Braci Załuskich. Pyta o aktualny status sprawy oraz możliwości i terminu podjęcia działań.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich przekazał interpelację do Prezesa Zarządu Tramwaje Warszawskie Sp. z o.o. w celu udzielenia odpowiedzi. Obecnie oczekuje się na stanowisko tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3158,7 +3149,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-28",
 "slug": "grupa-radnych-interpelacja-nr-481",
-"updated": "2026-12-20T09:48:36",
+"updated": "2027-01-02T10:20:05+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+481.2026.pdf/b1d41d07-0e5c-42db-92eb-58e0dec7b8cb?t=1789466531620",
 "pdf_pismo_nazwa": "interpelacja+nr+481.2026.pdf",
@@ -3177,10 +3168,10 @@
 {
 "rodzaj": "skrzyzowanie",
 "ulica": "Filarecka",
-"ulica2": "Juliusza Słowackiego"
+"ulica2": "Słowackiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6b626dd6f080",
 "lokalizacje": [
 {
@@ -3188,7 +3179,7 @@
 "lat": 52.269588,
 "lon": 20.982906,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3200,7 +3191,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnoszą o poprawę oznakowania miejsca ruchu rowerowego i pieszego przy skrzyżowaniu ul. Filareckiej i ul. Słowackiego oraz analizę podobnych miejsc na terenie dzielnicy. Proszą o rozważenie dodatkowego oznakowania poziomego i/lub pionowego, które zwiększyłoby czytelność organizacji ruchu i poprawiło bezpieczeństwo uczestników ruchu.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich przekazał sprawę do rozpatrzenia, wskazując, że miejsce znajduje się w pasie drogowym ul. Słowackiego zarządzanym przez ten organ.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3212,7 +3206,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-09",
 "slug": "smoczny-konrad-interpelacja-nr-476",
-"updated": "2026-12-20T09:46:31",
+"updated": "2027-01-02T10:19:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+476.2026.pdf/9299177b-de65-f00b-6685-bfabecb61699?t=1788856415979",
 "pdf_pismo_nazwa": "Interpelacja+nr+476.2026.pdf",
@@ -3230,22 +3224,25 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Juliusza Słowackiego"
+"ulica": "Słowackiego"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Urzędnicza"
+"rodzaj": "skrzyzowanie",
+"ulica": "Słowackiego",
+"ulica2": "Urzędniczej"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Stanisława Szczepanowskiego"
+"rodzaj": "skrzyzowanie",
+"ulica": "Słowackiego",
+"ulica2": "Szczepanowskiego"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Akademia Pożarnicza"
+"ulica": "Słowackiego",
+"nazwa": "Skwer Newerlego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "351073d49027",
 "lokalizacje": [
 {
@@ -3253,28 +3250,21 @@
 "lat": 52.272083,
 "lon": 20.97155,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urzędnicza",
-"lat": 52.271998,
-"lon": 20.976435,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Juliusza Słowackiego / Urzędnicza",
+"lat": 52.271248,
+"lon": 20.976367,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Stanisława Szczepanowskiego",
-"lat": 52.271091,
-"lon": 20.978386,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Akademia Pożarnicza",
-"lat": 52.272215,
-"lon": 20.977247,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Juliusza Słowackiego / Stanisława Szczepanowskiego",
+"lat": 52.270671,
+"lon": 20.978131,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3286,7 +3276,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz wnioskuje o poprawę bezpieczeństwa pieszych na ścieżce rowerowej wzdłuż ul. Słowackiego (rejon ul. Urzędniczej, ul. Szczepanowskiego i Skweru Newerlego). Prosi o odnowienie pasów/zebr na przejściach dla pieszych oraz wykonanie oznakowania poziomego w postaci napisów „ZWOLNIJ” lub piktogramów ostrzegawczych.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich poinformował, że sprawa została przekazana do rozpatrzenia zgodnie z właściwością.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3298,7 +3291,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-11",
 "slug": "smoczny-konrad-interpelacja-nr-475",
-"updated": "2026-12-20T09:47:29",
+"updated": "2027-01-02T10:20:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+475.2026.pdf/9b6f3b0f-8a5f-68ce-899c-b5a103b641f1?t=1788856297258",
 "pdf_pismo_nazwa": "Interpelacja+nr+475.2026.pdf",
@@ -3316,10 +3309,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Słowackiego",
+"numer": "5",
 "nazwa": "Urząd Dzielnicy Żoliborz"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fa5146015bf9",
 "lokalizacje": [
 {
@@ -3327,7 +3322,7 @@
 "lat": 52.270069,
 "lon": 20.9833,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3339,7 +3334,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o rozważenie uruchomienia pilotażowego programu dostosowanej obsługi mieszkańców neuroatypowych w Urzędzie Dzielnicy Żoliborz, w tym utworzenie „okienka spokojnej obsługi” z indywidualnym podejściem, ograniczeniem bodźców i prostszym językiem. Pyta również o przykłady podobnych rozwiązań w innych samorządach oraz analizy potrzeb osób neuroatypowych korzystających z usług urzędu.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Żoliborz informuje, że Urząd stosuje już indywidualne podejście do mieszkańców, w tym możliwość rezerwacji wizyt, obsługę w oddzielnym pomieszczeniu na życzenie oraz szkolenia pracowników w zakresie obsługi osób ze szczególnymi potrzebami. Obecne standardy i elastyczne rozwiązania uznaje za wystarczające, nie przewidując uprzywilejowania konkretnych grup.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

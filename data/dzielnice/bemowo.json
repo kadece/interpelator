@@ -6956,7 +6956,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-13",
 "slug": "grupa-radnych-interpelacja-nr-1028",
-"updated": "2026-12-20T09:43:42",
+"updated": "2027-01-02T10:19:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1028.pdf/4d88c3a1-58d9-770d-c13c-ad6f5b537bc1?t=1788935429509",
 "pdf_pismo_nazwa": "Interpelacja+1028.pdf",
@@ -6973,42 +6973,25 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQ©um.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nZastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa,\r\n\r\nWEW/7688/2026/UD-I-WID-A 2026 -09- 2 5\r\nOOOO\r\nPani\r\nzm | buka. NCYJ Monika Ślusarczyk\r\nUŃWDZIAŁ OBSŁUGI RADY A\r\nDLA DZIELNICY BEMOWO Marek Lipiński\r\nWpłynęło | 2026 -09- 25 -9- Radni Dzielnicy Bemowo\r\nm.st Warszawy\r\nza pośrednictwem\r\nPrzewodniczącego Rady\r\nDzielnicy Bemowo m.st.\r\n2026 -09- 218 Warszawy\r\nDotyczy: interpelacji nr 1028 |. 2 V)\r\nKG oawnm TAuisytewo sola\r\n\r\nPaństwa interpelację nr 1028 w sprawie zapewnienia odpowiedniej nośności stropu\r\nplanowanego tunelu trasy S7 w rejonie ul. Księcia Bolesława i ul. Powstańców Śląskich\r\nprzesłałem do Generalnej Dyrekcji Dróg Krajowych i Autostrad w celu uzyskania informacji\r\nw przedmiotowej sprawie.\r\n\r\nPo otrzymaniu niezbędnych danych udzielę Państwu szczegółowej odpowiedzi.\r\n\r\nOsoba do kontaktu: Wojciech Olesiejuk, wolesiejukQum.warszawa.pl, telefon: 22-443-76-69,\r\nWydział Inwestycji dla Dzielnicy Bemowo, bemowo.WIDQum.warszawa.pl,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Księcia Bolesława"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Powstańców Śląskich"
+"rodzaj": "skrzyzowanie",
+"ulica": "Księcia Bolesława",
+"ulica2": "Powstańców Śląskich"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4d0082a456af",
-"lokalizacje": [
-{
-"nazwa": "Księcia Bolesława",
-"lat": 52.252789,
-"lon": 20.934037,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Powstańców Śląskich",
-"lat": 52.244272,
-"lon": 20.912267,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Księcia Bolesława / Powstańców Śląskich"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Bemowo"
-],
-"obszary": [
-"Bemowo"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radni Dzielnicy Bemowo zwracają się z interpelacją dotyczącą zapewnienia odpowiedniej nośności stropu planowanego tunelu trasy S7 w rejonie ul. Księcia Bolesława i ul. Powstańców Śląskich. Wnioskują o uwzględnienie rezerwy nośności, która umożliwi elastyczne zagospodarowanie terenu nad tunelem w przyszłości.",
+"podsumowanie_odpowiedz": "Została przekazana do Generalnej Dyrekcji Dróg Krajowych i Autostrad w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7020,7 +7003,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-30",
 "slug": "slusarczyk-monika-interpelacja-nr-1027",
-"updated": "2026-12-20T09:38:37",
+"updated": "2027-01-02T10:19:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1027.pdf/03686095-34ec-19cb-5af9-5c389529b4b2?t=1788934877498",
 "pdf_pismo_nazwa": "Interpelacja+1027.pdf",
@@ -7037,31 +7020,26 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nul. Powstańców Śląskich 70. 01-381 Warszawa. tel. 22 443 75 52.faks 22325 40 01\r\nbemowo.sekretariatQum.warszawa.pl. um.warszawa.pl. bemowo.um.warszawa.pl\r\n\r\nWEW/7806/2026/UD-I-WOŚ-B\r\n\r\n2026 -09- 2 2\r\nOOOO WWW\r\nG RSZAWY Pani\r\nURZĄD MIASTA STOŁECZNEGO WARSZAW 6\r\npo dg, Monka uszy\r\nka BOW Radna Dzielnicy Bemowo\r\n„st Warszawy\r\nWpłyn SNUJE 2 -2- MIES\r\nDZIELNICY BEMOWO M.ST. WARSZAWY Przewodniczącego Rady\r\nDzielnicy Bemowo m.st. Warszawy\r\nJarosław Dąbrowski\r\nDotyczy: interpelacji nr 1027 2026 -09- 8\r\n\r\nSzanowna Pani,\r\n\r\nPani interpelację nr 1027 w sprawie organizacji na terenie Dzielnicy Bemowo wydarzenia „Adoptuj\r\nWarszawiaka” oraz promocji adopcji zwierząt ze Schroniska na Paluchu przesłałem do Schroniska na\r\nPaluchu w celu uzyskania informacji w przedmiotowej sprawie.\r\n\r\nPo otrzymaniu niezbędnych danych udzielę Pani szczegółowej odpowiedzi.\r\n\r\nOsoba do kontaktu: Ewa Roszczyńska, eroszczynskaQum.warszawa.pl, telefon: tel. 22 443-78-24,\r\nadres do korespondencji: Urząd Dzielnicy Bemowo m. st. Warszawy, ul. Powstańców Śląskich 70,\r\n01-381 Warszawa, ADE: AE:PL-56681-77278-JBSGA-13, ePUAP: /UMSTWarszawa/SkrytkaESP.\r\n\r\nZ wyrazami szacunku\r\n\r\nDZIELNICY BEYPYD M.ST. WARSZAWY",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Schronisko na Paluchu"
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "15c99a45dd18",
-"lokalizacje": [
-{
-"nazwa": "Schronisko na Paluchu",
-"lat": 52.157021,
-"lon": 20.96218,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Włochy"
+"dzielnice_tekst": [
+"Bemowo"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Włochy"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Bemowo wnioskuje o możliwość zorganizowania na terenie dzielnicy wydarzenia adopcyjnego „Adoptuj Warszawiaka” we współpracy ze Schroniskiem na Paluchu, które umożliwiłoby mieszkańcom bezpośrednie spotkanie z przedstawicielami schroniska, poznanie zwierząt do adopcji oraz edukację w zakresie odpowiedzialnej opieki nad zwierzętami.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo przekazał interpelację do Schroniska na Paluchu w celu uzyskania informacji niezbędnych do udzielenia odpowiedzi. Po otrzymaniu danych udzielona zostanie szczegółowa odpowiedź.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7073,7 +7051,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "slusarczyk-monika-interpelacja-nr-1026",
-"updated": "2026-12-20T09:38:58",
+"updated": "2027-01-02T10:19:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1026+%281%29.pdf/e2c3f1c0-62ed-7e19-4de5-f2b09df97ce9?t=1788876019457",
 "pdf_pismo_nazwa": "Interpelacja+1026+(1).pdf",
@@ -7090,31 +7068,26 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 54, faks 22 32540 01\r\nbemowo.sekretariatQum.warszawa.pl. um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nWarszawa, 22 września 2026 r.\r\nWEW/8122/2026/UD-|-WSZ-B\r\n\r\nDOO OWY\r\n\r\nWpłynęło\r\n\r\nRZĄD NZ. STOŁECZNEGO WARSZAWY\r\n\" D DZIELNICY BEMOWO\r\n\r\n2026 -09- 22 | *2- |  pzierNicyB\r\n\r\nm.st. Warszawy\r\nPRZEWODNICZĄCY RADY za pośrednictwem\r\n\r\nST. WARSZAWY Przewodniczącego Rady Dzielnicy\r\n\r\nPani ;\r\n; | Monika Ślusarczyk\r\nW OZWELNICY EMÓWO u ka ROw Radna Dzielnicy Bemowo\r\n\r\nBemowo m.st. Warszawy\r\n\r\nJarosław Dąbrowski\r\n\r\n2026 -09- 2\r\n\r\nDotyczy: interpelacji nr 1026\r\n\r\n- ( są\r\n\r\nSamowi łu dadnQ\r\nodpowiadając na Pani interpelację, dziękuję za zwrócenie uwagi' na kwestie związane z chorobami oczu\r\nmieszkańców Dzielnicy Bemowo oraz za przeprowadzenie ankiety, która pozwoliła lepiej poznać ich\r\npotrzeby i problemy w tym zakresie.\r\nDziałania z zakresu profilaktyki i wczesnego wykrywania chorób oczu mogą stanowić wartościowe\r\nuzupełnienie organizowanych przez Dzielnicę wydarzeń prozdrowotnych.\r\nW związku z powyższym podczas planowania kolejnych edycji Bemowskich Dni Profilaktyki\r\nZdrowotnej oraz innych działań profilaktycznych organizowanych przez Urząd Dzielnicy Bemowo,\r\nuwzględnimy możliwość rozszerzenia ich o działania dotyczące profilaktyki chorób oczu i ochrony\r\nwzroku. Do współpracy postaramy się zaprosić odpowiednich specjalistów z zakresu okulistyki\r\ni optometrii, którzy mogliby przeprowadzić konsultacje, badania przesiewowe lub działania edukacyjne\r\ndla mieszkańców.\r\nRealizacja powyższych działań uzależniona będzie jednak od dodatkowych środków finansowych\r\nw budżecie wydziału.\r\n\r\nOsoba do kontaktu: Magdalena Placin e-mail: mplacinQum.warszawa.pl, tel. 22 44 37 589, adres\r\ndo korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP:/UMSTWarszawa/ SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZiWwyrazami szacunku",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bemowo"
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "498a576978ed",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Bemowo",
-"lat": 52.238728,
-"lon": 20.91406,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Bemowo"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o podjęcie dodatkowych działań profilaktycznych i informacyjnych dotyczących wad oraz chorób wzroku wśród mieszkańców, w tym organizację bezpłatnych badań przesiewowych, akcji profilaktycznych dla różnych grup wiekowych oraz działań edukacyjnych. Wnioskuje również o włączenie badań wzroku do wydarzeń zdrowotnych i rozważenie szerszego programu profilaktyki wzroku we współpracy z m.st. Warszawą.",
+"podsumowanie_odpowiedz": "Urząd dzielnicy informuje, że podczas planowania kolejnych edycji Bemowskich Dni Profilaktyki Zdrowotnej oraz innych działań profilaktycznych uwzględni możliwość rozszerzenia ich o profilaktykę chorób oczu i ochronę wzroku. Do współpracy zaproszeni zostaną specjaliści z zakresu okulistyki i optometrii. Realizacja działań uzależniona będzie od dostępności dodatkowych środków finansowych w budżecie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7126,7 +7099,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "grupa-radnych-interpelacja-nr-1025",
-"updated": "2026-12-20T09:44:11",
+"updated": "2027-01-02T10:19:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1025.pdf/a3b39a6d-a7f9-0475-e282-bc9aed19aede?t=1788875622710",
 "pdf_pismo_nazwa": "Interpelacja+1025.pdf",
@@ -7143,31 +7116,26 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 54, faks 22 32540 01\r\nbemowo.sekretariatQaum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nżę Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa, dddwrześnia 2026 r.\r\nWEW/7280/2026/UD-1-WSZ-B\r\n\r\nOOOO DOW\r\n\r\nURZĄD MIASTA STÓŁECZ\r\nURZĄD D:\r\n\r\nwpłynęło\r\n\r\nWO\r\n\r\n, Susan Ma\r\nJARSZAWY ouka „jk Monika Ślusarczyk\r\n\r\nWYDZIAŁ OBSŁUGI RADY x Pan\r\nDLA DZIELNICY BEMOWO im Marsk Lipiński\r\n\r\n2026 -09- 22 | -2-\r\n\r\nRadni Dzielnicy Bemowo\r\n\r\nPRZEWODNICZĄCY RADY m.st. Warszawy\r\n\r\nDZIELIJICY BEMOWO M.ST. WARSZAWY 7a pośrednictwem\r\nPrzewodniczącego Rady Dzielnicy\r\n\r\nBemowo m.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 1025 2026 -09-12 8\r\n\r\nKouowowmi Paiswo Rodu\r\nw odpowiedzi na Państwa interpelację nr 1025 dotyczącą dż toknych na celu skuteczniejsze\r\ndocieranie z informacjami o wydarzeniach realizowanych przez Dzielnicę Bemowo do osób starszych, a\r\ntakże mieszkańców, którzy nie korzystają na co dzień z Internetu i mediów społecznościowych\r\ninformuję, że Urząd Dzielnicy Bemowo m.st. Warszawa prowadzi różnorodne działania we wskazanym\r\nwyżej zakresie.\r\n\r\nJedną z form komunikacji jest czynne na terenie Urzędu Centrum Informacji Seniora (poniedziałek,\r\nśroda, czwartek w godz. 8.00-10.00, środa, piątek w godz. 13.00-16.00), gdzie w wybranych godzinach\r\nosoby starsze mogą zasięgnąć informacji na temat działań aktywizujących poświęconych tej grupie\r\nspołecznej. Filie Centrum funkcjonują również w bibliotekach na terenie Dzielnicy.\r\n\r\nZainteresowane osoby mogą także zapoznać się z wydawanym przez Urząd Dzielnicy „Informatorem\r\ndla seniorów”, gdzie w formie tabeli zawierającej: tytuł wydarzenia, opis, datę i godzinę, miejsce\r\nimprezy, formę (wstęp wolny bądź wejście biletowane), zebrane są podstawowe dane oferty\r\nskierowanej do mieszkańców 60+.\r\n\r\nJednocześnie uczestnicy zajęć prozdrowotnych oraz słuchacze Akademii Bemowskiego Seniora\r\nsą informowani za pomocą krótkich informacji tekstowych o planowanych wykładach ABS\r\noraz o pierwszych zajęciach w ramach poszczególnych zajęć.\r\n\r\nRównolegle Dzielnica w ramach komunikacji z osobami starszymi korzysta z pośrednictwa Klubu\r\nBemowskiego Seniora (ul. Powstańców Śląskich 44), Miejsca Spotkań Seniorów (ul. gen. T.\r\nPełczyńskiego 30C), Ośrodka Wsparcia dla Seniorów (ul. Lazurowa 14), a także klubów zrzeszających\r\nseniorów działających na terenie spółdzielni SM „Górczewska”, SM „Wola, SM „Rozłogi” oraz SM\r\n„Lazurowa”.\r\n\n\nŚrodowisko seniorów o planowanych działaniach dla tej grupy społecznej informowane jest także\r\n\r\nza pośrednictwem organizacji doradczych jaką jest Rada Seniorów Dzielnicy Bemowo, skupiającą osoby\r\ndziałające na rzecz tego środowiska oraz na spotkaniach Forum Bemowskich Seniorów zrzeszającego\r\npodmioty działające dla tej grupy społecznej.\r\n\r\nUrząd Dzielnicy Bemowo dołoży wszelkich starań by poprawić owe kanały komunikacji, aby każdy\r\nmieszkaniec - niezależnie od stopnia biegłości w poruszaniu się po sieci — miał równy i bezproblemowy\r\ndostęp do oferty kulturalnej, społecznej oraz pomocowej naszej dzielnicy. Dlatego wychodząc\r\nnaprzeciw Państwa inicjatywie Urząd za pośrednictwem Wydziału Promocji i Komunikacji rozszerzy\r\nrozdawanie ulotek i broszur o kluczowe punkty dystrybucji papierowego wydania dzielnicowej gazety\r\n„Twoje Bemowo - biuletyn informacyjny Dzielnicy Bemowo”.\r\n\r\nOsoba do kontaktu: Robert Trzaska, e-mail: r.trzaskaQum.warszawa.pl, tel. 22 44 37 595, adres\r\ndo korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP:/UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "19faf13fd984",
-"lokalizacje": [
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Śródmieście"
+"dzielnice_tekst": [
+"Bemowo"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Śródmieście"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radni Dzielnicy Bemowo zwracają się z prośbą o podjęcie działań mających na celu zwiększenie skuteczności docierania z informacjami o wydarzeniach dzielnicy do seniorów oraz mieszkańców wykluczonych cyfrowo, proponując rozszerzenie tradycyjnych form komunikacji, takich jak ulotki czy informacje na piknikach.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Bemowo informuje, że prowadzi działania w tym zakresie, m.in. poprzez funkcjonowanie Centrum Informacji Seniora w Urzędzie i jego filiach w bibliotekach, wydawanie „Informatora dla seniorów”, współpracę z organizacjami senioralnymi oraz planowane rozszerzenie dystrybucji ulotek i broszur w ramach gazety „Twoje Bemowo - biuletyn informacyjny Dzielnicy Bemowo\".",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7179,7 +7147,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "oborski-jaroslaw-interpelacja-nr-1024",
-"updated": "2026-12-20T09:39:38",
+"updated": "2027-01-02T10:19:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1024.pdf/fbe75021-374a-398f-f7c1-65137e701d81?t=1788875409221",
 "pdf_pismo_nazwa": "Interpelacja+1024.pdf",
@@ -7202,9 +7170,13 @@
 {
 "rodzaj": "obiekt",
 "nazwa": "Stacja metra Karolin"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Sochaczewska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c4406167b9e3",
 "lokalizacje": [
 {
@@ -7212,14 +7184,21 @@
 "lat": 52.218343,
 "lon": 20.892717,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Stacja metra Karolin",
 "lat": 52.217036,
 "lon": 20.886218,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Sochaczewska",
+"lat": 52.219963,
+"lon": 20.881641,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7231,7 +7210,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny zwraca się do Zarządu Dzielnicy Bemowo z prośbą o jak najszybsze wybudowanie ciągów pieszo-jezdnych umożliwiających mieszkańcom ulicy Kopalnianej dojście do otwieranej wkrótce stacji metra Karolin, gdyż obecnie brak jest do nich dostępu.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bemowo informuje, że proces budowy dróg 14KD-D i 3KUL, które umożliwią dojście do stacji metra Karolin, już się rozpoczął. Zaznacza jednak, że ze względu na wieloetapowy proces inwestycyjny, w tym uzyskanie pozwoleń i wykup gruntów, zakończenie budowy może zająć około 3 lat, co oznacza, że nie jest możliwe ukończenie inwestycji w momencie otwarcia stacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7243,7 +7225,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-27",
 "slug": "oborski-jaroslaw-interpelacja-nr-1023",
-"updated": "2026-12-20T09:40:07",
+"updated": "2027-01-02T10:19:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1023.pdf/5aa8ae07-07d2-97af-0d88-f9672bb6ee01?t=1788875186761",
 "pdf_pismo_nazwa": "Interpelacja+1023.pdf",
@@ -7262,9 +7244,29 @@
 {
 "rodzaj": "ulica",
 "ulica": "Szeligowska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Szeligowska",
+"ulica2": "Kopalniana"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Szeligowska",
+"ulica2": "Człuchowska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Szeligowska",
+"ulica2": "Żeńców"
+},
+{
+"rodzaj": "adres",
+"ulica": "Szeligowska",
+"numer": "22a"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "468952e937e7",
 "lokalizacje": [
 {
@@ -7272,7 +7274,35 @@
 "lat": 52.227183,
 "lon": 20.888973,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Szeligowska / Kopalniana",
+"lat": 52.220776,
+"lon": 20.89651,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Szeligowska / Człuchowska",
+"lat": 52.227074,
+"lon": 20.889976,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Szeligowska / Żeńców",
+"lat": 52.224618,
+"lon": 20.892471,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Szeligowska 22a",
+"lat": 52.224458,
+"lon": 20.893133,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7284,7 +7314,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny zwraca się z prośbą o poprawę bezpieczeństwa na ulicy Szeligowskiej na odcinku od ul. Kopalnianej do ul. Człuchowskiej. Wnioskuje o doświetlenie ulicy, utworzenie przejść dla pieszych, instalację progu zwalniającego, znaków ograniczających prędkość, budowę chodników po obu stronach oraz wymianę fragmentów chodników. Dodatkowo prosi o dobudowanie chodnika w rejonie posesji Szeligowska 77.",
+"podsumowanie_odpowiedz": "Została przekazana do Zarządu Dróg Miejskich w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

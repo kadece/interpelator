@@ -4016,7 +4016,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "hausman-michal-interpelacja-nr-450",
-"updated": "2026-12-20T09:48:02",
+"updated": "2027-01-02T10:20:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+450.pdf/54312cfc-827c-caaa-9026-b07030163718?t=1788784868507",
 "pdf_pismo_nazwa": "BIP+450.pdf",
@@ -4037,7 +4037,7 @@
 "ulica": "Szybka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c914ebf58281",
 "lokalizacje": [
 {
@@ -4045,7 +4045,7 @@
 "lat": 52.202269,
 "lon": 20.943934,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4057,7 +4057,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o interwencję w sprawie naprawy lub odtworzenia uszkodzonego systemu melioracyjnego przy ul. Szybkiej, zniszczonego podczas prac budowlanych przy ul. Równoległej, oraz wzywa do natychmiastowego usunięcia szkód przez wykonawcę inwestycji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy po przeprowadzeniu wizji lokalnej potwierdził uszkodzenia systemu melioracyjnego i chodnika. Wykonawca został zobowiązany do niezwłocznego usunięcia nieprawidłowości, co zostało zrealizowane. Naprawy przywróciły funkcjonowanie infrastruktury, a teren objęty pracami pozostaje placem budowy pod odpowiedzialnością wykonawcy do czasu odbioru inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4069,7 +4072,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "hausman-michal-interpelacja-nr-449",
-"updated": "2026-12-20T09:48:19",
+"updated": "2027-01-02T10:20:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/BIP+449.pdf/f33e7335-6cb0-dbeb-5918-8965a2c78abf?t=1793016631725",
 "pdf_pismo_nazwa": "BIP+449.pdf",
@@ -4094,7 +4097,7 @@
 "ulica": "Łopuszańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "501e3f542e58",
 "lokalizacje": [
 {
@@ -4102,14 +4105,14 @@
 "lat": 52.19841,
 "lon": 20.941179,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Łopuszańska",
 "lat": 52.193413,
 "lon": 20.941575,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4121,7 +4124,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość montażu progów zwalniających na ul. Równoległej w kierunku ul. Łopuszańskiej w celu poprawy bezpieczeństwa pieszych, zwłaszcza w związku z nowymi inwestycjami i wzrostem ruchu.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że progi zwalniające zaprojektowano jedynie dla etapu V inwestycji, a na pozostałych odcinkach nie przewidziano takich rozwiązań. Po zakończeniu inwestycji i przekazaniu drogi do Zarządu Dróg Miejskich możliwe będzie wystąpienie z wnioskiem o analizę bezpieczeństwa ruchu i ewentualne wprowadzenie dodatkowych środków uspokojenia ruchu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

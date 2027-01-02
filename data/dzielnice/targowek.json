@@ -6008,7 +6008,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "zielinski-norbert-interpelacja-nr-772",
-"updated": "2026-12-20T09:38:06",
+"updated": "2027-01-02T10:18:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_772_wersja_dost%C4%99pna_dane_zanonimizowane.pdf/02f1c05e-367d-8147-c096-f40da2d82295?t=1793889629701",
 "pdf_pismo_nazwa": "inter_nr_772_wersja_dostępna_dane_zanonimizowane.pdf",
@@ -6029,7 +6029,7 @@
 "ulica": "Lusińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e9a4072fb4e4",
 "lokalizacje": [
 {
@@ -6037,7 +6037,7 @@
 "lat": 52.275626,
 "lon": 21.049604,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6049,7 +6049,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny niedawnego usunięcia drzew przy ul. Lusińskiej, o ewentualną zgodę urzędu na wycinkę oraz o planowane nasadzenia zastępcze.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że dla terenu nie wydano zgody na usunięcie drzew ani nie nałożono obowiązku nasadzeń zastępczych. Zostanie przeprowadzona kontrola w związku ze zgłoszeniem wycięcia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6061,7 +6064,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "zielinski-norbert-interpelacja-nr-771",
-"updated": "2026-12-20T09:38:15",
+"updated": "2027-01-02T10:18:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_771_wersja_dost%C4%99pna.pdf/7993536f-8d4f-395a-53a5-7e11756f2797?t=1788763680585",
 "pdf_pismo_nazwa": "inter_nr_771_wersja_dostępna.pdf",
@@ -6079,10 +6082,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 377 im. mjr. Henryka Dobrzańskiego \"Hubala\""
+"ulica": "ul. L. Kondratowicza",
+"numer": "20",
+"nazwa": "Szkoła Podstawowa nr 377 im. majora H. Dobrzańskiego \"Hubala\""
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4e8095f7b0b4",
 "lokalizacje": [
 {
@@ -6090,7 +6095,7 @@
 "lat": 52.274467,
 "lon": 21.060807,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6102,7 +6107,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o remont i przebudowę chodnika prowadzącego do Szkoły Podstawowej nr 377, którego nawierzchnia uległa zużyciu i stwarza zagrożenie dla pieszych, zwłaszcza dzieci i osób starszych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że remont części chodnika przy wejściu do szkoły planowany jest na 2026 rok, natomiast remont ciągu pieszego na dz. ewid. nr 63 z obrębu 4-10-03 przewidziany jest na 2027 rok.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6114,7 +6122,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "zielinski-norbert-interpelacja-nr-770",
-"updated": "2026-12-20T09:38:24",
+"updated": "2027-01-02T10:18:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/zapyt_nr_770_wersja_dost%C4%99pna.pdf/8f067821-3d3f-bdde-f2e4-7e066a7d21c2?t=1788762406880",
 "pdf_pismo_nazwa": "zapyt_nr_770_wersja_dostępna.pdf",
@@ -6136,7 +6144,7 @@
 "numer": "26"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6163e451b41a",
 "lokalizacje": [
 {
@@ -6144,7 +6152,7 @@
 "lat": 52.275731,
 "lon": 21.049775,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6156,7 +6164,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o powody utworzenia parkingu na działce przy ul. Lusińskiej 26, jego status prawny, ewentualne dzierżawę lub najem terenu, tryb zawarcia umowy, stawki opłat oraz wymagane zgody i pozwolenia na jego funkcjonowanie.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź w sprawie do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi sprawę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
