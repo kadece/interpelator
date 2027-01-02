@@ -35690,15 +35690,974 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "zoliborz",
+      "id": "jedrzejczyk-barbara-interpelacja-nr-468",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rafała Krajewskiego",
+            "lat": 52.259354,
+            "lon": 21.0013,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Zygmunta Słomińskiego",
+            "lat": 52.257777,
+            "lon": 20.994568,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Żoliborz",
+            "lat": 52.270069,
+            "lon": 20.9833,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Dworzec Gdański",
+            "lat": 52.258059,
+            "lon": 20.994186,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Zygmunta Słomińskiego",
+            "lat": 52.257777,
+            "lon": 20.994568,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Most Gdański",
+            "lat": 52.262555,
+            "lon": 21.015035,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-816",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Wolska",
+            "lat": 52.229292,
+            "lon": 20.950891,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Jaktorowska",
+            "lat": 52.234333,
+            "lon": 20.979137,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Wolska",
+            "lat": 52.229292,
+            "lon": 20.950891,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Jaktorowska",
+            "lat": 52.234333,
+            "lon": 20.979137,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-815",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Zygmuntów",
+            "lat": 52.269634,
+            "lon": 21.156254,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-814",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Materii",
+            "lat": 52.185103,
+            "lon": 20.949934,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Spółdzielnia",
+            "lat": 52.255498,
+            "lon": 21.04528,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-813",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wilanow",
+      "id": "kuszlejko-tomasz-interpelacja-nr-406",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rycerstwa Polskiego",
+            "lat": 52.165972,
+            "lon": 21.076989,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Rycerstwa Polskiego 4",
+            "lat": 52.166642,
+            "lon": 21.077775,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Rycerstwa Polskiego / Oś Królewska",
+            "lat": 52.164984,
+            "lon": 21.077035,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wilanow",
+      "id": "kuszlejko-tomasz-interpelacja-nr-405",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Franciszka Klimczaka 4",
+            "lat": 52.164505,
+            "lon": 21.081641,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Franciszka Klimczaka 2",
+            "lat": 52.164609,
+            "lon": 21.082653,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Aleja Wilanowska",
+            "lat": 52.174892,
+            "lon": 21.044947,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Arbuzowa",
+            "lat": 52.169585,
+            "lon": 21.055378,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Aleja Rzeczypospolitej",
+            "lat": 52.160917,
+            "lon": 21.071417,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Arbuzowa",
+            "lat": 52.169585,
+            "lon": 21.055378,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Zdrowa",
+            "lat": 52.168264,
+            "lon": 21.063981,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Aleja Rzeczypospolitej",
+            "lat": 52.160917,
+            "lon": 21.071417,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Przyczółkowa",
+            "lat": 52.147768,
+            "lon": 21.093116,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursynow",
+      "id": "grupa-radnych-interpelacja-nr-586",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rotmistrza Witolda Pileckiego",
+            "lat": 52.14905,
+            "lon": 21.033702,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Rotmistrza Witolda Pileckiego / Stanisława Herbsta",
+            "lat": 52.151088,
+            "lon": 21.027282,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Rotmistrza Witolda Pileckiego / Zięby",
+            "lat": 52.15101,
+            "lon": 21.026664,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Rotmistrza Witolda Pileckiego / Wilhelma Konrada Roentgena",
+            "lat": 52.149305,
+            "lon": 21.032504,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Rotmistrza Witolda Pileckiego / Jana Ciszewskiego",
+            "lat": 52.149588,
+            "lon": 21.032666,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "targowek",
+      "id": "szajkowski-bartosz-interpelacja-nr-759-1",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Balkonowa",
+            "lat": 52.28562,
+            "lon": 21.037247,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Balkonowa 1",
+            "lat": 52.285623,
+            "lon": 21.035513,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "laszko-tomasz-interpelacja-nr-988",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Warszawa Radość",
+            "lat": 52.181609,
+            "lon": 21.191223,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "szwed-malgorzata-interpelacja-nr-263",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Pęcicka / Klaudyny",
+            "lat": 52.280458,
+            "lon": 20.973359,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Pęcicka / Klaudyny",
+            "lat": 52.280458,
+            "lon": 20.973359,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "szwed-malgorzata-interpelacja-nr-262",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Klaudyny",
+            "lat": 52.282204,
+            "lon": 20.972377,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Rondo Ruda",
+            "lat": 52.279386,
+            "lon": 20.973865,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Klaudyny",
+            "lat": 52.282204,
+            "lon": 20.972377,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Adama Mickiewicza",
+            "lat": 52.271758,
+            "lon": 20.984133,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Aleja Armii Krajowej",
+            "lat": 52.272381,
+            "lon": 20.965593,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Gwiaździsta",
+            "lat": 52.282627,
+            "lon": 20.982247,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "szwed-malgorzata-interpelacja-nr-261",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Klaudyny",
+            "lat": 52.282204,
+            "lon": 20.972377,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Klaudyny",
+            "lat": 52.282204,
+            "lon": 20.972377,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "szwed-malgorzata-interpelacja-nr-260",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Piechocka",
+            "lat": 52.305004,
+            "lon": 20.977913,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "szwed-malgorzata-interpelacja-nr-250",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Potocka",
+            "lat": 52.274707,
+            "lon": 20.980786,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Klaudyny",
+            "lat": 52.282204,
+            "lon": 20.972377,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Stefana Żeromskiego 29",
+            "lat": 52.276611,
+            "lon": 20.94835,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Rondo Ruda",
+            "lat": 52.279386,
+            "lon": 20.973865,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Potocka",
+            "lat": 52.274707,
+            "lon": 20.980786,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Klaudyny",
+            "lat": 52.282204,
+            "lon": 20.972377,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "lisiak-krystian-interpelacja-nr-267-2",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Park Linearny",
+            "lat": 52.29156,
+            "lon": 21.026585,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Maszewska",
+            "lat": 52.274983,
+            "lon": 20.91349,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Rodziny Połanieckich",
+            "lat": 52.276499,
+            "lon": 20.912993,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Księżycowa",
+            "lat": 52.273448,
+            "lon": 20.910044,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Kwitnąca",
+            "lat": 52.276418,
+            "lon": 20.921761,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Żółwia",
+            "lat": 52.271916,
+            "lon": 20.920168,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "lisiak-krystian-interpelacja-nr-266-2",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Kwitnąca",
+            "lat": 52.276418,
+            "lon": 20.921761,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Gotycka",
+            "lat": 52.279282,
+            "lon": 20.924806,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Wólczyńska",
+            "lat": 52.286488,
+            "lon": 20.907342,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Kwitnąca",
+            "lat": 52.276418,
+            "lon": 20.921761,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Kwitnąca / Gotycka",
+            "lat": 52.277666,
+            "lon": 20.924517,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Kwitnąca / Wólczyńska",
+            "lat": 52.279286,
+            "lon": 20.93053,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "lisiak-krystian-interpelacja-nr-265-1",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Gotycka",
+            "lat": 52.279282,
+            "lon": 20.924806,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Gotycka",
+            "lat": 52.279282,
+            "lon": 20.924806,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "lisiak-krystian-interpelacja-nr-264",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Zabawna",
+            "lat": 52.166236,
+            "lon": 21.212957,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Plac Miejski",
+            "lat": 52.16206,
+            "lon": 21.081094,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Park Chomicza",
+            "lat": 52.273323,
+            "lon": 20.928107,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Park Chomicza",
+            "lat": 52.273323,
+            "lon": 20.928107,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "lisiak-krystian-interpelacja-nr-256",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Josepha Conrada",
+            "lat": 52.27336,
+            "lon": 20.926345,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Josepha Conrada",
+            "lat": 52.27336,
+            "lon": 20.926345,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Brązownicza",
+            "lat": 52.272807,
+            "lon": 20.923834,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 1436,
-      "prompt_tokens": 2548562,
-      "completion_tokens": 170810,
-      "cached_tokens": 260212
+      "chat_requests": 1476,
+      "prompt_tokens": 2629380,
+      "completion_tokens": 176131,
+      "cached_tokens": 264984
     }
   }
 }

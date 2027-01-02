@@ -6800,7 +6800,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-08-03",
 "slug": "szajkowski-bartosz-interpelacja-nr-759-1",
-"updated": "2026-12-20T11:23:46",
+"updated": "2027-01-02T10:53:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_759.pdf/2636e4be-844e-9935-e74c-3191a95c84a5?t=1785482166316",
 "pdf_pismo_nazwa": "inter_nr_759.pdf",
@@ -6812,19 +6812,20 @@
 "tresc": "2026 -07- 3 q\r\n\r\n»icza 20. 00-983 Warszawa. tel. 22 443 85 38,22 443 8539\r\n2um.«orszawa.pl, um.warszawo.pl. targowek.um.warszawa.pl\r\nGA STGLECZNEGO WARSZA\r\n\r\nORGAN [\r\nDZIELNICY TARGÓWEK\r\n\r\n| 2 | 206 -00- 23\r\n\r\nRadny Dzielnicy Targówek Pan\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy Targówek m.st.\r\nWarszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA\r\n\r\nDotyczy: naprawy nawierzchni ul. Balkonowej\r\n\r\nZwracam się z prośbą o pilne podjęcie działań w związku z poważnymi ubytkami nawierzchni jezdni\r\nna ul. Balkonowej, na wysokości budynku nr 1.\r\n\r\nStan nawierzchni w tym miejscu stwarza zagrożenie dla bezpieczeństwa uczestników ruchu\r\ndrogowego oraz może prowadzić do uszkodzeń pojazdów. Ubytki z biegiem czasu ulegają\r\npowiększeniu, co dodatkowo pogarsza komfort i bezpieczeństwo korzystania z drogi.\r\n\r\nW związku z powyższym proszę o przeprowadzenie oględzin całości ulicy, a przede wszystkim\r\nwskazanego odcinka oraz niezwłoczne wykonanie niezbędnych prac naprawczych. Jednocześnie\r\nproszę o informację, czy planowany jest kompleksowy remont nawierzchni ul. Balkonowej, a jeśli tak\r\nto proszę o wskazanie przewidywanego terminu jego realizacji.\r\n\r\nZ poważa iem, [ R\r\n\r\ncza -G\r\n\r\nJ\r\nU\r\n\r\n2026-07-30 Targówek Słojkowska-Kawalec\r\n\r\nDODIIINWTNC IU\r\n\r\nUD-X-WOK-OR.0003.171.2026.MSL",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Balkonowa"
+"rodzaj": "adres",
+"ulica": "Balkonowa",
+"numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1ab1876888be",
 "lokalizacje": [
 {
-"nazwa": "Balkonowa",
-"lat": 52.28562,
-"lon": 21.037247,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Balkonowa 1",
+"lat": 52.285623,
+"lon": 21.035513,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6836,7 +6837,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek pyta o pilne podjęcie działań w związku z poważnymi ubytkami nawierzchni jezdni na ul. Balkonowej, które stwarzają zagrożenie dla bezpieczeństwa ruchu drogowego. Prosi o przeprowadzenie oględzin wskazanego odcinka oraz wykonanie niezbędnych napraw. Pyta także o planowany kompleksowy remont ulicy i przewidywany termin jego realizacji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek informuje, że ubytki nawierzchni na ul. Balkonowej zostały wpisane do planu remontów na 2026 rok. Prace naprawcze zaplanowano na czwarty kwartał 2026 roku. Dokładny termin realizacji zostanie podany po uzyskaniu akceptacji harmonogramu przez odpowiednie jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

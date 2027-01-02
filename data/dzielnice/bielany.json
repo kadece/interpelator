@@ -9548,7 +9548,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-07",
 "slug": "lisiak-krystian-interpelacja-nr-267-2",
-"updated": "2026-12-20T11:28:05",
+"updated": "2027-01-02T10:54:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+267-2026.pdf/96eea172-0171-dc10-4cf2-19cda9da14a5?t=1785243189645",
 "pdf_pismo_nazwa": "interpelacja+267-2026.pdf",
@@ -9566,19 +9566,63 @@
 "tresc_odpowiedzi": "Warszawa, 7 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.267.2026.MKN\nPan\nKrystian Lisiak\nRadny Dzielnicy Bielany m.st. Warszawy\nDotyczy: interpelacji UD-III-WOR.0003.267.2026.MKN z 28 lipca 2026 r.\nW odpowiedzi na Pana interpelację UD-III-WOR.0003.267.2026.MKN z 28 lipca 2026 r., w sprawie zakresu realizacji przebudowy bielańskich dróg gminnych oraz budowy parku linearnego wraz z parkingami nad tunelem w związku z projektowaną budową trasy S-7 na odcinku przebiegającym przez dzielnicę Bielany, informuję co następuje.\n18 marca 2026 r. Burmistrz Dzielnicy Bielany m.st. Warszawy skierował do Prezydenta m.st. Warszawy pismo dotyczące możliwości zagospodarowania terenów nad projektowanymi tunelami trasy S7 na terenie Dzielnicy Bielany, na wzór rozwiązania zastosowanego nad tunelem Południowej Obwodnicy Warszawy na Ursynowie.\nW ww. piśmie zwrócono się o:\nwyrażenie zgody na podjęcie działań zmierzających do realizacji zagospodarowania terenów nad tunelami trasy S7 w sposób analogiczny do rozwiązania zastosowanego na Ursynowie,\nwskazanie właściwej jednostki organizacyjnej m.st. Warszawy, w szczególności Zarządu Zieleni m.st. Warszawy (dalej: ZZW), odpowiedzialnej za opracowanie koncepcji oraz realizację zagospodarowania zieleni i przestrzeni publicznych nad tunelem,\npodjęcie współpracy z Generalną Dyrekcją Dróg Krajowych i Autostrad (dalej: GDDKiA) na etapie projektowym w celu zapewnienia odpowiednich parametrów technicznych konstrukcji tunelu umożliwiających realizację pełnowartościowych terenów zieleni.\nW uzasadnieniu wskazano m.in. na możliwość utworzenia ogólnodostępnego parku linearnego, zachowania i wzmocnienia powiązań przyrodniczych w otulinie Kampinoskiego Parku Narodowego, zwiększenia powierzchni terenów zieleni oraz stworzenia nowych przestrzeni rekreacyjnych dla mieszkańców Dzielnicy Bielany.\nDodatkowo podkreślono, że przedsięwzięcie polegające na urządzeniu parku linearnego nad projektowanymi tunelami trasy S7 miałoby charakter ponadlokalny i wymagałoby zaangażowania jednostki posiadającej odpowiednie doświadczenie w przygotowaniu oraz realizacji tego rodzaju inwestycji. W piśmie wskazano również, że realizacja inwestycji drogowej na Ursynowie, prowadzonej przez GDDKiA przy współudziale ZZW, stanowi przykład modelowej współpracy, której efektem było utworzenie wysokiej jakości parku linearnego nad tunelem Południowej Obwodnicy Warszawy. Mając na uwadze doświadczenie ZZW zdobyte przy realizacji tego przedsięwzięcia, Burmistrz Dzielnicy Bielany m.st. Warszawy wskazał ZZW jako preferowaną jednostkę miejską do realizacji analogicznego przedsięwzięcia na terenie Bielan.\nDo dnia sporządzenia niniejszej informacji nie wpłynęła odpowiedź na ww. pismo.\n10 lipca 2026 r. pomiędzy Skarbem Państwa – Generalnym Dyrektorem Dróg Krajowych i Autostrad, a Miastem st. Warszawa, reprezentowanym przez Prezydenta m.st. Warszawy, zostało zawarte porozumienie intencyjne, w myśl którego – w związku z budową drogi ekspresowej S7 – Inwestor (tj. Generalna Dyrekcja Dróg Krajowych i Autostrad) wybuduje lub przebuduje drogi zgodnie z projektem zatwierdzonym decyzją ZRID.\nZarząd Dzielnicy Bielany w opinii do wniosku o wydanie decyzji o zezwoleniu na realizację inwestycji drogowej dla zadania „Budowa drogi ekspresowej nr 7 na odcinku Kiełpin – Trasa Armii Krajowej w Warszawie” wniósł o korektę m.in. przyjętych w projekcie rozwiązań rozprowadzania ruchu z węzłów Janickiego i Wólka Węglowa na drogi lokalne.\nPonadto trwa obecnie uzgadnianie parametrów technicznych i opiniowanie projektów organizacji ruchu dotyczących dróg zarządzanych przez Burmistrza Dzielnicy Bielany m.st. Warszawy.\nZastępca Burmistrza\nDzielnicy Bielany m.st. Warszawy\n/-/ Włodzimierz Piątkowski",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Park Linearny"
+"rodzaj": "ulica",
+"ulica": "Maszewskiej"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Rodziny Połanieckich"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Księżycowej"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kwitnące"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Żółwiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "211c4ec11924",
 "lokalizacje": [
 {
-"nazwa": "Park Linearny",
-"lat": 52.29156,
-"lon": 21.026585,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Maszewska",
+"lat": 52.274983,
+"lon": 20.91349,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rodziny Połanieckich",
+"lat": 52.276499,
+"lon": 20.912993,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Księżycowa",
+"lat": 52.273448,
+"lon": 20.910044,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kwitnąca",
+"lat": 52.276418,
+"lon": 20.921761,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Żółwia",
+"lat": 52.271916,
+"lon": 20.920168,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9586,11 +9630,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Targówek"
+"Bielany"
 ],
 "obszary": [
-"Targówek"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bielany pyta o działania Zarządu Dzielnicy w zakresie porozumienia z GDDKiA dotyczącego przebudowy odcinków bielańskich dróg gminnych oraz budowy parku linearnego wraz z parkingami nad tunelem trasy S-7.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bielany skierował 18 marca 2026 r. pismo do Prezydenta m.st. Warszawy w sprawie zagospodarowania terenów nad tunelami trasy S-7, proponując realizację parku linearnego na wzór rozwiązania z Ursynowa. Do dnia sporządzenia odpowiedzi nie uzyskano odpowiedzi na to pismo. 10 lipca 2026 r. zawarto porozumienie intencyjne między GDDKiA a Miastem Stołecznym Warszawa dotyczące przebudowy dróg w związku z budową S-7. Trwa uzgadnianie parametrów technicznych i opiniowanie projektów organizacji ruchu dla dróg gminnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9602,7 +9649,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "lisiak-krystian-interpelacja-nr-266-2",
-"updated": "2026-12-20T11:28:15",
+"updated": "2027-01-02T10:54:05+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+266-2026.pdf/cc88035c-2137-0f63-5f6d-24ef971d9eae?t=1785243767237",
 "pdf_pismo_nazwa": "interpelacja+266-2026.pdf",
@@ -9624,15 +9671,17 @@
 "ulica": "Kwitnąca"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Gotycka"
+"rodzaj": "skrzyzowanie",
+"ulica": "Kwitnąca",
+"ulica2": "Gotycka"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Wólczyńska"
+"rodzaj": "skrzyzowanie",
+"ulica": "Kwitnąca",
+"ulica2": "Wólczyńska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2020d44c2b8e",
 "lokalizacje": [
 {
@@ -9640,21 +9689,21 @@
 "lat": 52.276418,
 "lon": 20.921761,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Gotycka",
-"lat": 52.279282,
-"lon": 20.924806,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Kwitnąca / Gotycka",
+"lat": 52.277666,
+"lon": 20.924517,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Wólczyńska",
-"lat": 52.286488,
-"lon": 20.907342,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Kwitnąca / Wólczyńska",
+"lat": 52.279286,
+"lon": 20.93053,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9666,7 +9715,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o zaprojektowanie i zmodernizowanie ulicy Kwitnącej na odcinku od ulicy Gotyckiej do ulicy Wólczyńskiej, w tym budowę chodnika po stronie muru Cmentarza Wawrzyszewskiego oraz zwiększenie bezpieczeństwa na skrzyżowaniu z drogą wewnętrzną prowadzącą na parking.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bielany podziela potrzebę budowy chodnika po stronie muru Cmentarza Wawrzyszewskiego. Przebudowa drogi wymaga utworzenia zadania inwestycyjnego w budżecie oraz Wieloletniej Prognozie Finansowej. W 2027 roku na wskazanym odcinku będą realizowane dwa projekty wybrane w budżecie obywatelskim: bezpieczne przejście dla pieszych przy Cmentarzu Wawrzyszewskim oraz poprawa bezpieczeństwa na skrzyżowaniu Kwitnąca/Gotycka.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9678,7 +9730,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "lisiak-krystian-interpelacja-nr-265-1",
-"updated": "2026-12-20T11:28:24",
+"updated": "2027-01-02T10:54:09+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+265-2026.pdf/c2ecd075-c0f3-1a6b-d728-c7580d6e2c71?t=1785243580092",
 "pdf_pismo_nazwa": "interpelacja+265-2026.pdf",
@@ -9700,7 +9752,7 @@
 "ulica": "Gotycka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "27f93b5bffff",
 "lokalizacje": [
 {
@@ -9708,7 +9760,7 @@
 "lat": 52.279282,
 "lon": 20.924806,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9720,7 +9772,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bielany pyta o przyczyny przestojów na budowie ulicy Gotyckiej na Chomiczówce, wykonawcę robót, rolę nadzoru inwestorskiego, aktualny harmonogram, procentowe zaawansowanie prac, planowany termin zakończenia oraz ewentualne ryzyko wydłużenia inwestycji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bielany informuje, że pierwotny harmonogram przewidywał zakończenie robót w październiku 2026 roku i nie uległ zmianie. Prace realizuje Marvipol Conrada Sp. z o.o. pod nadzorem Wydziału Infrastruktury dla Dzielnicy Bielany.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9732,7 +9787,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-26",
 "slug": "lisiak-krystian-interpelacja-nr-264",
-"updated": "2026-12-20T11:28:37",
+"updated": "2027-01-02T10:54:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+264-2026.pdf/95bf1678-9f9f-64b5-7d46-98a47d23a2bf?t=1785243444869",
 "pdf_pismo_nazwa": "interpelacja+264-2026.pdf",
@@ -9750,41 +9805,20 @@
 "tresc_odpowiedzi": "Warszawa, 11 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.264.2026.MKN\nPan Krystian Lisiak\nRadny Dzielnicy Bielany\nm. st. Warszawy\nDotyczy: interpelacji Pana Krystiana Lisiaka Radnego Dzielnicy Bielany m.st. Warszawy w sprawie zainwestowania w Park Chomicza UD-III-WOR.0003.264.2026.MKN z 28 lipca 2026 r.,\nnawiązując do interpelacji o numerze UD-III-WOR.0003.264.2026.MKN z 28 lipca 2026 r., w sprawie zainwestowania w Park Chomicza informuję, że przygotowanie odpowiedzi wymaga szczegółowej analizy stanu formalnoprawnego ww. terenu.\nW związku z powyższym, odpowiedź zostanie Panu udzielona bez zbędnej zwłoki, jednak nie później niż do 25.08.2026 r.\nwz. Burmistrza\n/-/ Ilona Popławska\nZastępca Burmistrza\nDzielnicy Bielany m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Plac Miejski"
-},
-{
-"rodzaj": "obiekt",
+"ulica": "Chomiczówka",
 "nazwa": "Park Chomicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3bd6bc0f7c8c",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Plac Miejski",
-"lat": 52.16206,
-"lon": 21.081094,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Park Chomicza",
 "lat": 52.273323,
 "lon": 20.928107,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9792,13 +9826,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Wilanów"
+"Bielany"
 ],
 "obszary": [
-"Bielany",
-"Wilanów"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualne możliwości formalno-prawnych zainwestowania w Park Chomicza, w tym przebudowę boisk sportowych, remont drugiego placu zabaw, wymianę małej architektury oraz opracowanie koncepcji rozwoju parku. Interesuje go stan prawny nieruchomości, istniejące roszczenia do gruntu, obowiązujące umowy dzierżawy z WSBM „Chomiczówka” oraz wpływ uchwalonego planu miejscowego na realizację inwestycji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że przygotowanie odpowiedzi wymaga szczegółowej analizy stanu formalno-prawnego terenu. Odpowiedź zostanie udzielona nie później niż do 25.08.2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9810,7 +9845,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-31",
 "slug": "szwed-malgorzata-interpelacja-nr-263",
-"updated": "2026-12-20T11:27:00",
+"updated": "2027-01-02T10:53:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+263-2026.pdf/ad395098-fce4-4d4d-7786-cc4fc2f57188?t=1785242944875",
 "pdf_pismo_nazwa": "interpelacja+263-2026.pdf",
@@ -9828,12 +9863,12 @@
 "tresc_odpowiedzi": "Warszawa, 30 lipca 2026 r.\nZnak sprawy: UD-III-WOR.0003.263.2026.KBO\nPani\nMałgorzata Szwed\nRadna Dzielnicy Bielany m.st.  Warszawy\nDotyczy: interpelacji nr UD-III-WOR.0003.263.2026.KBO z 24 lipca 2026 r. w sprawie uporządkowania zieleni przy skrzyżowaniu ul. Pęcickiej i ul. Klaudyny\nw związku z Pani interpelacją nr UD-III-WOR.0003.263.2026.KBO z 24 lipca 2026 r., która wpłynęła do tutejszego Urzędu 28 lipca 2026 r., w sprawie uporządkowania zieleni przy skrzyżowaniu ul. Pęcickiej i ul. Klaudyny informuję, że 30.07.2026 r. zlecono wykonanie niezbędnych prac wykonawcy realizującemu na terenie Dzielnicy Bielany zadania związane z utrzymaniem zieleni.\nBURMISTRZ\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Grzegorz Pietruczuk",
 "lok_wzmianki": [
 {
-"rodzaj": "skrzyzowanie",
+"rodzaj": "skrzyżowanie",
 "ulica": "Pęcicka",
 "ulica2": "Klaudyny"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a88fba7c2ddb",
 "lokalizacje": [
 {
@@ -9841,7 +9876,7 @@
 "lat": 52.280458,
 "lon": 20.973359,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9853,7 +9888,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o pilne przycięcie roślinności przy skrzyżowaniu ul. Pęcickiej i ul. Klaudyny, gdyż rozrośnięte krzewy ograniczają przejście, zasłaniając ponad połowę szerokości chodnika i utrudniając bezpieczne poruszanie się pieszym.",
+"podsumowanie_odpowiedz": "Zlecono wykonanie niezbędnych prac wykonawcy realizującemu zadania związane z utrzymaniem zieleni na terenie Dzielnicy Bielany.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9865,7 +9903,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "szwed-malgorzata-interpelacja-nr-262",
-"updated": "2026-12-20T11:27:08",
+"updated": "2027-01-02T10:53:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+262-2026.pdf/734e2977-ba47-026b-19ae-1024882b6677?t=1785242881158",
 "pdf_pismo_nazwa": "interpelacja+262-2026.pdf",
@@ -9883,19 +9921,63 @@
 "tresc_odpowiedzi": "Warszawa, 10 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.262.2026.KBO\nPani\nMałgorzata Szwed\nRadna Dzielnicy Bielany m.st. Warszawy\nDotyczy: interpelacji UD-III-WOR.0003.262.2026.KBO z 24 lipca 2026 r.\nW odpowiedzi na Pani interpelację UD-III-WOR.0003.262.2026.KBO z 24 lipca 2026 r., w sprawie utworzenia przestrzeni aktywności lokalnej na Rudzie, informuję, że działka ewidencyjna nr 28/5 z obrębu 7-04-03 znajduje się na terenie objętym ustaleniami miejscowego planu zagospodarowania przestrzennego Marymont II część I w jednostce MWU5, dla której obowiązują następujące ustalenia szczegółowe zawarte w § 24:\nPrzeznaczenie terenu:\nTeren zabudowy mieszkaniowej wielorodzinnej z usługami.\nPrzeznaczenie podstawowe: Adaptowana zabudowa mieszkaniowa wielorodzinna wraz z zielenią urządzoną i zielenią parkową towarzyszącą zabudowie mieszkaniowej; Nie dopuszcza się wprowadzania nowej zabudowy mieszkaniowej.\nPrzeznaczenie dopuszczalne:\nUsługi nieuciążliwe dla otoczenia towarzyszące zabudowie mieszkaniowej; Garaże podziemne i parkingi wielopoziomowe.\nWarunki zabudowy i zagospodarowania terenu:\nDostępność komunikacyjna (…) od strony ulic okalających; wewnętrzna wyłącznie w obrębie zaznaczonej na rysunku planu strefy, na której dopuszcza się: ruch kołowy uspokojony oraz parkowanie samochodów osobowych, w tym na parkingach wydzielonych, w zatokach oraz w garażach wielopoziomowych. (…) Ustala się nakaz zachowania co najmniej 30% powierzchni biologicznie czynnej działek budowlanych. (…) Wysokość nowej zabudowy usługowej określa się na maksimum 4 kondygnacje naziemne.(…) Parkowanie na terenie inwestycji własnej według wskaźnika ustalonego w §16 uchwały. (…) Linie zabudowy Ustala się nieprzekraczalne linie zabudowy zgodnie z rysunkiem projektu planu. (….) W zakresie ochrony przyrody zgodnie z ustaleniami § 19 i 20 uchwały.\nZ uwagi na powyższe, wnioskowane „utworzenie przestrzeni aktywności lokalnej” w obszarze MWU 5 nie jest sprzeczne z ustaleniami obowiązującego miejscowego planu zagospodarowania przestrzennego.\nJednakże stan prawny ww. działki nadal pozostaje nieuregulowany. Zgodnie z informacjami z Biura Spraw Dekretowych Urzędu m.st. Warszawy, odnośnie omawianego terenu nadal prowadzone są postępowania zwrotowe i odszkodowawcze dawnych właścicieli lub ich spadkobierców, w trybie Dekretu z 26 października 1945 r. o własności i użytkowaniu gruntów na obszarze m.st. Warszawy (Dz. U. z 1945 r. Nr 50, poz. 279).\nObecnie działka ewid. nr 28/5 z obrębu 7-04-03 jest interwencyjnie sprzątana na zlecenie pracownika Wydziału Ochrony Środowiska dla Dzielnicy Bielany.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Ilona Popławska",
 "lok_wzmianki": [
 {
+"rodzaj": "obszar",
+"nazwa": "Ruda"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Klaudyny"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Mickiewicza"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Armii Krajowej"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Gwieździsta"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e0429b385d22",
 "lokalizacje": [
+{
+"nazwa": "Rondo Ruda",
+"lat": 52.279386,
+"lon": 20.973865,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Klaudyny",
 "lat": 52.282204,
 "lon": 20.972377,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Adama Mickiewicza",
+"lat": 52.271758,
+"lon": 20.984133,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Armii Krajowej",
+"lat": 52.272381,
+"lon": 20.965593,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Gwiaździsta",
+"lat": 52.282627,
+"lon": 20.982247,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9903,11 +9985,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany"
+"Bielany",
+"Żoliborz"
 ],
 "obszary": [
-"Bielany"
-]
+"Bielany",
+"Żoliborz"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o podjęte dotychczas działania w sprawie utworzenia przestrzeni aktywności lokalnej na Rudzie, wskazując na sygnały mieszkańców dotyczące potrzeby realizacji inwestycji na działce nr 28/5. Zapytała również, czy Urząd ma obecnie pomysł na zagospodarowanie tej powracającej potrzeby oraz jakie są dalsze plany w tym zakresie.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy informuje, że działka nr 28/5 objęta jest miejscowym planem zagospodarowania przestrzennego, który nie wyklucza możliwości utworzenia przestrzeni aktywności lokalnej, jednak jej stan prawny pozostaje nieuregulowany z powodu prowadzonych postępowań zwrotowych i odszkodowawczych. Obecnie działka jest interwencyjnie sprzątana na zlecenie Wydziału Ochrony Środowiska.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9919,7 +10006,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-10",
 "slug": "szwed-malgorzata-interpelacja-nr-261",
-"updated": "2026-12-20T11:27:34",
+"updated": "2027-01-02T10:53:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+261-2026.pdf/413ca104-4c80-12d8-bba2-43f7f59cb7e5?t=1785242816416",
 "pdf_pismo_nazwa": "interpelacja+261-2026.pdf",
@@ -9937,11 +10024,11 @@
 "tresc_odpowiedzi": "Warszawa, 10 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.261.2026.KBO\n\nPani\nMałgorzata Szwed\nRadny Dzielnicy Bielany m.st. Warszawy\nDotyczy: interpelacji nr UD-III-WOR.0003.261.2026.KBO z 28 lipca 2026 r.\nw odpowiedzi na interpelację nr UD-III-WOR.0003.261.2026.KBO z dnia 28 lipca 2026 r. dotyczącą udzielenia informacji w zakresie planowanego remontu lub modernizacji ujęcia wody oligoceńskiego przy ul. Klaudyny, uprzejmie informuję, że przedmiotowa studnia oligoceńska jest poddawana systematycznie konserwacji i przeglądowi technicznemu na podstawie zawartej umowy z firmą zewnętrzną.\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Ilona Popławska",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Klaudyny"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a968c83f1155",
 "lokalizacje": [
 {
@@ -9949,7 +10036,7 @@
 "lat": 52.282204,
 "lon": 20.972377,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9961,7 +10048,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna pyta, czy dzielnica planuje remont lub modernizację ujęcia wody oligoceńskiej przy ul. Klaudyny oraz czy przeprowadzono analizę jego stanu technicznego i eksploatacyjnego. Prosi o przekazanie wyników analizy lub wskazanie terminu planowanych prac.",
+"podsumowanie_odpowiedz": "Zastępca burmistrza informuje, że studnia oligoceńska przy ul. Klaudyny jest objęta systematyczną konserwacją i przeglądem technicznym na podstawie zawartej umowy z firmą zewnętrzną.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9973,7 +10063,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-07",
 "slug": "szwed-malgorzata-interpelacja-nr-260",
-"updated": "2026-12-20T11:27:41",
+"updated": "2027-01-02T10:53:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+260-2026.pdf/4bceab74-2018-86a0-664d-f7308219562d?t=1785242746215",
 "pdf_pismo_nazwa": "interpelacja+260-2026.pdf",
@@ -9989,16 +10079,36 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.88,
 "tresc_odpowiedzi": "Warszawa, 06 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.260.2026.KBO\nPani\nMałgorzata Szwed\nRadny Dzielnicy Bielany\nm.st. Warszawy\nW sprawie: interpelacji nr UD-III-WOR.0003.260.2026.KBO z 24 lipca 2026 r.\n\nodpowiadając na Pani interpelację nr UD-III-WOR.0003.260.2026.KBO złożoną 24 lipca 2026 r., w sprawie „wsparcia mieszkańców budynków na tzw. Piechotkowie w zakresie remontu i docieplenia budynków oraz podjęcia rozmów z Mazowieckim Wojewódzkim Konserwatorem Zabytków” informuję, że aktualnie organem właściwym do opiniowania remontów/dociepleń budynków znajdujących się w Gminnej Ewidencji Zabytków jest Stołeczny Konserwator Zabytków, działający z upoważnienia Prezydenta m.st. Warszawy. Sprawy modernizacji każdego budynku rozpatrywane są przez organ konserwatorski indywidualnie na wniosek konkretnej wspólnoty mieszkaniowej lub jednostki reprezentującej współwłaścicieli nieruchomości. Wspólnota mieszkaniowa lub jej pełnomocnik, może zwrócić się do Stołecznego Konserwatora Zabytków z wnioskiem o wydanie zaleceń konserwatorskich określających sposób korzystania z zabytku nieruchomego, jego zabezpieczenia i wykonania prac konserwatorskich oraz zakres dopuszczalnych zmian w tym zabytku. Aktualnie istnieje szereg technologii umożliwiających docieplenie obiektów zabytkowych, co umożliwia wybór rozwiązania zgodnego z wymogami ochrony konserwatorskiej. Możliwe jest również ubieganie się o dotację lub refundację prace konserwatorskich, restauratorskich lub robót budowlanych przy zabytku ujętym w gminnej ewidencji zabytków. Opinię w tej sprawie wydaje Stołeczny Konserwator Zabytków na podstawie szczegółowej dokumentacji, która dotyczy planowanych lub wykonanych robót budowlanych.\nNależy podkreślić, że w przypadku uzyskania negatywnej opinii Stołecznego Konserwatora Zabytków na etapie procedowania wniosku o pozwolenie na roboty budowlane (docieplenie elewacji), możliwe jest złożenie zażalenia do Ministra Kultury i Dziedzictwa Narodowego, który jako organ II instancji może uwzględnić argumenty właściciela budynku.\nW związku z powyższym ewentualne działania wspierające mieszkańców w rozmowach ze Stołecznym Konserwatorem Zabytków mogą zostać rozważone po wyczerpaniu przez wspólnotę mieszkaniową wszystkich możliwości przewidzianych opisanymi procedurami.\nW kwestii „podjęcia działań zmierzających do wypracowania rozwiązania łączącego ochronę zabytkowego charakteru budynków z ich termomodernizacją” informuję, że z uwagi na indywidualne uwarunkowania każdej nieruchomości, właściwe wydaje się analizowanie rozwiązań dla konkretnych budynków adekwatnie do sytuacji.\nZastępca Burmistrza\nDzielnicy Bielany m.st. Warszawy\n/-/ Włodzimierz Piątkowski",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Piechotków"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b4886d4b756f",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Piechocka",
+"lat": 52.305004,
+"lon": 20.977913,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta, czy dzielnica może wesprzeć mieszkańców budynków na tzw. Piechotkowie w rozmowach z Mazowieckim Wojewódzkim Konserwatorem Zabytków w sprawie remontu i docieplenia budynków, oraz czy możliwe jest wypracowanie rozwiązania łączącego ochronę zabytkowego charakteru z termomodernizacją.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że organem właściwym do opiniowania remontów i dociepleń budynków wpisanych do gminnej ewidencji zabytków jest Stołeczny Konserwator Zabytków. Działania wspierające mieszkańców w rozmowach z konserwatorem mogą zostać rozważone po wyczerpaniu przez wspólnotę mieszkaniową procedur przewidzianych przepisami. Wspólnota może ubiegać się o dotację na prace konserwatorskie lub budowlane.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10156,7 +10266,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-10",
 "slug": "lisiak-krystian-interpelacja-nr-256",
-"updated": "2026-12-20T11:28:53",
+"updated": "2027-01-02T10:54:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+256-2026.pdf/bd0524bb-28f5-d32b-58f8-d10d20c0997c?t=1785242132593",
 "pdf_pismo_nazwa": "interpelacja+256-2026.pdf",
@@ -10174,11 +10284,19 @@
 "tresc_odpowiedzi": "Warszawa, 7 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.256.2026.BPI\n\nPan Krystian Lisiak\nRadny Dzielnicy Bielany m. st. Warszawy\n\nDotyczy: utworzenia nowego parku miejskiego przy ul. Conrada i Brązowniczej\nW odpowiedzi na interpelację z 28 lipca 2026r. znak UD-III-WOR.0003.256.2026.BPI, w sprawie utworzenia nowego parku miejskiego informuję, że nieruchomość położona przy ul. Conrada i ul. Brązowniczej jest w użytkowaniu wieczystym Warszawskiej Spółdzielni Mieszkaniowej „Chomiczówka”. Obszar będący przedmiotem wniosku stanowi część nieruchomości oddanej w użytkowanie wieczyste z przeznaczeniem pod budownictwo mieszkaniowe oraz infrastrukturę towarzyszącą zabudowie mieszkaniowej, w jego skład wchodzą:\ndziałki ewidencyjne nr 66, 67 z obrębu 7-08-10 – oddane w użytkowanie wieczyste na mocy decyzji Zarządu Gminy Warszawa-Bielany nr 51/97 z 16 grudnia 1997r., na podstawie art. 80 ust. 2 i 3 ustawy z dnia 29 kwietnia 1985 r. o gospodarce gruntami i wywłaszczaniu nieruchomości,\ndziałki ewidencyjne nr 68, 69, 72, 74, 77, 79, 90, 110, 111 z obrębu 7-08-10 – oddane w użytkowanie wieczyste umową notarialną rep. A nr 7939/97 z 30 grudnia 1997r., na podstawie art. 88a ww. ustawy.\nPrzedmiotowy teren jest obecnie w większości niezabudowany, zagospodarowany zielenią niską i wysoką, na części terenu znajduje się betonowy plac i miejsca parkingowe z drogą dojazdową.\nDla obszaru wskazanego w piśmie jako 2ZP, w obowiązującym miejscowym planie zagospodarowania przestrzennego osiedla Chomiczówka – część II – rejon ul. Conrada, ustalono przeznaczenie podstawowe: zieleń urządzoną – park oraz przeznaczenie dopuszczalne: obiekty i urządzenia sportowe, place zabaw, obiekty gospodarki wodami opadowymi i roztopowymi, zbiorniki wodne.\nGranicami ww. obszaru 2ZP objęte są w całości działki ew. nr 67, 72, 74, 77, 79, 110, zaś w części działki ew. nr 66, 68, 69, 90, 111.\nDla pozostałej nieznacznej część działek ew. nr 66, 68 i 69 określono przeznaczenie pod drogę 8KDD tj. drogę publiczną – klasy dojazdowej. Natomiast dla pozostałej części działek ew. nr 90 i 111 określono przeznaczenie 2KS: obiekty i urządzenia komunikacji samochodowej – parking powierzchniowy.\nW trakcie prowadzonej kontroli realizacji ww. umowy oraz decyzji w zakresie sposobu korzystania z nieruchomości oddanych w użytkowanie wieczyste, uzyskano z Biura Architektury i Planowania Przestrzennego pismem 12 maja 2026r. oraz z Wydziału Architektury i Budownictwa dla Dzielnicy Bielany pismem z 8 maja 2026 r. informacje, że dla omawianego terenu nie było wydanej decyzji o warunkach zabudowy oraz decyzji o pozwoleniu na budowę dla WSB-M „Chomiczówka”.\nCelem zapewnienia rozpoczęcia działań inwestycyjnych Dzielnicy, wielokrotnie proponowałem Warszawskiej Spółdzielni Budowlano-Mieszkaniowej „Chomiczówna”, aby ta zrzekła się przysługującego prawa użytkowania wieczystego, do gruntów położonych w rejonie ul. J. Conrada, ul. Brązowniczej, ul. Kwitnącej, tym samym stwarzając gwarancję zachowania charakteru publicznego tego miejsca. Wypełnieniem tej gwarancji miało być określenie dla tego terenu w miejscowym planie zagospodarowania przestrzennego, przeznaczenia pod zieleń urządzoną – park, oznaczonego symbolem ZP. Co też się urzeczywistniło. Wskazałem, że powyższe rozwiązanie pozwoli Spółdzielni na uniknięcie negatywnych konsekwencji wynikających z niedotrzymania zapisów ww. decyzji i aktu notarialnego.\nNależy zaznaczyć, że powyższa propozycja odpowiadała na potrzeby społeczności i mieszkańców Dzielnicy Bielany oraz wyznaczyła jasny kierunek naszych działań.\nTrzeba jednak dodać, że Spółdzielnia do tej pory nie zajęła stanowiska w tej sprawie ani nie przedstawiła alternatywnego rozwiązania, które umożliwiłoby rozpoczęcie prac nad nowym lokalnym parkiem.\nWarto nadmienić, że tam gdzie jest to możliwe, we współpracy z partnerami lokalnymi nieprzerwanie realizujemy rewitalizację zieleni w naszej dzielnicy.\nInwentaryzacje drzew i krzewów wykonywane są wyłącznie w sytuacji, gdy istniejąca zieleń znajduje się na nieruchomościach będących własnością m.st. Warszawy. W pozostałych przypadkach nie posiadamy kompetencji do realizowania tego typu zadań.\nNa terenie m.st. Warszawy obowiązują standardy ochrony zieleni, wprowadzone zarządzeniami Prezydenta m.st. Warszawy, w tym:\nStandard sadzenia drzew z doborem gatunkowym,\nStandard ochrony zieleni w procesach inwestycyjnych,\nStandard przeglądów i analiz dendrologicznych,\nStandard pielęgnacji i cięcia drzew.\nWyżej wymienione standardy obowiązują wszystkie jednostki miejskie. Wszelkie działania m.in. określenie sposobu realizacji inwestycji i przygotowanie dokumentacji projektowej, realizowane są zgodnie z powyższymi dokumentami.\nOsoba do kontaktu: Agnieszka Tokarska, atokarska@um.warszawa.pl, telefon: 22-443-48-39,\nadres do korespondencji: ul. S. Żeromskiego 29, 01-882 Warszawa,\nePUAP:/UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Włodzimierz Piątkowski",
 "lok_wzmianki": [
 {
+"rodzaj": "obszar",
+"nazwa": "Chomiczówka"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Josepha Conrada"
+"ulica": "Conrada"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Brązownicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "704642416aab",
 "lokalizacje": [
 {
@@ -10186,7 +10304,14 @@
 "lat": 52.27336,
 "lon": 20.926345,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Brązownicza",
+"lat": 52.272807,
+"lon": 20.923834,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10198,7 +10323,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bielany wnioskuje o przedstawienie informacji dotyczących działań planowanych przez Zarząd Dzielnicy w celu realizacji ustaleń miejscowego planu zagospodarowania przestrzennego w zakresie utworzenia nowego parku miejskiego przy ulicy Conrada i Brązowniczej, w tym stanu prawnego nieruchomości, możliwości formalno-prawnych oraz organizacyjnych, a także planowanego harmonogramu działań.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bielany informuje, że nieruchomość przy ulicy Conrada i Brązowniczej jest w użytkowaniu wieczystym Warszawskiej Spółdzielni Mieszkaniowej „Chomiczówka”, która dotychczas nie zajęła stanowiska w sprawie zrzeczenia się prawa użytkowania wieczystego. Urząd nie posiada kompetencji do przeprowadzenia inwentaryzacji zieleni na terenie niebędącym własnością m.st. Warszawy. Działania inwestycyjne będą podejmowane zgodnie z obowiązującymi standardami ochrony zieleni, jednak brak współpracy ze spółdzielnią uniemożliwia rozpoczęcie prac.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10519,7 +10647,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "szwed-malgorzata-interpelacja-nr-250",
-"updated": "2026-12-20T11:27:50",
+"updated": "2027-01-02T10:53:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+250-2026.pdf/f44c2d32-c4bd-cae5-3961-2cabeecc540a?t=1785241032963",
 "pdf_pismo_nazwa": "interpelacja+250-2026.pdf",
@@ -10537,53 +10665,41 @@
 "tresc_odpowiedzi": "Warszawa,10 sierpnia 2026 r.\nZnak sprawy: UD-III.WOR.0003.250.2026.BPI\nPani\nMałgorzata Szwed\nRadna Dzielnicy\nBielany m.st. Warszawy\nDotyczy: interpelacji UD-III-WOR.0003.250.2026.BPI\nw odpowiedzi na interpelację UD-III-WOR.0003.250.2026.BPI, która wpłynęła do tutejszego Urzędu 29 lipca 2026 r. w sprawie braku dostępności stacji rowerów miejskich Veturillo na terenie Osiedla Ruda informuję, że Pani interpelacja została przekazana do Zarządu Dróg Miejskich jako jednostki właściwej do udzielenia odpowiedzi na pytania.\nPoinformuję Panią o dalszych krokach po uzyskaniu odpowiedzi z Zarządu Dróg Miejskich.\nw z. BURMISTRZA\n/-/ Ilona Popławska\nZastępca Burmistrza\nDzielnicy Bielany m. st. Warszawy",
 "lok_wzmianki": [
 {
+"rodzaj": "obszar",
+"nazwa": "Ruda"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Potocka"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Klaudyny"
-},
-{
-"rodzaj": "adres",
-"ulica": "Stefana Żeromskiego",
-"numer": "29"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "51e90c6b2644",
 "lokalizacje": [
+{
+"nazwa": "Rondo Ruda",
+"lat": 52.279386,
+"lon": 20.973865,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Potocka",
 "lat": 52.274707,
 "lon": 20.980786,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Klaudyny",
 "lat": 52.282204,
 "lon": 20.972377,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Stefana Żeromskiego 29",
-"lat": 52.276611,
-"lon": 20.94835,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10592,12 +10708,15 @@
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Bielany",
-"Śródmieście"
+"Żoliborz"
 ],
 "obszary": [
 "Bielany",
-"Śródmieście"
-]
+"Żoliborz"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o przyczyny likwidacji stacji rowerów miejskich Veturilo w rejonie salonu Toyota na Osiedlu Ruda oraz o plany uruchomienia nowej stacji, możliwość wskazania lokalizacji we współpracy z właściwymi podmiotami i uzupełnienia infrastruktury o stojaki rowerowe.",
+"podsumowanie_odpowiedz": "Została przekazana do Zarządu Dróg Miejskich jako jednostki właściwej do udzielenia odpowiedzi. Zastępca burmistrza poinformuje o dalszych krokach po uzyskaniu odpowiedzi z tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

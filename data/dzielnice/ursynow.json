@@ -5881,7 +5881,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "grupa-radnych-interpelacja-nr-586",
-"updated": "2026-12-20T11:26:43",
+"updated": "2027-01-02T10:53:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/586+interpelacja.pdf/f9ff98c3-f5ba-3739-0fe6-53031a9919e2?t=1787662808271",
 "pdf_pismo_nazwa": "586+interpelacja.pdf",
@@ -5898,19 +5898,56 @@
 "tresc_odpowiedzi": "Kd\r\n\r\nfe\r\n\r\nZnak sprawy: UD-XII-ZOR.0003.127.2026.AKU\r\n\r\nnvk.\r\n\r\nZastępca Burmistrza Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61. 02-777 Warszawa. tel. 22 443 71 15.faks 22443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl. ursynow.um.warszawa.pl\r\n\r\nLG: OD NN\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY URSYNÓW\r\nZESPÓŁ OBSŁUGI RADY\r\nDLA DZIELNICY URSYNÓW\r\n\r\nMA. 2026 -08- 28  -1ze-\r\n\r\nWarszawa, dn/$ sierpnia 2026 r.\r\n\r\nPani Ewelina Degowska\r\nDyrektor Stołecznego Zarządu\r\nRozbudowy Miasta\r\n\r\nul. Senatorska 29/31\r\n\r\n00-099 Warszawa\r\n\r\ntel. (22) 277 58 00\r\n\r\nW związku ze złożoną interpelacją Radnych Dzielnicy Ursynów Pana Michała Bartosika i Pani Olgi\r\n\r\nGórnej, zarejestrowaną pod nr586 w sprawie przygotowania zadania dotyczącego przebudowy\r\n\r\nskrzyżowań ul. Pileckiego z ulicami Herbsta i Zięby oraz ul. Pileckiego z ulicami Roentgena\r\n\r\ni Ciszewskiego, zwracam się z prośbą o zajęcie stanowiska w sprawie i przesłanie odpowiedzi do\r\n\r\ntutejszej jednostki.\r\n\r\nW odpowiedzi prosimy o podanie numeru interpelacji: 586\r\n\r\nOtrzymują:\r\n1. Adresat\r\n2. Wydział Organizacyjny Dzielnicy Ursynów m. st. Warszawy\r\n3. Zespół Obsługi Rady Dzielnicy Ursynów m. st. Warszawy\r\n4. a/a\r\n\r\nZ poważaniem,",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Rotmistrza Witolda Pileckiego"
+"rodzaj": "skrzyzowanie",
+"ulica": "Pileckiego",
+"ulica2": "Herbsta"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Pileckiego",
+"ulica2": "Zięby"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Pileckiego",
+"ulica2": "Roentgena"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Pileckiego",
+"ulica2": "Ciszewskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "77f7b0f6e966",
 "lokalizacje": [
 {
-"nazwa": "Rotmistrza Witolda Pileckiego",
-"lat": 52.14905,
-"lon": 21.033702,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Rotmistrza Witolda Pileckiego / Stanisława Herbsta",
+"lat": 52.151088,
+"lon": 21.027282,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rotmistrza Witolda Pileckiego / Zięby",
+"lat": 52.15101,
+"lon": 21.026664,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rotmistrza Witolda Pileckiego / Wilhelma Konrada Roentgena",
+"lat": 52.149305,
+"lon": 21.032504,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rotmistrza Witolda Pileckiego / Jana Ciszewskiego",
+"lat": 52.149588,
+"lon": 21.032666,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5922,7 +5959,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radni Dzielnicy Ursynów zwracają się z prośbą o przekazanie szczegółowych informacji dotyczących planowanego zakresu i harmonogramu prac przygotowawczych do przebudowy skrzyżowań ul. Pileckiego z ul. Herbsta i Zięby oraz ul. Pileckiego z ul. Roentgena i Ciszewskiego. Pytają, czy prace obejmą badania natężenia ruchu, koncepcje przebudowy, dokumentację projektową, analizy organizacji ruchu oraz rozpoznanie kolizji z infrastrukturą. Proszą także o informację, na jakim etapie jest przygotowanie dokumentacji, jakie działania zostały podjęte oraz kiedy planowane jest rozpoczęcie prac projektowych.",
+"podsumowanie_odpowiedz": "Zarząd Rozwoju Miasta poinformował, że zadanie obejmuje przygotowanie dokumentacji projektowej, w tym analizę ruchu, koncepcje przebudowy oraz dokumentację techniczną. Prace przygotowawcze są na etapie opracowywania koncepcji, a termin rozpoczęcia realizacji inwestycji nie został jeszcze określony. Obie inwestycje będą realizowane równolegle.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -3804,7 +3804,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-07",
 "slug": "jedrzejczyk-barbara-interpelacja-nr-468",
-"updated": "2026-12-20T11:26:24",
+"updated": "2027-01-02T10:52:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+468.2026+%281%29.pdf/5f6a70d7-4b89-f650-5eaa-1a360c18a21a?t=1785477302316",
 "pdf_pismo_nazwa": "interpelacja+nr+468.2026+(1).pdf",
@@ -3821,66 +3821,56 @@
 "tresc_odpowiedzi": "Gi)\r\nżę Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy\r\n\r\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\r\nzoliborz.sekretariatQum.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\r\n\r\n)\r\n\r\n)\r\nWarszawa, a) sierpnia 2026 r.\r\nZnak sprawy: UD-XVIII-WOR.0003.99.2026.WCZ\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nUrzad Dzielnicy Żoliborz Pan\r\nWydział Obsługi Rady Dzielnicy Łukasz Puchalski\r\ne Dyrektor Zarządu Dróg Miejskich\r\nz 2026 -08- 05 ul. Chmielna 120\r\nEJ 00-801 Warszawa\r\npodpis ..............\r\n\r\nDotyczy: interpelacji nr 468/2026\r\n\r\nGianna fa. E URZ\r\n\r\nw załączeniu przesyłam w celu rozpatrzenia zgodnie z właściwością interpelację nr 468/2026 Radnej\r\nDzielnicy Żoliborz m.st. Warszawy Pani Barbary Jędrzejczyk w części, dotyczącej wyznaczenia miejsc\r\ntypu FREE GRAFFITI w lokalizacjach:\r\n\r\ne wiadukt Żoliborski - od strony Żoliborza,\r\n\r\ne tunele pod ul. Słomińskiego prowadzące w kierunku ul. ul. Krajewskiego,\r\nbędących w administrowaniu Zarządu Dróg Miejskich.\r\nProszę również o informację, czy ZDM planuje wyznaczenie innych administrowanych obiektów na\r\nww. cele w Dzielnicy Żoliborz.\r\n\r\nUprzejmie proszę o zajęcie stanowiska i udzielenie odpowiedzi z powołaniem się na numer\r\ninterpelacji.\r\n\r\n21\r\nrz prak\r\nZałączniki: r\r\nInterpelacja nr 468/2026\r\n\r\nA\r\nZĄSTEP.CA EURMISTJRZA\r\nDZIELNICY ŻLLIBĆ zaj) VJARSZAWY\r\nIĄ j AL.\r\n\r\nTómadz Mielcarz\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Barbara Jędrzejczyk Radna Dzielnicy Żoliborz m.st. Warszawy\r\n2. Wydział Obsługi Rady Dzielnicy\r\n\r\n3. Wydział Organizacyjny dla Dzielnicy\r\n\r\n4. aa.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Rafała Krajewskiego"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Zygmunta Słomińskiego"
+"rodzaj": "obiekt",
+"ulica": "Słomińskiego",
+"nazwa": "tunele pod ul. Słomińskiego prowadzące w kierunku ul. Krajewskiego"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Żoliborz"
+"ulica": "Dworzec Gdański",
+"nazwa": "wiadukt Żoliborski od strony Żoliborza"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Dworzec Gdański"
+"rodzaj": "dzielnica",
+"nazwa": "Żoliborz"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ecc137203082",
 "lokalizacje": [
-{
-"nazwa": "Rafała Krajewskiego",
-"lat": 52.259354,
-"lon": 21.0013,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Zygmunta Słomińskiego",
 "lat": 52.257777,
 "lon": 20.994568,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Dzielnicy Żoliborz",
-"lat": 52.270069,
-"lon": 20.9833,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Dworzec Gdański",
-"lat": 52.258059,
-"lon": 20.994186,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Most Gdański",
+"lat": 52.262555,
+"lon": 21.015035,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Żoliborz"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
+"Praga-Północ",
+"Śródmieście"
+],
+"obszary": [
+"Praga-Północ",
 "Śródmieście",
 "Żoliborz"
 ],
-"obszary": [
-"Śródmieście",
-"Żoliborz"
-]
+"podsumowanie_pismo": "Radna Dzielnicy Żoliborz wnioskuje o podjęcie działań w celu wyznaczenia nowych miejsc FREE GRAFFITI na terenie dzielnicy, wskazując m.in. wiadukt Żoliborski i tunele pod ul. Słomińskiego. Pyta, czy Zarząd Dzielnicy prowadził rozmowy z Zarządem Dróg Miejskich w tej sprawie oraz czy analizowano wskazane lokalizacje pod kątem objęcia programem FREE GRAFFITI.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Żoliborz przekazał interpelację do Dyrektora Zarządu Dróg Miejskich w celu zajęcia stanowiska i udzielenia odpowiedzi z powołaniem się na numer interpelacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

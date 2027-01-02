@@ -2518,7 +2518,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-24",
 "slug": "kuszlejko-tomasz-interpelacja-nr-406",
-"updated": "2026-12-20T11:24:34",
+"updated": "2027-01-02T10:52:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+406.pdf/aaec212c-2477-c252-064b-ac6a816c3407?t=1785316419019",
 "pdf_pismo_nazwa": "Interpelacja+406.pdf",
@@ -2535,19 +2535,32 @@
 "tresc_odpowiedzi": "Sh\r\n%e Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22 443 50 03, faks 22 443 50 04\r\nwilanow.sekretariatOum.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 11 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-XV-ZRD.0003.83.2026.INO\r\n\r\nPan Tomasz Kuszłejko\r\nRadny Dzielnicy Wilanów\r\n\r\nDotyczy: interpelacji nr 406 w sprawie zieleni w okolicy ul. Rycerstwa Polskiego.\r\n\r\nW odpowiedzi na ww. interpelację uprzejmie informuję, że przeanalizujemy możliwość\r\nrozbetonowania wskazanych terenów oraz wykonanie nasadzeń, biorąc pod uwagę warunki\r\n\r\nterenowe, oraz możliwości budżetowe.\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW |\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndła DZIELNICY WILANÓW\r\n\r\n12 -08- 2026\r\n\r\nWPŁYNĘŁO\r\nr ZA\r\npodpis",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Rycerstwa Polskiego"
+"rodzaj": "adres",
+"ulica": "Rycerstwa Polskiego",
+"numer": "4"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Rycerstwa Polskiego",
+"ulica2": "Oś Królewska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6097afb2ceef",
 "lokalizacje": [
 {
-"nazwa": "Rycerstwa Polskiego",
-"lat": 52.165972,
-"lon": 21.076989,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Rycerstwa Polskiego 4",
+"lat": 52.166642,
+"lon": 21.077775,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rycerstwa Polskiego / Oś Królewska",
+"lat": 52.164984,
+"lon": 21.077035,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2559,7 +2572,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość rozbetonowania fragmentu chodnika przy budynku przy ul. Rycerstwa Polskiego 4 od strony Al. Wilanowskiej w celu poprawy warunków wzrostu drzew oraz o ewentualne zasadzenie krzewów w miejscu zlikwidowanej nawierzchni. Prosi także o rozważenie częściowego odbetonowania chodnika i posadzenia krzewów w gruncie rodzimym w miejscu donic przy zbiegu ul. Rycerstwa Polskiego i Osi Królewskiej, zamiast utrzymywania krzewów w donicach.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że przeanalizuje możliwość rozbetonowania wskazanych terenów oraz wykonania nasadzeń, uwzględniając warunki terenowe i możliwości budżetowe.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2571,7 +2587,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-24",
 "slug": "kuszlejko-tomasz-interpelacja-nr-405",
-"updated": "2026-12-20T11:24:42",
+"updated": "2027-01-02T10:52:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+405.pdf/b8f309e3-80a4-cb4a-ce5a-b02cbbcf08fe?t=1785316406861",
 "pdf_pismo_nazwa": "Interpelacja+405.pdf",
@@ -2588,65 +2604,52 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawą, tel. 22 443 50 02, 22 443 50 03, faks 22 443 50 04\r\nwilanow.sekretariatQ©um.warszawa.pl, um.warszawa.pl, wiłanow.um.warszawa.pl\r\n\r\nWarszawa, 2026 -07- 3 1.\r\n\r\nZnak sprawy: UD-XV-WOR.0003.82.2026.IN0\r\nNr pisma w sprawie: 3.PKO\r\n\r\nPan\r\nTomasz Kuszłejko\r\nRadny Dzielnicy Wilanów\r\n\r\nDotyczy: interpelacji nr 405 w sprawie zarośniętego koryta Potoku Służewieckiego.\r\n\r\nw związku z Pana interpelacją w powyższej sprawie uprzejmie informuję, że wystąpiono do Wód\r\nPolskich — jednostki prowadzącej przywołane przez Pan przedsięwzięcie, o udzielenie odpowiedzi na\r\nPana wystąpienie. Niezwłocznie po jej otrzymaniu, informacja o jej treści zostanie przekazana Panu\r\nodrębnym pismem.\r\n\r\nwILANÓ\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\n03 -08- 2026\r\n\r\nWPŁYNĘŁO\r\n\r\nareo pozec narz a roo e Bop onocą tre raRtaWnasaaooteode",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "4"
-},
-{
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "2"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Aleja Wilanowska"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Arbuzowa"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Aleja Rzeczypospolitej"
+"ulica": "Zdrowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Aleje Rzeczypospolitej"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Przyczółkowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0fc15ceb48ea",
 "lokalizacje": [
-{
-"nazwa": "Franciszka Klimczaka 4",
-"lat": 52.164505,
-"lon": 21.081641,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Franciszka Klimczaka 2",
-"lat": 52.164609,
-"lon": 21.082653,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Wilanowska",
-"lat": 52.174892,
-"lon": 21.044947,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Arbuzowa",
 "lat": 52.169585,
 "lon": 21.055378,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Zdrowa",
+"lat": 52.168264,
+"lon": 21.063981,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Aleja Rzeczypospolitej",
 "lat": 52.160917,
 "lon": 21.071417,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przyczółkowa",
+"lat": 52.147768,
+"lon": 21.093116,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2654,11 +2657,18 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
+"Mokotów",
+"Ursynów",
 "Wilanów"
 ],
 "obszary": [
+"Mokotów",
+"Ursynów",
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o interwencję wobec podmiotu odpowiedzialnego za utrzymanie zarośniętego koryta Potoku Służewieckiego na terenie Wilanowa, w tym odcinków przy ul. Arbuzowej, Zdrowej oraz pomiędzy Al. Rzeczypospolitej a ul. Przyczółkową.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy wystąpił do Wód Polskich o udzielenie odpowiedzi w sprawie i zobowiązał się przekazać ją radnemu po otrzymaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
