@@ -3190,7 +3190,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "rojewski-mateusz-zapytanie-nr-613",
-"updated": "2026-12-20T10:25:55",
+"updated": "2027-01-02T10:33:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/613_zapytanie.pdf/09f7be3e-6007-3303-6626-7706b3a59015?t=1788348159377",
 "pdf_pismo_nazwa": "613_zapytanie.pdf",
@@ -3208,29 +3208,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Lasek Brzozowy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Tężnia Solankowa"
+"ulica": "Natolińska",
+"nazwa": "Tężnia solankowa w Lasku Brzozowym"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2f6e4f4007aa",
 "lokalizacje": [
-{
-"nazwa": "Lasek Brzozowy",
-"lat": 52.141701,
-"lon": 21.058092,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Tężnia solankowa",
 "lat": 52.218925,
 "lon": 21.163425,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3238,13 +3228,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ursynów",
 "Wawer"
 ],
 "obszary": [
-"Ursynów",
 "Wawer"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przewidywany termin przywrócenia pełnej funkcjonalności tężni solankowej w Lasku Brzozowym na Natolinie.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że Wydział Infrastruktury podjął działania w celu ustalenia przyczyn awarii i zakresu napraw. Tężnia zostanie uruchomiona po usunięciu przyczyn awarii.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3256,7 +3247,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-17",
 "slug": "rojewski-mateusz-interpelacja-nr-612",
-"updated": "2026-12-20T10:26:07",
+"updated": "2027-01-02T10:33:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/612_interpelacja.pdf/db2a34fb-59e8-ba03-55e1-37ac819cfda0?t=1788262069628",
 "pdf_pismo_nazwa": "612_interpelacja.pdf",
@@ -3274,15 +3265,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Edwarda Warchałowskiego",
+"ulica": "Warchałowskiego",
 "numer": "4"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 323 im. Polskich Olimpijczyków"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8d542229553f",
 "lokalizacje": [
 {
@@ -3290,14 +3277,7 @@
 "lat": 52.14478,
 "lon": 21.046952,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Szkoła Podstawowa nr 323 im. Polskich Olimpijczyków",
-"lat": 52.144117,
-"lon": 21.039939,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3309,7 +3289,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o stan techniczny kompleksu sportowego przy SP nr 323 przy ul. Warchałowskiego 4, zgłaszane przez mieszkańców uszkodzenia nawierzchni oraz ryzyko urazów. Wnioskuje o pilne przeprowadzenie oględzin, udokumentowanie usterek, zaplanowanie napraw i zabezpieczenie miejsc zagrożonych do czasu ich usunięcia.",
+"podsumowanie_odpowiedz": "Urzędnicy informują, że na boisku prowadzone są bieżące naprawy finansowane przez szkołę. Wydział Infrastruktury potwierdza znaczne zużycie nawierzchni, jednak z uwagi na planowaną budowę parkingu podziemnego z nowym boiskiem nad nim, kompleksowy remont nie jest obecnie planowany. Do czasu realizacji inwestycji szkoła nadal usuwa usterki w ramach posiadanych środków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3321,7 +3304,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "rojewski-mateusz-interpelacja-nr-611",
-"updated": "2026-12-20T10:26:17",
+"updated": "2027-01-02T10:33:29+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/611_interpelacja.pdf/11a9f679-b643-2ece-766d-e4074d4f8008?t=1788262069386",
 "pdf_pismo_nazwa": "611_interpelacja.pdf",
@@ -3341,9 +3324,15 @@
 "rodzaj": "adres",
 "ulica": "Stryjeńskich",
 "numer": "21"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Stryjeńskich",
+"numer": "21",
+"nazwa": "kościół pw. Ofiarowania Pańskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d72c3d423cee",
 "lokalizacje": [
 {
@@ -3351,7 +3340,14 @@
 "lat": 52.137729,
 "lon": 21.047529,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kościół pw. Ofiarowania Pańskiego",
+"lat": 52.137493,
+"lon": 21.048043,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3363,7 +3359,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o właściciela i zarządcę parkingu przy ul. Stryjeńskich 21 oraz możliwość ograniczenia postoju samochodów dostawczych w weekendy. Interesuje go także potwierdzenie własności terenu i ewentualne wprowadzenie limitów czasu postoju.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu zajęcia stanowiska i udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3375,7 +3374,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "rojewski-mateusz-interpelacja-nr-610",
-"updated": "2026-12-20T10:26:26",
+"updated": "2027-01-02T10:33:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/610_interpelacja.pdf/0d5c76df-6d3c-024f-4c1a-87a3ec90cb89?t=1788262069144",
 "pdf_pismo_nazwa": "610_interpelacja.pdf",
@@ -3393,10 +3392,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Komisji Edukacji Narodowej",
+"numer": "61",
 "nazwa": "Ursynowskie Centrum Kultury Alternatywy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "13f05cbf43f8",
 "lokalizacje": [
 {
@@ -3404,7 +3405,7 @@
 "lat": 52.148421,
 "lon": 21.04451,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3416,7 +3417,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy Ursynowskie Centrum Kultury Alternatywy prowadzi elektroniczny kalendarz rezerwacji sal oraz czy możliwe jest opublikowanie co najmniej dwutygodniowego podglądu zajętości sal na stronie internetowej, bez ujawniania danych chronionych.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał odpowiedź UCK Alternatywy, która nie zawiera zgody na publikację kalendarza zajętości sal.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3428,7 +3432,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "rojewski-mateusz-interpelacja-nr-609",
-"updated": "2026-12-20T10:26:35",
+"updated": "2027-01-02T10:33:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/609_interpelacja.pdf/86e4fa07-c39e-6003-bbb4-563c21456455?t=1788262068907",
 "pdf_pismo_nazwa": "609_interpelacja.pdf",
@@ -3445,43 +3449,26 @@
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\n\r\n%e Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01, faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 18 września 2026\r\n\r\n$Numer z rejestru pism wew\r\n\r\nPan Mateusz Rojewski\r\nRadny Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\nZespołu Obsługi Rady\r\ndla Dzielnicy Ursynów\r\n\r\nDotyczy: interpelacji nr 609\r\nSzanowny Panie Radny,\r\n\r\nW załączeniu przekazuję odpowiedź Biura Gospodarki Odpadami Urzędu m.st. Warszawy\r\nna interpelację zarejestrowaną pod nr 609 w sprawie częstotliwości mycia pojemników na bioodpady.\r\n\r\nZ wyrazami szacunku\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy\r\nUrząd Dzielnicy Ursynów\r\n18 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałączniki:\r\n\r\n1. Odpowiedź na interpelację nr 609 Dzielnica Ursynów.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
+"rodzaj": "dzielnica",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "258024981b90",
-"lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podział obowiązków oraz standard częstotliwości mycia pojemników na bioodpady, zwłaszcza w okresach wysokich temperatur, oraz możliwość wprowadzenia częstszego mycia i uproszczonego trybu zgłaszania pojemników wymagających interwencji.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Biura Gospodarki Odpadami, które określa podział obowiązków i standardy mycia pojemników na bioodpady.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3493,7 +3480,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-17",
 "slug": "rojewski-mateusz-interpelacja-nr-608",
-"updated": "2026-12-20T10:26:48",
+"updated": "2027-01-02T10:33:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/608_interpelacja.pdf/4b808083-746f-1697-36a2-c411c5cf2d7e?t=1788262068650",
 "pdf_pismo_nazwa": "608_interpelacja.pdf",
@@ -3511,10 +3498,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Béli Bartóka"
+"ulica": "Beli Bartóka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b3206009e951",
 "lokalizacje": [
 {
@@ -3522,7 +3509,7 @@
 "lat": 52.162095,
 "lon": 21.031451,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3534,7 +3521,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o docelową organizację ruchu po modernizacji ul. Beli Bartóka, w tym liczbę i sposób organizacji miejsc postojowych oraz ruchu rowerowego. Interesuje go, dlaczego nie zaplanowano oddzielnego połączenia rowerowego, jakie były przesłanki przyjętych rozwiązań oraz możliwość późniejszych korekt oznakowania bez niszczenia nowej infrastruktury i zieleni.",
+"podsumowanie_odpowiedz": "Urząd informuje, że modernizacja ma na celu poprawę bezpieczeństwa uczestników ruchu, w tym pieszych. Projekt organizacji ruchu został zatwierdzony przez Biuro Zarządzania Ruchem Drogowym. Budowa drogi dla rowerów nie została ujęta w tym zadaniu, gdyż wymagałaby znacznej przebudowy układu drogowego, likwidacji miejsc postojowych oraz była odrębnym zadaniem inwestycyjnym. Obecnie ruch rowerowy odbywa się zgodnie z przepisami po jezdni. Projektowane uspokojenie ruchu ma wpłynąć pozytywnie również na ruch rowerowy. Nie przewiduje się audytu bezpieczeństwa po zakończeniu remontu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3546,7 +3536,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "rojewski-mateusz-interpelacja-nr-607",
-"updated": "2026-12-20T10:27:02",
+"updated": "2027-01-02T10:33:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/607_interpelacja.pdf/e4de633b-0494-8871-a5f2-64fac0d11c73?t=1788262068402",
 "pdf_pismo_nazwa": "607_interpelacja.pdf",
@@ -3563,30 +3553,32 @@
 "tresc_odpowiedzi": "Skad\r\n\r\n% Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61. 02-777 Warszawa, tel. 22 443 71 01.faks 22 443 7291\r\nursynow.sekretariatQum.warszawa.pl. um.warszawa.pl. ursynow.um.warszawa.pl\r\n\r\nWarszawa, 11 września 2026\r\nWEW/3031/2026/UD-XII-ZKU\r\n\r\nOOOO SZYNCYKSZEEAWWYZWN\r\n\r\nURZĄD DZIELNICY URSYNÓW\r\nZESPÓŁ OBSŁUGI RADY\r\nDLA DZIELNICY URSYNÓW\r\n\r\nwpł s Pan Mateusz Rojewski\r\n2026 -09- 17 Az Radny Dzielnicy Ursynów m.st. Warszawy\r\n\r\ndnia\r\n\r\n[INY | ZO\r\n\r\nodpis .....- Poj se\r\n\r\nateusza Kojews\r\n\r\nDotyczy Interpe ego\r\n\r\nSzanowny Panie Radny,\r\n\r\nW odpowiedzi na złożoną przez Pana w dniu 16 sierpnia 2026 r. interpelację w sprawie sobotnich\r\ngodzin otwarcia placówek Ursynoteki przy ul. Polnej Róży i ul. Lachmana, uprzejmie informuję,\r\n\r\nże placówki te są dostępne dla mieszkańców i udostępniają księgozbiór (wypożyczenia, zwroty książek\r\noraz wolny dostęp do półek) również wtedy, gdy prowadzone są zajęcia w wybrane soboty,\r\n\r\nw godzinach 10.00-14.00.\r\n\r\nW soboty funkcjonują:\r\n\r\nGB Czytelnia Naukowa przy ul. Lachmana 5 (od 5 lat, II i IV sobota miesiąca),\r\n\r\n% - Biblioteki przy ul. Komisji Edukacji Narodowej 21 oraz przy ul. Braci Wagów 1 (od lutego\r\n2025roku, | sobota oraz Il sobota miesiąca,\r\n\r\nG _ Biblioteka przy ul. Polnej Roży 1 (od początku 2026 roku - Ii III sobota miesiąca).\r\n\r\nBiblioteka przy ul. Dembowskiego 21, w której od września do grudnia 2026 realizowany jest od 3 lat\r\nprojekt w ramach międzybibliotecznej kooperatywy wielojęzycznej (cykl dziesięciu bezpłatnych,\r\nfamilijnych spotkań z książką w j. angielskim i hiszpańskim) również jest dostępna dla czytelników z\r\nwolnym dostępem do księgozbioru i wypożyczaniem oraz zwrotem książek w czasie realizowania\r\nprojektu.\r\n\r\nHarmonogram funkcjonowania placówki przy ul. Dembowskiego 21 w 2026 roku przedstawia się\r\nnastępująco - 12, 19, 26 września; 3, 10, 17, 24 października; 7, 14, 21, 28 listopada; 5 grudnia\r\n\r\nTaki sposób organizacji pracy Ursynoteki funkcjonuje od kilku lat. Jest on związany m.in. z warunkami\r\nprzyznawania dotacji ministerialnej ze środków Ministerstwa Kultury i Dziedzictwa Narodowego,\r\n\r\nw ramach której jednym z istotnych kryteriów jest zapewnienie mieszkańcom dostępu do usług\r\nbibliotecznych również w wybrane dni wolne od pracy.\r\n\r\n\n\nPrzyjęty obecnie harmonogram pozwala na zapewnienie mieszkańcom Ursynowa dostępu do bibliotek\r\nw soboty, przy jednoczesnym racjonalnym wykorzystaniu zasobów kadrowych i finansowych Biblioteki.\r\n\r\nZ wyrazami szacunku\r\n\r\nRobert Kempa\r\nBurmistrz Dzielnicy\r\nUrząd Dzielnicy Ursynów\r\n\r\nB\r\n\r\n(dokument podpisany kwalifikowanym podpis\r\n\r\nOtrzymują: [i/lub] Do wiadomości:\r\n\r\n1. Zespół Obsługi Rady Dzielnicy Ursynów m.st. Warszawy.\r\n2. Wydział Organizacyjny dla Dzielnicy Ursynów m.st. Warszawy.\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Polnej Róży"
+"rodzaj": "adres",
+"ulica": "Polna Róża",
+"numer": "1"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Wacława Lachmana"
+"rodzaj": "adres",
+"ulica": "Lachmana",
+"numer": "5"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e7f55bbd4fac",
 "lokalizacje": [
 {
-"nazwa": "Polnej Róży",
-"lat": 52.128814,
-"lon": 21.063527,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Różana 1",
+"lat": 52.203433,
+"lon": 21.02262,
+"precyzja": "adres",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Wacława Lachmana",
-"lat": 52.156704,
-"lon": 21.040817,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Wacława Lachmana 5",
+"lat": 52.15664,
+"lon": 21.041413,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3594,11 +3586,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
+"Mokotów",
 "Ursynów"
 ],
 "obszary": [
+"Mokotów",
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny braku regularnego otwarcia dwóch placówek Ursynoteki w weekendy oraz możliwość pilotażowego otwarcia w soboty w 2027 roku bez ograniczania dostępności w dni powszednie.",
+"podsumowanie_odpowiedz": "Placówki Ursynoteki są dostępne w soboty w godzinach 10.00–14.00 podczas prowadzonych zajęć, z harmonogramem obejmującym m.in. I i III sobotę miesiąca przy ul. Polnej Róży oraz II i IV sobotę miesiąca przy ul. Lachmana. Obecny model funkcjonuje od kilku lat i wynika z warunków dotacji ministerialnej, zapewniając dostęp w wybrane dni wolne przy racjonalnym wykorzystaniu zasobów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3610,7 +3607,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "rojewski-mateusz-interpelacja-nr-606",
-"updated": "2026-12-20T10:27:18",
+"updated": "2027-01-02T10:34:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/606_interpelacja.pdf/e2e4aa4d-f4e0-e486-a306-a3206e0d28a6?t=1788262068157",
 "pdf_pismo_nazwa": "606_interpelacja.pdf",
@@ -3627,43 +3624,26 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01, faks 22 443 7291\r\nursynow.sekretariatQ©um.warszawa.pl, um.warszawa.pi, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 14 września 2026 r.\r\n\r\nZZIEJ\r\nZnak sprawy: UD-XII-WSS-P.......2026.UCA\r\n\r\n(UX-Xl-20R.0003 A4ł Ł4K. akv)\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY URSYNÓW\r\nZESPÓŁ OBSŁUGI RADY Pan\r\nDLA DZIELNICY URSYNÓW\r\nwpł Mateusz Rojewski\r\nania 2026 -09- 17 -1/26- Radny Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\n[Ef PER  TREĆ\r\nZB sc»\r\n\r\nDotyczy: Interpelacji nr 606\r\n\r\nw odpowiedzi na Pana interpelację nr 606 złożoną 31 sierpnia 2026 r. w sprawie włączenia osób z\r\nniepełnosprawnościami w życie Dzielnicy Ursynów informuję, że działania na rzecz aktywizacji\r\nspołecznej mieszkańców z niepetnosprawnościami i ich rodzin należą do działań priorytetowych\r\npodejmowanych przez Dzielnicę w obszarze spraw społecznych. Przykładem takich działań jest\r\nprowadzenie Ośrodka Wsparcia i Integracji przy ul. Belgradzkiej 33 dla 40 osób, prowadzenie jednego\r\nz dwóch w skali Miasta całodobowego Centrum Opiekuńczo-Mieszkalnego, czy też projekty\r\nrealizowane przez organizacje pozarządowe w oparciu o ogłaszane co roku otwarte konkursy ofert.\r\nTylko w 2025 roku z działań w zakresie aktywizacji społecznej osób z niepełnosprawnościami\r\nfinansowanych przez Dzielnicę skorzystały 802 osoby. Systematycznie rosną też wydatki na realizację\r\nww. projektów: w 2025 roku wyniosły one 467 005 zł , zaś w bieżącym roku 500 000 zł. Zdecydowana\r\nwiększość ww. działań jest inicjowana i realizowana w ścisłej współpracy z reprezentantami\r\nśrodowiska osób z niepełnosprawnościami i ich rodzin lub też prowadzona przez organizacje\r\nzrzeszające przedstawicieli tych środowisk przy wsparciu finansowym Dzielnicy.\r\n\r\nOdnosząc się do zadanych przez Pana pytań informuję, że w m.st. Warszawie obowiązuje Warszawski\r\nprogram działań na rzecz osób z niepełnosprawnościami do 2027. Punktem wyjścia do przygotowania\r\nprogramu a także do działań podejmowanych przez Miasto i dzielnice jest Diagnoza sytuacji osób z\r\nniepełnosprawnościami w Warszawie dostępna pod adresem: https://wsparcie.um.warszawa.pl/-\r\n/raporty-i-programy Aktualnymi danymi o sytuacji osób z niepełnosprawnościami dysponuje także\r\nOśrodek Pomocy Społecznej realizujący na rzecz tej grupy specjalistyczne usługi opiekuńcze.\r\n\r\nW okresie od początku bieżącego roku OPS udzielił wsparcia 702 mieszkańcom Dzielnicy\r\n\r\nz niepełnosprawnościami.\r\n\r\n\n\nStałą przestrzenią do artykułowania potrzeb osób z niepetnosprawnością na poziomie Miasta jest\r\nBranżowa Komisja Dialogu Społecznego ds. Niepełnosprawności (BKDS) zaś na poziomie Dzielnicy\r\nUrsynów Dzielnicowa Komisja Dialogu Społecznego (DKDS), zrzeszająca m.in. organizacje\r\npozarządowe działające na rzecz osób z niepełnosprawnością. Corocznie opinii DKDS wymaga np.\r\ntreść ogłoszenia konkursowego dot. ww. działań. Przy formułowaniu treści zadań konkursowych\r\nbrane są pod uwagę uwagi i zalecenia przedstawicieli DKDS. Wchodzą oni też w skład komisji\r\nkonkursowych decydujących o realizacji i wsparciu konkretnych projektów. Harmonogram spotkań\r\nww. gremiów znajduje się na stronach internetowych Miasta i Dzielnicy:\r\nhttps://um.warszawa.pl/waw/ngo/-/branzowa-komisja-dialogu-spolecznego-ds-niepelnosprawnosci\r\n\r\noraz https://ursynow.um.warszawa.pl/-/dzielnicowa-komisja-dialogu-spolecznego\r\n\r\nZachęcam mieszkańców do zgłaszania wszelkich uwag, postulatów i propozycji za pośrednictwem\r\nww. gremiów, jak również bezpośrednio do funkcjonującego w Urzędzie koordynatora dostępności\r\noraz pracowników wydziałów zajmujących się problematyką dostępności w obszarze społecznym,\r\nkomunikacyjnym oraz infrastrukturalnym. W mojej opinii są to zasoby i rozwiązania pozwalające na\r\nwłączenie i uczestnictwo osób z niepełnosprawnościami w życie Dzielnicy bez konieczności\r\npowoływania kolejnych gremiów, niemniej jednak Zarząd Dzielnicy pozostaje otwarty na wszelkie\r\npropozycje mieszkańców.\r\n\r\nOsoba do kontaktu: Urszula Calińska, ucalinskaQ©ursynow.pl, tel.: 443 75 25\r\n\r\nDo wiadomości:\r\n\r\nAdresat,\r\nZespół Obsługi Rady Dzielnicy Ursynów m.st. Warszawy,\r\nWydział Organizacyjny Dzielnicy Ursynów m.st. Warszawy,\r\n\r\npwpP PB\r\n\r\na/a\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
+"rodzaj": "dzielnica",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3d4e7d4ef520",
-"lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o sposoby rozpoznawania potrzeb osób z różnymi niepełnosprawnościami oraz włączania ich przedstawicieli w procesy decyzyjne na terenie dzielnicy. Interesuje go, jakie dane i działania konsultacyjne są prowadzone, kiedy odbyło się ostatnie spotkanie z organizacjami reprezentującymi osoby z niepełnosprawnościami oraz jakie zalecenia z niego wynikły i które zostały zrealizowane.",
+"podsumowanie_odpowiedz": "Urząd informuje o prowadzeniu działań priorytetowych na rzecz aktywizacji społecznej osób z niepełnosprawnościami, w tym funkcjonowaniu Ośrodka Wsparcia i Integracji oraz Centrum Opiekuńczo-Mieszkalnego. W 2025 roku wsparciem objęto 802 osoby, a wydatki na te cele wyniosły 467 005 zł. Aktualne dane dostępne są w Diagnozie sytuacji osób z niepełnosprawnościami w Warszawie oraz w OPS, który udzielił wsparcia 702 mieszkańcom w 2026 roku. Stałą przestrzenią konsultacji są Dzielnicowa Komisja Dialogu Społecznego oraz Branżowa Komisja Dialogu Społecznego ds. Niepełnosprawności. Zarząd Dzielnicy pozostaje otwarty na propozycje mieszkańców.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3675,7 +3655,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-02",
 "slug": "rojewski-mateusz-interpelacja-nr-605",
-"updated": "2026-12-20T10:27:26",
+"updated": "2027-01-02T10:34:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/605_interpelacja.pdf/c6bcfa2b-9b34-0ebe-dccb-cd77eb77b222?t=1788262067907",
 "pdf_pismo_nazwa": "605_interpelacja.pdf",
@@ -3687,22 +3667,42 @@
 "tresc": "al. Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 7118\r\nursynow.zorQ©um.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nRadny Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 16 sierpnia 2026 r.\r\n\r\nPan\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nINTERPELACJA\r\nw sprawie uporządkowania przedeptu pomiędzy ul. Wańkowicza a al. KEN\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nOd wielu lat mieszkańcy korzystają z przedeptu prowadzącego z rejonu ul. Wańkowicza 5A w stronę al.\r\nKomisji Edukacji Narodowej i stacji metra Kabaty, Jest to krótkie i intensywnie używane połączenie\r\n\r\npiesze, które podczas opadów zmienia się w błotnistą i trudno dostępną ścieżkę.\r\n\r\nTemat był już przeze mnie podnoszony, jednak odpowiedzi Dzielnicy sprowadzały się przede wszystkim\r\ndo wskazania, że grunt nie stanowi własności m.st. Warszawy. Okoliczność ta może uniemożliwiać\r\n\r\nwykonanie robót bez tytułu prawnego, ale nie zastępuje analizy sposobu rozwiązania wieloletniego\r\nproblemu. Należy zbadać zarówno możliwość porozumienia z właścicielem, jak i rozwiązania docelowe\r\n\r\nlub trasę alternatywną.\r\n\r\nW związku z powyższym proszę o odpowiedź na następujące pytania:\r\n\r\n4\r\n\r\nJakie działki obejmuje przedept, kto jest ich właścicielem, jakie jest ich przeznaczenie w planie\r\n\r\noraz czy od 2018 r. Dzielnica albo inna jednostka miejska prowadziła z właścicielem rozmowy w\r\nsprawie urządzenia przejścia?\r\n\r\n„ Czy Dzielnica przeanalizuje uzyskanie czasowego lub trwałego tytułu prawnego umożliwiającego\r\n\r\nurządzenie ciągu pieszego - w szczególności przez najem, użyczenie albo inną umowę\r\nudostępnienia gruntu - oraz przedstawi ocenę legalności, gospodarności, kosztów i stanowisko\r\nwłaściciela?\r\n\r\n. Jeżeli takie rozwiązanie okaże się niemożliwe albo niegospodarne, czy Zarząd Dzielnicy wystąpi do\r\n\r\nwłaściwych organów i jednostek m.st. Warszawy o analizę nabycia całości lub odpowiedniej części\r\ngruntu, wraz z orientacyjną wyceną i oceną zgodności z planowanym zagospodarowaniem?\r\n\r\n. Jeżeli żaden z powyższych wariantów nie będzie możliwy, jakie konkretne rozwiązanie\r\n\r\nalternatywne zapewniające całoroczne, bezpieczne i dostępne dojście z rejonu ul. Wańkowicza do\r\nstacji metra Kabaty zostanie przeanalizowane oraz w jakim terminie mieszkańcy otrzymają wynik\r\ntej analizy?\r\n\r\nZ poważaniem",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Melchiora Wańkowicza"
+"rodzaj": "skrzyzowanie",
+"ulica": "Wańkowicza",
+"ulica2": "Komisji Edukacji Narodowej"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Komisji Edukacji Narodowej",
+"nazwa": "Stacja metra Kabaty"
+},
+{
+"rodzaj": "adres",
+"ulica": "Wańkowicza",
+"numer": "5A"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7012d296d944",
 "lokalizacje": [
 {
-"nazwa": "Melchiora Wańkowicza",
-"lat": 52.133237,
-"lon": 21.066174,
+"nazwa": "Aleja Komisji Edukacji Narodowej",
+"lat": 52.148549,
+"lon": 21.04748,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Melchiora Wańkowicza 5A",
+"lat": 52.133671,
+"lon": 21.064764,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Melchiora Wańkowicza / Komisji Edukacji Narodowej"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -3711,7 +3711,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o uporządkowanie przedeptu pomiędzy ul. Wańkowicza a al. KEN, który podczas opadów staje się błotnistą i trudno dostępną ścieżką. Pyta o właściciela działek, ich przeznaczenie w planie oraz o prowadzone rozmowy z właścicielem od 2018 roku dotyczące urządzenia przejścia.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy poinformował, że grunt nie stanowi własności m.st. Warszawy, co uniemożliwia wykonanie robót bez tytułu prawnego. Zaznaczono konieczność analizy porozumienia z właścicielem lub rozwiązania alternatywnego, jednak nie przekazano konkretnych działań ani terminów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3723,7 +3726,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "rojewski-mateusz-interpelacja-nr-604",
-"updated": "2026-12-20T10:27:40",
+"updated": "2027-01-02T10:34:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/604_interpelacja.pdf/4cdf0a66-cb6a-49f9-9642-81e0c3a9e2f0?t=1788262067632",
 "pdf_pismo_nazwa": "604_interpelacja.pdf",
@@ -3740,54 +3743,26 @@
 "tresc_odpowiedzi": "+\r\n\r\nGŁ\r\n\r\n%e Zastępca Burmistrza Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 15, faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 11 września 2026\r\nUD-XII-WIR-B.1610.5.2026.JCT\r\n\r\nZarząd Transportu Miejskiego\r\nul. Grochowska 316/320\r\n03-839 Warszawa\r\n\r\nDotyczy: Interpelacja nr 604\r\n\r\nW związku ze złożoną interpelacją Radnego Dzielnicy Ursynów Pana Mateusza Rojewskiego\r\nzarejestrowaną pod nr 604 w sprawie planu komunikacji zastępczej na wypadek przerw w kursowaniu\r\nmetra M1 oraz zabezpieczenia torów metra, zwracam się z prośbą o zajęcie stanowiska i przesłanie\r\nodpowiedzi do tutejszej jednostki.\r\n\r\nW odpowiedzi prosimy o podanie numeru interpelacji: 604\r\n\r\nZ wyrazami szacunku\r\n\r\nKlaudiusz Ostrowski\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Ursynów\r\n\r\n11 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałączniki:\r\n\r\n1. Interpelacja nr 604\r\n\r\nOtrzymują:\r\n1. Adresat\r\n2. Wydział Organizacyjny Dzielnicy Ursynów m. st. Warszawy\r\n3. Zespół Obsługi Rady Dzielnicy Ursynów m. st. Warszawy\r\n4. a/a",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Tennis Spot"
+"rodzaj": "obszar",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e5eb1fc36f43",
-"lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Tennis Spot",
-"lat": 52.14086,
-"lon": 20.994902,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przygotowanie stałego scenariusza komunikacji zastępczej na wypadek dłuższych przerw w kursowaniu metra M1 na Ursynowie, w tym o gotowy plan uruchamiania autobusów zastępczych z określeniem tras, przystanków i źródeł taboru oraz czasu reakcji. Prosi także o sprawdzenie, czy dzielnica wystąpi do ZTM o przegląd planu i lepszy system informacji pasażerskiej. Ponadto wnioskuje o sprawdzenie możliwości montażu zabezpieczeń oddzielających peron od torów metra, w tym szyb plastikowych, krat lub szyb wysuwanych, oraz o zbadanie alternatywnych rozwiązań technicznych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do ZTM w celu zajęcia stanowiska i przesłania odpowiedzi do urzędu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3799,7 +3774,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "rojewski-mateusz-interpelacja-nr-603",
-"updated": "2026-12-20T10:27:55",
+"updated": "2027-01-02T10:34:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/603_interpelacja.pdf/436b6bfa-84fd-6a6b-13a4-c0bc1c58797c?t=1788262067353",
 "pdf_pismo_nazwa": "603_interpelacja.pdf",
@@ -3816,43 +3791,26 @@
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\n\r\n%e Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\n\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01,faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 18 września 2026 r.\r\nZnak sprawy: UD-XII.WOŚ-OK.1610.1.2026.ESK\r\n\r\nPan\r\n\r\nMateusz Rojewski\r\n\r\nRadny Dzielnicy\r\nUrsynów m.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 603 w sprawie zwiększenia liczby dojrzałych drzew i zacienienia przestrzeni\r\npublicznych\r\n\r\nodpowiadając na Pana interpelację z 24 sierpnia 2026 r., zarejestrowaną pod numerem 603, dotyczącą\r\nzwiększenia liczby dojrzałych drzew i zacienienia przestrzeni publicznych informuję, iż:\r\n\r\nAd.1 i 3 Wydział Ochrony Środowiska dla Dzielnicy Ursynów stale analizuje miejsca publiczne pod\r\nkątem lokalizacji przyszłych nasadzeń drzew z uwzględnieniem pierwszeństwa w miejscach silnie\r\nnasłonecznionych i wymagających zacienienia, takich jak place zabaw, skwery, miejsca odpoczynku, czy\r\npiesze ciągi komunikacyjne. Podstawowym narzędziem pracy przy planowaniu nasadzeń jest serwis\r\nmapowy posiadający w swych zasobach m.in. zdjęcia lotnicze (w tym historyczne), dzięki którym\r\nmożliwa jest analiza obecnego zacienienia terenu. Jednym z głównych czynników ograniczających\r\nmożliwość nasadzenia drzew jest obecność licznych sieci instalacji podziemnych i nadziemnych, co w\r\nkonsekwencji nie pozwala ująć w planach nasadzeń drzew zbyt blisko miejsc z obecnymi sieciami.\r\nKolejnym ograniczeniem dla wykonywania nasadzeń o docelowo dużych i rozłożystych koronach jest\r\nkonieczność zapewnienia odpowiednio dużej ilości miejsca dla korzeni, często ograniczanej przez\r\nelementy miejskiej infrastruktury. Jest to istotne z uwagi na statykę drzewa, utrzymanie zdrowotności\r\nniezbędnej do prawidłowego rozwoju, a także, aby nie stwarzać docelowo zagrożenia bezpieczeństwa\r\ndla ludzi i mienia.\r\n\r\nPonadto zgodnie ze „Strategią adaptacji do zmian klimatu dla m.st. Warszawy do roku 2030 z\r\nperspektywą do roku 2050. Miejski Plan Adaptacji” zostały wyłonione grupy mieszkańców szczególnie\r\nwrażliwe, tj. dzieci i osoby starsze, w związku z czym place zabaw, miejsca odpoczynku oraz inne\r\nmiejsca zwiększonej częstotliwości przebywania tych grup, otrzymują nowe nasadzenia, a także\r\nzacieniacze (np. w postaci żagla zacieniającego). Dodatkowo przeprowadzono konkurs Adapt Ursynów,\r\nktórego celem było skupienie się na adaptacji szkół do zmian klimatycznych (poprzez nowe nasadzenia,\r\nodbetonowywanie przestrzeni, tworzenie miejsc zacienionych, ect.).\r\n\r\nAd.2. W 2024 r. na terenie Dzielnicy Ursynów nasadzono 292 drzewa, natomiast usuniętych zostało\r\n141 sztuk. W roku 2025 nasadzono 165 drzew, a usunięto 121 sztuk. Do końca sierpnia 2026 roku\r\nusunięto 67 drzew, natomiast realizowany plan nasadzeń na ten rok wynosi 297 drzew. Plan nasadzeń\r\nna rok 2027 jest w trakcie tworzenia, do tej pory uwzględniono w nim 106 nowych drzew.\r\n\n\nPowyższe dane odnoszą się do drzew, na usunięcie których wymagane było uzyskanie zezwolenia w\r\npostaci decyzji administracyjnej. Zezwolenia takie wydaje się dla drzew, w zależności od planowanego\r\ndo usunięcia gatunku, o minimalnych obwodach jn. na wysokości 5 cm przekraczających:\r\n\r\na) 80 cm — w przypadku topoli, wierzb, klonu jesionolistnego oraz klonu srebrzystego,\r\n\r\nb) 65 cm — w przypadku kasztanowca zwyczajnego, robinii akacjowej oraz platanu klonolistnego,\r\n\r\nc) 50 cm - w przypadku pozostałych gatunków drzew.\r\n\r\nNależy nadmienić, że zgodnie ze „Standardami ochrony zieleni w procesach inwestycyjnych na terenie\r\nm.st. Warszawy” w większości przypadków sadzone są drzewa, których obwód na 100 cm wysokości\r\nwynosi 16-18 cm. W wyjątkowych przypadkach możliwe są nasadzenia drzew większych, głównie w\r\nmiejscach reprezentacyjnych. Sadzenie drzew o dużych obwodach nie jest częstą praktyką ze względu\r\nna fakt, że większe osobniki potrzebują znacznie większego dołu sadzeniowego, którego szerokość\r\npowinna wynosić dwukrotność średnicy bryły korzeniowej, czego często nie można zagwarantować w\r\nograniczonej przestrzeni zaplanowanej pod nasadzenia. Ponadto drzewa o mniejszych rozmiarach\r\nłatwiej adaptują się w nowym miejscu, mają większe przyrosty, lepiej się przyjmują i dostosowują do\r\nnowych warunków glebowych i wilgotnościowych. Drzewa takie mają większą szansę na przetrwanie,\r\nco przekłada się na mniejsze nakłady finansowe na wymianę nasadzeń.\r\n\r\nTutejszy Urząd szczególną opieką obejmuje drzewa duże i cenne. Prowadzony jest stały monitoring\r\nstanu zdrowotnego oraz cykliczne przeglądy, po których na bieżąco zlecane są zabiegi pielęgnacyjne i\r\ndziałania doraźne prowadzące do poprawy warunków bytowych tych drzew.\r\n\r\nBurmistrz\r\nDzielnicy Ursynów m.st. Warszawy\r\nRobert Kempa\r\n\r\n/podpisano elektronicznie/\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Mateusz Rojewski - Radny Dzielnicy Ursynów m.st. Warszawy\r\n2. Zespół Obsługi Rady w/m\r\n3. Wydział Organizacyjny w/m\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
+"rodzaj": "obszar",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "901fb5481b7f",
-"lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o działania Dzielnicy dotyczące ochrony starodrzewu oraz identyfikacji miejsc publicznych wymagających zacienienia, w tym o posiadanie mapy takich miejsc i planów nasadzeń drzew na lata 2024-2027.",
+"podsumowanie_odpowiedz": "Wydział Ochrony Środowiska stale analizuje miejsca publiczne pod kątem lokalizacji nasadzeń drzew, uwzględniając priorytetowo miejsca silnie nasłonecznione. W latach 2024-2026 posadzono 457 drzew, a usunięto 329. Plan nasadzeń na 2026 rok obejmuje 297 drzew, a na 2027 rok zaplanowano 106 nowych nasadzeń. Standardy ochrony zieleni zakładają sadzenie drzew o obwodzie 16-18 cm, co ułatwia adaptację i zwiększa szanse przetrwania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3864,7 +3822,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "rojewski-mateusz-interpelacja-nr-602",
-"updated": "2026-12-20T10:28:10",
+"updated": "2027-01-02T10:34:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/602_interpelacja.pdf/a5fc3597-56f5-df4b-5cbf-314c2a49b03d?t=1788262067108",
 "pdf_pismo_nazwa": "602_interpelacja.pdf",
@@ -3881,54 +3839,26 @@
 "tresc_odpowiedzi": "EJ\r\n\r\nród?\r\n\r\nja Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01, faks 22 443 72 91\r\nursynow.sekretariatQaum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 7.września 2026 r.\r\n\r\nUD-XII-ZOR.0003.143.2026.AKU\r\nWEW/8023/2026/UD-XII-WOŚ-W\r\nOOOODOWWWW\r\n\r\nURZĄD MIASTA STOŁECZNEGO WANY\r\n\r\nURZĄD DZIELNICY URSYN:\r\nZESPÓŁ OBSŁUGI RADY Pan\r\nBLA DZIELNICY URSYNÓW | |\r\nMateusz Rojewski\r\nzi 2026 -09- 29 -1/26- Radny Dzielnicy Ursynów m.st. Warszawy\r\n\r\nL..dz.......-5G5a AE. © RECE\r\n\r\nbaca Adek\r\nw ZN na [At tgrpelację nr af w spale ażu budek lęgowych i schronień dla drobnych\r\n\r\nzwierząt, informuję że:\r\n\r\nAd. 1. obecnie w utrzymaniu tutejszego Urzędu jest 846 szt. budek lęgowych (w tym: 234 szt. na\r\nterenie Toru Wyścigów Konnych Służewiec). Na terenach zieleni publicznej znajdujących się w\r\nzarządzie Dzielnicy brak jest schronień dla nietoperzy oraz „domków” dla jeży.\r\n\r\nW zakresie budek dla ptaków, informuję że w postępowaniu pn.:\r\n\r\n„Wieszanie skrzynek dla jerzyków oraz czyszczenie budek lęgowych w ramach realizacji\r\nprojektu z budżetu obywatelskiego \"Chronimy Jerzyki i inne ptaki Ursynowa - skrzynki\r\nlęgowe\" oraz wykonanie inwentaryzacji, czyszczenia i naprawy pozostałych budek lęgowy\r\nbędących w utrzymaniu Dzielnicy Ursynów” 15 września br. wybrano jako najkorzystniejszą\r\nofertę złożoną przez Wykonawcę, tj. MIŚ KOALA Klaudia Komendarczyk, ul. Długa 29, 00-238\r\nWarszawa, NIP: 7681817584;\r\n\r\n— „Wykonanie opinii ornitologicznych oraz nadzorów nad wieszaniem skrzynek lęgowych oraz\r\nczyszczeniem skrzynek lęgowych w ramach realizacji Budżetu Obywatelskiego \"Chronimy\r\nJerzyki i inne ptaki Ursynowa - skrzynki lęgowe\" oraz nadzór nad czyszczeniem i naprawami\r\nwykonanymi dla pozostałych budek lęgowych będących w utrzymaniu Dzielnicy Ursynów”,\r\nwybrano jako Wykonawcę firmę BALBIRDS Magdalena Naber z siedzibą w Warszawie (00-\r\n820), przy ul. Siennej 57A/29, NIP 5273101748,\r\n\r\nPrzedmiotem ww. zamówień jest wieszanie skrzynek dla jerzyków, czyszczenie i drobne naprawy budek\r\nlęgowych oraz inwentaryzacja budek lęgowy będących w utrzymaniu Dzielnicy Ursynów pod nadzorem\r\nornitologicznym wraz z wykonaniem opinii ornitologicznych.\r\n\r\nInformuję że w praktyce tut. Urzędu nie stosuje się schronień typu „domek”. W ramach ochrony jeży\r\ntworzone są „naturalne schronienia tzn. podczas jesiennych prac porządkowych w parkach\r\npozostawiane są zagrabione liście oraz tworzone są tzw. „jeżowiska”. W tym roku realizowany będzie\r\nprojekt z budżetu obywatelskiego pn. \"Jeże na Ursynowie - stworzenie naturalnych schronień dla jeży\r\n\r\n\n\noraz prelekcje dla mieszkańców\". Przedmiotem ww. projektu jest wykonanie siedmiu jeżowisk\r\n\r\nw wyznaczonych lokalizacjach parkowych: Park im. Romana Kozłowskiego — 4 szt., Park im. Jana Pawła\r\nIl - 2 szt., Park Polskich Wynalazców - 1 szt. oraz przeprowadzone trzech prelekcji edukacyjnych\r\n\r\ndla mieszkańców dotyczących jeży w ekosystemie oraz sposobu poprawy warunków ich życia w\r\nśrodowisku miejskim.\r\n\r\nAd. 2 i 3. Informuję, że budki lęgowe dla ptaków są czyszczone co roku w ramach środków\r\nzabezpieczonych w budżecie Dzielnicy. W zależności od wyników ww. inwentaryzacji będzie możliwe\r\nokreślenie zasadności montażu nowych budek w przyszłym roku. Nadmieniam, że wszystkie działania\r\nw obrębie budek lęgowych, zgodnie z obowiązującymi przepisami muszą odbywać się poza tzw.\r\n„okresem lęgowym” tzn. w czasie gdy budki zostaną opuszczone przez ptaki. Nie są planowane nowe\r\nlokalizacje jeżowisk inne niż wymienione powyżej. W miarę wolnych środków własnych do rozważenia\r\npozostaje wygospodarowanie środków w budżecie Dzielnicy na przyszły rok na wykonanie ekspertyzy\r\nprzyrodniczej siedlisk jeży i nietoperzy znajdujących się na terenach zieleni pozostających w utrzymaniu\r\nUrzędu ze wskazaniem zakresu możliwych działań ochrony wraz z przygotowaniem specyfikacji do\r\nopisu przedmiotu zamówienia na ich wykonanie.\r\n\r\nOtrzymują: |MISFRZ\r\n6.) Adresat e\r\n2. a/a.\r\n\r\nDo wiadomości:\r\n\r\n1. Zespół Obsługi Rady w/m\r\n2. Wydział Organizacyjny w/m\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Radna"
+"rodzaj": "obszar",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d43a170524fb",
-"lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Radna",
-"lat": 52.2409,
-"lon": 21.023921,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o liczbę obecnie utrzymywanych budek lęgowych dla ptaków, schronień dla nietoperzy i jeży na terenach dzielnicowych, o podmiot odpowiedzialny za ich przeglądy i czyszczenie oraz o możliwość przeprowadzenia analizy miejsc do uzupełnienia takich obiektów i przygotowania programu montażu i opieki nad budkami od sezonu 2027.",
+"podsumowanie_odpowiedz": "Obecnie utrzymywanych jest 846 budek lęgowych dla ptaków, w tym 234 na terenie Toru Wyścigów Konnych Służewiec. Brak jest schronień dla nietoperzy i domków dla jeży, natomiast tworzone są naturalne schronienia (jeżowiska) w parkach. Budki lęgowe są czyszczone co roku, a w 2026 realizowane są projekty z budżetu obywatelskiego dotyczące wieszania skrzynek dla jerzyków, czyszczenia budek oraz tworzenia jeżowisk. W zależności od wyników inwentaryzacji rozważane będzie montaż nowych budek w przyszłym roku, poza okresem lęgowym. Nie planuje się nowych lokalizacji jeżowisk poza już wyznaczonymi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3940,7 +3870,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-02",
 "slug": "rojewski-mateusz-interpelacja-nr-601",
-"updated": "2026-12-20T10:28:16",
+"updated": "2027-01-02T10:34:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/601_interpelacja.pdf/2932c59d-8375-fd1d-74c6-9d23a308f380?t=1788262066860",
 "pdf_pismo_nazwa": "601_interpelacja.pdf",
@@ -3952,31 +3882,26 @@
 "tresc": "z\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nINTERPELACJA\r\nw sprawie ograniczenia hałasu drogowego wzdłuż Doliny Służewieckiej\r\n\r\nRadny Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nal. Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 18\r\nursynow.zorQ©um.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 16 sierpnia 2026 r.\r\n\r\nPan\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nMieszkańcy zgłaszają potrzebę poprawy ochrony akustycznej zabudowy sąsiadującej z Doliną\r\nSłużewiecką. Ze względu na natężenie ruchu i położenie drogi konieczna jest aktualna ocena poziomów\r\n\r\nhałasu oraz skuteczności istniejących zabezpieczeń.\r\n\r\nProszę o ustalenie, które odcinki po stronie Ursynowa wykazują według strategicznej mapy hałasu\r\n\r\nprzekroczenia i czy wykonywano tam pomiary terenowe.\r\n\r\nW związku z powyższym proszę o odpowiedź na następujące pytania:\r\n\r\n1. Jakie są aktualne poziomy hałasu i czy stwierdzono przekroczenia przy zabudowie mieszkaniowej?\r\n2. Czy planowane są dodatkowe ekrany, modernizacja istniejących zabezpieczeń, cicha nawierzchnia\r\n\r\nalbo inne działania?\r\n\r\n3. Czy Dzielnica wystąpi do zarządcy drogi o harmonogram działań i przekaże mieszkańcom wyniki\r\n\r\nanaliz?\r\n\r\nz powążaniem\r\n|| p\r\nMateusz Abjewski\r\n\r\nRadny Dzielnicy Ursynów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Dolinka Służewska"
+"rodzaj": "obszar",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a6ad84a8d307",
-"lokalizacje": [
-{
-"nazwa": "Dolinka Służewska",
-"lat": 52.16924,
-"lon": 21.02942,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Mokotów"
+"dzielnice_tekst": [
+"Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Mokotów"
-]
+"Ursynów"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualne poziomy hałasu drogowego wzdłuż Doliny Służewieckiej, o stwierdzone przekroczenia przy zabudowie mieszkaniowej oraz o wyniki pomiarów terenowych. Pyta także o planowane działania, takie jak dodatkowe ekrany akustyczne, modernizacja zabezpieczeń, cicha nawierzchnia lub inne rozwiązania.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje sprawę do Zarządu Dróg Miejskich w celu przeprowadzenia aktualnej oceny poziomów hałasu i wykonania pomiarów terenowych. Wyniki oraz ewentualne plany działań zostaną przekazane mieszkańcom po uzyskaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3988,7 +3913,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "rojewski-mateusz-interpelacja-nr-600",
-"updated": "2026-12-20T10:28:25",
+"updated": "2027-01-02T10:34:39+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/600_interpelacja.pdf/3aa1edbf-7745-9d18-45c6-138a436b1e75?t=1788262066613",
 "pdf_pismo_nazwa": "600_interpelacja.pdf",
@@ -4007,9 +3932,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Puławska"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wyścigi"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5ec5bd71f850",
 "lokalizacje": [
 {
@@ -4017,7 +3946,14 @@
 "lat": 52.162995,
 "lon": 21.017579,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Wyścigowa",
+"lat": 52.165833,
+"lon": 21.012264,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4031,7 +3967,10 @@
 "obszary": [
 "Mokotów",
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o sprawdzenie aktualnych danych strategicznej mapy hałasu oraz dotychczasowych pomiarów dla zabudowy przy ul. Puławskiej na wysokości Wyścigów, narażonej na intensywny ruch drogowy. Interesuje go, czy występują tam przekroczenia dopuszczalnych poziomów hałasu oraz jakie działania ograniczające hałas były dotychczas analizowane.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza przekazał interpelację do Zarządu Dróg Miejskich w celu zajęcia stanowiska i udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4043,7 +3982,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "rojewski-mateusz-interpelacja-nr-599",
-"updated": "2026-12-20T10:28:34",
+"updated": "2027-01-02T10:34:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/599_interpelacja.pdf/173b82d0-c8fc-86c3-430a-e1a5ce4bee26?t=1788262066310",
 "pdf_pismo_nazwa": "599_interpelacja.pdf",
@@ -4064,7 +4003,7 @@
 "ulica": "Gawota"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "43eff8723273",
 "lokalizacje": [
 {
@@ -4072,7 +4011,7 @@
 "lat": 52.137924,
 "lon": 21.012172,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4084,7 +4023,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o weryfikację poziomów hałasu na ul. Gawota spowodowanego Południową Obwodnicą Warszawy oraz o wyniki pomiarów i ocen porealizacyjnych. Wnioskuje o sprawdzenie, czy stwierdzono przekroczenia dopuszczalnych norm hałasu i o podjęcie działań w zakresie zabezpieczeń akustycznych.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał interpelację do Generalnej Dyrekcji Dróg Krajowych i Autostrad z prośbą o zajęcie stanowiska i udzielenie odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4096,7 +4038,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-08",
 "slug": "rojewski-mateusz-interpelacja-nr-598",
-"updated": "2026-12-20T10:28:45",
+"updated": "2027-01-02T10:34:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/598_interpelacja.pdf/4b43cfca-7033-9eab-3f63-d61ff2eb0cfc?t=1788262071859",
 "pdf_pismo_nazwa": "598_interpelacja.pdf",
@@ -4115,9 +4057,28 @@
 {
 "rodzaj": "ulica",
 "ulica": "Belgradzka"
+},
+{
+"rodzaj": "adres",
+"ulica": "Belgradzka",
+"numer": "14"
+},
+{
+"rodzaj": "adres",
+"ulica": "Belgradzka",
+"numer": "18"
+},
+{
+"rodzaj": "adres",
+"ulica": "Belgradzka",
+"numer": "22"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "stacja Metro Natolin"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "23fc10a59091",
 "lokalizacje": [
 {
@@ -4125,10 +4086,33 @@
 "lat": 52.139683,
 "lon": 21.057319,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Belgradzka 14",
+"lat": 52.1407,
+"lon": 21.059602,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Belgradzka 18",
+"lat": 52.141715,
+"lon": 21.059678,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Belgradzka 22",
+"lat": 52.140573,
+"lon": 21.058226,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: stacja Metro Natolin"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -4137,7 +4121,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o koordynację usuwania graffiti przy ul. Belgradzkiej i w otoczeniu stacji Metro Natolin, w tym inwentaryzację napisów, wskazanie właścicieli obiektów oraz terminy usuwania. Pyta także o planowane działania prewencyjne i koordynację z prywatnymi zarządcami.",
+"podsumowanie_odpowiedz": "Urząd informuje, że graffiti na terenach zarządzanych przez miasto usuwane są na bieżąco. Wystąpiono do Spółdzielni Mieszkaniowej „Przy Metrze” z prośbą o interwencję i usunięcie napisów na jej terenach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
