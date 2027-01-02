@@ -8815,7 +8815,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "turek-ewa-interpelacja-nr-278-1",
-"updated": "2026-12-20T10:49:02",
+"updated": "2027-01-02T10:41:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+278-2026.pdf/a4d978df-519c-553e-ceb8-90cdd0bb267e?t=1787044579308",
 "pdf_pismo_nazwa": "interpelacja+278-2026.pdf",
@@ -8831,16 +8831,37 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.77,
 "tresc_odpowiedzi": "Warszawa, 31 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.278.2026.KLA\nPani\nEwa Turek\nRadna Dzielnicy Bielany\nm.st. Warszawy\nW sprawie: interpelacji UD-III-WOR.0003.278.2026.KLA z 17 sierpnia 2026 r.\nodpowiadając na Pani interpelację UD-III-WOR.0003.278.2026.KLA z 17 sierpnia 2026 r. w sprawie odrestaurowania miejsca pamięci narodowej przy ul. Gdańskiej 12 (kontynuacja), uprzejmie informuję, że miejsce pamięci narodowej zlokalizowane przy ul. Gdańskiej 12 jest objęte bieżącym utrzymaniem w ramach środków finansowych przeznaczonych na ten cel w roku 2026. Realizacja kompleksowych prac konserwatorskich będzie możliwa nie wcześniej niż w roku 2027 lub kolejnym, po zapewnieniu partycypacji w kosztach przez podmioty zewnętrzne oraz opracowaniu i uzgodnieniu nowego zagospodarowania terenu, uwzględniającego w swoim zakresie również zmienioną organizację ruchu, zapewniającą godny dostęp do obiektu.\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Ilona Popławska",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Gdańska",
+"numer": "12"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "59ed8da450c2",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Gdańska 12",
+"lat": 52.276435,
+"lon": 20.971163,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Bielany"
+],
+"obszary": [
+"Bielany"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o postęp w odrestaurowaniu miejsca pamięci narodowej przy ul. Gdańskiej 12, w tym o podjęte kroki, zapadłe decyzje oraz przewidywany termin realizacji prac.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że miejsce pamięci jest objęte bieżącym utrzymaniem w 2026 roku. Kompleksowe prace konserwatorskie będą możliwe nie wcześniej niż w 2027 roku lub później, po zapewnieniu partycypacji finansowej przez podmioty zewnętrzne oraz opracowaniu nowego zagospodarowania terenu, uwzględniającego organizację ruchu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8852,7 +8873,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "grupa-radnych-interpelacja-nr-277",
-"updated": "2026-12-20T10:51:14",
+"updated": "2027-01-02T10:42:05+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+277-2026.pdf/2711139e-87e6-14c8-654a-7e90f5ab5899?t=1787044319494",
 "pdf_pismo_nazwa": "interpelacja+277-2026.pdf",
@@ -8868,16 +8889,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.87,
 "tresc_odpowiedzi": "Warszawa, 27 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.277.2026.KLA\nRadni Dzielnicy\nBielany m.st. Warszawy\nwg rozdzielnika\nW sprawie interpelacji: UD-III-WOR.0003.277.2026.KLA\nw odpowiedzi na interpelację dotyczącą przeznaczenia niewykorzystanej części środków z Budżetu Obywatelskiego na rok 2027 na realizację projektów, które uzyskały wysokie poparcie mieszkańców, uprzejmie przedstawiam następujące wyjaśnienia.\nBudżet Dzielnicy Bielany ma charakter zadaniowy, co oznacza, że środki finansowe ujmowane są w nim w powiązaniu z konkretnymi zadaniami przewidzianymi do realizacji. W przypadku Budżetu Obywatelskiego takimi zadaniami są projekty wybrane przez mieszkańców w głosowaniu przeprowadzanym w roku poprzedzającym rok ich realizacji. Do budżetu Dzielnicy wprowadzane są więc konkretne projekty, które zgodnie z wynikami głosowania zostały zakwalifikowane do realizacji, wraz ze środkami niezbędnymi do ich wykonania. Oznacza to, że różnica pomiędzy pulą środków określoną dla Dzielnicy w ramach Budżetu Obywatelskiego a łączną wartością projektów wybranych przez mieszkańców nie stanowi wolnych środków pozostających w dyspozycji Dzielnicy. Kwota ta nie trafia do budżetu Dzielnicy, wobec czego Zarząd Dzielnicy nie może samodzielnie zdecydować o przeznaczeniu jej na realizację kolejnych projektów z listy.\nNależy również zwrócić uwagę, że wybór po zakończeniu głosowania kolejnych projektów, które zgodnie z przyjętymi zasadami nie zostały zakwalifikowane do realizacji, byłby sprzeczny z istotą Budżetu Obywatelskiego i zaprzeczałby sensowi całego procesu. Istotą tego mechanizmu jest bowiem oddanie mieszkańcom decyzji o wyborze projektów realizowanych w ramach określonej puli środków. Po zakończeniu głosowania jego wynik powinien być respektowany, a rozszerzanie listy projektów w drodze późniejszej decyzji organów Dzielnicy oznaczałoby w praktyce ingerencję w rezultat procesu, o którym zdecydowali mieszkańcy. Nie oznacza to jednak, że projekty, które nie zostały zakwalifikowane do realizacji, pozostają bez znaczenia. Przeciwnie, zgłoszone propozycje, a w szczególności projekty, które uzyskały znaczące poparcie, są dla Zarządu Dzielnicy ważnym źródłem informacji o lokalnych potrzebach, oczekiwaniach mieszkańców i postulowanych kierunkach zmian. Informacje te będą brane pod uwagę na etapie planowania kierunków rozwoju Dzielnicy oraz przy konstruowaniu propozycji jej budżetu na kolejne lata. W miarę możliwości finansowych, prawnych i organizacyjnych potrzeby wskazane przez mieszkańców w ramach Budżetu Obywatelskiego mogą znaleźć odzwierciedlenie w zadaniach planowanych i realizowanych przez Dzielnicę w kolejnych okresach budżetowych.\nBudżet Obywatelski pełni zatem podwójną rolę: pozwala mieszkańcom bezpośrednio zdecydować o realizacji konkretnych projektów, a jednocześnie dostarcza samorządowi cennej wiedzy o potrzebach lokalnej społeczności. Obie te funkcje powinny być realizowane z poszanowaniem zasad procedury oraz wyniku głosowania mieszkańców.\nOsoba do kontaktu: Olaf Zięcina, ext.oziecina@um.warszawa.pl, telefon: +48 513 790 640, adres do korespondencji: S. Żeromskiego 29, 01-882 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Sylwia Lacek\nOtrzymują:\nEwa Turek\nKrystian Lisiak\nRenata Ciupka\nIwona Walentynowicz\nMarcin Włodarczyk\nAgnieszka Gola\nMonika Szadkowska\nRadosław Sroczyński\nWeronika Sarnowska\nAnna Czarnecka\nPiotr Walas",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Bielany"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "493c8e938113",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bielany"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Bielany"
+],
+"podsumowanie_pismo": "Radni klubu \"Razem dla Bielan\" wnoszą o przeznaczenie niewykorzystanej części środków Budżetu Obywatelskiego na rok 2027 na realizację projektów, które uzyskały najwyższą liczbę głosów w obszarach lokalnych, ale nie zostały zakwalifikowane do realizacji z powodu braku środków.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Bielany wyjaśnia, że środki niewykorzystane w Budżecie Obywatelskim nie stanowią wolnych środków pozostających w dyspozycji dzielnicy, gdyż są powiązane z konkretnymi projektami wybranymi przez mieszkańców. Zarząd nie może samodzielnie decydować o ich przeznaczeniu na inne projekty, gdyż naruszałoby to zasadę oddania mieszkańcom decyzji o wyborze projektów. Projekty z wysokim poparciem będą natomiast uwzględniane przy planowaniu budżetu na kolejne lata.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8889,7 +8922,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "iwona-walentynowicz-interpelacja-nr-276",
-"updated": "2026-12-20T10:51:03",
+"updated": "2027-01-02T10:41:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+276-2026.pdf/3b1055ff-1db8-81db-d152-bbffcf48c051?t=1787044156749",
 "pdf_pismo_nazwa": "interpelacja+276-2026.pdf",
@@ -8907,12 +8940,16 @@
 "tresc_odpowiedzi": "Warszawa, 20 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.276.2026.KLA\n(3.EZA.UD-III-WIR)\nPani\nIwona Walentynowicz\nRadna Dzielnicy Bielany\nm.st. Warszawy\nw miejscu\nW sprawie: interpelacji nr UD-III-WOR.0003.276.2026.KLA z 14 sierpnia 2026 r.\nodpowiadając na interpelację nr UD-III-WOR.0003.276.2026.KLA z 14 sierpnia 2026 r. (data wpływu: 18 sierpnia 2026 r.) w sprawie uzupełnienia informacji na temat kanalizacji w osiedlu Wólka Węglowa, informuję, że została ona przekazana do Miejskiego Przedsiębiorstwa Wodociągów i Kanalizacji w m.st. Warszawie S.A., zgodnie z posiadanymi kompetencjami, w celu uzyskania informacji w tej sprawie.\nW związku z tym, odpowiedź na Pani wystąpienie zostanie udzielona niezwłocznie po otrzymaniu niezbędnych informacji od ww. podmiotu.\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Sylwia Lacek",
 "lok_wzmianki": [
 {
+"rodzaj": "obszar",
+"nazwa": "Wólka Węglowa"
+},
+{
 "rodzaj": "adres",
 "ulica": "Wólczyńska",
 "numer": "303"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "47a14450217b",
 "lokalizacje": [
 {
@@ -8920,7 +8957,7 @@
 "lat": 52.297235,
 "lon": 20.884598,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8932,7 +8969,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna pyta o informacje dotyczące budowy sieci kanalizacyjnej na osiedlu Wólka Węglowa, w tym o plany przyłączenia posesji przy ul. Wólczyńskiej 303 oraz o terminy realizacji inwestycji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Miejskiego Przedsiębiorstwa Wodociągów i Kanalizacji w celu uzyskania odpowiedzi, która zostanie udzielona po otrzymaniu niezbędnych informacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9014,7 +9054,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-27",
 "slug": "zegota-filip-interpelacja-nr-274",
-"updated": "2026-12-20T10:48:20",
+"updated": "2027-01-02T10:41:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+274-2026.pdf/5529770d-0705-28c0-bfda-89c98b7b0807?t=1787044034473",
 "pdf_pismo_nazwa": "interpelacja+274-2026.pdf",
@@ -9033,10 +9073,15 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Wojciecha Bogusławskiego"
+"ulica": "Bogusławskiego"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Bogusławskiego",
+"nazwa": "przystanek Popiela"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ac016c422fc0",
 "lokalizacje": [
 {
@@ -9044,7 +9089,7 @@
 "lat": 52.278395,
 "lon": 20.916684,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9056,7 +9101,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca uwagę na problem zaśmiecania terenu zielonego od ul. Bogusławskiego do przystanku Popiela oraz niewystarczającej liczby koszy na śmieci. Prosi o zwiększenie liczby pojemników, częstotliwości ich opróżniania oraz podjęcie innych działań ograniczających zaśmiecanie.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że znaczna część terenu stanowi własność prywatną, co ogranicza możliwości ustawienia dodatkowych koszy. Na części publicznej znajdują się obecnie dwa kosze. Urząd będzie monitorować stan czystości i rozważy zwiększenie częstotliwości opróżniania koszy oraz działania edukacyjne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9068,7 +9116,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-27",
 "slug": "zegota-filip-interpelacja-nr-273",
-"updated": "2026-12-20T10:48:31",
+"updated": "2027-01-02T10:41:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+273-2026.pdf/10912c9b-045c-835f-d84b-2f55b6dbb27a?t=1787043963025",
 "pdf_pismo_nazwa": "interpelacja+273-2026.pdf",
@@ -9086,64 +9134,26 @@
 "tresc_odpowiedzi": "Warszawa, 26 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.273.2026.KLA\nPan\nFilip Zęgota\nRadny Dzielnicy Bielany\nm.st. Warszawy\nDotyczy: interpelacji nr UD-III-WOR.0003.273.2026.KLA z 9 sierpnia 2026 r.\nodpowiadając na interpelację nr UD-III-WOR.0003.273.2026.KLA z 9 sierpnia 2026 r. w sprawie lokalizacji sanitariatów mobilnych typu TOI TOI koło bielańskich placów zabaw i parków, uprzejmie informuję, że na terenie Dzielnicy Bielany ustawiono 8 toalet przenośnych.\nSzczegółowy wykaz lokalizacji przedstawia się następująco:\nPark Kępa Potocka (ul. Gwiaździsta) – teren ogrodzonego placu zabaw przy „Słoniu Bielańskim”\nul. Wólczyńska / ul. Loteryjki – przy boiskach sportowych\nul. Marymoncka 34 (teren AWF) – przy placu zabaw\nul. Karska (MDK) – przy placu zabaw\nul. Broniewskiego 95/97 – przy placu zabaw\nul. Opalin – przy placu zabaw\nul. Wrzeciono 28/34 – przy placu zabaw\nPark Herberta – przy wejściu od ul. L. Staffa\nPowyższe lokalizacje zostały wyznaczone przez Wydział Ochrony Środowiska dla Dzielnicy Bielany na podstawie szczegółowej analizy potrzeb zgłaszanych przez mieszkańców.\nJednocześnie informuję, że na terenie Parku Olszyna funkcjonuje całoroczna Automatyczna Toaleta Miejska (ATM), która również pozostaje do dyspozycji rodzin z dziećmi oraz pozostałych użytkowników parku.\nBiorąc pod uwagę aktualne zapotrzebowanie oraz brak dodatkowych wniosków ze strony mieszkańców, obecna liczba sanitariatów jest wystarczająca i nie planuje się instalacji kolejnych kabin.\nBURMISTRZ\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Grzegorz Pietruczuk",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Parkowa"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Prosta"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"rodzaj": "obszar",
+"nazwa": "Bielany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0af170bb0000",
-"lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Parkowa",
-"lat": 52.209171,
-"lon": 21.031729,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Prosta",
-"lat": 52.231286,
-"lon": 20.988439,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Bielany"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny pyta o lokalizację sanitariatów mobilnych typu TOI TOI ustawionych w pobliżu bielańskich placów zabaw i parków oraz o ich liczbę. Interesuje go także, czy planowane są dodatkowe instalacje.",
+"podsumowanie_odpowiedz": "Urzędnicy informują, że na terenie dzielnicy ustawiono 8 sanitariatów mobilnych. Wykaz lokalizacji obejmuje m.in. Park Kępa Potocka, tereny przy ulicach Wólczyńskiej, Marymonckiej, Karskiej, Broniewskiego, Opalin, Wrzeciono oraz Park Herberta. Dodatkowo w Parku Olszyna działa całoroczna automatyczna toaleta miejska. Obecna liczba jest uznawana za wystarczającą i nie planuje się kolejnych instalacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9155,7 +9165,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-26",
 "slug": "zegota-filip-interpelacja-nr-272",
-"updated": "2026-12-20T10:48:40",
+"updated": "2027-01-02T10:41:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+272-2026.pdf/7be180d1-b711-2065-5d62-45988cdb00ea?t=1787043889281",
 "pdf_pismo_nazwa": "interpelacja+272-2026.pdf",
@@ -9176,17 +9186,9 @@
 "rodzaj": "adres",
 "ulica": "Aspekt",
 "numer": "71"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "aa10ded0e89c",
 "lokalizacje": [
 {
@@ -9194,21 +9196,7 @@
 "lat": 52.276162,
 "lon": 20.930156,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9216,13 +9204,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Śródmieście"
+"Bielany"
 ],
 "obszary": [
-"Bielany",
-"Śródmieście"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radny pyta, czy ustawienie kontenerów przy ul. Aspekt 71 jest zgodne z obowiązującymi przepisami prawa, w tym czy wymagane były stosowne zgody, pozwolenia lub zgłoszenia oraz o podjęcie działań w przypadku stwierdzenia niezgodności.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że omawiany teren należy do prywatnego właściciela, wobec czego gmina nie posiada uprawnień do kontroli ani wezwania do usunięcia kontenerów wyłącznie na podstawie własnego uznania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9234,7 +9223,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "grupa-radnych-interpelacja-nr-271",
-"updated": "2026-12-20T10:51:25",
+"updated": "2027-01-02T10:42:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+271-2026.pdf/53c2e3e0-24b9-b092-a32d-ff27aff6f08d?t=1787043773963",
 "pdf_pismo_nazwa": "interpelacja+271-2026.pdf",
@@ -9253,10 +9242,30 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Plac Aleksandra Waszkowskiego",
+"numer": "1",
 "nazwa": "Szpital Bielański"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Plac Aleksandra Waszkowskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "ulica Marymoncka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Plac Aleksandra Waszkowskiego",
+"ulica2": "ulica Marymoncka"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "ulica Marymoncka",
+"nazwa": "Przystanek tramwajowy Bielany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "72837cea8c0b",
 "lokalizacje": [
 {
@@ -9264,10 +9273,26 @@
 "lat": 52.28657,
 "lon": 20.950325,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleksandra Waszkowskiego",
+"lat": 52.186578,
+"lon": 21.06621,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Marymoncka",
+"lat": 52.287826,
+"lon": 20.951863,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Aleksandra Waszkowskiego / ulica Marymoncka"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -9276,7 +9301,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy zwracają się z interpelacją dotyczącą nieczytelnej organizacji ruchu rowerowego w rejonie Szpitala Bielańskiego, gdzie oznakowanie trasy rowerowej nie ma kontynuacji, co utrudnia bezpieczne poruszanie się użytkownikom dróg. Pytają, czy dzielnica dostrzega ten problem, czy planuje uporządkowanie przebiegu trasy oraz przeprowadzenie wizji lokalnej, a także o ewentualne terminy wprowadzenia zmian.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał interpelację do Biura Zarządzania Ruchem Drogowym w celu uzyskania informacji i udzielenia odpowiedzi po otrzymaniu niezbędnych danych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

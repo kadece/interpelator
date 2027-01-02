@@ -19160,7 +19160,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-839",
-"updated": "2026-12-20T10:53:00",
+"updated": "2027-01-02T10:42:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+839.pdf/75079543-6e40-5220-8c28-a86eb615d3ee?t=1787055192822",
 "pdf_pismo_nazwa": "interpelacja+839.pdf",
@@ -19183,10 +19183,10 @@
 {
 "rodzaj": "adres",
 "ulica": "Ogrodowa",
-"numer": "1a"
+"numer": "1A"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f321775e0bce",
 "lokalizacje": [
 {
@@ -19194,14 +19194,14 @@
 "lat": 52.240154,
 "lon": 20.993791,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Ogrodowa 1a",
+"nazwa": "Ogrodowa 1A",
 "lat": 52.240055,
 "lon": 20.99452,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19213,7 +19213,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o pilne usunięcie chwastów zarastających środek chodnika ulicy Ogrodowej na wysokości budynków o adresach ul. Ogrodowa 3 i ul. Ogrodowa 1A.",
+"podsumowanie_odpowiedz": "Zastępca burmistrza informuje, że pismo zostało przekazane do zarządcy nieruchomości. Odpowiedź zostanie udzielona po otrzymaniu informacji od zarządcy lub potwierdzeniu zakończenia prac.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19225,7 +19228,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-08",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-838",
-"updated": "2026-12-20T10:53:05",
+"updated": "2027-01-02T10:42:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+838.pdf/bd254659-651c-0a42-a4e5-96bd5ab438b2?t=1787055057091",
 "pdf_pismo_nazwa": "interpelacja+838.pdf",
@@ -19251,7 +19254,7 @@
 "numer": "17b"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "421c2067fd93",
 "lokalizacje": [
 {
@@ -19259,14 +19262,14 @@
 "lat": 52.242438,
 "lon": 20.982965,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Dzielna 17b",
 "lat": 52.242636,
 "lon": 20.98222,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19278,7 +19281,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o pilne usunięcie zalegających śmieci przy altance śmietnikowej dla budynków przy ul. Nowolipki 36 i ul. Dzielna 17b, wskazując na zagrożenie sanitarno-epidemiologiczne i możliwość powstania schronień dla szczurów.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola przekazał, że prace porządkowe zostały podjęte i trwają w trybie pilnym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19290,7 +19296,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-08",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-837",
-"updated": "2026-12-20T10:53:10",
+"updated": "2027-01-02T10:42:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+837.pdf/8192bc70-2358-42a0-e79c-8f69254fec32?t=1787054235378",
 "pdf_pismo_nazwa": "interpelacja+837.pdf",
@@ -19311,7 +19317,7 @@
 "numer": "34"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "41213e0c2b74",
 "lokalizacje": [
 {
@@ -19319,7 +19325,7 @@
 "lat": 52.242767,
 "lon": 20.984048,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19331,7 +19337,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o posadzenie zieleni miejskiej w pustej misie ziemnej w chodniku przy wewnętrznej uliczce dojazdowej przy budynku ul. Nowolipki 34, gdzie dwie pozostałe misy są obsadzone wieloletnimi drzewami.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola przekazał, że ze względu na brak możliwości realizacji posadzenia zieleni w tym miejscu z uwagi na istniejące uzbrojenie terenu, wniosek nie może zostać zrealizowany.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19343,7 +19352,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-08",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-836",
-"updated": "2026-12-20T10:53:15",
+"updated": "2027-01-02T10:42:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+836.pdf/b3bcfe75-31e2-e062-f7a2-b4ea1dcb642b?t=1787053945587",
 "pdf_pismo_nazwa": "interpelacja+836.pdf",
@@ -19364,16 +19373,12 @@
 "numer": "15a"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Garażowa"
-},
-{
 "rodzaj": "adres",
 "ulica": "Dzielna",
 "numer": "15e"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d951db7e1801",
 "lokalizacje": [
 {
@@ -19381,21 +19386,14 @@
 "lat": 52.243175,
 "lon": 20.983697,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Garażowa",
-"lat": 52.187673,
-"lon": 21.004888,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Dzielna 15e",
 "lat": 52.243255,
 "lon": 20.983294,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19407,7 +19405,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o rekultywację terenu i odtworzenie nieistniejącego trawnika pomiędzy budynkiem przy ul. Dzielna 15a a garażami przy ul. Dzielna 15e, wskazując na brak narażenia na wydeptywanie przez przechodniów.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola przekazał informację, że sprawa została skierowana do odpowiednich jednostek. Odpowiedź z jednostki wykonawczej nie została jeszcze udostępniona.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19419,7 +19420,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-03",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-835",
-"updated": "2026-12-20T10:53:21",
+"updated": "2027-01-02T10:42:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+835.pdf/757c1c13-2b47-bd5a-ac79-543e9de94bba?t=1787053869012",
 "pdf_pismo_nazwa": "interpelacja+835.pdf",
@@ -19437,18 +19438,18 @@
 {
 "rodzaj": "adres",
 "ulica": "Ogrodowa",
-"numer": "28"
+"numer": "28/30"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4e044ed1040b",
 "lokalizacje": [
 {
-"nazwa": "Ogrodowa 28",
+"nazwa": "Ogrodowa 28/30",
 "lat": 52.239613,
 "lon": 20.989233,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19460,7 +19461,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o usunięcie tymczasowego zabruku jezdni ulicy Ogrodowej i zastąpienie go docelową nawierzchnią asfaltową, zwracając uwagę na konieczność wykonania prac przed okresem zimowym.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że docelowe odtworzenie nawierzchni jezdni zostanie zrealizowane do końca września br., pod warunkiem braku zastrzeżeń ze strony gestora sieci. Obowiązek finansowy i wykonawczy spoczywa na Miejskim Przedsiębiorstwie Wodociągów i Kanalizacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19472,7 +19476,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-07",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-834",
-"updated": "2026-12-20T10:53:26",
+"updated": "2027-01-02T10:42:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+834.pdf/5d04af22-3507-d36f-070a-3b7a03ae41c1?t=1787053143841",
 "pdf_pismo_nazwa": "interpelacja+834.pdf",
@@ -19493,7 +19497,7 @@
 "numer": "3"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "246772aa8981",
 "lokalizacje": [
 {
@@ -19501,7 +19505,7 @@
 "lat": 52.240154,
 "lon": 20.993791,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19513,7 +19517,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o pilne i trwałe zamknięcie drzwiczek od skrzynki instalacji gazowej znajdującej się na ścianie budynku przy ul. Ogrodowej 3, wskazując na zagrożenie dla przechodniów w przypadku uszkodzenia instalacji.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy przekazał sprawę do zarządcy nieruchomości. Odpowiedź zostanie udzielona po otrzymaniu informacji od zarządcy lub potwierdzeniu zakończenia prac.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19525,7 +19532,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-833",
-"updated": "2027-01-01T07:14:44",
+"updated": "2027-01-02T10:42:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+833.pdf/56ae637f-df1a-7b43-9c6c-1be7468a30a5?t=1787051861250",
 "pdf_pismo_nazwa": "interpelacja+833.pdf",
@@ -19538,18 +19545,33 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Prosta"
+"ulica": "Ogrodowa"
+},
+{
+"rodzaj": "adres",
+"ulica": "Ogrodowa",
+"numer": "16104"
+},
+{
+"rodzaj": "adres",
+"ulica": "Ogrodowa",
+"numer": "16115"
+},
+{
+"rodzaj": "adres",
+"ulica": "Ogrodowa",
+"numer": "16117"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5992d240f01f",
 "lokalizacje": [
 {
-"nazwa": "Prosta",
-"lat": 52.231286,
-"lon": 20.988439,
+"nazwa": "Ogrodowa",
+"lat": 52.237916,
+"lon": 20.985815,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19563,7 +19585,10 @@
 "Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny wnioskuje o pilną wymianę co najmniej trzech starych, popękanych i niebezpiecznie pochylonych betonowych latarni ulicznych o numerach 16104, 16115 i 16117 znajdujących się wzdłuż ulicy Ogrodowej, których stan techniczny zagraża bezpieczeństwu przechodniów.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

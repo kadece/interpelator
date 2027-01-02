@@ -4853,7 +4853,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "bartosik-michal-interpelacja-nr-585",
-"updated": "2026-12-20T10:57:24",
+"updated": "2027-01-02T10:43:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/64622380/585.pdf/745abab4-5e19-b735-7778-0bb92607bf12?t=1787035362025",
 "pdf_pismo_nazwa": "585.pdf",
@@ -4875,10 +4875,20 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Hilarego Koprowskiego"
+"ulica": "Koprowskiego"
+},
+{
+"rodzaj": "adres",
+"ulica": "Pieskowa Skała",
+"numer": "3"
+},
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Pieskowa Skała",
+"ulica2": "Koprowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b2151234686c",
 "lokalizacje": [
 {
@@ -4886,14 +4896,28 @@
 "lat": 52.162243,
 "lon": 20.996381,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Hilarego Koprowskiego",
 "lat": 52.159172,
 "lon": 20.994424,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Pieskowa Skała 3",
+"lat": 52.160191,
+"lon": 20.996055,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Pieskowa Skała / Hilarego Koprowskiego",
+"lat": 52.15925,
+"lon": 20.996469,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4905,7 +4929,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ursynów pyta o zwiększenie kontroli parkowania na ul. Pieskowa Skała i ul. Koprowskiego oraz o zapewnienie pieszym odpowiedniej szerokości przejścia. Prosi również o analizę organizacji ruchu w rejonie połączenia obu ulic i możliwość zastosowania fizycznych zabezpieczeń uniemożliwiających zastawianie chodników.",
+"podsumowanie_odpowiedz": "Urzęd Dzielnicy Ursynów informuje, że organizacja ruchu na ul. Pieskowa Skała dopuszcza postój na chodniku, jednak musi odbywać się z zachowaniem co najmniej 1,5 m szerokości dla pieszych. Wskazana lokalizacja zostanie poddana analizie pod kątem zastosowania dodatkowych zabezpieczeń. Przebudowa połączenia ul. Pieskowa Skała z ul. Koprowskiego została zrealizowana przez inwestora i zatwierdzona przez odpowiednie jednostki. Ul. Koprowskiego pozostaje poza zarządem Urzędu Dzielnicy Ursynów, dlatego nie planuje się jej przebudowy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4917,7 +4944,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "bartosik-michal-interpelacja-nr-584",
-"updated": "2026-12-20T10:57:42",
+"updated": "2027-01-02T10:43:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/64622380/584.pdf/27fb2d9a-4acb-1840-4e33-75d428c83452?t=1787035342607",
 "pdf_pismo_nazwa": "584.pdf",
@@ -4935,10 +4962,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Puławska",
+"numer": "145",
 "nazwa": "Aqua Relaks"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c17fa16e2a0e",
 "lokalizacje": [
 {
@@ -4946,7 +4975,7 @@
 "lat": 52.129028,
 "lon": 21.058371,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4958,7 +4987,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o możliwość przedłużenia akcji „Noc Relaksu” na pływalni Aqua Relaks poza okres wakacyjny, w każdy piątek w godzinach 22:00–24:00, oraz o koszty i frekwencję dotychczasowych wydarzeń.",
+"podsumowanie_odpowiedz": "Urzędnicy informują, że akcja „Noc Relaksu” została przedłużona i będzie kontynuowana w każdy piątek w godzinach 22:00–24:00.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
