@@ -24153,15 +24153,772 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "ochota",
+      "id": "gawrys-lukasz-zapytanie-nr-465",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "nierozpoznane",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "nierozpoznane",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "walentynowicz-iwona-interpelacja-nr-293",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Zabawna",
+            "lat": 52.166236,
+            "lon": 21.212957,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Opalin",
+            "lat": 52.283149,
+            "lon": 20.886658,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Opalin",
+            "lat": 52.283149,
+            "lon": 20.886658,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "solarek-kinga-interpelacja-nr-1393",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Vincenta van Gogha 1",
+            "lat": 52.313514,
+            "lon": 20.953647,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Vincenta van Gogha 1",
+            "lat": 52.313514,
+            "lon": 20.953647,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "solarek-kinga-interpelacja-nr-1392",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Modlińska 197",
+            "lat": 52.321046,
+            "lon": 20.970499,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rondo Legii Warszawa",
+            "lat": 52.251758,
+            "lon": 20.937894,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Książkowa",
+            "lat": 52.329026,
+            "lon": 20.944612,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "gut-sebastian-interpelacja-nr-1390",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Białołęka",
+            "lat": 52.321046,
+            "lon": 20.970499,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "gut-sebastian-interpelacja-nr-1389",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Modlińska 197",
+            "lat": 52.321046,
+            "lon": 20.970499,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rondo Legii Warszawa",
+            "lat": 52.251758,
+            "lon": 20.937894,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Miejsce Aktywności Lokalnej",
+            "lat": 52.275931,
+            "lon": 20.978316,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Modlińska 197",
+            "lat": 52.321046,
+            "lon": 20.970499,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "sylwestrzak-marta-interpelacja-nr-1017",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Warszawa Wola",
+            "lat": 52.229795,
+            "lon": 20.957835,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Park Górczewska",
+            "lat": 52.233443,
+            "lon": 20.904176,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Warszawa Wola",
+            "lat": 52.229795,
+            "lon": 20.957835,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Park Górczewska",
+            "lat": 52.233443,
+            "lon": 20.904176,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Bemowskie Centrum Kultury",
+            "lat": 52.227216,
+            "lon": 20.900416,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "sylwestrzak-marta-interpelacja-nr-1016",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Park Górczewska",
+            "lat": 52.233443,
+            "lon": 20.904176,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Park Górczewska",
+            "lat": 52.233443,
+            "lon": 20.904176,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "sylwestrzak-marta-interpelacja-nr-1015",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Warszawa 31",
+            "lat": 52.129801,
+            "lon": 21.059191,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Józefa Bema",
+            "lat": 52.228442,
+            "lon": 20.959286,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "sylwestrzak-marta-interpelacja-nr-1014",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Warszawa 31",
+            "lat": 52.129801,
+            "lon": 21.059191,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Powstańców Śląskich 2",
+            "lat": 52.222729,
+            "lon": 20.918359,
+            "precyzja": "adres_przyblizony",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "grupa-radnych-interpelacja-nr-1019",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Bemowo",
+            "lat": 52.238728,
+            "lon": 20.91406,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Stacja Edukacja",
+            "lat": 52.184402,
+            "lon": 21.044786,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "bartosiak-maciej-interpelacja-nr-1018",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Osiedle Przyjaźń",
+            "lat": 52.237498,
+            "lon": 20.919018,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Osiedle Przyjaźń",
+            "lat": 52.237498,
+            "lon": 20.919018,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "zoliborz",
+      "id": "jedrzejczyk-barbara-interpelacja-nr-473",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rafała Krajewskiego",
+            "lat": 52.259354,
+            "lon": 21.0013,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Rafała Krajewskiego / Dymińska",
+            "lat": 52.260935,
+            "lon": 20.997234,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Rafała Krajewskiego",
+            "lat": 52.259354,
+            "lon": 21.0013,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wilanow",
+      "id": "grupa-radnych-interpelacja-nr-409",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Franciszka Klimczaka 4",
+            "lat": 52.164505,
+            "lon": 21.081641,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Franciszka Klimczaka 2",
+            "lat": 52.164609,
+            "lon": 21.082653,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Aleja Wilanowska",
+            "lat": 52.174892,
+            "lon": 21.044947,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rondo Legii Warszawa",
+            "lat": 52.251758,
+            "lon": 20.937894,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "rembertow",
+      "id": "plonka-marcin-interpelacja-nr-143",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Admiralska",
+            "lat": 52.262286,
+            "lon": 21.183787,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Admiralska",
+            "lat": 52.262286,
+            "lon": 21.183787,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "ciszkowski-maksymilian-interpelacja-nr-1013",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Romana Popiołka",
+            "lat": 52.263593,
+            "lon": 20.922284,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Romana Popiołka",
+            "lat": 52.263593,
+            "lon": 20.922284,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "kaluska-bolek-anna-interpelacja-nr-668",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Jasna",
+            "lat": 52.235116,
+            "lon": 21.011249,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Wojciecha Górskiego",
+            "lat": 52.233775,
+            "lon": 21.015779,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Warecka",
+            "lat": 52.23511,
+            "lon": 21.016026,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Aleja Kubusia Puchatka",
+            "lat": 52.197285,
+            "lon": 21.010556,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "kaluska-bolek-anna-interpelacja-nr-667",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "kaluska-bolek-anna-interpelacja-nr-666",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "kaluska-bolek-anna-interpelacja-nr-665",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Wilcza 74",
+            "lat": 52.223197,
+            "lon": 21.007186,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 917,
-      "prompt_tokens": 1602694,
-      "completion_tokens": 106748,
-      "cached_tokens": 166468
+      "chat_requests": 957,
+      "prompt_tokens": 1671766,
+      "completion_tokens": 111449,
+      "cached_tokens": 172636
     }
   }
 }

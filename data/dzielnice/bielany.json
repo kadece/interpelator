@@ -7773,7 +7773,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "walentynowicz-iwona-interpelacja-nr-293",
-"updated": "2026-12-20T09:58:32",
+"updated": "2027-01-02T10:24:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+293-2026.pdf/a2ea8fbb-53d5-137b-3113-e991557c74ef?t=1788170192735",
 "pdf_pismo_nazwa": "interpelacja+293-2026.pdf",
@@ -7791,30 +7791,20 @@
 "tresc_odpowiedzi": "Warszawa, 11 września 2026 r.\nZnak sprawy: UD-III-WOR.0003.293.2026.KLA\nPani\nIwona Walentynowicz\nRadna Dzielnicy Bielany m.st.  Warszawy\nDotyczy: interpelacji nr UD-III-WOR.0003.293.2026.KLA z 27 sierpnia 2026 r., w sprawie modernizacji placu zabaw przy ul. Opalin.\nw związku z Pani interpelacją nr UD-III-WOR.0003.293.2026.KLA z 27 sierpnia 2026 r., w sprawie modernizacji placu zabaw przy ul. Opalin informuję, że Zarząd Dzielnicy Bielany planuje zmodernizować plac zabaw w latach 2027 - 2028. Podzielam Pani zdanie w kwestii zasadności i technicznej potrzeby wykonania modernizacji istniejącego placu zabaw przy ul. Opalin.\nProjekt zagospodarowania terenu zakłada stworzenie przyjaznego miejsca rekreacji dla dzieci w różnym wieku. Obejmuje wybudowanie integracyjnego placu zabaw o tematyce kosmosu inspirowanego postaciami ze Star Wars z nawierzchnią bezpieczną 3D z odwzorowaniem układu słonecznego planet.\nZarząd Dzielnicy Bielany ujął powyższe zadanie w spisie zadań inwestycyjnych przewidzianych do realizacji w latach 2027-2028.\nBURMISTRZ\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Grzegorz Pietruczuk",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Opalin"
+"rodzaj": "obiekt",
+"ulica": "Opalin",
+"nazwa": "plac zabaw"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f63e0ceb412a",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Opalin",
 "lat": 52.283149,
 "lon": 20.886658,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7822,13 +7812,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Wawer"
+"Bielany"
 ],
 "obszary": [
-"Bielany",
-"Wawer"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna dzielnicy zwraca się z prośbą o przedstawienie informacji na temat planów modernizacji placu zabaw przy ul. Opalin, który jest jedynym ogólnodostępnym miejscem rekreacji dla dzieci na osiedlu Radiowo. Zwraca uwagę na konieczność kompleksowej modernizacji ze względu na wyeksploatowanie i przestarzałość obecnych urządzeń.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bielany planuje zmodernizować plac zabaw w latach 2027–2028. Projekt zakłada stworzenie integracyjnego placu zabaw o tematyce kosmosu z nawierzchnią bezpieczną 3D, ujętego w spisie zadań inwestycyjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

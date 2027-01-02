@@ -6313,7 +6313,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "kaluska-bolek-anna-interpelacja-nr-668",
-"updated": "2026-12-20T10:07:46",
+"updated": "2027-01-02T10:25:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/668_AKa%C5%82uska-Bolek.pdf/ecd80cb7-cb2b-04b2-305e-5d4fbd6cc687?t=1787912687575",
 "pdf_pismo_nazwa": "668_AKałuska-Bolek.pdf",
@@ -6327,16 +6327,71 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.92,
 "tresc_odpowiedzi": "Warszawa, 14 października 2026 r.\nWEW/16607/2026/UD-IX-WOD-ZD\nPani\nAnna Kałuska-Bolek\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 668\nSzanowna Pani,\nodpowiadając na Pani interpelację w sprawie miejsc parkingowych na ul. Jasnej, ul. Górskiego, ul. Wareckiej oraz ul. Kubusia Puchatka informuję, że Pan Łukasz Puchalski, Dyrektor Zarządu Dróg Miejskich przekazał, że ww. obszar objęty jest kompleksowymi zmianami w ramach programu „Nowe Centrum Warszawy”. Jednym z głównych celów wprowadzanych zmian jest poprawa jakości życia mieszkańców tego rejonu. W wyniku przebudowy kwartału ulic w rejonie ul. Złotej i ul. Zgoda mieszkańcy zostali uprzywilejowani poprzez zastrzeżenie na ich potrzeby zdecydowanej większości naziemnych miejsc postojowych pozostałych w tym kwartale. Pozostali kierowcy mają do dyspozycji parking podziemny pod PI. Powstańców Warszawy. Ponadto, wprowadzona organizacja ruchu daje mieszkańcom ww. rejonu wyjątek umożliwiający swobodny dojazd do posesji. W tym celu Zarząd Dróg Miejskich rozpoczął wydawania mieszkańcom identyfikatorów wjazdowych. Pilotażem tych rozwiązań obowiązujących po przebudowie kwartału ulic Złota-Zgoda był identyfikator NC, który obowiązuje od kilku lat w rejonie Placu Pięciu Rogów. Na wjeździe w obszar identyfikatora są ustawione odpowiednie znaki informujące o organizacji ruchu. Docelowo uruchomione zostaną też automatyczne podnoszone słupki, które przed mieszkańcami będą się opuszczały po zeskanowaniu tablicy rejestracyjnej lub po użyciu specjalnej karty. Obecnie trwa ich testowanie.\nW ramach organizacji ruchu dla Nowego Centrum Warszawy wyznaczone są i będą wyznaczane na przebudowanych ulicach (Sienkiewicza, Moniuszki, Jasna) miejsca wyłącznie dla mieszkańców posiadających identyfikator B-35, który stanowi integralną część abonamentu mieszkańca. Mieszkańcy posiadający abonament obowiązujący w Strefie Płatnego Parkowania Niestrzeżonego mogą parkować na wyznaczonych, ogólnodostępnych miejscach w ramach zasięgu posiadanego abonamentu SPPN.\nLiczba miejsc zastrzeżonych dla mieszkańców według stanu aktualnego, a także docelowego po zakończeniu przebudowy kwartału kształtuje się następująco:\nJasna - 32 miejsca postojowe dla mieszkańców;\nSienkiewicza - 9 miejsc postojowych zastrzeżonych dla mieszkańców obecnie, a po otwarciu brakującego odcinka ul. Sienkiewicza będzie łącznie 27 miejsc dla mieszkańców;\nMoniuszki - obecnie obowiązuje tam kilka projektów czasowej organizacji ruchu; przybliżona docelowa liczba miejsc zastrzeżonych dla mieszkańców to ok. 30.\nPan Łukasz Puchalski poinformował, że w celu opracowania regulaminu oraz zasad dostępu do obszaru Nowego Centrum Warszawy organizowane były posiedzenia zespołu roboczego, pod kierownictwem Pełnomocnika Prezydenta m.st. Warszawy ds. Nowego Centrum Warszawy. W pracach zespołu uczestniczyli mieszkańcy, przedsiębiorcy, przedstawiciele Rad Osiedli, Zarząd Dróg Miejskich, Zarząd Terenów Publicznych oraz Urząd Dzielnicy Śródmieście. Celem tych działań było wypracowanie możliwie najlepszych, czytelnych i sprawiedliwych rozwiązań regulujących sposób poruszania się i parkowania w ww. obszarze, z uwzględnieniem potrzeb mieszkańców oraz charakteru śródmiejskiej przestrzeni.\nJednocześnie informuję, że ostatnim czasie temat wyznaczenia miejsc tylko dla mieszkańców na ul. Górskiego, ul. Kubusia Puchatka, ul. Baczyńskiego oraz ul. Tuwima był poruszany na spotkaniu, które odbyło się w Urzędzie Dzielnicy Śródmieście w sprawie regulaminu NCW. W spotkaniu uczestniczyli przedstawiciele Urzędu Dzielnicy Śródmieście, Zarządu Dróg Miejskich, pracownicy Zarządu Terenów Publicznych, Biura Zarządzania Ruchem Drogowym oraz Pełnomocnik Prezydenta m.st. Warszawy ds. Nowego Centrum Warszawy.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Jasna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Górskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Warecka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kubusia Puchatka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e9f1070397b0",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Jasna",
+"lat": 52.235116,
+"lon": 21.011249,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wojciecha Górskiego",
+"lat": 52.233775,
+"lon": 21.015779,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Warecka",
+"lat": 52.23511,
+"lon": 21.016026,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Kubusia Puchatka",
+"lat": 52.197285,
+"lon": 21.010556,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Mokotów",
+"Śródmieście"
+],
+"obszary": [
+"Mokotów",
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście pyta o liczbę i lokalizację miejsc parkingowych wyłącznie dla mieszkańców w rejonie ścisłego centrum Warszawy, w szczególności na ulicach Jasnej, Górskiego, Wareckiej i Kubusia Puchatka, oraz o ewentualne dodatkowe miejsca wynikające z planowanych zmian organizacji ruchu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Śródmieście informuje, że w ramach programu „Nowe Centrum Warszawy” wyznaczone są miejsca parkingowe wyłącznie dla mieszkańców na ulicach Jasnej (32 miejsca), Sienkiewicza (docelowo 27 miejsc) i Moniuszki (ok. 30 miejsc). Na ulicach Górskiego, Wareckiej i Kubusia Puchatka nie przewidziano wyłącznie dla mieszkańców. Mieszkańcy mogą korzystać z miejsc w ramach abonamentu SPPN lub identyfikatora B-35.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6348,7 +6403,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-10",
 "slug": "kaluska-bolek-anna-interpelacja-nr-667",
-"updated": "2026-12-20T10:07:52",
+"updated": "2027-01-02T10:26:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/667_AKa%C5%82uska-Bolek.pdf/15ac8cd1-2774-00e6-25d2-6c655a4c17ed?t=1787912676016",
 "pdf_pismo_nazwa": "667_AKałuska-Bolek.pdf",
@@ -6362,16 +6417,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.61,
 "tresc_odpowiedzi": "Warszawa, 7 września 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.141.2026.KCI\nPani\nAnna Kałuska-Bolek\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 667\nodpowiadając na interpelację w sprawie liczny dzieci uczęszczających do szkół podstawowych w Dzielnicy Śródmieście m.st. Warszawy poniżej przekazuję stosowne informację.\nLiczba uczniów i oddziałów – stan na 1 września 2026 r.\nLp.\nNazwa szkoły\nliczba\nuczniów\nogółem\nliczba\nuczniów klas I\nliczba\noddziałów klas I\n1\nSzkoła Podstawowa nr 1 im. Gustawa Morcinka\n318\n28\n2\n2\nSzkoła Podstawowa nr 12 im. Powstańców Śląskich\n522\n78\n3\n3\nSzkoła Podstawowa nr 29 im. Giuseppe Garibaldiego\n237\n25\n1\n4\nSzkoła Podstawowa nr 32 z Oddziałami Integracyjnymi im. Małego Powstańca\n247\n9\n1\n5\nSzkoła Podstawowa z Oddziałami Integracyjnymi nr 41 im. Żołnierzy Armii Krajowej Grupy Bojowej „Krybar”\n519\n72\n4\n6\nSzkoła Podstawowa nr 48 im. Adama Próchnika\n420\n56\n3\n7\nSzkoła Podstawowa nr 75 im. Marii Konopnickiej\n500\n64\n4\n8\nSzkoła Podstawowa nr 158 im. Jana Kilińskiego\n530\n59\n3\n9\nSzkoła Podstawowa nr 203 im. Antoniny i Jana Żabińskich\n314\n25\n1\n10\nSzkoła Podstawowa nr 210 im. Bohaterów Pawiaka\n361\n38\n2\n11\nSzkoła Podstawowa nr 211 z Oddziałami Integracyjnymi i Oddziałami Dwujęzycznymi im. Janusza Korczaka\n492\n53\n3\n12\nSzkoła Podstawowa nr 220 im. Stanisława Kopczyńskiego\n484\n50\n3\n13\nSzkoła podstawowa nr 34 im. Stanisława Dubois w Zespole Szkolno-Przedszkolnym nr 8\n298\n33\n2\n\nOgółem\n5242\n590\n32\nLiczba wolnych miejsc w szkołach podstawowych po zakończeniu rekrutacji\nLp.\nSzkoła\nLiczba wolnych miejsc\n1\nSP nr 29\n2\n2\nSP nr 32\n17\n3\nSP nr 34\n14\n4\nSP nr 48\n11\n5\nSP nr 158\n3\n6\nSP nr 203\n3\n7\nSP nr 210\n11\n8\nSP nr 211\n12\n\nstan na 02.09.2026\n73\n\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cd940e5d5ad8",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście zwraca się z prośbą o przygotowanie informacji dotyczącej liczby dzieci uczęszczających do szkół podstawowych na terenie dzielnicy. Wnioskuje o zestawienie aktualnej liczby uczniów, liczby przyjętych do klas I na rok szkolny 2026/2027, liczby utworzonych oddziałów klas I oraz liczby wolnych miejsc po zakończeniu rekrutacji, z podziałem na poszczególne szkoły.",
+"podsumowanie_odpowiedz": "Urzędnicy przekazali dane dotyczące liczby uczniów, oddziałów klas I oraz wolnych miejsc w szkołach podstawowych na terenie Śródmieścia. Stan na 1 września 2026 roku obejmuje 5242 uczniów, 590 przyjętych do klas I w 32 oddziałach. Liczba wolnych miejsc w 8 szkołach wynosi 73.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6383,7 +6450,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-10",
 "slug": "kaluska-bolek-anna-interpelacja-nr-666",
-"updated": "2026-12-20T10:07:58",
+"updated": "2027-01-02T10:26:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/666_AKa%C5%82uska-Bolek.pdf/f7626e63-8209-ed0d-5bc3-b97e7e49ffc1?t=1787912671597",
 "pdf_pismo_nazwa": "666_AKałuska-Bolek.pdf",
@@ -6397,16 +6464,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.77,
 "tresc_odpowiedzi": "Warszawa, 7 września 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.140.2026.KCI\nPani\nAnna Kałuska-Bolek\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 666\nodpowiadając na interpelację w sprawie obsady pielęgniarskiej w szkołach na terenie Dzielnicy Śródmieście przekazuję poniżej tabelę przedstawiającą porównanie wymiaru zatrudnienia pielęgniarek w poszczególnych placówkach w roku szkolnym 2025/2026 i 2026/2027:\n\nROK SZKOLNY 2025/2026\nROK SZKOLNY 2026/2027\nPLACÓWKA\nczy w szkole jest pielęgniarka?\ntak/nie\njaki jest wymiar czasu pracy pielęgniarki?\nczy w szkole jest pielęgniarka?\ntak/nie\njaki jest wymiar czasu pracy pielęgniarki?\nSzkoła Podstawowa nr 1 im. Gustawa Morcinka\nTAK\n10 godzin tygodniowo\nTAK\n30 godz./tyg.\nSzkoła Podstawowa nr 12 im. Powstańców Śląskich\nNIE\nX\nTAK\n20 godz./tyg.\nSzkoła Podstawowa nr 29 im. Giuseppe Garibaldiego\nNIE\nX\nNIE/WAKAT\nx\nSzkoła Podstawowa nr 32 z Oddziałami Integracyjnymi im. Małego Powstańca\nTAK\n8.00-13.00\nTAK\n25 godz./tyg.\nSzkoła Podstawowa nr 34 im. S. Dubois w Zespole Szkolno-Przedszkolnym nr 8\nNIE\nx\nNIE/WAKAT\nx\nSzkoła Podstawowa z Oddziałami Integracyjnymi nr 41\nTAK\n38 godzin w tygodniu\nTAK\n38 godz./tyg.\nSzkoła Podstawowa nr 48 im. Adama Próchnika\nTAK\n38 godz./tyg.\nTAK\n38 godz./tyg.\nSzkoła Podstawowa nr 75 im. Marii Konopnickiej\nTAK\n3 x w tygodniu\nTAK\n21 godz./tyg.\nSzkoła Podstawowa nr 158 im. Jana Kilińskiego\nTAK\n5 x w tyg. 37,55 h\nTAK\n38 godz./tyg.\nSzkoła Podstawowa nr 203 im. Antoniny i Jana Żabińskich\nNIE\nx\nNIE/WAKAT\nx\nSzkoła Podstawowa nr 210 im. Bohaterów Pawiaka\nNIE\nx\nNIE/WAKAT\nx\nSzkoła Podstawowa z Oddziałami Integracyjnymi i Oddziałami Dwujęzycznymi nr 211 im. Janusza Korczaka\nTAK\npon.-czw. w godzinach 7-14\nTAK\n21 godz./tyg.\nSzkoła Podstawowa nr 220 im. Stanisława Kopczyńskiego\nNIE\nx\nNIE/WAKAT\nx\nII Liceum Ogólnokształcące z Oddziałami Dwujęzycznymi im. Stefana Batorego\nTAK\n38 godz./tyg.\nTAK\n38 godz./tyg.\nV Liceum Ogólnokształcące im. Ks. Józefa Poniatowskiego\nTAK\n40 godzin tygodniowo\nTAK\n32 godz./tyg.\nIX Liceum Ogólnokształcące im. Klementyny Hoffmanowej w Warszawie\nTAK\n7,5 godz./dzień\nTAK\n38 godz./tyg.\nXI Liceum Ogólnokształcące im. Mikołaja Reja\nTAK\netat\nTAK\n40 godz./tyg.\nXV Liceum Ogólnokształcące z Oddziałami Dwujęzycznymi im. N. Żmichowskiej\nTAK\n27 godz./tyg.\nTAK\n27 godz./tyg.\nXVII Liceum Ogólnokształcące z Oddziałami Dwujęzycznymi im. Andrzeja Frycza Modrzewskiego\nTAK\n29 godz./tyg.\nTAK\n29 godz./tyg.\nXVIII Liceum Ogólnokształcące im. Jana Zamoyskiego\nTAK\n37,5 godz./tyg.\nTAK\n37,5 godz./tyg.\nXXVII Liceum Ogólnokształcące im. Tadeusza Czackiego\nTAK\n0,75 etatu\nTAK\n30 godz./tyg.\nXXXVII Liceum Ogólnokształcące im. Jarosława Dąbrowskiego\nTAK\n7,5 h dziennie\nTAK\n37,5 godz./tyg.\nLXII Liceum Ogólnokształcące Mistrzostwa Sportowego im. Generała Broni Władysława Andersa\nTAK\npełen etat\nTAK\n38 godz./tyg.\nLXVII LO im. Jana Nowaka-Jeziorańskiego\nTAK\n7,35 godz.\nTAK\n24 godz./tyg.\nLXXV Liceum Ogólnokształcące im. Jana III Sobieskiego\nTAK\n8:00-15:35\nTAK\n40 godz./tyg.\nLXXXI LO im. A. Fredry\nTAK\n20 godzin/tyg.\nTAK\n25 godz./tyg.\nCLVII LO im. Marii Skłodowskiej-Curie\nTAK\n29 godz./tyg.\nTAK\n32 godz./tyg.\nZespół Szkół Nr 22 im. Emiliana Konopczyńskiego\nTAK\n4x tyg: 8:00-15:30\nTAK\n30,2 godz./tyg.\nZespół Szkół nr 23\nTAK\n1 etat\nTAK\n35 godz./tyg.\nZespół Szkół Poligraficznych im. Marszałka Józefa Piłsudskiego\nTAK\n7:00-15:00\nTAK\n40 godz./tyg.\nZespół Szkół Gastronomicznych im. prof. Eugeniusza Pijanowskiego\nTAK\n8 h (7:30-15:30)\nTAK\n40 godz./tyg.\nZespół Szkół Architektoniczno-Budowlanych i Licealnych im. Stanisława Noakowskiego\nTAK\n0,93 etatu\nTAK\n25 godz./tyg.\nZespół Szkół Licealnych i Ekonomicznych Nr 1\nTAK\n39,35 godz./tyg.\nTAK\n40 godz./tyg.\nTechnikum Kinematograficzno-Komputerowe im. Krzysztofa Kieślowskiego\nTAK\nPoniedziałek – piątek 9:00-14:00\nTAK\n25 godz./tyg.\nJednocześnie zaznaczam, że nie posiadamy informacji dotyczących planowanych zmian w obsadzie pielęgniarek, gdyż nie są one zatrudniane przez szkołę, tylko przez podmiot zewnętrzny świadczący usługi medyczne.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d756b7e3046e",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście pyta o aktualną obsadę pielęgniarską w szkołach na terenie dzielnicy, w tym w których placówkach jest opieka, w jakim wymiarze czasu pracy, które szkoły mają niepełną obsadę lub jej brak oraz czy występują wakaty lub planowane zmiany.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazuje tabelę porównującą wymiar zatrudnienia pielęgniarek w szkołach w latach szkolnych 2025/2026 i 2026/2027, wskazując na szkoły z niepełną obsadą lub wakatami. Informuje, że nie posiada danych o planowanych zmianach w obsadzie, gdyż pielęgniarki są zatrudniane przez zewnętrzny podmiot medyczny.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6418,7 +6497,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "kaluska-bolek-anna-interpelacja-nr-665",
-"updated": "2026-12-20T10:08:05",
+"updated": "2027-01-02T10:26:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/665_AKa%C5%82uska-Bolek.pdf/0863a8f5-de15-927f-05f9-267a048fa8d2?t=1787912665512",
 "pdf_pismo_nazwa": "665_AKałuska-Bolek.pdf",
@@ -6432,16 +6511,38 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.84,
 "tresc_odpowiedzi": "Warszawa, 11 września 2026 r.\nWEW/4433/2026/UD-IX-WOD-ZD\nPani\nAnna Kałuska-Bolek\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 665\nSzanowna Pani,\nodpowiadając na Pani interpelację dotycząca wsparcia dla Fundacji „Po drugie\", poniżej przekazuję wyjaśnienia uzyskane od Pani Katarzyny Jeżewskiej, Zastępcy Dyrektora Biura Pomocy i Projektów Społecznych Urzędu rm.st. Warszawy oraz Pani Małgorzaty Gawęckiej, Dyrektora Zakładu Gospodarowania Nieruchomościami w Dzielnicy Śródmieście m.st. Warszawy.\nPani Małgorzata Gawęcka przekazała, że ZGN Śródmieście podejmował działania zmierzające do wynajęcia lokalu użytkowego na potrzeby prowadzonej przez Fundację działalności. 8 maja 2025 r. Fundacja złożyła do Urzędu Dzielnicy Śródmieście m.st. Warszawy wniosek o przyznanie lokalu na warunkach preferencyjnych. Wniosek został pozytywnie rozpatrzony przez Zarząd Dzielnicy Śródmieście m.st. Warszawy, który polecił ZGN Śródmieście wyszukanie odpowiedniego lokalu. ZGN przedstawił Fundacji kilka propozycji lokali pozostających w zasobie Dzielnicy, które potencjalnie mogły zostać przeznaczone na punkt pomocowy dla bezdomnej młodzieży i młodych dorosłych. Były to lokale przy ul. Wspólnej 61, Marszałkowskiej 140, Przemysłowej 31/33, Nowy Świat 41A oraz przy placu J.H. Dąbrowskiego 5. Przedstawione propozycje nie zostały jednak przyjęte przez Fundację, wskazując na brak możliwości spełnienia przez lokale wszystkich wymagań wynikających ze specyfiki planowanej działalności. Fundacja poszukuje lokalu o powierzchni ponad 200 m2, który usytuowany byłby na dolnej kondygnacji lub jeśli nie z możliwością dostępu dla osób z niepełnosprawnościami, posiadał kuchnię, dwa WC, jedno duże pomieszczenie dla młodzieży (umożliwiające dzienny pobyt), 6 mniejszych pokoi (lub możliwość ich wydzielenia) na gabinety, jedno pomieszczenie do spotkań grupowych oraz pomieszczenie na magazyn.\nPani Małgorzata Gawęcka poinformowała, że na chwilę obecną w zasobach ZGN nie ma wolnego lokalu, który odpowiadałby zgłaszanym przez Fundację potrzebom i wymaganiom, a tym samym nie jest możliwe przedstawienie kolejnej propozycji najmu.\nJednocześnie należy podkreślić, że Dzielnica Śródmieście m.st. Warszawy dostrzega szczególne znaczenie i potrzebę działalności prowadzonej przez Fundację. W przypadku pojawienia się pustostanu lokalu użytkowego, którego parametry i przeznaczenie pozwalałyby na wykorzystanie go na potrzeby prowadzonej przez Fundację działalności, kwestia możliwości jego udostępnienia będzie mogła zostać ponownie poddana analizie.\nPani Katarzyna Jeżewska przekazała, że m.st. Warszawa współpracuje z organizacjami pozarządowymi realizującymi zadania z zakresu przeciwdziałania bezdomności, w tym z Fundacją „Po Drugie”. Wsparcie udzielane organizacjom pozarządowym odbywa się w ramach otwartych konkursów ofert, małych dotacji oraz zamówień publicznych.\nM.st. Warszawa przyznało ww. organizacji dotację na prowadzenie działań:\nod 8 listopada 2024 r. do 31 lipca 2026 r. w ramach otwartego konkursu ofert na realizację zadania publicznego w zakresie przeciwdziałania uzależnieniom i patologiom społecznym w latach 2024-2026 pod nazwą „Prowadzenie programów wsparcia dla osób doświadczających bezdomności znajdujących się na różnych etapach uzależnienia od substancji psychoaktywnych, w tym alkoholu\". Fundacja „Po Drugie\" na zlecenie miasta realizowała zadanie pn. Mniej Więcej 2024-2026. Zadanie było skierowane do osób znajdujących się w kryzysie bezdomności, mających od 18 do 25 lat, będących na różnych etapach uzależnienia od substancji psychoaktywnych, w tym alkoholu,\nod 1 sierpnia 2026 r. do 31 lipca 2028 r, w ramach tegorocznego konkursu, Fundacji „Po Drugie” została przyznana dotacja na dalsze kontynuowanie działań. Aktualnie procedowane jest podpisanie umowy z organizacją na zlecenie realizacji ww. zadania publicznego,\nod 1 sierpnia 2026 r. do 31 lipca 2028 r. w ramach otwartego konkursu ofert na realizację zadania publicznego w zakresie pomocy społecznej, w tym pomocy rodzinom i osobom w trudnej sytuacji życiowej oraz wyrównywania szans tych rodzin i osób w latach 2026-2028 pod nazwą „Działania socjalno-pomocowe na rzecz osób w kryzysie bezdomności” Fundacja „Po Drugie” realizuje zadanie publiczne pn. Punkt Pomocowy dla Młodzieży i Młodych Dorosłych/Działania socjalno-pomocowe na rzecz osób w kryzysie bezdomności. Zadanie jest skierowane do młodzieży i młodych dorosłych (18-25 lat) doświadczających bezdomności i polega na prowadzeniu punktu pomocowego, w którym realizowane są działania ukierunkowane na wychodzenie z bezdomności, redukcję szkód, prewencję w zakresie bezdomności. Aktualnie procedowane jest podpisanie umowy z organizacją na zlecenie realizacji ww. zadania publicznego,\nod 1 września 2026 r. rozpoczęła się realizacji zadania w ramach ogłoszonego konkursu „Prowadzenie mieszkań treningowych dla młodych matek z dziećmi i kobiet w ciąży\", którego celem jest prowadzenie mieszkań treningowych dla młodych matek w wielu 18-25 lat z dziećmi oraz kobiet w ciąży z Warszawy, w szczególności opuszczających domy dla matek z małoletnimi dziećmi i kobiet w ciąży, Warszawski Ośrodek Interwencji Kryzysowej, warszawską pieczę zastępczą lub znajdujące się w kryzysie życiowym.\nZ Fundacją „Po Drugie\" współpracuje również Warszawskie Centrum Integracji „Integracyjna Warszawa\":\nod 1 grudnia 2022 r. do 31 maja 2024 r. Fundacja świadczyła na zlecenie Warszawskiego Centrum Integracji „Integracyjna Warszawa\" usługę wsparcia dla osób w kryzysie bezdomności lub zagrożonych bezdomnością. Usługa była realizowana w 4 lokalach mieszkalnych będących w dyspozycji Fundacji dla 15 osób. Łączna wartość usługi wyniosła 388 682,89 zł.\nod 1 czerwca 2024 r. do 31 maja 2025 r. Fundacja „Po Drugie\" świadczyła na zlecenie Warszawskiego Centrum Integracji „Integracyjna Warszawa” usługę asystentury ukierunkowanej na stabilizację sytuacji życiowej oraz aktywizację społeczną osób z doświadczeniem bezdomności. Usługa skierowana była do 15 osób. Wartość podpisanej umowy wynosiła 297 000 zł.\nw ramach współpracy od 1 czerwca 2026 r. do maja 2027 r. Fundacja Po Drugie dalej świadczy na zlecenie Warszawskiego Centrum Integracji „Integracyjna Warszawa” usługę asystentury ukierunkowanej na stabilizację sytuacji życiowej oraz aktywizację społeczną osób z doświadczeniem bezdomności. Usługa skierowana jest do 15 osób. Wartość podpisanej umowy wynosi 307 224 zł.\nWarszawskie Centrum Pomocy Rodzinie współpracuje z Fundacją „Po Drugie\" w zakresie indywidualnych potrzeb wychowanków rodzinnej i instytucjonalnej pieczy zastępczej.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Wilcza",
+"numer": "74",
+"nazwa": "Fundacja Po Drugie"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "db9dda959653",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Wilcza 74",
+"lat": 52.223197,
+"lon": 21.007186,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście pyta o formy wsparcia udzielanego przez dzielnicę fundacji „Po drugie”, która pomaga młodym osobom w kryzysie bezdomności, w tym o możliwość udostępnienia lokalu użytkowego.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Śródmieście poinformował, że w 2025 roku pozytywnie rozpatrzono wniosek fundacji o przyznanie lokalu na preferencyjnych warunkach, jednak przedstawione propozycje lokali nie spełniły wymagań fundacji. Obecnie w zasobach dzielnicy nie ma wolnego lokalu odpowiadającego potrzebom fundacji. Miasto współpracuje z fundacją poprzez dotacje i konkursy ofert, w tym na prowadzenie mieszkań treningowych i punktów pomocowych dla osób w kryzysie bezdomności.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

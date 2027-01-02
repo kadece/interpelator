@@ -3297,7 +3297,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "gawrys-lukasz-zapytanie-nr-465",
-"updated": "2026-12-20T10:01:46",
+"updated": "2027-01-02T10:24:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/465.pdf/79781f26-5fff-7004-ab31-b9574cc9456e?t=1789378664812",
 "pdf_pismo_nazwa": "465.pdf",
@@ -3315,11 +3315,12 @@
 "tresc_odpowiedzi": "Warszawa, 6 października 2026 r.\nZnak sprawy: UD-V-WOR.0003.2.2026.ALA (465)\nPan\nŁukasz Gawryś\nRadny Dzielnicy Ochota\nm.st. Warszawy\nDotyczy: interpelacji nr 465\n\nw załączeniu przesyłam odpowiedź na interpelację w sprawie modernizacji Placu Narutowicza, udzieloną przez Stołeczny Zarząd Rozbudowy Miasta.\n\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski\n\nDo wiadomości:\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Gabriela Narutowicza"
+"rodzaj": "obiekt",
+"ulica": "Plac Narutowicza",
+"nazwa": "Plac Narutowicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8366d4a23c62",
 "lokalizacje": [],
 "lokalizacja_problemy": [
@@ -3329,7 +3330,10 @@
 "lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o wykonane prace modernizacyjne na placu Narutowicza w okresie od 1 lipca do 31 sierpnia 2026 roku oraz o aktualny harmonogram dalszych prac.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Stołecznego Zarządu Rozbudowy Miasta dotyczącą modernizacji placu Narutowicza.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

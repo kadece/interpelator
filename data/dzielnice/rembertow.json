@@ -895,7 +895,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "plonka-marcin-interpelacja-nr-143",
-"updated": "2026-12-20T10:02:44",
+"updated": "2027-01-02T10:25:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/143.M.P%C5%82onka+%28143-1%29_wcag.pdf/e8e73650-5a15-5753-19a3-ad04900e5fc0?t=1788181257749",
 "pdf_pismo_nazwa": "143.M.Płonka+(143-1)_wcag.pdf",
@@ -912,11 +912,11 @@
 "tresc_odpowiedzi": "Na\r\n\r\nR Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22.443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatEum.warszawa.pl. um.warszawa.pl, rembertow.um.warszowa.pl\r\n\r\nWarszawa, 14 września 2026 r.\r\nZnak sprawy: UD-VII-WOR.0003.53.2026.NDR\r\n\r\nUD-VUWARO70-52026DKR= |\r\nZA SPOT (ASI (RADY DZU LNICY | Pan\r\n\r\nda Dzielniey Rembertów SR „AR\r\nRadny\r\n\r\nDzielnicy Rembertów m.st. Warszawy\r\n2\r\na. — |ę\r\nHPE WDR „ez HF Tae FR az :\r\nr ERGEG EJAKÓŹ\r\n\r\nDotyczy: interpelacji w sprawie budowy Osiedla Oaza Rembertów przy ulicy Admiralskiej\r\n(RIZ/149/2026)\r\n\r\nodpowiadając na Pana interpelację zarejestrowaną w Urzędzie Dzielnicy Rembertów dnia\r\n31.08.2026 r. informujemy, co następuje:\r\n\r\nInwestor Cordia Development poinformował, że nastąpiło przeniesienie przez Cordia na rzecz Trust\r\nInvestment Projekt całości praw i obowiązków związanych z przygotowywaną inwestycją\r\nmieszkaniową przy ul. Admiralskiej i poprosił o spotkanie w celu przedstawienie nowego Inwestora i\r\nomówienia aktualnego stan przygotowań do realizacji przedsięwzięcia. Realizacji dotychczas\r\ndeklarowanych zobowiązań Inwestorów, także wobec przedszkola zostanie omówiona podczas\r\nspotkania.\r\n\r\nNowy podmiot w celu realizacji inwestycji na podstawie dotychczasowego pozwolenia na budowę,\r\npowinien wystąpić do Biura Architektury i Planowania Przestrzennego Urzędu Miasta Stołecznego\r\nWarszawy o przeniesienie decyzji w trybie art. 40 Prawa budowlanego. Roboty budowlane na\r\npodstawie Pozwolenia na budowę z dnia 20.02.2026 r. (Nr 31/AM/REM/PB/2026) nie zostały jeszcze\r\nrozpoczęte. Za zapewnienie dojazdu technicznego będzie odpowiedzialny nowy Inwestor.\r\n\r\nObecnie prowadzone są prace związane z przebudową sieci ciepłowniczej (zgłoszenie z dnia\r\n14.04.2025r. sygn.: 6743.27.2025 EKO na przebudowę i budowę osiedlowej sieci ciepłowniczej z\r\nbudową przyłącza cieplnego) oraz budowę i przebudową sieci kanalizacyjnej i wodociągowej\r\n(zgłoszenia z dnia 18.07.2025r. sygn.: 6743.10.2025 BIP/EKO i 6743.62.2025 EKO) do budynków\r\nmieszkalnych wielorodzinnych na wspólnej płycie garażowej w rejonie ul. Admiralskiej. Jak informuje\r\ninwestor, wykonawcy zostali poinformowani o obowiązujących na ul. Admiralskiej ograniczeniach\r\ntonażowych. Na ul. Admiralskiej obowiązuje zakaz ruchu pojazdów ciężarowych powyżej 7,5 t DMC.\r\nMieszkańców, którzy zauważą przypadki łamania tego zakazu, prosimy o zgłaszanie ich Policji.\r\n\r\nDziękujemy za zaangażowanie Pana Radnego w tej sprawie i będziemy informować o dalszych\r\n\r\nustaleniach. = EST ZE UEŁ—,\r\n\r\nZASTĘPCA zuasnza\r\nGŹWINICY = zwadj\r\n\r\naaa\r\n\r\nDo wiadomości: EEE a Aykódiusz Piotrowski\r\n- Pan Stanisław Kowalczuk - Przewodniczący Rady Pzielńicy Rembertów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Admiralska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5d44f5f29ca1",
 "lokalizacje": [
 {
@@ -924,7 +924,7 @@
 "lat": 52.262286,
 "lon": 21.183787,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -936,7 +936,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o rozpoczęcie budowy Osiedla Oaza Rembertów przy ulicy Admiralskiej mimo braku wybudowanej deklarowanej drogi dojazdowej dla ciężkiego sprzętu oraz o przekazanie deklarowanych środków finansowych na rzecz przedszkola.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że prace budowlane nie zostały jeszcze rozpoczęte. Nowy inwestor (po przeniesieniu praw i obowiązków) odpowiada za zapewnienie dojazdu technicznego. Dotychczasowe zobowiązania, w tym wobec przedszkola, zostaną omówione podczas spotkania z nowym podmiotem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

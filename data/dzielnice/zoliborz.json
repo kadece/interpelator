@@ -3416,7 +3416,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "jedrzejczyk-barbara-interpelacja-nr-473",
-"updated": "2026-12-20T10:03:07",
+"updated": "2027-01-02T10:25:39+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+473.2026.pdf/da4a4e29-972f-5d81-7725-646529728709?t=1788512092797",
 "pdf_pismo_nazwa": "interpelacja+nr+473.2026.pdf",
@@ -3433,19 +3433,36 @@
 "tresc_odpowiedzi": "ul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\r\nzoliborz.sekretariatQum.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\r\n\r\nże Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy\r\n\r\nMN\r\nWarszawa, X września 2026r.\r\nZnak sprawy: UD-XVIII-WOR.0003.1.2026.WCZ RZ\r\n\r\nPan\r\n\r\nŁukasz Puchalski\r\n\r\nDyrektor Zarządu Dróg Miejskich\r\nul. Chmielna 120\r\n\r\n00-801 Warszawa\r\n\r\nURZĄD WASTE STOŁECZI sęk\r\n\r\nWydział Obstugi Rady Dzielnicy\r\n\r\n2026 -09- 16\r\n\r\npodpis «==»\r\n\r\nDotyczy: interpelacji nr acji nr 473/2026\r\n\r\nSamo Hz Jydka\r\n\r\nw załączeniu przesyłam w celu ka z właściwością interpelację nr 473/2026 Radnej\r\nDzielnicy Żoliborz m.st. Warszawy Pani Barbary Jędrzejczyk w sprawie poprawy bezpieczeństwa\r\npieszych przy ul. Krajewskiego oraz wykorzystania trwającego remontu drogi do wprowadzenia\r\nniezbędnych zmian. Przedmiotowa droga jest zarządzana i utrzymywana przez Zarząd Dróg Miejskich.\r\n\r\nUprzejmie proszę o zajęcie stanowiska i udzielenie odpowiedzi z powołaniem się na numer\r\n\r\ninterpelacji.\r\n\r\nZałączniki:\r\nInterpelacja nr 473/2026\r\n\r\nzpeźi EPCA BIURMI:\r\nDZECNICY ZOLIBORIZ M.P\r\n| s\r\np z\r\n\r\nDo wiadomości:\r\n\r\nPani Barbry Jędrzejczyk Radnej Dzielnicy Żoliborz m.st. Warszawy\r\nWydział Obsługi Rady Dzielnicy\r\n\r\nWydział Organizacyjny dla Dzielnicy\r\n\r\naa.\r\n\r\nsadza",
 "lok_wzmianki": [
 {
+"rodzaj": "skrzyzowanie",
+"ulica": "Krajewskiego",
+"ulica2": "Dymińska"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Rafała Krajewskiego"
+"ulica": "Krajewskiego"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Krajewskiego",
+"nazwa": "paczkomat"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "66daeddff045",
 "lokalizacje": [
+{
+"nazwa": "Rafała Krajewskiego / Dymińska",
+"lat": 52.260935,
+"lon": 20.997234,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Rafała Krajewskiego",
 "lat": 52.259354,
 "lon": 21.0013,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3457,7 +3474,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy zwraca się z interpelacją dotyczącą poprawy bezpieczeństwa pieszych przy ul. Krajewskiego, zwłaszcza w rejonie przejścia dla pieszych i skrzyżowania z ul. Dymińską. Pyta, czy w ramach trwającego remontu drogi możliwe jest wprowadzenie zmian poprawiających bezpieczeństwo, w tym poprawy widoczności, oznakowania, doświetlenia, elementów uspokojenia ruchu lub innych rozwiązań infrastrukturalnych. Zwraca także uwagę na problem zatrzymywania i parkowania pojazdów w rejonie paczkomatu przy skrzyżowaniu, które utrudniają ruch i ograniczają widoczność.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich poinformował, że przedmiotowa droga jest zarządzana przez ZDM, który został poproszony o zajęcie stanowiska w sprawie. Odpowiedź ZDM nie została jeszcze przekazana do Urzędu Dzielnicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

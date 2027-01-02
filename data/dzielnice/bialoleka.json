@@ -18208,7 +18208,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-23",
 "slug": "solarek-kinga-interpelacja-nr-1393",
-"updated": "2026-12-20T10:00:12",
+"updated": "2027-01-02T10:24:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1393-interpelacja-skan.pdf/bbababc8-1893-10d2-e0e0-6c11a2c30c6d?t=1788435841363",
 "pdf_pismo_nazwa": "1393-interpelacja-skan.pdf",
@@ -18225,11 +18225,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Vincenta van Gogha",
+"ulica": "Van Gogha",
 "numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "29a7aa362d91",
 "lokalizacje": [
 {
@@ -18237,7 +18237,7 @@
 "lat": 52.313514,
 "lon": 20.953647,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18249,7 +18249,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o postęp w konserwacji oznakowania, podpisanie umowy z wykonawcą, szacowany koszt organizacji ruchu oraz weryfikację i zabezpieczenie nasadzeń zieleni przy ul. Van Gogha 1.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że wykonawca został wyłoniony, jednak umowa nie została jeszcze podpisana z powodu odwołania do KIO, które zostało oddalone. Prace mają zostać zrealizowane do końca 2026 roku. Koszt organizacji ruchu jest szacunkowy, środki są zabezpieczone w budżecie. Weryfikacja nasadzeń odbędzie się po koszeniu trawnika, a ewentualne wymiany krzewów i montaż wygrodzeń zaplanowano na jesień.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18261,7 +18264,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-16",
 "slug": "solarek-kinga-interpelacja-nr-1392",
-"updated": "2026-12-20T10:00:19",
+"updated": "2027-01-02T10:24:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1392-interpelacja-skan.pdf/f24f8b94-0cad-460b-e40a-f76c33133c7b?t=1788435840882",
 "pdf_pismo_nazwa": "1392-interpelacja-skan.pdf",
@@ -18278,30 +18281,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Rondo Legii Warszawa"
+"ulica": "Książkowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "22544e101210",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
+"nazwa": "Książkowa",
+"lat": 52.329026,
+"lon": 20.944612,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18313,7 +18304,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna pyta o aktualny etap prac dotyczących wyznaczenia przejścia dla pieszych w ul. Książkowej przy BOS oraz uporządkowania postoju pojazdów po południowej stronie ulicy, podkreślając konieczność poprawy bezpieczeństwa dzieci w związku z nadchodzącym rokiem szkolnym.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy poinformował, że zlecono jednostce zewnętrznej opracowanie projektu organizacji ruchu, który zakłada m.in. wyznaczenie przejścia dla pieszych i wprowadzenie zakazu zatrzymywania się po stronie południowej. Ostateczny zakres i termin realizacji zależą od zatwierdzenia projektu przez Biuro Zarządzania Ruchem Drogowym oraz zabezpieczenia środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18389,7 +18383,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-09",
 "slug": "gut-sebastian-interpelacja-nr-1390",
-"updated": "2026-12-20T10:01:09",
+"updated": "2027-01-02T10:24:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1390-interpelacja-skan.pdf/76b06083-aa9a-4c92-df2e-c7f64ae20b6a?t=1788435839940",
 "pdf_pismo_nazwa": "1390-interpelacja-skan.pdf",
@@ -18405,31 +18399,26 @@
 "tresc_odpowiedzi": "Warszawa, 9 listopada 2026\nUD-II-WOD-OZ.1610.6.2026.MKO\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nm.st. Warszawy\nDotyczy : interpelacji nr 1390\nSzanowny Panie Radny,\nW odpowiedzi na Pana interpelację nr 1390 w sprawie organizacji obsługi mieszkańców w Urzędzie Dzielnicy Delegatura Biura Administracji i Spraw Obywatelskich w Dzielnicy Białołęka poinformowała, że obsługa klientów w zakresie wydawania praw jazdy odbywa się na 2 stanowiskach.\nDziennie na tych stanowiskach pracownicy obsługują ok. 100 osób. Czas obsługi jednego klienta trwa od 10 do 60 minut. Jest on uzależniony od sprawy, z którą mieszkaniec zwraca się do Urzędu i stopnia jej skomplikowania.\nŚredni czas oczekiwania na obsługę wynosi 1,26 minut. Na tle innych porównywalnych Dzielnic (Targówek, Ursynów) jest on wydłużony o ok. 50 minut.\nAktualnie podejmowane są czynności zmierzające do zwiększenia liczby stanowisk w zakresie wydawania praw jazdy do 4 oraz zwiększenia liczby pracowników Delegatury BAiSO.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE:\nAE:PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n9 listopada 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Białołęka"
+"rodzaj": "dzielnica",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "18da93ae3d47",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Białołęka",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Białołęka"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o organizację obsługi mieszkańców w Urzędzie Dzielnicy Białołęka, w szczególności dotyczącej spraw związanych z prawami jazdy, w tym liczbę stanowisk, średni czas oczekiwania oraz plany zwiększenia obsady.",
+"podsumowanie_odpowiedz": "Urząd informuje, że obsługa praw jazdy odbywa się na 2 stanowiskach, obsługując dziennie około 100 osób. Średni czas oczekiwania wynosi 1,26 minuty, co jest wydłużone o około 50 minut w porównaniu do innych dzielnic. Planowane jest zwiększenie liczby stanowisk do 4 oraz zatrudnienie dodatkowych pracowników.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18441,7 +18430,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-09",
 "slug": "gut-sebastian-interpelacja-nr-1389",
-"updated": "2026-12-20T10:01:17",
+"updated": "2027-01-02T10:24:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1389-interpelacja-skan.pdf/e4d9be47-6dab-9428-de06-27b609232034?t=1788435839521",
 "pdf_pismo_nazwa": "1389-interpelacja-skan.pdf",
@@ -18457,21 +18446,13 @@
 "tresc_odpowiedzi": "Warszawa, 7 września 2026\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nm. st. Warszawy\nDotyczy: aktualnego harmonogramu realizacji Parku Botewa\nodpowiadając na interpelację nr 1389 w sprawie aktualnego harmonogramu realizacji Parku Botewa, uprzejmie informuję, iż inwestycja uzyskała już prawomocne pozwolenie na użytkowanie obiektu oraz został podpisany protokół końcowy odbioru inwestycji. Aktualnie trwa procedura przekazania parku do Zakładu Gospodarowania Nieruchomościami dla Dzielnicy Białołęka, poprzez uzgadnianie wzoru Zarządzenie Prezydenta m.st. Warszawy. Po jej zakończeniu park wraz z pawilonem zostanie udostępniony mieszkańcom.\nOsoba do kontaktu: Leszek Papież, lpapiez@um.warszawa.pl, telefon: 22 443 83 75, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa. ePUAP: /UMSTWarszawa/SkrytkaESP, ADE:\nAE:PL-79408-50689-FDSVF-21.\nZ wyrazami szacunku\nMariusz Wajszczak\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n7 września 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "30"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Miejsce Aktywności Lokalnej"
+"ulica": "Modlińska",
+"numer": "197",
+"nazwa": "Park Botewa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e71ee674f122",
 "lokalizacje": [
 {
@@ -18479,21 +18460,7 @@
 "lat": 52.321046,
 "lon": 20.970499,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Miejsce Aktywności Lokalnej",
-"lat": 52.275931,
-"lon": 20.978316,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18501,13 +18468,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
-"Żoliborz"
+"Białołęka"
 ],
 "obszary": [
-"Białołęka",
-"Żoliborz"
-]
+"Białołęka"
+],
+"podsumowanie_pismo": "Radny pyta o aktualny stan realizacji Parku Botewa, prace pozostałe do wykonania, przewidywany termin zakończenia inwestycji oraz ewentualne dalsze przesunięcia terminu. Interesuje go także, czy wszystkie elementy, w tym pawilon z Miejscem Aktywności Lokalnej, zostaną oddane jednocześnie.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że inwestycja uzyskała pozwolenie na użytkowanie oraz podpisano protokół końcowy odbioru. Trwa procedura przekazania parku do Zakładu Gospodarowania Nieruchomościami dla Dzielnicy Białołęka. Po jej zakończeniu park wraz z pawilonem zostanie udostępniony mieszkańcom.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
