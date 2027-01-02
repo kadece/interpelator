@@ -7070,7 +7070,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "salach-piotr-interpelacja-nr-661",
-"updated": "2026-12-20T11:05:01",
+"updated": "2027-01-02T10:45:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/661_PSalach.pdf/8be23aa3-6396-0003-4d40-46e3144336e3?t=1786542663915",
 "pdf_pismo_nazwa": "661_PSalach.pdf",
@@ -7090,23 +7090,20 @@
 "tresc_odpowiedzi": "Warszawa, 27 sierpnia 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.135.2026.IDA\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 661\nodpowiadając na Pana interpelację w sprawie planowanej reorganizacji funkcjonowania ul. Tamka oraz zasadności wyznaczenia dodatkowego przejścia dla pieszych informuję, że Pan Michał Lejk, Zastępca Dyrektora Biura Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy przekazał, że w lutym 2025 r. przedstawiciele BZRD konsultowali z Zarządem Dróg Miejskich różne możliwości zmian organizacji ruchu oraz geometrii na ul. Tamka między Wybrzeżem Kościuszkowskim, a ul. Topiel.\nPan Michał Lejk poinformował, że postulaty Biura Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy zostały przekazane do Zarządu Dróg Miejskich w marcu 2025 r. Od tego czasu trwa opracowywanie wstępnej koncepcji przebudowy ulicy. Zależnie od jej docelowego przekroju, BZRD rozważa wyznaczenie dodatkowego przejścia lub przejść dla pieszych, przede wszystkim przy Solcu, ale także przy ul. Smulikowskiego.\nBurmistrz Dzielnicy\nAleksander Ferens\n\nWarszawa, 6 października 2026 r.\nWEW/13360/2026/UD-IX-WOD-ZD\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 661\nSzanowny Panie Wiceprzewodniczący,\nnawiązując do mojej odpowiedzi z 27 sierpnia br. na Pana interpelację w sprawie planowanej reorganizacji funkcjonowania ul. Tamka oraz zasadności wyznaczenia dodatkowego przejścia dla pieszych, poniżej przekazuję dodatkowe wyjaśnienia uzyskane od Pana Łukasza Puchalskiego, Dyrektora Zarządu Dróg Miejskich.\nAd 1\nW związku z licznymi pomysłami i postulatami dotyczącymi zmian na ul. Tamka, ZDM planuje przygotować koncepcję przebudowy ul. Tamka na odcinku od ul. Topiel do ul. Wybrzeże Kościuszkowskie. Obecnie koncepcja ta nie jest na tyle zaawansowana, by móc udzielić odpowiedzi na pytania o szczegółowy zakres zmian. W pierwszej kolejności ZDM skupia się na przygotowaniu zadań inwestycyjnych powierzonych do realizacji przez Radę m.st. Warszawy (m.in. przebudowa ul. Karowej) oraz na modernizacjach ulic będących w złym stanie technicznym (m.in. Browarna, Rozbrat, Szwoleżerów, a w dalszej kolejności ul. Dobra). Realizacja zmian na ul. Tamka byłaby możliwa pod warunkiem uzyskania odpowiednich środków finansowych od Rady m.st. Warszawy.\nAd 2,4\nWykonanie przejścia dla pieszych przez ul. Tamka na wysokości ul. Solec będzie rozważane podczas przygotowania koncepcji zmian.\nAd 3\nW załączeniu przekazuję analizę ruchu sporządzoną przez Biuro Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Tamka"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Zasadowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Tamka",
+"ulica2": "Solec"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f0c43b202ccc",
 "lokalizacje": [
 {
-"nazwa": "Tamka",
-"lat": 52.237448,
-"lon": 21.026374,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Tamka / Solec",
+"lat": 52.23773,
+"lon": 21.027257,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7118,7 +7115,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zakres i termin planowanej reorganizacji ul. Tamka, w tym możliwość wyznaczenia dodatkowego przejścia dla pieszych w rejonie ul. Solec. Interesuje go także przeprowadzenie analiz ruchu pieszego i samochodowego oraz bezpieczeństwa pieszych.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że w lutym 2025 r. konsultowano zmiany organizacji ruchu na ul. Tamka, a postulaty przekazano do Zarządu Dróg Miejskich. Obecnie trwa opracowywanie koncepcji przebudowy, która może obejmować dodatkowe przejścia dla pieszych, w tym przy ul. Solec. Koncepcja nie jest jeszcze na tyle zaawansowana, by określić szczegółowy zakres zmian. Realizacja zależy od pozyskania środków finansowych. Dołączono analizę ruchu sporządzoną przez Biuro Zarządzania Ruchem Drogowym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

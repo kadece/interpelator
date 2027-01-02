@@ -5540,7 +5540,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "bartosik-michal-interpelacja-nr-575",
-"updated": "2026-12-20T11:09:13",
+"updated": "2027-01-02T10:46:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/64622380/575_interpelacja.pdf/2a773f68-8427-9d49-ef91-fa59373c3b1b?t=1787037262145",
 "pdf_pismo_nazwa": "575_interpelacja.pdf",
@@ -5559,9 +5559,18 @@
 {
 "rodzaj": "ulica",
 "ulica": "Gawota"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kujawiaka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Gawota",
+"ulica2": "Kujawiaka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "60a945024dfa",
 "lokalizacje": [
 {
@@ -5569,7 +5578,21 @@
 "lat": 52.137924,
 "lon": 21.012172,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kujawiaka",
+"lat": 52.137843,
+"lon": 21.005819,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Gawota / Kujawiaka",
+"lat": 52.138133,
+"lon": 21.005917,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5581,7 +5604,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań dotyczących zabezpieczenia akustycznego drogi ekspresowej S2 na wysokości ul. Gawota, w szczególności na odcinku pomiędzy wiaduktem ul. Kujawiaka a istniejącymi ekranami akustycznymi. Zwraca uwagę na nietypowe ukształtowanie zabezpieczeń (zakończenie wysokich ekranów i zastosowanie niższego wału ziemnego) oraz prosi o sprawdzenie, czy takie rozwiązanie nie powoduje niekorzystnego rozchodzenia się dźwięku w kierunku pobliskiej zabudowy.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Ursynów przekazał pismo do Generalnej Dyrekcji Dróg Krajowych i Autostrad z prośbą o zajęcie stanowiska w sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

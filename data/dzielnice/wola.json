@@ -19988,7 +19988,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-27",
 "slug": "grzelak-aleksandra-marta-zapytanie-nr-825",
-"updated": "2026-12-20T11:08:47",
+"updated": "2027-01-02T10:46:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/zapytanie+825.pdf/f935976c-863b-e2e3-4732-e971294ebdd1?t=1786362736051",
 "pdf_pismo_nazwa": "zapytanie+825.pdf",
@@ -20011,9 +20011,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Fort Wola"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bcd1e791de24",
 "lokalizacje": [
 {
@@ -20021,13 +20025,15 @@
 "lat": 52.225428,
 "lon": 20.930858,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [
 "brak skrzyżowania Fort Wola / Połczyńska"
 ],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -20035,7 +20041,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o objęcie szczególnym nadzorem Policji oraz Straży Miejskiej okolicy klubu Progresja podczas koncertów na Letniej Scenie Progresji, ze względu na nieprawidłowe parkowanie samochodów i zakłócenia w ruchu ulicznym w rejonie ulicy Fort Wola.",
+"podsumowanie_odpowiedz": "Stołeczne Centrum Bezpieczeństwa Urzędu m.st. Warszawy poinformowało, że zwróciło się do Komendanta Stołecznego Policji oraz Komendanta Straży Miejskiej z prośbą o objęcie wskazanego obszaru wzmożonym nadzorem i egzekwowanie przepisów ruchu drogowego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20047,7 +20056,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-824",
-"updated": "2026-12-20T11:08:07",
+"updated": "2027-01-02T10:46:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+824.pdf/fc196bbf-f1ee-09ad-6654-8d6e395ebf6c?t=1786361959077",
 "pdf_pismo_nazwa": "interpelacja+824.pdf",
@@ -20065,9 +20074,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Esperanto"
+},
+{
+"rodzaj": "adres",
+"ulica": "Esperanto",
+"numer": "nieokreślony"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "727acc99c42c",
 "lokalizacje": [
 {
@@ -20075,7 +20089,7 @@
 "lat": 52.24577,
 "lon": 20.980195,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20087,7 +20101,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o ogrodzenie łuku trawnika i posianie trawy w miejscu wyjeżdżonym przez pojazdy wzdłuż ulicy Esperanto, pomiędzy podjazdem pod budynek a miejscami parkingowymi, ze względu na brak miejsc parkingowych powodujący ciągłe niszczenie trawnika przez samochody.",
+"podsumowanie_odpowiedz": "Urząd poinformował, że w pasie zieleni przyulicznej ulicy Esperanto nie stwierdzono miejsca wymagającego działań, natomiast na odcinku od ulicy Anielewicza do ulicy Miłej planowana jest naprawa tymczasowych wygrodzeń w związku z przebudową ulicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20099,7 +20116,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-823",
-"updated": "2026-12-20T11:08:12",
+"updated": "2027-01-02T10:46:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+823.pdf/8e505f67-9fc3-8f58-2f2d-04b400da9244?t=1786361688563",
 "pdf_pismo_nazwa": "interpelacja+823.pdf",
@@ -20118,9 +20135,14 @@
 "rodzaj": "adres",
 "ulica": "Smocza",
 "numer": "16"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Smocza",
+"ulica2": "Anielewicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9acf04397fe9",
 "lokalizacje": [
 {
@@ -20128,7 +20150,14 @@
 "lat": 52.245856,
 "lon": 20.985927,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Smocza / Mordechaja Anielewicza",
+"lat": 52.246251,
+"lon": 20.985172,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20140,7 +20169,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o pilne usunięcie wysokich chwastów zarastających trawnik przy ul. Smoczej 16, wskazując na zagrożenie zdrowotne i estetyczne.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy informuje, że prace koszenia trawnika w rejonie skrzyżowania ul. Anielewicza i Smoczej ujęte są w harmonogramie na sierpień.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20152,7 +20184,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-822",
-"updated": "2027-01-01T07:14:51",
+"updated": "2027-01-02T10:46:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+822.pdf/d7f2bcc1-9158-b5c8-65c9-0f99172db28c?t=1786361508872",
 "pdf_pismo_nazwa": "interpelacja+822.pdf",
@@ -20165,10 +20197,15 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Skwer Racheli Auerbach"
+"ulica": "Smocza",
+"nazwa": "skwer Racheli Auerbach"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Smocza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7ce8e024f06e",
 "lokalizacje": [
 {
@@ -20176,7 +20213,14 @@
 "lat": 52.244529,
 "lon": 20.985077,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Smocza",
+"lat": 52.246076,
+"lon": 20.985313,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20190,7 +20234,10 @@
 "Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny wnioskuje o natychmiastowe i trwałe zabezpieczenie instalacji elektrycznej w metalowej latarni ulicznej nr 34726 na skwerze Racheli Auerbach, niedaleko przejścia dla pieszych przez ulicę Smoczą. Prosi o rozważenie montażu nowych drzwiczek do skrzynki zamiast prowizorycznego zabezpieczenia plastikiem.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał wniosek do odpowiedniej jednostki odpowiedzialnej za utrzymanie infrastruktury oświetleniowej celem podjęcia działań naprawczych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20202,7 +20249,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-821",
-"updated": "2026-12-20T11:08:29",
+"updated": "2027-01-02T10:46:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+821.pdf/8be3b2d2-9219-1bc0-e5f1-553d114aca9a?t=1786361370867",
 "pdf_pismo_nazwa": "interpelacja+821.pdf",
@@ -20220,11 +20267,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Mordechaja Anielewicza",
+"ulica": "Anielewicza",
 "numer": "27"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7061d88cab09",
 "lokalizacje": [
 {
@@ -20232,7 +20279,7 @@
 "lat": 52.245904,
 "lon": 20.986753,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20244,7 +20291,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o usunięcie worków z liśćmi leżących na chodniku przed budynkiem przy ul. Anielewicza 27, które utrudniają korzystanie z chodnika.",
+"podsumowanie_odpowiedz": "Zarząd Spółdzielni Mieszkaniowej „MIŁA” informuje, że worki znajdują się przy ul. Smocza 16 (przed szlabanem), a nie przy ul. Anielewicza 27. Odpady zielone zostały ponownie zgłoszone do odbioru, jednak termin ich usunięcia nie został dotrzymany.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20256,7 +20306,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-820",
-"updated": "2027-01-01T07:14:53",
+"updated": "2027-01-02T10:46:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+820.pdf/1a9ae32d-fa43-1ba6-fd2b-d7cc2acee112?t=1786361195418",
 "pdf_pismo_nazwa": "interpelacja+820.pdf",
@@ -20273,7 +20323,7 @@
 "numer": "20"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "37b6d177b020",
 "lokalizacje": [
 {
@@ -20281,7 +20331,7 @@
 "lat": 52.247211,
 "lon": 20.98155,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20295,7 +20345,10 @@
 "Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny wnioskuje o pilne uprzątnięcie śmieci znajdujących się w trawniku przed budynkiem przy ul. Esperanto 20, które stanowią zagrożenie sanitarne i pogarszają estetykę okolicy.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał informację o podjęciu działań w sprawie usunięcia odpadów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20307,7 +20360,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-819",
-"updated": "2026-12-20T11:08:37",
+"updated": "2027-01-02T10:46:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+819.pdf/fdbcaa46-684e-ae2f-442f-5bd6b41c38e0?t=1786360741285",
 "pdf_pismo_nazwa": "interpelacja+819.pdf",
@@ -20328,7 +20381,7 @@
 "numer": "76"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5ba59291a551",
 "lokalizacje": [
 {
@@ -20336,7 +20389,7 @@
 "lat": 52.233354,
 "lon": 20.960991,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20348,7 +20401,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o natychmiastowe zabezpieczenie skorodowanej instalacji elektrycznej w betonowej latarni ulicznej przy ul. Wolskiej 76, która zagraża bezpieczeństwu użytkowników chodnika.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że wnęka wskazanej latarni została zabezpieczona.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

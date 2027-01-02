@@ -13943,7 +13943,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-24",
 "slug": "ciepienko-kamil-interpelacja-nr-207",
-"updated": "2026-12-20T11:09:40",
+"updated": "2027-01-02T10:46:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2825%29.pdf/00374d24-c7ff-0b1c-0600-b691e35eeeed?t=1786089347624",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(25).pdf",
@@ -13961,11 +13961,11 @@
 "tresc_odpowiedzi": "P)\r\n\r\nGóp\r\n\r\n%0 Zastępca Burmistrza Dzielnicy Praga-Północ Miasta Stołecznego Warszawy\r\nul. Księdza Ignacego Kłopotowskiego 15, 03-708 Warszawa, tel. 22 443 7902\r\npragapolnoc.sekretariatdum.warszawa.pl, um.warszawa.pl, pragapn.um.warszawa.pl\r\n\r\nWarszawa, 7 f -08- 2026\r\n\r\nZnak sprawy: UD-VII-WOR.0003.207.2026.RGO\r\n\r\nPan\r\nKamil Ciepieńko\r\nRadny Dzielnicy Praga-Północ m.st. Warszawy\r\n\r\nw miejscu\r\n\r\nDotyczy: odpowiedzi na interpelację.\r\n\r\nw odpowiedzi na Pana interpelację w sprawie pozostawionej kostki brukowej przy ul. Burdzińskiego\r\ninformuję, że zalegające materiały budowlane zostaną usunięte przez Wykonawcę do dnia\r\n22.08.2026 r.\r\n\r\nOsoba do kontaktu: Agnieszka Paśnik, apasnikQ© um.warszawa.pl, telefon: 22 44 38 013\r\n\r\ncza ore a MiŚ I RŻĄ\r\nAmd (2 og)\r\n| oe ST. WARSZAW!\r\ndk\r\nSyWaŚtEr Klimiuk\r\n\r\nWIR afa\r\n\r\n[Urząd Miasta Stolecznego Warszawy |\r\nWYDZIAŁ OBSŁUGI RADY |\r\ndla Dzielnicy Praga-Północ\r\n\r\n| 2026 -08- 24 |\r\n\r\n| NYZCZ2Ą = |\r\n\r\n|",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Wenantego Burdzińskiego"
+"rodzaj": "adres",
+"ulica": "Burdzińskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9e1a9e7b9324",
 "lokalizacje": [
 {
@@ -13973,7 +13973,7 @@
 "lat": 52.262304,
 "lon": 21.024711,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13985,7 +13985,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta, kiedy zostaną usunięte zalegające materiały budowlane (kostka brukowa i pozostałości) z ul. Burdzińskiego, które od ponad trzech miesięcy blokują miejsca parkingowe na osiedlu Praga II.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Praga-Północ informuje, że materiały budowlane zostaną usunięte przez Wykonawcę do dnia 22.08.2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14014,7 +14017,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "ciepienko-kamil-interpelacja-nr-205",
-"updated": "2026-12-20T11:09:49",
+"updated": "2027-01-02T10:47:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2823%29.pdf/61a2dd73-f238-be1b-97c2-2d9b86eb2b80?t=1786089186188",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(23).pdf",
@@ -14032,56 +14035,42 @@
 "tresc_odpowiedzi": "odpowiadając na Pana interpelację dotyczącą projektu \"Drzewa mówią\" uprzejmie informuję, że weryfikacja informacji dotyczących poszczególnych drzew opierała się na udostępnionych przez m. st. Warszawa zdjęciach lotniczych z 1945 r. (ortofotomapa) oraz - w przypadku drzewa na Skoczylasa - na podstawie relacji naocznego świadka (osoby, która drzewo sadziła w okresie powojennym). Powyższe źródła jednoznacznie potwierdzają, że podawane przy drzewach informacje dotyczące m.in. ich wieku, były nieprawdziwe.\nDodatkowo zwracam uwagę na liczne literówki w transkrypcji przy poszczególnych nagraniach (umieszczonych jako podkasty na kanale UD w serwisie YT).",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
+"rodzaj": "obszar",
+"nazwa": "Praga-Północ"
 },
 {
 "rodzaj": "obiekt",
+"ulica": "Kłopotowskiego",
+"numer": "15",
 "nazwa": "Urząd Dzielnicy Praga-Północ"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "789c97ffb37d",
 "lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Urząd Dzielnicy Praga-Północ",
 "lat": 52.250793,
 "lon": 21.03179,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Praga-Północ"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
-"Wawer"
+"Praga-Północ"
 ],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny dzielnicy Praga-Północ pyta o źródło dokumentu lub ekspertyzy urzędu potwierdzającego stwierdzenie Zastępcy Burmistrza o „nieprawdziwych informacjach” w projekcie „Drzewa mówią”.",
+"podsumowanie_odpowiedz": "Urząd wyjaśnia, że weryfikacja informacji opierała się na zdjęciach lotniczych z 1945 roku oraz relacji świadka, co potwierdziło nieprawdziwość danych dotyczących wieku drzew. Zwrócono także uwagę na literówki w transkrypcjach nagrań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14093,7 +14082,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "ciepienko-kamil-interpelacja-nr-204",
-"updated": "2026-12-20T11:09:56",
+"updated": "2027-01-02T10:47:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2826%29.pdf/f674e314-049a-21f3-52b3-3d574e8a617d?t=1786089546266",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(26).pdf",
@@ -14115,7 +14104,7 @@
 "ulica": "Jagiellońska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5eae1370248b",
 "lokalizacje": [
 {
@@ -14123,7 +14112,7 @@
 "lat": 52.269612,
 "lon": 21.018178,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14135,7 +14124,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ wnioskuje o rozważenie utworzenia filii Urzędu Dzielnicy w bezpośrednim sąsiedztwie nowych osiedli przy ul. Jagiellońskiej, proponując jej funkcjonowanie raz w tygodniu w ramach pilotażu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Praga-Północ informuje, że utworzenie filii byłoby nieuzasadnione ze względu na dobrą dostępność istniejącego urzędu (5,1 km, 19 min transportem publicznym) oraz funkcjonowanie Miejskiego Centrum Kontaktu Warszawa 19115 i Portalu MOJA WARSZAWA.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14147,7 +14139,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "ciepienko-kamil-interpelacja-nr-203",
-"updated": "2026-12-20T11:10:04",
+"updated": "2027-01-02T10:47:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2821%29.pdf/379069b2-4c5d-1f6c-2129-f85dca656051?t=1786088973899",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(21).pdf",
@@ -14165,42 +14157,24 @@
 "tresc_odpowiedzi": "odpowiadając na Pana interpelację dotyczącą Uchwały Rady Dzielnicy Praga-Północ m. st. Warszawy nr LXXIV/283/2024, podjętą przez Radę Dzielnicy poprzedniej kadencji (2018-2024), w której to kadencji był Pan wiceprzewodniczącym Rady Dzielnicy i osobą wskazaną w niniejszej uchwale z imienia i nazwiska do zajmowania się tym tematem, uprzejmie informuję, że obecnie sprawa nie jest procedowana.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
+"rodzaj": "obiekt",
+"ulica": "Kazimierza Karola Szymanowskiego",
+"nazwa": "Skwer im. Karola Szymanowskiego"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Karola Szymanowskiego"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"ulica": "Kazimierza Karola Szymanowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3c585cd5c232",
 "lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Karola Szymanowskiego",
 "lat": 52.262135,
 "lon": 21.032586,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14208,13 +14182,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
-"Wawer"
+"Praga-Północ"
 ],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o aktualny status procedowania uchwały Rady Dzielnicy nr LXXIV/283/2024 z 2024-01-23, dotyczącej nadania nazwy skwerowi im. Karola Szymanowskiego.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że sprawa nie jest obecnie procedowana.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14226,7 +14201,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "ciepienko-kamil-interpelacja-nr-202",
-"updated": "2026-12-20T11:10:12",
+"updated": "2027-01-02T10:47:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2820%29.pdf/a81cc04f-29ac-0669-0a75-deaec05b7ef1?t=1786088874035",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(20).pdf",
@@ -14245,53 +14220,30 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
-"rodzaj": "ulica",
 "ulica": "Harnasie"
 },
 {
 "rodzaj": "adres",
-"ulica": "Karola Szymanowskiego",
-"numer": "5a"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"ulica": "Szymanowskiego",
+"numer": "5A"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "02a815b0179b",
 "lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Harnasie",
 "lat": 52.262559,
 "lon": 21.032443,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Karola Szymanowskiego 5a",
+"nazwa": "Karola Szymanowskiego 5A",
 "lat": 52.262654,
 "lon": 21.031698,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14299,13 +14251,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
-"Wawer"
+"Praga-Północ"
 ],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ wnioskuje o podjęcie pilnych działań w zakresie zabezpieczenia altan śmietnikowych przed dzikami, wskazując na konieczność interwencji przy ul. Harnasie w sąsiedztwie budynku przy ul. Szymanowskiego 5A. Pyta również o dotychczasowe działania oraz planowany termin zabezpieczenia wskazanego miejsca.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Praga-Północ informuje, że do Wspólnot Mieszkaniowych korzystających z miejsca przy ul. Harnasie wystosowano pisma dotyczące zabezpieczenia terenu przed dostępem dzików. Ponadto Zarząd Dzielnicy przekazał do Zarządów i Zarządców nieruchomości apel o niedokarmianie zwierząt, zwracając uwagę na ryzyko przyciągania dzików i szczurów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

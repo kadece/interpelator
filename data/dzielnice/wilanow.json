@@ -2433,7 +2433,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "kosc-daniel-interpelacja-nr-407",
-"updated": "2026-12-20T11:07:07",
+"updated": "2027-01-02T10:46:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+407.pdf/cc80024a-bab0-81e7-9bc3-0f84ed3605f4?t=1786527928909",
 "pdf_pismo_nazwa": "Interpelacja+407.pdf",
@@ -2450,14 +2450,9 @@
 "tresc_odpowiedzi": "7\r\n\r\nZastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n\r\nul. Franciszka Klimczaka 2,02-797 Warszawa, tel. 22 443 50 02, 22443 50 03, faks 22443 50 04\r\nwilanow.sekretariatQum.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, |'| września 2026 r.\r\nZnak sprawy: UD-XV-WOR.0003.84.2026.INQ\r\n\r\nPan\r\nDaniel Kość\r\n\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nDotyczy: Interpelacji nr 407\r\na Padwy ©\r\n„aa aDeftj ów 10 I *\r\nW odpowiedzi na interpelację nr 407 z dnia 12 sierpnia 2026 r. Informuję, że w związku z\r\n\r\nkoniecznością uporządkowania oznakowania drogowego planuję wprowadzenie nowej organizacji\r\n\r\nruchu na ulicy S. K. Potockiego. Zmiany te mają na celu poprawę bezpieczeństwa oraz przejrzystości\r\ndla wszystkich uczestników ruchu drogowego.\r\n\r\n= ZAGLCGGGŃ ie\r\n\r\n|.\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\n14 -03- 2026\r\n\r\nWPŁYNĘŁO\r\n| FANA",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "4"
-},
-{
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "2"
+"rodzaj": "skrzyzowanie",
+"ulica": "Biedronki",
+"ulica2": "Cendrowskiego"
 },
 {
 "rodzaj": "ulica",
@@ -2465,47 +2460,42 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Stefana Cendrowskiego"
+"ulica": "Cendrowskiego"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wilanów"
+"nazwa": "Skwer Prymasowski"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wilanów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ed5e59e281a1",
 "lokalizacje": [
-{
-"nazwa": "Franciszka Klimczaka 4",
-"lat": 52.164505,
-"lon": 21.081641,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Franciszka Klimczaka 2",
-"lat": 52.164609,
-"lon": 21.082653,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Biedronki",
 "lat": 52.173927,
 "lon": 21.087436,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Stefana Cendrowskiego",
 "lat": 52.16579,
 "lon": 21.085543,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Biedronki / Cendrowskiego",
+"nieznany obiekt: Skwer Prymasowski"
+],
+"dzielnice_tekst": [
+"Wilanów"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -2513,7 +2503,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o definicję pojęcia „dojazd do parafii” w kontekście obowiązującego zakazu wjazdu na Skwer Prymasowski od strony ul. Biedronki oraz o sposób weryfikacji uprawnień kierowców przez straż miejską. Wnioskuje o zmianę organizacji ruchu poprzez montaż słupków blokujących (w tym jednego zdejmowanego) i zmianę tabliczki pod znakiem B-1 na „nie dotyczy nowożeńców i pogrzebów”, aby ujednolicić zasady z wjazdem od strony ul. Cendrowskiego.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że planuje wprowadzenie nowej organizacji ruchu na ulicy S. K. Potockiego w związku z koniecznością uporządkowania oznakowania drogowego, mającą na celu poprawę bezpieczeństwa i przejrzystości dla uczestników ruchu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

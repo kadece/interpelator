@@ -8867,7 +8867,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "ciszkowski-maksymilian-interpelacja-nr-997",
-"updated": "2026-12-20T11:06:19",
+"updated": "2027-01-02T10:45:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+997.pdf/832ed31e-e441-f293-9a18-040a5eb43687?t=1787554989221",
 "pdf_pismo_nazwa": "Interpelacja+997.pdf",
@@ -8886,9 +8886,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Hery"
+},
+{
+"rodzaj": "adres",
+"ulica": "Hery",
+"numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cb0dac02eec7",
 "lokalizacje": [
 {
@@ -8896,7 +8901,14 @@
 "lat": 52.249873,
 "lon": 20.908034,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Hery 1",
+"lat": 52.247528,
+"lon": 20.909779,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8908,7 +8920,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca się z prośbą o zlecenie wycinki chaszczy przy wyjeździe ze Wspólnoty Mieszkaniowej Radiowa 1 oraz na dalszych pasach zieleni przy ul. Hery. Wnioskuje także o rewitalizację zniszczonego kwietnika przylegającego do ogrodzenia tej wspólnoty oraz o rozważenie nasadzenia roślin bardziej odpornych na dziki i ustawienie tabliczek zakazujących wyprowadzania psów.",
+"podsumowanie_odpowiedz": "Z uwagi na suszę hydrologiczną i upały termin koszenia trawników został przesunięty. Pasy zieleni przy ul. Hery zostały wykoszone 21 sierpnia. Wydział Ochrony Środowiska planuje rewitalizację kwietnika jesienią br. lub wiosną przyszłego roku, z posadzeniem róż okrywowych oraz instalacją tabliczki „Pilnuj psa”.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8920,7 +8935,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "ciszkowski-maksymilian-interpelacja-nr-996",
-"updated": "2026-12-20T11:06:50",
+"updated": "2027-01-02T10:45:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+996.pdf/f412d0e6-a41f-3c00-9107-a1ce6807707e?t=1787554308324",
 "pdf_pismo_nazwa": "Interpelacja+996.pdf",
@@ -8937,31 +8952,26 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 51,faks 22 325 4001\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nte Burmistrz Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nwaszawą, września 2026 r.\r\n\r\nWEW/1506/2026/UD-I-WOU-A\r\nPan\r\n\r\nURZĄD li:\r\n\r\nTA STOŁECZNEGO WARSZAWY Maksymilian Ciszkowski\r\nD DZIELNICY BEMOWO\r\n\r\nWpłynęło\r\n\r\nWYDZIAŁ OBSŁUGI RADY if: e. |» - Radny Dzielnicy Bemowo\r\nDLA DZIELNICY BEMOWO ; ( ! zk ©\r\nkama Gu OWY m.st. Warszawy\r\n\r\n2026 -03- 07 | -2-\r\n\r\nza pośrednictwem\r\n\r\nPRZEWODNICZĄCY RADY Przewodniczącego Rady\r\nDzielnicy Bemowo\r\n\r\n/ must. Warszawy PRZEWODNICZĄCY RADY\r\nDotyczy: interpelacji 996 Jar słów Dąbrowski DZIELNICY BEMOWO M.ST. WARSZAWY\r\n\r\n2026 -09- 1 1\r\nJarosław Dąbrowski\r\nSzanowny Panie,\r\n\r\nw odpowiedzi na interpelację nr 996 w sprawie zewnętrznych źródeł finansowania inwestycji w\r\nDzielnicy Bemowo m.st. Warszawy informuję, że:\r\n\r\nAd. 1,2\r\n\r\nPodstawę prawną pozyskiwania i dysponowania środkami zewnętrznymi przeznaczonymi na realizację\r\ninwestycji przez m.st. Warszawę stanowią zarządzenia Prezydenta m.st. Warszawy.\r\n\r\nZgodnie z $ 9 ust. 1 Załącznika do regulaminu organizacyjnego Urzędu m.st. Warszawy (zarządzenie nr\r\n312/2007 Prezydenta m.st. Warszawy z dnia 4 kwietnia 2007 r. w sprawie nadania regulaminu\r\norganizacyjnego Urzędu m.st. Warszawy - tj. zarządzenie nr 1033/2026 Prezydenta m.st. Warszawy\r\n\r\nz dnia 27 maja 2026 r.), za koordynowanie działań związanych z pozyskiwaniem przez m.st. Warszawę\r\nfunduszy europejskich, w tym za pełnienie roli beneficjenta w projektach inwestycyjnych\r\n\r\nm.st. Warszawy, odpowiada Biuro Funduszy Europejskich i Polityki Rozwoju m.st. Warszawy.\r\n\r\nPowyższy podział kompetencji wynika również z regulaminów naborów wniosków o dofinansowanie\r\nprojektów finansowanych ze środków europejskich oraz krajowych (m.in. w ramach Rządowego\r\nFunduszu Polski Ład, Rządowego Funduszu Rozwoju Dróg czy programów Narodowego Funduszu\r\nOchrony Środowiska i Gospodarki Wodnej), które najczęściej dopuszczają możliwość składania\r\nwniosków przez jednostki samorządu terytorialnego, a nie przez ich jednostki pomocnicze.\r\n\r\nUrząd Dzielnicy Bemowo m.st. Warszawy w zakresie pozyskiwania środków na realizację projektów\r\ninwestycyjnych aktywnie współpracuje z Biurem Funduszy Europejskich i Polityki Rozwoju, które pełni\r\nkluczową rolę doradczą, koordynacyjną i informacyjną. Współpraca ta polega przede wszystkim na\r\nwskazywaniu obiektów i zadań możliwych do objęcia dofinansowaniem, a także na przekazywaniu\r\ninformacji i dokumentów niezbędnych do przygotowania wniosków o dofinansowanie. Po podpisaniu\r\n\n\n„njaods\r\nE|p SZSMOZEJW,, [8MOJJOdS\r\n\r\n90g 1u fEMOMEJSPOd 2|04ĄZS\r\n\r\n124074 00'£00 SzE Aam>jN.ĄSELJU| EDJEdSĄĄ 00'€00 G9y | oMowaq AoIuleizQ PEZAN M fauz2A]SEUUIS ||es EfDEZIUJopOJW\r\nnąuawn.Ąsu| O88IĄJ8IMOZEJN\r\nUJEWEJ M SIUEMOSUEUIJOC]\r\n\"*aufA2A]s2aMul a.\r\nAMEZSIEJĄĄ 1S'U OMOLSJ (I30;z0y\r\nSIUEPEZ EU SU0ZJEUZAZJd\r\n, NOdHd Z SMOSUELH |jpoJ$ , kiujeizq] fPuz2ałodS NOAIMO) en ali\r\n9002 GT 284 CCh esbfezpJolmiez o8ap]paIMOZEJN 0€ 799 Pv8 /oowod qosO EIP IDEJIqEUSY\r\nz Ąapo1sO/omowsq I EIDJEdSĄĄ NĄPOJSO M OSSUJEJIUES\r\nemązpomalo/Ą npEzIe7 Ai\r\n. 2Iujeizq pPEZI) e;z5M EDEZIUJ9pPoW | £MOPNĄqSZIq\r\nEMOUN :EIUEMOSUEUIJOP OŁPOJZ\r\n* [eulAoejop AMoun fe]UeMEZ\r\n\"83M nqyalo1d 50JJEM Z\r\n(GL/Ed/IA/WA38/D fEP]IsSME/O\r\n:Bluepez poĄ ogaufAJA]S2MUI AMEZSJEJĄ 'JS'tU omoweoq | '[n Azid AMEZSIEJY 1S'W omoweq\r\nEluepeZ 195829 SIUEMOSUEUIJOP) Aoiujsizq feuzJałodS Aoiu|eizq fBuz2ałods AJOWOd\r\n1/4074 00'000 058 € o3opjosIMOZEW EMĄZpoMmofomM | 9/'08€ T6T TT Aoowod eĄpoJsQ Aqizpais AMOpnq UDEWEJ\r\nnfomzo1 O83UJ3IU0UMOJ Ąapo1sO /omowsg M WAMOJUNI3 WapJIUUSILUAM\r\ne|p UoAuzem Uepez Asiujsizq pEZAI) Z OS2]3IUĄWEZ O89M0.1NS\r\nEDJEdSMM NłUusan.jsu| UJELUEJ nueqs - 19qo01 | ndej] 3IU8U0ĄA/Ą\r\nM SIĄD8IMOZEJN omązpomafo/Ą\r\n'EIUEMOSUEUIJOP 04POJZ *T\r\n(yopjsfedolinj meuldS (Aumjny wnaąusj\r\nI Azsnpunj quawejiedeQ]) Od>ł Ainąjny wnuąusj) apjsmowag) fzu|EĄ0] D$OUMAJĄY\r\nGCOC 00'00b Tyc z pipo1s'7 omowag Aoiu|sizQ 98'/28 940 Z apjsmowsq /oMOWsq ess[e!iN EIUsz10MmĄN NJ23 M\r\nnpazuf) z emoja> EDE]Op Aoiujsizq pEZI) oMmoJau.Jaog n|pa!so Eu G EAEZDqOS\r\n'EIUEMOSUELIJOP OłPOJZ 'T *|n Azud nquApnq EDEzIuUspojN\r\nVINVMOSNVNIA1OQ NDIATOUd ZdZAd\r\nVINVASAZOd AOU ODANVASAZOd VINVMOSNVNIA O4GO04Z JSOLNVM ANYMOLOSAZYUd / NLAATOHd VMZVN\r\nYLOMA ze ANYMODDINI LAATOHd\r\n\r\n9Z0Z/ bZOZ U2EJEJ M IDAJS2MUI EIUEMOSUEUIJ |3PO1Z ubAuzuijduMm2Z EIUEMIĄSAZOd EJEZ2A]0p Ej2qE |\r\n\r\n\n\nAd. 3,4\r\n\r\nUrząd Dzielnicy Bemowo nie prowadzi analiz dotyczących wykorzystania i pozyskiwania środków\r\nzewnętrznych na inwestycje w zakresie wskazanym w pytaniu nr 3, ponieważ pozyskiwanie tego\r\nrodzaju środków w ramach m.st. Warszawy należy do kompetencji Biura Funduszy Europejskich\r\n\r\ni Polityki Rozwoju. Urząd Dzielnicy Bemowo nie posiada możliwości samodzielnego składania\r\nwniosków o dofinansowanie w większości programów inwestycyjnych. W związku z powyższym nie\r\nopracował odrębnej strategii, planu ani procedury pozyskiwania środków zewnętrznych\r\nprzeznaczonych na realizację inwestycji.\r\n\r\nAd. 5\r\n\r\nW latach 2024-2026 nie odrzucono żadnego projektu inwestycyjnego, w przypadku którego\r\nwnioskodawcą mógł być Urząd Dzielnicy Bemowo. Jednocześnie należy podkreślić, że możliwości\r\nubiegania się przez dzielnice o środki zewnętrzne na realizację inwestycji są ograniczone, co zostało\r\nszczegółowo wyjaśnione w odpowiedzi na wcześniejsze pytania.\r\n\r\nZ wyrazami szacunku\r\n\r\nBURMISTRZ\r\nDZIELNICY BEMOWO M,ST/ WARSZAWY\r\n\r\nOsoba do kontaktu: Magdalena Zielińska, magdalena.zielinskaQum.warszawa.pl,\r\ntelefon: 22 443 75 61, adres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP. Adres Doręczeń Elektronicznych AE:PL-56681-77278-JBSGA-\r\n\r\n13",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bemowo"
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "23653f868052",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Bemowo",
-"lat": 52.238728,
-"lon": 20.91406,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Bemowo"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o działania Urzędu Dzielnicy w zakresie pozyskiwania zewnętrznych źródeł finansowania inwestycji, w tym o prowadzenie strategii, liczbę złożonych wniosków w latach 2024-2026, pozyskane środki oraz analizę możliwości korzystania z określonych funduszy (np. Rządowego Funduszu Polski Ład, Funduszy Europejskich).",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Bemowo współpracuje z Biurem Funduszy Europejskich i Polityki Rozwoju, które koordynuje pozyskiwanie środków zewnętrznych. Nie prowadzi samodzielnej strategii ani procedur, gdyż kompetencje te należą do jednostki nadrzędnej. W latach 2024-2026 nie odrzucono żadnego wniosku inwestycyjnego, jednak możliwości ubiegania się o środki zewnętrzne przez dzielnice są ograniczone.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
