@@ -424,7 +424,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "jankowska-dominika-interpelacja-nr-500",
-"updated": "2027-01-01T07:04:55",
+"updated": "2027-01-02T09:45:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84063252/500+2026-12-17.pdf/915c2224-ddf2-5342-1dea-7d8553a9cb00?t=1797578595124",
 "pdf_pismo_nazwa": "500+2026-12-17.pdf",
@@ -437,11 +437,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Piotra Gruszczyńskiego",
+"ulica": "Gruszczyńskiego",
 "numer": "12"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "815e19e215b1",
 "lokalizacje": [
 {
@@ -449,7 +449,7 @@
 "lat": 52.170637,
 "lon": 21.001762,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -461,7 +461,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o przeprowadzenie oględzin boiska piłkarskiego przy Szkole Podstawowej nr 142, ocenę stanu technicznego nawierzchni oraz informację o ostatnich kontrolach i parametrach użytkowych murawy. Prosi także o sprawdzenie objęcia obiektu gwarancją wykonawcy i podjęcie działań doraźnych poprawiających bezpieczeństwo użytkowników.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy poinformował, że przeprowadzono oględziny boiska i stwierdzono konieczność przeprowadzenia remontu nawierzchni. Obiekt nie jest objęty gwarancją wykonawcy. Zlecono usunięcie wystających łat i wykonanie tymczasowych napraw do czasu realizacji inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

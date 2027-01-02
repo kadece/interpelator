@@ -253,7 +253,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-29",
 "slug": "gut-sebastian-interpelacja-nr-1678",
-"updated": "2027-01-01T07:05:10",
+"updated": "2027-01-02T09:45:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1678-intrpelacja.pdf/872329fb-00ba-411d-ae71-042467fa0f29?t=1797864784134",
 "pdf_pismo_nazwa": "1678-intrpelacja.pdf",
@@ -269,66 +269,49 @@
 "tresc_odpowiedzi": "Warszawa, 29 grudnia 2026 r. WEW/35322/2026/UD-II-WOD-OZ\nÌ1HYVC1VDHVA55QNQ4Î\nPani\nUrszula Świerżewska-Chrzan\nDyrektor\nBiura Funduszy Europejskich i\nPolityki Rozwoju\nW sprawie: interpelacja nr 1678\nSzanowna Pani Dyrektor,\nw załączeniu przesyłam interpelację nr 1678 Pana Sebastiana Guta Radnego Dzielnicy Białołęka m.st. Warszawy w sprawie uwzględnienia inwestycji tramwajowych na Białołęce w załączniku inwestycyjnym do nowej umowy wieloletniej z Tramwajami Warszawskimi, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 4 stycznia 2027 r. oraz przesłanie jej w wersji elektronicznej, a także w wersji edytowalnej na adres e-mail:\nbialoleka.interpelacje@um.warszawa.pl\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP,   ADE: AE:PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n29 grudnia 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\nZałączniki:\n\t1.\tInterpelacja nr 1678\nDo wiadomości:\n\t1.\tPan Sebastian Gut Radny Dzielnicy Białołęka m.st. Warszawy\n\nWarszawa, 29 grudnia 2026 r.\nZnak sprawy: UD-II-WOD-OZ.1610.102.2026.MKO\nPani\nKatarzyna Strzegowska\nDyrektor\nZarządu Transportu\nMiejskiego\nPan\nWojciech Bartelski\nPrezes\nTramwajów Warszawskich\nSp. z o.o.\nW sprawie: interpelacja nr 1678\nSzanowni Państwo,\nw załączeniu przesyłam interpelację nr 1678 Pana Sebastiana Guta Radnego Dzielnicy Białołęka m.st. Warszawy w sprawie uwzględnienia inwestycji tramwajowych na Białołęce w załączniku inwestycyjnym do nowej umowy wieloletniej z Tramwajami Warszawskimi, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 4 stycznia 2027 r. oraz przesłanie jej w wersji elektronicznej, a także w wersji edytowalnej na adres e-mail:\nbialoleka.interpelacje@um.warszawa.pl .\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP,   ADE: AE:PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n29 grudnia 2026\n(dokument podpisany kwalifikowanym podpisem\nelektronicznym)\nZałączniki:\n\t1.\tInterpelacja nr 1678\nDo wiadomości:\n\t1.\tPan Sebastian Gut Radny Dzielnicy Białołęka",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Modlińska"
 },
 {
-"rodzaj": "skrzyzowanie",
-"ulica": "Płochocińska",
-"ulica2": "Modlińska"
-},
-{
-"rodzaj": "skrzyzowanie",
-"ulica": "Modlińska",
-"ulica2": "Płochocińska"
+"rodzaj": "ulica",
+"ulica": "Płochocińska"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Zaułek"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Tarchomin"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Nowodwory"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cf4fdfe593d2",
 "lokalizacje": [
-{
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Modlińska",
 "lat": 52.325977,
 "lon": 20.968986,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Płochocińska / Modlińska",
-"lat": 52.308025,
-"lon": 20.98295,
-"precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Modlińska / Płochocińska",
-"lat": 52.307901,
-"lon": 20.983408,
-"precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"nazwa": "Płochocińska",
+"lat": 52.323337,
+"lon": 21.026717,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Zaułek",
 "lat": 52.325086,
 "lon": 21.066182,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -340,7 +323,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęki wnioskuje o uwzględnienie w załączniku inwestycyjnym do nowej umowy wieloletniej z Tramwajami Warszawskimi inwestycji tramwajowych na Białołęce, w tym trasy wzdłuż Trasy Mostu Północnego, połączenia z Zieloną Białołęką, trasy od zajezdni Annopol do ul. Płochocińskiej, przedłużenia trasy od ul. Zaułek oraz trasy wzdłuż ul. Modlińskiej. Pyta o kryteria wyboru inwestycji, źródła finansowania, terminy realizacji, szacunkowe koszty oraz możliwość uzupełniania listy inwestycji w trakcie obowiązywania umowy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Białołęki przekazał interpelację do Zarządu Transportu Miejskiego i Tramwajów Warszawskich w celu przygotowania odpowiedzi, która zostanie udzielona w terminie do 4 stycznia 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

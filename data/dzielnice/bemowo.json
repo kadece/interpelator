@@ -9,7 +9,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-29",
 "slug": "oborski-jaroslaw-interpelacja-nr-1138",
-"updated": "2027-01-01T07:03:59",
+"updated": "2027-01-02T09:45:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1138.pdf/c3821fd3-ca58-963c-150c-2d459b882bfe?t=1798538325567",
 "pdf_pismo_nazwa": "Interpelacja+1138.pdf",
@@ -19,16 +19,47 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.8,
 "tresc": "Wpłynęło\r\n\r\nWarszawa, 17.12.2026\r\n\r\nbuńmuńke. (jecqon. kuce\r\nPrzewodniczący\r\n\r\nPRZEWQDNICZĄCY RADY\r\nDZIELNICY BEMOWO M.ST waRszawy R3dY Dzielnicy Bemowo\r\n\r\nRadny Jarosław Oborski\r\n\r\nWYBIERAMY |\r\n; Jarosłjaw Dąbrowski 2026 -2- 29\r\n\r\nFURZĄD MASTA STOŁECZNEGO WAL\r\n\r\nRZĄD DZIE INICYBEMOWO |\r\nZIĄŁ OBSŁUG! RADY\r\nDZIAŁ OS BEMOWO.\r\n\r\n2026 -12- 17\r\n\r\nj BORSKIEGO\r\n\r\nZwracam się do Za\r\nintensywnie er\r\na Cokołową. Sytuacja : tar m\r\n\r\n/ sprawie kontroli źródła zapachu bardzo\r\n'na odcinku pomiędzy ulicami Słomianą\r\nJak zgłaszają Mieszkańcy (dwa przykłady: poniżej):\r\n\r\n„ .. smród jest nie do wytrzymania. Prawie dzień w dzień ktoś pali śmieciami...”\r\n\r\n„ .. czuje wieczorem zapach spalenizny w powietrzu! Ktoś wypala czymś niedozowlonym chyba, bo\r\n\r\nsmród okrutny. Mam małe dziecko i przed snem często chce wywietrzyć sypialnie i nie można okna\r\notworzyć... ,,\r\n\r\nSza",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Okrętowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Słomiana"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "628fb3b60bb6",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Okrętowa",
+"lat": 52.223406,
+"lon": 20.903613,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Słomiana",
+"lat": 52.223937,
+"lon": 20.907693,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Bemowo"
+],
+"obszary": [
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny pyta o działania w sprawie intensywnego dymu z komina na ulicy Okrętowej, zgłaszanego przez mieszkańców jako uciążliwy i pochodzący z podejrzanego spalania.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -40,7 +71,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-29",
 "slug": "oborski-jaroslaw-interpelacja-nr-1137",
-"updated": "2027-01-01T07:05:45",
+"updated": "2027-01-02T09:46:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1137.pdf/34fedec7-65df-f927-40d3-7ce72340c548?t=1798538184335",
 "pdf_pismo_nazwa": "Interpelacja+1137.pdf",
@@ -53,11 +84,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Witolda Doroszewskiego",
+"ulica": "Doroszewskiego",
 "numer": "9"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ba892fdb3ecd",
 "lokalizacje": [
 {
@@ -65,7 +96,7 @@
 "lat": 52.23738,
 "lon": 20.899701,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -77,7 +108,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny pyta o wykonanie pasów na przejściu dla pieszych przy ul. Doroszewskiego 9, wskazując na pogorszenie bezpieczeństwa po wprowadzeniu wywyższenia jezdni.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -89,7 +123,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-29",
 "slug": "oborski-jaroslaw-interpelacja-nr-1136",
-"updated": "2027-01-01T07:06:03",
+"updated": "2027-01-02T09:46:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1136.pdf/4926dcf7-2db1-c642-a2d4-924e2d345f81?t=1798538000384",
 "pdf_pismo_nazwa": "Interpelacja+1136.pdf",
@@ -105,7 +139,7 @@
 "ulica": "Drzeworytników"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "850eac2b1ac4",
 "lokalizacje": [
 {
@@ -113,7 +147,7 @@
 "lat": 52.223454,
 "lon": 20.904941,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -125,7 +159,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o zintensyfikowanie działań służb odpowiedzialnych za zimowe utrzymanie ul. Drzeworytników, w szczególności o częstsze i skuteczniejsze posypywanie jej nawierzchni środkami zapobiegającymi powstawaniu obłodzenia, aby zapewnić bezpieczeństwo mieszkańcom.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -137,7 +174,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-29",
 "slug": "siwik-kacper-interpelacja-nr-1135",
-"updated": "2027-01-01T07:07:08",
+"updated": "2027-01-02T09:46:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1135.pdf/6fd26ec7-f27e-fe01-cd0c-68952a53571d?t=1798537814632",
 "pdf_pismo_nazwa": "Interpelacja+1135.pdf",
@@ -151,18 +188,18 @@
 {
 "rodzaj": "adres",
 "ulica": "Sternicza",
-"numer": "125a"
+"numer": "125A"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b21cad9de45e",
 "lokalizacje": [
 {
-"nazwa": "Sternicza 125a",
+"nazwa": "Sternicza 125A",
 "lat": 52.220669,
 "lon": 20.901338,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -174,7 +211,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca uwagę na krzewy rosnące przy ul. Sterniczej 125A, które utrudniają bezpieczne włączenie się do ruchu i ograniczają widoczność, stwarzając zagrożenie dla uczestników ruchu drogowego. Wnioskuje o przycięcie lub wycięcie krzewów w celu poprawy widoczności i bezpieczeństwa na tym odcinku.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zarządu Dróg Miejskich w celu podjęcia działań w zakresie pielęgnacji zieleni przy ul. Sterniczej 125A.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
