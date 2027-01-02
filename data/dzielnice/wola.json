@@ -13911,7 +13911,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-18",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-911",
-"updated": "2026-12-20T08:43:25",
+"updated": "2027-01-02T09:59:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+911+Radny+Jaros%C5%82aw+Lewandowski.pdf/c728df1e-2d3f-8f55-d89c-c18c8f40bb6d?t=1790077320533",
 "pdf_pismo_nazwa": "Interpelacja+911+Radny+Jarosław+Lewandowski.pdf",
@@ -13931,9 +13931,13 @@
 "rodzaj": "adres",
 "ulica": "Okopowa",
 "numer": "18"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Okopowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f3e522a364ad",
 "lokalizacje": [
 {
@@ -13941,7 +13945,14 @@
 "lat": 52.240073,
 "lon": 20.97815,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Okopowa",
+"lat": 52.24519,
+"lon": 20.97729,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13953,7 +13964,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o naprawę metalowego płotka ogradzającego trawnik, ułożenie zapadniętych płytek chodnikowych, wymianę połamanych płytek, załatanie dziur w jezdni wewnętrznej uliczki oraz wymianę starych betonowych latarni miejskich w rejonie ul. Okopowej 18.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że Zarząd Zieleni m.st. Warszawy zlecił wykonanie napraw płotka i rekultywacji trawnika do 20.11.2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13965,7 +13979,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "jankowski-karol-interpelacja-nr-910",
-"updated": "2026-12-20T08:44:02",
+"updated": "2027-01-02T09:59:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+910+Karol+Jankowski.pdf/6bee59dd-490e-5f25-407d-eb6839e4d208?t=1790077244168",
 "pdf_pismo_nazwa": "Interpelacja+910+Karol+Jankowski.pdf",
@@ -13989,9 +14003,24 @@
 {
 "rodzaj": "ulica",
 "ulica": "Sokołowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Grenady"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Żytnia",
+"numer": "70",
+"nazwa": "szkoła"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Żytnia",
+"ulica2": "Sokołowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b0c10c925c41",
 "lokalizacje": [
 {
@@ -13999,14 +14028,28 @@
 "lat": 52.239406,
 "lon": 20.959985,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Sokołowska",
 "lat": 52.235957,
 "lon": 20.959589,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Grenady",
+"lat": 52.240054,
+"lon": 20.962642,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Żytnia / Sokołowska",
+"lat": 52.239309,
+"lon": 20.959276,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14018,7 +14061,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przeprowadzenie wizji lokalnej terenu przy ul. Żytniej 70 i ul. Sokołowskiej oraz ocenę stanu porządku, czystości, zieleni i oświetlenia. Wnioskuje o informacje dotyczące podmiotu odpowiedzialnego za utrzymanie terenu, zakresu jego obowiązków oraz częstotliwości wykonywanych prac. Prosi o podjęcie działań w celu poprawy stanu zieleni, wyrównania chodnika na podwórku oraz rozważenie montażu dodatkowej latarni.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zakładu Gospodarowania Nieruchomościami, który prowadzi postępowanie w tej sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

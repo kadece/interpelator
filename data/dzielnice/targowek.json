@@ -5070,7 +5070,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "zielinski-norbert-interpelacja-nr-788-1",
-"updated": "2026-12-20T08:30:36",
+"updated": "2027-01-02T09:58:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_788_wersja_dost%C4%99pna.pdf/893d4dde-e624-46b1-8844-836f582a2049?t=1790328392013",
 "pdf_pismo_nazwa": "inter_nr_788_wersja_dostępna.pdf",
@@ -5087,69 +5087,44 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n%e Zastępczyni Burmistrza Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 22, 224438727\r\ntargowek.sekretariatQ©um.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 5 października 2026\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.34.2026.PLA\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 788.\r\n\r\nSzanowny Panie,\r\n\r\nprojekty rozbudowy Szkoły Podstawowej nr 84 im. Waleriana Łukasińskiego (dalej: Szkoła Podstawowa\r\nnr 84) oraz rozbudowy Szkoły Podstawowej nr 58 im. Tadeusza Gajcego (dalej: Szkoła Podstawowa nr\r\n58) uwzględniają wykonanie obiektów zbiorowej ochrony.\r\n\r\nW obu inwestycjach w nowoprojektowanych skrzydłach sportowych przewidziano realizację garaży\r\npodziemnych i pomieszczeń dostosowanych do wymogów zorganizowania miejsca doraźnego\r\nschronieniat.\r\n\r\nMiejsca doraźnego schronienia w Szkole Podstawowej nr 84 jest przewidziane dla ok. 370 osób, a w\r\nSzkole Podstawowej nr 58 — dla ok. 750 osób.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nDorota Kozielska\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Targówek\r\n\r\n5 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n1 Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z 9 lipca 2025 r. w sprawie warunków\r\norganizowania oraz wymagań, jakie powinny spełniać miejsca doraźnego schronienia (Dz. U. z 2025 r.\r\npoz. 932.)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
+"rodzaj": "obiekt",
+"ulica": "Żołnierska",
+"numer": "84",
+"nazwa": "Szkoła Podstawowa nr 84 im. Waleriana Łukasińskiego"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Kanadyjska Szkoła Podstawowa nr 84"
-},
-{
-"rodzaj": "obiekt",
+"ulica": "Żołnierska",
+"numer": "58",
 "nazwa": "Szkoła Podstawowa nr 58 im. Tadeusza Gajcego"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "49d1b2e6e823",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Kanadyjska Szkoła Podstawowa nr 84",
 "lat": 52.191645,
 "lon": 20.998748,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Szkoła Podstawowa nr 58 im. Tadeusza Gajcego",
 "lat": 52.267585,
 "lon": 21.068279,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -5159,7 +5134,10 @@
 "obszary": [
 "Mokotów",
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy w dokumentacji projektowej rozbudowy Szkoły Podstawowej nr 84 i Szkoły Podstawowej nr 58 przewidziano budowę obiektów zbiorowej ochrony dla uczniów i mieszkańców. Interesuje go także możliwość wprowadzenia zmian w projektach w przypadku braku takich zapisów.",
+"podsumowanie_odpowiedz": "Projekty obu szkół uwzględniają wykonanie obiektów zbiorowej ochrony. W nowoprojektowanych skrzydłach sportowych przewidziano pomieszczenia dostosowane do wymogów zorganizowania miejsc doraźnego schronienia dla około 370 osób w Szkole Podstawowej nr 84 oraz około 750 osób w Szkole Podstawowej nr 58.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5171,7 +5149,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "zielinski-norbert-interpelacja-nr-787-1",
-"updated": "2026-12-20T08:30:44",
+"updated": "2027-01-02T09:58:29+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_787_wersja_dost%C4%99pna.pdf/329cd22b-fb3f-17b6-3d25-c17a3ce3327b?t=1790329263280",
 "pdf_pismo_nazwa": "inter_nr_787_wersja_dostępna.pdf",
@@ -5188,55 +5166,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n(U\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 23 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.33.2026.KKO\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 787.\r\n\r\nSzanowny Panie,\r\nzałączam pismo Lasów Miejskich - Warszawa - odpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targówek.wokQum.warszawa.pl,\r\ntelefon: 22 443 88 18.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n23 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f48d9c38b7f7",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań, w tym odłowu dzików, ze względu na zwiększające się zagrożenie dla mieszkańców, dzieci, zwierząt domowych oraz szkody w infrastrukturze i zieleni miejskiej.",
+"podsumowanie_odpowiedz": "Urząd przekazał odpowiedź z Lasów Miejskich - Warszawa, która prowadzi sprawę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5248,7 +5197,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "wojszcz-joanna-interpelacja-nr-786-1",
-"updated": "2026-12-20T08:38:18",
+"updated": "2027-01-02T09:59:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_786_wersja_dost%C4%99pna.pdf/6f951fb4-6f1b-90f7-ec85-b0b891957c2a?t=1790148794820",
 "pdf_pismo_nazwa": "inter_nr_786_wersja_dostępna.pdf",
@@ -5266,53 +5215,36 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
+"ulica": "Żuromińska",
+"numer": "12"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Targowa"
+"rodzaj": "obiekt",
+"ulica": "Żuromińska",
+"nazwa": "plac zabaw"
 },
 {
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "23"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Zabawna"
+"rodzaj": "obiekt",
+"ulica": "Żuromińska",
+"nazwa": "boisko sportowe"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "aeb9c9481c62",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
+"nazwa": "Żuromińska 12",
+"lat": 52.288567,
+"lon": 21.04615,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
+"nazwa": "Żuromińska",
+"lat": 52.287234,
+"lon": 21.044237,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5324,7 +5256,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy wnioskuje o ponowne przeanalizowanie stanu faktycznego i podstaw prawnych przemawiających za przeniesieniem istniejącej altany śmietnikowej użytkowanej przez Wspólnotę Mieszkaniową Żuromińska 12, wskazując na konieczność usunięcia „dzikiego wysypiska” wokół niej oraz zagrożenia sanitarne i epidemiologiczne.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał odpowiedź Zakładu Gospodarowania Nieruchomościami dołączoną do pisma.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5336,7 +5271,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-03",
 "slug": "borczynska-marta-interpelacja-nr-785",
-"updated": "2026-12-20T08:44:12",
+"updated": "2027-01-02T09:59:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_785_wersja_dost%C4%99pna.pdf/3ff03870-f97e-721d-9bcd-0e0faf95b2f5?t=1796313453807",
 "pdf_pismo_nazwa": "inter_nr_785_wersja_dostępna.pdf",
@@ -5353,55 +5288,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 3 grudnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.22.2026.KKO\r\n\r\nPani\r\nMarta Borczyńska\r\nRadna Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 785.\r\n\r\nSzanowna Pani,\r\nad 1-4 i 7. Załączam pismo Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy (dalej: SCB)\r\n— odpowiedź na interpelację.\r\n\r\nAd 5. Stan techniczny tych obiektów ocenia Powiatowy Inspektorat Nadzoru Budowlanego (dalej:\r\nPINB). Zarząd Dzielnicy Targówek m.st. Warszawy (dalej: Zarząd) otrzymuje od SCB informacje o stanie\r\ntechnicznym obiektów. Protokoły z ekspertyzy stanu technicznego zatwierdza PINB i Komenda Miejska\r\nPaństwowej Straży Pożarnej.\r\n\r\nAd 6. Zarząd planuje działania informacyjne skierowane do mieszkańców dotyczące miejsc schronienia\r\noraz zasad korzystania z nich. W grudniu br. będą prowadzone szkolenia z zakresu ochrony ludności i\r\nobrony cywilnej, na których poruszony będzie temat miejsc schronienia. Informacja w tej sprawie\r\npojawi się niedługo na stronie internetowej Urzędu Dzielnicy Targówek m.st. Warszawy.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl\r\ntel.: 22 443 88 18.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n3 grudnia 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałącznik:\r\n\r\n1. Pismo SCB (CB-WIII-OL.5520.70.2026.EBA).",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "21"
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "89e451caba6a",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna pyta o aktualność mapy schronów na stronie schrony.straz.gov.pl, klasyfikację obiektów wymienionych na tej mapie, ich stan techniczny, gotowość do użytku oraz dostępność w sytuacji zagrożenia. Pyta także o plany modernizacji, remontów lub rozbudowy infrastruktury ochronnej oraz o prowadzone lub planowane działania informacyjne dla mieszkańców dotyczące miejsc schronienia.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Stołecznego Centrum Bezpieczeństwa na pytania dotyczące aktualności mapy, klasyfikacji i stanu technicznego obiektów. Stan techniczny oceniany jest przez Powiatowy Inspektorat Nadzoru Budowlanego. Zarząd planuje działania informacyjne, w tym szkolenia w grudniu, których efekty będą opublikowane na stronie internetowej Urzędu Dzielnicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5413,7 +5319,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "borczynska-marta-interpelacja-nr-784",
-"updated": "2026-12-20T08:44:20",
+"updated": "2027-01-02T09:59:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_784.pdf/9ba9802e-7d3d-ccfe-d829-fae2ec93dd67?t=1790161390638",
 "pdf_pismo_nazwa": "inter_nr_784.pdf",
@@ -5430,55 +5336,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 1 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.23.2026.PLA\r\n\r\nPani\r\nMarta Borczyńska\r\nRadna Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 784.\r\n\r\nSzanowna Pani,\r\n\r\nad 1. W ostatnich 12 miesiącach do Urzędu Dzielnicy Targówek m.st Warszawy wpłynęły cztery\r\nzgłoszenia związane z obecnością dzików na terenie Targówka. Dwa zgłoszenia dotyczyły miejsc\r\nbytowania dzików i dwa odnosiły się do sytuacji stwarzających zagrożenie dla mieszkańców.\r\n\r\nWszystkie zgłoszenia niezwłocznie przekazano do Lasów Miejskich —- Warszawa (dalej: Lasy Miejskie).\r\nLasy Miejskie są jednostką odpowiedzialną za monitorowanie populacji dzików, podejmowanie\r\ninterwencji, realizację odstrzałów, odłowów oraz innych działań redukcyjnych i prewencyjnych.\r\n\r\nAd 2-5. Sprawę przekazałem do Lasów Miejskich. Odpowiedź przekażę niezwłocznie po otrzymaniu.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n1 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "21"
+"rodzaj": "dzielnica",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "02845a3a5be8",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Targówek pyta o zagrożenia związane z obecnością dzików na terenie dzielnicy, w tym o liczbę zgłoszeń dotyczących niebezpiecznych sytuacji w ostatnich 12 miesiącach, prowadzony monitoring, interwencje służb miejskich oraz działania redukcyjne i prewencyjne.",
+"podsumowanie_odpowiedz": "Urzędowi Dzielnicy Targówek wpłynęły cztery zgłoszenia dotyczące dzików w ostatnim roku, w tym dwa dotyczące miejsc bytowania i dwa zagrożeń dla mieszkańców. Wszystkie zgłoszenia przekazano do Lasów Miejskich — Warszawa, które są odpowiedzialne za monitoring, interwencje i działania redukcyjne. Odpowiedź w sprawie działań prewencyjnych i interwencji zostanie przekazana po otrzymaniu informacji z Lasów Miejskich.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

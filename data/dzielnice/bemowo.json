@@ -5578,7 +5578,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-13",
 "slug": "grupa-radnych-interpelacja-nr-1052",
-"updated": "2026-12-20T08:35:49",
+"updated": "2027-01-02T09:58:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1052.pdf/77f0f81a-48f7-814c-c953-58aea2d30fe8?t=1790678395182",
 "pdf_pismo_nazwa": "Interpelacja+1052.pdf",
@@ -5599,19 +5599,21 @@
 "ulica": "Telewizyjna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Ebro"
+"rodzaj": "skrzyzowanie",
+"ulica": "Telewizyjna",
+"ulica2": "Ebro"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Generała Wiktora Thomméego"
+"rodzaj": "skrzyzowanie",
+"ulica": "Telewizyjna",
+"ulica2": "Thommego"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Remontowa"
+"rodzaj": "obszar",
+"nazwa": "Boernerowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "331fdcec6001",
 "lokalizacje": [
 {
@@ -5619,28 +5621,21 @@
 "lat": 52.262665,
 "lon": 20.902625,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Ebro",
-"lat": 52.261267,
-"lon": 20.903682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Telewizyjna / Ebro",
+"lat": 52.259912,
+"lon": 20.90166,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Generała Wiktora Thomméego",
-"lat": 52.26152,
-"lon": 20.900339,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Remontowa",
-"lat": 52.281882,
-"lon": 21.066945,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Telewizyjna / Generała Wiktora Thomméego",
+"lat": 52.261481,
+"lon": 20.901111,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5648,15 +5643,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
-"Praga-Północ",
-"Targówek"
+"Bemowo"
 ],
 "obszary": [
-"Bemowo",
-"Praga-Północ",
-"Targówek"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radni wnioskują o ustanowienie organizacji ruchu na odcinku ul. Telewizyjnej między ul. Ebro i ul. Thommego oraz o informację dotyczącą planowanych remontów chodników na osiedlu Boernerowo, w tym lokalizacji prac, terminów i wybranego wykonawcy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że brakujące przejście dla pieszych zostało przywrócone, a pozostawiony znak pionowy D-6 został usunięty. Remonty chodników na Boernerowie będą realizowane sukcesywnie od pierwszego kwartału 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5668,7 +5662,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-08",
 "slug": "grupa-radnych-interpelacja-nr-1051",
-"updated": "2026-12-20T08:36:03",
+"updated": "2027-01-02T09:58:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1051.pdf/0757f66f-795b-8192-76bb-f7c87af41857?t=1790678145605",
 "pdf_pismo_nazwa": "Interpelacja+1051.pdf",
@@ -5686,11 +5680,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Generała Sylwestra Kaliskiego",
+"ulica": "Kaliskiego",
 "ulica2": "Westerplatte"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a3e222c670f9",
 "lokalizacje": [
 {
@@ -5698,7 +5692,7 @@
 "lat": 52.26397,
 "lon": 20.900418,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5710,7 +5704,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radni wnioskują o uwzględnienie w organizacji ruchu na ul. Kaliskiego w okolicy skrzyżowania z ul. Westerplatte progów spowalniających przed przejściem dla pieszych. Zwracają uwagę na częste przekraczanie dozwolonej prędkości przez kierowców jadących od strony lotniska.",
+"podsumowanie_odpowiedz": "Została przekazana do Biura Zarządzania Ruchem Drogowym w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5722,7 +5719,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "wyganowska-krzynowek-anna-interpelacja-nr-1050",
-"updated": "2026-12-20T08:37:59",
+"updated": "2027-01-02T09:59:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1050.pdf/47e0d074-85c2-2117-35c6-3e571ab0ef9f?t=1790676752973",
 "pdf_pismo_nazwa": "Interpelacja+1050.pdf",
@@ -5739,19 +5736,20 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 3254001\r\nbemowo.sekretariatQOum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nWarszawa, 12. października 2026 r.\r\nWEW/15600/2026/UD-|-WOW-A\r\n\r\nOOOOOOOOOOO OWCY\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\n\r\nD DZIELNICY BEMOWO Pani\r\n/ZIAŁ OCE! RADY ż\r\n„DLA DZIELNICY BEI Anna Wyganowska-Krzynówek\r\n\r\nRadna Dzielnicy Bemowo\r\nWpłynęło | 2026 -10- 13 | -2- m.st. Warszawy\r\n\r\nza pośrednictwem:\r\nPrzewodniczącego Rady Dzielnicy Bdaówd0- 1 4\r\n\r\nm.st. Warszawyjiwyy0. U NOLko / |\r\nonzedowozno a\r\n\r\nDZIELNICY BEMOWO M.ST. WARSZAWY\r\n\r\nDotyczy: interpelacji nr 1050\r\n\r\nSzanowna Pani Radna, Jarosjaw/Dąbrowski\r\n\r\nw odpowiedzi na interpelację nr 1050, informuję, że Dyrektor Szkoły Podstawowej nr 321 nie\r\nwystępował do nas z wnioskiem w sprawie potrzeby wykonania klimatyzacji w budynku filii szkoły.\r\n\r\nW tym roku przeprowadziliśmy w tej szkole prace remontowe na łączną kwotę 3 754 000 zł, z czego\r\nwymiana instalacji hydrantowej opiewała na kwotę 434 000 zł, natomiast przebudowa boiska piłki\r\nnożnej, bieżni i skoczni do skoku w dal na kwotę 3 320 000 zł.\r\n\r\nSzkoła otrzymała także dodatkowe środki na opracowanie dokumentacji projektowo-kosztorysowej\r\nna remont dachu w wysokości 95 000 zł.\r\n\r\nNie przewiduje się możliwości przekazania dodatkowych środków finansowych na inne potrzeby szkoły\r\nw bieżącym roku budżetowym. Zakupy inwestycyjne wskazane przez Panią Radną, będziemy mogli\r\nrozpatrzeć w miarę posiadanych środków finansowych w 2027 r.\r\n\r\nZ poważaniem\r\n\r\nZASTĘPCA\r\n\r\nDZIELNICY Eduo'ało 1",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 321"
+"rodzaj": "adres",
+"ulica": "ppłk. Wacława Szadkowskiego",
+"numer": "3"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b25189594063",
 "lokalizacje": [
 {
-"nazwa": "Szkoła Podstawowa nr 321",
-"lat": 52.252179,
-"lon": 20.920419,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Podpułkownika Wacława Szadkowskiego 3",
+"lat": 52.25195,
+"lon": 20.920202,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5763,7 +5761,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Bemowo wnioskuje o przekazanie Szkoły Podstawowej nr 321 dodatkowych środków finansowych na zakup ośmiu monitorów interaktywnych dla klas I-II oraz montaż klimatyzacji w budynku filii szkoły. Wnioskowane kwoty to około 90 000 zł na monitory i 110 000 zł na klimatyzację.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że szkoła nie wystąpiła z wnioskiem o klimatyzację. W bieżącym roku szkoła otrzymała środki na remonty o łącznej wartości 3 754 000 zł, w tym na wymianę instalacji hydrantowej i przebudowę boiska. Dodatkowe środki na zakup monitorów i klimatyzację nie są przewidywane w 2026 roku, ale będą rozpatrywane w 2027 roku w zależności od dostępnych środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -1661,7 +1661,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "sosnowski-radoslaw-artur-interpelacja-nr-482",
-"updated": "2026-12-20T08:42:22",
+"updated": "2027-01-02T09:59:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/91254563/482+2026-09-22.pdf/0cd7a067-a427-456c-93e3-6ced01d6f3a1?t=1790076350328",
 "pdf_pismo_nazwa": "482+2026-09-22.pdf",
@@ -1678,11 +1678,11 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\nR ul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 05\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariat5©um.warszawa.pl, um.warszawa.pl. mokotow.um.warszawa.pl\r\n\r\nWarszawa, 6 października 2026\r\n\r\nUD-IV-WOQOR-C.0003.34.2026\r\n\r\nPan\r\n\r\nRadosław Sosnowski\r\nRadny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacja nr 482\r\nSzanowny Panie,\r\n\r\nodpowiadając na interpelację dotyczącą stanu sanitarnego oraz lokalizacji kosza ulicznego przy\r\nul. Nabielaka, uprzejmie informuję, że przedmiotowy teren znajduje się w administrowaniu Zakładu\r\nGospodarowania Nieruchomościami w Dzielnicy Mokotów.\r\n\r\nZgodnie z informacją przekazaną przez zarządcę terenu, usługi związane z opróżnianiem wskazanego\r\nkosza kamiennego są realizowane regularnie, a stan czystości otoczenia podlega stałej kontroli przez\r\nadministratorów. Przeprowadzone weryfikacje potwierdzają, że porządek w sąsiedztwie Miejsca\r\nPamięci Narodowej jest w pełni zachowany, a obecna lokalizacja kosza zapewnia jego optymalną\r\nfunkcjonalność dla przechodniów.\r\n\r\nZ wyrazami szacunku\r\n\r\nPiotr Sławiński\r\n\r\nZastępca Burmistrza\r\nUrząd Dzielnicy Mokotów\r\n6 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Ludwika Nabielaka"
+"rodzaj": "adres",
+"ulica": "Nabielaka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8e68dbdd17cb",
 "lokalizacje": [
 {
@@ -1690,7 +1690,7 @@
 "lat": 52.20535,
 "lon": 21.033969,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1702,7 +1702,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o stan sanitarny i lokalizację kosza ulicznego przy miejscu pamięci na ul. Nabielaka, w tym o regularność opróżniania i stan czystości otoczenia.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że teren administruje Zakład Gospodarowania Nieruchomościami w Dzielnicy Mokotów. Usługi opróżniania kosza są realizowane regularnie, a stan czystości podlega stałej kontroli. Obecna lokalizacja kosza zapewnia optymalną funkcjonalność.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1714,7 +1717,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "sosnowski-radoslaw-artur-interpelacja-nr-481",
-"updated": "2026-12-20T08:42:33",
+"updated": "2027-01-02T09:59:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/91254563/481+2026-09-22.pdf/ccce0bd3-4c32-e637-87be-546cf1c9fb43?t=1790076082047",
 "pdf_pismo_nazwa": "481+2026-09-22.pdf",
@@ -1731,48 +1734,26 @@
 "tresc_odpowiedzi": "ul. Rakowiecka 25/27, 02-517 Warszawa. tel. 22 443 64 02, 22 443 64 03\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatQum.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\ne Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\n)\r\n\r\nWarszawa, 2 października 2026\r\nUD-IV-WOR-C.0003.33.2026\r\n\r\nOOOOOOOD OWN\r\n\r\nPan\r\n\r\nRadosław Sosnowski\r\nRadny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 481\r\n\r\nW odpowiedzi na interpelację w sprawie zapowiedzi otwarcia na Mokotowie Ośrodka Ukraińskiego\r\n„Korpusu Weteranów” informuję, że Urząd Dzielnicy Mokotów nie zna takiego adresu ani nie ma\r\nwiedzy, żeby miał być otwierany.\r\n\r\nDziałalność korpusu nie jest finansowana ze środków Urzędu Dzielnicy Mokotów. Zapytanie\r\no ewentualne finansowanie korpusu przez m.st. Warszawę, wysłaliśmy do jednostki zewnętrznej.\r\n\r\nZ wyrazami szacunku\r\n\r\nRafał Miastowski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Mokotów\r\n2 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
+"rodzaj": "obszar",
+"nazwa": "Mokotów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "98336d3bb888",
-"lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Mokotów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o informacje dotyczące zapowiedzi otwarcia na Mokotowie ośrodka ukraińskiego „Korpusu Weteranów”, w tym o lokalizację, status inwestycji oraz ewentualne finansowanie ze środków publicznych.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że Urząd Dzielnicy Mokotów nie posiada wiedzy o planowanym otwarciu takiego ośrodka ani jego lokalizacji. Działalność „Korpusu Weteranów” nie jest finansowana ze środków dzielnicy, a zapytanie o ewentualne finansowanie ze strony m.st. Warszawy zostało przekazane do innej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -2616,7 +2616,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "jonczyk-jerzy-interpelacja-nr-476",
-"updated": "2026-12-20T08:39:39",
+"updated": "2027-01-02T09:59:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+476.pdf/29f3ced1-0d89-b2f8-d19f-0e5f1639c199?t=1790330984454",
 "pdf_pismo_nazwa": "Interpelacja+nr+476.pdf",
@@ -2633,31 +2633,19 @@
 "tresc_odpowiedzi": "+\r\n\r\nzz\r\n\r\nja Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 01, faks 2232547 00\r\nochota.sekretariatQ©um.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa,O9 października 2026 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.19.2026\r\nCY OCHOT. Pan\r\n| Jerzy Jończyk\r\n2026 -10- 03 | | Radny Dzielnicy\r\n| Ochota m.st. Warszawy\r\n\r\nw sprawie: odpowiedzi na interpelację nr 476\r\n\r\nSian Tone. Pendle\r\n\r\nodpowiadając na Pana interpelację w sprawie zatkanych studzienek odpływowych, informuję,\r\n\r\nże zlecono wykonawcy oczyszczenie wszystkich ulic zarządzanych przez Dzielnicę Ochota (w tym\r\nna Starej Ochocie), z uwzględnieniem oczyszczania kratek ściekowych studzienek odpływowych.\r\nPo odbiorze prac zostanie zlecony kolejny cykl oczyszczania.\r\n\r\nBURMISTRZ\r\n\r\nDZIELNICY OCHQ „ST. WARSZAWY\r\n\r\nPiatr Kraśnadębski\r\nDo wiadomości:\r\n\r\n1. Wydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "obszar",
+"nazwa": "Stara Ochota"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6c27c2081e97",
 "lokalizacje": [
 {
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Stara Ochota",
+"lat": 52.217759,
+"lon": 20.975247,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2665,13 +2653,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
-"Wawer"
+"Ochota"
 ],
 "obszary": [
-"Ochota",
-"Wawer"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie niezwłocznych działań w celu oczyszczenia zatkanych studzienek odpływowych na ulicach zarządzanych przez Dzielnicę, które po deszczach powodują zalania jezdni i utrudnienia w ruchu.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że zlecono wykonawcy oczyszczenie wszystkich ulic oraz kratek ściekowych studzienek odpływowych. Po odbiorze prac zaplanowano kolejny cykl oczyszczania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2683,7 +2672,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "jonczyk-jerzy-interpelacja-nr-475",
-"updated": "2026-12-20T08:39:48",
+"updated": "2027-01-02T09:59:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+475.pdf/bf5d3b94-27d5-2a4f-ea57-fe05d52faa66?t=1790330785078",
 "pdf_pismo_nazwa": "Interpelacja+nr+475.pdf",
@@ -2701,23 +2690,13 @@
 "tresc_odpowiedzi": "Warszawa, 12 października 2026 r.\nZnak sprawy: UD-V-WOR.0003.18.2026\nPan\nJerzy Jończyk\nRadny Dzielnicy Ochota\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelacje nr 475\nodpowiadając na Pana interpelację w sprawie odgrodzenia fragmentu ogólnodostępnego terenu SKRY, w załączeniu przesyłam odpowiedź przygotowaną przez Stołeczne Centrum Sportu Aktywna Warszawa.\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Grójecka"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Świętej Marii Magdaleny"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Stołeczne Centrum Sportu AKTYWNA WARSZAWA"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Centrum sportowe"
+"ulica": "Grójecka",
+"numer": "172",
+"nazwa": "SKRY (Stadion Lekkoatletyczny im. Wiesława Maniaka)"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "01aa95522a48",
 "lokalizacje": [
 {
@@ -2725,28 +2704,7 @@
 "lat": 52.210561,
 "lon": 20.975856,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Świętej Marii Magdaleny",
-"lat": 52.297935,
-"lon": 21.017327,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Stołeczne Centrum Sportu AKTYWNA WARSZAWA",
-"lat": 52.225673,
-"lon": 21.035249,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Centrum sportowe",
-"lat": 52.187954,
-"lon": 20.960934,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2754,13 +2712,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
-"Włochy"
+"Ochota"
 ],
 "obszary": [
-"Śródmieście",
-"Włochy"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przyczynę tymczasowego odgrodzenia części terenu SKRY taśmą foliową i tabliczkami zakazującymi wstępu do sektora rzutów lekkoatletycznych. Prosi o informację, czy przebywanie w pobliżu jest niebezpieczne, oraz o trwałe i estetyczne wygrodzenie terenu, jeśli jest to konieczne. Wnioskuje także o wymianę uschniętych drzew posadzonych w ramach modernizacji i o przekazanie podstawy prawnej regulaminu terenu, zakazującego grillowania i wyprowadzania psów bez smyczy.",
+"podsumowanie_odpowiedz": "Urząd przekazał odpowiedź przygotowaną przez Stołeczne Centrum Sportu Aktywna Warszawa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
