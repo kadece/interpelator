@@ -8301,7 +8301,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-22",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-1006",
-"updated": "2026-12-20T10:20:04",
+"updated": "2027-01-02T10:32:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1006.pdf/2b6c9367-c050-ba24-4117-ab2c9b6e1098?t=1788872101347",
 "pdf_pismo_nazwa": "Interpelacja+1006.pdf",
@@ -8320,9 +8320,18 @@
 {
 "rodzaj": "ulica",
 "ulica": "Batalionów Chłopskich"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Gościnna"
+},
+{
+"rodzaj": "adres",
+"ulica": "Batalionów Chłopskich",
+"numer": "91"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "eb3a9b6b9bfd",
 "lokalizacje": [
 {
@@ -8330,7 +8339,21 @@
 "lat": 52.231888,
 "lon": 20.889361,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Gościnna",
+"lat": 52.314538,
+"lon": 21.065086,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Batalionów Chłopskich 91",
+"lat": 52.23144,
+"lon": 20.886514,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8342,7 +8365,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o sprawdzenie, czy nasadzenia drzew wzdłuż ul. Batalionów Chłopskich są objęte gwarancją oraz wnioskuje o podjęcie działań zmierzających do wymiany uschniętych drzew. Interpelacja dotyczy stanu zieleni po oddaniu do użytku budynków przy tej ulicy pod koniec 2022 roku.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Bemowo informuje, że pas drogowy z uschniętymi drzewami jest objęty gwarancją do 30 września 2026 r. Zostało zawiadomione przedstawiciela firmy developerskiej o konieczności usunięcia usterek i wymiany uschniętych drzew na sadzonki pełnowartościowe.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8354,7 +8380,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-1005",
-"updated": "2026-12-20T10:20:18",
+"updated": "2027-01-02T10:32:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1005+%281%29.pdf/ef9a53dd-974a-8fd3-09ea-30961e58f521?t=1788871791852",
 "pdf_pismo_nazwa": "Interpelacja+1005+(1).pdf",
@@ -8373,18 +8399,30 @@
 {
 "rodzaj": "adres",
 "ulica": "Marynin",
-"numer": "25a"
+"numer": "25A"
+},
+{
+"rodzaj": "adres",
+"ulica": "Marynin",
+"numer": "25B"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a9f816e59c3f",
 "lokalizacje": [
 {
-"nazwa": "Marynin 25a",
+"nazwa": "Marynin 25A",
 "lat": 52.245097,
 "lon": 20.923982,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Marynin 25B",
+"lat": 52.245414,
+"lon": 20.924194,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8396,7 +8434,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o możliwość doraźnej naprawy nawierzchni ciągu pieszo-jezdnego przy ul. Marynin 25A i 25B poprzez uzupełnienie ubytków i wyrównanie najbardziej uszkodzonych fragmentów.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Bemowo informuje, że po wyborze wykonawcy na utrzymanie i konserwację dróg zarządzanych przez dzielnicę zostaną podjęte decyzje o kompleksowych realizacjach prac naprawczych we wskazanej lokalizacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

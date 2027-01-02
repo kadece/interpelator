@@ -6359,7 +6359,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "waszczak-marek-zapytanie-nr-766",
-"updated": "2026-12-20T10:16:58",
+"updated": "2027-01-02T10:31:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/zap_nr_766_wersja_dost%C4%99pna.pdf/b6a65138-8c9f-ab4e-284d-b2ed0ed8371e?t=1787656168196",
 "pdf_pismo_nazwa": "zap_nr_766_wersja_dostępna.pdf",
@@ -6376,55 +6376,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 10 września 2026\r\n\r\nUD-X-WOK-OR.0003.5.2026.MSL\r\n\r\nPan\r\nMarek Waszczak\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na zapytanie nr 766.\r\n\r\nSzanowny Panie,\r\nzałączam tabele przygotowane zgodnie z dyspozycjami wskazanymi w zapytaniu.\r\n\r\nW tabelach nie uwzględniono budynków inżynieryjnych, tj. stacji trafo i budynków hydroforni, które nie\r\nzostały nadbudowane i nie są wykorzystywane na cele handlowe lub usługowe.\r\n\r\nBudynki przy ul. H. Junkiewicz 6 i św. Hieronima są posadowione częściowo na terenach stanowiących\r\nprzedmiot użytkowania wieczystego, lecz w przeważającej części stoją na gruntach, do których\r\nspółdzielniom nie przysługuje prawo użytkowania wieczystego. Budynki te wymieniono w tabelach\r\ndwukrotnie.\r\n\r\nBudynek przy ul. Skrajnej stoi na gruntach, do których prawo użytkowania wieczystego zostało\r\nustanowione dwoma aktami notarialnymi. Później terminy trwania użytkowania wieczystego zostały\r\nujednolicone.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n10 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\nZałącznik:\r\n\r\n1. Wykaz budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Targówek\r\nm.st. Warszawy (bezumowne korzystanie, dzierżawa i użytkowanie wieczyste).",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
+"rodzaj": "dzielnica",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b9b61012c179",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zestawienie budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Targówek, które znajdują się na gruntach miasta bez tytułu prawnego, na użytkowaniu wieczystym oraz w dzierżawie. Prosi o podanie adresów, nazw spółdzielni, dat ustanowienia praw oraz wysokości opłat.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał tabelę zawierającą adresy budynków, nazwy spółdzielni, daty ustanowienia praw oraz informacje o opłatach. Wykaz obejmuje budynki na gruntach bez tytułu prawnego, użytkowaniu wieczystym i w dzierżawie, z wyłączeniem budynków inżynieryjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6436,7 +6407,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "golec-grzegorz-interpelacja-nr-765",
-"updated": "2026-12-20T10:22:59",
+"updated": "2027-01-02T10:31:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_765_wersja_dost%C4%99pna.pdf/c36acc32-5162-8f0e-b998-828e1aae5937?t=1787656167858",
 "pdf_pismo_nazwa": "inter_nr_765_wersja_dostępna.pdf",
@@ -6454,66 +6425,55 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
-},
-{
-"rodzaj": "adres",
 "ulica": "Rembielińska",
 "numer": "15"
 },
 {
 "rodzaj": "adres",
 "ulica": "Rembielińska",
+"numer": "17"
+},
+{
+"rodzaj": "adres",
+"ulica": "Rembielińska",
 "numer": "19"
+},
+{
+"rodzaj": "adres",
+"ulica": "Bazyliańska",
+"numer": "18"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "68e32f1d62e0",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Rembielińska 15",
 "lat": 52.291005,
 "lon": 21.0277,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rembielińska 17",
+"lat": 52.291439,
+"lon": 21.02751,
+"precyzja": "adres",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Rembielińska 19",
 "lat": 52.292057,
 "lon": 21.026803,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Bazyliańska 18",
+"lat": 52.292616,
+"lon": 21.025972,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6525,7 +6485,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek pyta o przyczyny nieterminowego wywozu odpadów gabarytowych z budynków przy ul. Rembielińskiej 15, 17, 19 i Bazyliańskiej 18, gdzie odbiór zaplanowany na 12.08.2026 r. nie został wykonany. Zwraca uwagę na powtarzający się problem i wcześniejszy incydent pożarowy w okolicy.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Targówek przekazał sprawę do Biura Gospodarki Odpadami Urzędu m.st. Warszawy, które prowadzi postępowanie w tej sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

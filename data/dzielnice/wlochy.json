@@ -4584,7 +4584,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "bulwan-szymon-interpelacja-nr-440",
-"updated": "2026-12-20T10:23:36",
+"updated": "2027-01-02T10:31:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+440.pdf/f39a8bea-5e3e-e9a0-81a4-3d111a58d0af?t=1787741633991",
 "pdf_pismo_nazwa": "BIP+440.pdf",
@@ -4602,10 +4602,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Aleja 4 Czerwca 1989 r."
+"ulica": "4 Czerwca 1989 r."
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "820e4d8d0a34",
 "lokalizacje": [
 {
@@ -4613,7 +4613,7 @@
 "lat": 52.201501,
 "lon": 20.897928,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4627,7 +4627,10 @@
 "obszary": [
 "Ursus",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy wnioskuje o pielęgnację zieleni, zabezpieczenie oraz wymianę uschniętych drzew posadzonych wzdłuż Alei 4 Czerwca 1989 r. (za ekranami akustycznymi).",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że wystosowano pismo do Zarządu Zieleni m.st. Warszawy, odpowiedzialnego za drzewa w tej lokalizacji. Odpowiedź od tej jednostki zostanie przekazana radnemu w odrębnym piśmie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
