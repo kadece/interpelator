@@ -19840,15 +19840,834 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "bemowo",
+      "id": "niedzialek-adam-interpelacja-nr-1030",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "siddique-olesiejuk-mahbub-interpelacja-nr-456",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Lechicka 29",
+            "lat": 52.192508,
+            "lon": 20.962412,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Lechicka 29",
+            "lat": 52.192508,
+            "lon": 20.962412,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Sabały",
+            "lat": 52.189042,
+            "lon": 20.959081,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Leżajska",
+            "lat": 52.191773,
+            "lon": 20.972887,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Działkowa",
+            "lat": 52.176915,
+            "lon": 20.932654,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Sabały / Franciszka Hynka",
+            "lat": 52.189579,
+            "lon": 20.959549,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "targowek",
+      "id": "golec-grzegorz-interpelacja-nr-773",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Ludwika Kondratowicza 20",
+            "lat": 52.291007,
+            "lon": 21.04922,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Targowa",
+            "lat": 52.251692,
+            "lon": 21.038682,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rondo Legii Warszawa",
+            "lat": 52.251758,
+            "lon": 20.937894,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Krakusa",
+            "lat": 52.289519,
+            "lon": 21.017222,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rzepichy",
+            "lat": 52.301673,
+            "lon": 21.045406,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Krakusa",
+            "lat": 52.289519,
+            "lon": 21.017222,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Rzepichy",
+            "lat": 52.301673,
+            "lon": 21.045406,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "oborski-jaroslaw-interpelacja-nr-1029",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Szeligowska 5",
+            "lat": 52.218147,
+            "lon": 20.898961,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Szeligowska 5",
+            "lat": 52.218147,
+            "lon": 20.898961,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "piatkowska-jolanta-marianna-interpelacja-nr-879",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "piatkowska-jolanta-marianna-interpelacja-nr-878",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Poradnia Psychologiczno-Pedagogiczna",
+            "lat": 52.22662,
+            "lon": 20.915023,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Karolkowa 53A",
+            "lat": 52.236464,
+            "lon": 20.975521,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Poradnia Psychologiczno-Pedagogiczna",
+            "lat": 52.22662,
+            "lon": 20.915023,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Skwer Gwary Warszawskiej",
+            "lat": 52.236451,
+            "lon": 20.974052,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "makowiecka-dorota-agata-interpelacja-nr-874",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Księcia Janusza",
+            "lat": 52.239182,
+            "lon": 20.944377,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Księcia Janusza",
+            "lat": 52.239182,
+            "lon": 20.944377,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "lewandowski-jaroslaw-interpelacja-nr-887",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Okopowa",
+            "lat": 52.24519,
+            "lon": 20.97729,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Okopowa",
+            "lat": 52.24519,
+            "lon": 20.97729,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Okopowa / Żytnia",
+            "lat": 52.239872,
+            "lon": 20.979381,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Okopowa 18",
+            "lat": 52.240073,
+            "lon": 20.97815,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Okopowa 20",
+            "lat": 52.240691,
+            "lon": 20.978213,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "lewandowski-jaroslaw-interpelacja-nr-877",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Okopowa",
+            "lat": 52.24519,
+            "lon": 20.97729,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Okopowa 14",
+            "lat": 52.238732,
+            "lon": 20.978927,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Okopowa 14",
+            "lat": 52.238732,
+            "lon": 20.978927,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "lewandowski-jaroslaw-interpelacja-nr-876",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Okopowa",
+            "lat": 52.24519,
+            "lon": 20.97729,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Okopowa 20",
+            "lat": 52.240691,
+            "lon": 20.978213,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Kacza 21",
+            "lat": 52.240304,
+            "lon": 20.978558,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Kacza",
+            "lat": 52.241399,
+            "lon": 20.981037,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Okopowa",
+            "lat": 52.24519,
+            "lon": 20.97729,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Okopowa 20",
+            "lat": 52.240691,
+            "lon": 20.978213,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Kacza 21",
+            "lat": 52.240304,
+            "lon": 20.978558,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "lewandowski-jaroslaw-interpelacja-nr-873",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Okopowa",
+            "lat": 52.24519,
+            "lon": 20.97729,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Okopowa 43",
+            "lat": 52.242139,
+            "lon": 20.977268,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Okopowa",
+            "lat": 52.24519,
+            "lon": 20.97729,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-886",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-885",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Marcina Kasprzaka 19",
+            "lat": 52.228392,
+            "lon": 20.970614,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Marcina Kasprzaka 19/21",
+            "lat": 52.228392,
+            "lon": 20.970614,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-884",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Batalionu AK „Parasol” 10",
+            "lat": 52.238074,
+            "lon": 20.945294,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Batalionu AK „Parasol” 10",
+            "lat": 52.238074,
+            "lon": 20.945294,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-883",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Środkowa",
+            "lat": 52.26084,
+            "lon": 21.039943,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-882",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Jana Brożka 15",
+            "lat": 52.242104,
+            "lon": 20.93903,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Ogrodowa 16",
+            "lat": 52.240309,
+            "lon": 20.991056,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Jana Brożka 15",
+            "lat": 52.242104,
+            "lon": 20.93903,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Ogrodowa 42/44",
+            "lat": 52.238581,
+            "lon": 20.986637,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-881",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Elekcyjna 21/23",
+            "lat": 52.234134,
+            "lon": 20.947496,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kozlowska-aleksandra-marta-interpelacja-nr-880",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kozlowska-aleksandra-marta-interpelacja-nr-879",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kozlowska-aleksandra-marta-interpelacja-nr-878",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Poradnia Psychologiczno-Pedagogiczna",
+            "lat": 52.22662,
+            "lon": 20.915023,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Karolkowa 53A",
+            "lat": 52.236464,
+            "lon": 20.975521,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Poradnia Psychologiczno-Pedagogiczna",
+            "lat": 52.22662,
+            "lon": 20.915023,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Skwer Gwary Warszawskiej",
+            "lat": 52.236451,
+            "lon": 20.974052,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 719,
-      "prompt_tokens": 1240325,
-      "completion_tokens": 82840,
-      "cached_tokens": 129736
+      "chat_requests": 759,
+      "prompt_tokens": 1308528,
+      "completion_tokens": 87444,
+      "cached_tokens": 138552
     }
   }
 }

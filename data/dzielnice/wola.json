@@ -15803,7 +15803,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-887",
-"updated": "2026-12-20T09:33:07",
+"updated": "2027-01-02T10:15:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+887+Radny+Jaros%C5%82aw+Lewandowski.pdf/6eb53ef0-5787-ac5c-cc3e-79800521b38a?t=1789460630268",
 "pdf_pismo_nazwa": "Interpelacja+887+Radny+Jarosław+Lewandowski.pdf",
@@ -15822,9 +15822,24 @@
 {
 "rodzaj": "ulica",
 "ulica": "Okopowa"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Okopowa",
+"ulica2": "Żytnia"
+},
+{
+"rodzaj": "adres",
+"ulica": "Okopowa",
+"numer": "18"
+},
+{
+"rodzaj": "adres",
+"ulica": "Okopowa",
+"numer": "20"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cb5c01021cc7",
 "lokalizacje": [
 {
@@ -15832,7 +15847,28 @@
 "lat": 52.24519,
 "lon": 20.97729,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Okopowa / Żytnia",
+"lat": 52.239872,
+"lon": 20.979381,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Okopowa 18",
+"lat": 52.240073,
+"lon": 20.97815,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Okopowa 20",
+"lat": 52.240691,
+"lon": 20.978213,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15844,7 +15880,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o pilne wyrwanie pokrzyw rosnących pomiędzy torowiskiem a chodnikiem wzdłuż ulicy Okopowej, stanowiących zagrożenie dla przechodniów ze względu na insekty i możliwość poparzenia.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy przekazal pismo do Zarządu Zieleni m.st. Warszawy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -15856,7 +15895,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-886",
-"updated": "2026-12-20T09:33:40",
+"updated": "2027-01-02T10:15:29+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+886+Radny+Mateusz+Kuli%C5%84ski.pdf/dbc1ab83-0058-6985-eedb-7229ea857bac?t=1789460417273",
 "pdf_pismo_nazwa": "Interpelacja+886+Radny+Mateusz+Kuliński.pdf",
@@ -15871,16 +15910,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.75,
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\n\r\ne Zastępca Burmistrza Dzielnicy Wola Miasta Stołecznego Warszawy\r\nAleja „Solidarności” 90, 01-003 Warszawa, tel. 22 443 56 07\r\nwola.sekretariat2Qum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 22 września 2026\r\nWEW/7885/2026/UD-XVII-WOD-O\r\n\r\nPan Mateusz Kuliński\r\n\r\nRadny Dzielnicy Wola\r\n\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nZespołu Obsługi Rady, Inicjatyw\r\nLokalnych i Funduszy\r\nZewnętrznych\r\n\r\nDotyczy: interpelacji 886/21/2026\r\n\r\nW związku z Pana interpelacją z dnia 7 września 2026 r. w sprawie środków z Programu\r\nOchrony Ludności i Obrony Cywilnej przeznaczonych na zadania realizowane na terenie m.st.\r\nWarszawy i Dzielnicy Wola uprzejmie informuję, że w związku z pismem pani Wioletty\r\nPaprockiej- Ślusarskiej Dyrektor Gabinetu Prezydenta ( nr sprawy: GP-\r\nIP.1431.2027.2026.MSO z 25 sierpnia 2026 r.) nawiązującego do pisma Mazowieckiego\r\nUrzędu Wojewódzkiego w Warszawie, dotyczące sposobu rozpatrywania wniosków\r\no udostępnienie informacji publicznej w zakresie realizowanych zadań z obszaru ochrony\r\nludności i obrony cywilnej (znak: WBZK-V.640.99.2026 z 30 lipca 2026 r.), zwróciliśmy się\r\nz prośbą o informację, jak w kontekście wskazanych w piśmie Wojewody Mazowieckiego\r\nzagrożeń oraz zaleceń, związanych z udostępnianiem informacji w zakresie realizowanych\r\nzadań z obszaru ochrony ludności i obrony cywilnej, należy zachować się w sytuacji złożenia\r\nprzez radnego dzielnicy/miasta interpelacji w tym zakresie.\r\nOdpowiedzi na interpelacje są umieszczane w Biuletynie Informacji Publicznej m.st.\r\nWarszawy, zgodnie z $ 20 ust. 1 Zarządzenia nr 1431/2017 Prezydenta m.st. Warszawy\r\nz dnia 18 sierpnia 2017 r. (z późn. zm.), a zatem dostęp do tych informacji tym samym jest\r\nnieograniczony. Mając na względzie również prawo radnych do informacji z jednoczesnym\r\nzachowaniem priorytetowego znaczenia dla bezpieczeństwa państwa, chcemy wypracować\r\noptymalny wariant odpowiedzi w tym temacie.\r\nW związku z tym, w przedmiotowej sprawie odpowiedź nie może zostać udzielona w\r\nustawowym terminie. Po przekazaniu stosownych wytycznych zostanie ona udzielona\r\nniezwłocznie.\r\n\r\nZ wyrazami szacunku\r\n\r\nGrażyna Orzechowska-Mikulska\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n22 września 2026",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "74a3fdd692a5",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o łączną kwotę środków z Programu Ochrony Ludności i Obrony Cywilnej pozyskanych przez m.st. Warszawę, ich podział na zadania realizowane na terenie Dzielnicy Wola oraz szczegółową listę zadań zgłoszonych do finansowania, z uwzględnieniem lokalizacji, zakresu, wysokości wnioskowanych i uzyskanych środków oraz statusu realizacji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola informuje, że ze względu na pisemne wytyczne dotyczące udostępniania informacji publicznej w zakresie ochrony ludności i obrony cywilnej, odpowiedź nie może zostać udzielona w ustawowym terminie. Zostanie przekazana niezwłocznie po otrzymaniu stosownych wytycznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -15892,7 +15943,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-885",
-"updated": "2026-12-20T09:33:52",
+"updated": "2027-01-02T10:15:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+885+Radny+Mateusz+Kuli%C5%84ski.pdf/3f38e3fd-d9bb-c036-9172-1d5f08c36a4a?t=1789460334545",
 "pdf_pismo_nazwa": "Interpelacja+885+Radny+Mateusz+Kuliński.pdf",
@@ -15909,19 +15960,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Marcina Kasprzaka",
-"numer": "19"
+"ulica": "Kasprzaka",
+"numer": "19/21"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b6b58226fe2c",
 "lokalizacje": [
 {
-"nazwa": "Marcina Kasprzaka 19",
+"nazwa": "Marcina Kasprzaka 19/21",
 "lat": 52.228392,
 "lon": 20.970614,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15933,7 +15984,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny włączenia Zespołu Szkół nr 36 przy ul. Kasprzaka 19/21 do zadań dotyczących inwentaryzacji i dokumentacji projektowej infrastruktury schronowej, o kryteria wyboru tej lokalizacji oraz o harmonogram prac na 2026 rok.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że ze względu na pisma organów nadrzędnych dotyczące udostępniania informacji w zakresie ochrony ludności i obrony cywilnej, odpowiedź nie może zostać udzielona w ustawowym terminie. Zostanie przekazana niezwłocznie po uzyskaniu stosownych wytycznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -15945,7 +15999,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-884",
-"updated": "2026-12-20T09:34:03",
+"updated": "2027-01-02T10:15:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+884+Radny+Mateusz+Kuli%C5%84ski.pdf/1f490e22-bcd8-1f1d-8a9d-ff2d02ef58ad?t=1789459837405",
 "pdf_pismo_nazwa": "Interpelacja+884+Radny+Mateusz+Kuliński.pdf",
@@ -15962,11 +16016,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Batalionu AK „Parasol”",
+"ulica": "Batalionu AK „Parasol\"",
 "numer": "10"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "63cbcbcda4d0",
 "lokalizacje": [
 {
@@ -15974,7 +16028,7 @@
 "lat": 52.238074,
 "lon": 20.945294,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15986,7 +16040,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o status przygotowania dokumentacji technicznej i planowanej modernizacji miejsca ukrycia przy ul. Batalionu AK „Parasol” 10, w tym czy obiekt jest objęty planami modernizacji siedmiu obiektów ochronnych na lata 2026–2031 oraz na jakim etapie znajdują się prace.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola przekazał, że dokumentacja techniczna dla obiektu przy ul. Batalionu AK „Parasol” 10 nie została jeszcze opracowana. Przewidywany termin jej ukończenia nie został określony, a realizacja zadania pozostaje aktualna do końca 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -15998,7 +16055,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-883",
-"updated": "2026-12-20T09:34:16",
+"updated": "2027-01-02T10:15:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+883+Radny+Mateusz+Kuli%C5%84ski.pdf/27979128-9331-1399-d46c-fcbdec878b14?t=1789458685055",
 "pdf_pismo_nazwa": "Interpelacja+883+Radny+Mateusz+Kuliński.pdf",
@@ -16014,31 +16071,26 @@
 "tresc_odpowiedzi": "Warszawa,  22    września 2026 r.\nZnak sprawy: UD-XVII-ZORIL.0003.18.2026\n(UD-XVII-WZL-N.1610.7.2026.MWI)\nWpłynęło do ZORIL 22.09.2026\nPan\nMateusz Kuliński\nRadny Dzielnicy Wola\nm.st. Warszawy\nza pośrednictwem\nZespołu Obsługi Rady Dzielnicy i Inicjatyw Lokalnych\nw / m\nW sprawie: interpelacji Radnego nr 883/18/2026.\n\nW nawiązaniu do interpelacji dotyczącej siedmiu obiektów ochronnych znajdujących się w zasobie ZGN Wola oraz planu ich modernizacji, w załączeniu przekazuję odpowiedź na powyższe udzieloną przez Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola m.st. Warszawy.\n\nW z. Burmistrza\nZASTĘPCA BURMISTRZA\nDZIELNICY WOLA M.ST. WARSZAWY\n(-) Wojciech Lesiuk\n\nZałącznik:\nPismo ZGN Wola nr DB.54.41.2026.KR z dnia 17 września 2026 r.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Środkowa"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3de64ec0f924",
-"lokalizacje": [
-{
-"nazwa": "Środkowa",
-"lat": 52.26084,
-"lon": 21.039943,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Praga-Północ"
+"dzielnice_tekst": [
+"Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Praga-Północ"
-]
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o szczegółowe informacje dotyczące siedmiu obiektów ochronnych w zasobie ZGN Wola, planowanych do modernizacji w latach 2026–2031. Interesuje go adres każdego obiektu, zakres prac, aktualny etap realizacji, harmonogram działań, źródła finansowania oraz status pozyskania środków.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola przekazał, że plany modernizacji siedmiu obiektów ochronnych pozostają aktualne na lata 2026–2031. Prace będą realizowane sukcesywnie w ramach dostępnych środków finansowych. Szczegółowe informacje dotyczące adresów, harmonogramu i źródeł finansowania nie zostały udostępnione w odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16050,7 +16102,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-882",
-"updated": "2026-12-20T09:34:28",
+"updated": "2027-01-02T10:15:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+882+Radny+Mateusz+Kuli%C5%84ski.pdf/02d50317-36c1-8681-a319-18873041a0b8?t=1789458235250",
 "pdf_pismo_nazwa": "Interpelacja+882+Radny+Mateusz+Kuliński.pdf",
@@ -16067,19 +16119,43 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Jana Brożka",
+"ulica": "Ogrodowa",
+"numer": "16"
+},
+{
+"rodzaj": "adres",
+"ulica": "Brożka",
 "numer": "15"
+},
+{
+"rodzaj": "adres",
+"ulica": "Ogrodowa",
+"numer": "42/44"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5ddcaf5816bc",
 "lokalizacje": [
+{
+"nazwa": "Ogrodowa 16",
+"lat": 52.240309,
+"lon": 20.991056,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Jana Brożka 15",
 "lat": 52.242104,
 "lon": 20.93903,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ogrodowa 42/44",
+"lat": 52.238581,
+"lon": 20.986637,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16091,7 +16167,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny status planowanych modernizacji infrastruktury schronowej przy ul. Ogrodowej 16, ul. Brożka 15 oraz ul. Ogrodowej 42/44, w tym o status prac, źródła finansowania, terminy realizacji oraz ewentualne zmiany w planach.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że ze względu na wytyczne dotyczące udostępniania informacji w zakresie ochrony ludności i obrony cywilnej, odpowiedź nie może zostać udzielona w ustawowym terminie. Zostanie przekazana niezwłocznie po uzyskaniu stosownych wytycznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16103,7 +16182,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-881",
-"updated": "2026-12-20T09:34:39",
+"updated": "2027-01-02T10:15:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+881+Radny+Mateusz+Kuli%C5%84ski.pdf/f24daa5a-413a-5036-cb79-47b651b2fcdd?t=1789457831337",
 "pdf_pismo_nazwa": "Interpelacja+881+Radny+Mateusz+Kuliński.pdf",
@@ -16117,16 +16196,42 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.77,
 "tresc_odpowiedzi": "Znak sprawy: UD-XVII-WIK-PS.7013.3.2026.EZA\n         \t\t\t\t\t                  \t\t\t\t\t\t\t\t\t\t                                                                                            Warszawa     21   września 2026 r.\n\nWpłynęło do ZORIL 22.09.2026\n\t\tPan Mateusz Kuliński\n\t\tRadny Dzielnicy Wola m.st. Warszawy\n\t\tza pośrednictwem\n\tWydziału Obsługi Rady Dzielnicy\n\ti Inicjatyw Lokalnych dla Dzielnicy Wola\n\nDot.: interpelacji nr 881/16/2026\n\nW związku z Pana interpelacją z dnia 7 września 2026 r. w sprawie projektowanych miejsc schronienia w ramach budowy szkoły na Odolanach oraz rozbudowy szkoły przy ul. Elekcyjnej uprzejmie informuję, że w związku z pismem pani Wioletty Paprockiej-Ślusarskiej Dyrektor Gabinetu Prezydenta (nr sprawy: GP-IP.1431.2027.2026.MSO z 25 sierpnia 2026 r.)  nawiązującego do pisma Mazowieckiego Urzędu Wojewódzkiego w Warszawie, dotyczące sposobu rozpatrywania wniosków  o udostępnienie informacji publicznej w zakresie realizowanych zadań z obszaru ochrony ludności i obrony cywilnej (znak: WBZK-V.640.99.2026 z 30 lipca 2026 r.), zwróciliśmy się z prośbą o informację, jak w kontekście wskazanych w piśmie Wojewody Mazowieckiego zagrożeń oraz zaleceń, związanych z udostępnianiem informacji w zakresie realizowanych zadań z obszaru ochrony ludności i obrony cywilnej, należy zachować się w sytuacji złożenia przez radnego dzielnicy/miasta interpelacji w tym zakresie.\nOdpowiedzi na interpelacje są umieszczane w Biuletynie Informacji Publicznej m.st. Warszawy, zgodnie z § 20 ust. 1 Zarządzenia nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r. (z późn. zm.), a zatem dostęp do tych informacji tym samym jest nieograniczony. Mając na względzie również prawo radnych do informacji z jednoczesnym zachowaniem priorytetowego znaczenia dla bezpieczeństwa państwa, chcemy wypracować optymalny wariant odpowiedzi w tym temacie.\nW związku z tym, w przedmiotowej sprawie odpowiedź nie może zostać udzielona w ustawowym terminie. Po przekazaniu stosownych wytycznych zostanie ona udzielona niezwłocznie.\n\nZastępca Burmistrza\nDzielnicy Wola m.st. Warszawy\n\nAdam Hać",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Elekcyjna",
+"numer": "21/23",
+"nazwa": "szkoła"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Odolany"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "85a4566a7398",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Elekcyjna 21/23",
+"lat": 52.234134,
+"lon": 20.947496,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o aktualny stan realizacji inwestycji budowy szkoły na Odolanach oraz rozbudowy szkoły przy ul. Elekcyjnej 21/23, w tym o utrzymanie funkcji ochronnej garaży podziemnych jako miejsc schronienia, ich standard, terminy zakończenia dokumentacji projektowej i robót budowlanych oraz daty oddania do użytkowania.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że ze względu na wytyczne dotyczące udostępniania informacji w zakresie ochrony ludności i obrony cywilnej, odpowiedź nie może zostać udzielona w ustawowym terminie. Po przekazaniu stosownych wytyczek zostanie ona udzielona niezwłocznie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16138,7 +16243,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "kozlowska-aleksandra-marta-interpelacja-nr-880",
-"updated": "2027-01-01T07:14:30",
+"updated": "2027-01-02T10:15:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+880+Radna+Aleksandra+Koz%C5%82owska+Wojtasik.pdf/79625ffc-3ddd-35c0-713d-eb464aaaedd8?t=1789457668100",
 "pdf_pismo_nazwa": "Interpelacja+880+Radna+Aleksandra+Kozłowska+Wojtasik.pdf",
@@ -16148,18 +16253,30 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.88,
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 06.09.2026 16:20\r\nAutor: Aleksandra KOZŁOWSKA-WOJTASIK\r\n\r\nINTERPELACJA\r\nw sprawie utworzenia „skrzynek wsparcia” dla uczniów wolskich szkół\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nzwracam się z interpelacją dotyczącą wprowadzenia w szkołach podstawowych i ponadpodstawowych na\r\nterenie Dzielnicy Wola tzw. skrzynek wsparcia, do których uczniowie mogliby wrzucać wiadomości dotyczące\r\nswoich problemów, trudności i potrzeby uzyskania pomocy anonimowo lub z podaniem swoich danych.\r\n\r\nNie każdy młody człowiek jest gotowy, aby osobiście zgłosić się do psychologa czy pedagoga. Możliwość\r\nnapisania wiadomości może być dla ucznia łatwiejszym pierwszym krokiem do poproszenia o pomoc. Skrzynki\r\nmogłyby znajdować się w dyskretnych miejscach, np. przy gabinetach psychologów szkolnych, i być regularnie\r\n\r\nsprawdzane przez wyznaczonego specjalistę.\r\n\r\nRozwiązanie to mogłoby stanowić uzupełnienie prowadzonego przez Dzielnicę czatu pomocowego dla młodych\r\nosób, dając uczniom dodatkową, prostą i dostępną formę kontaktu.\r\n\r\nZwracam się zatem z prośbą o rozważenie wprowadzenia takich skrzynek w wolskich szkołach podstawowych i\r\nponadpodstawowych oraz opracowanie zasad ich bezpiecznego funkcjonowania.\r\n\r\nUważam, że jest to rozwiązanie niewymagające dużych nakładów finansowych, a mogące realnie pomóc\r\nmłodym osobom, którym trudno jest bezpośrednio powiedzieć o swoich problemach.\r\n\r\nZ poważaniem\r\n\r\nAleksandra Kozłowska - Wojtasik\r\n\r\n07.09.2026 | Wygenerowano za pomocą app.esesja.pl",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "618c2cd502a9",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": [],
+"obszary": [
+"Wola"
+],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o wprowadzenie w wolskich szkołach podstawowych i ponadpodstawowych „skrzynek wsparcia” dla uczniów, umożliwiających anonimowe lub poufne zgłaszanie problemów, trudności i potrzeby uzyskania pomocy. Prosi o rozważenie tego rozwiązania oraz opracowanie zasad jego funkcjonowania.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16171,7 +16288,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "kozlowska-aleksandra-marta-interpelacja-nr-879",
-"updated": "2026-12-20T09:34:56",
+"updated": "2027-01-02T10:16:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+879+Radna+Aleksandra+Koz%C5%82owska+Wojtasik.pdf/17f4d36d-fef1-5e11-f614-e28cb3b98ef4?t=1789457226338",
 "pdf_pismo_nazwa": "Interpelacja+879+Radna+Aleksandra+Kozłowska+Wojtasik.pdf",
@@ -16190,16 +16307,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.83,
 "tresc_odpowiedzi": "Warszawa, 17 września 2026 r.\n\nZnak sprawy: UD-XVII-ZORIL.0003.8.2026\nRPW/37579/2026\n\nWpłynęło do ZORIL 21.09.2026\nPani Aleksandra Kozłowska - Wojtasik\nRadna Dzielnicy Wola\nPani Jolanta Piątkowska\nRadna Dzielnicy Wola\nza pośrednictwem Wydziału Obsługi Rady i Inicjatyw Lokalnych w/m\n\nDotyczy: interpelacji Pań Aleksandry Kozłowskiej-Wojtasik i Jolanty Piątkowskiej nr 879/14/2026\n\nOdpowiadając na interpelację Pań w sprawie oferty zajęć dla młodych mam i ich dzieci na terenie Dzielnicy Wola m.st. Warszawy informuję:\nAd. 1\nDostrzegając konieczność wspierania rodziców i opiekunów, w tym rodziców i opiekunów młodych mam małych dzieci, Zarząd Dzielnicy Wola corocznie ogłasza konkurs na udzielanie wsparcia tej grupie odbiorców.\nW 2026, Fundacja Rozwoju Rodziny RoRo, w ramach umowy o realizację zadania publicznego o którym mowa w art. 16 ust. 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie nr WOL/WSZ-B/VI/3/10-23-341-2026, realizuje ofertę: „Rodzinnie na Woli – edycja 2”.\nSpis zajęć realizowanych w 2026 w r. w ramach działania „Rodzinnie na Woli – edycja 2”, znajduje się w załączniku nr 1.\nInformacje o ofercie realizowanej w ramach działań Ośrodek Pomocy Społecznej Dzielnicy Wola m.st. Warszawy znajdują się w załączniku nr 2.\nAd 2.\nPromocja Działania „Rodzinnie na Woli – edycja 2” opiera się na działaniach podejmowanych przez realizatora w szczególności poprzez:\n- stworzenie podstrony dedykowanej zajęciom na Woli z aktywnymi linkami do zapisów https://fundacjaroro.org/rnw/\n- przygotowanie graficzne, wydruk, wysyłka oraz dystrybucja 30 sztuk plakatów promujących projekt\nplakaty zostały przekazane min. do Urzędu Dzielnicy Wola, szkół podstawowych,  przedszkoli, Wolskiego Centrum Kultury.\n- promowanie działań na FB Fundacji ale też wyszukiwanie grup na FB skierowanych do mieszkańców Woli oraz rodziców i umieszczanie na tych grupach\nDodatkowo Dzielnica Wola zamieściła na stronie https://wola.um.warszawa.pl  informacje o projekcie „Rodzinnie na Woli – edycja 2”. Informacja jest uaktualniana wraz ze startem rekrutacji na poszczególne zajęcia.\nWydział Spraw Społecznych i Zdrowia dla Dzielnicy Wola zamieszcza regularnie w swoim newsletterze informacje o rozpoczynaniu rekrutacji na zajęcia. Newsletter dociera do ok 300 odbiorców: instytucji, organizacji i mieszkańców.\nInformacja o programie została też zamieszczona w KURIERZE WOLSKIM nr 221/522, z 6 lipca 2026 roku.\nAd 4\nW okresie od 1 marca o 31 lipca br.  w projekcie „Rodzinnie na Woli – edycja 2” w zajęciach dla dorosłych wzięło udział 101 osób (na zaplanowanych na cały rok min. 240 osób;) a w zajęciach dla dzieci wraz z rodzicami/opiekunami wzięło udział 76 dzieci oraz 76 dorosłych (na zaplanowanych do grudnia min. 120 dzieci i tyle samo towarzyszących dorosłych)\nAd 5\nWydział Spraw Społecznych i Zdrowia planuje zaproponować Zarządowi Dzielnicy Wola ogłoszenie w 2027 roku otwartego konkursu ofert na prowadzenie wsparcia grupowego dla rodziców/opiekunów małych dzieci.\nObecnie trwają prace przygotowawcze do przygotowania ogłoszenia otwartego konkursu, przyjęto szeroki katalog przykładowych form wsparcia i tematyki. Na obecnym etapie proponowany zakres obejmuje:\n\nPreferowane sposoby realizacji:\njednorazowe i cykliczne spotkania psychoedukacyjne, grupy wsparcia dla rodzin/rodziców/opiekunów\nwarsztaty umiejętności wychowawczych, kompetencji osobistych i społecznych, powiększających wiedzę w zakresie psychologii i pedagogiki, umożliwiające wymianę doświadczeń uczestników\ncykliczne zajęcia ogólnorozwojowe dla dzieci z rodzicami/opiekunami.\nPrzykładowy zakres tematyczny warsztatów:\npojawienie się dziecka w rodzinie,\npotrzeby dziecka na poszczególnych etapach rozwojowych i sposoby ich zaspokajania, uczucia rodzica/opiekuna/bliskiego i dziecka,\nstawianie granic,\nzachęcanie do samodzielności,\nwychowanie bez przemocy,\numiejętności radzenia sobie ze stresem, własną złością, konfliktami w rodzinie, godzeniem wielu obowiązków (np. treningi relaksacyjne),\ndbanie o siebie i związek,\ninne umiejętności wychowawcze, społeczne i komunikacyjne,\npielęgnowanie relacji z dziećmi,\nwaga i rola zabawy w rozwoju dziecka i dla jego zdrowia psychicznego,\nzagrożenia ze strony urządzeń multimedialnych dla prawidłowego rozwoju małego dziecka,\npraca z dzieckiem, aby nauczyć je komunikowania się,\njak współpracować, wspierać się, jak wspólnie działać – działania integracyjne dla społeczności rodziców.\n\nOsoba do kontaktu: Renata Socha , podinspektor w Wydziale Spraw Społecznych i Zdrowia Urzędu Dzielnicy Wola m.st. Warszawy (nr tel. 22 443-57-50, e-mail: rsocha@um.warszawa.pl, ul. Żelazna 99, 01-017 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, AE:PL-91593-27775-SARRD-35 ).\n\n/-/Wojciech Lesiuk\nZastępca Burmistrza Dzielnicy Wola m.st. Warszawy\n\nZałącznik:\nSpis zajęć realizowanych w 2026 r. ramach działania „Rodzinnie na Woli – edycja 2”.\nInformacje o ofercie realizowanej w ramach działań Ośrodek Pomocy Społecznej Dzielnicy Wola m.st. Warszawy z 17 września 2026 r.\n\nZałącznik 1\nRodzinnie na Woli – edycja 2\nDziałania prowadzone w edycji wiosennej 2026:\nCYKLE WARSZTATOWE DLA RODZICÓW/OPIEKUNÓW:\n„Dialog z nastolatkiem. Jak tworzyć warunki do otwartości?” – cykl warsztatów dla rodziców/opiekunów nastolatków.  \n„Złość, wstyd, poczucie winy. Jak regulować trudne emocje i rozmawiać z większym spokojem” – cykl warsztatów dla rodziców/opiekunów.  \n„Atlas emocji nastolatków. Jak towarzyszyć w przeżyciach i trudnościach? – cykl warsztatów dla rodziców/opiekunów nastolatków.  \n„Cykl o złości” – cykl warsztatów dla rodziców/opiekunów.  \n„Komunikacja w rodzinie w oparciu o NVC” – cykl warsztatów dla rodziców/opiekunów dzieci wczesnoszkolnych. \n„Dialog z dziećmi. Jak tworzyć warunki do otwartości?” – cykl warsztatów dla rodziców/opiekunów dzieci wczesnoszkolnych. \nSPOTKANIA JEDNORAZOWE\n„Od dziecięcego „nie” do dziecięcego „tak” – o zapraszaniu dzieci do współpracy” – warsztaty dla rodziców/opiekunów dzieci przedszkolnych i wczesnoszkolnych. \n „Jestem ok taki jaki jestem. Jak wspierać poczucie własnej wartości dziecka?” – warsztaty dla rodziców/opiekunów. \n„O trudnych literkach i cyferkach. Jak wspierać dziecko, które doświadcza trudności w uczeniu się?” – warsztaty dla rodziców/opiekunów dzieci przedszkolnych i wczesnoszkolnych.\nRODZINNE ZAJĘCIA (DLA DZIECI Z RODZICAMI/OPIEKUNAMI/BLISKIMI)\n„Rusz głową – metody efektywnej nauki”: Cykl 4 warsztatów dla dzieci w wieku 10-14 lat z opiekunami.\n„Rusz głową – metody efektywnej nauki”: Cykl 4 warsztatów dla dzieci w wieku 10-14 lat z opiekunami. \n„Domowy plac zabaw” – Cykl spotkań dla dzieci w wieku 0,5-2 lata z opiekunami. \n„Domowy plac zabaw” – Cykl spotkań dla dzieci w wieku 2-3 lata z opiekunami.\n„Gry matematyczne” – Cykl zajęć dla dzieci w wieku 5-6 lat z opiekunami.  \n„Gry matematyczne” – Cykl zajęć dla dzieci w wieku 7-9 lat z opiekunami.  \n„Rodzinna pracownia” - Cykl zajęć dla dzieci w wieku 3-6 lat z opiekunami.\n\nDziałania prowadzone w edycji jesiennej 2026\nCYKLE WARSZTATOWE DLA RODZICÓW/OPIEKUNÓW:\n„Antywypaleniowo – jak odzyskać siłę i kontakt ze sobą”; 3 terminy spotkań.\n„Być rodzicem nastolatka – 5 spotkań o relacji, granicach i komunikacji.\n„Depresja u nastolatków”; 2 terminy spotkań.\n„Rodzina pełna empatii”; 3 terminy spotkań.\n„Budowanie odwagi w dziecku”; 2 terminy spotkań.\n„Przemoc rówieśnicza”; 2 terminy spotkań.\n„Jak budować siebie jako rodzica, kiedy samemu nie dostało się bezpiecznego wzorca rodzicielstwa?”; 2 terminy spotkań.\n„Stres – systematyczny trening redukcji stresu”; 4 terminy spotkań. \nJEDNORAZOWE ZAJĘCIA DLA RODZICÓW/OPIEKUNÓW:\n„Nie mogę się skupić – o dobrej organizacji wokół koncentracji”.\n„Nie, bo nie – upór, bunt czy potrzeba autonomii?”.\n„Emocje w rodzicielstwie” – warsztaty dla rodziców/opiekunów.\n„Jeszcze nie umiem – jak wspierać dziecko w radzeniu siebie z niepowodzeniem” – warsztaty dla rodziców/opiekunów.\n„Kiedy pojawia się lęk – jak pomagać sobie i dziecku”. \nRODZINNE ZAJĘCIA (DLA DZIECI Z RODZICAMI/OPIEKUNAMI)\nCykl 5 spotkań dla dzieci w wieku 5-6 lat „Gry matematyczne”.\nCykl 5 spotkań dla dzieci w wieku 7-9 lat „Gry matematyczne”.\nCykl 4 spotkań dla dzieci w wieku 7-12 lat „Eksperymenty na Chłodnej”.\nCykl 4 spotkań dla dzieci w wieku 7-12 lat „Eksperymenty na Chłodnej.\nCykl 5 spotkań dla dzieci w wieku 0,5-2 lata „Domowy plac zabaw”.\nCykl 5 spotkań dla dzieci w wieku 2-3 lata „Domowy plac zabaw”.\nCykl 5 spotkań dla dzieci w wieku 3-6 lat „Rodzinna pracownia”.\n\nZałącznik nr. 2\n\nInformacje o ofercie realizowanej w ramach działań Ośrodek Pomocy Społecznej Dzielnicy Wola m.st. Warszawy\n\nOśrodek Pomocy Społecznej Dzielnicy Wola m.st. Warszawy w odpowiedzi na zapytanie przesłane drogą e-mailową w dniu 10.09.b.r. informuje, że prowadzi szerokie formy wsparcia w formie indywidualnej i grupowej, celem wspierania rodzin w prawidłowym realizowaniu przez nie funkcji opiekuńczo-wychowawczej,  .\nPracownicy Ośrodka realizują działania diagnostyczne w obszarze rozpoznawania trudności opiekuńczo-wychowawczych,  udzielając  wsparcia, poprzedzonego analizą sytuacji i środowiska rodzinnego oraz przyczyn kryzysu, przeciwdziałaniu marginalizacji i degradacji społecznej w środowiskach rodzinnych, w których zagrożone jest dobro dziecka. Rodziny, w których podejmują tego typu czynności, najczęściej  borykają się z problemem uzależnienia od substancji psychoaktywnych, konfliktów okołorozwodowych, ciężkiej choroby somatycznej lub choroby psychicznej, niepełnosprawności intelektualnej, a także wielopokoleniowej bezradności, bierności i roszczeniowości. Pracownicy realizujący zadania w tym zakresie udzielają poradnictwa, zapoznają rodziców z ofertą OPS i innych podmiotów realizujących działania  w tym obszarze. Organizują i współprowadzą działania interwencyjne w rodzinach, gdzie zagrożone jest bezpieczeństwo i dobro dzieci. Współpracują z kuratorami sądowymi, Wydziałem ds. Nieletnich i Patologii w zakresie działań interwencyjnych i monitorujących na rzecz rodzin z dziećmi, Komisją Rozwiązywania Problemów Alkoholowych - Dzielnicowym Zespołem Wola, placówkami oświatowymi, Poradniami Psychologiczno - Pedagogicznymi, organizacjami pozarządowymi i placówkami wsparcia dziennego działającymi na terenie Dzielnicy Wola. Uczestniczą w rozprawach sądowych w charakterze świadka. Średnio  działaniami w tym zakresie jest objętych 250 rodzin rocznie.\nPomoc psychologiczna dla osób dorosłych adresowana jest  do  rodziców, doświadczających trudności opiekuńczo-wychowawczych oraz  tych, którzy chcą pracować nad pogłębieniem swoich kompetencji rodzicielskich,  omówić nurtujące ich trudności w relacji z dzieckiem, poszerzać swoją wiedzę dotyczącą jego rozwoju, zrozumienia świata,  potrzeb i emocji. W ramach oferty proponowane są konsultacje indywidualne, czasem wspólne dla obydwojga rodziców. Średnio z pomocy psychologa korzysta 120 rodziców rocznie.\nPomoc psychologiczna ukierunkowana na pracę z dziećmi realizowana jest przy współpracy z ich rodzicami/opiekunami. Psycholog omawia z rodzicem  przebieg  rozwoju dziecka, jego sytuację rodzinną, szkolną, rówieśniczą, zasoby oraz trudności. Konsultacja z rodzicem obejmuje również obszar psychoedukacji i poradnictwa w zakresie kwestii opiekuńczo-wychowawczych. Rodzice są często motywowani do podjęcia własnej pracy psychologicznej w formie indywidualnej bądź grupowej, odbycia warsztatów umiejętności wychowawczych lub wzięcia udziału w innych formach o charakterze edukacyjnym dla osób dorosłych. Poznanie funkcjonowania dziecka odbywa się zarówno w trakcie jego rozmowy z psychologiem, jak też zabawy i pracy. W określonych sytuacjach ustalane są cele do kontynuacji pracy bądź wskazywane są inne podmioty udzielające specjalistycznej pomocy. Wskazania takie dotyczą najczęściej spraw, w których dziecko ma niestabilną sytuację domową (np. w rodzinie występuje przemoc, uzależnienia, konflikt okołorozwodowy) i wymaga wsparcia osoby dorosłej w odbarczeniu z poczucia winy, budowaniu poczucia własnej wartości, pomocy w rozpoznawaniu własnych emocji i potrzeb, rozwijaniu akceptowalnych społecznie strategii radzenia sobie. Średnio z pomocy psychologa dziecięcego korzysta 100 rodziców oraz 60 dzieci rocznie.\nPraca socjalna z rodzicami biologicznymi, których dzieci przebywają w pieczy zastępczej ma na celu udzielenie wsparcia w stworzeniu warunków umożliwiających powrót dzieci przebywających w instytucjonalnych i rodzinnych formach pieczy zastępczej do domu rodzinnego, budowaniu i pogłębieniu więzi z dzieckiem, także w sytuacji, gdy nie jest możliwe przejęcie nad nim opieki. Prowadzona jest w formule interdyscyplinarnej współpracy specjalistów - zespoły okresowej oceny zasadności pobytu w pieczy zastępczej, czy udział w grupach diagnostyczno-pomocowych w procedurze „Niebieskie Karty”, systematyczny kontakt z koordynatorami pieczy zastępczej, wychowawcami placówek opiekuńczo-wychowawczych, przedstawicielami sądów i organizacjami pozarządowymi. Pracownicy socjalni realizujący działania  w tym obszarze udzielają poradnictwa rodzinnego, wsparcia w ustabilizowaniu sytuacji zdrowotnej,  w kontaktach z personelem placówki, w której przebywa dziecko, w podejmowanych działaniach prawnych,  ustabilizowaniu sytuacji zawodowej i mieszkaniowej. Współpracują z innymi podmiotami pracującymi na rzecz dziecka i rodziny. Zachęcają rodziców do korzystania z oferty w zakresie wzmacniania kompetencji i umiejętności wychowawczych. Średnio  działaniami w tym zakresie jest objętych 100 rodzin rocznie.\nOd kilkunastu lat w OPS Wola realizowany jest program dla kobiet w ciąży i po porodzie, opiekujących się dzieckiem do ukończenia przez nie 1 roku życia p.n „Odpowiedzialna mama”. Adresowany jest do kobiet wywodzących się z rodzin dysfunkcyjnych, młodych, najczęściej samotnych i niedojrzałych, niesprawnych intelektualnie, bezradnych, pozostających bez wsparcia rodzinnego i społecznego, z rodzin z problemami alkoholowymi, narkotykowymi, przemocy.\nDziałania podejmowane w ramach programu mają na celu przygotowanie kobiety i członków całej rodziny do nadchodzącej zmiany, edukację zdrowotną, pielęgnacyjną, opiekuńczą, wychowawczą, uwrażliwienie na potrzeby niemowlęcia i ich rozumienie oraz profilaktykę przemocy. Koncentrują się na kobiecie i urodzonym dziecku, ale w polu zainteresowania są wszyscy członkowie rodziny, a w szczególności dzieci, nie tylko noworodki i niemowlęta. Spotkania odbywają się w częstotliwości od dwóch do czterech razy w miesiącu, w zależności od potrzeb rodziny, w miejscu jej zamieszkania. Średnio programem jest objętych około 30 rodzin rocznie.\nRodziny przeżywające trudności opiekuńczo  otrzymują wsparcie asystenta rodziny.\nGłówną przyczyną trudności opiekuńczo - wychowawczych są zaburzone więzi i relacje pomiędzy członkami rodziny, konflikty zaburzające proces wychowania, trudności w zaspokojeniu potrzeb biologicznych, psychicznych i kulturalnych, zły stan zdrowia psychicznego i fizycznego, uzależnienia, przemoc, niepełnosprawność, w tym intelektualna i fizyczna oraz zaburzenia rozwojowe dzieci.\nZadaniem asystenta jest pomoc rodzinie przeżywającej trudności w opiekowaniu się i wychowywaniu dzieci, wsparcie w prawidłowym wypełnianiu funkcji opiekuńczo-wychowawczej oraz praca z rodzicami biologicznymi w sytuacji czasowego umieszczenia dziecka w pieczy zastępczej, wówczas zadaniem asystenta rodziny jest działanie na rzecz powrotu dziecka do rodziny biologicznej. Asystent nie wyręcza lecz towarzyszy rodzinie w realizacji działań mających na celu poprawę jej funkcjonowania społecznego. Asystenci pracują w zadaniowym czasie pracy, co pozwala na dostosowanie realizacji działań do potrzeb rodziny.   Średnio z ich pomocy korzysta 130 rodzin rocznie.\nUsługi opiekuńcze dla rodzin z dziećmi polegają na pomocy rodzinom znajdującym się w szczególnie trudnej sytuacji życiowej w zaprowadzaniu i przyprowadzaniu dzieci do placówek wychowawczych, oświatowych, zdrowotnych, jak też opiece nad dziećmi, w czasie choroby rodzica, podczas podróżowania licznej rodziny po mieście lub gdy rodzice musieli wyjść z domu w celu załatwienia spraw. Pomoc ta jest kierowana do rodzin jako jeden z elementów planu długofalowej pracy z rodziną znajdującej się w wyjątkowo trudnej sytuacji życiowej np. rodziny wielodzietne, rodzice lub dzieci niepełnosprawne lub też osób nie mogących pogodzić pracy z opieką nad dziećmi, co uniemożliwiało ich aktywizację zawodową. Średnio z tej formy pomocy korzysta 15 rodzin rocznie.\nWarsztaty Umiejętności Wychowawczych prowadzone są w celu nabycia przez uczestniczących w nich rodziców umiejętności lepszego rozumienia siebie i dziecka - rozpoznawania i wyrażania przeżywanych emocji i potrzeb, komunikowania się z dzieckiem w oparciu o zasadę zaufania i współpracy, stawiania granic z poszanowaniem jego godności,  radzenia sobie z konfliktami i trudnymi sytuacjami, pomocy w rozwoju pozytywnego i realistycznego obrazu siebie, swoich możliwości i zdolności, zmiany niepożądanych lub nieodpowiednich zachowań dziecka bez stosowania przemocy. W każdym roku przeprowadzane są dwa cykle zajęć, składające się z 10-ciu dwugodzinnych spotkań, poprzedzonych indywidualną konsultacją. By umożliwić uczestnictwo w zajęciach tym rodzicom, którzy na zajęcia muszą przyjść z dziećmi, zapewniona jest opieka realizowana przez osoby skierowane do pracy na podstawie umowy zawartej przez OPS z zewnętrznym wykonawcą. Średnio  w warsztatach bierze udział około 30 rodziców rocznie.\nWarsztaty pn. \"Być Ojcem\" są  autorskim programem, powstałym w oparciu o analizę problemów, związanych z pełnieniem roli ojca. Mają  charakter zamkniętej grupy spotkaniowej, adresowanej do ojców zainteresowanych rozwojem i wzmocnieniem w pełnieniu swojej roli rodzicielskiej, ale również do tych, którzy w roli ojca odczuwają zagubienie i niepewność, którzy nie otrzymali od swoich często nieobecnych ojców dobrego wzorca rodzica. Celem warsztatów jest uświadomienie ojcom jak ważną rolę pełnią w życiu dziecka, jego wychowaniu i rozwoju, udzielenie im wsparcia w odkrywaniu własnego potencjału oraz dostarczenie wiedzy i umiejętności dotyczących budowania bliskich relacji opartych na wzajemnym szacunku i godności. Warsztaty realizowane są w dwóch cyklach w roku. Jeden cykl zajęć składał się z 8 dwugodzinnych spotkań, poprzedzonych indywidualną konsultacją.\nŚrednio  w warsztatach bierze udział około 30 ojców rocznie.\nKlub „RODZINA na 102” w  ramach, którego realizowane są spotkania otwarte dla rodziców i małych dzieci w wieku od 0,5 do 5 lat.\nZajęcia mają na celu rozwój integracji sensorycznej, czyli wspieranie układu nerwowego, kształtowanie świadomości ciała oraz naukę koncentracji i pracy w grupie, co wpływa na lepsze poznawanie świata i szybszą adaptację dzieci do otoczenia.\nPodczas takich zajęć uczestnicy podejmują różnorodne aktywności, które umożliwiają dzieciom poznawanie nowych faktur, kształtów, zapachów i materiałów. W czasie zajęć zrealizowane są takie aktywności jak: malowanie palcami, ścieżki sensoryczne, tworzenie mas plastycznych, zabawa pisakiem kinetycznym, szukanie przedmiotów, rozpoznawanie zapachów, wprowadzenie podstawowych metod relaksacji, granie na instrumentach, tor przeszkód, zabawy ruchowe. Ponadto rodzice mają możliwość wymiany swoich doświadczeń oraz spostrzeżeń w obszarze rozwoju swoich dzieci.\nW ciągu roku odbywa się około 25 spotkań, w których mogą uczestniczyć wszyscy mieszkańcy dzielnicy Wola. Grupa ma charakter otwarty.\nKorzystają z nich niepracujący rodzice, których dzieci nie uczęszczają do placówek opiekuńczych lub edukacyjnych.\nŚrednio w spotkaniach bierze udział około 20 opiekunów i 30 dzieci.\nPodczas tych zajęć rodzice zgłaszają potrzeby w zakresie tematyki kolejnych spotkań.\nProwadzący odpowiadają na potrzeby uczestników, biorą pod uwagę propozycje tematów spotkań, które zgłaszają rodzice np. na ich prośbę były zorganizowane dodatkowe zajęcia z pielęgniarką w zakresie udzielania pierwszej pomocy przedmedycznej dzieciom.\nOśrodek Pomocy Społecznej  w okresie od września 2024 r. do września 2026 r.  realizował projekt p.n. „Siła w rodzinie na Woli”  w partnerstwie z Oddziałem Terenowym Towarzystwa Rozwijania Aktywności Dzieci „Szansa”, dofinansowany z Europejskiego Funduszu Społecznego Plus. Celem projektu było zaktywizowanie społeczne rodzin wymagających wsparcia i zagrożonych wykluczeniem społecznym zgodnie z art. 7 ustawy o pomocy społecznej.\nW ramach projektu realizowana była asysta rodzinna. Zatrudniono dodatkowo dwóch asystentów oraz jednego oddelegowano.  Ponadto realizowano specjalistyczne usługi społeczne dla rodzin z dziećmi.\nRealizatorami byli pracownicy z Towarzystwa Rozwijania Aktywności Dzieci „Szansa, którzy prowadzili zajęcia dla dzieci z wczesnego wspomagania rozwoju z elementami sensorycznymi oraz wspomagające ich  rozwój społeczny. Ponadto prowadzili grupę wsparcia dla rodziców, indywidulane konsultacje psychologiczne oraz wspólne działania dla rodziców z dziećmi mające na celu poprawę relacji rodzinnych i zacieśnieni więzi.\nZe względu na powodzenie działań OPS planuje kontynuować projekt od stycznia 2027 r. przez kolejne dwa lata. Oprócz asysty i specjalistycznych usługi społecznych dla rodzin z dziećmi, nowa formą wsparcia rodzin  będzie trener prowadzenia gospodarstwa domowego . Obecnie od początku września trwa pilotaż realizacji tego zadania, które ma na celu  trenowanie podstawowych umiejętności życiowych w zakresie prowadzenia gospodarstwa domowego oraz umiejętności społecznych wśród rodzin objętych wsparciem pracowników Ośrodka Pomocy Społecznej Dzielnicy Wola z orzeczoną niepełnosprawnością intelektualną lub wykazujących poziom poznawczy charakterystyczny dla tej grupy.\nDo głównych zadań osoby zatrudnionej na tym  stanowisku należy nauka przygotowywania posiłków, towarzyszenie przy robieniu zakupów - wybór potrzebnych artykułów spożywczych, chemii gospodarczej, odzieży i przyborów szkolnych dla dzieci,  trening budżetowy, nauka sprzątania lokalu, prania, towarzyszenie podczas wizyt w urzędach, przychodniach zdrowia, banku.\nOśrodek Pomocy Społecznej informuje o swoich działaniach poprzez prezentację oferty na stronie internetowej, w składanych corocznie sprawozdaniach  oraz dystrybuując ulotki informacyjne podczas wydarzeń kierowanych do mieszkańców dzielnicy. Oferta prezentowana jest również na fanpage Klubu „Rodzina na 102” poprzez portal internetowy Facebook, gdzie zamieszczane są  informacje o kolejnych spotkaniach i atrakcjach przygotowanych dla rodziców i dzieci.",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bfcf19a1a685",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o ofertę zajęć, warsztatów i spotkań dla młodych mam oraz ich małych dzieci na terenie Dzielnicy Wola, w tym o sposoby promocji tej oferty, zainteresowanie uczestnictwem oraz plany rozwoju nowych form wsparcia.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wola informuje, że w 2026 roku realizowany jest projekt „Rodzinnie na Woli – edycja 2” przez Fundację Rozwoju Rodziny RoRo, obejmujący cykliczne warsztaty, spotkania i zajęcia dla rodziców z dziećmi. Promocja odbywa się poprzez stronę internetową, plakaty, media społecznościowe, newsletter oraz lokalne gazety. W okresie od marca do lipca 2026 w zajęciach uczestniczyło 101 dorosłych i 76 dzieci. Planowany jest konkurs na prowadzenie wsparcia grupowego dla rodziców/opiekunów małych dzieci w 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16211,7 +16340,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "piatkowska-jolanta-marianna-interpelacja-nr-879",
-"updated": "2026-12-20T09:31:45",
+"updated": "2027-01-02T10:14:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+879+Radna+Jolanta+Pi%C4%85tkowska.pdf/54dbc39e-1d5b-b756-cc96-05c30cced358?t=1789457126468",
 "pdf_pismo_nazwa": "Interpelacja+879+Radna+Jolanta+Piątkowska.pdf",
@@ -16230,16 +16359,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.83,
 "tresc_odpowiedzi": "Warszawa, 17 września 2026 r.\n\nZnak sprawy: UD-XVII-ZORIL.0003.8.2026\nRPW/37579/2026\n\nWpłynęło do ZORIL 21.09.2026\nPani Aleksandra Kozłowska - Wojtasik\nRadna Dzielnicy Wola\nPani Jolanta Piątkowska\nRadna Dzielnicy Wola\nza pośrednictwem Wydziału Obsługi Rady i Inicjatyw Lokalnych w/m\n\nDotyczy: interpelacji Pań Aleksandry Kozłowskiej-Wojtasik i Jolanty Piątkowskiej nr 879/14/2026\n\nOdpowiadając na interpelację Pań w sprawie oferty zajęć dla młodych mam i ich dzieci na terenie Dzielnicy Wola m.st. Warszawy informuję:\nAd. 1\nDostrzegając konieczność wspierania rodziców i opiekunów, w tym rodziców i opiekunów młodych mam małych dzieci, Zarząd Dzielnicy Wola corocznie ogłasza konkurs na udzielanie wsparcia tej grupie odbiorców.\nW 2026, Fundacja Rozwoju Rodziny RoRo, w ramach umowy o realizację zadania publicznego o którym mowa w art. 16 ust. 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie nr WOL/WSZ-B/VI/3/10-23-341-2026, realizuje ofertę: „Rodzinnie na Woli – edycja 2”.\nSpis zajęć realizowanych w 2026 w r. w ramach działania „Rodzinnie na Woli – edycja 2”, znajduje się w załączniku nr 1.\nInformacje o ofercie realizowanej w ramach działań Ośrodek Pomocy Społecznej Dzielnicy Wola m.st. Warszawy znajdują się w załączniku nr 2.\nAd 2.\nPromocja Działania „Rodzinnie na Woli – edycja 2” opiera się na działaniach podejmowanych przez realizatora w szczególności poprzez:\n- stworzenie podstrony dedykowanej zajęciom na Woli z aktywnymi linkami do zapisów https://fundacjaroro.org/rnw/\n- przygotowanie graficzne, wydruk, wysyłka oraz dystrybucja 30 sztuk plakatów promujących projekt\nplakaty zostały przekazane min. do Urzędu Dzielnicy Wola, szkół podstawowych,  przedszkoli, Wolskiego Centrum Kultury.\n- promowanie działań na FB Fundacji ale też wyszukiwanie grup na FB skierowanych do mieszkańców Woli oraz rodziców i umieszczanie na tych grupach\nDodatkowo Dzielnica Wola zamieściła na stronie https://wola.um.warszawa.pl  informacje o projekcie „Rodzinnie na Woli – edycja 2”. Informacja jest uaktualniana wraz ze startem rekrutacji na poszczególne zajęcia.\nWydział Spraw Społecznych i Zdrowia dla Dzielnicy Wola zamieszcza regularnie w swoim newsletterze informacje o rozpoczynaniu rekrutacji na zajęcia. Newsletter dociera do ok 300 odbiorców: instytucji, organizacji i mieszkańców.\nInformacja o programie została też zamieszczona w KURIERZE WOLSKIM nr 221/522, z 6 lipca 2026 roku.\nAd 4\nW okresie od 1 marca o 31 lipca br.  w projekcie „Rodzinnie na Woli – edycja 2” w zajęciach dla dorosłych wzięło udział 101 osób (na zaplanowanych na cały rok min. 240 osób;) a w zajęciach dla dzieci wraz z rodzicami/opiekunami wzięło udział 76 dzieci oraz 76 dorosłych (na zaplanowanych do grudnia min. 120 dzieci i tyle samo towarzyszących dorosłych)\nAd 5\nWydział Spraw Społecznych i Zdrowia planuje zaproponować Zarządowi Dzielnicy Wola ogłoszenie w 2027 roku otwartego konkursu ofert na prowadzenie wsparcia grupowego dla rodziców/opiekunów małych dzieci.\nObecnie trwają prace przygotowawcze do przygotowania ogłoszenia otwartego konkursu, przyjęto szeroki katalog przykładowych form wsparcia i tematyki. Na obecnym etapie proponowany zakres obejmuje:\n\nPreferowane sposoby realizacji:\njednorazowe i cykliczne spotkania psychoedukacyjne, grupy wsparcia dla rodzin/rodziców/opiekunów\nwarsztaty umiejętności wychowawczych, kompetencji osobistych i społecznych, powiększających wiedzę w zakresie psychologii i pedagogiki, umożliwiające wymianę doświadczeń uczestników\ncykliczne zajęcia ogólnorozwojowe dla dzieci z rodzicami/opiekunami.\nPrzykładowy zakres tematyczny warsztatów:\npojawienie się dziecka w rodzinie,\npotrzeby dziecka na poszczególnych etapach rozwojowych i sposoby ich zaspokajania, uczucia rodzica/opiekuna/bliskiego i dziecka,\nstawianie granic,\nzachęcanie do samodzielności,\nwychowanie bez przemocy,\numiejętności radzenia sobie ze stresem, własną złością, konfliktami w rodzinie, godzeniem wielu obowiązków (np. treningi relaksacyjne),\ndbanie o siebie i związek,\ninne umiejętności wychowawcze, społeczne i komunikacyjne,\npielęgnowanie relacji z dziećmi,\nwaga i rola zabawy w rozwoju dziecka i dla jego zdrowia psychicznego,\nzagrożenia ze strony urządzeń multimedialnych dla prawidłowego rozwoju małego dziecka,\npraca z dzieckiem, aby nauczyć je komunikowania się,\njak współpracować, wspierać się, jak wspólnie działać – działania integracyjne dla społeczności rodziców.\n\nOsoba do kontaktu: Renata Socha , podinspektor w Wydziale Spraw Społecznych i Zdrowia Urzędu Dzielnicy Wola m.st. Warszawy (nr tel. 22 443-57-50, e-mail: rsocha@um.warszawa.pl, ul. Żelazna 99, 01-017 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, AE:PL-91593-27775-SARRD-35 ).\n\n/-/Wojciech Lesiuk\nZastępca Burmistrza Dzielnicy Wola m.st. Warszawy\n\nZałącznik:\nSpis zajęć realizowanych w 2026 r. ramach działania „Rodzinnie na Woli – edycja 2”.\nInformacje o ofercie realizowanej w ramach działań Ośrodek Pomocy Społecznej Dzielnicy Wola m.st. Warszawy z 17 września 2026 r.\n\nZałącznik 1\nRodzinnie na Woli – edycja 2\nDziałania prowadzone w edycji wiosennej 2026:\nCYKLE WARSZTATOWE DLA RODZICÓW/OPIEKUNÓW:\n„Dialog z nastolatkiem. Jak tworzyć warunki do otwartości?” – cykl warsztatów dla rodziców/opiekunów nastolatków.  \n„Złość, wstyd, poczucie winy. Jak regulować trudne emocje i rozmawiać z większym spokojem” – cykl warsztatów dla rodziców/opiekunów.  \n„Atlas emocji nastolatków. Jak towarzyszyć w przeżyciach i trudnościach? – cykl warsztatów dla rodziców/opiekunów nastolatków.  \n„Cykl o złości” – cykl warsztatów dla rodziców/opiekunów.  \n„Komunikacja w rodzinie w oparciu o NVC” – cykl warsztatów dla rodziców/opiekunów dzieci wczesnoszkolnych. \n„Dialog z dziećmi. Jak tworzyć warunki do otwartości?” – cykl warsztatów dla rodziców/opiekunów dzieci wczesnoszkolnych. \nSPOTKANIA JEDNORAZOWE\n„Od dziecięcego „nie” do dziecięcego „tak” – o zapraszaniu dzieci do współpracy” – warsztaty dla rodziców/opiekunów dzieci przedszkolnych i wczesnoszkolnych. \n „Jestem ok taki jaki jestem. Jak wspierać poczucie własnej wartości dziecka?” – warsztaty dla rodziców/opiekunów. \n„O trudnych literkach i cyferkach. Jak wspierać dziecko, które doświadcza trudności w uczeniu się?” – warsztaty dla rodziców/opiekunów dzieci przedszkolnych i wczesnoszkolnych.\nRODZINNE ZAJĘCIA (DLA DZIECI Z RODZICAMI/OPIEKUNAMI/BLISKIMI)\n„Rusz głową – metody efektywnej nauki”: Cykl 4 warsztatów dla dzieci w wieku 10-14 lat z opiekunami.\n„Rusz głową – metody efektywnej nauki”: Cykl 4 warsztatów dla dzieci w wieku 10-14 lat z opiekunami. \n„Domowy plac zabaw” – Cykl spotkań dla dzieci w wieku 0,5-2 lata z opiekunami. \n„Domowy plac zabaw” – Cykl spotkań dla dzieci w wieku 2-3 lata z opiekunami.\n„Gry matematyczne” – Cykl zajęć dla dzieci w wieku 5-6 lat z opiekunami.  \n„Gry matematyczne” – Cykl zajęć dla dzieci w wieku 7-9 lat z opiekunami.  \n„Rodzinna pracownia” - Cykl zajęć dla dzieci w wieku 3-6 lat z opiekunami.\n\nDziałania prowadzone w edycji jesiennej 2026\nCYKLE WARSZTATOWE DLA RODZICÓW/OPIEKUNÓW:\n„Antywypaleniowo – jak odzyskać siłę i kontakt ze sobą”; 3 terminy spotkań.\n„Być rodzicem nastolatka – 5 spotkań o relacji, granicach i komunikacji.\n„Depresja u nastolatków”; 2 terminy spotkań.\n„Rodzina pełna empatii”; 3 terminy spotkań.\n„Budowanie odwagi w dziecku”; 2 terminy spotkań.\n„Przemoc rówieśnicza”; 2 terminy spotkań.\n„Jak budować siebie jako rodzica, kiedy samemu nie dostało się bezpiecznego wzorca rodzicielstwa?”; 2 terminy spotkań.\n„Stres – systematyczny trening redukcji stresu”; 4 terminy spotkań. \nJEDNORAZOWE ZAJĘCIA DLA RODZICÓW/OPIEKUNÓW:\n„Nie mogę się skupić – o dobrej organizacji wokół koncentracji”.\n„Nie, bo nie – upór, bunt czy potrzeba autonomii?”.\n„Emocje w rodzicielstwie” – warsztaty dla rodziców/opiekunów.\n„Jeszcze nie umiem – jak wspierać dziecko w radzeniu siebie z niepowodzeniem” – warsztaty dla rodziców/opiekunów.\n„Kiedy pojawia się lęk – jak pomagać sobie i dziecku”. \nRODZINNE ZAJĘCIA (DLA DZIECI Z RODZICAMI/OPIEKUNAMI)\nCykl 5 spotkań dla dzieci w wieku 5-6 lat „Gry matematyczne”.\nCykl 5 spotkań dla dzieci w wieku 7-9 lat „Gry matematyczne”.\nCykl 4 spotkań dla dzieci w wieku 7-12 lat „Eksperymenty na Chłodnej”.\nCykl 4 spotkań dla dzieci w wieku 7-12 lat „Eksperymenty na Chłodnej.\nCykl 5 spotkań dla dzieci w wieku 0,5-2 lata „Domowy plac zabaw”.\nCykl 5 spotkań dla dzieci w wieku 2-3 lata „Domowy plac zabaw”.\nCykl 5 spotkań dla dzieci w wieku 3-6 lat „Rodzinna pracownia”.\n\nZałącznik nr. 2\n\nInformacje o ofercie realizowanej w ramach działań Ośrodek Pomocy Społecznej Dzielnicy Wola m.st. Warszawy\n\nOśrodek Pomocy Społecznej Dzielnicy Wola m.st. Warszawy w odpowiedzi na zapytanie przesłane drogą e-mailową w dniu 10.09.b.r. informuje, że prowadzi szerokie formy wsparcia w formie indywidualnej i grupowej, celem wspierania rodzin w prawidłowym realizowaniu przez nie funkcji opiekuńczo-wychowawczej,  .\nPracownicy Ośrodka realizują działania diagnostyczne w obszarze rozpoznawania trudności opiekuńczo-wychowawczych,  udzielając  wsparcia, poprzedzonego analizą sytuacji i środowiska rodzinnego oraz przyczyn kryzysu, przeciwdziałaniu marginalizacji i degradacji społecznej w środowiskach rodzinnych, w których zagrożone jest dobro dziecka. Rodziny, w których podejmują tego typu czynności, najczęściej  borykają się z problemem uzależnienia od substancji psychoaktywnych, konfliktów okołorozwodowych, ciężkiej choroby somatycznej lub choroby psychicznej, niepełnosprawności intelektualnej, a także wielopokoleniowej bezradności, bierności i roszczeniowości. Pracownicy realizujący zadania w tym zakresie udzielają poradnictwa, zapoznają rodziców z ofertą OPS i innych podmiotów realizujących działania  w tym obszarze. Organizują i współprowadzą działania interwencyjne w rodzinach, gdzie zagrożone jest bezpieczeństwo i dobro dzieci. Współpracują z kuratorami sądowymi, Wydziałem ds. Nieletnich i Patologii w zakresie działań interwencyjnych i monitorujących na rzecz rodzin z dziećmi, Komisją Rozwiązywania Problemów Alkoholowych - Dzielnicowym Zespołem Wola, placówkami oświatowymi, Poradniami Psychologiczno - Pedagogicznymi, organizacjami pozarządowymi i placówkami wsparcia dziennego działającymi na terenie Dzielnicy Wola. Uczestniczą w rozprawach sądowych w charakterze świadka. Średnio  działaniami w tym zakresie jest objętych 250 rodzin rocznie.\nPomoc psychologiczna dla osób dorosłych adresowana jest  do  rodziców, doświadczających trudności opiekuńczo-wychowawczych oraz  tych, którzy chcą pracować nad pogłębieniem swoich kompetencji rodzicielskich,  omówić nurtujące ich trudności w relacji z dzieckiem, poszerzać swoją wiedzę dotyczącą jego rozwoju, zrozumienia świata,  potrzeb i emocji. W ramach oferty proponowane są konsultacje indywidualne, czasem wspólne dla obydwojga rodziców. Średnio z pomocy psychologa korzysta 120 rodziców rocznie.\nPomoc psychologiczna ukierunkowana na pracę z dziećmi realizowana jest przy współpracy z ich rodzicami/opiekunami. Psycholog omawia z rodzicem  przebieg  rozwoju dziecka, jego sytuację rodzinną, szkolną, rówieśniczą, zasoby oraz trudności. Konsultacja z rodzicem obejmuje również obszar psychoedukacji i poradnictwa w zakresie kwestii opiekuńczo-wychowawczych. Rodzice są często motywowani do podjęcia własnej pracy psychologicznej w formie indywidualnej bądź grupowej, odbycia warsztatów umiejętności wychowawczych lub wzięcia udziału w innych formach o charakterze edukacyjnym dla osób dorosłych. Poznanie funkcjonowania dziecka odbywa się zarówno w trakcie jego rozmowy z psychologiem, jak też zabawy i pracy. W określonych sytuacjach ustalane są cele do kontynuacji pracy bądź wskazywane są inne podmioty udzielające specjalistycznej pomocy. Wskazania takie dotyczą najczęściej spraw, w których dziecko ma niestabilną sytuację domową (np. w rodzinie występuje przemoc, uzależnienia, konflikt okołorozwodowy) i wymaga wsparcia osoby dorosłej w odbarczeniu z poczucia winy, budowaniu poczucia własnej wartości, pomocy w rozpoznawaniu własnych emocji i potrzeb, rozwijaniu akceptowalnych społecznie strategii radzenia sobie. Średnio z pomocy psychologa dziecięcego korzysta 100 rodziców oraz 60 dzieci rocznie.\nPraca socjalna z rodzicami biologicznymi, których dzieci przebywają w pieczy zastępczej ma na celu udzielenie wsparcia w stworzeniu warunków umożliwiających powrót dzieci przebywających w instytucjonalnych i rodzinnych formach pieczy zastępczej do domu rodzinnego, budowaniu i pogłębieniu więzi z dzieckiem, także w sytuacji, gdy nie jest możliwe przejęcie nad nim opieki. Prowadzona jest w formule interdyscyplinarnej współpracy specjalistów - zespoły okresowej oceny zasadności pobytu w pieczy zastępczej, czy udział w grupach diagnostyczno-pomocowych w procedurze „Niebieskie Karty”, systematyczny kontakt z koordynatorami pieczy zastępczej, wychowawcami placówek opiekuńczo-wychowawczych, przedstawicielami sądów i organizacjami pozarządowymi. Pracownicy socjalni realizujący działania  w tym obszarze udzielają poradnictwa rodzinnego, wsparcia w ustabilizowaniu sytuacji zdrowotnej,  w kontaktach z personelem placówki, w której przebywa dziecko, w podejmowanych działaniach prawnych,  ustabilizowaniu sytuacji zawodowej i mieszkaniowej. Współpracują z innymi podmiotami pracującymi na rzecz dziecka i rodziny. Zachęcają rodziców do korzystania z oferty w zakresie wzmacniania kompetencji i umiejętności wychowawczych. Średnio  działaniami w tym zakresie jest objętych 100 rodzin rocznie.\nOd kilkunastu lat w OPS Wola realizowany jest program dla kobiet w ciąży i po porodzie, opiekujących się dzieckiem do ukończenia przez nie 1 roku życia p.n „Odpowiedzialna mama”. Adresowany jest do kobiet wywodzących się z rodzin dysfunkcyjnych, młodych, najczęściej samotnych i niedojrzałych, niesprawnych intelektualnie, bezradnych, pozostających bez wsparcia rodzinnego i społecznego, z rodzin z problemami alkoholowymi, narkotykowymi, przemocy.\nDziałania podejmowane w ramach programu mają na celu przygotowanie kobiety i członków całej rodziny do nadchodzącej zmiany, edukację zdrowotną, pielęgnacyjną, opiekuńczą, wychowawczą, uwrażliwienie na potrzeby niemowlęcia i ich rozumienie oraz profilaktykę przemocy. Koncentrują się na kobiecie i urodzonym dziecku, ale w polu zainteresowania są wszyscy członkowie rodziny, a w szczególności dzieci, nie tylko noworodki i niemowlęta. Spotkania odbywają się w częstotliwości od dwóch do czterech razy w miesiącu, w zależności od potrzeb rodziny, w miejscu jej zamieszkania. Średnio programem jest objętych około 30 rodzin rocznie.\nRodziny przeżywające trudności opiekuńczo  otrzymują wsparcie asystenta rodziny.\nGłówną przyczyną trudności opiekuńczo - wychowawczych są zaburzone więzi i relacje pomiędzy członkami rodziny, konflikty zaburzające proces wychowania, trudności w zaspokojeniu potrzeb biologicznych, psychicznych i kulturalnych, zły stan zdrowia psychicznego i fizycznego, uzależnienia, przemoc, niepełnosprawność, w tym intelektualna i fizyczna oraz zaburzenia rozwojowe dzieci.\nZadaniem asystenta jest pomoc rodzinie przeżywającej trudności w opiekowaniu się i wychowywaniu dzieci, wsparcie w prawidłowym wypełnianiu funkcji opiekuńczo-wychowawczej oraz praca z rodzicami biologicznymi w sytuacji czasowego umieszczenia dziecka w pieczy zastępczej, wówczas zadaniem asystenta rodziny jest działanie na rzecz powrotu dziecka do rodziny biologicznej. Asystent nie wyręcza lecz towarzyszy rodzinie w realizacji działań mających na celu poprawę jej funkcjonowania społecznego. Asystenci pracują w zadaniowym czasie pracy, co pozwala na dostosowanie realizacji działań do potrzeb rodziny.   Średnio z ich pomocy korzysta 130 rodzin rocznie.\nUsługi opiekuńcze dla rodzin z dziećmi polegają na pomocy rodzinom znajdującym się w szczególnie trudnej sytuacji życiowej w zaprowadzaniu i przyprowadzaniu dzieci do placówek wychowawczych, oświatowych, zdrowotnych, jak też opiece nad dziećmi, w czasie choroby rodzica, podczas podróżowania licznej rodziny po mieście lub gdy rodzice musieli wyjść z domu w celu załatwienia spraw. Pomoc ta jest kierowana do rodzin jako jeden z elementów planu długofalowej pracy z rodziną znajdującej się w wyjątkowo trudnej sytuacji życiowej np. rodziny wielodzietne, rodzice lub dzieci niepełnosprawne lub też osób nie mogących pogodzić pracy z opieką nad dziećmi, co uniemożliwiało ich aktywizację zawodową. Średnio z tej formy pomocy korzysta 15 rodzin rocznie.\nWarsztaty Umiejętności Wychowawczych prowadzone są w celu nabycia przez uczestniczących w nich rodziców umiejętności lepszego rozumienia siebie i dziecka - rozpoznawania i wyrażania przeżywanych emocji i potrzeb, komunikowania się z dzieckiem w oparciu o zasadę zaufania i współpracy, stawiania granic z poszanowaniem jego godności,  radzenia sobie z konfliktami i trudnymi sytuacjami, pomocy w rozwoju pozytywnego i realistycznego obrazu siebie, swoich możliwości i zdolności, zmiany niepożądanych lub nieodpowiednich zachowań dziecka bez stosowania przemocy. W każdym roku przeprowadzane są dwa cykle zajęć, składające się z 10-ciu dwugodzinnych spotkań, poprzedzonych indywidualną konsultacją. By umożliwić uczestnictwo w zajęciach tym rodzicom, którzy na zajęcia muszą przyjść z dziećmi, zapewniona jest opieka realizowana przez osoby skierowane do pracy na podstawie umowy zawartej przez OPS z zewnętrznym wykonawcą. Średnio  w warsztatach bierze udział około 30 rodziców rocznie.\nWarsztaty pn. \"Być Ojcem\" są  autorskim programem, powstałym w oparciu o analizę problemów, związanych z pełnieniem roli ojca. Mają  charakter zamkniętej grupy spotkaniowej, adresowanej do ojców zainteresowanych rozwojem i wzmocnieniem w pełnieniu swojej roli rodzicielskiej, ale również do tych, którzy w roli ojca odczuwają zagubienie i niepewność, którzy nie otrzymali od swoich często nieobecnych ojców dobrego wzorca rodzica. Celem warsztatów jest uświadomienie ojcom jak ważną rolę pełnią w życiu dziecka, jego wychowaniu i rozwoju, udzielenie im wsparcia w odkrywaniu własnego potencjału oraz dostarczenie wiedzy i umiejętności dotyczących budowania bliskich relacji opartych na wzajemnym szacunku i godności. Warsztaty realizowane są w dwóch cyklach w roku. Jeden cykl zajęć składał się z 8 dwugodzinnych spotkań, poprzedzonych indywidualną konsultacją.\nŚrednio  w warsztatach bierze udział około 30 ojców rocznie.\nKlub „RODZINA na 102” w  ramach, którego realizowane są spotkania otwarte dla rodziców i małych dzieci w wieku od 0,5 do 5 lat.\nZajęcia mają na celu rozwój integracji sensorycznej, czyli wspieranie układu nerwowego, kształtowanie świadomości ciała oraz naukę koncentracji i pracy w grupie, co wpływa na lepsze poznawanie świata i szybszą adaptację dzieci do otoczenia.\nPodczas takich zajęć uczestnicy podejmują różnorodne aktywności, które umożliwiają dzieciom poznawanie nowych faktur, kształtów, zapachów i materiałów. W czasie zajęć zrealizowane są takie aktywności jak: malowanie palcami, ścieżki sensoryczne, tworzenie mas plastycznych, zabawa pisakiem kinetycznym, szukanie przedmiotów, rozpoznawanie zapachów, wprowadzenie podstawowych metod relaksacji, granie na instrumentach, tor przeszkód, zabawy ruchowe. Ponadto rodzice mają możliwość wymiany swoich doświadczeń oraz spostrzeżeń w obszarze rozwoju swoich dzieci.\nW ciągu roku odbywa się około 25 spotkań, w których mogą uczestniczyć wszyscy mieszkańcy dzielnicy Wola. Grupa ma charakter otwarty.\nKorzystają z nich niepracujący rodzice, których dzieci nie uczęszczają do placówek opiekuńczych lub edukacyjnych.\nŚrednio w spotkaniach bierze udział około 20 opiekunów i 30 dzieci.\nPodczas tych zajęć rodzice zgłaszają potrzeby w zakresie tematyki kolejnych spotkań.\nProwadzący odpowiadają na potrzeby uczestników, biorą pod uwagę propozycje tematów spotkań, które zgłaszają rodzice np. na ich prośbę były zorganizowane dodatkowe zajęcia z pielęgniarką w zakresie udzielania pierwszej pomocy przedmedycznej dzieciom.\nOśrodek Pomocy Społecznej  w okresie od września 2024 r. do września 2026 r.  realizował projekt p.n. „Siła w rodzinie na Woli”  w partnerstwie z Oddziałem Terenowym Towarzystwa Rozwijania Aktywności Dzieci „Szansa”, dofinansowany z Europejskiego Funduszu Społecznego Plus. Celem projektu było zaktywizowanie społeczne rodzin wymagających wsparcia i zagrożonych wykluczeniem społecznym zgodnie z art. 7 ustawy o pomocy społecznej.\nW ramach projektu realizowana była asysta rodzinna. Zatrudniono dodatkowo dwóch asystentów oraz jednego oddelegowano.  Ponadto realizowano specjalistyczne usługi społeczne dla rodzin z dziećmi.\nRealizatorami byli pracownicy z Towarzystwa Rozwijania Aktywności Dzieci „Szansa, którzy prowadzili zajęcia dla dzieci z wczesnego wspomagania rozwoju z elementami sensorycznymi oraz wspomagające ich  rozwój społeczny. Ponadto prowadzili grupę wsparcia dla rodziców, indywidulane konsultacje psychologiczne oraz wspólne działania dla rodziców z dziećmi mające na celu poprawę relacji rodzinnych i zacieśnieni więzi.\nZe względu na powodzenie działań OPS planuje kontynuować projekt od stycznia 2027 r. przez kolejne dwa lata. Oprócz asysty i specjalistycznych usługi społecznych dla rodzin z dziećmi, nowa formą wsparcia rodzin  będzie trener prowadzenia gospodarstwa domowego . Obecnie od początku września trwa pilotaż realizacji tego zadania, które ma na celu  trenowanie podstawowych umiejętności życiowych w zakresie prowadzenia gospodarstwa domowego oraz umiejętności społecznych wśród rodzin objętych wsparciem pracowników Ośrodka Pomocy Społecznej Dzielnicy Wola z orzeczoną niepełnosprawnością intelektualną lub wykazujących poziom poznawczy charakterystyczny dla tej grupy.\nDo głównych zadań osoby zatrudnionej na tym  stanowisku należy nauka przygotowywania posiłków, towarzyszenie przy robieniu zakupów - wybór potrzebnych artykułów spożywczych, chemii gospodarczej, odzieży i przyborów szkolnych dla dzieci,  trening budżetowy, nauka sprzątania lokalu, prania, towarzyszenie podczas wizyt w urzędach, przychodniach zdrowia, banku.\nOśrodek Pomocy Społecznej informuje o swoich działaniach poprzez prezentację oferty na stronie internetowej, w składanych corocznie sprawozdaniach  oraz dystrybuując ulotki informacyjne podczas wydarzeń kierowanych do mieszkańców dzielnicy. Oferta prezentowana jest również na fanpage Klubu „Rodzina na 102” poprzez portal internetowy Facebook, gdzie zamieszczane są  informacje o kolejnych spotkaniach i atrakcjach przygotowanych dla rodziców i dzieci.",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bfcf19a1a685",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o ofertę zajęć, warsztatów i spotkań dla młodych mam oraz ich małych dzieci organizowanych lub finansowanych przez Dzielnicę Wola, sposoby informowania o nich mieszkańców oraz plany rozwoju takich inicjatyw.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wola informuje, że w 2026 roku realizowany jest projekt „Rodzinnie na Woli – edycja 2” przez Fundację Rozwoju Rodziny RoRo, obejmujący cykliczne warsztaty, spotkania i zajęcia dla rodziców z dziećmi. Oferta jest promowana poprzez stronę internetową, plakaty, media społecznościowe, newsletter oraz lokalną prasę. W okresie marzec–lipiec 2026 udział wzięło 101 dorosłych i 76 dzieci. Planowany jest konkurs na 2027 rok na prowadzenie grup wsparcia i warsztatów dla rodziców małych dzieci.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16251,7 +16392,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "piatkowska-jolanta-marianna-interpelacja-nr-878",
-"updated": "2027-01-01T07:14:27",
+"updated": "2027-01-02T10:14:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+878+Radna+Jolanta+Pi%C4%85tkowska.pdf/933351b3-66a5-4c31-67fd-c63d7cd13146?t=1789455917512",
 "pdf_pismo_nazwa": "Interpelacja+878+Radna+Jolanta+Piątkowska.pdf",
@@ -16263,19 +16404,42 @@
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 06.09.2026 16:12\r\nAutor: Aleksandra KOZŁOWSKA-WOJTASIK\r\n\r\nINTERPELACJA\r\nw sprawie poprawy stanu nawierzchni parkingu przy Poradni Psychologiczno-Pedagogicznej nr 2 przy ul.\r\nKarolkowej 53A\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nzwracamy się z interpelacją dotyczącą bardzo złego stanu nawierzchni parkingu znajdującego się przy Poradni\r\nPsychologiczno-Pedagogicznej nr 2 przy ul. Karolkowej 53A, a dokładnie na fragmencie pomiędzy budynkiem\r\nPoradni a nowo powstałym Skwerem Gwary Warszawskiej.\r\n\r\nZnaczna część tego terenu nie posiada odpowiednio utwardzonej nawierzchni. W praktyce jest to wyjeżdżona i\r\nubita ziemia, na której powstały liczne doły, koleiny i nierówności. Po opadach deszczu tworzą się tam kałuże i\r\nbłoto, co znacząco utrudnia zarówno parkowanie, jak i bezpieczne poruszanie się pieszych. W okresie\r\njesienno-zimowym nierówna i śliska nawierzchnia dodatkowo zwiększa ryzyko potknięć, poślizgnięć i upadków.\r\nJest to szczególnie istotne ze względu na bezpośrednie sąsiedztwo Poradni Psychologiczno-Pedagogicznej nr\r\n2. Każdego dnia z tego terenu korzystają rodzice i opiekunowie przyjeżdżający z dziećmi do placówki. Obecny\r\nstan nawierzchni stanowi dla nich realne utrudnienie i zagrożenie. Głębokie nierówności i ubytki mogą również\r\nprowadzić do uszkodzeń poruszających się po parkingu samochodów.\r\n\r\nW bezpośrednim sąsiedztwie powstał niedawno Skwer Gwary Warszawskiej, dlatego zasadne wydaje się\r\nkompleksowe uporządkowanie również tego fragmentu przestrzeni. Obecny stan parkingu zdecydowanie\r\nodbiega od standardu zagospodarowania jego najbliższego otoczenia.\r\n\r\nDbając o dobro i bezpieczeństwo najmłodszych mieszkańców Woli, zwracamy się z prośbą o pilną interwencję\r\noraz podjęcie działań zmierzających do utwardzenia nawierzchni parkingu.\r\n\r\nUważamy, że jest to bardzo ważna sprawa, przede wszystkim z punktu widzenia bezpieczeństwa dzieci i ich\r\nopiekunów korzystających z Poradni. Prosimy zatem o możliwie szybkie podjęcie działań, które pozwolą na\r\nbezpieczne i komfortowe korzystanie z tego terenu.\r\n\r\nZ poważaniem\r\n\r\nAleksandra Kozłowska — Wojtasik\r\n\r\nJolanta Piątkowska\r\n\r\n07.09.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
+"rodzaj": "adres",
+"ulica": "Karolkowa",
+"numer": "53A"
+},
+{
 "rodzaj": "obiekt",
-"nazwa": "Poradnia Psychologiczno-Pedagogiczna"
+"nazwa": "Poradnia Psychologiczno-Pedagogiczna nr 2"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Skwer Gwary Warszawskiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "249c74cfdfe1",
 "lokalizacje": [
+{
+"nazwa": "Karolkowa 53A",
+"lat": 52.236464,
+"lon": 20.975521,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Poradnia Psychologiczno-Pedagogiczna",
 "lat": 52.22662,
 "lon": 20.915023,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Skwer Gwary Warszawskiej",
+"lat": 52.236451,
+"lon": 20.974052,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16283,13 +16447,18 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo"
+"Bemowo",
+"Wola"
 ],
 "obszary": [
-"Bemowo"
+"Bemowo",
+"Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radna dzielnicy zwraca się z interpelacją dotyczącą złego stanu nawierzchni parkingu przy Poradni Psychologiczno-Pedagogicznej nr 2 przy ul. Karolkowej 53A, wskazując na liczne nierówności, koleiny i ubytki, które utrudniają parkowanie oraz stwarzają zagrożenie dla pieszych, zwłaszcza w okresie jesienno-zimowym.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazuje sprawę do Zespołu ds. Inwestycji i Remontów w celu oceny stanu nawierzchni i opracowania harmonogramu prac remontowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16301,7 +16470,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "kozlowska-aleksandra-marta-interpelacja-nr-878",
-"updated": "2027-01-01T07:14:32",
+"updated": "2027-01-02T10:16:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+878+Radna+Aleksandra+Koz%C5%82owska+Wojtasik.pdf/e3329767-615f-3554-6237-3d3256050260?t=1789392164921",
 "pdf_pismo_nazwa": "Interpelacja+878+Radna+Aleksandra+Kozłowska+Wojtasik.pdf",
@@ -16313,19 +16482,42 @@
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 06.09.2026 16:12\r\nAutor: Aleksandra KOZŁOWSKA-WOJTASIK\r\n\r\nINTERPELACJA\r\nw sprawie poprawy stanu nawierzchni parkingu przy Poradni Psychologiczno-Pedagogicznej nr 2 przy ul.\r\nKarolkowej 53A\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nzwracamy się z interpelacją dotyczącą bardzo złego stanu nawierzchni parkingu znajdującego się przy Poradni\r\nPsychologiczno-Pedagogicznej nr 2 przy ul. Karolkowej 53A, a dokładnie na fragmencie pomiędzy budynkiem\r\nPoradni a nowo powstałym Skwerem Gwary Warszawskiej.\r\n\r\nZnaczna część tego terenu nie posiada odpowiednio utwardzonej nawierzchni. W praktyce jest to wyjeżdżona i\r\nubita ziemia, na której powstały liczne doły, koleiny i nierówności. Po opadach deszczu tworzą się tam kałuże i\r\nbłoto, co znacząco utrudnia zarówno parkowanie, jak i bezpieczne poruszanie się pieszych. W okresie\r\njesienno-zimowym nierówna i śliska nawierzchnia dodatkowo zwiększa ryzyko potknięć, poślizgnięć i upadków.\r\nJest to szczególnie istotne ze względu na bezpośrednie sąsiedztwo Poradni Psychologiczno-Pedagogicznej nr\r\n2. Każdego dnia z tego terenu korzystają rodzice i opiekunowie przyjeżdżający z dziećmi do placówki. Obecny\r\nstan nawierzchni stanowi dla nich realne utrudnienie i zagrożenie. Głębokie nierówności i ubytki mogą również\r\nprowadzić do uszkodzeń poruszających się po parkingu samochodów.\r\n\r\nW bezpośrednim sąsiedztwie powstał niedawno Skwer Gwary Warszawskiej, dlatego zasadne wydaje się\r\nkompleksowe uporządkowanie również tego fragmentu przestrzeni. Obecny stan parkingu zdecydowanie\r\nodbiega od standardu zagospodarowania jego najbliższego otoczenia.\r\n\r\nDbając o dobro i bezpieczeństwo najmłodszych mieszkańców Woli, zwracamy się z prośbą o pilną interwencję\r\noraz podjęcie działań zmierzających do utwardzenia nawierzchni parkingu.\r\n\r\nUważamy, że jest to bardzo ważna sprawa, przede wszystkim z punktu widzenia bezpieczeństwa dzieci i ich\r\nopiekunów korzystających z Poradni. Prosimy zatem o możliwie szybkie podjęcie działań, które pozwolą na\r\nbezpieczne i komfortowe korzystanie z tego terenu.\r\n\r\nZ poważaniem\r\n\r\nAleksandra Kozłowska — Wojtasik\r\n\r\nJolanta Piątkowska\r\n\r\n07.09.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
+"rodzaj": "adres",
+"ulica": "Karolkowa",
+"numer": "53A"
+},
+{
 "rodzaj": "obiekt",
-"nazwa": "Poradnia Psychologiczno-Pedagogiczna"
+"nazwa": "Poradnia Psychologiczno-Pedagogiczna nr 2"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Skwer Gwary Warszawskiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "249c74cfdfe1",
 "lokalizacje": [
+{
+"nazwa": "Karolkowa 53A",
+"lat": 52.236464,
+"lon": 20.975521,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Poradnia Psychologiczno-Pedagogiczna",
 "lat": 52.22662,
 "lon": 20.915023,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Skwer Gwary Warszawskiej",
+"lat": 52.236451,
+"lon": 20.974052,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16333,13 +16525,18 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo"
+"Bemowo",
+"Wola"
 ],
 "obszary": [
-"Bemowo"
+"Bemowo",
+"Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radna dzielnicy zwraca się z interpelacją dotyczącą złego stanu nawierzchni parkingu przy Poradni Psychologiczno-Pedagogicznej nr 2 przy ul. Karolkowej 53A. Prosi o podjęcie działań w celu utwardzenia nawierzchni, co ma poprawić bezpieczeństwo użytkowników, w tym rodziców i dzieci korzystających z placówki.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał sprawę do Zespołu ds. Inwestycji i Remontów w celu oceny stanu nawierzchni i opracowania planu działań naprawczych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16351,7 +16548,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-877",
-"updated": "2027-01-01T07:14:29",
+"updated": "2027-01-02T10:15:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+877+Radny+Jaros%C5%82aw+Lewandowski.pdf/780e5995-2d98-a7be-f4d8-d2d36f8b08c9?t=1789390180762",
 "pdf_pismo_nazwa": "Interpelacja+877+Radny+Jarosław+Lewandowski.pdf",
@@ -16363,31 +16560,20 @@
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 06.09.2026 16:23\r\nAutor: Jarosław LEWANDOWSKI\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego przedkładam interpelację w następującej\r\nsprawie :\r\n\r\nUprzejmie proszę o wykonanie niwelacji z terenem włazu studni podziemnej instalacji kanalizacyjnej\r\nznajdującego się przy zarośniętym chodniku wzdłuż ulicy Okopowej, przed budynkiem o adresie ul. Okopowa\r\n14.\r\n\r\nWystający ponad powierzchnię chodnika i trawy pierścień włazu może zostać przesunięty, co spowoduje\r\nodsłonięcie wnętrza głębokiej studni kanalizacyjnej. Może grozić to wpadnięciem do niej idących chodnikiem\r\nprzechodniów.\r\n\r\nZ poważaniem\r\n\r\n07.09.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Okopowa"
-},
-{
 "rodzaj": "adres",
 "ulica": "Okopowa",
 "numer": "14"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7eb4d798a171",
 "lokalizacje": [
-{
-"nazwa": "Okopowa",
-"lat": 52.24519,
-"lon": 20.97729,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Okopowa 14",
 "lat": 52.238732,
 "lon": 20.978927,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16401,7 +16587,10 @@
 "Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny wnioskuje o wykonanie niwelacji włazu studni kanalizacyjnej znajdującego się przy chodniku wzdłuż ulicy Okopowej, przed budynkiem przy ul. Okopowa 14, ze względu na zagrożenie wpadnięciem do niej przechodniów.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał wniosek do odpowiedniej jednostki miejskiej celem podjęcia działań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16413,7 +16602,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-876",
-"updated": "2026-12-20T09:33:16",
+"updated": "2027-01-02T10:15:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+876+Radny+Jaros%C5%82aw+Lewandowski.pdf/a0113df0-80bb-a0e9-46be-4c6d2fa5d521?t=1789389951857",
 "pdf_pismo_nazwa": "Interpelacja+876+Radny+Jarosław+Lewandowski.pdf",
@@ -16424,6 +16613,10 @@
 "ocr_quality": 0.78,
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 06.09.2026 16:07\r\nAutor: Jarosław LEWANDOWSKI\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego przedkładam interpelację w następującej\r\nsprawie :\r\n\r\nUprzejmie proszę o zmianę nawierzchni ulicy Kaczej z kamiennej na asfaltową na ślepym odcinku ulicy, od\r\nwewnętrznej uliczki dojazdowej do chodnika wzdłuż ulicy Okopowej, pomiędzy budynkami o adresach : ul.\r\nOkopowa 20 i ul. Kacza 21.\r\n\r\nNierówna, przedwojenna nawierzchnia utrudnia jazdę kierowcom i powoduje, że głośno słychać jeżdżące po\r\nniej pojazdy.\r\n\r\nZ poważaniem\r\n\r\n07.09.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Kacza"
+},
 {
 "rodzaj": "ulica",
 "ulica": "Okopowa"
@@ -16439,29 +16632,36 @@
 "numer": "21"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1a04d2c38778",
 "lokalizacje": [
+{
+"nazwa": "Kacza",
+"lat": 52.241399,
+"lon": 20.981037,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Okopowa",
 "lat": 52.24519,
 "lon": 20.97729,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Okopowa 20",
 "lat": 52.240691,
 "lon": 20.978213,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Kacza 21",
 "lat": 52.240304,
 "lon": 20.978558,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16473,7 +16673,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o zmianę nawierzchni ulicy Kaczej z kamiennej na asfaltową na odcinku od wewnętrznej uliczki dojazdowej do chodnika wzdłuż ulicy Okopowej, pomiędzy budynkami Okopowa 20 i Kacza 21. Wskazuje na nierówności nawierzchni utrudniające jazdę i hałas.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16562,7 +16765,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "makowiecka-dorota-agata-interpelacja-nr-874",
-"updated": "2026-12-20T09:32:58",
+"updated": "2027-01-02T10:15:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+874+Radna+Dorota+Makowiecka.pdf/623dad5c-ad2a-943f-8b41-aa3aba094a5b?t=1789389155021",
 "pdf_pismo_nazwa": "Interpelacja+874+Radna+Dorota+Makowiecka.pdf",
@@ -16579,10 +16782,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Księcia Janusza"
+"ulica": "Księcia Janusza",
+"nazwa": "Park Księcia Janusza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "48a7c5b33f15",
 "lokalizacje": [
 {
@@ -16590,7 +16794,7 @@
 "lat": 52.239182,
 "lon": 20.944377,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16602,7 +16806,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Wola pyta o sposób prezentowania żywych dzikich ptaków podczas pikniku naukowego w Parku Księcia Janusza, w tym o decyzję zaproszenia Polskiego Związku Łowieckiego, wiedzę organizatora o metodach ekspozycji oraz zgodność z przepisami ochrony zwierząt. Interesuje ją także liczba skarg mieszkańców i plany dotyczące podobnych prezentacji w przyszłości.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola wyjaśnia, że zaproszenie Polskiego Związku Łowieckiego nastąpiło z uwagi na edukacyjny charakter prezentacji ptaków drapieżnych z legalnych hodowli. Organizator wiedział o sposobie ekspozycji, a ptaki były zabezpieczone zgodnie z przepisami. Nie odnotowano skarg podczas wydarzenia, choć pojawiły się później. W przyszłości podobne prezentacje będą dopuszczane pod warunkiem spełnienia wymogów prawnych i dobrostanu zwierząt. Nadzór nad stoiskami sprawował wykonawca, a opiekę nad ptakami zapewniali ich opiekunowie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16614,7 +16821,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-873",
-"updated": "2026-12-20T09:33:24",
+"updated": "2027-01-02T10:15:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+873+Radny+Jaros%C5%82aw+Lewandowski.pdf/c39f348f-bb88-ff5d-5438-fa62aa9e2653?t=1789379210248",
 "pdf_pismo_nazwa": "Interpelacja+873+Radny+Jarosław+Lewandowski.pdf",
@@ -16631,19 +16838,31 @@
 "tresc_odpowiedzi": "+\r\n\r\n% \"/ Zarząd Dróg Miejskich\r\nul. Chmielna 120, 00-801 Warszawa, tel. 22 55 89 000, faks 22 620 06 08\r\nkancelariaQzdm.waw.pl, zdm.waw.pl, facebook.pl/zdm.warszawa\r\n\r\nWarszawa, 3 listopada 2026 r.\r\n\r\nZnak sprawy: SKS.053.773.2026.JPI\r\n\r\nPan\r\n\r\nKrzysztof Strzałkowski\r\nBurmistrz Dzielnicy Wola\r\nAl. Solidarności 90\r\n01-003 Warszawa\r\n\r\nOdpowiadając na interpelację radnego Jarosława Lewandowskiego z 6 września br. (przekazaną\r\npismem o numerze UD-XVII-WID-RD.7021.22.2026 z 16 września br. — data wpływu do ZDM 17\r\nwrześnia br.) w sprawie budowy miejsc parkingowych przy ul. Okopowej, Zarząd Dróg Miejskich\r\ninformuje, że miejsce wskazane przez Radnego to tymczasowy peron autobusowy, powstały\r\n\r\nprawdopodobnie w związku z remontem prowadzonym przez spółkę Tramwaje Warszawskie.\r\n\r\nPeron ma charakter tymczasowy i zostanie rozebrany. Jest to teren zielony — nie ma możliwości\r\n\r\nzrobienia tam stałych miejsc postojowych.\r\n\r\nPodpisano elektronicznie\r\nŁukasz Puchalski\r\nDyrektor\r\nZarząd Dróg Miejskich\r\n\r\nDo wiadomości:\r\nIPRZDM",
 "lok_wzmianki": [
 {
+"rodzaj": "adres",
+"ulica": "Okopowa",
+"numer": "43"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Okopowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "711d6428a016",
 "lokalizacje": [
+{
+"nazwa": "Okopowa 43",
+"lat": 52.242139,
+"lon": 20.977268,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Okopowa",
 "lat": 52.24519,
 "lon": 20.97729,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16655,7 +16874,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o przeznaczenie wydzielonego z trawnika pasa przy ulicy Okopowej na dwa lub trzy miejsca parkingowe, wskazując na deficyt miejsc postojowych w okolicy.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że wskazane miejsce stanowi tymczasowy peron autobusowy, który zostanie rozebrany, oraz że teren ten jest zielony, uniemożliwiając utworzenie stałych miejsc postojowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

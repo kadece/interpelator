@@ -3616,7 +3616,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "siddique-olesiejuk-mahbub-interpelacja-nr-456",
-"updated": "2026-12-20T09:29:33",
+"updated": "2027-01-02T10:14:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+456.pdf/f066bc22-a0f8-1b63-fc85-a03bf751d118?t=1789376836681",
 "pdf_pismo_nazwa": "BIP+456.pdf",
@@ -3636,9 +3636,26 @@
 "rodzaj": "adres",
 "ulica": "Lechicka",
 "numer": "29"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Sabały"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Leżajska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Działkowa"
+},
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Sabały",
+"ulica2": "Hynka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7415c8e97e2d",
 "lokalizacje": [
 {
@@ -3646,7 +3663,35 @@
 "lat": 52.192508,
 "lon": 20.962412,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Sabały",
+"lat": 52.189042,
+"lon": 20.959081,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Leżajska",
+"lat": 52.191773,
+"lon": 20.972887,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Działkowa",
+"lat": 52.176915,
+"lon": 20.932654,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Sabały / Franciszka Hynka",
+"lat": 52.189579,
+"lon": 20.959549,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3658,7 +3703,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy wnioskuje o pilną naprawę i wymianę nawierzchni chodników na terenie Okęcia, w tym na ul. Sabały, ul. Leżajskiej i ul. Działkowej, oraz o zabezpieczenie i naprawę zapadniętej nawierzchni chodnika przy ul. Lechickiej 29, która stanowi zagrożenie dla bezpieczeństwa pieszych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Włochy informuje, że remonty chodników na ul. Sabały, ul. Leżajskiej i ul. Działkowej zostały uwzględnione w planach remontowych i zostaną przeprowadzone do końca 2026 roku, pod warunkiem posiadania odpowiednich środków finansowych. Zapadnięta nawierzchnia chodnika przy ul. Lechickiej 29 została niezwłocznie naprawiona po otrzymaniu zgłoszenia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

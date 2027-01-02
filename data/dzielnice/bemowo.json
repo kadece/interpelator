@@ -6851,7 +6851,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "niedzialek-adam-interpelacja-nr-1030",
-"updated": "2026-12-20T09:26:38",
+"updated": "2027-01-02T10:14:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1030.pdf/562b8586-9a85-b2e5-749d-34ffd44cace9?t=1789386810429",
 "pdf_pismo_nazwa": "Interpelacja+1030.pdf",
@@ -6866,16 +6866,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.77,
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nZastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 906 -g9- 239\r\nWEW/10810/2026/UD-|-WID-A\r\n\r\nOOOO OD\r\n\r\nPan\r\nAdam Niedziałek\r\n\r\nWYDZIAŁ OBSŁUGI RADY\r\n\r\nWYDZIAŁ C AD dam (edzu ALEK Radny Dzielnicy Bemowo\r\n\r\nDLA DZIELNICY BEMOWO\r\n\r\nWpłynęło\r\n\r\nm.st Warszawy\r\n\r\n2026 -09- 29 | -2- PRZEWODNICZĄCY RADY za pośrednictwem\r\n\r\nDZIELNIGY B\r\n\r\nPrzewodniczącego Rady\r\n\r\nDzielnicy Bemowo m.st.\r\n\r\nJarosław Dąbrow\r\n\r\n2026 -10- |\r\nDotyczy: interpelacji nr 1030 P\r\n\r\nowa TA\r\n\r\nPana interpelację nr 1030 w sprawie możliwości wykorzystania stacji metra\r\n\r\nna terenie Bemowa jako schronów lub miejsc doraźnego ukrycia przesłałem do Metro\r\nWarszawskie Sp. z o.o. w celu uzyskania informacji w przedmiotowej sprawie.\r\n\r\nPo otrzymaniu niezbędnych danych udzielę Panu szczegółowej odpowiedzi.\r\n\r\nWarszawy\r\n\r\nOsoba do kontaktu: Wojciech Olesiejuk, wolesiejukQum.warszawa.pl, telefon: 22-443-76-69,\r\nWydział Inwestycji dla Dzielnicy Bemowo, bemowo.WIDQum.warszawa.pl,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13.",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3a470b8f4547",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bemowo"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta, czy stacje metra na terenie dzielnicy zostały przewidziane do wykorzystania jako schrony lub miejsca doraźnego ukrycia dla mieszkańców w sytuacji zagrożenia oraz które konkretnie stacje mogłyby pełnić taką funkcję. Interesuje go także istnienie procedur określających możliwość wykorzystania stacji metra w przypadku sytuacji kryzysowej.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo przekazał interpelację do Metro Warszawskie Sp. z o.o. w celu uzyskania informacji w przedmiotowej sprawie. Po otrzymaniu odpowiedzi udzieli szczegółowej informacji radnemu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6887,7 +6899,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-03",
 "slug": "oborski-jaroslaw-interpelacja-nr-1029",
-"updated": "2026-12-20T09:30:44",
+"updated": "2027-01-02T10:14:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1029+%281%29.pdf/71e3af35-e1b2-efae-49f0-e78b4ad5fec8?t=1789387488429",
 "pdf_pismo_nazwa": "Interpelacja+1029+(1).pdf",
@@ -6909,7 +6921,7 @@
 "numer": "5"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5e5a3ec2bd4a",
 "lokalizacje": [
 {
@@ -6917,7 +6929,7 @@
 "lat": 52.218147,
 "lon": 20.898961,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6929,7 +6941,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca się z prośbą o instalację słupków na chodniku przy ul. Szeligowskiej 5, aby zapewnić przejście między zaparkowanymi samochodami.",
+"podsumowanie_odpowiedz": "Sprawa została przekazana do Biura Zarządzania Ruchem Drogowym w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

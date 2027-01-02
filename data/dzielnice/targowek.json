@@ -5935,7 +5935,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "golec-grzegorz-interpelacja-nr-773",
-"updated": "2026-12-20T09:31:16",
+"updated": "2027-01-02T10:14:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_773_wersja_dost%C4%99pna.pdf/855e85bd-04be-5867-dd8b-4e7107a84d63?t=1789021628381",
 "pdf_pismo_nazwa": "inter_nr_773_wersja_dostępna.pdf",
@@ -5952,69 +5952,40 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 1/ września 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.6.2026.MSL\r\n\r\nPan\r\nGrzegorz Golec\r\nRadny Dzielnicy Targówek m.st Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 773.\r\n\r\nSzanowny Panie,\r\nad 1. Po otrzymaniu zgłoszenia o obecności dzików każdorazowo występujemy do jednostki\r\nodpowiedzialnej za dzikie zwierzęta: Lasy Miejskie — Warszawa (dalej: Lasy Miejskie).\r\n\r\nAd 2, 5i6. Jednostką odpowiedzialną za działania dotyczące dzików na terenie m.st. Warszawy jest\r\njednostka: Lasy Miejskie.\r\n\r\nAd 3i4. Z informacji przekazanych z jednostki Lasy Miejskie wynika, że realizowana jest decyzja nr\r\n103/05/2026 Prezydenta m.st. Warszawy z dnia 20 marca 2026 r. o odłowie z uśmierceniem do 400\r\ndzików w terminie do 31 marca 2027 r. oraz odstrzale redukcyjnym do 100 dzików w terminie do 31\r\ngrudnia 2026 r. Jednostka za pośrednictwem swoich pracowników prowadzi na bieżąco monitoring\r\nzgłaszanych obszarów.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 88 18.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n17 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "07"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Krakusa"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Rzepichy"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b84427d79329",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Krakusa",
 "lat": 52.289519,
 "lon": 21.017222,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Rzepichy",
 "lat": 52.301673,
 "lon": 21.045406,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -6022,7 +5993,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek zwraca się z interpelacją dotyczącą narastającego problemu obecności dzików na terenach zamieszkałych, w tym szkód w zieleni miejskiej i zagrożenia bezpieczeństwa mieszkańców. Pyta o dotychczasowe działania Urzędu Dzielnicy, współpracę z wyspecjalizowanymi służbami oraz planowane działania prewencyjne i terminy ich wdrożenia.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek informuje, że w przypadku zgłoszeń o obecności dzików Urząd występuje do Lasów Miejskich — Warszawa, jako jednostki odpowiedzialnej za te sprawy. Zgodnie z decyzją Prezydenta m.st. Warszawy prowadzony jest odłów z uśmierceniem do 400 dzików do marca 2027 roku oraz odstrzał redukcyjny do 100 dzików do grudnia 2026 roku. Lasy Miejskie prowadzą monitoring zgłaszanych obszarów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
