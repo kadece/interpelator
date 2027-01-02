@@ -41807,15 +41807,958 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "bemowo",
+      "id": "oborski-jaroslaw-interpelacja-nr-972",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Człuchowska",
+            "lat": 52.228423,
+            "lon": 20.906568,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Człuchowska 86",
+            "lat": 52.229013,
+            "lon": 20.908148,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "owsianko-grzegorz-interpelacja-nr-446",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "nierozpoznane",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "mendelewska-sylwia-interpelacja-nr-441",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Antoniewska",
+            "lat": 52.198779,
+            "lon": 21.081148,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Antoniewska",
+            "lat": 52.198779,
+            "lon": 21.081148,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Antoniewska / Wolicka",
+            "lat": 52.203277,
+            "lon": 21.074724,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "interpelacja-nr-448",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Antoniego Edwarda Odyńca",
+            "lat": 52.195868,
+            "lon": 21.012353,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Michała Bałuckiego",
+            "lat": 52.201048,
+            "lon": 21.020781,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Antoniego Edwarda Odyńca",
+            "lat": 52.195868,
+            "lon": 21.012353,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Michała Bałuckiego",
+            "lat": 52.201048,
+            "lon": 21.020781,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "czaplinska-izabella-zapytanie-nr-91",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Stary Mokotów",
+            "lat": 52.204498,
+            "lon": 21.012752,
+            "precyzja": "obszar",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "czaplinska-izabella-zapytanie-nr-90",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Wołoska",
+            "lat": 52.189865,
+            "lon": 21.00212,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Wołoska",
+            "lat": 52.189865,
+            "lon": 21.00212,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Antoniego Edwarda Odyńca",
+            "lat": 52.195868,
+            "lon": 21.012353,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Puławska",
+            "lat": 52.162995,
+            "lon": 21.017579,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Rakowiecka",
+            "lat": 52.207902,
+            "lon": 21.010334,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "czaplinska-izabella-zapytanie-nr-89",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Jarosława Dąbrowskiego 96",
+            "lat": 52.199686,
+            "lon": 21.003989,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Jarosława Dąbrowskiego 96",
+            "lat": 52.199686,
+            "lon": 21.003989,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "czaplinska-izabella-interpelacja-nr-447",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Mokotów",
+            "lat": 52.208454,
+            "lon": 21.01497,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Stary Mokotów",
+            "lat": 52.204498,
+            "lon": 21.012752,
+            "precyzja": "obszar",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "cichosz-michal-interpelacja-nr-445",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Puławska 104",
+            "lat": 52.195415,
+            "lon": 21.023781,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "cichosz-michal-interpelacja-nr-444",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Aleja Niepodległości / Rakowiecka",
+            "lat": 52.207495,
+            "lon": 21.008068,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Opoczyńska",
+            "lat": 52.205863,
+            "lon": 21.006186,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Aleja Niepodległości / Rakowiecka",
+            "lat": 52.207495,
+            "lon": 21.008068,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Rakowiecka / Opoczyńska",
+            "lat": 52.207058,
+            "lon": 21.005616,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Pole Mokotowskie",
+            "lat": 52.212139,
+            "lon": 21.001877,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "cichosz-michal-interpelacja-nr-443",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Króżańska",
+            "lat": 52.202851,
+            "lon": 21.011232,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Króżańska",
+            "lat": 52.202851,
+            "lon": 21.011232,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Aleja Niepodległości",
+            "lat": 52.201303,
+            "lon": 21.010976,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Aleja Niepodległości 124",
+            "lat": 52.203156,
+            "lon": 21.010577,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Aleja Niepodległości 122",
+            "lat": 52.202888,
+            "lon": 21.010701,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "cichosz-michal-interpelacja-nr-442",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Marynarska 19a",
+            "lat": 52.179318,
+            "lon": 20.99563,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Ludwika Idzikowskiego / Bukowińska",
+            "lat": 52.186272,
+            "lon": 21.024957,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Puławska 158",
+            "lat": 52.186108,
+            "lon": 21.02394,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Ludwika Idzikowskiego / Bukowińska",
+            "lat": 52.186272,
+            "lon": 21.024957,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Puławska 156",
+            "lat": 52.186456,
+            "lon": 21.024302,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Puławska 158/164",
+            "lat": 52.186108,
+            "lon": 21.02394,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "walentynowicz-iwona-interpelacja-nr-240",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Popiela 06",
+            "lat": 52.282621,
+            "lon": 20.920408,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Prozy 03",
+            "lat": 52.301073,
+            "lon": 20.940552,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "walentynowicz-iwona-interpelacja-nr-239",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Josepha Conrada",
+            "lat": 52.27336,
+            "lon": 20.926345,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Bielany",
+            "lat": 52.276265,
+            "lon": 20.948018,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Josepha Conrada",
+            "lat": 52.27336,
+            "lon": 20.926345,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "walentynowicz-iwona-interpelacja-nr-238",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Stefana Żeromskiego 29",
+            "lat": 52.276611,
+            "lon": 20.94835,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Szkoła Podstawowa nr 408 im. Zygmunta Sokołowskiego",
+            "lat": 52.287569,
+            "lon": 20.877331,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Bielany",
+            "lat": 52.276265,
+            "lon": 20.948018,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Księżycowa 01",
+            "lat": 52.284388,
+            "lon": 20.89681,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Chabrowa 01",
+            "lat": 52.283711,
+            "lon": 20.902596,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Popiela 04",
+            "lat": 52.282151,
+            "lon": 20.920754,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Nocznickiego 02",
+            "lat": 52.284701,
+            "lon": 20.922832,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Radiowo 01",
+            "lat": 52.285762,
+            "lon": 20.887047,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "sroczynski-radoslaw-interpelacja-nr-233",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Bielany",
+            "lat": 52.276265,
+            "lon": 20.948018,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "slaski-piotr-cezary-interpelacja-nr-241",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Józefa Balcerzaka",
+            "lat": 52.292825,
+            "lon": 20.934404,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Heroldów",
+            "lat": 52.304453,
+            "lon": 20.930975,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Józefa Balcerzaka",
+            "lat": 52.292825,
+            "lon": 20.934404,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Heroldów",
+            "lat": 52.304453,
+            "lon": 20.930975,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "interpelacja-nr-245",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "grupa-radnych-interpelacja-nr-247",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "grupa-radnych-interpelacja-nr-246",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Bielany",
+            "lat": 52.276265,
+            "lon": 20.948018,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Wołoska",
+            "lat": 52.189865,
+            "lon": 21.00212,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 1714,
-      "prompt_tokens": 3061983,
-      "completion_tokens": 205231,
-      "cached_tokens": 304564
+      "chat_requests": 1754,
+      "prompt_tokens": 3139989,
+      "completion_tokens": 210530,
+      "cached_tokens": 310176
     }
   }
 }

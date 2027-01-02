@@ -10967,7 +10967,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-14",
 "slug": "grupa-radnych-interpelacja-nr-247",
-"updated": "2026-12-20T12:10:04",
+"updated": "2027-01-02T11:09:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+247-2026.pdf/3fdd318d-7725-d034-235e-74fd1e34ce41?t=1783517319927",
 "pdf_pismo_nazwa": "interpelacja+247-2026.pdf",
@@ -10983,16 +10983,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.87,
 "tresc_odpowiedzi": "Warszawa, 9 lipca 2026 r.\nZnak sprawy: UD-III-WOR.0003.247.2026.KBO\nPani Aleksandra Szymańczy\nPani Małgorzata Szwed\nPan Filip Zęgota\nDotyczy: informacji na temat dotychczas poniesionych kosztów urządzeń do segregowania odpadów\nW odpowiedzi na interpelację o numerze UD-III-WOR.0003.247.2026.KBO z 7 lipca br. dotyczącą informacji na temat dotychczas poniesionych kosztów urządzeń do segregowania odpadów informuję, że w piśmie nie wskazano, jakiego rodzaju urządzeń do segregowania odpadów dotyczy zapytanie (np. pojemników do selektywnej zbiórki odpadów, elektrostacji, innych urządzeń) co uniemożliwia przygotowanie rzetelnej odpowiedzi.\nMając na uwadze powyższe, na obecnym etapie możliwe jest przedstawienie danych wyłącznie dla urządzeń do segregacji elektroodpadów (tzw. elektrostacji) będących w zarządzie Urzędu Dzielnicy Bielany. Dotychczasowe koszty związane z ich naprawami, relokalizacją oraz demontażem/utylizacją wyniosły łącznie 45 654,67 zł.\n\nBURMISTRZ\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Grzegorz Pietruczuk",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Bielany"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b715c2ef8d80",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bielany"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Bielany"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o informacje na temat dotychczas poniesionych kosztów związanych z naprawami oraz przenoszeniem urządzeń do segregowania odpadów na terenie Dzielnicy Bielany.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że ze względu na brak precyzyjnego określenia rodzaju urządzeń w zapytaniu, możliwe jest przedstawienie danych jedynie dla elektrostacji. Dotychczasowe koszty ich napraw, relokalizacji oraz demontażu/utylizacji wyniosły 45 654,67 zł.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11004,7 +11016,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "grupa-radnych-interpelacja-nr-246",
-"updated": "2026-12-20T12:10:17",
+"updated": "2027-01-02T11:09:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+246-2026.pdf/c2307acf-888f-579b-2321-2d5fc2296ef9?t=1783517178360",
 "pdf_pismo_nazwa": "interpelacja+246-2026.pdf",
@@ -11023,18 +11035,20 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"ulica": "Wołoska",
+"numer": "115",
+"nazwa": "Urzęd Dzielnicy Bielany m.st. Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f3787935a56f",
 "lokalizacje": [
 {
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Wołoska",
+"lat": 52.189865,
+"lon": 21.00212,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -11042,11 +11056,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany"
+"Mokotów"
 ],
 "obszary": [
-"Bielany"
-]
+"Mokotów"
+],
+"podsumowanie_pismo": "Radni Koalicji Obywatelskiej wnioskują o upamiętnienie rocznicy wybuchu Powstania Warszawskiego poprzez symboliczną iluminację budynku Urzędu Dzielnicy Bielany, proponując wyświetlenie symbolu Polski Walczącej na fasadzie w godzinach wieczornych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bielany m.st. Warszawy informuje, że 1 sierpnia 2026 r. w godzinach 18.00–23.00 na elewacji budynku Urzędu zostanie wyświetlona okolicznościowa iluminacja upamiętniająca wybuch Powstania Warszawskiego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11058,7 +11075,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "interpelacja-nr-245",
-"updated": "2026-12-20T12:09:56",
+"updated": "2027-01-02T11:09:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+245-2026.pdf/30b8f620-076b-d0c8-d159-c0ba85ffc86a?t=1783516084405",
 "pdf_pismo_nazwa": "interpelacja+245-2026.pdf",
@@ -11074,16 +11091,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.77,
 "tresc_odpowiedzi": "Warszawa, 22 lipca 2026 r.\nZnak sprawy: UD-III-WOR.0003.245.2026.KBO\nKlub Radnych\nKoalicja Obywatelska\nRada Dzielnicy Bielany\nm.st. Warszawy\nw miejscu\nW sprawie: interpelacji UD-III-WOR.0003.245.2026.KBO\nodpowiadając na Państwa interpelację UD-III-WOR.0003.245.2026.KBO z 7 lipca 2026 r. w sprawie organizacji Bielańskiego Dnia Obrony informuję, że Stołeczne Centrum Bezpieczeństwa popiera działania związane z edukację mieszkańców w kwestii budowania odporności społecznej oraz promowania właściwych zachowań w sytuacjach kryzysowych.\nStołeczne Centrum Bezpieczeństwa poinformowało, że szkolenia dla mieszkańców Bielan zostały przewidziane w ramach Programu Ochrony Ludności i Obrony Cywilnej (POLiOC) na lata 2025-2026. Na realizację tego zadania Urząd Dzielnicy Bielany m.st. Warszawy otrzymał środki finansowe w wysokości 243 900,00 zł (z czego 50% kwoty stanowi dotacja celowa pochodząca z POLiOC).\nStołeczne Centrum Bezpieczeństwa zapewnia, że traktuje powszechne szkolenie mieszkańców jako jeden z priorytetów w zakresie budowania lokalnych zdolności obronnych i odporności społeczeństwa, zgodnie z wymogami ustawy z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (Dz. U. 2024 poz. 1907 ze zm.). dlatego dodatkowo od grudnia 2025 r. szkolenia tego typu prowadzone są wspólnie z 18. Stołeczną Brygadą Obrony Terytorialnej oraz Ochotniczą Strażą Pożarną w Wesołej. Spotkania odbywają się cyklicznie, co najmniej raz w miesiącu w poszczególnych dzielnicach Warszawy i planowane są także na Bielanach po przerwie wakacyjnej.\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Andrzej Malina",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Bielany"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a6aa84e9706a",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bielany"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Bielany"
+],
+"podsumowanie_pismo": "Radni wnioskują o organizację Bielańskiego Dnia Obrony Cywilnej – otwartego wydarzenia edukacyjnego dla mieszkańców, obejmującego m.in. naukę pierwszej pomocy, warsztaty z przygotowania plecaka ewakuacyjnego, pokazy sprzętu ratowniczego oraz prezentacje zasad postępowania w sytuacjach kryzysowych.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Bielany informuje, że Stołeczne Centrum Bezpieczeństwa popiera inicjatywy edukacyjne w zakresie budowania odporności społecznej. Szkolenia dla mieszkańców Bielan są realizowane w ramach Programu Ochrony Ludności i Obrony Cywilnej (POLiOC) na lata 2025–2026, z budżetem 243 900 zł, w tym 50% dotacji celowej. Spotkania prowadzone są cyklicznie, co najmniej raz w miesiącu, także na Bielanach po przerwie wakacyjnej, we współpracy z 18. Stołeczną Brygadą Obrony Terytorialnej i OSP Wesoła.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11342,7 +11371,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-22",
 "slug": "slaski-piotr-cezary-interpelacja-nr-241",
-"updated": "2026-12-20T12:08:49",
+"updated": "2027-01-02T11:09:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+241-2026.pdf/cc74bb7e-f30c-09b0-ed91-f4da60d2a7f9?t=1783509774784",
 "pdf_pismo_nazwa": "interpelacja+241-2026.pdf",
@@ -11360,19 +11389,21 @@
 "tresc_odpowiedzi": "Warszawa, 22 lipca 2026 r.\nZnak sprawy: UD-III-WOR.0003.241.2026.BPI\n(2.EZA.UD-III-WIR)\nPan\nPiotr Ślaski\nRadny Dzielnicy Bielany\nm.st. Warszawy\nw miejscu\nW sprawie: interpelacji nr UD-III-WOR.0003.241.2026.BPI z 7 lipca 2026 r.\nodpowiadając na interpelację nr UD-III-WOR.0003.241.2026.BPI z 7 lipca 2026 r. w sprawie pilnych punktowych napraw nawierzchni jezdni ulic na terenie dzielnicy Bielany, informuję, że zadanie wypełnienia ubytków w nawierzchni jezdni zostało zlecone firmie prowadzącej bieżące utrzymanie dróg publicznych gminnych w dzielnicy Bielany, tj. Zakładowi Remontów i Konserwacji Dróg w Warszawie.\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Sylwia Lacek",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Józefa Balcerzaka"
+"rodzaj": "adres",
+"ulica": "Balcerzaka",
+"numer": "przy szkole podstawowej"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Heroldów"
+"rodzaj": "adres",
+"ulica": "Heroldów",
+"numer": "przy sklepie Biedronka"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "obszar",
+"nazwa": "Młocin"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5a69cf7c71db",
 "lokalizacje": [
 {
@@ -11380,21 +11411,14 @@
 "lat": 52.292825,
 "lon": 20.934404,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Heroldów",
 "lat": 52.304453,
 "lon": 20.930975,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -11402,11 +11426,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście"
+"Bielany"
 ],
 "obszary": [
-"Śródmieście"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca uwagę na konieczność naprawy dwóch uszkodzeń jezdni na terenie Młocin: na ulicy Balcerzaka przy szkole podstawowej oraz na ulicy Heroldów przy sklepie Biedronka. Prosi o pilne przeprowadzenie reperacji ze względu na ryzyko uszkodzenia pojazdów i ewentualnych roszczeń odszkodowawczych.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bielany informuje, że zadanie naprawy ubytków w nawierzchni jezdni zostało zlecone firmie prowadzącej bieżące utrzymanie dróg publicznych gminnych w dzielnicy, tj. Zakładowi Remontów i Konserwacji Dróg w Warszawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11418,7 +11445,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "walentynowicz-iwona-interpelacja-nr-240",
-"updated": "2026-12-20T12:08:04",
+"updated": "2027-01-02T11:09:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+240-2026.pdf/4d14f5d8-9a3b-a8fe-7ec5-5edc758de6d5?t=1783506442736",
 "pdf_pismo_nazwa": "interpelacja+240-2026.pdf",
@@ -11434,16 +11461,51 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.74,
 "tresc_odpowiedzi": "Warszawa, 13 lipca 2026 r.\nZnak sprawy: UD-III-WOR.0003.240.2026.MKN\n(2.EZA.UD-III-WIR)\nPani\nIwona Walentynowicz\nRadna Dzielnicy Bielany\nm.st. Warszawy\nw miejscu\nW sprawie: interpelacji nr UD-III-WOR.0003.240.2026.MKN z 7 lipca 2026 r.\nodpowiadając na interpelację nr UD-III-WOR.0003.240.2026.MKN z 7 lipca 2026 r. w sprawie montażu wiaty na przystanku autobusowym „Popiela 06”, informuję, że została ona przekazana do Zarządu Transportu Miejskiego, zgodnie z posiadanymi kompetencjami, w celu uzyskania informacji w tej sprawie.\nW związku z tym, odpowiedź na Pani wystąpienie zostanie udzielona niezwłocznie po otrzymaniu niezbędnych informacji od ww. podmiotu.\nZ poważaniem\nZastępca Burmistrza\nDzielnicy Bielany m.st. Warszawy\n/-/ Sylwia Lacek",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Popiela",
+"numer": "06",
+"nazwa": "przystanek \"Popiela 06\""
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Prozy",
+"numer": "03",
+"nazwa": "przystanek \"Prozy 03\""
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0ad4f6c1e737",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Popiela 06",
+"lat": 52.282621,
+"lon": 20.920408,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Prozy 03",
+"lat": 52.301073,
+"lon": 20.940552,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Bielany"
+],
+"obszary": [
+"Bielany"
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o podjęcie działań w celu montażu wiaty na przystanku „Popiela 06”, wskazując na brak ochrony pasażerów przed warunkami atmosferycznymi oraz sugerując możliwość relokacji istniejącej wiaty z przystanku „Prozy 03”.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zarządu Transportu Miejskiego w celu uzyskania informacji i podjęcia działań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11455,7 +11517,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "walentynowicz-iwona-interpelacja-nr-239",
-"updated": "2026-12-20T12:08:19",
+"updated": "2027-01-02T11:09:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+239-2026.pdf/ff642907-e90d-899d-5906-8a51e7505e24?t=1783506327241",
 "pdf_pismo_nazwa": "interpelacja+239-2026.pdf",
@@ -11474,18 +11536,26 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Josepha Conrada"
+"ulica": "Conrada"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"rodzaj": "obszar",
+"nazwa": "Chomiczówka"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "obszar",
+"nazwa": "Bielany"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Bemowo"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3f525e8103d4",
 "lokalizacje": [
 {
@@ -11493,35 +11563,28 @@
 "lat": 52.27336,
 "lon": 20.926345,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bielany",
+"Bemowo",
+"Wola"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Śródmieście"
+"Bielany"
 ],
 "obszary": [
+"Bemowo",
 "Bielany",
-"Śródmieście"
-]
+"Wola"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o przyczyny zawieszenia linii autobusowej 171 w okresie wakacyjnym oraz o plany dotyczące jej przywrócenia po wakacjach. Interesuje się także, czy decyzja ta wiąże się z planowanymi zmianami w komunikacji miejskiej po uruchomieniu nowych stacji II linii metra.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Transportu Miejskiego w celu uzyskania odpowiedzi i poinformował, że odpowiedź zostanie udzielona po otrzymaniu niezbędnych informacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11533,7 +11596,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "walentynowicz-iwona-interpelacja-nr-238",
-"updated": "2026-12-20T12:08:31",
+"updated": "2027-01-02T11:09:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+238-2026.pdf/1ae59020-22f3-eceb-8cd8-fc41c39b0107?t=1783506226711",
 "pdf_pismo_nazwa": "interpelacja+238-2026.pdf",
@@ -11551,53 +11614,73 @@
 "tresc_odpowiedzi": "Warszawa,13 lipca 2026 r.\nZnak sprawy: UD-III-WOR.0003.238.2026.MKN\n(2.EZA.UD-III-WIR)\nPani\nIwona Walentynowicz\nRadna Dzielnicy Bielany\nm.st. Warszawy\nw miejscu\nW sprawie: interpelacji nr UD-III-WOR.0003.238.2026.MKN z 7 lipca 2026 r.\nodpowiadając na interpelację nr UD-III-WOR.0003.238.2026.MKN z 7 lipca 2026 r. w sprawie montażu dodatkowych ławek na przystankach na terenie Radiowa i Wawrzyszewa, informuję, że została ona przekazana do Zarządu Transportu Miejskiego, zgodnie z posiadanymi kompetencjami, w celu uzyskania informacji w tej sprawie.\nW związku z tym, odpowiedź na Pani wystąpienie zostanie udzielona niezwłocznie po otrzymaniu niezbędnych informacji od ww. podmiotu.\nZ poważaniem\nZastępca Burmistrza\nDzielnicy Bielany m.st. Warszawy\n/-/ Sylwia Lacek",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Stefana Żeromskiego",
-"numer": "29"
+"rodzaj": "obiekt",
+"ulica": "Księżycowa",
+"numer": "01",
+"nazwa": "przystanek \"Księżycowa 01\""
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 408 im. Zygmunta Sokołowskiego"
+"ulica": "Chabrowa",
+"numer": "01",
+"nazwa": "przystanek \"Chabrowa 01\""
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"ulica": "Popiela",
+"numer": "04",
+"nazwa": "przystanek \"Popiela 04\""
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Nocznickiego",
+"numer": "02",
+"nazwa": "przystanek \"Nocznickiego 02\""
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Radiowo",
+"numer": "01",
+"nazwa": "przystanek \"Radiowo 01\""
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "69415b44fed6",
 "lokalizacje": [
 {
-"nazwa": "Stefana Żeromskiego 29",
-"lat": 52.276611,
-"lon": 20.94835,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Księżycowa 01",
+"lat": 52.284388,
+"lon": 20.89681,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Szkoła Podstawowa nr 408 im. Zygmunta Sokołowskiego",
-"lat": 52.287569,
-"lon": 20.877331,
+"nazwa": "Chabrowa 01",
+"lat": 52.283711,
+"lon": 20.902596,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
+"nazwa": "Popiela 04",
+"lat": 52.282151,
+"lon": 20.920754,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
+"nazwa": "Nocznickiego 02",
+"lat": 52.284701,
+"lon": 20.922832,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Radiowo 01",
+"lat": 52.285762,
+"lon": 20.887047,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -11605,13 +11688,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Śródmieście"
+"Bielany"
 ],
 "obszary": [
-"Bielany",
-"Śródmieście"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna Dzielnicy wnioskuje o przeprowadzenie analizy możliwości uzupełnienia infrastruktury przystankowej o montaż dodatkowych ławek na wybranych przystankach autobusowych i tramwajowych na terenie Radiowa i Wawrzyszewa, w tym na zespołach przystankowych „Mościska”, „Radiowo 01”, „Księżycowa 01”, „Chabrowa 01”, „Popiela 04”, „Nocznickiego 02” oraz „Metro Młociny 05”. Wnioskodawczyni wskazuje na brak miejsc siedzących, szczególnie dla osób starszych i o ograniczonej mobilności, oraz na konieczność odtworzenia usuniętych ławek przy przystankach „Mościska 01” i „Mościska 02”.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bielany przekazał interpelację do Zarządu Transportu Miejskiego w celu uzyskania informacji i udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11808,7 +11892,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-24",
 "slug": "sroczynski-radoslaw-interpelacja-nr-233",
-"updated": "2026-12-20T12:08:42",
+"updated": "2027-01-02T11:09:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+233-2026.pdf/2715590e-7070-e407-d569-e2ccce5a7b8b?t=1783510408715",
 "pdf_pismo_nazwa": "interpelacja+233-2026.pdf",
@@ -11827,30 +11911,32 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
-}
-],
-"lok_wzmianki_zrodlo": "slownik",
-"lok_hash": "d1e6e65b863f",
-"lokalizacje": [
+"ulica": "Bemowo",
+"nazwa": "Rodzinny Ogród Działkowy Bemowo II"
+},
 {
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"rodzaj": "obszar",
+"nazwa": "Bemowo"
 }
 ],
-"lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Bielany"
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "d1e6e65b863f",
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Rodzinny Ogród Działkowy Bemowo II"
 ],
+"dzielnice_tekst": [
+"Bemowo"
+],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Bielany"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bielany zwraca się z prośbą o informacje dotyczące zasad przejmowania działek Rodzinnego Ogrodu Działkowego Bemowo II, odszkodowań oraz zabezpieczeń ograniczających uciążliwości związane z budową trasy S7 i węzła Maczka. Pyta o terminy procedury przejmowania terenu, możliwość przydzielenia działek zamiennych oraz przewidywane ekrany dźwiękochłonne.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bielany informuje, że zapytania radnego zostały przesłane do Generalnej Dyrekcji Dróg Krajowych i Autostrad oraz do Burmistrza Dzielnicy Bemowo. Po uzyskaniu odpowiedzi, zostaną one niezwłocznie przekazane radnemu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

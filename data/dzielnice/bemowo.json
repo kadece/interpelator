@@ -10450,7 +10450,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-07",
 "slug": "oborski-jaroslaw-interpelacja-nr-972",
-"updated": "2026-12-20T12:07:47",
+"updated": "2027-01-02T11:07:39+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+972.pdf/7823c638-8321-e19d-ecd0-a5f453b322d0?t=1784122475566",
 "pdf_pismo_nazwa": "Interpelacja+972.pdf",
@@ -10467,19 +10467,20 @@
 "tresc_odpowiedzi": "że Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 55, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nWarszawa,% lipca 2026 r.\r\nZnak sprawy: UD-I-WOR.0003.213.2026.MPE\r\n\r\nTra O 4 *_ Pan Jarosław Oborski\r\n\r\nRadny Dzielnicy Bemowo m.st. Warszawy\r\nza pośrednictwem\r\nPRŁEWODNICZĄCY RADY zewodniczącego Rad\r\nZAW” ącego Nacy\r\n\r\nBEMOWO M.ST. WARS Ma\r\nDZIE Dzielnicy Bemowo m.st. Warszawy\r\n\r\n2026 -07- 2 9\r\n\r\nDotyczy: interpelacji nr 972.\r\n\r\nUL. |\r\n\r\nodpowiadając na interpelację nr 972 z 9 lipca 2026 r. informuję, że przedmiotowy teren znajduje się\r\n\r\nw utrzymaniu Zarządu Zieleni m.st. Warszawy, dlatego też w sprawie dosadzenia drzew przy\r\nul. Człuchowskiej wystąpiłem do ww. jednostki. Po uzyskaniu odpowiedzi przekażę ją Panu odrębnym\r\n\r\npismem.\r\n\r\nSprawę prowadzi: Joanna Kryszkiewicz e-mail: jkryszkiewiczQ© um.warszawa.pl, tel. 22 44 37 823,\r\nadres do korespondencji: Powstańców Śląskich 70, 01-381 Warszawa, ePUAP: /UMSTWarszawa/\r\nSkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\n64\r\nZASTĘPEA|BURMISTRZA\r\nDZIELNICY BE O/M.ST. WARSZAWY",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Człuchowska"
+"rodzaj": "adres",
+"ulica": "Człuchowska",
+"numer": "86"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "53aa70e1fada",
 "lokalizacje": [
 {
-"nazwa": "Człuchowska",
-"lat": 52.228423,
-"lon": 20.906568,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Człuchowska 86",
+"lat": 52.229013,
+"lon": 20.908148,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10491,7 +10492,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca się z prośbą o dosadzenie drzew na ul. Człuchowskiej w okolicach nr 86, wskazując na brak zieleni w tym miejscu.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że teren znajduje się w utrzymaniu Zarządu Zieleni m.st. Warszawy, do którego skierowano wniosek. Odpowiedź zostanie przekazana radnemu odrębnym pismem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
