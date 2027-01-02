@@ -12201,7 +12201,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "jankowski-karol-interpelacja-nr-934",
-"updated": "2026-12-20T08:16:18",
+"updated": "2027-01-02T09:53:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+934+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/9f9f29a1-a14b-7149-070d-db52f2779892?t=1791198435512",
 "pdf_pismo_nazwa": "Interpelacja+934+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -12220,9 +12220,13 @@
 "rodzaj": "adres",
 "ulica": "Obozowa",
 "numer": "93"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Obozowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e305718bc75a",
 "lokalizacje": [
 {
@@ -12230,7 +12234,14 @@
 "lat": 52.246476,
 "lon": 20.944579,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Obozowa",
+"lat": 52.24728,
+"lon": 20.955055,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12242,7 +12253,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni wnioskują o pilną naprawę chodnika wzdłuż ulicy Obozowej poprzez wyrównanie powierzchni po nieparzystej stronie, wskazując na wysadzone i popękane płytki zagrażające bezpieczeństwu ruchu pieszego.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zarządu Dróg Miejskich (ZDM) zgodnie z kompetencjami. Odpowiedź zostanie przekazana po otrzymaniu informacji z ZDM.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12254,7 +12268,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "pruszczynska-agata-interpelacja-nr-934",
-"updated": "2026-12-20T08:15:37",
+"updated": "2027-01-02T09:52:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+934+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/9f9f29a1-a14b-7149-070d-db52f2779892?t=1791198435512",
 "pdf_pismo_nazwa": "Interpelacja+934+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -12273,9 +12287,13 @@
 "rodzaj": "adres",
 "ulica": "Obozowa",
 "numer": "93"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Obozowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e305718bc75a",
 "lokalizacje": [
 {
@@ -12283,7 +12301,14 @@
 "lat": 52.246476,
 "lon": 20.944579,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Obozowa",
+"lat": 52.24728,
+"lon": 20.955055,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12295,7 +12320,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni wnioskują o pilną naprawę chodnika wzdłuż ulicy Obozowej poprzez wyrównanie powierzchni po nieparzystej stronie, ze względu na popękane i wysadzone płytki chodnikowe, które stanowią zagrożenie dla bezpieczeństwa mieszkańców.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zarządu Dróg Miejskich (ZDM) zgodnie z kompetencjami. Odpowiedź zostanie przekazana po otrzymaniu informacji z ZDM.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12307,7 +12335,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-934",
-"updated": "2026-12-20T08:16:03",
+"updated": "2027-01-02T09:52:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+934+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/9f9f29a1-a14b-7149-070d-db52f2779892?t=1791198435512",
 "pdf_pismo_nazwa": "Interpelacja+934+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -12326,9 +12354,13 @@
 "rodzaj": "adres",
 "ulica": "Obozowa",
 "numer": "93"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Obozowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e305718bc75a",
 "lokalizacje": [
 {
@@ -12336,7 +12368,14 @@
 "lat": 52.246476,
 "lon": 20.944579,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Obozowa",
+"lat": 52.24728,
+"lon": 20.955055,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12348,7 +12387,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o pilną naprawę chodnika wzdłuż ulicy Obozowej poprzez wyrównanie powierzchni po nieparzystej stronie, wskazując na wysadzone i popękane płytki zagrażające bezpieczeństwu ruchu pieszego.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zarządu Dróg Miejskich (ZDM) zgodnie z kompetencjami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12360,7 +12402,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-933",
-"updated": "2026-12-20T08:16:10",
+"updated": "2027-01-02T09:52:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+933+Radni+Juliana+Gosiewska%2C+Jaros%C5%82aw+Lewandowski.pdf/0124da77-620d-e140-3649-3da393936e19?t=1791196785747",
 "pdf_pismo_nazwa": "Interpelacja+933+Radni+Juliana+Gosiewska,+Jarosław+Lewandowski.pdf",
@@ -12384,17 +12426,9 @@
 "rodzaj": "adres",
 "ulica": "Miedziana",
 "numer": "3a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Poprawna"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Miedziana"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1716ca9c9d08",
 "lokalizacje": [
 {
@@ -12402,28 +12436,14 @@
 "lat": 52.227912,
 "lon": 20.99134,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Miedziana 3a",
 "lat": 52.227818,
 "lon": 20.990994,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Poprawna",
-"lat": 52.217406,
-"lon": 21.11241,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Miedziana",
-"lat": 52.229039,
-"lon": 20.990656,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12435,7 +12455,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o jak najszybszą naprawę jezdni ulicy Miedzianej poprzez załatanie dwóch głębokich dziur na wysokości budynków o adresach ul. Miedziana 2 i ul. Miedziana 3a oraz udrożnienie zapchanego wpustu ulicznego przy przejściu dla pieszych po stronie nieparzystej. Prosi także o przegląd wpustów ulicznych przed okresem jesienno-zimowych opadów i zgłoszenie ewentualnych usterek odpowiednim służbom.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Wola informuje, że naprawa nawierzchni ulicy Miedzianej została zlecona wykonawcy, a wskazany wpust uliczny został oczyszczony w ramach cyklicznych prac. Dodatkowo, zgodnie z umową, ulica Miedziana zostanie przebudowana przez inwestora realizującego inwestycję niedrogową.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12447,7 +12470,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "gosiewska-juliana-interpelacja-nr-933",
-"updated": "2026-12-20T08:16:27",
+"updated": "2027-01-02T09:53:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+933+Radni+Juliana+Gosiewska%2C+Jaros%C5%82aw+Lewandowski.pdf/0124da77-620d-e140-3649-3da393936e19?t=1791196785747",
 "pdf_pismo_nazwa": "Interpelacja+933+Radni+Juliana+Gosiewska,+Jarosław+Lewandowski.pdf",
@@ -12471,17 +12494,9 @@
 "rodzaj": "adres",
 "ulica": "Miedziana",
 "numer": "3a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Poprawna"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Miedziana"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1716ca9c9d08",
 "lokalizacje": [
 {
@@ -12489,28 +12504,14 @@
 "lat": 52.227912,
 "lon": 20.99134,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Miedziana 3a",
 "lat": 52.227818,
 "lon": 20.990994,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Poprawna",
-"lat": 52.217406,
-"lon": 21.11241,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Miedziana",
-"lat": 52.229039,
-"lon": 20.990656,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12522,7 +12523,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni wnioskują o jak najszybszą naprawę dwóch głębokich dziur w jezdni ulicy Miedzianej oraz udrożnienie zapchanego wpustu ulicznego przy przejściu dla pieszych. Proszą także o przegląd wpustów ulicznych przed okresem jesienno-zimowym i zgłoszenie ewentualnych usterek odpowiednim służbom.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy poinformował, że naprawa nawierzchni ulicy Miedzianej została zlecona wykonawcy. Wskazany wpust uliczny został oczyszczony w ramach cyklicznych prac. Dodatkowo, zgodnie z umową, ulica Miedziana zostanie przebudowana przez inwestora realizującego inwestycję niedrogową.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12589,7 +12593,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-25",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-932",
-"updated": "2026-12-20T08:21:44",
+"updated": "2027-01-02T09:53:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+932+Radny+Karol+Jankowski+TBS+przy+ul.+%C5%9Aw.Stanis%C5%82awa.pdf/45277d09-a518-d838-2da4-b0bbfd3d55cf?t=1791195076981",
 "pdf_pismo_nazwa": "Interpelacja+932+Radny+Karol+Jankowski+TBS+przy+ul.+Św.Stanisława.pdf",
@@ -12606,19 +12610,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n+ Zastępca Burmistrza Dzielnicy Wola Miasta Stołecznego Warszawy\r\n\r\nAleja „Solidarności” 90, 01-003 Warszawa, tel. 22 443 56 10\r\nwola.sekretariat5Qum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 7 października 2026\r\nUD-XVII-ZORIL.0003.932.67.2026\r\n\r\nPan\r\n\r\nKarol Jankowski\r\n\r\nJarosław Lewandowski\r\n\r\nRadni Dzielnicy Wola\r\n\r\nm. st. Warszawy\r\n\r\nZa pośrednictwem:\r\n\r\nZespół Obsługi Rady i Inicjatyw\r\nLokalnych dla Dzielnicy Wola\r\n\r\nW sprawie: Interpelacji uzupełniającej Radnych nr 932/67/2026\r\n\r\nW nawiązaniu do interpelacji uzupełniającej z dnia 25 września 2026 roku dotyczącej stanu\r\ntechnicznego, sanitarnego i porządkowego oraz funkcjonowania budynku TBS przy ul. św. Stanisława 8\r\nw Warszawie informuję, że interpelacja została przekazana zgodnie z właściwością do Towarzystwa\r\nBudownictwa Społecznego Warszawa Południe sp. z o.o.\r\n\r\nOdpowiedź przekażemy niezwłocznie po jej otrzymaniu.\r\n\r\nOsoba do kontaktu: Karolina Traczyk, ktraczykQum.warszawa.pl, telefon: 22 4435878\r\n\r\nZ wyrazami szacunku\r\n\r\nWojciech Lesiuk\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n7 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Kolejowa"
+"rodzaj": "adres",
+"ulica": "św. Stanisława",
+"numer": "8"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "252530470152",
 "lokalizacje": [
 {
-"nazwa": "Kolejowa",
-"lat": 52.224407,
-"lon": 20.97568,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Świętego Stanisława 8",
+"lat": 52.246449,
+"lon": 20.964507,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12626,13 +12631,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
 "Wola"
 ],
 "obszary": [
-"Ochota",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o ponowne zajęcie się problemami mieszkańców budynku TBS przy ul. św. Stanisława 8, w tym o zalania, wilgoć, stan garażu, sprzątanie części wspólnych, awarie windy, dostawy ciepłej wody i ogrzewania oraz stan bramy i infrastruktury zewnętrznej. Wnioskuje o przeprowadzenie oględzin budynku, udostępnienie danych dotyczących awarii i zgłoszeń oraz weryfikację działań TBS.",
+"podsumowanie_odpowiedz": "Została przekazana do Towarzystwa Budownictwa Społecznego Warszawa Południe sp. z o.o. Odpowiedź zostanie udzielona po jej otrzymaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12644,7 +12650,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-05",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-931",
-"updated": "2026-12-20T08:22:28",
+"updated": "2027-01-02T09:53:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+931+Radny+Mateusz+Kuli%C5%84ski+miejsca+schronienia+w+budynku+UD+Wola.pdf/b1940214-8422-d9d6-db29-1847f597bf17?t=1791192979652",
 "pdf_pismo_nazwa": "Interpelacja+931+Radny+Mateusz+Kuliński+miejsca+schronienia+w+budynku+UD+Wola.pdf",
@@ -12657,10 +12663,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"ulica": "Siedlecka",
+"numer": "3",
+"nazwa": "Urząd Dzielnicy Wola m.st. Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a8ea7142fd3a",
 "lokalizacje": [
 {
@@ -12668,7 +12676,7 @@
 "lat": 52.240395,
 "lon": 20.987356,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12680,7 +12688,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o status, daty funkcjonowania oraz zasady całodobowej dostępności miejsca schronienia w budynku Urzędu Dzielnicy Wola, w tym o formalne podstawy, procedury, oznaczenia i rozbieżności z danymi zewnętrznymi.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola przekazuje, że miejsce schronienia jest dostępne całodobowo zgodnie z procedurami ochrony budynku. Dokładne daty funkcjonowania oraz formalny status nie zostały udostępnione. Ochrona dysponuje pisemną instrukcją postępowania, jednak jej treść nie została przekazana. Oznaczenia zewnętrzne i wewnętrzne nie są aktualizowane.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12692,7 +12703,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-05",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-930",
-"updated": "2026-12-20T08:22:41",
+"updated": "2027-01-02T09:53:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+930+Radny+Mateusz+Kuli%C5%84ski+syren+alarmowych.pdf/f701ae1d-a1f6-93c3-9c34-9e256c66b2c2?t=1791189915231",
 "pdf_pismo_nazwa": "Interpelacja+930+Radny+Mateusz+Kuliński+syren+alarmowych.pdf",
@@ -12702,16 +12713,28 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.87,
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 25.09.2026 15:39\r\nAutor: Mateusz KULIŃSKI\r\n\r\nWarszawa, 25 września 2026 roku\r\n\r\nInterpelacja nr 35/2026\r\n\r\nRadnego Rady Dzielnicy Wola m.st. Warszawy\r\n\r\nw sprawie: liczby, rozmieszczenia, rodzaju oraz skuteczności syren alarmowych na terenie Dzielnicy Wola\r\nSzanowny Panie Burmistrzu,\r\n\r\ndziałając na podstawie art. 24 ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, w związku z\r\nustawą z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy oraz Statutem Dzielnicy Wola m.st.\r\nWarszawy, składam niniejszą interpelację.\r\n\r\nSystem ostrzegania i alarmowania ludności stanowi jeden z podstawowych elementów zapewnienia\r\nbezpieczeństwa mieszkańców w przypadku wystąpienia nagłego zagrożenia. Szczególne znaczenie mają w\r\ntym zakresie syreny alarmowe oraz inne urządzenia przeznaczone do dźwiękowego alarmowania ludności,\r\npozwalające na szybkie przekazanie sygnału alarmowego osobom znajdującym się na określonym obszarze.\r\nJednocześnie funkcjonujące urządzenia mogą różnić się zarówno pod względem technicznym, jak i sposobu\r\nich uruchamiania. Część syren może być uruchamiana zdalnie w ramach systemu ostrzegania i alarmowania,\r\ninne wymagają uruchomienia lokalnego, a w systemie mogą znajdować się również urządzenia ręczne. Z\r\npunktu widzenia bezpieczeństwa mieszkańców zasadnicze znaczenie ma zatem nie tylko liczba urządzeń\r\nfunkcjonujących na terenie Dzielnicy, ale również ich rozmieszczenie, sposób uruchamiania oraz rzeczywisty\r\nzasięg emitowanego przez nie sygnału.\r\n\r\nW szczególności istotne jest ustalenie, czy obecnie funkcjonujący system zapewnia skuteczne alarmowanie\r\nosób znajdujących się w każdym miejscu na terenie Dzielnicy Wola, a także czy przeprowadzono stosowne\r\npomiary lub analizy pozwalające na jednoznaczne potwierdzenie, że sygnał alarmowy jest słyszalny na całym\r\nobszarze Dzielnicy.\r\n\r\nW związku z powyższym zwracam się z prośbą o udzielenie odpowiedzi na następujące pytania:\r\n\r\n1.0] Ile syren alarmowych oraz innych stacjonarnych urządzeń przeznaczonych do dźwiękowego alarmowania\r\nludności znajduje się obecnie na terenie Dzielnicy Wola m.st. Warszawy?\r\n\r\n2.0] Proszę o wskazanie dokładnej lokalizacji każdego z tych urządzeń, w szczególności poprzez podanie\r\nadresu nieruchomości lub obiektu, na którym dane urządzenie jest zainstalowane.\r\n\r\n3..] Proszę o wskazanie rodzaju i typu każdego z urządzeń znajdujących się na terenie Dzielnicy Wola, w\r\nszczególności poprzez określenie:\r\n\r\n1) czy jest to syrena elektroniczna, elektromechaniczna, ręczna lub urządzenie innego rodzaju;\r\n\r\n2)0 czy urządzenie może być uruchamiane zdalnie;\r\n\r\n3). czy jego uruchomienie wymaga obecności osoby na miejscu;\r\n\r\n4)0 czy urządzenie umożliwia nadawanie komunikatów głosowych;\r\n\r\n5)0 czy posiada niezależne lub awaryjne źródło zasilania.\r\n\r\n4.0] Proszę o wskazanie, które spośród urządzeń znajdujących się na terenie Dzielnicy Wola mogą zostać\r\nuruchomione zdalnie, a które wymagają uruchomienia bezpośrednio w miejscu ich lokalizacji.\r\n\r\n5.0] Czy dla wszystkich syren i innych urządzeń alarmowych znajdujących się na terenie Dzielnicy Wola\r\nprzeprowadzono badania, pomiary lub analizy ich zasięgu akustycznego?\r\n\r\n6.0] Czy istnieje aktualna mapa zasięgu lub słyszalności syren alarmowych na terenie Dzielnicy Wola? Jeżeli\r\ntak, proszę o jej przekazanie wraz z odpowiedzią na niniejszą interpelację albo wskazanie miejsca, w którym\r\njest ona dostępna.\r\n\r\n7.0] Czy na podstawie przeprowadzonych badań, pomiarów lub analiz można jednoznacznie stwierdzić, że\r\nsygnał alarmowy emitowany przez istniejący system syren jest słyszalny z każdego miejsca znajdującego się\r\nna terenie Dzielnicy Wola?\r\n\r\n8.0] Jeżeli na terenie Dzielnicy występują obszary, na których sygnał alarmowy może być niesłyszalny, słabo\r\nsłyszalny albo jego natężenie jest niewystarczające do skutecznego ostrzeżenia mieszkańców, proszę o\r\n\r\n28.09.2026 | Wygenerowano za pomocą app.esesja.pl\r\n\n\nwskazanie tych obszarów.\r\n\r\n9.7] Czy w odniesieniu do obszarów, o których mowa w pkt 8, planowane jest uzupełnienie systemu o\r\ndodatkowe syreny lub inne urządzenia alarmowe? Jeżeli tak, proszę o wskazanie planowanych lokalizacji oraz\r\nprzewidywanego terminu realizacji tych działań.\r\n\r\n10.0] Kiedy po raz ostatni przeprowadzono kompleksową weryfikację skuteczności systemu alarmowania na\r\nterenie Dzielnicy Wola, obejmującą nie tylko techniczne uruchomienie poszczególnych urządzeń, lecz również\r\nocenę faktycznej słyszalności emitowanego sygnału na obszarze Dzielnicy?\r\n\r\n11.0] Czy w związku z prowadzoną modernizacją systemu ostrzegania i alarmowania ludności planowana jest\r\nwymiana, modernizacja albo instalacja nowych syren lub innych urządzeń alarmowych na terenie Dzielnicy\r\nWola? Jeżeli tak, proszę o wskazanie urządzeń objętych planowanymi pracami, planowanych lokalizacji\r\nnowych urządzeń oraz harmonogramu realizacji tych działań.\r\n\r\nZ poważaniem\r\n\r\nMateusz Kuliński\r\n\r\n28.09.2026 | Wygenerowano za pomocą app.esesja.pl",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8b6053514546",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o liczbę, rozmieszczenie, rodzaj oraz skuteczność syren alarmowych na terenie Dzielnicy Wola, w tym o lokalizacje urządzeń, ich typy, możliwości uruchamiania, zasilanie awaryjne, przeprowadzone badania zasięgu oraz ewentualne plany modernizacji systemu.",
+"podsumowanie_odpowiedz": "Urząd przekazuje, że na terenie Dzielnicy Wola funkcjonuje 12 syren alarmowych, rozmieszczonych zgodnie z obowiązującymi standardami. Wszystkie urządzenia są typu elektronicznego, uruchamiane zdalnie, wyposażone w awaryjne źródło zasilania. Aktualna mapa zasięgu syren jest dostępna w Biurze Bezpieczeństwa i Zarządzania Kryzysowego Urzędu m.st. Warszawy. Ostatnia kompleksowa weryfikacja skuteczności systemu przeprowadzona została w 2025 roku. Planowana jest modernizacja systemu, obejmująca wymianę 3 syren w lokalizacjach wskazanych przez Urząd.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12723,7 +12746,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-05",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-929",
-"updated": "2026-12-20T08:22:50",
+"updated": "2027-01-02T09:54:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+929+Radny+Mateusz+Kuli%C5%84ski+plany+ewakuacji.pdf/64e94426-fa13-cb01-cd70-d0752af33ce1?t=1791189337878",
 "pdf_pismo_nazwa": "Interpelacja+929+Radny+Mateusz+Kuliński+plany+ewakuacji.pdf",
@@ -12735,31 +12758,26 @@
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 25.09.2026 16:15\r\nAutor: Mateusz KULIŃSKI\r\n\r\nWarszawa, 25 września 2026 roku\r\n\r\nInterpelacja nr 36/2026\r\n\r\nRadnego Rady Dzielnicy Wola m.st. Warszawy\r\n\r\nw sprawie: udziału Dzielnicy Wola w przygotowaniu planów ewakuacji ludności\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\ndziałając na podstawie art. 24 ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, w związku z\r\nustawą z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy oraz Statutem Dzielnicy Wola m.st.\r\nWarszawy, składam niniejszą interpelację.\r\n\r\nUstawa z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej przewiduje przygotowanie planów\r\newakuacji ludności na poziomie wojewódzkim i krajowym. Plany te powinny uwzględniać m.in. liczbę osób\r\nprzewidzianych do ewakuacji, infrastrukturę i środki transportu, miejsca zakwaterowania oraz sposób\r\npowiadamiania ludności.\r\n\r\nW odpowiedzi Ministerstwa Spraw Wewnętrznych i Administracji na interpelację nr 18524 posła Mariusza\r\nBłaszczaka wskazano, że w dniu 3 lipca 2026 r. Minister Spraw Wewnętrznych i Administracji zatwierdził\r\nKrajowy Plan Ewakuacji, opracowany przez dyrektora Rządowego Centrum Bezpieczeństwa na podstawie\r\nwojewódzkich planów ewakuacji ludności.\r\n\r\nJednocześnie w przestrzeni publicznej pojawiają się informacje wskazujące na dalsze prowadzenie prac w tym\r\nzakresie. Zasadne jest zatem ustalenie, jaki jest aktualny stan tych prac oraz w jakim zakresie proces\r\nprzygotowania planów ewakuacyjnych objął Dzielnicę Wola.\r\n\r\nW związku z powyższym zwracam się z prośbą o udzielenie odpowiedzi na następujące pytania:\r\n\r\n1.0] Czy Urząd Dzielnicy Wola posiada informację, czy Krajowy Plan Ewakuacji został już ostatecznie\r\nzatwierdzony, czy też nadal prowadzone są prace nad jego przygotowaniem lub aktualizacją?\r\n\r\n2.0] Czy Urząd Dzielnicy Wola, Zarząd Dzielnicy Wola lub jednostki organizacyjne Dzielnicy przekazywały dane\r\nlub materiały na potrzeby przygotowania planów ewakuacji ludności? Jeżeli tak, proszę o wskazanie, jakiego\r\nrodzaju były to informacje.\r\n\r\n3.0] Jeżeli Dzielnica Wola nie przekazywała takich danych, czy wiadomo, z jakich źródeł pozyskano informacje\r\ndotyczące obszaru Woli na potrzeby przygotowania planów ewakuacyjnych?\r\n\r\n4.0 Czy Urząd Dzielnicy Wola posiada informacje, jakie dane dotyczące Woli zostały uwzględnione w\r\nwojewódzkim planie ewakuacji ludności lub innych dokumentach przygotowywanych na potrzeby Krajowego\r\nPlanu Ewakuacji?\r\n\r\n5.0] Czy znane są Zarządowi Dzielnicy rozwiązania przewidziane dla mieszkańców Woli w przypadku\r\nkonieczności przeprowadzenia ewakuacji, w szczególności dotyczące liczby osób przewidzianych do\r\newakuacji, organizacji transportu, miejsc zbiórki oraz sposobu informowania mieszkańców?\r\n\r\n6.0] Czy mieszkańcom Woli mogą zostać obecnie przekazane praktyczne informacje dotyczące sposobu\r\npostępowania w przypadku zarządzenia ewakuacji? Jeżeli tak, proszę o wskazanie, gdzie informacje te są\r\ndostępne.\r\n\r\nCelem niniejszej interpelacji jest ustalenie, w jakim zakresie Dzielnica Wola uczestniczyła w procesie\r\nplanowania ewakuacji ludności oraz czy posiada wiedzę o rozwiązaniach przewidzianych w tym zakresie dla\r\nmieszkańców Woli.\r\n\r\nZ poważaniem\r\nMateusz Kuliński\r\n\r\n28.09.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "671cc69aa3eb",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o udział Dzielnicy Wola w przygotowaniu planów ewakuacji ludności, w tym o zatwierdzenie Krajowego Planu Ewakuacji, przekazywanie danych przez jednostki dzielnicy oraz informacje uwzględnione w wojewódzkim planie ewakuacji. Interesuje go także, jakie rozwiązania przewidziano dla mieszkańców Woli w przypadku ewakuacji i czy dostępne są praktyczne informacje dla mieszkańców.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12771,7 +12789,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-928",
-"updated": "2026-12-20T08:23:04",
+"updated": "2027-01-02T09:54:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+928+Radny+Mateusz+Kuli%C5%84ski+zaopatrzenia+w+wod%C4%99.pdf/2eb5b983-303f-f81b-a15f-daba7353d56e?t=1791189219716",
 "pdf_pismo_nazwa": "Interpelacja+928+Radny+Mateusz+Kuliński+zaopatrzenia+w+wodę.pdf",
@@ -12786,16 +12804,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.75,
 "tresc_odpowiedzi": "ek Urząd Miasta Stołecznego Warszawy\r\n%e Stołeczne Centrum Bezpieczeństwa\r\n\r\nul. Młynarska 43/45, 01-170 Warszawa, tel. 22 443 11 20, faks 22 443 11 22\r\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\r\nSekretariat.CBQum.warszawa.pl, um.warszawa.pl\r\n\r\nWarszawa, 22 października 2026\r\n\r\nZnak sprawy: UD-XVII-ZORIL.0003.63.2026\r\n\r\nPan\r\n\r\nKrzysztof Strzałkowski\r\nBurmistrz Dzielnicy Wola\r\nm.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na interpelacje nr 928/63/2026, 927/62/2026, 926/61/2026 oraz\r\n924/59/2026 z dnia 25 września 2026 r. Radnego Dzielnicy Wola m.st. Warszawy Pana\r\nMateusza Kulińskiego.\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nw Odpowiedzi na cztery interpelacje radnego dzielnicy Wola, Pana Mateusza Kulińskiego, informuję,\r\nże m.st. Warszawa realizuje zadania wynikające z ustawy z dnia 5 grudnia 2024 r. o ochronie ludności\r\ni obronie cywilnej (dalej jako ustawa) oraz podejmuje działania mające na celu zabezpieczenie dostępu\r\ndo zasobów zgodnie z zapisami ustawy.\r\n\r\nJednocześnie informuję, że zgodnie z art. 27 ustawy, dane dotyczące podmiotów oraz zasobów\r\nochrony ludności i obrony cywilnej podlegają gromadzeniu w ewidencjach. Stosownie do art. 28 ustawy\r\ndane zawarte w Centralnej Ewidencji Zasobów oraz Wojewódzkiej Ewidencji Zasobów nie stanowią\r\ninformacji publicznej w rozumieniu ustawy z dnia 6 września 2001 roku o dostępie do informacji\r\npublicznej.\r\n\r\nOdpowiedź została przygotowana zgodnie z rekomendacjami Mazowieckiego Urzedu Wojewódzkiego\r\nw Sprawie udzielania informacji dotyczących zasobów ochrony ludności i obrony cywilnej.\r\n\r\nOsoby do kontaktu: Mateusz Krawczyk, mateusz.krawczykQum.warszawa.pl, telefon: 22 443 11 15,\r\noraz Bartłomiej Wancerz, bwancerzQum.warszawa.pl, telefon: 22 443 11 82, adres do korespondencji:\r\nAI. Jerozolimskie 44, 00-024 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-\r\n50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\nRafał Zaniewski\r\nZastępca Dyrektora Biura\r\n\r\nStołeczne Centrum Bezpieczeństwa\r\n22 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c13edd0ee617",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o sposoby awaryjnego zaopatrzenia mieszkańców Dzielnicy Wola w wodę w przypadku długotrwałego zakłócenia dostaw z sieci wodociągowej, w tym o wyznaczone punkty dystrybucji, ich wydajność, zapasy wody oraz środki do jej magazynowania i uzdatniania.",
+"podsumowanie_odpowiedz": "Urząd informuje, że realizuje zadania wynikające z ustawy o ochronie ludności i obronie cywilnej, jednak dane dotyczące zasobów ochrony ludności nie stanowią informacji publicznej i nie zostały udostępnione.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12807,7 +12837,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-927",
-"updated": "2026-12-20T08:23:22",
+"updated": "2027-01-02T09:54:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+927+Radny+Mateusz+Kuli%C5%84ski+zaopatrzenia+w+%C5%BCywno%C5%9B%C4%87.pdf/12576bb3-e67f-ceeb-c8d5-63134f7703ab?t=1791188996276",
 "pdf_pismo_nazwa": "Interpelacja+927+Radny+Mateusz+Kuliński+zaopatrzenia+w+żywność.pdf",
@@ -12824,31 +12854,26 @@
 "tresc_odpowiedzi": "ek Urząd Miasta Stołecznego Warszawy\r\n%e Stołeczne Centrum Bezpieczeństwa\r\n\r\nul. Młynarska 43/45, 01-170 Warszawa, tel. 22 443 11 20, faks 22 443 11 22\r\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\r\nSekretariat.CBQum.warszawa.pl, um.warszawa.pl\r\n\r\nWarszawa, 22 października 2026\r\n\r\nZnak sprawy: UD-XVII-ZORIL.0003.63.2026\r\n\r\nPan\r\n\r\nKrzysztof Strzałkowski\r\nBurmistrz Dzielnicy Wola\r\nm.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na interpelacje nr 928/63/2026, 927/62/2026, 926/61/2026 oraz\r\n924/59/2026 z dnia 25 września 2026 r. Radnego Dzielnicy Wola m.st. Warszawy Pana\r\nMateusza Kulińskiego.\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nw Odpowiedzi na cztery interpelacje radnego dzielnicy Wola, Pana Mateusza Kulińskiego, informuję,\r\nże m.st. Warszawa realizuje zadania wynikające z ustawy z dnia 5 grudnia 2024 r. o ochronie ludności\r\ni obronie cywilnej (dalej jako ustawa) oraz podejmuje działania mające na celu zabezpieczenie dostępu\r\ndo zasobów zgodnie z zapisami ustawy.\r\n\r\nJednocześnie informuję, że zgodnie z art. 27 ustawy, dane dotyczące podmiotów oraz zasobów\r\nochrony ludności i obrony cywilnej podlegają gromadzeniu w ewidencjach. Stosownie do art. 28 ustawy\r\ndane zawarte w Centralnej Ewidencji Zasobów oraz Wojewódzkiej Ewidencji Zasobów nie stanowią\r\ninformacji publicznej w rozumieniu ustawy z dnia 6 września 2001 roku o dostępie do informacji\r\npublicznej.\r\n\r\nOdpowiedź została przygotowana zgodnie z rekomendacjami Mazowieckiego Urzedu Wojewódzkiego\r\nw Sprawie udzielania informacji dotyczących zasobów ochrony ludności i obrony cywilnej.\r\n\r\nOsoby do kontaktu: Mateusz Krawczyk, mateusz.krawczykQum.warszawa.pl, telefon: 22 443 11 15,\r\noraz Bartłomiej Wancerz, bwancerzQum.warszawa.pl, telefon: 22 443 11 82, adres do korespondencji:\r\nAI. Jerozolimskie 44, 00-024 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-\r\n50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\nRafał Zaniewski\r\nZastępca Dyrektora Biura\r\n\r\nStołeczne Centrum Bezpieczeństwa\r\n22 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Tennis Spot"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "61cefcf8cd5a",
-"lokalizacje": [
-{
-"nazwa": "Tennis Spot",
-"lat": 52.14086,
-"lon": 20.994902,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Ursynów"
+"dzielnice_tekst": [
+"Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Ursynów"
-]
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o sposoby zapewnienia mieszkańcom Dzielnicy Wola dostępu do żywności w sytuacji zagrożenia powodującego zakłócenia w standardowych łańcuchach dostaw. Interesuje go, czy utrzymywane są zapasy żywności, czy istnieją umowy z podmiotami zewnętrznymi, lokalizacja punktów dystrybucji oraz rozwiązania dla osób wymagających wsparcia w dotarciu do nich.",
+"podsumowanie_odpowiedz": "Urząd informuje, że m.st. Warszawa realizuje zadania wynikające z ustawy o ochronie ludności i obronie cywilnej, zapewniając dostęp do zasobów zgodnie z jej zapisami. Dane dotyczące zasobów ochrony ludności nie stanowią informacji publicznej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12860,7 +12885,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-926",
-"updated": "2026-12-20T08:23:38",
+"updated": "2027-01-02T09:54:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+926+Radny+Mateusz+Kuli%C5%84ski+zabezpieczenia+produkt%C3%B3w+leczniczych.pdf/97aa5172-7a8c-f3c1-213d-96ddd87724b7?t=1790942804860",
 "pdf_pismo_nazwa": "Interpelacja+926+Radny+Mateusz+Kuliński+zabezpieczenia+produktów+leczniczych.pdf",
@@ -12875,16 +12900,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.75,
 "tresc_odpowiedzi": "ek Urząd Miasta Stołecznego Warszawy\r\n%e Stołeczne Centrum Bezpieczeństwa\r\n\r\nul. Młynarska 43/45, 01-170 Warszawa, tel. 22 443 11 20, faks 22 443 11 22\r\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\r\nSekretariat.CBQum.warszawa.pl, um.warszawa.pl\r\n\r\nWarszawa, 22 października 2026\r\n\r\nZnak sprawy: UD-XVII-ZORIL.0003.63.2026\r\n\r\nPan\r\n\r\nKrzysztof Strzałkowski\r\nBurmistrz Dzielnicy Wola\r\nm.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na interpelacje nr 928/63/2026, 927/62/2026, 926/61/2026 oraz\r\n924/59/2026 z dnia 25 września 2026 r. Radnego Dzielnicy Wola m.st. Warszawy Pana\r\nMateusza Kulińskiego.\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nw Odpowiedzi na cztery interpelacje radnego dzielnicy Wola, Pana Mateusza Kulińskiego, informuję,\r\nże m.st. Warszawa realizuje zadania wynikające z ustawy z dnia 5 grudnia 2024 r. o ochronie ludności\r\ni obronie cywilnej (dalej jako ustawa) oraz podejmuje działania mające na celu zabezpieczenie dostępu\r\ndo zasobów zgodnie z zapisami ustawy.\r\n\r\nJednocześnie informuję, że zgodnie z art. 27 ustawy, dane dotyczące podmiotów oraz zasobów\r\nochrony ludności i obrony cywilnej podlegają gromadzeniu w ewidencjach. Stosownie do art. 28 ustawy\r\ndane zawarte w Centralnej Ewidencji Zasobów oraz Wojewódzkiej Ewidencji Zasobów nie stanowią\r\ninformacji publicznej w rozumieniu ustawy z dnia 6 września 2001 roku o dostępie do informacji\r\npublicznej.\r\n\r\nOdpowiedź została przygotowana zgodnie z rekomendacjami Mazowieckiego Urzedu Wojewódzkiego\r\nw Sprawie udzielania informacji dotyczących zasobów ochrony ludności i obrony cywilnej.\r\n\r\nOsoby do kontaktu: Mateusz Krawczyk, mateusz.krawczykQum.warszawa.pl, telefon: 22 443 11 15,\r\noraz Bartłomiej Wancerz, bwancerzQum.warszawa.pl, telefon: 22 443 11 82, adres do korespondencji:\r\nAI. Jerozolimskie 44, 00-024 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-\r\n50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\nRafał Zaniewski\r\nZastępca Dyrektora Biura\r\n\r\nStołeczne Centrum Bezpieczeństwa\r\n22 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f08e31fab464",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o sposób zapewnienia mieszkańcom Dzielnicy Wola dostępu do produktów leczniczych i wyrobów medycznych w przypadku zagrożenia zakłócającego standardowy system dystrybucji oraz o utrzymywane zapasy, umowy z podmiotami leczniczymi i awaryjne miejsca dystrybucji.",
+"podsumowanie_odpowiedz": "Urząd informuje, że m.st. Warszawa realizuje zadania wynikające z ustawy o ochronie ludności i obronie cywilnej, gromadząc dane o zasobach w ewidencjach zgodnie z art. 27 i 28 tej ustawy. Dane te nie są udostępniane publicznie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12896,7 +12933,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-925",
-"updated": "2026-12-20T08:23:47",
+"updated": "2027-01-02T09:54:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+925+Radny+Mateusz+Kuli%C5%84ski+zabezpieczenia+awaryjnego+zasilania.pdf/c4bfb22f-850f-e076-82d8-7ddd4001aceb?t=1790942740729",
 "pdf_pismo_nazwa": "Interpelacja+925+Radny+Mateusz+Kuliński+zabezpieczenia+awaryjnego+zasilania.pdf",
@@ -12908,31 +12945,26 @@
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 25.09.2026 17:02\r\nAutor: Mateusz KULIŃSKI\r\n\r\nWarszawa, 25 września 2026 roku\r\n\r\nInterpelacja nr 40/2026\r\n\r\nRadnego Rady Dzielnicy Wola m.st. Warszawy\r\n\r\nw sprawie: zabezpieczenia awaryjnego zasilania na terenie Dzielnicy Wola\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\ndziałając na podstawie art. 24 ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, w związku z\r\nustawą z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy oraz Statutem Dzielnicy Wola m.st.\r\nWarszawy, składam niniejszą interpelację.\r\n\r\nUstawa z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej wskazuje, że zasoby ochrony ludności\r\nobejmują w szczególności zapasowe źródła energii. Jednocześnie przepisy dotyczące planowania w ochronie\r\nludności przewidują uwzględnianie w planach zarządzania kryzysowego wykazów źródeł energii.\r\n\r\nDługotrwała przerwa w dostawach energii elektrycznej może mieć bezpośredni wpływ na funkcjonowanie\r\nadministracji, placówek opiekuńczych, systemów łączności, infrastruktury wodociągowej oraz innych usług\r\nistotnych z punktu widzenia bezpieczeństwa mieszkańców. Zasadne jest zatem ustalenie, jakie rozwiązania w\r\nzakresie awaryjnego zasilania zostały przewidziane na terenie Dzielnicy Wola.\r\n\r\nW związku z powyższym zwracam się z prośbą o udzielenie odpowiedzi na następujące pytania:\r\n\r\n1.0] Jakie zapasowe źródła energii elektrycznej, w szczególności agregaty prądotwórcze, znajdują się w\r\ndyspozycji Urzędu Dzielnicy Wola lub jednostek organizacyjnych działających na jej terenie?\r\n\r\n2.0] Proszę o wskazanie, które obiekty użyteczności publicznej na terenie Dzielnicy Wola posiadają własne\r\nawaryjne źródła zasilania, w szczególności Urząd Dzielnicy, placówki opiekuńcze, szkoły, obiekty przeznaczone\r\ndo wykorzystania na potrzeby ochrony ludności oraz inne kluczowe obiekty.\r\n\r\n3.0] Jaka jest moc oraz przewidywany czas pracy poszczególnych awaryjnych źródeł zasilania przy\r\nzabezpieczonych zasobach paliwa?\r\n\r\n4.0 Czy zostały określone obiekty na terenie Dzielnicy Wola, których funkcjonowanie powinno zostać utrzymane\r\nw pierwszej kolejności w przypadku długotrwałej przerwy w dostawach energii elektrycznej?\r\n\r\n5.0 Czy istnieją mobilne agregaty prądotwórcze, które mogą zostać skierowane do obiektów pozbawionych\r\nstałego awaryjnego źródła zasilania? Jeżeli tak, proszę o wskazanie ich liczby i możliwości technicznych.\r\n\r\n6.0 Czy przeprowadzono analizę, przez jaki okres kluczowe obiekty na terenie Dzielnicy Wola mogą\r\nfunkcjonować bez dostaw energii z sieci elektroenergetycznej oraz czy przeprowadzano praktyczne testy\r\ndziałania awaryjnych źródeł zasilania?\r\n\r\n7.0] Czy planowane są dalsze zakupy, modernizacja lub instalacja zapasowych źródeł energii na terenie\r\nDzielnicy Wola? Jeżeli tak, proszę o wskazanie planowanych działań.\r\n\r\nCelem niniejszej interpelacji jest ustalenie, w jakim stopniu Dzielnica Wola i znajdujące się na jej terenie\r\nkluczowe obiekty są przygotowane do funkcjonowania w przypadku długotrwałego zakłócenia lub całkowitego\r\nprzerwania dostaw energii elektrycznej.\r\n\r\nZ poważaniem\r\nMateusz Kuliński\r\n\r\n28.09.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5dd079e7bcd5",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zakres i stan zabezpieczeń awaryjnego zasilania na terenie Dzielnicy Wola. Interesuje go, jakie zapasowe źródła energii (agregaty prądotwórcze) są dostępne w Urzędzie Dzielnicy oraz w kluczowych obiektach użyteczności publicznej, ich moc, czas pracy i planowane modernizacje.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazuje informację do Wydziału Zarządzania Kryzysowego i Ochrony Ludności Urzędu m.st. Warszawy, który prowadzi ewidencję zapasowych źródeł energii na terenie miasta. Dane dotyczące konkretnych obiektów i parametrów technicznych są gromadzone w ramach planów zarządzania kryzysowego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12944,7 +12976,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-924",
-"updated": "2026-12-20T08:24:00",
+"updated": "2027-01-02T09:54:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+924+Radny+Mateusz+Kuli%C5%84ski+zabezpieczenia+zapas%C3%B3w+paliwa.pdf/b1ad7113-d3a3-3b52-aa6d-a32bf3e0de3f?t=1790942672688",
 "pdf_pismo_nazwa": "Interpelacja+924+Radny+Mateusz+Kuliński+zabezpieczenia+zapasów+paliwa.pdf",
@@ -12961,31 +12993,26 @@
 "tresc_odpowiedzi": "ek Urząd Miasta Stołecznego Warszawy\r\n%e Stołeczne Centrum Bezpieczeństwa\r\n\r\nul. Młynarska 43/45, 01-170 Warszawa, tel. 22 443 11 20, faks 22 443 11 22\r\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\r\nSekretariat.CBQum.warszawa.pl, um.warszawa.pl\r\n\r\nWarszawa, 22 października 2026\r\n\r\nZnak sprawy: UD-XVII-ZORIL.0003.63.2026\r\n\r\nPan\r\n\r\nKrzysztof Strzałkowski\r\nBurmistrz Dzielnicy Wola\r\nm.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na interpelacje nr 928/63/2026, 927/62/2026, 926/61/2026 oraz\r\n924/59/2026 z dnia 25 września 2026 r. Radnego Dzielnicy Wola m.st. Warszawy Pana\r\nMateusza Kulińskiego.\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nw Odpowiedzi na cztery interpelacje radnego dzielnicy Wola, Pana Mateusza Kulińskiego, informuję,\r\nże m.st. Warszawa realizuje zadania wynikające z ustawy z dnia 5 grudnia 2024 r. o ochronie ludności\r\ni obronie cywilnej (dalej jako ustawa) oraz podejmuje działania mające na celu zabezpieczenie dostępu\r\ndo zasobów zgodnie z zapisami ustawy.\r\n\r\nJednocześnie informuję, że zgodnie z art. 27 ustawy, dane dotyczące podmiotów oraz zasobów\r\nochrony ludności i obrony cywilnej podlegają gromadzeniu w ewidencjach. Stosownie do art. 28 ustawy\r\ndane zawarte w Centralnej Ewidencji Zasobów oraz Wojewódzkiej Ewidencji Zasobów nie stanowią\r\ninformacji publicznej w rozumieniu ustawy z dnia 6 września 2001 roku o dostępie do informacji\r\npublicznej.\r\n\r\nOdpowiedź została przygotowana zgodnie z rekomendacjami Mazowieckiego Urzedu Wojewódzkiego\r\nw Sprawie udzielania informacji dotyczących zasobów ochrony ludności i obrony cywilnej.\r\n\r\nOsoby do kontaktu: Mateusz Krawczyk, mateusz.krawczykQum.warszawa.pl, telefon: 22 443 11 15,\r\noraz Bartłomiej Wancerz, bwancerzQum.warszawa.pl, telefon: 22 443 11 82, adres do korespondencji:\r\nAI. Jerozolimskie 44, 00-024 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-\r\n50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\nRafał Zaniewski\r\nZastępca Dyrektora Biura\r\n\r\nStołeczne Centrum Bezpieczeństwa\r\n22 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Tennis Spot"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7a5a40c86bb7",
-"lokalizacje": [
-{
-"nazwa": "Tennis Spot",
-"lat": 52.14086,
-"lon": 20.994902,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Ursynów"
+"dzielnice_tekst": [
+"Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Ursynów"
-]
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o sposób zabezpieczenia dostępu do paliwa na potrzeby realizacji zadań ochrony ludności na terenie Dzielnicy Wola, w tym utrzymywanie zapasów, ich rodzaj, podmioty odpowiedzialne oraz procedury uzupełniania i dystrybucji w sytuacjach kryzysowych.",
+"podsumowanie_odpowiedz": "Urząd informuje, że m.st. Warszawa realizuje zadania wynikające z ustawy o ochronie ludności i obronie cywilnej, w tym gromadzenie danych o zasobach w ewidencjach zgodnie z art. 27 i 28 ustawy. Dane te nie stanowią informacji publicznej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12997,7 +13024,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-923",
-"updated": "2026-12-20T08:24:18",
+"updated": "2027-01-02T09:54:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+923+Radny+Mateusz+Kuli%C5%84ski+zabezpieczenia+%C5%82%C4%85czno%C5%9Bci.pdf/2e98576b-bc6d-613e-8749-4158a27dedc2?t=1790942583786",
 "pdf_pismo_nazwa": "Interpelacja+923+Radny+Mateusz+Kuliński+zabezpieczenia+łączności.pdf",
@@ -13014,31 +13041,26 @@
 "tresc_odpowiedzi": "p Urząd Miasta Stołecznego Warszawy\r\n\r\ne Stołeczne Centrum Bezpieczeństwa\r\n\r\nul. Młynarska 43/45, 01-170 Warszawa, tel. 22 443 11 20, faks 22 443 11 22\r\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\r\nSekretariat.CBQum.warszawa.pl, um.warszawa.pl\r\n\r\nWarszawa, 23 października 2026\r\n\r\nZnak sprawy: UD-XVII-ZORIL.0003.58.2026\r\n\r\nPan\r\n\r\nKrzysztof Strzałkowski\r\nBurmistrz Dzielnicy Wola\r\nm.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na interpelację nr 923/58/2026 z dnia 25 września 2026 r. Radnego\r\nDzielnicy Wola m.st. Warszawy Pana Mateusza Kulińskiego.\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nw odpowiedzi na interpelację radnego Dzielnicy Wola Pana Mateusza Kulińskiego z dnia 25 września\r\n2026 r., która wpłynęła do Stołecznego Centrum Bezpieczeństwa 2 października 2026 r., w zakresie\r\npytań 1, 2, 3 oraz 5 informuję co następuje: zgodnie z art. 74 ust. 1 ustawy z dnia\r\n\r\n5 grudnia 2024 r. o ochronie ludności i obronie cywilnej! System Bezpiecznej Łączności Państwowej\r\n(dalej w skrócie SBŁP) organizuje i nadzoruje minister właściwy do spraw wewnętrznych.\r\n\r\nW skład SBŁP wchodzą następuje podsystemy:\r\n1) jawnej łączności stacjonarnej,\r\n2) niejawnej łączności stacjonarnej,\r\n3)  wielopunktowej wideokonferencji,\r\n4) bezpiecznej radiowej łączności mobilnej, w tym niejawnej komórkowej,\r\n5) bezpiecznej radiowej łączności trankingowej,\r\n6) bezpiecznej łączności satelitarnej, w tym niejawnej.\r\n\r\nPytania o zapasowe systemy łączności należą do obszarów wrażliwych, w tym objętych ochroną\r\ninformacji wynikającą z ustawy z dnia 5 grudnia 2010 r. o ochronie informacji niejawnych. Stołeczne\r\nCentrum Bezpieczeństwa nie jest upoważnione do przekazywania szczegółowych danych na temat\r\nSBŁP.\r\n\r\nAd. 4. Urząd Dzielnicy Wola może utrzymywać całodobowo łączność telefoniczną z Miejskim\r\nStanowiskiem Kierowania (zwanym dalej MSK) funkcjonującym w Stołecznym Centrum\r\nBezpieczeństwa. Do zakresu działań MSK należy w szczególności pełnienie dyżurów w systemie\r\nzmianowym, w tym:\r\n\r\nprzyjmowanie zgłoszeń od mieszkańców o zagrożeniach oraz stosownie do okoliczności\r\ni kompetencji reagowanie na zaistniałe zdarzenia;\r\n\r\nprzekazywanie zgłoszeń o wystąpieniu nagłych zdarzeń do właściwych służb ratowniczych,\r\nporządkowych i technicznych, ich monitorowanie i ocena oraz uruchomienie procedur\r\nreagowania kryzysowego;\r\n\r\n1 Dz.U. 2024 poz. 1907 z późn. zm.\r\n\n\nrealizowanie zadań dotyczących informowania, ostrzegania i alarmowania mieszkańców\r\nm.st. Warszawy oraz innych podmiotów o zagrożeniach i likwidacji ich skutków.\r\n\r\nAd. 6. Realizacja kolejnych zakupów i modernizacji środków łączności jest uzależniona od puli środków\r\nfinansowych dla jednostek samorządu terytorialnego przewidzianych do realizacji w ramach Programu\r\nOchrony Ludności i Obrony Cywilnej na lata 2027-2031.\r\n\r\nOsoby do kontaktu: Mateusz Krawczyk, mateusz.krawczykQum.warszawa.pl, telefon: 22 443 11 15,\r\nBartłomiej Wancerz, bwancerzQum.warszawa.pl, telefon: 22 443 11 82; adres do korespondencji:\r\nAI. Jerozolimskie 44, 00-024 Warszawa. ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408\r\n50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nRafał Zaniewski\r\n\r\nZastępca Dyrektora Biura\r\nStołeczne Centrum Bezpieczeństwa\r\n23 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8f0e8a96f45b",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o systemy i środki łączności przewidziane do wykorzystania przez Urząd Dzielnicy Wola oraz jednostki działające na jej terenie w przypadku poważnego zagrożenia lub awarii standardowych sieci telekomunikacyjnych. Interesuje go, czy Urząd dysponuje niezależnymi lub zapasowymi środkami łączności, czy został objęty Systemem Bezpiecznej Łączności Państwowej oraz z jakimi służbami może utrzymywać bezpośrednią łączność w procedurach kryzysowych. Pyta także o przeprowadzone testy sprawdzające możliwość utrzymania łączności w warunkach awaryjnych oraz plany modernizacji środków łączności.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola może utrzymywać całodobowo łączność telefoniczną z Miejskim Stanowiskiem Kierowania w Stołecznym Centrum Bezpieczeństwa, które realizuje zadania dotyczące reagowania na zagrożenia i alarmowania mieszkańców. System Bezpiecznej Łączności Państwowej obejmuje m.in. bezpieczną łączność radiową, satelitarną i stacjonarną, jednak szczegółowe dane dotyczące jego funkcjonowania są objęte ochroną informacji niejawnych. Realizacja zakupów i modernizacji środków łączności zależy od dostępnych środków finansowych w ramach Programu Ochrony Ludności i Obrony Cywilnej na lata 2027-2031.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13201,7 +13223,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-919",
-"updated": "2026-12-20T08:22:15",
+"updated": "2027-01-02T09:53:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/0/Zapytanie+919+Radni+Juliana+Gosiewska%3B+Jaros%C5%82aw+Lewandowski.pdf/b088090c-1d40-a0a2-49c1-39e38f403e0f?t=1790941743170",
 "pdf_pismo_nazwa": "Zapytanie+919+Radni+Juliana+Gosiewska;+Jarosław+Lewandowski.pdf",
@@ -13228,7 +13250,7 @@
 "numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c2b5e3085886",
 "lokalizacje": [
 {
@@ -13236,14 +13258,14 @@
 "lat": 52.233314,
 "lon": 20.997005,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Ciepła 1",
 "lat": 52.233581,
 "lon": 20.996903,
 "precyzja": "adres_przyblizony",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13255,7 +13277,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o dalsze losy dwóch przedwojennych kamienic przy ul. Twarda 28 i ul. Ciepła 1 oraz o status ochrony konserwatorskiej tych obiektów. Pyta także o przyczyny obecności przypadkowych grafik na fasadach i brak ich usuwania.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola przekazuje odpowiedź Zakładu Gospodarowania Nieruchomościami w Dzielnicy Wola, która nie została dołączona do dokumentu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -13386,7 +13411,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "makowiecka-dorota-interpelacja-nr-916",
-"updated": "2026-12-20T08:20:41",
+"updated": "2027-01-02T09:53:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+916+Radna+Dorota+Makowiecka.pdf/908a1a1a-e0d9-99a6-73c5-3b44ca56506a?t=1790940269056",
 "pdf_pismo_nazwa": "Interpelacja+916+Radna+Dorota+Makowiecka.pdf",
@@ -13407,7 +13432,7 @@
 "numer": "15"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "eb42aa958a7a",
 "lokalizacje": [
 {
@@ -13415,7 +13440,7 @@
 "lat": 52.243566,
 "lon": 20.984068,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13427,7 +13452,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna pyta o aktualny stan realizacji zapowiedzianej zmiany organizacji ruchu w rejonie budynku przy ul. Dzielnej 15, w tym o sporządzenie, zatwierdzenie i wdrożenie projektu organizacji ruchu z ustawieniem znaku D-4a „droga bez przejazdu”.",
+"podsumowanie_odpowiedz": "Zmiana organizacji ruchu została zrealizowana – znak D-4a „droga bez przejazdu” został ustawiony w terenie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13439,7 +13467,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "makowiecka-dorota-interpelacja-nr-915",
-"updated": "2026-12-20T08:21:04",
+"updated": "2027-01-02T09:53:39+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+915+Radna+Dorota+Makowiecka.pdf/006d90a1-8af3-72f2-df39-63ac2a2ac6e0?t=1790940009994",
 "pdf_pismo_nazwa": "Interpelacja+915+Radna+Dorota+Makowiecka.pdf",
@@ -13458,9 +13486,19 @@
 {
 "rodzaj": "ulica",
 "ulica": "Okopowa"
+},
+{
+"rodzaj": "adres",
+"ulica": "Okopowa",
+"numer": "18"
+},
+{
+"rodzaj": "adres",
+"ulica": "Okopowa",
+"numer": "24"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "648a4ed83add",
 "lokalizacje": [
 {
@@ -13468,7 +13506,21 @@
 "lat": 52.24519,
 "lon": 20.97729,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Okopowa 18",
+"lat": 52.240073,
+"lon": 20.97815,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Okopowa 24",
+"lat": 52.241766,
+"lon": 20.978223,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13480,7 +13532,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Wola zwraca się z prośbą o rozważenie rekultywacji istniejących pasów zieleni przy ul. Okopowej wzdłuż torowiska na odcinku Okopowa 18–24. Proponuje uporządkowanie terenu poprzez odtworzenie trawnika, usunięcie chwastów i pokrzyw oraz wprowadzenie regularnej pielęgnacji.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Wola przekazał interpelację do Zarządu Zieleni m.st. Warszawy w celu zajęcia stanowiska w sprawie i poinformuje radną o otrzymanej odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
