@@ -7947,7 +7947,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-22",
 "slug": "oborski-jaroslaw-interpelacja-nr-1012",
-"updated": "2026-12-20T10:07:35",
+"updated": "2027-01-02T10:28:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1012.pdf/1b5ed3f9-d475-0126-63db-88fd264e10a5?t=1788869004102",
 "pdf_pismo_nazwa": "Interpelacja+1012.pdf",
@@ -7966,9 +7966,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Synów Pułku"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5b1e476140df",
 "lokalizacje": [
 {
@@ -7976,11 +7980,13 @@
 "lat": 52.224133,
 "lon": 20.91954,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bemowo"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -7988,7 +7994,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny zwraca się z prośbą o przeprowadzenie gruntownej pielęgnacji terenu zielonego wokół ul. Synów Pułku, w tym podcinki drzew, pielęgnacji krzewów, usunięcia śmieci oraz dosadzenia nowych krzewów. Proponuje także ustawienie stojaków na rowery po uporządkowaniu terenu.",
+"podsumowanie_odpowiedz": "Zlecono wykonawcy prace zieleniarskie i porządkowe przy ul. Synów Pułku, w tym odsłonięcie latarni i znaków drogowych, pielęgnację krzewów oraz usunięcie śmieci i gałęzi. Rozważone zostanie wykonanie nasadzeń krzewów i postawienie stojaków na rowery, jednak zależy to od dostępności środków w budżecie dzielnicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

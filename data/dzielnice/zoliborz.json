@@ -3489,7 +3489,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "smoczny-konrad-interpelacja-nr-474",
-"updated": "2026-12-20T10:12:42",
+"updated": "2027-01-02T10:28:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+474.2026.pdf/5b5d9bd7-e4fb-d384-9eda-4cc9606de488?t=1788856078255",
 "pdf_pismo_nazwa": "Interpelacja+nr+474.2026.pdf",
@@ -3507,40 +3507,36 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Żoliborski Dom Kultury"
+"ulica": "Marymont",
+"nazwa": "przejście podziemne stacji Metro Marymont"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Dom Kultur"
+"ulica": "Marymont",
+"nazwa": "stacja Metro Marymont"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Sokolnickiego",
+"nazwa": "Żoliborski Dom Kultury w Forcie Sokolnickiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4ef90f5d2c7c",
 "lokalizacje": [
+{
+"nazwa": "Metro Marymont",
+"lat": 52.271803,
+"lon": 20.96829,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Żoliborski Dom Kultury",
 "lat": 52.265456,
 "lon": 20.989866,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Dom Kultur",
-"lat": 52.252886,
-"lon": 21.041728,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3548,15 +3544,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
-"Śródmieście",
 "Żoliborz"
 ],
 "obszary": [
-"Praga-Północ",
-"Śródmieście",
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz wnioskuje o rozpatrzenie możliwości montażu oddolnej grafiki przedstawiającej Żoliborz w przejściu podziemnym stacji Metro Marymont. Inicjatywa ma na celu poprawę estetyki przestrzeni publicznej poprzez wprowadzenie barwnej twórczości lokalnej, zabezpieczonej płytą z pleksi.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Żoliborz przekazał sprawę do opiniowania Zarządowi Dróg Miejskich i udzieli odpowiedzi po otrzymaniu stanowiska.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3568,7 +3563,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-28",
 "slug": "cichecka-joanna-interpelacja-nr-472",
-"updated": "2026-12-20T10:16:29",
+"updated": "2027-01-02T10:28:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+472.2026.pdf/4e4dd106-da74-cf02-c2c9-79e9d21e70a8?t=1788510839314",
 "pdf_pismo_nazwa": "interpelacja+nr+472.2026.pdf",
@@ -3586,10 +3581,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Kępa Potocka"
+"nazwa": "Park Kępa Potocka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "82f58ea217f6",
 "lokalizacje": [
 {
@@ -3597,7 +3592,7 @@
 "lat": 52.281409,
 "lon": 20.985541,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3609,7 +3604,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radna pyta o termin planowanej modernizacji latarni oświetleniowych w parku Kępa Potocka, które są przestarzałe i nie zapewniają odpowiedniego oświetlenia alejek.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi w terminie. Zastępca Burmistrza zwrócił się do Dyrektora Zarządu Dróg Miejskich o przekazanie odpowiedzi do 11.09.2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
