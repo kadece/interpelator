@@ -222,7 +222,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "grudzien-wanda-interpelacja-nr-224",
-"updated": "2027-01-01T06:55:53",
+"updated": "2027-01-02T09:40:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/0/Interpelacja+224.pdf/a063f9bb-1a93-8119-6624-11c954e2cf4e?t=1798635539366",
 "pdf_pismo_nazwa": "Interpelacja+224.pdf",
@@ -235,16 +235,13 @@
 "tresc": "Radna Dzielnicy Praga-Północ\r\nm. st. Warszawy\r\nWanda Grudzień\r\nRada Dzielnicy Praga-Północ\r\n\r\nKadencja 2024-2029\r\nul. Kłopotowskiego 15\r\n\r\n|-\r\n\r\n-|\r\n\r\nWarszawa\r\nPraga-Północ\r\n\r\nh PODPIS ZAUFANY\r\n\r\nWANDA |\r\nGRUDZIEŃ\r\n\r\nT 22 12.2026 00:15:24 GHT+1\r\n| cz Dokument podpisany elektroniczne\r\nWpłynęło do Wydziału Obsługi\r\nRady dla Dzielnicy Praga-Północ\r\nm.st. Warszawy\r\n\r\n-. 29 -12- 2026\r\n\r\nw dniu ..5.%....:e:4:00:00 r.\r\n\r\nw ramach wykonywania mandatu radnego przekładamy INTERPELACJĘ w następującej sprawie:\r\n\r\nZwracam się z prośbą o wymianę chodnika przy pomniku Józefa Szanajcy. Obecne płyty są mocno\r\nwysłużone i częściowo zapadnięte, co nie licuje z miejscem pamięci. Załączam zdjęcie.\r\n\r\n|-\r\n\r\nWarszawa, dnia 21.12.2026 r.\r\n\r\n| Po wypełnieniu interpelacji, należy ją przekazać do Wydziału Obsługi Rady dla Dzielnicy Praga-Północ\r\n\r\nm. st. Warszawy.\r\n\r\n|\r\n\r\nZarejestrowano pod nr... MD.=. VI... NOR...0003. 0H.2026 EEEE\r\n\r\nL\r\n\n\n(Przewodniczący Rady Dzielnicy Praga-Północ m.st. Warszawy\r\n\"RZEWODNIC.\r\n. 249 -12- 2026 DZIELWICY ŻĄC RĄDY\r\nCOON h RAGA PÓŁNOE CGI RSZAYY\r\nPodpis\r\n\r\naż Marcin Dąbrovygy . . ;\r\nOdpowiedź (w 2 egzemplarzach) na zgłoszoną intefpelację powinna być\r\n\r\nudzielona pisemnie nie później niż w terminie 14 dni od daty otrzymania*.\r\n\r\n* Art. 24 ust. 6 ustawy z dnia 8 marca 1990r. o samorządzie gminnym (Dz.U.2019.506 j.t.)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Praga"
+"ulica": "Kłopotowskiego",
+"numer": "15",
+"nazwa": "pomnik Józefa Szanajcy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0b9cbe8960de",
 "lokalizacje": [
 {
@@ -252,14 +249,7 @@
 "lat": 52.250919,
 "lon": 21.03222,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Praga",
-"lat": 52.277511,
-"lon": 21.022353,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -271,7 +261,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radna pyta o wymianę chodnika przy pomniku Józefa Szanajcy, który jest mocno zniszczony i częściowo zapadnięty. Do pisma dołączono zdjęcie dokumentujące stan nawierzchni.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

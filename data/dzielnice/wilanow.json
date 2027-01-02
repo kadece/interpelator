@@ -9,7 +9,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-31",
 "slug": "muszynska-magdalena-interpelacja-nr-444",
-"updated": "2027-01-01T06:53:44",
+"updated": "2027-01-02T09:39:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+444.pdf/c6654c12-b595-c5c3-a0cd-84763f79ed6f?t=1798716795037",
 "pdf_pismo_nazwa": "Interpelacja+444.pdf",
@@ -25,7 +25,7 @@
 "ulica": "Okrzeszyńska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d5bbb72ca5a5",
 "lokalizacje": [
 {
@@ -33,7 +33,7 @@
 "lat": 52.150712,
 "lon": 21.136164,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -45,7 +45,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o możliwości poprawy stanu technicznego ul. Okrzeszyńskiej na Kępie Zawadowskiej, w tym planowane prace remontowe, doraźne działania poprawiające bezpieczeństwo i komfort mieszkańców oraz uwzględnienie modernizacji ulicy w przyszłych planach inwestycyjnych.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -57,7 +60,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-29",
 "slug": "szymanski-pawel-interpelacja-nr-443",
-"updated": "2027-01-01T06:56:22",
+"updated": "2027-01-02T09:40:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+443.pdf/5b7558e4-045e-f682-34ce-5cb04fd229cb?t=1798530961837",
 "pdf_pismo_nazwa": "Interpelacja+443.pdf",
@@ -71,9 +74,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Zdrowa"
+},
+{
+"rodzaj": "adres",
+"ulica": "Zdrowa",
+"numer": "4"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "149ad4c09cb5",
 "lokalizacje": [
 {
@@ -81,7 +89,14 @@
 "lat": 52.168264,
 "lon": 21.063981,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Zdrowa 4",
+"lat": 52.167383,
+"lon": 21.064511,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -93,7 +108,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań w związku z zanieczyszczaniem ul. Zdrowej przez pojazdy obsługujące inwestycję budowlaną. Wnioskuje o przeprowadzenie kontroli terenu inwestycji, weryfikację stosowanych zabezpieczeń, oczyszczenie jezdni i chodników oraz wyegzekwowanie regularnego sprzątania ulicy. Prosi o informację o liczbie interwencji Straży Miejskiej i zastosowanych środkach prawnych oraz objęcie ulicy monitoringiem do zakończenia inwestycji.",
+"podsumowanie_odpowiedz": "Urzędnicy przeprowadzili kontrole terenu inwestycji i stanu czystości ul. Zdrowej. Stwierdzono niedostateczne zabezpieczenia przeciw nanoszeniu zanieczyszczeń. Inwestor zobowiązano do wdrożenia stanowisk do mycia kół pojazdów oraz regularnego sprzątania ulicy. Ul. Zdrowa objęta została dodatkowym monitoringiem porządkowym do zakończenia inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

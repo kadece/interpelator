@@ -9,7 +9,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "krasnodebska-anna-interpelacja-nr-528",
-"updated": "2027-01-01T06:55:16",
+"updated": "2027-01-02T09:39:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+528.2026.pdf/9ad3302a-8a6f-2825-6441-01d78b01c025?t=1798628103928",
 "pdf_pismo_nazwa": "interpelacja+nr+528.2026.pdf",
@@ -25,7 +25,7 @@
 "ulica": "Hanki Czaki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6444666bed27",
 "lokalizacje": [
 {
@@ -33,7 +33,7 @@
 "lat": 52.270635,
 "lon": 20.975702,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -45,7 +45,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Żoliborz pyta o powtarzające się uszkodzenia metalowych konstrukcji zabezpieczających drzewa przy ulicy Hanki Czaki. Zgłasza wątpliwości co do skuteczności dotychczasowych napraw i pyta o częstotliwość ich przeprowadzania, możliwość kontroli jakości oraz rozważenie wymiany konstrukcji na bardziej wytrzymałe.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Żoliborz przekazał sprawę do Wydziału Zieleni i Ochrony Środowiska m.st. Warszawy w celu podjęcia działań naprawczych i analizy przyczyn uszkodzeń.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

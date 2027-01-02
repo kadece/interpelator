@@ -9,7 +9,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "jankowski-karol-interpelacja-nr-1088",
-"updated": "2027-01-01T06:54:10",
+"updated": "2027-01-02T09:39:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Zapytanie+1088+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/544a1482-aa74-3afe-8647-71f1343f8607?t=1798636599251",
 "pdf_pismo_nazwa": "Zapytanie+1088+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -19,16 +19,37 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.82,
 "tresc": "Odpowiedź na Zapytanie\r\n\r\nZapytanie z dnia: 29.12.2026 20:58\r\nOdpowiedź z dnia: 29.12.2026 20:58\r\nAutor odpowiedzi: Agata PRUSZCZYŃSKA\r\n\r\nZapytanie dotyczy lokalu przy ul. Młynarskiej 37.\r\n\r\nProsimy o odpowiedzi na temat lokalu mieszczącego się na parterze w budynku nr 37 przy ul. Młynarskiej.\r\n\r\nPrzez lata w miejscu tym mieścił się Zakład Fryzjerski. Jak widać na zdjęciu lokal jest przystosowany do\r\npełnienia funkcji usługowej, gdyż wejście jest wprost z ul. Młynarskiej i doprowadzony jest do niego chodnik w\r\npoprzek trawnika.\r\n\r\nOd jakiegoś czasu Fryzjer tam już nie funkcjonuje i stąd nasze pytania:\r\n\r\n1. Jaki jest status prawny tegoż lokalu?\r\n\r\n2. Co aktualnie w nim się znajduje?\r\n\r\n3. Kto go użytkuje?\r\n\r\n4. Jakie są plany Dzielnicy względem niego w kontekście możliwości usługowych?\r\n\r\nAgata Pruszczyńska, Karol Jankowski, Jarosław Lewandowski\r\n\r\n30.12.2026 | Wygenerowano za pomocą app.esesja.pl",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Młynarska",
+"numer": "37"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b369ac128982",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Młynarska 37",
+"lat": 52.240432,
+"lon": 20.970323,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o status prawny, aktualne użytkowanie, podmiot korzystający oraz plany dzielnicy wobec lokalu usługowego na parterze budynku przy ul. Młynarskiej 37.",
+"podsumowanie_odpowiedz": "Lokal pozostaje w zarządzie dzielnicy. Obecnie nieużytkowany. Zgłoszone wnioski dotyczące zagospodarowania będą rozpatrywane w ramach planów inwestycyjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -40,7 +61,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "pruszczynska-agata-interpelacja-nr-1088",
-"updated": "2027-01-01T06:53:38",
+"updated": "2027-01-02T09:39:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Zapytanie+1088+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/544a1482-aa74-3afe-8647-71f1343f8607?t=1798636599251",
 "pdf_pismo_nazwa": "Zapytanie+1088+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -50,16 +71,37 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.82,
 "tresc": "Odpowiedź na Zapytanie\r\n\r\nZapytanie z dnia: 29.12.2026 20:58\r\nOdpowiedź z dnia: 29.12.2026 20:58\r\nAutor odpowiedzi: Agata PRUSZCZYŃSKA\r\n\r\nZapytanie dotyczy lokalu przy ul. Młynarskiej 37.\r\n\r\nProsimy o odpowiedzi na temat lokalu mieszczącego się na parterze w budynku nr 37 przy ul. Młynarskiej.\r\n\r\nPrzez lata w miejscu tym mieścił się Zakład Fryzjerski. Jak widać na zdjęciu lokal jest przystosowany do\r\npełnienia funkcji usługowej, gdyż wejście jest wprost z ul. Młynarskiej i doprowadzony jest do niego chodnik w\r\npoprzek trawnika.\r\n\r\nOd jakiegoś czasu Fryzjer tam już nie funkcjonuje i stąd nasze pytania:\r\n\r\n1. Jaki jest status prawny tegoż lokalu?\r\n\r\n2. Co aktualnie w nim się znajduje?\r\n\r\n3. Kto go użytkuje?\r\n\r\n4. Jakie są plany Dzielnicy względem niego w kontekście możliwości usługowych?\r\n\r\nAgata Pruszczyńska, Karol Jankowski, Jarosław Lewandowski\r\n\r\n30.12.2026 | Wygenerowano za pomocą app.esesja.pl",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Młynarska",
+"numer": "37"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b369ac128982",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Młynarska 37",
+"lat": 52.240432,
+"lon": 20.970323,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o status prawny, aktualne użytkowanie, podmiot użytkujący oraz plany dzielnicy wobec lokalu usługowego na parterze budynku przy ul. Młynarskiej 37, który wcześniej pełnił funkcję zakładu fryzjerskiego.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -71,7 +113,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-1088",
-"updated": "2027-01-01T06:53:48",
+"updated": "2027-01-02T09:39:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Zapytanie+1088+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/544a1482-aa74-3afe-8647-71f1343f8607?t=1798636599251",
 "pdf_pismo_nazwa": "Zapytanie+1088+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -81,16 +123,37 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.82,
 "tresc": "Odpowiedź na Zapytanie\r\n\r\nZapytanie z dnia: 29.12.2026 20:58\r\nOdpowiedź z dnia: 29.12.2026 20:58\r\nAutor odpowiedzi: Agata PRUSZCZYŃSKA\r\n\r\nZapytanie dotyczy lokalu przy ul. Młynarskiej 37.\r\n\r\nProsimy o odpowiedzi na temat lokalu mieszczącego się na parterze w budynku nr 37 przy ul. Młynarskiej.\r\n\r\nPrzez lata w miejscu tym mieścił się Zakład Fryzjerski. Jak widać na zdjęciu lokal jest przystosowany do\r\npełnienia funkcji usługowej, gdyż wejście jest wprost z ul. Młynarskiej i doprowadzony jest do niego chodnik w\r\npoprzek trawnika.\r\n\r\nOd jakiegoś czasu Fryzjer tam już nie funkcjonuje i stąd nasze pytania:\r\n\r\n1. Jaki jest status prawny tegoż lokalu?\r\n\r\n2. Co aktualnie w nim się znajduje?\r\n\r\n3. Kto go użytkuje?\r\n\r\n4. Jakie są plany Dzielnicy względem niego w kontekście możliwości usługowych?\r\n\r\nAgata Pruszczyńska, Karol Jankowski, Jarosław Lewandowski\r\n\r\n30.12.2026 | Wygenerowano za pomocą app.esesja.pl",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Młynarska",
+"numer": "37"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b369ac128982",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Młynarska 37",
+"lat": 52.240432,
+"lon": 20.970323,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o status prawny, aktualne użytkowanie, podmiot użytkujący oraz plany dzielnicy wobec lokalu usługowego na parterze budynku przy ul. Młynarskiej 37, który wcześniej pełnił funkcję zakładu fryzjerskiego.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -102,7 +165,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "jankowski-karol-interpelacja-nr-1087",
-"updated": "2027-01-01T06:55:20",
+"updated": "2027-01-02T09:40:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Interpelacja+1087+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/318c327e-c4ef-f95c-08c7-540bc6150ce4?t=1798636397983",
 "pdf_pismo_nazwa": "Interpelacja+1087+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -117,9 +180,20 @@
 "rodzaj": "skrzyzowanie",
 "ulica": "Żytnia",
 "ulica2": "Płocka"
+},
+{
+"rodzaj": "adres",
+"ulica": "Płocka",
+"numer": "30"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Płocka",
+"numer": "30",
+"nazwa": "Szkoła Podstawowa nr 63 im. Zawiszy Czarnego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a117c80fd7d5",
 "lokalizacje": [
 {
@@ -127,7 +201,21 @@
 "lat": 52.238706,
 "lon": 20.965625,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płocka 30",
+"lat": 52.238185,
+"lon": 20.966349,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Dwujęzyczna Prywatna Szkoła Podstawowa nr 63 im. Wisławy Szymborskiej",
+"lat": 52.161235,
+"lon": 21.165792,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -135,11 +223,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
+"Wawer",
 "Wola"
 ],
 "obszary": [
+"Wawer",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość doświetlenia przejść dla pieszych na skrzyżowaniu ulic Żytniej i Płockiej w pobliżu szkoły podstawowej, wskazując na konieczność poprawy bezpieczeństwa dzieci w okresie jesienno-zimowym.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał wniosek do Zarządu Dróg Miejskich w celu oceny możliwości i zakresu modernizacji oświetlenia na wskazanym skrzyżowaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -151,7 +244,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-1087",
-"updated": "2027-01-01T06:54:58",
+"updated": "2027-01-02T09:39:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Interpelacja+1087+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/318c327e-c4ef-f95c-08c7-540bc6150ce4?t=1798636397983",
 "pdf_pismo_nazwa": "Interpelacja+1087+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -166,9 +259,20 @@
 "rodzaj": "skrzyzowanie",
 "ulica": "Żytnia",
 "ulica2": "Płocka"
+},
+{
+"rodzaj": "adres",
+"ulica": "Płocka",
+"numer": "30"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Płocka",
+"numer": "30",
+"nazwa": "Szkoła Podstawowa nr 63 im. Zawiszy Czarnego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a117c80fd7d5",
 "lokalizacje": [
 {
@@ -176,7 +280,21 @@
 "lat": 52.238706,
 "lon": 20.965625,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płocka 30",
+"lat": 52.238185,
+"lon": 20.966349,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Dwujęzyczna Prywatna Szkoła Podstawowa nr 63 im. Wisławy Szymborskiej",
+"lat": 52.161235,
+"lon": 21.165792,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -184,11 +302,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
+"Wawer",
 "Wola"
 ],
 "obszary": [
+"Wawer",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni wnioskują o doświetlenie przejść dla pieszych na skrzyżowaniu ulic Żytniej i Płockiej w pobliżu Szkoły Podstawowej nr 63. Wskazują na konieczność poprawy widoczności i bezpieczeństwa dzieci w okresie jesienno-zimowym, proponując różne rozwiązania techniczne.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał wniosek do Wydziału Dróg i Transportu celem weryfikacji możliwości technicznych i finansowych realizacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -200,7 +323,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "pruszczynska-agata-interpelacja-nr-1087",
-"updated": "2027-01-01T06:54:41",
+"updated": "2027-01-02T09:39:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Interpelacja+1087+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/318c327e-c4ef-f95c-08c7-540bc6150ce4?t=1798636397983",
 "pdf_pismo_nazwa": "Interpelacja+1087+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -215,9 +338,14 @@
 "rodzaj": "skrzyzowanie",
 "ulica": "Żytnia",
 "ulica2": "Płocka"
+},
+{
+"rodzaj": "adres",
+"ulica": "Płocka",
+"numer": "30"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a117c80fd7d5",
 "lokalizacje": [
 {
@@ -225,7 +353,14 @@
 "lat": 52.238706,
 "lon": 20.965625,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płocka 30",
+"lat": 52.238185,
+"lon": 20.966349,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -237,7 +372,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o doświetlenie przejść dla pieszych na skrzyżowaniu ulic Żytniej i Płockiej w pobliżu Szkoły Podstawowej nr 63. Wnioskodawczyni wskazuje na konieczność poprawy widoczności i bezpieczeństwa dzieci w okresie jesienno-zimowym.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał wniosek do Wydziału Dróg i Transportu w celu oceny możliwości realizacji inwestycji w ramach planowanych działań modernizacyjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

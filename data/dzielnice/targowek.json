@@ -9,7 +9,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "bittel-andrzej-interpelacja-nr-867",
-"updated": "2027-01-01T06:57:07",
+"updated": "2027-01-02T09:40:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_867_wersja_dost%C4%99pna.pdf/93392a38-133d-cd5d-3738-5607fdbb3a89?t=1798019837010",
 "pdf_pismo_nazwa": "inter_nr_867_wersja_dostępna.pdf",
@@ -22,29 +22,42 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Targówek Mieszkaniowy"
+"ulica": "Targówek Mieszkaniowy",
+"nazwa": "przystanek kolejowy PKP Warszawa Targówek"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Targówek"
+"ulica": "Targówek Mieszkaniowy",
+"nazwa": "stacja metra Targówek Mieszkaniowy"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Stalowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cea74ec1d810",
 "lokalizacje": [
-{
-"nazwa": "Targówek Mieszkaniowy",
-"lat": 52.269252,
-"lon": 21.051366,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Warszawa Targówek",
 "lat": 52.264248,
 "lon": 21.05174,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Targówek Mieszkaniowy",
+"lat": 52.269252,
+"lon": 21.051366,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Stalowa",
+"lat": 52.260988,
+"lon": 21.042924,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -56,7 +69,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przyczyny braku realizacji bezpiecznego, utwardzonego dojścia pieszego od przystanku kolejowego PKP Warszawa Targówek w kierunku osiedla Targówek Mieszkaniowy i stacji metra, pomimo upływu pięciu lat od uruchomienia przystanku. Pyta, czy podejmowano działania w tej sprawie oraz czy wystąpiono do władz miasta o przejęcie inwestycji przez Zarząd Dróg Miejskich.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że sprawa została przekazana do Zarządu Dróg Miejskich w celu podjęcia działań w zakresie realizacji dojścia pieszego. ZDM prowadzi prace projektowe i planuje rozpoczęcie inwestycji w 2024 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

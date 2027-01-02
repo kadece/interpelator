@@ -9,7 +9,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-31",
 "slug": "cybulska-przeslaw-lidia-interpelacja-nr-205",
-"updated": "2027-01-01T06:56:53",
+"updated": "2027-01-02T09:40:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49903/62545041/0003.15.2026.pdf/a086b407-188b-e2d8-9e49-748d7b99df19?t=1798019047752",
 "pdf_pismo_nazwa": "0003.15.2026.pdf",
@@ -27,10 +27,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Juliana Ursyna Niemcewicza"
+"ulica": "Niemcewicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "daf2e56f745f",
 "lokalizacje": [
 {
@@ -38,7 +38,7 @@
 "lat": 52.247289,
 "lon": 21.207539,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -50,7 +50,10 @@
 ],
 "obszary": [
 "Wesoła"
-]
+],
+"podsumowanie_pismo": "Radna pyta o podjęcie decyzji o instalacji progów zwalniających w ulicy Niemcewicza oraz o udział Urzędu Dzielnicy Wesoła w opiniowaniu projektu. Wnioskuje o demontaż wadliwych progów i zastąpienie ich innymi rozwiązaniami, takimi jak wyniesione przejścia dla pieszych z oznakowaniem i oświetleniem.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wesoła informuje, że nie opiniował projektu stałej organizacji ruchu dotyczącego montażu progów zwalniających w ulicy Niemcewicza. Interpelacja została przekazana do Zarządu Dróg Miejskich.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -62,7 +65,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-23",
 "slug": "cybulska-przeslaw-lidia-interpelacja-nr-204",
-"updated": "2027-01-01T06:56:58",
+"updated": "2027-01-02T09:40:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49903/62545041/0003.14.2026+%281%29.pdf/f5dda9c9-7b5e-58c8-90a0-744dbd68929e?t=1798019358558",
 "pdf_pismo_nazwa": "0003.14.2026+(1).pdf",
@@ -75,18 +78,30 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Aleja Długa"
+"ulica": "Sosnowa"
+},
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Sosnowa",
+"ulica2": "Długa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5369741f930f",
 "lokalizacje": [
 {
-"nazwa": "Aleja Długa",
-"lat": 52.248398,
-"lon": 21.185111,
+"nazwa": "Aleja Sosnowa",
+"lat": 52.249173,
+"lon": 21.184077,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Sosnowa / Aleja Długa",
+"lat": 52.248281,
+"lon": 21.184596,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -94,13 +109,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
 "Wesoła"
 ],
 "obszary": [
-"Śródmieście",
 "Wesoła"
-]
+],
+"podsumowanie_pismo": "Radna wnioskuje o pilną naprawę uszkodzonego chodnika w ciągu ulicy Sosnowej w Dzielnicy Wesoła, na odcinku pomiędzy ulicą Długą a końcowym odcinkiem w kierunku północnym, ze względu na utrudnienia w bezpiecznym poruszaniu się, w tym dla osób z niepełnosprawnościami i osób starszych.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
