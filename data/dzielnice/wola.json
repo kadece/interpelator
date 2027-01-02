@@ -12538,7 +12538,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-25",
 "slug": "jankowski-karol-interpelacja-nr-932",
-"updated": "2026-12-20T08:26:00",
+"updated": "2027-01-02T09:54:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+932+Radny+Karol+Jankowski+TBS+przy+ul.+%C5%9Aw.Stanis%C5%82awa.pdf/45277d09-a518-d838-2da4-b0bbfd3d55cf?t=1791195076981",
 "pdf_pismo_nazwa": "Interpelacja+932+Radny+Karol+Jankowski+TBS+przy+ul.+Św.Stanisława.pdf",
@@ -12555,19 +12555,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n+ Zastępca Burmistrza Dzielnicy Wola Miasta Stołecznego Warszawy\r\n\r\nAleja „Solidarności” 90, 01-003 Warszawa, tel. 22 443 56 10\r\nwola.sekretariat5Qum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 7 października 2026\r\nUD-XVII-ZORIL.0003.932.67.2026\r\n\r\nPan\r\n\r\nKarol Jankowski\r\n\r\nJarosław Lewandowski\r\n\r\nRadni Dzielnicy Wola\r\n\r\nm. st. Warszawy\r\n\r\nZa pośrednictwem:\r\n\r\nZespół Obsługi Rady i Inicjatyw\r\nLokalnych dla Dzielnicy Wola\r\n\r\nW sprawie: Interpelacji uzupełniającej Radnych nr 932/67/2026\r\n\r\nW nawiązaniu do interpelacji uzupełniającej z dnia 25 września 2026 roku dotyczącej stanu\r\ntechnicznego, sanitarnego i porządkowego oraz funkcjonowania budynku TBS przy ul. św. Stanisława 8\r\nw Warszawie informuję, że interpelacja została przekazana zgodnie z właściwością do Towarzystwa\r\nBudownictwa Społecznego Warszawa Południe sp. z o.o.\r\n\r\nOdpowiedź przekażemy niezwłocznie po jej otrzymaniu.\r\n\r\nOsoba do kontaktu: Karolina Traczyk, ktraczykQum.warszawa.pl, telefon: 22 4435878\r\n\r\nZ wyrazami szacunku\r\n\r\nWojciech Lesiuk\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n7 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Kolejowa"
+"rodzaj": "adres",
+"ulica": "św. Stanisława",
+"numer": "8"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "252530470152",
 "lokalizacje": [
 {
-"nazwa": "Kolejowa",
-"lat": 52.224407,
-"lon": 20.97568,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Świętego Stanisława 8",
+"lat": 52.246449,
+"lon": 20.964507,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12575,13 +12576,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
 "Wola"
 ],
 "obszary": [
-"Ochota",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o ponowne zajęcie się problemami mieszkańców budynku TBS przy ul. św. Stanisława 8, w tym powtarzającymi się zalewaniami, wilgocią, pleśnią, awariami windy, brakiem ciepłej wody oraz zaniedbaniami w utrzymaniu części wspólnych i infrastruktury zewnętrznej. Wnioskuje o weryfikację przyczyn problemów, zakresu wykonanych prac, harmonogramów sprzątania, kontroli jakości usług oraz liczby awarii i ich przyczyn.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza przekazał interpelację do Towarzystwa Budownictwa Społecznego Warszawa Południe sp. z o.o. i poinformował, że odpowiedź zostanie przekazana niezwłocznie po jej otrzymaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13072,7 +13074,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-922",
-"updated": "2026-12-20T08:24:46",
+"updated": "2027-01-02T09:54:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+922+Radny+Mateusz+Kuli%C5%84ski+zabezpieczenia+us%C5%82ug+teleinformatycznych.pdf/956ca6a6-dbe6-13d1-98d7-2cc741bdfd57?t=1790942465074",
 "pdf_pismo_nazwa": "Interpelacja+922+Radny+Mateusz+Kuliński+zabezpieczenia+usług+teleinformatycznych.pdf",
@@ -13089,31 +13091,26 @@
 "tresc_odpowiedzi": "+\r\n\r\nŚl\r\nBurmistrz Dzielnicy Wola Miasta Stołecznego Warszawy\r\n\r\nAleja „Solidarności” 90, 01-003 Warszawa, tel. 22 443 56 06\r\nwola.sekretariatQum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 8 października 2026\r\nUD-XVII-ZORIL.0003.57.2026\r\n$Numer z rejestru pism wew\r\n\r\nPan Mateusz Kuliński\r\n\r\nRadny Dzielnicy Wola\r\n\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nZespołu Obsługi Rady Dzielnicy\r\ni Inicjatyw Lokalnych wm.\r\n\r\nDotyczy: Interpelacji nr 43/2026 z dnia 25.09.2026 r.\r\n\r\nSzanowny Panie Radny,\r\n\r\nw Odpowiedzi na interpelację dotyczącą zapewnienia ciągłości działania systemów\r\nteleinformatycznych Urzędu Dzielnicy Wola m.st. Warszawy oraz przygotowania na wypadek\r\npoważnej awarii lub niedostępności infrastruktury teleinformatycznej, w tym w kontekście\r\nzadań wynikających z ustawy o ochronie ludności i obronie cywilnej, przedstawiam poniższe\r\ninformacje:\r\n\r\nNależy wskazać, że Urząd Dzielnicy Wola funkcjonuje w ramach infrastruktury\r\nteleinformatycznej m.st. Warszawy. Znaczna część wykorzystywanych przez Urząd systemów,\r\nusług oraz infrastruktury serwerowej utrzymywana jest centralnie przez właściwe komórki\r\norganizacyjne m.st. Warszawy. Z tego względu zapewnienie ciągłości działania należy\r\nrozpatrywać zarówno na poziomie infrastruktury miejskiej, jak i infrastruktury lokalnej\r\npozostającej w dyspozycji Urzędu Dzielnicy Wola.\r\n\r\nAd.1\r\n\r\nSystemy teleinformatyczne wykorzystywane przez Urząd Dzielnicy Wola funkcjonują w ramach\r\ninfrastruktury teleinformatycznej m.st. Warszawy. Infrastruktura serwerowa wykorzystywana\r\nprzez Urząd utrzymywana jest w centrach przetwarzania danych m.st. Warszawy pozostających\r\nw kompetencji właściwych komórek organizacyjnych Miasta.\r\n\r\nLokalizacje Urzędu są połączone z miejską infrastrukturą teleinformatyczną. Stosowane\r\nrozwiązania techniczne ograniczają skutki ewentualnych awarii połączeń transmisyjnych.\r\n\r\nNa poziomie lokalnym wykorzystywane są urządzenia zasilania awaryjnego UPS, umożliwiające\r\nczasowe podtrzymanie pracy wybranych elementów infrastruktury teleinformatycznej. Urząd\r\nnie dysponuje obecnie własnym źródłem zasilania awaryjnego pozwalającym na długotrwałe\r\n\n\nfunkcjonowanie infrastruktury lokalnej w przypadku przedłużającej się przerwy w dostawie\r\nenergii elektrycznej.\r\n\r\nAd. 2\r\n\r\nKluczowe systemy oraz dane wykorzystywane do realizacji zadań Urzędu objęte są\r\nrozwiązaniami zapewniającymi ich dostępność oraz możliwość odtworzenia po awarii. Zakres\r\nstosowanych zabezpieczeń jest uzależniony od charakteru danego systemu i sposobu jego\r\nutrzymania. Znaczna część systemów wykorzystywanych przez Urząd utrzymywana jest\r\ncentralnie w ramach infrastruktury m.st. Warszawy.\r\n\r\nW przypadku czasowej niedostępności systemów teleinformatycznych zadania Urzędu\r\nrealizowane byłyby w zakresie możliwym przy wykorzystaniu dostępnych środków\r\ntechnicznych i organizacyjnych.\r\n\r\nAd. 3\r\n\r\nLokalizacje Urzędu Dzielnicy Wola są połączone z miejską siecią teleinformatyczną. W\r\ninfrastrukturze stosowane są rozwiązania zwiększające odporność łączności na awarie\r\nposzczególnych elementów sieci, w tym umożliwiające utrzymanie lub przywrócenie łączności\r\nw przypadku awarii połączenia podstawowego.\r\n\r\nSzczegółowe informacje dotyczące topologii sieci, sposobu realizacji połączeń oraz parametrów\r\ntechnicznych zastosowanych rozwiązań nie są przedstawiane w odpowiedzi podlegającej\r\npublicznemu udostępnieniu.\r\n\r\nAd.4\r\n\r\nDane oraz systemy wykorzystywane do realizacji zadań Urzędu objęte są mechanizmami\r\nwykonywania kopii zapasowych oraz odtwarzania danych.\r\n\r\nW odniesieniu do systemów utrzymywanych centralnie mechanizmy te realizowane są w\r\nramach infrastruktury teleinformatycznej m.st. Warszawy.\r\n\r\nAd. 5\r\n\r\nUrząd Dzielnicy Wola nie przeprowadzał odrębnych ćwiczeń polegających na kontrolowanym,\r\ncałkowitym wyłączeniu infrastruktury  teleinformatycznej Urzędu. Funkcjonowanie\r\nposzczególnych elementów infrastruktury lokalnej jest jednak weryfikowane w ramach bieżącej\r\neksploatacji, prac serwisowych i działań modernizacyjnych.\r\n\r\nW zakresie infrastruktury i systemów utrzymywanych centralnie kwestie związane z\r\ntestowaniem mechanizmów ciągłości działania pozostają w kompetencji właściwych komórek\r\norganizacyjnych m.st. Warszawy.\r\n\r\nAd. 6\r\n\r\nW przypadku ograniczonej dostępności infrastruktury teleinformatycznej działania Urzędu\r\nkoncentrowałyby się w pierwszej kolejności na zapewnieniu realizacji podstawowych zadań\r\npublicznych oraz obsługi mieszkańców.\r\n\r\n2/3\r\n\n\nW przypadku czasowej niedostępności systemów  teleinformatycznych, w zakresie\r\ndopuszczonym obowiązującymi przepisami oraz charakterem prowadzonych spraw,\r\nwykorzystywane byłyby dostępne alternatywne rozwiązania organizacyjne umożliwiające\r\nkontynuowanie realizacji zadań.\r\n\r\nAd. 7\r\n\r\nW latach 2025-2026 Urząd Dzielnicy Wola realizował zakupy oraz modernizacje infrastruktury\r\nteleinformatycznej wynikające z bieżących potrzeb eksploatacyjnych, konieczności wymiany\r\nsprzętu oraz zapewnienia bezpieczeństwa i niezawodności środowiska teleinformatycznego.\r\nRealizowane działania obejmowały m.in. modernizację infrastruktury sieciowej oraz wymianę\r\nwybranych elementów wyposażenia teleinformatycznego. Działania te przyczyniają się do\r\nzwiększenia bezpieczeństwa, niezawodności i odporności infrastruktury na awarie.\r\n\r\nPodsumowanie\r\nInfrastruktura teleinformatyczna wykorzystywana przez Urząd Dzielnicy Wola jest w znacznym\r\nzakresie elementem centralnej infrastruktury m.st. Warszawy. Rozwiązania dotyczące centrów\r\nprzetwarzania danych, infrastruktury serwerowej oraz części mechanizmów zapewnienia\r\nciągłości działania pozostają w zakresie odpowiedzialności właściwych komórek\r\norganizacyjnych m.st. Warszawy.\r\n\r\nJednocześnie należy wskazać, że ze względów bezpieczeństwa teleinformatycznego\r\noraz obowiązujące przepisy dotyczące cyberbezpieczeństwa, w tym przepisy ustawy o\r\nkrajowym systemie cyberbezpieczeństwa oraz regulacje wdrażające dyrektywę NIS2,\r\nszczegółowe informacje dotyczące architektury systemów, stosowanych zabezpieczeń,\r\npodatności, incydentów oraz mechanizmów zapewnienia ciągłości działania przedstawiono na\r\npoziomie ogólnym, bez wskazywania szczegółowych parametrów technicznych infrastruktury.\r\n\r\nSprawę prowadzi: Mateusz Walicki, m.walickiQum.warszawa.pl, telefon: 22 44 35 664, adres do\r\nkorespondencji: Aleja „Solidarności” 90, 01-003 Warszawa,\r\nePUAP: UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nWojciech Lesiuk\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n8 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n3/3",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ab02d6bfc732",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o rozwiązania zapewniające ciągłość działania systemów teleinformatycznych Urzędu Dzielnicy Wola w przypadku awarii, niedostępności Internetu lub innych zakłóceń infrastruktury, w tym mechanizmy zapasowe, kopie zapasowe danych oraz testy awaryjne.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola funkcjonuje w ramach miejskiej infrastruktury teleinformatycznej, utrzymywanej centralnie przez m.st. Warszawę. Stosowane są rozwiązania zwiększające odporność sieci, zasilanie awaryjne UPS oraz mechanizmy kopii zapasowych i odtwarzania danych. Nie przeprowadzano odrębnych testów awaryjnych infrastruktury lokalnej, a modernizacje w latach 2025–2026 dotyczyły bieżącej wymiany sprzętu i infrastruktury sieciowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13125,7 +13122,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-921",
-"updated": "2026-12-20T08:24:53",
+"updated": "2027-01-02T09:54:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+921+Radny+Mateusz+Kuli%C5%84ski+zabezpieczenia+transportu.pdf/830e9ac9-a741-dfb0-956b-8040a8c9b1fa?t=1790942370153",
 "pdf_pismo_nazwa": "Interpelacja+921+Radny+Mateusz+Kuliński+zabezpieczenia+transportu.pdf",
@@ -13137,31 +13134,26 @@
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 25.09.2026 17:26\r\nAutor: Mateusz KULIŃSKI\r\n\r\nWarszawa, 25 września 2026 roku\r\n\r\nInterpelacja nr 44/2026\r\n\r\nRadnego Rady Dzielnicy Wola m.st. Warszawy\r\n\r\nw sprawie: zabezpieczenia transportu na potrzeby ochrony ludności na terenie Dzielnicy Wola\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\ndziałając na podstawie art. 24 ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, w związku z\r\nustawą z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy oraz Statutem Dzielnicy Wola m.st.\r\nWarszawy, składam niniejszą interpelację.\r\n\r\nUstawa z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej wskazuje, że infrastruktura niezbędna do\r\nrealizacji zadań ochrony ludności powinna zapewniać m.in. transport. Ma on istotne znaczenie zarówno dla\r\nprzemieszczania ludności, jak i dla dostarczania zasobów, sprzętu oraz zapewnienia funkcjonowania\r\npodmiotów realizujących zadania ochrony ludności.\r\n\r\nW sytuacji poważnego zagrożenia możliwość szybkiego pozyskania i wykorzystania odpowiednich środków\r\ntransportu może być niezbędna m.in. do przewozu osób wymagających pomocy, dystrybucji wody, żywności i\r\ninnych zasobów oraz wsparcia działań ewakuacyjnych.\r\n\r\nW związku z powyższym zwracam się z prośbą o udzielenie odpowiedzi na następujące pytania:\r\n\r\n1.0] Jakie środki transportu mogą zostać wykorzystane na potrzeby realizacji zadań ochrony ludności na terenie\r\nDzielnicy Wola?\r\n\r\n2.0] Czy Urząd Dzielnicy Wola lub jednostki organizacyjne działające na jej terenie dysponują własnymi\r\npojazdami przeznaczonymi lub możliwymi do wykorzystania w sytuacji zagrożenia? Jeżeli tak, proszę o\r\nwskazanie ich rodzaju i ogólnego przeznaczenia.\r\n\r\n3.0] Czy zabezpieczenie potrzeb transportowych opiera się również na umowach, porozumieniach lub innych\r\nustaleniach z miejskimi jednostkami transportowymi, przedsiębiorcami lub innymi podmiotami? Jeżeli tak,\r\nproszę o wskazanie zakresu takiego zabezpieczenia.\r\n\r\n4.0] Czy dokonano analizy zapotrzebowania na środki transportu w przypadku konieczności przewozu\r\nmieszkańców, w szczególności osób starszych, osób z niepełnosprawnościami, osób leżących lub innych osób\r\nwymagających szczególnego wsparcia?\r\n\r\n5.0] Czy określono możliwości transportu i dystrybucji na terenie Woli podstawowych zasobów ochrony ludności,\r\nw szczególności wody, żywności, produktów leczniczych i sprzętu?\r\n\r\n6.0 Czy przeprowadzono ćwiczenia lub analizy sprawdzające, czy dostępne środki transportu są wystarczające\r\nna potrzeby działań ochrony ludności na terenie Dzielnicy Wola?\r\n\r\n7.0] Czy planowane jest zwiększenie lub uzupełnienie zdolności transportowych przeznaczonych na potrzeby\r\nochrony ludności na terenie Dzielnicy Wola?\r\n\r\nCelem niniejszej interpelacji jest ustalenie, czy na terenie Dzielnicy Wola istnieją przygotowane i możliwe do\r\npraktycznego uruchomienia rozwiązania zapewniające odpowiednie środki transportu na potrzeby realizacji\r\nzadań ochrony ludności.\r\n\r\nZ poważaniem\r\n\r\nMateusz Kuliński\r\n\r\n28.09.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "819cc5c45033",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o środki transportu mogące zostać wykorzystane na potrzeby ochrony ludności na terenie Dzielnicy Wola oraz o ich źródła, w tym posiadane pojazdy, umowy z podmiotami zewnętrznymi, analizę zapotrzebowania i planowane zwiększenie zdolności transportowych.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola przekazuje sprawę do Biura Ochrony Ludności i Obrony Cywilnej Urzędu m.st. Warszawy w celu udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13292,7 +13284,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "gosiewska-juliana-zapytanie-nr-919",
-"updated": "2026-12-20T08:26:50",
+"updated": "2027-01-02T09:54:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/0/Zapytanie+919+Radni+Juliana+Gosiewska%3B+Jaros%C5%82aw+Lewandowski.pdf/b088090c-1d40-a0a2-49c1-39e38f403e0f?t=1790941743170",
 "pdf_pismo_nazwa": "Zapytanie+919+Radni+Juliana+Gosiewska;+Jarosław+Lewandowski.pdf",
@@ -13319,7 +13311,7 @@
 "numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c2b5e3085886",
 "lokalizacje": [
 {
@@ -13327,14 +13319,14 @@
 "lat": 52.233314,
 "lon": 20.997005,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Ciepła 1",
 "lat": 52.233581,
 "lon": 20.996903,
 "precyzja": "adres_przyblizony",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13346,7 +13338,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna pyta o dalsze losy dwóch przedwojennych kamienic przy ul. Twarda 28 i ul. Ciepła 1 oraz o status ochrony konserwatorskiej tych obiektów. Zwraca uwagę na nieestetyczne graffiti na fasadach i pyta o przyczyny ich utrzymywania się.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje odpowiedź Zakładu Gospodarowania Nieruchomościami w Dzielnicy Wola, która wskazuje, że obie kamienice nie są objęte ochroną konserwatorską. Zgłoszone graffiti usuwane są w ramach regularnych prac porządkowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13358,7 +13353,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "chrzanowska-edyta-interpelacja-nr-917",
-"updated": "2026-12-20T08:27:33",
+"updated": "2027-01-02T09:55:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+917+Radna+Edyta+Chrzanowska.pdf/488c00b8-89b7-b272-d6a2-82e2711f5c85?t=1790940433473",
 "pdf_pismo_nazwa": "Interpelacja+917+Radna+Edyta+Chrzanowska.pdf",
@@ -13376,10 +13371,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Skwer gen. Jana Jura-Gorzechowskiego"
+"ulica": "Dzielna",
+"nazwa": "Skwer gen. Jana „Jura” Gorzechowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "38c613f31dbd",
 "lokalizacje": [
 {
@@ -13387,7 +13383,7 @@
 "lat": 52.245491,
 "lon": 20.988019,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13399,7 +13395,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o przeanalizowanie ustawienia projektowanych ławek przy Skwerze gen. Jana „Jura” Gorzechowskiego, aby były skierowane w stronę terenu zielonego, co pozwoliłoby korzystającym na odpoczynek z widokiem na skwer. Prosi o informację, czy na obecnym etapie prac projektowych możliwa jest zmiana lokalizacji ławek.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy informuje, że sprawa została przekazana do Zarządu Zieleni m.st. Warszawy, a odpowiedź zostanie niezwłocznie przekazana radnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

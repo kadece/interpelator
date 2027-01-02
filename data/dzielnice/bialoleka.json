@@ -13826,7 +13826,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "gut-sebastian-interpelacja-nr-1473",
-"updated": "2026-12-20T08:26:09",
+"updated": "2027-01-02T09:55:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1473-interpelacja-skan.pdf/b115341b-e6cf-7d01-2a9e-5f6615e21038?t=1791270158703",
 "pdf_pismo_nazwa": "1473-interpelacja-skan.pdf",
@@ -13842,44 +13842,26 @@
 "tresc_odpowiedzi": "Warszawa, 16 października 2026 r.\nZnak sprawy: UD-II-WOR.0003.547.2026\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nm.st. Warszawy\nDotyczy: w sprawie zasad zabezpieczania środków w Wieloletniej Prognozie Finansowej na dokumentacje projektową zadań inwestycyjnych – interpelacja nr 1473\nw odpowiedzi na interpelację dotyczącą zasad zabezpieczania środków w Wieloletniej Prognozie Finansowej na dokumentacje projektową zadań inwestycyjnych informuję, że wszystkie procedury związane z wprowadzeniem nowych projektów inwestycyjnych do budżetu/WPF m.st. Warszawy reguluje zarządzenie nr 138/2020 Prezydenta Miasta Stołecznego Warszawy z dnia 5 lutego 2020 r. w sprawie systemu planowania i monitorowania projektów inwestycyjnych m.st. Warszawy.\nOsoba do kontaktu: Eryka Pamięta, Epamieta@um.warszawa.pl, telefon: 22-443-82-19.\nAnna Majchrzak\nBurmistrz Dzielnicy\nUrząd Dzielnicy Białołęka\n14 października 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "8"
+"rodzaj": "dzielnica",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "eba4f7cc33cb",
-"lokalizacje": [
-{
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Białołęka"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podstawę prawną lub wewnętrzną regulację m.st. Warszawy dotyczącą warunku zabezpieczenia w Wieloletniej Prognozie Finansowej pełnych szacowanych kosztów realizacji zadania inwestycyjnego przy zabezpieczaniu środków na dokumentację projektową. Interesuje go, czy jest to wymóg wynikający z przepisów, przyjęta praktyka, czy obowiązuje we wszystkich przypadkach oraz możliwość tworzenia odrębnych zadań dla dokumentacji bez zabezpieczania pełnych kosztów robót budowlanych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy wskazuje, że procedury wprowadzania nowych projektów inwestycyjnych do budżetu i WPF reguluje zarządzenie nr 138/2020 Prezydenta m.st. Warszawy z dnia 5 lutego 2020 r. w sprawie systemu planowania i monitorowania projektów inwestycyjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13891,7 +13873,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "gut-sebastian-interpelacja-nr-1472",
-"updated": "2026-12-20T08:26:28",
+"updated": "2027-01-02T09:55:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1472-interpelacja-skan-DANE.pdf/b3858e90-82cd-d82d-49f1-0d1559535732?t=1791270031222",
 "pdf_pismo_nazwa": "1472-interpelacja-skan-DANE.pdf",
@@ -13908,35 +13890,33 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"ulica": "Ostródzka",
+"numer": "GB"
 },
 {
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "8"
+"rodzaj": "ulica",
+"ulica": "Ostródzka"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6c9a6fc24430",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
+"nazwa": "Ostródzka",
+"lat": 52.322706,
+"lon": 21.049272,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Białołęka"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -13944,7 +13924,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o wpływ inwestycji mieszkaniowej przy ul. Ostródzkiej na sąsiednie nieruchomości i ujęcia wody. Zgłaszane są obawy mieszkańców dotyczące obniżenia poziomu wód gruntowych w wyniku odwodnienia wykopów oraz braku uznania ich działek za strony postępowania o pozwolenie na budowę.",
+"podsumowanie_odpowiedz": "Biuro Architektury i Planowania Przestrzennego informuje, że działki sąsiednie nie zostały objęte obszarem oddziaływania inwestycji, a ich właściciele nie byli stronami postępowania. Inwestor posiada pozwolenie wodnoprawne na odwodnienie wykopów, a monitoring poziomu wód gruntowych przewidziano w dokumentacji. Zgłoszenia dotyczące ewentualnych nieprawidłowości należy kierować do Powiatowego Inspektora Nadzoru Budowlanego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14047,7 +14030,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "gut-sebastian-interpelacja-nr-1469",
-"updated": "2026-12-20T08:26:42",
+"updated": "2027-01-02T09:55:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1469-interpelacja-skan.pdf/11e06be8-30bf-a505-1edc-ba0d44132738?t=1791269281955",
 "pdf_pismo_nazwa": "1469-interpelacja-skan.pdf",
@@ -14065,9 +14048,22 @@
 {
 "rodzaj": "ulica",
 "ulica": "Sieczna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kartograficzna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Geometryczna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Kartograficzna",
+"ulica2": "Geometryczna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "84ce44bfd25d",
 "lokalizacje": [
 {
@@ -14075,7 +14071,21 @@
 "lat": 52.315031,
 "lon": 21.070631,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kartograficzna",
+"lat": 52.312546,
+"lon": 21.071859,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Geometryczna",
+"lat": 52.312786,
+"lon": 21.071815,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14087,7 +14097,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualne rozwiązania komunikacyjne przyjęte w ramach budowy szkoły podstawowej przy ul. Kartograficznej i Geometrycznej, w tym organizację ruchu, infrastrukturę rowerową, miejsca typu „kiss and ride” oraz wpływ inwestycji na istniejący układ drogowy. Interpelacja nawiązuje do wcześniejszych pytań z marca 2026 roku i dotyczy modyfikacji, uzgodnień z Biurem Zarządzania Ruchem Drogowym oraz konsultacji z wydziałami urzędu.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że wszystkie kluczowe założenia z marca 2026 roku zostały utrzymane i stanowią podstawę dokumentacji projektowej. Projekt organizacji ruchu zatwierdzono 09.09.2026 r. przez Biuro Zarządzania Ruchem Drogowym, wprowadzając m.in. znaki ostrzegawcze „dzieci”, ograniczenia zatrzymywania się w godzinach 7.30–8.15 oraz bariery ochronne. Konsultacje z Wydziałem Infrastruktury i Wydziałem Inwestycji Drogowych prowadzone są od września 2026 roku. Strefa „kiss and ride” przewidziana jest od ul. Geometrycznej. Analiza wpływu szkoły na układ drogowy oparto na uzgodnieniach z BZRD, bez konieczności dodatkowej zewnętrznej analizy ruchowej. W ramach budżetu inwestycji szkolnej realizowana będzie przebudowa ul. Kartograficznej i odcinka drogi rowerowej przy ul. Geometrycznej, natomiast budowa ścieżki rowerowej do ul. Siecznej pozostaje odrębnym zadaniem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -5256,7 +5256,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "sylwestrzak-marta-interpelacja-nr-1057",
-"updated": "2026-12-20T08:18:02",
+"updated": "2027-01-02T09:55:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1057.pdf/ef3b24ec-935c-c23b-2491-970cb1942b7c?t=1790681925219",
 "pdf_pismo_nazwa": "Interpelacja+1057.pdf",
@@ -5278,10 +5278,22 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Jana Blatona"
+"ulica": "Sołtana"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Blatona"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Obrońców Tobruku"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Maczka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1c885efc0aaa",
 "lokalizacje": [
 {
@@ -5289,14 +5301,35 @@
 "lat": 52.253732,
 "lon": 20.927669,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Andrzeja Sołtana",
+"lat": 52.254938,
+"lon": 20.924883,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Jana Blatona",
 "lat": 52.25723,
 "lon": 20.923255,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Obrońców Tobruku",
+"lat": 52.258872,
+"lon": 20.93564,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Generała Stanisława Maczka",
+"lat": 52.266384,
+"lon": 20.942849,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5304,11 +5337,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo"
+"Bemowo",
+"Bielany"
 ],
 "obszary": [
-"Bemowo"
-]
+"Bemowo",
+"Bielany"
+],
+"podsumowanie_pismo": "Radna pyta o wyjaśnienie sytuacji dotyczącej organizacji ruchu i czasowych wyłączeń ulic w rejonie ul. Widawskiej, Sołtana i Blatona podczas 48 Maratonu Warszawskiego, w tym braku alternatywnych dojazdów dla mieszkańców.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza poinformował, że interpelacja została przekazana do Biura Zarządzania Ruchem Drogowym w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5320,7 +5358,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "sylwestrzak-marta-interpelacja-nr-1056",
-"updated": "2026-12-20T08:18:20",
+"updated": "2027-01-02T09:55:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1056.pdf/17972516-1ce4-0ef6-1014-50d99366a2c9?t=1790681559562",
 "pdf_pismo_nazwa": "Interpelacja+1056.pdf",
@@ -5342,7 +5380,7 @@
 "numer": "19"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e5b2be240d00",
 "lokalizacje": [
 {
@@ -5350,7 +5388,7 @@
 "lat": 52.25483,
 "lon": 20.922344,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5362,7 +5400,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o aktualne braki kadrowe, absencje oraz dostępność zapisów do lekarzy POZ w przychodni przy ul. Wrocławskiej 19, w tym o liczbę lekarzy obecnie świadczących pracę, liczbę nieobecności oraz efekty prowadzonej rekrutacji. Pyta także o rekomendowaną metodę zapisu na wizyty, dostosowaną do potrzeb osób starszych.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy informuje, że w ostatnim miesiącu odeszło trzech lekarzy, a jeden przebywał na zwolnieniu chorobowym. Zapewniono zastępstwa z innych przychodni oraz zwiększono liczbę recept wypisywanych przez pielęgniarki. W wyniku rekrutacji pozyskano trzech nowych lekarzy, którzy od przyszłego miesiąca będą przyjmować pacjentów, co ma ustabilizować sytuację kadrową.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5374,7 +5415,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "sylwestrzak-marta-interpelacja-nr-1055",
-"updated": "2026-12-20T08:18:41",
+"updated": "2027-01-02T09:55:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1055.pdf/6b0aabe3-1ed8-eaee-70ea-16f770a1cf93?t=1790680691034",
 "pdf_pismo_nazwa": "Interpelacja+1055.pdf",
@@ -5391,41 +5432,20 @@
 "tresc_odpowiedzi": "sób\r\n\r\n%e Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQ©um.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nWarszawa, 2026 -Q- 0 h\r\n\r\nWEW/13295/2026/UD-|-WID-C\r\n\r\nOOOO\r\n\r\nURZĄD U\r\n\r\nD DZIELNICY BEMOWO\r\nWYDZIAŁ OBSŁUG! RADY\r\nDLA DZIELNICY BEMOWO\r\n\r\nWpłynęło\r\n\r\n2026 -10- 08\r\n\r\nTA STOŁECZNEGO WARSZAWY\r\n\r\n0.\r\n\r\nDotyczy: Interpelacji nr 1055 2026 -10-\r\n\r\nPani\r\n\r\nMarta Sylwestrzak\r\na » 1016] k Radna Dzielnicy Bemowo\r\nHon eaoh m.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPRZEWODNICZĄCY RADY Przewodniczącego Rady\r\nDZIEKNICY BEMOWO M.ST. WARSZAWY pzielnicy Bemowo\r\n\r\nm.st. Warszawy\r\n\r\nJąrosław Dąbrowski\r\n\r\n2 :\r\n\r\nw odpowiedzi na interpelację nr 1055 w sprawie ponownego wniosku o wyznaczenie lewoskrętu\r\nz ul. Klemensiewicza w ul. Górczewską oraz sprzeciwu wobec odrzucenia postulatów mieszkańców\r\n\r\nze względu na planowane w przyszłości inwestycje informuję, że została ona przekazana do Zarządu\r\nDróg Miejskich w celu uzyskania informacji w przedmiotowej sprawie. Po otrzymaniu niezbędnych\r\n\r\ndanych niezwłocznie udzielę Pani szczegółowej odpowiedzi.\r\n\r\nOsoba do kontaktu: Karolina Kaczyńska, e-mail: kkaczynskaQum.warszawa.pl, telefon: 22 44 37 653,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13.\r\n\r\nDo wiadomości:\r\n\r\nDZIELNICY Ej\r\n\r\n1. Wydział Organizacyjny Urzędu i Funduszy Europejskich dla Dzielnicy Bemowo\r\nm.st. Warszawy.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zenona Klemensiewicza"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Górczewska"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Sprzeczna"
+"rodzaj": "skrzyzowanie",
+"ulica": "Klemensiewicza",
+"ulica2": "Górczewska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "33559558ad62",
 "lokalizacje": [
 {
-"nazwa": "Zenona Klemensiewicza",
-"lat": 52.235715,
-"lon": 20.904043,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Górczewska",
-"lat": 52.240179,
-"lon": 20.933356,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Sprzeczna",
-"lat": 52.248762,
-"lon": 21.04144,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Zenona Klemensiewicza / Górczewska",
+"lat": 52.239174,
+"lon": 20.90463,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5433,15 +5453,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
-"Praga-Północ",
-"Wola"
+"Bemowo"
 ],
 "obszary": [
-"Bemowo",
-"Praga-Północ",
-"Wola"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radna Marta Sylwestrzak wnioskuje o ponowne rozpatrzenie wniosku o wyznaczenie lewoskrętu z ul. Klemensiewicza w ul. Górczewską, argumentując konieczność usprawnienia ruchu i potrzeb mieszkańców. Zwraca uwagę na brak realnych przeszkód technicznych i krytykuje odrzucenie wniosku z powodu planowanych inwestycji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bemowo przekazał interpelację do Zarządu Dróg Miejskich w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5453,7 +5472,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-15",
 "slug": "slusarczyk-monika-interpelacja-nr-1054",
-"updated": "2026-12-20T08:19:06",
+"updated": "2027-01-02T09:56:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1054.pdf/a3e5db74-e99d-ab40-e150-b127f746451f?t=1790680252888",
 "pdf_pismo_nazwa": "Interpelacja+1054.pdf",
@@ -5471,29 +5490,20 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Klub Bemowskiego Seniora"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Dąbrowskiego",
+"numer": "25",
+"nazwa": "Akademia Bemowskiego Seniora"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a4b7140af288",
 "lokalizacje": [
 {
-"nazwa": "Klub Bemowskiego Seniora",
-"lat": 52.231151,
-"lon": 20.915373,
+"nazwa": "Akademia",
+"lat": 52.203685,
+"lon": 21.022714,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5501,13 +5511,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
-"Śródmieście"
+"Mokotów"
 ],
 "obszary": [
-"Bemowo",
-"Śródmieście"
-]
+"Mokotów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o zorganizowanie w ramach Akademii Bemowskiego Seniora wykładu lub warsztatu dotyczącego zdrowego odżywiania, dostosowanego do potrzeb osób starszych, z uwzględnieniem praktycznych porad dotyczących bilansu kalorycznego, komponowania posiłków i redukcji masy ciała.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że w ramach Akademii Bemowskiego Seniora zaplanowano już dwa wykłady dotyczące dietetyki: 5 listopada 2026 r. o godz. 11.00 i 13.00 pt. „Dieta dla zdrowia mózgu i dobrego samopoczucia” oraz 3 grudnia 2026 r. pt. „Dieta Seniora — Dieta, a przyjmowanie leków i ich suplementów”. Wcześniej w programie Akademii odbyły się także inne wykłady z zakresu zdrowia seniorów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5519,7 +5530,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-15",
 "slug": "oborski-jaroslaw-interpelacja-nr-1053",
-"updated": "2026-12-20T08:29:27",
+"updated": "2027-01-02T09:56:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1053.pdf/ecbd45fd-0f1f-66f0-0e94-80077896ba11?t=1790679996058",
 "pdf_pismo_nazwa": "Interpelacja+1053.pdf",
@@ -5534,16 +5545,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.83,
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQOum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa. pl\r\n\r\nWarszawa, 43 października 2026 r.\r\nWEW/14920/2026/UD-I-WOW-A uj łosi 10-\r\n40 OS\r\nDUNIN LIN KLIKU YNNE NIMI\r\n\r\nZEWODNICZĄCY RADY\r\nDZIELNIQY BEMOWO M.ST. WARSZAWY\r\n\r\nURZĄD MIASFA STOŁECZNEGO WARSZAWY\r\n\r\nDZIELNICY BEMOWO Pan\r\nULA DZIELNICY BEMOWO wo Jarosław Oborski osław Dąbfowski\r\nRadny Dzielnicy Bemowo\r\nWpłynęło| 2026 -10- 13 | -2- m.st. Warszawy\r\n\r\nza pośrednictwem:\r\nPrzewodniczącego Rady Dzielnicy Bemowo\r\nm.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 1053\r\n\r\nSzanowny Panie Radny,\r\n\r\nw odpowiedzi na interpelację nr 1053, informuję, że każda szkoła systematycznie opracowuje\r\ni aktualizuje procedury na różnego rodzaju zdarzenia i sytuacje kryzysowe. Szkoły planują też ćwiczenia\r\n\r\npraktyczne dot. sposobu zachowania się podczas ogłoszenia alarmu.\r\n\r\nPlacówki oświatowe są obecnie w trakcie aktualizacji posiadanych procedur zgodnie z wytycznymi\r\nprzekazywanymi przez Biuro Edukacji i Stołeczne Centrum Bezpieczeństwa Urzędu m.st. Warszawy\r\n(Procedura zarządzania kryzysowego w szkole uruchamiana w przypadku ataku z powietrza, naruszenia\r\nprzestrzeni powietrznej, ataku zbrojnego oraz innych sytuacji kryzysowych) oraz zgodnie z materiałami\r\npomocniczymi, opracowanymi przez ekspertów MSWIA i przekazanymi za pośrednictwem Kuratorium\r\nOświaty w Warszawie (Instrukcja reagowania - zagrożenie atakiem z powietrza, Procedura\r\nprzygotowania i reagowania w szkole lub przedszkolu po otrzymaniu komunikatu o zagrożeniu\r\n\r\nz powietrza, ogłoszenie alarmu i jego odwołaniu).\r\n\r\nDodatkowo, wspierając dyrektorów w procesie właściwego przygotowania ich placówek do działania\r\nw sytuacjach kryzysowych, Komenda Miejska Państwowej Straży Pożarnej m.st. Warszawy prowadzi\r\nszkolenia dotyczące przygotowania placówek oświatowych na wypadek otrzymania komunikatu\r\n\r\no zagrożeniu z powietrza, ogłoszenia alarmu oraz jego odwołania.\r\n\r\nJednocześnie informuję, że z uwagi na specyfikę zagadnień związanych z bezpieczeństwem\r\nszczegółowe informacje dotyczące przyjętych rozwiązań w poszczególnych placówkach, sposobów\r\npostępowania na wypadek alarmu związanego z zagrożeniem militarnym oraz zasobów szkoły do\r\nwykorzystania w sytuacji wystąpienia zagrożeń nie powinny być udostępnione do wiadomości\r\npublicznej.\r\n\r\nZ poważaniem\r\n\r\nARSZA",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1fc1ca4bec3c",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bemowo"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny pyta o aktualne procedury bezpieczeństwa obowiązujące w szkołach na terenie dzielnicy Bemowo w przypadku ogłoszenia alarmu związanego z zagrożeniem militarnym, w tym m.in. o zasady postępowania dyrekcji, nauczycieli i uczniów, lokalizację miejsc schronienia, sposoby informowania rodziców oraz wyposażenie szkół w awaryjne źródła zasilania i środki łączności.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bemowo informuje, że szkoły systematycznie opracowują i aktualizują procedury na wypadek zagrożeń militarnych, zgodnie z wytycznymi Biura Edukacji i Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy. Placówki prowadzą również ćwiczenia praktyczne oraz uczestniczą w szkoleniach prowadzonych przez Komendę Miejską Państwowej Straży Pożarnej. Szczegółowe rozwiązania w poszczególnych szkołach nie są udostępniane do wiadomości publicznej ze względu na specyfikę zagadnień związanych z bezpieczeństwem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

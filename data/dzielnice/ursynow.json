@@ -2487,7 +2487,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "pawel-lenarczyk-interpelacja-nr-625",
-"updated": "2026-12-20T08:20:36",
+"updated": "2027-01-02T09:55:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/625+interpelacja0001.pdf/5c42d505-039f-72ac-2eba-0e22fbc6738b?t=1794931282151",
 "pdf_pismo_nazwa": "625+interpelacja0001.pdf",
@@ -2508,7 +2508,7 @@
 "ulica": "Białozora"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5b64c4a594ea",
 "lokalizacje": [
 {
@@ -2516,7 +2516,7 @@
 "lat": 52.137101,
 "lon": 21.021859,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2528,7 +2528,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o zakres i szczegóły budowy kanalizacji deszczowej na ul. Białozora, w tym o fragment objęty inwestycją, projekt techniczny, lokalizację zbiornika retencyjnego oraz jego charakterystykę, a także o plany dalszego odwodnienia okolicznych ulic i ewentualną przyszłą budowę przepompowni.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że inwestycja dotyczy fragmentu ul. Białozora na działkach 34/2 i 34/7, obejmując budowę kanalizacji deszczowej z rurami o średnicach DN1500 i DN300, studniami oraz zbiornikiem retencyjnym szczelnym o objętości 37,95 m3. Projekt zapewnia odbiór wód z całej ulicy, a lokalizacja zbiornika wynika z analizy ukształtowania terenu i istniejącej infrastruktury. Wody będą odprowadzane do systemu ul. Żołny, z rezerwą miejsca na przyszłą przepompownię. Dokumentacja projektowa wraz z grafikami została udostępniona.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
