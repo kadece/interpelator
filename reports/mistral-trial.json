@@ -44607,15 +44607,798 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "mokotow",
+      "id": "mendelewska-sylwia-interpelacja-nr-440",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Siekierkowska / Gościniec",
+            "lat": 52.208901,
+            "lon": 21.07718,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Siekierkowska / Gościniec",
+            "lat": 52.208901,
+            "lon": 21.07718,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "interpelacja-nr-1265",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Modlińska 197",
+            "lat": 52.321046,
+            "lon": 20.970499,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Ostródzka 03",
+            "lat": 52.297856,
+            "lon": 21.050481,
+            "precyzja": "adres_przyblizony",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "interpelacja-nr-1262",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Modlińska 197",
+            "lat": 52.321046,
+            "lon": 20.970499,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Przytulna",
+            "lat": 52.35643,
+            "lon": 20.98223,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Przytulna / Henrykowska",
+            "lat": 52.355867,
+            "lon": 20.980633,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Przytulna / Raciborska",
+            "lat": 52.356191,
+            "lon": 20.981626,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "bulwan-szymon-interpelacja-nr-422",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Dźwigowa",
+            "lat": 52.215729,
+            "lon": 20.914936,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Dźwigowa / Parowcowa",
+            "lat": 52.2129,
+            "lon": 20.914027,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Bolesława Chrobrego / Popularna",
+            "lat": 52.20579,
+            "lon": 20.916207,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Globusowa",
+            "lat": 52.208632,
+            "lon": 20.914238,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Tynkarska",
+            "lat": 52.20243,
+            "lon": 20.907276,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Wałowicka",
+            "lat": 52.210337,
+            "lon": 20.916202,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "grupa-radnych-interpelacja-nr-647",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Plac Zbawiciela",
+            "lat": 52.219846,
+            "lon": 21.018376,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Plac Zbawiciela",
+            "lat": 52.219846,
+            "lon": 21.018376,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "grupa-radnych-interpelacja-nr-646",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Szpital Południowy",
+            "lat": 52.146339,
+            "lon": 21.035122,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Solec",
+            "lat": 52.229286,
+            "lon": 21.041753,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "gorski-krzysztof-interpelacja-nr-654",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Franciszkańska",
+            "lat": 52.252361,
+            "lon": 21.003568,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Franciszkańska",
+            "lat": 52.252361,
+            "lon": 21.003568,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "gorski-krzysztof-interpelacja-nr-653",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Konwiktorska",
+            "lat": 52.254661,
+            "lon": 21.002305,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Konwiktorska",
+            "lat": 52.254661,
+            "lon": 21.002305,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "gorski-krzysztof-interpelacja-nr-652",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Stacja metra Muranów",
+            "lat": 52.2493,
+            "lon": 20.9983,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "gorski-krzysztof-interpelacja-nr-651",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Nowe Miasto",
+            "lat": 52.254984,
+            "lon": 21.006126,
+            "precyzja": "obszar",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "gorski-krzysztof-interpelacja-nr-650",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa nr 158 imienia Jana Kilińskiego",
+            "lat": 52.25165,
+            "lon": 21.004955,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Hala sportowa",
+            "lat": 52.237083,
+            "lon": 21.058528,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa nr 158 imienia Jana Kilińskiego",
+            "lat": 52.25165,
+            "lon": 21.004955,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "gorski-krzysztof-interpelacja-nr-649",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "gorski-krzysztof-interpelacja-nr-648",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Mazowiecka",
+            "lat": 52.237441,
+            "lon": 21.01306,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Marszałkowska",
+            "lat": 52.230908,
+            "lon": 21.010933,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Mazowiecka",
+            "lat": 52.237441,
+            "lon": 21.01306,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Marszałkowska",
+            "lat": 52.230908,
+            "lon": 21.010933,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "jaworowska-zofia-interpelacja-nr-439",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "nierozpoznane",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "pruszczynska-agata-interpelacja-nr-784",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Aleja Prymasa Tysiąclecia / Stańczyka",
+            "lat": 52.222262,
+            "lon": 20.958463,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Aleja Prymasa Tysiąclecia / Stańczyka",
+            "lat": 52.222262,
+            "lon": 20.958463,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "lewandowski-jaroslaw-interpelacja-nr-783",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Wola",
+            "lat": 52.240395,
+            "lon": 20.987356,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Wola",
+            "lat": 52.240395,
+            "lon": 20.987356,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "chrzanowska-edyta-interpelacja-nr-785",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Wolska",
+            "lat": 52.229292,
+            "lon": 20.950891,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Wolska",
+            "lat": 52.229292,
+            "lon": 20.950891,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "berlowska-halina-teresa-interpelacja-nr-421",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": null,
+        "location_source": null,
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Tynkarska",
+            "lat": 52.20243,
+            "lon": 20.907276,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "daukszewicz-krzysztof-zapytanie-nr-132",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Ogniowa",
+            "lat": 52.198375,
+            "lon": 20.885052,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Ogniowa",
+            "lat": 52.198375,
+            "lon": 20.885052,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "targowek",
+      "id": "bittel-andrzej-zapytanie-nr-741",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Gościeradowska",
+            "lat": 52.272791,
+            "lon": 21.044424,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Kołowa",
+            "lat": 52.272991,
+            "lon": 21.045943,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Gościeradowska",
+            "lat": 52.272791,
+            "lon": 21.044424,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Gościeradowska / Kołowa",
+            "lat": 52.273492,
+            "lon": 21.044443,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Gościeradowska / Borzymowska",
+            "lat": 52.276007,
+            "lon": 21.044513,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 1834,
-      "prompt_tokens": 3271042,
-      "completion_tokens": 219826,
-      "cached_tokens": 323708
+      "chat_requests": 1874,
+      "prompt_tokens": 3323489,
+      "completion_tokens": 223842,
+      "cached_tokens": 331528
     }
   }
 }

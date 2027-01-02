@@ -5726,7 +5726,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-27",
 "slug": "bulwan-szymon-interpelacja-nr-422",
-"updated": "2026-12-20T12:25:21",
+"updated": "2027-01-02T11:14:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+422.pdf/4647cdd8-42c2-a496-c71d-adf310855200?t=1783503457111",
 "pdf_pismo_nazwa": "BIP+422.pdf",
@@ -5743,19 +5743,65 @@
 "tresc_odpowiedzi": "Aleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQ©um.warszawa.pl, um.warszawa.pl. wlochy.um.warszawa.pl\r\n\r\nte Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nWarszawa, b) lipca 2026 r.\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.89.2026.JSZ\r\n\r\nPan\r\nŁukasz Puchalski\r\nDyrektor Zarządu Dróg Miejskich.\r\n\r\nPan\r\n\r\nŁukasz Puchalski\r\n\r\nPełnomocnik Prezydenta m.st. Warszawy\r\nds. komunikacji rowerowej.\r\n\r\nPan\r\nUrząd Miasta Stołecznego Warszawy | Tamas Dombi\r\n| - Urząd Dz Bójka Ab4 Wiochy | Dyrektor\r\n| yęew mać MEZA | Biura Zarządzania Ruchem Drogowym.\r\n| data | 2025 -07- 17 | | Pan\r\n|WPYWU | m | | Bartosz Rozbiewski\r\n| p.o. dyrektora Biura Architektury\r\n| i Planowania Przestrzennego.\r\n| Podpis szzywwannyzcąc 004406 66EBBEHY\" YA\r\n\r\ndotyczy: interpelacji Nr 422 — skrzyżowanie ul. Dźwigowej i ul. Parowcowej.\r\n\r\nw załączeniu przekazuję interpelację z dnia 02.07.2026 r., złożoną przez Pana Szymona Bulwana\r\nRadnego Dzielnicy Włochy m.st. Warszawy w sprawie wyjaśnień dotyczących skrzyżowania ulic\r\nDźwigowej i Parowcowej z prośbą o udzielenie odpowiedzi zgodnie z posiadanymi kompetencjami.\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Szymon Bulwan.\r\n\r\nW załączeniu:\r\n1. Pismo z dnia 02.07.2026 r.",
 "lok_wzmianki": [
 {
+"rodzaj": "skrzyzowanie",
+"ulica": "Dźwigowa",
+"ulica2": "Parowcowa"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Bolesława Chrobrego",
+"ulica2": "Popularna"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Dźwigowa"
+"ulica": "Globusowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Tynkarska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wałowicka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b41c42cf7666",
 "lokalizacje": [
 {
-"nazwa": "Dźwigowa",
-"lat": 52.215729,
-"lon": 20.914936,
+"nazwa": "Dźwigowa / Parowcowa",
+"lat": 52.2129,
+"lon": 20.914027,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Bolesława Chrobrego / Popularna",
+"lat": 52.20579,
+"lon": 20.916207,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Globusowa",
+"lat": 52.208632,
+"lon": 20.914238,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Tynkarska",
+"lat": 52.20243,
+"lon": 20.907276,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wałowicka",
+"lat": 52.210337,
+"lon": 20.916202,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5763,13 +5809,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
 "Włochy"
 ],
 "obszary": [
-"Bemowo",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy pyta o powody rezygnacji z ronda na rzecz sygnalizacji świetlnej na skrzyżowaniu ulic Dźwigowej i Parowcowej, pomimo wcześniejszych rekomendacji Biura Mobilności i Transportu. Pyta także o prognozy przepustowości skrzyżowania po przebudowie oraz przeprowadzone analizy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Włochy przekazał pismo do jednostek m.st. Warszawy odpowiedzialnych za komunikację i planowanie przestrzenne w celu udzielenia odpowiedzi zgodnie z posiadanymi kompetencjami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5781,7 +5828,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "berlowska-halina-teresa-interpelacja-nr-421",
-"updated": "2026-12-18T03:42:55",
+"updated": "2027-01-02T11:15:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+421.pdf/acd73f67-26f2-2d71-de49-4a1834349c37?t=1782991040960",
 "pdf_pismo_nazwa": "int+BIP+421.pdf",
@@ -5794,7 +5841,37 @@
 "ocr_quality": 0.71,
 "tresc": "—\r\n\r\nWODNICZĄCA RADY\r\n\r\na m DZIELNICY WŁOCHY\r\ni 2025 - 02 Warszawa 2:07,26'r.\r\n| ©\r\n\r\nHalina Beplowsk\r\n\r\n07.26,\r\n\r\nHalina Berłowska\r\nM WPŁ Y NĘŁO —\r\nRadna Dzielnicy Włochy am\r\n\r\nm.st. Warszawy\r\n\r\nUrząd Miasta Stołecznego Warszawy |\r\nUrząd Dzielnicy Włochy |\r\nunaż PRAĆ Rad Ę mmm Ę Włochy | m\r\n| Burmistrz Dzielnicy Włochy\r\nple | 206 LB 0Ż |\r\n\r\nwpływu |\r\n\r\nPan Jarosław Karcz\r\n\r\nm. st. Warszawy\r\n\r\n|padpist fla. 2-4 Ua Yo = ŚĆ. AKDŹ O, U kara\r\nBIP 42M\r\n\r\nInterpelacja w sprawie przeglądu i wymiany zniszczonych urządzeń na wybiegu dla psów, przy ulicy\r\nTynkarskiej\r\n\r\nNa wniosek mieszkańców zwracam się z prośbą o przegląd i wymianę zniszczonych urządzeń na\r\nwybiegu dla psów, przy ulicy Tynkarskiej. Miejsce, które powstało z Budżetu Obywatelskiego przy\r\ndużym osiedlu, jest intensywnie użytkowane przez czworonogi i podlega zniszczeniu.\r\n\r\nProsimy o przegląd. wymianę lub naprawę istniejących urządzeń.\r\n\r\nZ poważaniem\r\n\r\nHalina Maków olo a",
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radna Dzielnicy Włochy wnioskuje o przegląd, naprawę lub wymianę zniszczonych urządzeń na wybiegu dla psów przy ulicy Tynkarskiej, powołując się na intensywne użytkowanie i pochodzenie miejsca z Budżetu Obywatelskiego.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Tynkarska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "20120bd82e23",
+"lokalizacje": [
+{
+"nazwa": "Tynkarska",
+"lat": 52.20243,
+"lon": 20.907276,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Włochy"
+],
+"obszary": [
+"Włochy"
+]
 },
 {
 "typ": "interpelacja",

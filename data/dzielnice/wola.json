@@ -22738,7 +22738,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-21",
 "slug": "chrzanowska-edyta-interpelacja-nr-785",
-"updated": "2026-12-20T12:28:54",
+"updated": "2027-01-02T11:15:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+785.pdf/38005bf4-77ce-3b08-0b7c-803db0ce2f6b?t=1782996921504",
 "pdf_pismo_nazwa": "interpelacja+785.pdf",
@@ -22754,11 +22754,11 @@
 "tresc_odpowiedzi": "Warszawa,    20    lipca 2026 r.\nZnak sprawy: UD-XVII-ZORIL.0003.325.2026.KRE\nWpłynęło do ZORIL 21.07.2026\nPani\nEdyta Chrzanowska\nRadna Dzielnicy Wola\nm.st. Warszawy\n\nZa pośrednictwem:\nZespół Obsługi Rady i Inicjatyw Lokalnych\nDotyczy: interpelacji z 2 lipca 2026 r.\nOdpowiadając na Pani interpelację z 2 lipca 2026 r. w sprawie zagospodarowania nieruchomości położonej w Warszawie, ul. Wolskiej 77, stanowiącej działkę ewidencyjną nr 28/4 z obrębu 6-04-01, przekazuję następujące informacje.\nPrzed Sądem Okręgowym w Warszawie z powództwa Miasta Stołecznego Warszawy przeciwko Sorolla sp. z o.o. toczy się postępowanie o rozwiązanie stosunku użytkowania wieczystego przedmiotowej nieruchomości, z powodu korzystania z gruntu w sposób niezgodny z przeznaczeniem na jaki nieruchomość została oddana w użytkowanie wieczyste. W Urzędzie Dzielnicy Wola prowadzono wstępne rozmowy w sprawie zamiany przedmiotowego gruntu. Aktualnie sprawę prowadzi Biuro Mienia Miasta i Skarbu Państwa Urzędu m. st. Warszawy.\nPrzedmiotowa nieruchomość, objęta jest miejscowym planem zagospodarowania przestrzennego rejonu ulic Wolskiej i Płockiej (zw. dalej „mpzp”), zatwierdzonym przez Radę Miasta Stołecznego Warszawy Uchwałą Nr LXX/2300/2022 z 8 września 2022 (Dz. Urz. Woj. Maz. z 20 września 2022 r. poz. 9750) i znajduje się w jednostce oznaczonej symbolem 43-Us, dla której zgodnie z § 69 mpzp ustalono jako przeznaczenie podstawowe usługi sportu i rekreacji.\nUżytkownik wieczysty może dysponować nieruchomością z wyłączeniem innych osób – w tym właściciela gruntu – a ograniczony jest jedynie przepisami powszechnie obowiązującymi, treścią umowy użytkowania wieczystego i zasadami współżycia społecznego. Wobec tego właściciel nieruchomości nie posiada wiedzy co do planowanego sposobu zagospodarowania terenu, w tym konkretnych obiektów, jakie użytkownik wieczysty planuje na nieruchomości posadowić.\nJednocześnie wskazuję, że Wydział Architektury i Budownictwa dla Dzielnicy wola nie prowadzi aktualnie postępowań administracyjnych dotyczących zagospodarowania dawnego terenu RKS Sarmata (obecna działka ewidencyjna nr 28/4 z obrębu 6-01-04).\nSprawę prowadzi: Aleksandra Tomasiak, atomasiak@um.warszawa.pl, telefon: 22 325-66-03, adres do korespondencji: Al. „Solidarności” 90, 01-003 Warszawa, ADE: AE:PL-79408-50689-FDSVF-21.\n\nZastępca Burmistrza\nDzielnicy Wola m.st. Warszawy\n\nAdam Hać",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Wolska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "dbd3ca9e2e84",
 "lokalizacje": [
 {
@@ -22766,7 +22766,7 @@
 "lat": 52.229292,
 "lon": 20.950891,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22778,7 +22778,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o aktualny stan prac i rozmów dotyczących zagospodarowania terenu dawnego RKS Sarmata przy ul. Wolskiej, w tym planowanej części funkcji sportowo-rekreacyjnych oraz konkretnych obiektów infrastrukturalnych.",
+"podsumowanie_odpowiedz": "Biuro Mienia Miasta i Skarbu Państwa Urzędu m.st. Warszawy z uwagi na toczące się postępowanie sądowe o rozwiązanie użytkowania wieczystego. Według miejscowego planu zagospodarowania przestrzennego teren przeznaczony jest na usługi sportu i rekreacji, jednak konkretne plany zagospodarowania nie są znane.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22790,7 +22793,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "pruszczynska-agata-interpelacja-nr-784",
-"updated": "2026-12-20T12:27:08",
+"updated": "2027-01-02T11:15:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+784.pdf/76768764-fa3b-fd88-5c94-24763ffa03f0?t=1782991459760",
 "pdf_pismo_nazwa": "interpelacja+784.pdf",
@@ -22811,7 +22814,7 @@
 "ulica2": "Stańczyka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9fdfc11648b1",
 "lokalizacje": [
 {
@@ -22819,7 +22822,7 @@
 "lat": 52.222262,
 "lon": 20.958463,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22831,7 +22834,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna wnioskuje o usunięcie zbędnego i nieużywanego słupa trakcyjnego znajdującego się na rogu Alei Prymasa Tysiąclecia i ulicy Stańczyka, uznając go za element oszpecający okolicę.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich poinformował, że słup częściowo znajduje się na działce administrowanej przez ZDM, a częściowo na działce należącej do jednostki, do której skierowano interpelację. ZDM wystąpił do spółki STOEN, właściciela infrastruktury, z prośbą o ustalenie możliwości usunięcia słupa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22843,7 +22849,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-21",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-783",
-"updated": "2026-12-20T12:27:41",
+"updated": "2027-01-02T11:15:07+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+783.pdf/054d6f89-6562-7f2d-af2f-b9685d86db5f?t=1782991137456",
 "pdf_pismo_nazwa": "interpelacja+783.pdf",
@@ -22860,10 +22866,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Leszno",
+"numer": "1",
 "nazwa": "Urząd Dzielnicy Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3560d7b196c3",
 "lokalizacje": [
 {
@@ -22871,7 +22879,7 @@
 "lat": 52.240395,
 "lon": 20.987356,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22883,7 +22891,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Wola pyta o naprawę zegara znajdującego się na frontowej ścianie Urzędu Dzielnicy Wola, który obecnie nie działa i nie posiada wskazówek.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że prace związane z przywróceniem zegara do prawidłowego funkcjonowania są w toku i zostanie on uruchomiony po zakończeniu czynności odbiorowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

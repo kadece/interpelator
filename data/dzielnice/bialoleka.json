@@ -25291,7 +25291,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "interpelacja-nr-1265",
-"updated": "2026-12-20T12:22:50",
+"updated": "2027-01-02T11:13:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1265-interpalcja-skan.pdf/7900e36b-3418-7fcd-7d28-d1b75a90f003?t=1783414035846",
 "pdf_pismo_nazwa": "1265-interpalcja-skan.pdf",
@@ -25311,20 +25311,33 @@
 "tresc_odpowiedzi": "Warszawa, 9 lipca 2026 r.\nZnak sprawy: UD-II-WOR.0003.338.2026.KDY\nPani\nKatarzyna Strzegowska\nDyrektor\nZarządu Transportu Miejskiego\nul. Grochowska 316/320\n03-839 Warszawa\nW sprawie: interpelacji 1265\nSzanowna Pani Dyrektor,\nw załączeniu przesyłam interpelację nr 1265 Pana Filipa Pelca Radnego Dzielnicy Białołęka m.st. Warszawy w sprawie budowy pełnowymiarowego przystanku autobusowego z wiatą i zadaszeniem na przystanku Ostródzka Szkoła 03, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 17 lipca 2026 r. oraz przesłanie jej w wersji elektronicznej poprzez e-doręczenie, a także w wersji edytowalnej na adres e-mail: bialoleka.interpelacje@um.warszawa.pl.\nOsoba do kontaktu: Izabela Nowocin, e-mail: inowocin@um.warszawa.pl, tel.  22 4438336, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZ poważaniem\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy Białołęka\n(pismo podpisane kwalifikowanym podpisem elektronicznym)\nZałączniki:\nInterpelacja nr 1265\nDo wiadomości:\nPan Filip Pelc Radny Dzielnicy Białołęka.\n\nWarszawa, 20 lipca 2026 r.\nZnak sprawy: UD-II-WOR.0003.338.2026.KDY\nPan\nFilip Pelc\nRadny Dzielnicy Białołęka\nW sprawie: interpelacji nr 1265\nw załączeniu przekazuję odpowiedź na interpelację nr 1265 przesłaną przez Pana Tomasza Rupiewicza Zastępcę Dyrektora Pionu Ekonomiczno-Finansowego Zarządu Transportu Miejskiego w  sprawie budowy pełnowymiarowego przystanku autobusowego z wiatą i zadaszeniem na przystanku Ostródzka 03.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZastępca Burmistrza\nDzielnicy Białołęka m.st. Warszawy\nPiotr Cieszkowski\nZałącznik:\npismo OKP.054.127.2026.RCZ\n\nOKP.054.127.2026.RCZ\nPan\nPiotr Cieszkowski\nZastępca Burmistrza\nDzielnicy Białołęka\nul. Modlińska 197\n03-122 Warszawa\nDotyczy: interpelacji 1265\nSzanowny Panie Burmistrzu,\nw odpowiedzi na interpelację Radnego m.st. Warszawy Pana Filipa Pelca dotyczącą możliwości ustawienia wiaty przystankowej na przystanku Ostródzka – Szkoła 03, uprzejmie informujemy, że przeprowadziliśmy szczegółową analizę warunków technicznych oraz możliwości realizacji tego zadania.\nZ przykrością informujemy, iż w tym przypadku nie możemy przedstawić oczekiwanego rozwiązania. Przeprowadzona analiza wykazała bowiem, że ustawienie wiaty w obecnej lokalizacji nie jest możliwe bez naruszenia obowiązujących wymagań technicznych i bezpieczeństwa.\nOgraniczenia wynikają z faktu, iż w miejscu potencjalnej lokalizacji występują kolizje z istniejącą podziemną siecią uzbrojenia terenu.\nW związku z powyższym, pomimo podjętych działań i przeprowadzenia analizy nie ma obecnie możliwości ustawienia wiaty na przedmiotowym przystanku zgodnie z obowiązującymi przepisami.\nZ poważaniem\nDo wiadomości:\nZTM - PPI",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"rodzaj": "obiekt",
+"ulica": "Ostródzka",
+"numer": "03",
+"nazwa": "przystanek Ostródzka Szkoła"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Ostródzka",
+"numer": "03",
+"nazwa": "szkoła"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Ostródzka",
+"numer": "03",
+"nazwa": "kościół"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b8301fd501c8",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Ostródzka 03",
+"lat": 52.297856,
+"lon": 21.050481,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -25332,11 +25345,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka"
+"Targówek"
 ],
 "obszary": [
-"Białołęka"
-]
+"Targówek"
+],
+"podsumowanie_pismo": "Radny pyta o możliwość budowy pełnowymiarowego przystanku autobusowego z wiatą i zadaszeniem na przystanku Ostródzka Szkoła 03, wskazując na brak infrastruktury dla pasażerów korzystających z tego miejsca, zwłaszcza w trudnych warunkach atmosferycznych.",
+"podsumowanie_odpowiedz": "Zarząd Transportu Miejskiego informuje, że ustawienie wiaty w obecnej lokalizacji nie jest możliwe ze względu na kolizje z podziemną siecią uzbrojenia terenu, co uniemożliwia realizację inwestycji zgodnie z obowiązującymi wymaganiami technicznymi i bezpieczeństwa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -25447,7 +25463,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-15",
 "slug": "interpelacja-nr-1262",
-"updated": "2026-12-20T12:23:13",
+"updated": "2027-01-02T11:14:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1262-interplacja-skan.pdf/ce57a642-3617-64f6-bcd2-2ffa50d564d2?t=1783414039492",
 "pdf_pismo_nazwa": "1262-interplacja-skan.pdf",
@@ -25463,20 +25479,43 @@
 "tresc_odpowiedzi": "Warszawa,14 lipca 2026 r.\nZnak sprawy: UD-II-WOR.0003.335.2026.KDY\nPan\nFilip Pelc\nRadny Dzielnicy Białołęka m.st. Warszawy\nW sprawie: Interpelacji nr 1262\nW odpowiedzi na interpelację nr 1262 w sprawie ubytku w jezdni ul. Przytulnej informuję, że wykonaliśmy naprawę ubytku po otrzymaniu informacji z Miejskiego Przedsiębiorstwa Wodociągów i Kanalizacji w m.st. Warszawa (w ramach realizacji zgłoszeń Miejskiego Centrum Kontaktu Warszawa 19115), że przewód kanalizacji sanitarnej na osi zapadnięcia nie jest uszkodzony i nie przyczynił się do zapadnięcia jezdni.\nSprawę prowadzi: Karolina Gumowska, bialoleka.sekretariat.wir@um.warszawa.pl, tel.: 22 443 82 24, ADE: AE:PL-79408-50689-FDSVF-21.\nZastępca Burmistrza\nDzielnicy Białołęka m.st. Warszawy\nPiotr Cieszkowski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"rodzaj": "ulica",
+"ulica": "Przytulna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Przytulna",
+"ulica2": "Henrykowska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Przytulna",
+"ulica2": "Raciborska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "09e669700522",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Przytulna",
+"lat": 52.35643,
+"lon": 20.98223,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przytulna / Henrykowska",
+"lat": 52.355867,
+"lon": 20.980633,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przytulna / Raciborska",
+"lat": 52.356191,
+"lon": 20.981626,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -25488,7 +25527,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny powstania i pilną interwencję w związku z dużą dziurą na ul. Przytulnej, która zagraża bezpieczeństwu ruchu drogowego.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy poinformował, że naprawiono ubytek w jezdni po otrzymaniu informacji od MPWiK, iż przewód kanalizacji sanitarnej nie był uszkodzony i nie przyczynił się do zapadnięcia jezdni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

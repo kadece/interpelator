@@ -7423,7 +7423,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "gorski-krzysztof-interpelacja-nr-654",
-"updated": "2026-12-20T12:24:17",
+"updated": "2027-01-02T11:14:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/654_KG%C3%B3rski.pdf/ca54aee6-d508-f1d7-00f2-1b7c1b074c35?t=1783335667620",
 "pdf_pismo_nazwa": "654_KGórski.pdf",
@@ -7443,7 +7443,7 @@
 "ulica": "Franciszkańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "527ad1f1affb",
 "lokalizacje": [
 {
@@ -7451,7 +7451,7 @@
 "lat": 52.252361,
 "lon": 21.003568,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7463,7 +7463,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy zwraca uwagę na zły stan nawierzchni ulicy Franciszkańskiej, która jest nierówna, popękana i dziurawa, co wpływa na komfort i bezpieczeństwo użytkowników oraz estetykę terenu. Zwraca uwagę na duże natężenie ruchu samochodowego na tej ulicy.",
+"podsumowanie_odpowiedz": "Ulica Franciszkańska została wpisana do Wieloletniego Planu Remontów na 2028 rok. Do tego czasu usterki będą usuwane w ramach umowy dotyczącej remontów awaryjnych i cząstkowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7475,7 +7478,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "gorski-krzysztof-interpelacja-nr-653",
-"updated": "2026-12-20T12:24:24",
+"updated": "2027-01-02T11:14:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/653_KG%C3%B3rski.pdf/81711f6d-92cb-b846-fb12-39ee5041809b?t=1783335661965",
 "pdf_pismo_nazwa": "653_KGórski.pdf",
@@ -7491,11 +7494,11 @@
 "tresc_odpowiedzi": "Warszawa, 9 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.127.2026.IDA\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 653\nodpowiadając na Pana interpelację w sprawie budowy stadionu przy ul. Konwiktorskiej informuję, że Pan Marcin Kędzior, Zastępca Dyrektora Biura Sportu i Rekreacji Urzędu m.st. Warszawy przekazał, że termin składania ofert na prośbę uczestników postępowania został przedłużony do 14 września 2026 r.\nPo otrzymaniu ofert zostanie przeprowadzona ich ocena. Po wyborze najkorzystniejszej oferty, w celu uzyskania kontrasygnaty Skarbnika konieczna będzie zmiana uchwały o WPF m.st. Warszawy, polegająca na dostosowaniu wysokości i terminów rocznych płatności z przyszłej umowy Partnerstwa Publiczno-Prywatnego (PPP), do wartości i terminów wskazanych w wybranej ofercie.\nPodpisanie umowy z wybranym Partnerem Prywatnym planowane jest w I kwartale 2027 roku.\nMaksymalne terminy realizacji poszczególnych etapów inwestycji PPP kształtują się w następujący sposób:\nEtap 0 (projektowanie)\nrealizacja w zakresie Etapu 1: do 14 miesięcy od Dnia Zawarcia Umowy;\nrealizacja w zakresie Etapu 2: najpóźniej przed dniem rozpoczęcia Budowy w ramach Etapu 2;\nrealizacja w zakresie Etapu 3: najpóźniej przed dniem rozpoczęcia Budowy w ramach Etapu 3.\nEtap 1 (budowa Parkingu Podziemnego, Hali Sportowej, Centrum Wsparcia Sportu)\nrealizacja maksymalnie do 28 miesięcy po zakończeniu Etapu 0 dla Etapu 1.\nEtap 2 (budowa trzech trybun Stadionu)\nrealizacja maksymalnie do 28 miesięcy (około 7-8 miesięcy jedna trybuna) - po zakończeniu Etapu 1, przy czym dopuszcza się rozpoczęcie Budowy w ramach Etapu 2 przed zakończeniem Etapu 1, jeśli taka możliwość zostanie uwzględniona w Ofercie oraz Umowie.\nEtap 3 (budowa trybuny zachodniej Stadionu)\nrealizacja maksymalnie do 16 miesięcy (po zakończeniu Etapu 2).\nPan Marcin Kędzior poinformował, że jednym z kryteriów oceny ofert jest skrócenie łącznego czasu budowy. Termin zakończenia realizacji przedsięwzięcia jest zależny od wybranej oferty.\nInformacje dotyczące postępowania dostępne na stronie:\nhttps://zamowienia.um.warszawa.pl/pn/umw/demand/notice/public/63855/details\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Konwiktorska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b3660dcaa995",
 "lokalizacje": [
 {
@@ -7503,7 +7506,7 @@
 "lat": 52.254661,
 "lon": 21.002305,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7515,7 +7518,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o realne terminy podjęcia działań związanych z budową stadionu dla Klubu Sportowego Polonia przy ul. Konwiktorskiej, wskazując na wieloletnie opóźnienia i brak postępów w sprawie.",
+"podsumowanie_odpowiedz": "Urząd informuje, że termin składania ofert w postępowaniu na budowę stadionu przedłużono do 14 września 2026 r. Podpisanie umowy z wybranym partnerem planowane jest w I kwartale 2027 roku. Maksymalne terminy realizacji etapów inwestycji kształtują się następująco: projektowanie do 14 miesięcy, budowa parkingu, hali sportowej i centrum wsparcia sportu do 28 miesięcy, budowa trybun do 28 miesięcy, a trybuny zachodniej do 16 miesięcy od zakończenia poprzednich etapów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7527,7 +7533,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "gorski-krzysztof-interpelacja-nr-652",
-"updated": "2026-12-20T12:24:30",
+"updated": "2027-01-02T11:14:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/652_KG%C3%B3rski.pdf/f45706d8-76bd-e60b-4266-3a22bff92599?t=1783335656075",
 "pdf_pismo_nazwa": "652_KGórski.pdf",
@@ -7541,16 +7547,37 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.89,
 "tresc_odpowiedzi": "Warszawa, 14 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.126.2026.IDA\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 652\nodpowiadając na Pana interpelację w sprawie budowy Metra Muranów informuję, że Pan Waldemar Lasek, Zastępca Dyrektora Biura Funduszy Europejskich i Polityki Rozwoju Urzędu m.st. Warszawy przekazał, że Miasto podtrzymuje swoje stanowisko związane z rozbudową pierwszej linii metra Ml w Warszawie.\nPan Waldemar Lasek nadmienił, że nie można wskazać konkretnego terminu realizacji inwestycji, ponieważ nie został on ustalony. Ostateczna realizacja inwestycji będzie uzależniona od dalszych analiz i dostępnych środków.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Muranów",
+"nazwa": "stacja metra Muranów"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "deb674b07bf7",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Stacja metra Muranów",
+"lat": 52.2493,
+"lon": 20.9983,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście pyta o konkretne i wiążące informacje dotyczące planów realizacji budowy stacji metra Muranów na pierwszej linii warszawskiego Metra oraz o realne terminy rozpoczęcia inwestycji.",
+"podsumowanie_odpowiedz": "Urząd m.st. Warszawy informuje, że Miasto podtrzymuje stanowisko dotyczące rozbudowy pierwszej linii metra, jednak nie można wskazać konkretnego terminu realizacji inwestycji, gdyż nie został on jeszcze ustalony. Ostateczna realizacja będzie uzależniona od dalszych analiz i dostępnych środków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7562,7 +7589,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "gorski-krzysztof-interpelacja-nr-651",
-"updated": "2026-12-20T12:24:37",
+"updated": "2027-01-02T11:14:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/651_KG%C3%B3rski.pdf/008ef226-c5a5-10dc-170c-e95eafea356b?t=1783335651568",
 "pdf_pismo_nazwa": "651_KGórski.pdf",
@@ -7576,16 +7603,36 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.85,
 "tresc_odpowiedzi": "Warszawa, 20 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.125.2026.IDA\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 651\nodpowiadając na Pana interpelację dotyczącą przygotowań do wydarzenia „Wianki nad Wisłą informuję, że Pani Aneta Subda-Kamola, Zastępca Dyrektora Biura Kultury Urzędu m.st. Warszawy przekazała, iż z wyjaśnień uzyskanych od Stołecznej Estrady - organizatora wydarzeń wynika, że system nagłośnieniowy został dostarczony na teren imprezy 17 czerwca 2026 r., tj. dwa dni przed rozpoczęciem prób muzycznych.\nMontaż oraz konfiguracja urządzeń zostały zakończone 18 czerwca 2026 r. w godzinach popołudniowych. Dopiero po zakończeniu tych prac przeprowadzono pierwsze testy systemu nagłośnieniowego. W dniu 19 czerwca 2026 r. odbyły się próby muzyczne w godzinach 10:00-20:25.\nNatomiast 20 czerwca br. przeprowadzono ostatnie próby oraz koncert finałowy, który zakończył się około godziny 00:30. Bezpośrednio po zakończeniu wydarzenia system nagłośnieniowy został wyłączony, a następnego dnia tj. 21 czerwca br., zdemontowany i wywieziony z terenu imprezy.\nPowyższe oznacza, że w pozostałych dniach wskazanych przez Pana w przedmiotowej interpelacji system nagłośnieniowy, w tym zestawy niskotonowe (subwoofery), nie znajdował się na terenie wydarzenia i tym samym nie mógł być źródłem jakiejkolwiek emisji dźwięku.\nZarówno podczas prób, jak i podczas koncertu poziom dźwięku był na bieżąco monitorowany przez profesjonalny zespół realizatorów dźwięku oraz kontrolowany zgodnie z obowiązującymi wymaganiami technicznymi. Maksymalny poziom dźwięku nie przekroczył wartości 102 dBA, zgodnie z przyjętymi parametrami realizacji wydarzenia.\nW opinii Stołecznej Estrady - organizatora wydarzeń opisane w przedmiotowej interpelacji uciążliwości, które miały występować przez okres ponad dwóch tygodni poprzedzających wydarzenie, nie mogły pozostawać w związku z przygotowaniem do imprezy „Wianki nad Wisłą\". Jeżeli w tym czasie w okolicy odczuwalne były emisje dźwięków niskotonowych, ich źródło należy wiązać z innymi wydarzeniami lub aktywnościami odbywającymi się na terenie m.st. Warszawy.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Nowe Miasto"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "523b82f9ba06",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Nowe Miasto",
+"lat": 52.254984,
+"lon": 21.006126,
+"precyzja": "obszar",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny dzielnicy pyta, dlaczego ponad dwa tygodnie przed imprezą „Wianki nad Wisłą” mieszkańcy byli nękani wielogodzinnymi próbami z dużym hałasem, w tym dźwiękami basów, które uznano za uciążliwe.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że system nagłośnieniowy został dostarczony i skonfigurowany 17-18 czerwca, a próby przeprowadzono 19 czerwca w godzinach 10:00-20:25. Emisje dźwięku poza tymi terminami nie miały związku z imprezą, a maksymalny poziom dźwięku podczas wydarzenia nie przekroczył 102 dBA.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7597,7 +7644,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-08",
 "slug": "gorski-krzysztof-interpelacja-nr-650",
-"updated": "2026-12-20T12:24:44",
+"updated": "2027-01-02T11:14:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/650_KG%C3%B3rski.pdf/90312a5c-8367-a980-d68d-b7838602c828?t=1783335647256",
 "pdf_pismo_nazwa": "650_KGórski.pdf",
@@ -7614,14 +7661,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 158 imienia Jana Kilińskiego"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Hala sportowa"
+"ulica": "Jana Kilinskiego",
+"numer": "158",
+"nazwa": "Szkoła Podstawowa nr 158 im. J. Kilinskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "68d7d20161fb",
 "lokalizacje": [
 {
@@ -7629,14 +7674,7 @@
 "lat": 52.25165,
 "lon": 21.004955,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Hala sportowa",
-"lat": 52.237083,
-"lon": 21.058528,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7644,13 +7682,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Południe",
 "Śródmieście"
 ],
 "obszary": [
-"Praga-Południe",
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy możliwe byłoby zaadaptowanie nowej hali sportowej przy Szkole Podstawowej Nr 158 na miejsce schronienia w sytuacjach zagrożenia kataklizmem lub wojną, zakładając niewielkie nakłady finansowe.",
+"podsumowanie_odpowiedz": "Burmistrz odpowiada, że sprawa została przekazana do odpowiedniej jednostki w celu analizy możliwości i warunków technicznych adaptacji obiektu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7662,7 +7701,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "gorski-krzysztof-interpelacja-nr-649",
-"updated": "2026-12-20T12:24:51",
+"updated": "2027-01-02T11:14:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/649_KG%C3%B3rski.pdf/0c7cb00b-3093-5c7e-6811-7201da8855c1?t=1783335642996",
 "pdf_pismo_nazwa": "649_KGórski.pdf",
@@ -7677,7 +7716,7 @@
 "ocr_odpowiedz_quality": 0.86,
 "tresc_odpowiedzi": "Warszawa, 13 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.123.2026.IDA\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 649\nodpowiadając na Pana interpelację w oznakowania miejsc schronienia i ochrony (tzw. schronów) informuję, że Pan Ireneusz Rajski, Zastępca Dyrektora Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy przekazał, że na podstawie art. 105 Ustawy z dnia 5 grudnia 2024 r.\no\tochronie ludności i obronie cywilnej planowane jest znakowanie obiektów ujętych w Centralnej Ewidencji Obiektów Zbiorowej Ochrony zwanej dalej „Centralną Ewidencją OZO\", którą zgodnie z ustawą przygotowuje Państwowa Straż Pożarna.\nZastępca Dyrektora SCB nadmienił, że oznakowanie budowli ochronnej następuje po udostępnieniu jej przez właściciela lub zarządcę danego obiektu w przypadku przewidywanego wystąpienia klęski żywiołowej, wprowadzeniu stanu nadzwyczajnego lub czasu wojny.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6275bc5a4952",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
@@ -7685,7 +7724,10 @@
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [],
+"podsumowanie_pismo": "Radny dzielnicy zwraca się z postulatami mieszkańców dotyczącymi fizycznego oznakowania miejsc schronienia i ochrony (tzw. schronów) na wypadek zagrożeń wojennych, kataklizmów lub innych stanów zagrożenia, wskazując na niedostateczność dotychczasowych form informacji cyfrowych w takich sytuacjach.",
+"podsumowanie_odpowiedz": "Burmistrz dzielnicy informuje, że na podstawie planów Państwowej Straży Pożarnej, zgodnie z ustawą o ochronie ludności i obronie cywilnej, przewiduje się oznakowanie obiektów zbiorowej ochrony ujętych w Centralnej Ewidencji Obiektów Zbiorowej Ochrony, jednak proces ten następuje po udostępnieniu obiektu przez jego właściciela lub zarządcę w określonych sytuacjach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7697,7 +7739,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-12",
 "slug": "gorski-krzysztof-interpelacja-nr-648",
-"updated": "2026-12-20T12:25:00",
+"updated": "2027-01-02T11:14:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/648_KG%C3%B3rski.pdf/a11fd892-1f1c-99cd-0802-02815e6b1f69?t=1783335638532",
 "pdf_pismo_nazwa": "648_KGórski.pdf",
@@ -7725,7 +7767,7 @@
 "ulica": "Marszałkowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3e749a5e47a1",
 "lokalizacje": [
 {
@@ -7733,14 +7775,14 @@
 "lat": 52.237441,
 "lon": 21.01306,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Marszałkowska",
 "lat": 52.230908,
 "lon": 21.010933,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7752,7 +7794,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o prowadzony monitoring zasadzonych w dzielnicy drzew, liczbę uschniętych okazów, procedurę uzupełniania oraz odpowiedzialność i koszty ponoszone przez firmy sadzące drzewa.",
+"podsumowanie_odpowiedz": "Zarzad Zieleni m.st. Warszawy informuje, że zasadzone drzewa objęte są trzyletnią pielęgnacją i monitoringiem. Z 62 posadzonych w sezonie 2025/2026 obumarły 2 sztuki, które zostaną wymienione jesienią 2026. Wykonawcy ponoszą koszty wymiany w ramach gwarancji. ZDM przekazuje, że 230 posadzonych drzew przyjęło się prawidłowo, a 4 platany wymienione zostaną z powodu choroby. Drzewa przy ul. Mazowieckiej wymienione zostaną jesienią z powodu problemów z wegetacją.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7764,7 +7809,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "grupa-radnych-interpelacja-nr-647",
-"updated": "2026-12-20T12:23:57",
+"updated": "2027-01-02T11:14:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/647_KG%C3%B3rski_WMChojnowski.pdf/3aa90b7c-e7e2-88b9-11ba-4618becea8bf?t=1783335634155",
 "pdf_pismo_nazwa": "647_KGórski_WMChojnowski.pdf",
@@ -7780,11 +7825,12 @@
 "tresc_odpowiedzi": "Warszawa, 20 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.121.2026.IDA\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nPan\nWojciech Maciej Chojnowski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 647\nodpowiadając na interpelację informuję, że Pani Sylwia Kośnik, Zastępca Dyrektora Biura Architektury i Planowania Przestrzennego Urzędu m.st. Warszawy przekazała, że na chwilę obecną m.st. Warszawa nie planuje realizacji instalacji w formie łuku nawiązującego do wcześniejszej instalacji artystycznej autorstwa Julity Wójcik, funkcjonującej na Placu Zbawiciela w latach 2012- 2015.\nSprawa, do której odnoszą się doniesienia medialne, dotyczy projektu zgłoszonego i wybranego w procedurze budżetu obywatelskiego. Środki przeznaczane na realizację projektów budżetu obywatelskiego są środkami publicznymi ujętymi w budżecie m.st. Warszawy. Nie są to środki prywatne ani środki odrębnej instytucji zewnętrznej. Jednocześnie wybór projektu w głosowaniu mieszkańców nie oznacza automatycznego obowiązku wykonania każdego elementu zgłoszenia w dokładnie takiej formie, w jakiej został opisany lub zilustrowany przez projektodawcę. Na etapie budżetu obywatelskiego projekt ma charakter propozycji zadania publicznego, natomiast jego ostateczna realizacja musi zostać przygotowana przez miasto z uwzględnieniem obowiązujących przepisów prawa, możliwości technicznych, finansowych, organizacyjnych i czasowych.\nPani Sylwia Kośnik poinformowała, że w toku przygotowania zadania stwierdzono istotne ryzyko prawne związane z realizacją instalacji w formie łuku bardzo wyraźnie kojarzącego się z wcześniejszą tęczą na Placu Zbawiciela. Miasto nie dysponuje prawami autorskimi do tamtej instalacji. W konsekwencji wykonanie obiektu w formie możliwie zbliżonej do pierwowzoru mogłoby rodzić ryzyko naruszenia praw autorskich oraz ryzyko sporu prawnego.\nPrzy finansowaniu zadania ze środków publicznych miasto nie może podejmować takiego ryzyka, zwłaszcza jeżeli nie ma akceptowalnego wariantu realizacyjnego, który w sposób wystarczający oddalałby projekt od pierwotnej instalacji. Z tego względu odstąpiono od realizacji instalacji w formie łuku. Tym samym nie jest planowane wydatkowanie środków publicznych na postawienie na Placu Zbawiciela nowej instalacji tego rodzaju. Nie można więc wskazać terminu jej powstania ani wysokości nakładów finansowych przeznaczonych na taką instalację, ponieważ zadanie w tej formie nie będzie realizowane.\nNadmieniła również, iż mając na uwadze ideę projektu oraz społeczne znaczenie symboliki tęczy, miasto zdecydowało się na rozwiązanie alternatywne w postaci kompozycji roślinnej w barwach tęczy. Rozwiązanie to pozwala na symboliczne odniesienie się do wartości, równości i solidarności, bez odtwarzania wcześniejszej instalacji artystycznej i bez podejmowania nadmiernego ryzyka prawnego oraz finansowego.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Plac Zbawiciela"
+"rodzaj": "obiekt",
+"ulica": "Plac Zbawiciela",
+"nazwa": "Plac Zbawiciela"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d6d7f947c0b6",
 "lokalizacje": [
 {
@@ -7792,7 +7838,7 @@
 "lat": 52.219846,
 "lon": 21.018376,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7804,7 +7850,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy zwracają się z prośbą o informację, czy planowane jest postawienie na Placu Zbawiciela instalacji tęczy, za jakie środki (miasta, dzielnicy lub innej instytucji) oraz o termin i wysokość planowanych nakładów finansowych.",
+"podsumowanie_odpowiedz": "Urząd informuje, że miasto nie planuje realizacji instalacji w formie łuku nawiązującego do wcześniejszej tęczy z lat 2012–2015 ze względu na ryzyko prawne. Zamiast tego zaproponowano kompozycję roślinną w barwach tęczy, która nie będzie wymagała wydatków na realizację instalacji w formie łuku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7816,7 +7865,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "grupa-radnych-interpelacja-nr-646",
-"updated": "2026-12-20T12:24:04",
+"updated": "2027-01-02T11:14:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/646_KG%C3%B3rski_WMChojnowski.pdf/a0bb9f15-a8af-fb35-5b5e-134178a2b7df?t=1783335629633",
 "pdf_pismo_nazwa": "646_KGórski_WMChojnowski.pdf",
@@ -7833,18 +7882,20 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Szpital Południowy"
+"ulica": "Solec",
+"numer": "1",
+"nazwa": "dawne budynki Szpitala Solec"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "58101331c1c1",
 "lokalizacje": [
 {
-"nazwa": "Szpital Południowy",
-"lat": 52.146339,
-"lon": 21.035122,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Solec",
+"lat": 52.229286,
+"lon": 21.041753,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7852,11 +7903,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ursynów"
+"Śródmieście"
 ],
 "obszary": [
-"Ursynów"
-]
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radni pytają o plany zagospodarowania niszczejących budynków dawnego Szpitala Solec, wskazując na ich historyczne znaczenie i potrzeby społeczności lokalnej.",
+"podsumowanie_odpowiedz": "Urząd informuje, że budynek przy ul. Solec 93 zostanie zagospodarowany na cele opiekuńczo-lecznicze: oddział geriatryczny na parterze oraz opieka długoterminowa na pierwszym i drugim piętrze.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -12234,7 +12234,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-132",
-"updated": "2026-12-20T12:28:48",
+"updated": "2027-01-02T11:15:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/89154786/Z-2026-07-02_132.pdf/2837cacc-d050-69bf-d1cf-0592c5e09aad?t=1785751226575",
 "pdf_pismo_nazwa": "Z-2026-07-02_132.pdf",
@@ -12256,7 +12256,7 @@
 "ulica": "Ogniowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c5d3e71df0d1",
 "lokalizacje": [
 {
@@ -12264,7 +12264,7 @@
 "lat": 52.198375,
 "lon": 20.885052,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12276,7 +12276,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy istnieje możliwość zabezpieczenia korzeni drzew przy ul. Ogniowej przed uszkodzeniami spowodowanymi parkowaniem samochodów, np. poprzez ustawienie kłód lub kamieni.",
+"podsumowanie_odpowiedz": "Urząd informuje, że Wydział Ochrony Środowiska dla dzielnicy Ursus podejmie działania w miarę dostępności odpowiedniego materiału na zabezpieczenie drzew.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

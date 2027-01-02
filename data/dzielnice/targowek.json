@@ -8018,7 +8018,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "bittel-andrzej-zapytanie-nr-741",
-"updated": "2026-12-20T12:29:04",
+"updated": "2027-01-02T11:15:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/zap_nr_741.pdf/cbabcfee-92c3-32ea-8ae2-81796d7b5e68?t=1783083339142",
 "pdf_pismo_nazwa": "zap_nr_741.pdf",
@@ -8039,11 +8039,17 @@
 "ulica": "Gościeradowska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Kołowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Gościeradowska",
+"ulica2": "Kołowa"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Gościeradowska",
+"ulica2": "Borzymowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "533c13122427",
 "lokalizacje": [
 {
@@ -8051,14 +8057,21 @@
 "lat": 52.272791,
 "lon": 21.044424,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Kołowa",
-"lat": 52.272991,
-"lon": 21.045943,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Gościeradowska / Kołowa",
+"lat": 52.273492,
+"lon": 21.044443,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Gościeradowska / Borzymowska",
+"lat": 52.276007,
+"lon": 21.044513,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8070,7 +8083,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o ustalenie, jakie działania i kto ma podjąć w związku z koniecznością podpisania umów dotyczących praw autorskich w ramach zadania inwestycyjnego przebudowy ul. Gościeradowskiej.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał odpowiedź Zarządu Dróg Miejskich, a sprawę prowadzi Wydział Organizacji i Kadr dla Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
