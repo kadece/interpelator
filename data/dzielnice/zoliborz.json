@@ -60,7 +60,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "smoczny-konrad-interpelacja-nr-527",
-"updated": "2027-01-01T06:57:45",
+"updated": "2027-01-02T09:41:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+527.2026+%281%29.pdf/699b0c17-d276-53db-ae98-64b0a16f5e64?t=1798628060833",
 "pdf_pismo_nazwa": "interpelacja+nr+527.2026+(1).pdf",
@@ -72,19 +72,20 @@
 "tresc": "URZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nUrząd Dzielnicy Żoliborz\r\n\r\nRadny Dzielnicy Żoliborz Wydział Obsługi Rady Dzielnicy W; rszawa, dnia 22.12.2026\r\n\r\nm.st. Warszawy o\r\nż 2026 -12- 22\r\n\r\nBurmistrz Dzielnicy Żoliborz podpis\r\nm.st. Warszawy\r\n\r\nINTERPELACJA NR....:.. Af1.2026.\r\n\r\nSznowni Państwo, w wyniku działalności związanej z wykonywaniem mandatu radnego Dzielnicy\r\nŻoliborz m.st. Warszawy przedkładam interpelację : zmiany organizacji sygnalizacji świetlnej na\r\nskrzyżowaniu ul. Mickiewicza i ul. gen. Zajączka\r\n\r\nw związku ze zgłoszeniem Mieszkańców zwracam się z prośbą o podjęcie interwencji w sprawie\r\nfunkcjonowania sygnalizacji świetlnej na przejściu dla pieszych przez ul. Mickiewicza, na\r\nskrzyżowaniu z ul. gen. Zajączka, w bezpośrednim sąsiedztwie przystanku tramwajowego\r\n„Generała Zajączka”.\r\n\r\nWedług relacji Mieszkańców około pół roku temu nastąpiła zmiana funkcjonowania sygnalizacji\r\nświetlnej, w wyniku której znacząco wydłużył się czas oczekiwania pieszych na zielone światło, a\r\nczas przeznaczony na przekroczenie jezdni i torowiska jest niewystarczający do komfortowego\r\npokonania całego przejścia w jednym cyklu.\r\n\r\nNależy podkreślić, że skrzyżowanie to znajduje się w obrębie lokalnego centrum handlowo-\r\nusługowego. Po obu stronach ul. Mickiewicza funkcjonują liczne sklepy, punkty gastronomiczne i\r\nusługowe, apteka oraz czytelnia. W pobliżu znajdują się również placówki oświatowe, a z przejścia\r\nregularnie korzystają dzieci, seniorzy, rodzice z wózkami oraz pasażerowie komunikacji miejskiej.\r\n\r\nObecna organizacja sygnalizacji stanowi istotną barierę komunikacyjną, utrudniając codzienne\r\nfunkcjonowanie mieszkańców i pogłębiając podział tej części Żoliborza.\r\n\r\nW związku z powyższym zwracam się z prośbą o:\r\n\r\n1. Ustalenie, kiedy i zjakich powodów zmieniono program sygnalizacji świetlnej na\r\nprzedmiotowym skrzyżowaniu.\r\n\r\n2. Przedstawienie parametrów obecnego i poprzedniego programu sygnalizacji, ze\r\nszczególnym uwzględnieniem czasu trwania zielonego światła dla pieszych oraz czasu\r\noczekiwania na:jego ponowne włączenie.\r\n\r\n3. Przeprowadzenie analizy funkcjonowania sygnalizacji pod kątem bezpieczeństwa,\r\ndostępności i komfortu ruchu pieszego.\r\n\r\n4. Wydłużenie czasu przeznaczonego dla pieszych, w sposób umożliwiający bezpieczne\r\npokonanie jezdni i torowiska w:jednym cyklu sygnalizacji.\r\n\r\n5. Skrócenie czasu oczekiwania pieszych na zielone światło.\r\n\r\n6. Rozważenie przywrócenia wcześniejszych, korzystniejszych dla pieszych ustawień\r\nsygnalizacji, o ile pozwalają na to warunki bezpieczeństwa ruchu.\r\n\r\nProszę Zarząd Dzielnicy Żoliborz o wystąpienie w tej sprawie do Zarządu Dróg Miejskich oraz\r\nwłaściwych jednostek odpowiedzialnych za organizację ruchu.\r\n\n\nUlica Mickiewicza powinna pełnić funkcję miejskiej ulicy integrującej lokalną społeczność, a nie\r\nstanowić bariery dzielącej Żoliborz. Organizacja ruchu w tym miejscu powinna uwzględniać przede\r\nwszystkim jego lokalny charakter oraz codzienne potrzeby mieszkańców.\r\n\r\nZ poważaniem,\r\n\r\nKonrad Smoczny\r\nRadny Dzielnicy Żoliborz m.st. Warszawy\r\n\r\nZE\r\nm,",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Adama Mickiewicza"
+"rodzaj": "skrzyzowanie",
+"ulica": "Mickiewicza",
+"ulica2": "gen. Zajączka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6f24ac786691",
 "lokalizacje": [
 {
-"nazwa": "Adama Mickiewicza",
-"lat": 52.271758,
-"lon": 20.984133,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Adama Mickiewicza / Generała Józefa Zajączka",
+"lat": 52.261768,
+"lon": 20.993086,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -96,7 +97,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny i parametry zmian w organizacji sygnalizacji świetlnej na skrzyżowaniu ul. Mickiewicza i ul. gen. Zajączka, wskazując na wydłużenie czasu oczekiwania pieszych i niewystarczający czas na pokonanie przejścia. Wnioskuje o analizę funkcjonowania sygnalizacji pod kątem bezpieczeństwa i komfortu ruchu pieszego oraz o ewentualne przywrócenie wcześniejszych ustawień.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Żoliborz przekazał interpelację do Zarządu Dróg Miejskich w celu przeprowadzenia analizy i ewentualnej modyfikacji programu sygnalizacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -108,7 +112,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "janiak-maria-interpelacja-nr-526",
-"updated": "2027-01-01T06:59:28",
+"updated": "2027-01-02T09:41:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+526.2026+%281%29.pdf/112ab888-8137-c106-4f03-3594d5f15a28?t=1798627981213",
 "pdf_pismo_nazwa": "interpelacja+nr+526.2026+(1).pdf",
@@ -120,41 +124,21 @@
 "tresc": "[URZĄD MI\r\n\r\nMaria Janiak Warszawa, 22 grudnia 2026 r.\r\nRadna Dzielnicy Żoliborz m. st. Warszawy\r\ne-mail: maryniajQvp.pl\r\n\r\nASTA STOŁECZNEGO WARSZAWY\r\n\r\nUrząd Dzielnicy Żoliborz\r\n\r\nRady Dzielnicy 5 7 . je\r\nwydział Obsługi Rory Burmistrz Dzielnicy Żoliborz m.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\n2 .\r\nĄ 2026 -12- 22 Przewodniczącego Rady Dzielnicy Żoliborz m.st. Warszawy\r\n=\r\nL.dZ. oceozoeeszyzwozn awa\r\nOdPIS sanssyeezewawenae zwyci r 119\r\nm INTERPELACIA nr 06/4046\r\n\r\nw sprawie bezpośredniego zagrożenia bezpieczeństwa pieszych oraz złego stanu technicznego\r\nstropu w przejściu podziemnym przy stacji metra Marymont\r\n(łącznik ul. Słowackiego i Parku Kaskada)\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnej Dzielnicy Żoliborz m. st. Warszawy\r\nskładam interpelację w sprawie pilnej konieczności zabezpieczenia i remontu przejścia podziemnego\r\nzlokalizowanego przy stacji metra Marymont, łączącego ul. Juliusza Słowackiego z Parkiem Kaskada\r\noraz stanowiącego główny ciąg pieszy do stacji metra Marymont oraz przystanków tramwajowych\r\ni autobusowych.\r\n\r\nI. Krótkie przedstawienie stanu faktycznego:\r\n\r\nW dniu 21 grudnia 2026 r. odspoiły się i spadły bezpośrednio na ciąg pieszy fragmenty otuliny\r\nbetonowej / elementów żelbetowych w przedmiotowym przejściu podziemnym. W miejscu ubytków\r\nstropu widoczna jest degradacja konstrukcji żelbetowej, są zacieki oraz postępująca korozja.\r\n\r\nPrzejście to stanowi element kluczowego węzła przesiadkowego na Żoliborzu. Każdego dnia\r\nprzemieszczają się nim setki mieszkańców Żoliborza oraz tysiące pasażerów komunikacji miejskiej,\r\nw tym dzieci, seniorzy oraz osoby z niepełnosprawnościami. Odpadające ze stropu elementy\r\nkonstrukcyjne stwarzają realne i bezpośrednie zagrożenie dla zdrowia i życia przechodniów.\r\n\r\nW celu udokumentowania skali zagrożenia do niniejszej interpelacji załączam dokumentację\r\nfotograficzną miejsca uszkodzenia oraz fragmentu żelbetu, który odpadł ze stropu. Jednocześnie\r\ninformuję, że zabezpieczony fizyczny fragment konstrukcji (waży ponad 1,2 kg) znajduje się w moim\r\nposiadaniu jako dowód rzeczowy — zostanie on przekazany organom nadzoru budowlanego.\r\n\r\nW związku z powyższym zwracam się z następującymi pytaniami:\r\n\r\n1. Która jednostka miejska (Zarząd Dróg Miejskich czy Metro Warszawskie sp. z o.o.) sprawuje\r\nbezpośredni zarząd nad odcinkiem przejścia podziemnego tączącym ul. Słowackiego z Parkiem\r\nKaskada i odpowiada za jego bieżące utrzymanie techniczne?\r\n\r\n2. Kiedy przeprowadzono ostatni okresowy przegląd techniczny (roczny oraz pięcioletni, zgodnie\r\nz art. 62 ustawy Prawo budowlane) tego obiektu i jakie zalecenia w nim zawarto w odniesieniu\r\ndo stanu stropu i izolacji przeciwwodnej?\r\n\r\n3. Jakie natychmiastowe działania zabezpieczające (np. montaż siatek zabezpieczających)\r\nzostaną podjęte w trybie awaryjnym, aby wyeliminować ryzyko uderzenia pieszych\r\nspadającym gruzem?\r\n\n\n4. Czy w budżecie m.st. Warszawy lub planach inwestycyjnych właściwego zarządcy na rok 2027\r\nzabezpieczono środki na kompleksowy remont i uszczelnienie tego przejścia podziemnego?\r\n\r\nProszę o potraktowanie sprawy jako pilnej ze względu na bezpośrednie zagrożenie bezpieczeństwa\r\npublicznego.\r\n\r\nZ poważaniem\r\n\r\nZałączniki:\r\n\r\n1. Dokumentacja fotograficzna uszkodzeń stropu oraz zabezpieczonego fragmentu żelbetu (4\r\nzdjęcia).",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Juliusza Słowackiego"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Przy Parku"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Park Kaskada"
+"ulica": "Słowackiego",
+"ulica2": "Park Kaskada",
+"nazwa": "przejście podziemne przy stacji metra Marymont"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2769764229ed",
 "lokalizacje": [
 {
-"nazwa": "Juliusza Słowackiego",
-"lat": 52.272083,
-"lon": 20.97155,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Przy Parku",
-"lat": 52.203789,
-"lon": 20.955532,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Park Kaskada",
-"lat": 52.273379,
-"lon": 20.971097,
+"nazwa": "Przejście",
+"lat": 52.218753,
+"lon": 21.02441,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -162,11 +146,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Żoliborz"
+"Śródmieście"
 ],
 "obszary": [
-"Żoliborz"
-]
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Żoliborz pyta o stan techniczny i zagrożenia w przejściu podziemnym łączącym ul. Słowackiego z Parkiem Kaskada przy stacji metra Marymont, w tym o odpowiedzialność za utrzymanie obiektu, ostatnie przeglądy techniczne, planowane działania zabezpieczające oraz środki na remont w 2027 roku.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Żoliborz przekazał pismo do Zarządu Dróg Miejskich w celu podjęcia działań. ZDM potwierdził konieczność natychmiastowego zabezpieczenia stropu i przeprowadzenia przeglądu technicznego. Prace zabezpieczające rozpoczęto w trybie awaryjnym, a środki na remont w 2027 roku zostały uwzględnione w planach inwestycyjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -178,7 +165,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-22",
 "slug": "zjawinska-jolanta-interpelacja-nr-525",
-"updated": "2027-01-01T06:59:51",
+"updated": "2027-01-02T09:42:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+525.2026.pdf/e05be569-8c17-7636-568c-eddc2bb456e6?t=1797933427912",
 "pdf_pismo_nazwa": "Interpelacja+nr+525.2026.pdf",
@@ -191,29 +178,20 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Żoliborz"
+"ulica": "Kazimierza Marcinkowskiego",
+"numer": "328",
+"nazwa": "sala konferencyjna im. Aliny Janowskiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4b7acefbb3bb",
 "lokalizacje": [
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Żoliborz",
-"lat": 52.270069,
-"lon": 20.9833,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Karola Marcinkowskiego",
+"lat": 52.248941,
+"lon": 21.040643,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -221,13 +199,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
-"Żoliborz"
+"Praga-Północ"
 ],
 "obszary": [
-"Śródmieście",
-"Żoliborz"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Żoliborz pyta o stan wentylacji w sali konferencyjnej im. Aliny Janowskiej, w której odbywają się posiedzenia komisji i sesje Rady Dzielnicy. Interesuje ją częstotliwość pomiarów parametrów powietrza, termin ostatnich pomiarów, ich wyniki, działanie systemu wentylacyjnego podczas obrad oraz ewidencja jego pracy. Pyta także o zgodność warunków z przepisami dotyczącymi wentylacji pomieszczeń pracy.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Żoliborz przekazuje sprawę do Wydziału Gospodarki Komunalnej i Ochrony Środowiska w celu sprawdzenia stanu wentylacji w sali konferencyjnej im. Aliny Janowskiej i udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

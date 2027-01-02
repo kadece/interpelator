@@ -84,7 +84,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-866-1",
-"updated": "2027-01-01T06:57:12",
+"updated": "2027-01-02T09:42:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_866_wersja+dost%C4%99pna.pdf/a1d71ab0-b152-d306-7fa3-d4e78808d258?t=1798011600758",
 "pdf_pismo_nazwa": "inter_nr_866_wersja+dostępna.pdf",
@@ -96,19 +96,20 @@
 "tresc": "Gi\r\n\r\n3 R Radny Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 8538,22 4438539\r\ntargowek.worQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 21 grudnia 2026 r.\r\nNorbert Zieliński\r\n\r\nPan\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy Targówek m.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA\r\n\r\nDotyczy: W wyniku działalności związanej z wykonywaniem mandatu radnego oraz sygnałami\r\nmieszkańców przekładam interpelację w sprawie budowy przejścia dla pieszych na skrzyżowaniu ul.\r\n\r\nBukowieckiej z ul. Krzesiwa\r\n\r\nMieszkańcy naszej dzielnicy zgłaszają pilną potrzebę poprawy bezpieczeństwa pieszych w rejonie\r\nskrzyżowania ul. Bukowieckiej z ul. Krzesiwa. Ul. Bukowiecka charakteryzuje się wzmożonym ruchem,\r\na brak bezpiecznego, odpowiednio oznakowanego i doświetlonego przejścia dla pieszych w tym\r\nmiejscu stwarza realne zagrożenie dla uczestników ruchu, w szczególności dla dzieci, osób starszych\r\noraz osób o ograniczonej mobilności. Piesi poruszający się w tej okolicy są obecnie zmuszeni do\r\npokonywania jezdni w miejscu nieprzystosowanym lub nadkładania znacznej drogi. Wyznaczenie\r\nprzejścia wraz z odpowiednią infrastrukturą towarzyszącą znacząco poprawi komfort i bezpieczeństwo\r\nmieszkańców oraz usprawni ruch pieszy w tej części Targówka. Ponadto pragnę podkreślić, że podczas\r\nspotkania z mieszkańcami przedstawiciel Biura Zarządzania Ruchem Drogowym (BZRD), Michał Lejk,\r\n\r\nbył optymistycznie nastawiony do tej propozycji.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Krzesiwa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Bukowiecka",
+"ulica2": "Krzesiwa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "61142a22a8b5",
 "lokalizacje": [
 {
-"nazwa": "Krzesiwa",
-"lat": 52.277864,
-"lon": 21.075357,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Bukowiecka / Krzesiwa",
+"lat": 52.276806,
+"lon": 21.073428,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -120,7 +121,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o plany budowy przejścia dla pieszych na skrzyżowaniu ul. Bukowieckiej i ul. Krzesiwa, wskazując na zagrożenie dla bezpieczeństwa pieszych i potrzebę poprawy infrastruktury.",
+"podsumowanie_odpowiedz": "Burmistrz odpowiada, że sprawa została przekazana do Biura Zarządzania Ruchem Drogowym w celu oceny możliwości realizacji inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -132,7 +136,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-865",
-"updated": "2027-01-01T06:57:17",
+"updated": "2027-01-02T09:42:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_865_wersja_dost%C4%99pna.pdf/d004000d-1b2c-3e49-eaaa-e1cbb362658c?t=1798013294038",
 "pdf_pismo_nazwa": "inter_nr_865_wersja_dostępna.pdf",
@@ -148,7 +152,7 @@
 "ulica": "Zamkowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7636c2ec1a11",
 "lokalizacje": [
 {
@@ -156,7 +160,7 @@
 "lat": 52.274619,
 "lon": 21.080417,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -168,7 +172,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o usunięcie nierówno osadzonych i hałasujących pokryw studzienek kanalizacyjnych po remoncie jezdni przy ul. Zamkowej, które powodują uciążliwy hałas dla mieszkańców.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do odpowiedniej jednostki miejskiej w celu weryfikacji i podjęcia działań naprawczych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -180,7 +187,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-864-1",
-"updated": "2027-01-01T06:57:23",
+"updated": "2027-01-02T09:42:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_864_wersja_dost%C4%99pna.pdf/9694556b-7114-6fe4-5cd9-c215a1f2e50f?t=1798011608169",
 "pdf_pismo_nazwa": "inter_nr_864_wersja_dostępna.pdf",
@@ -197,7 +204,7 @@
 "ulica2": "Rudnicka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "42ea4e7db182",
 "lokalizacje": [
 {
@@ -205,7 +212,7 @@
 "lat": 52.277731,
 "lon": 21.085832,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -217,7 +224,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o interwencję w sprawie nienależytego odtworzenia nawierzchni chodnika po pracach remontowych na skrzyżowaniu ul. Pohulanka i ul. Rudnickiej, które budzą zastrzeżenia dotyczące jakości, równości i stabilności nawierzchni.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Wydziału Dróg i Transportu m.st. Warszawy w celu weryfikacji i podjęcia działań naprawczych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -229,7 +239,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-863",
-"updated": "2027-01-01T06:57:30",
+"updated": "2027-01-02T09:42:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/93742593/inter_nr_863_wersja_dost%C4%99pna.pdf/937358de-f05f-b9a7-1409-4ac75cca61a5?t=1798457420799",
 "pdf_pismo_nazwa": "inter_nr_863_wersja_dostępna.pdf",
@@ -243,9 +253,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Suwalska"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Suwalska",
+"nazwa": "Ogród Jordanowski"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b6d8fb0d74cc",
 "lokalizacje": [
 {
@@ -253,7 +268,14 @@
 "lat": 52.295142,
 "lon": 21.033356,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "V Ogród Jordanowski",
+"lat": 52.230661,
+"lon": 20.961486,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -261,11 +283,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Targówek"
+"Wola"
 ],
 "obszary": [
-"Targówek"
-]
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o interwencję w sprawie niszczenia zieleni na ul. Suwalskiej, w tym regularnego wjeżdżania pojazdów na trawniki i chodniki, co prowadzi do degradacji nawierzchni i zagrożenia dla bezpieczeństwa pieszych. Wnioskuje o wprowadzenie zabezpieczeń fizycznych oraz rekultywację zniszczonych trawników.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek informuje, że sprawa została przekazana do Wydziału Gospodarki Komunalnej i Ochrony Środowiska w celu podjęcia działań interwencyjnych oraz monitorowania sytuacji. Zostaną podjęte kroki w zakresie egzekwowania przepisów dotyczących parkowania i ochrony zieleni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -277,7 +302,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "harasim-witold-interpelacja-nr-862",
-"updated": "2027-01-01T07:00:31",
+"updated": "2027-01-02T09:42:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_862.pdf/2aec5e77-acda-bb13-a93a-8cfe16535ebd?t=1797859070425",
 "pdf_pismo_nazwa": "inter_nr_862.pdf",
@@ -287,16 +312,37 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.85,
 "tresc": "1777. Warszawa, 08 grudnia 2026 r.\r\n\r\nIRPW/G31139:2026\r\n\r\nWitold Harasim |\r\nOOOO\r\n\r\nradny EZD RP UMSTW\r\n\r\nMałgorzata Hanc MHA (UD-X-WwOK-ORY)\r\nData rejestracji: 2026-12-21\r\nData wpływu: 2026-12-21\r\n\r\nPan\r\n\r\nKrzysztof Miszewski\r\n\r\nBurmistrz Dzielnicy Targówek m.st.\r\nWarszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA nr 8/2026\r\n\r\nDotyczy:- Zwracam się z prośbą do Zarządu Dzielnicy Targówek m. st. Warszawy o\r\nrozwiązanie problemów z parkowaniem pod apteką Amica przy ul. Św. Wincentego 54\r\nlok. 22/22A.\r\n\r\nPo 1. kierowcy z hurtowni farmaceutycznych mają problem z zaparkowaniem w celu\r\ndostarczeniu leków itp. Z tego co wiem, jest możliwość wyznaczenia takiego miejsca dla\r\ndostawców placówki.\r\n\r\nPo 2. W ostatnim czasie gwałtownie zmniejszyła się ilość dostępnych miejsc parkingowych\r\npod apteką. Ilość miejsc wzdłuż ulicy jest bardzo ograniczona, ponadto mieszkańcy bloków\r\nwokół (mimo swoich parkingów podziemnych) parkują wzdłuż ulicy. Pacjenci przychodzący\r\ndo apteki często mają problem z poruszaniem się, dlatego jet to tak ważne, żeby było\r\nwydzielone miejsce tylko dla Pacjentów apteki.\r\n\r\nZ wyrazami szacunku\r\n\r\nŻA",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "św. Wincentego",
+"numer": "54"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "04748ff1458e",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Świętego Wincentego 54",
+"lat": 52.273304,
+"lon": 21.043186,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Targówek"
+],
+"obszary": [
+"Targówek"
+],
+"podsumowanie_pismo": "Radny zwraca się z prośbą o rozwiązanie problemów z parkowaniem pod apteką Amica przy ul. św. Wincentego 54. Wnioskuje o wyznaczenie miejsc parkingowych dla dostawców apteki oraz dla pacjentów, wskazując na ograniczoną liczbę miejsc i blokowanie ich przez mieszkańców.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek przekazał sprawę do Wydziału Komunikacji Urzędu m.st. Warszawy w celu rozpatrzenia możliwości wyznaczenia miejsc parkingowych dla dostawców i pacjentów apteki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

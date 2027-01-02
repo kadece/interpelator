@@ -387,7 +387,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-22",
 "slug": "pruszczynska-agata-interpelacja-nr-1086",
-"updated": "2027-01-01T06:57:50",
+"updated": "2027-01-02T09:41:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Interpelacja+1086++Radna+Agata+Pruszczy%C5%84ska.pdf/557476ca-4c47-6611-72ff-1248f862d99e?t=1797949498809",
 "pdf_pismo_nazwa": "Interpelacja+1086++Radna+Agata+Pruszczyńska.pdf",
@@ -400,10 +400,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Górczewska",
 "nazwa": "Park Moczydło"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c062a4dcd1f4",
 "lokalizacje": [
 {
@@ -411,7 +412,7 @@
 "lat": 52.241005,
 "lon": 20.952973,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -423,7 +424,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o rozważenie możliwości zbudowania pochylni w Parku Moczydło pomiędzy największym jeziorkiem a najmniejszym stawem od strony ul. Górczewskiej, aby ułatwić dostęp osobom na wózkach inwalidzkich, poruszającym się przy pomocy balkoników oraz rodzicom z dziećmi w wózkach.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -435,7 +439,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-22",
 "slug": "pruszczynska-agata-interpelacja-nr-1085",
-"updated": "2027-01-01T06:57:54",
+"updated": "2027-01-02T09:41:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Interpelacja+1085+Radna+Agata+Pruszczy%C5%84ska.pdf/9092d1e9-ce40-b7fc-14f8-96fc90e522a9?t=1797949409045",
 "pdf_pismo_nazwa": "Interpelacja+1085+Radna+Agata+Pruszczyńska.pdf",
@@ -449,18 +453,30 @@
 {
 "rodzaj": "adres",
 "ulica": "Aleja Prymasa Tysiąclecia",
-"numer": "78d"
+"numer": "78D"
+},
+{
+"rodzaj": "adres",
+"ulica": "Czorsztyńska",
+"numer": "02"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7f0d38669153",
 "lokalizacje": [
 {
-"nazwa": "Aleja Prymasa Tysiąclecia 78d",
+"nazwa": "Aleja Prymasa Tysiąclecia 78D",
 "lat": 52.242762,
 "lon": 20.958342,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Czorsztyńska 02",
+"lat": 52.244315,
+"lon": 20.955719,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -472,7 +488,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o naprawę uszkodzonego metalowego ogrodzenia trawnika przy Al. Prymasa Tysiąclecia 78D, znajdującego się między budynkiem a przystankiem autobusowym. Prosi o ponowne zamontowanie wyrwanych elementów (słupka i poprzeczki) przed ich ewentualnym usunięciem.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazuje sprawę do Wydziału Gospodarki Komunalnej w celu niezwłocznej naprawy ogrodzenia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -484,7 +503,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-22",
 "slug": "pruszczynska-agata-interpelacja-nr-1084",
-"updated": "2027-01-01T06:57:58",
+"updated": "2027-01-02T09:42:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Interpelacja+1084+Radna+Agata+Pruszczy%C5%84ska.pdf/d00d435a-c581-105a-43df-e35a5829d233?t=1797949219068",
 "pdf_pismo_nazwa": "Interpelacja+1084+Radna+Agata+Pruszczyńska.pdf",
@@ -496,11 +515,25 @@
 "tresc": "Odpowiedź na Interpelacja\r\n\r\nInterpelacja z dnia: 22.12.2026 00:11\r\nOdpowiedź z dnia: 22.12.2026 00:39\r\nAutor odpowiedzi: Agata PRUSZCZYŃSKA\r\n\r\nInterpelacja dotyczy zbudowania podjazdu w Parku Moczydło.\r\n\r\nProszę o rozważenie możliwości zbudowania pochylni w Parku Moczydło pomiędzy największym jeziorkiem i\r\nnajmniejszym stawem usytuowanym od strony ul. Górczewskiej.\r\n\r\nPark Moczydło ma dwie główne atrakcje, tj. \"górkę\" oraz kilka akwenów - dlatego jest tak chętnie odwiedzany\r\nprzez Mieszkańców Woli.\r\n\r\nNiestety, pomiędzy największym jeziorkiem a najmniejszym stawem znajduje się przeszkoda - konkretnie\r\nschody - która niektórym osobom uniemożliwia zrobienie \"pętli\" wokół jeziora.\r\n\r\nTych 15 schodków utrudnia, a nawet uniemożliwia przemieszczenie się tamtędy osobom na wózkach\r\ninwalidzkich, osobom nie w pełni sprawnym poruszającym się przy tzw. balkonikach czy rodzicom z dziećmi w\r\nwózkach.\r\n\r\nRozwiązaniem, moim zdaniem, byłoby przeznaczenie 1/3 szerokości schodów na rampę, przy pozostawieniu\r\n2/3 w postaci stopni.\r\n\r\n22.12.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
+"rodzaj": "obszar",
 "nazwa": "Park Moczydło"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Górczewska"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Górczewska",
+"nazwa": "jeziorko"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Górczewska",
+"nazwa": "staw"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "128dc773147a",
 "lokalizacje": [
 {
@@ -508,7 +541,14 @@
 "lat": 52.241005,
 "lon": 20.952973,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Górczewska",
+"lat": 52.240179,
+"lon": 20.933356,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -520,7 +560,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna wnioskuje o rozważenie możliwości zbudowania pochylni pomiędzy największym jeziorkiem a najmniejszym stawem w Parku Moczydło, aby ułatwić przemieszczanie się osobom na wózkach inwalidzkich, osobom z ograniczeniami ruchowymi oraz rodzicom z dziećmi w wózkach.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -532,7 +575,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-1083",
-"updated": "2027-01-01T07:00:16",
+"updated": "2027-01-02T09:42:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Interpelacja+1083+Radny+Jaros%C5%82aw+Lewandowski.pdf/c9532b0b-c6ce-73c8-db3b-0ebfc69a389c?t=1797949030739",
 "pdf_pismo_nazwa": "Interpelacja+1083+Radny+Jarosław+Lewandowski.pdf",
@@ -551,41 +594,46 @@
 {
 "rodzaj": "adres",
 "ulica": "Nowolipie",
-"numer": "18a"
+"numer": "16"
 },
 {
 "rodzaj": "adres",
 "ulica": "Nowolipie",
-"numer": "18b"
+"numer": "18A"
+},
+{
+"rodzaj": "adres",
+"ulica": "Nowolipie",
+"numer": "18B"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Aleja Jerzego Strzałkowskiego"
+"ulica": "Aleje Jerozolimskie"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "66edd979aaec",
 "lokalizacje": [
 {
-"nazwa": "Nowolipie 18a",
+"nazwa": "Nowolipie 16",
+"lat": 52.243277,
+"lon": 20.991455,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Nowolipie 18A",
 "lat": 52.243166,
 "lon": 20.990637,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Nowolipie 18b",
+"nazwa": "Nowolipie 18B",
 "lat": 52.243018,
 "lon": 20.990972,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Jerzego Strzałkowskiego",
-"lat": 52.243204,
-"lon": 20.990106,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -597,7 +645,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o pilne uprzątnięcie zalegających śmieci w okolicy altanki śmietnikowej przy ul. Nowolipie 16, 18A i 18B, wskazując na zagrożenie sanitarno-epidemiologiczne spowodowane obecnością szczurów i insektów.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola poinformował o podjęciu działań w celu usunięcia zalegających śmieci.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

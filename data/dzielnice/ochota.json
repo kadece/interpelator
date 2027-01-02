@@ -9,7 +9,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-22",
 "slug": "gawrys-lukasz-zapytanie-nr-519",
-"updated": "2027-01-01T07:01:36",
+"updated": "2027-01-02T09:43:07+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/519+-+zapytanie_BIP.pdf/9e27fef5-a97a-1c9a-13b9-d8e5f25b9cb1?t=1797937241955",
 "pdf_pismo_nazwa": "519+-+zapytanie_BIP.pdf",
@@ -22,10 +22,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Rakowiecka",
+"numer": "14",
 "nazwa": "Park Szczęśliwicki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e29e4a2914ed",
 "lokalizacje": [
 {
@@ -33,7 +35,7 @@
 "lat": 52.205306,
 "lon": 20.959382,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -45,7 +47,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przyczyny spadku poziomu wody w gliniankach w parku Szczęśliwickim, monitorowanie jego stanu oraz ewentualne działania urzędu mające na celu zatrzymanie dalszego obniżania się poziomu wody i przywrócenie go do poprzedniego stanu.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -57,7 +62,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-22",
 "slug": "gawrys-ukasz-interpelacja-nr-518",
-"updated": "2027-01-01T07:01:30",
+"updated": "2027-01-02T09:43:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/518+-+interpelacja-+BIP.pdf/7fe42739-ddf6-0868-77b2-125b2f6309ba?t=1797936918133",
 "pdf_pismo_nazwa": "518+-+interpelacja-+BIP.pdf",
@@ -69,22 +74,36 @@
 "tresc": "Badljij eta\r\nch beta 32.024\r\n\r\nWICEPRZEWODNICZĄCA RADY\r\n\r\nA Nogi |EA M.ST. Ratcyfo-\r\nSida\r\n+ Radny Dzielnicy Ochota Miasta Stołecznego Warszawy\r\nul. Grójecka 17A. 02-021 Warszawa, tel. 22 443 96 01,22 443 96 14 Magdalena „„eukyła-\r\nochota.worQum.warszawa.pl. um.warszawa.pl, ochota.um.warszawa.pl\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY |\r\nSEKRETARIAT BURMISTRZA\r\n: DZIELNICY OCHOTA .\r\nŁukasz Gawryś j Warszawa, dnia 20.12.2026\r\nRadny Dzielnicy Ochota m.st. Warszawy 2026 -12- 22\r\nZnak sprawy: UD-V-WOR. 0003..GA: = otb. WPŁYNEŁO\r\nIWTEGt Ela CJA NL 5 1% Podpis/nr foc g:\r\nLiczba załączęj| Ś y\r\n\r\nPiotr Krasnodębski\r\nBurmistrz Dzielnicy Ochota\r\n\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\n| podpis u neu (6 16461 | 19lb Pani\r\n\r\npI Sylwii Mróz Przewodniczącej Rady\r\n\r\nDzielnicy Ochota m.st. Warszawy\r\n\r\nINTERPELACJA\r\n\r\nW sprawie: montażu wiaty na przystanku Plac Narutowicza 09\r\n\r\nOpis: Obecnie trwa remont placu Narutowicza polegający m.in. na przebudowie przystanku\r\ntramwajowych. Niestety zakres przewidzianych zmian nie przewiduje montażu wiaty na przystanku\r\ntramwajowych Plac Narutowicza 09. W efekcie mieszkańcy, na noworemontowanym placu, będą\r\ndalej mokli w oczekiwaniu na tramwaj linii 14 i 15.\r\n\r\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy o: podjęcie działań\r\nmających na celu montaż wiaty przystankowej na przystanku Plac Narutowicza 09, który zapewni\r\nkomfort pasażerom komunikacji miejskiej w tym miejscu\r\n\r\nPodpis Radnego\r\n\r\nPODPIS ZAUFANY\r\n\r\nŁUKASZ KAROL\r\nGAWRYS\r\n\r\n20.12.2026 21:06:09 GMT+1\r\nDokument podpisany elektronicznie\r\npodpisem zaufanym",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Gabriela Narutowicza",
-"numer": "09"
+"rodzaj": "obiekt",
+"ulica": "Plac Narutowicza",
+"numer": "09",
+"nazwa": "przystanek tramwajowy Plac Narutowicza 09"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ce9160f6272d",
-"lokalizacje": [],
-"lokalizacja_problemy": [
-"ulica Gabriela Narutowicza nie leży w Warszawie"
+"lokalizacje": [
+{
+"nazwa": "Plac Narutowicza 09",
+"lat": 52.21887,
+"lon": 20.984711,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
 ],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "nierozpoznane",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Ochota"
+],
+"obszary": [
+"Ochota"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań mających na celu montaż wiaty przystankowej na przystanku Plac Narutowicza 09, gdyż obecny remont placu nie przewiduje tej inwestycji, co utrudnia oczekiwanie na tramwaj mieszkańcom.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zarządu Transportu Miejskiego w celu rozpatrzenia możliwości montażu wiaty.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
