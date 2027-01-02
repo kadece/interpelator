@@ -21842,7 +21842,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "zaleska-danuta-interpelacja-nr-1328-1",
-"updated": "2026-12-20T11:20:41",
+"updated": "2027-01-02T10:51:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1328-interpelacja-skan.pdf/459a0e5a-d548-4b70-8b32-e2b766dcdd4b?t=1785926255661",
 "pdf_pismo_nazwa": "1328-interpelacja-skan.pdf",
@@ -21867,10 +21867,18 @@
 },
 {
 "rodzaj": "ulica",
+"ulica": "Wyszkowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Chudoba"
+},
+{
+"rodzaj": "ulica",
 "ulica": "Zdziarska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ea520332de76",
 "lokalizacje": [
 {
@@ -21878,14 +21886,28 @@
 "lat": 52.337325,
 "lon": 21.082471,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wyszkowska",
+"lat": 52.334549,
+"lon": 21.068494,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Stanisława Chudoby",
+"lat": 52.332288,
+"lon": 21.073486,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Zdziarska",
 "lat": 52.341025,
 "lon": 21.058211,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21897,7 +21919,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o podjęcie działań przeciwdziałających nielegalnemu składowaniu odpadów budowlanych oraz zaśmiecaniu terenów w rejonie ulic Kroczewskiej, Wyszkowskiej, Chudoby i Zdziarskiej. Wnioskuje o przekazanie sprawy do Straży Miejskiej, Policji i Nadleśnictwa w celu rozważenia montażu fotopułapek oraz o informację o podjętych działaniach od czasu poprzedniej interpelacji.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy informuje, że usunięto wskazane odpady budowlane. Podejmowane są działania wobec właścicieli nieruchomości w celu zobowiązania ich do uporządkowania terenu. Odpady usunięto z ośmiu lokalizacji, a cztery kolejne są w trakcie. Przekazano sprawę do Policji w związku z podejrzeniem nielegalnego deponowania odpadów w godzinach nocnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21909,7 +21934,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "zaleska-danuta-interpelacja-nr-1327",
-"updated": "2026-12-20T11:20:56",
+"updated": "2027-01-02T10:51:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1327-interpelacja-skan.pdf/f8d6a7a2-811e-4b72-2a6f-3e7ff1368baf?t=1785764479367",
 "pdf_pismo_nazwa": "1327-interpelacja-skan.pdf",
@@ -21929,64 +21954,68 @@
 "tresc_odpowiedzi": "Warszawa, 5 sierpnia 2026 r.\nZnak sprawy: UD-II-WOR.0003.400.2026.MKA\nPan\nŁukasz Puchalski\nDyrektor\nZarządu Dróg Miejskich\nul. Chmielna 120\n00-801 Warszawa\nW sprawie: interpelacji nr 1327\nSzanowny Panie Dyrektorze,\nw załączeniu przesyłam interpelację nr 1327 Pani Danuty Zaleskiej Radnej Dzielnicy Białołęka m.st. Warszawy w sprawie rozbudowy sieci Veturilo na wschodniej Białołęce, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 14 sierpnia 2026 r. oraz przesłanie jej w wersji elektronicznej poprzez e-doręczenie, a także w wersji edytowalnej na adres e-mail: bialoleka.interpelacje@um.warszawa.pl.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZ poważaniem\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy Białołęka\n(pismo podpisane kwalifikowanym podpisem elektronicznym)\nZałączniki:\nInterpelacja nr 1327\nDo wiadomości:\nPani Danuta Zaleska Radna Dzielnicy Białołęka.\n\nWarszawa, 20 sierpnia 2026 r.\nZnak sprawy: UD-II-WOR.0003.400.2026.MKA\nPani\nDanuta Zaleska\nRadna Dzielnicy Białołęka\nW sprawie: interpelacji nr 1327\nw załączeniu przekazuję odpowiedź na interpelację nr 1327 przesłaną przez Pana Łukasza Puchalskiego Dyrektora Zarządu Dróg Miejskich w sprawie rozbudowy sieci Veturilo na wschodniej Białołęce.\n Osoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZałącznik:\npismo SKS.053.692.2026.MKW\n\nWarszawa, 12 sierpnia 2026 r.\nZnak sprawy: SKS.053.692.2026.MKW\nPani\nAnna Majchrzak\nBurmistrz Dzielnicy Białołęka ul. Modlińska 197 03-122 Warszawa\n W odpowiedzi na interpelację radnej Danuty Zaleskiej z 31 lipca br. (przekazaną pismem o numerze UD-II-WOR.0003.400.2026.MKA z 5 sierpnia br. – data wpływu do ZDM 6 sierpnia br.) w sprawie rozbudowy sieci Veturilo na wschodniej Białołęce, Zarząd Dróg Miejskich informuje, że w ramach umowy na lata 2023-2028 posiadamy finansowanie na funkcjonowanie 304 stacji na terenie m.st.\nWarszawy.\nMamy świadomość, że wspomniane wyżej 304 stacje nie pokrywają pełnego zapotrzebowania mieszkańców Warszawy na łatwy, szybki i wygodny dostęp do systemu Veturilo zwłaszcza, że system Warszawskiego Roweru Publicznego, po raz pierwszy w historii swojego funkcjonowania, objął swoim zasięgiem wszystkie osiemnaście dzielnic stolicy. Między innymi dlatego Zarząd Dróg Miejskich w nowej umownie na obsługę systemu WRP Veturilo przewidział możliwość rozszerzania tego projektu o dodatkowe stacje i rowery w ramach środków budżetowych zainteresowanych jednostek miejskich. Uruchomienie i włączenie do systemu dodatkowych stacji będzie możliwe po zabezpieczeniu przez jednostki (np. Urzędy Dzielnic m.st. Warszawy) odpowiedniej kwoty w Wieloletniej Prognozie Finansowej oraz dopełnieniu obowiązków formalno-prawnych.\nPonadto chcemy zaznaczyć, że ZDM wystąpił z pismem do wszystkich Urzędów Dzielnic m.st. Warszawy z informacją, że przewidział możliwość skorzystania z tzw. \"prawa opcji\" w ramach nowej umowy z wybranym w trybie przetargu operatorem WRP Veturilo. Konstrukcja nowej umowy zapewnia Warszawie opcję dokupienia do 2500 rowerów, czy to w ramach \"stacji dzielnicowych\", czy w wyniku decyzji miasta, a także dopuszcza możliwość przyłączenia stacji finansowanych przez podmioty prywatne. Dotychczas z wspomnianego wyżej prawa opcji skorzystały już urzędy dzielnic: Rembertowa, Ursynowa, Włoch, Ochoty, Targówka, Wilanowa i Ursusa. Dzięki temu system wzbogacił się o 21 stacji i 134 dodatkowe rowery finansowane przez dzielnice oraz 21 stacji i 206 rowerów finansowanych przez podmioty prywatne.\nW związku z powyższym zachęcamy do włączenia się Dzielnicy Białołęka w rozwój systemu Veturilo. Aktualnie uruchomienie najmniejszej stacji z 5 rowerami na lata 2027-2028 (do końca aktualnej umowy) to 70 142,60 zł.\nPrzypominamy, że w 2025 r. Rada m.st. Warszawy przyznała środki na rozszerzenie systemu o 4 stacje z czego jedna została uruchomiona właśnie na wschodniej Białołęce. Mowa o stacji Ostródzka-Hemara.\nLokalizacja dodatkowej stacji została uzgodniona z Państwa jednostką.\nAnalizując poszczególne zgłoszone lokalizacje:\nGłębocka – Kartograficzna - lokalizacja brana pod uwagę przy rozszerzeniu systemu w 2025 r., jednak ze względu na wąski pas drogowy nie znaleziono odpowiedniego miejsca na ulokowanie stacji;\nGłębocka – Sieczna - wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu - zwykle trwa to około roku, ze względu na konieczność zebrania szeregu niezbędnych opinii jednostek miejskich;\nPętla Grodzisk – możliwość uruchomienia stacji z wykorzystaniem istniejących stojaków ustawionych przez ZTM - konieczność uzyskania zgody ZTM i finansowania uruchomienia stacji;\nSkarbka z Gór - Derby - wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania należy wykonać dedykowanie wypłytowanie w pasie drogowym ul. Derby, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\nPętla autobusowa Zielona Dolina - wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania należy wykonać dedykowanie wypłytowanie co wiąże się z przygotowaniem i\nzatwierdzeniem projektu stałej organizacji ruchu;\nHemara – Warzelnicza – w związku z uruchomieniem w 2025 r. stacji Ostródzka – Hemara nie widzimy zasadności kolejnej stacji w okolicy;\nPętla Białołęcka – Hemara – w projekcie przebudowy ul. Białołęckiej (inwestor SZRM), który obejmuje budowę pętli nie przewiduje odpowiedniego miejsca na zlokalizowanie stacji Veturilo;\nPętla Olesin - możliwość uruchomienia stacji z wykorzystaniem istniejących stojaków ustawionych przez ZTM - konieczność uzyskania zgody ZTM i finansowania uruchomienia stacji;\nOdlewnicza - Annopol - w celu uruchomienia stacji oprócz sfinansowania należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\nDaniszewska – Szlachecka - możliwość uruchomienia stacji na istniejących stojakach przy zapewnieniu finansowania;\nPętla Augustów - w celu uruchomienia stacji oprócz sfinansowania jej należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\nPrzykoszarowa - Wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania jej należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\nBerensona/Kąty Grodziskie - wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\nGeodezyjna – w celu uruchomienia stacji oprócz sfinansowania, należy wykonać dodatkowe wypłytowanie, co może być niemożliwe ze względu na status prawny ulicy, która nie została przejęta przez Państwa jednostkę w zarządzanie i znajduje się we władaniu podmiotu prywatnego;\nPKP Płudy – lokalizacje przy stacjach kolejowych są dobrym pomysłem na stację Veturilo. W tym przypadku jednak większość terenów w okolicy stacji znajduje się we władaniu PKP. Poprosiliśmy o uwzględnienie miejsca na stację Veturilo w projekcie rozbudowy ul. Szynowej – inwestycję realizuje SZRM;\nPKP Choszczówka - możliwość uruchomienia stacji z wykorzystaniem istniejących stojaków na B&R\nPKP Choszczówka - konieczność pozyskania finansowania uruchomienia stacji;\nParcelacyjna - możliwe umieszczenie stacji na chodniku obok przystanku Parcelacyjna 01 konieczność pozyskania finansowania uruchomienia stacji;\nPark Henrykowski - w celu uruchomienia stacji oprócz sfinansowania należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\n17. Szkoła Podstawowa przy ul. Podróżniczej - wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu.\nZDM nie posiada dodatkowych środków na rozbudowę systemu Veturilo, w ramach obecnej umowy, dlatego nie planujemy rozbudowy systemu o nowe stacje. Państwa jednostka ma możliwość skorzystania z prawa opcji i sfinansowania nowej stacji. Inną możliwością jest zakup stacji sponsorskiej przez podmiot prywatny.\nWiększość z zaproponowanych lokalizacji była analizowana pod kątem możliwości ustawienia stacji Veturilo - przy otrzymaniu dodatkowych środków mogłbyby być uruchomione. Takich potencjalnych lokalizacji mamy zinwentaryzowane w całym mieście ponad 100.\nWpływ na wybór lokalizacji nowych stacji mają zgłoszenia mieszkańców, gęstość zaludnienia, bliskość do budynków użyteczności publicznej oraz dostępność infrastruktury rowerowej. Znaczenie ma też dostępność terenu (czy nie są zarządzane prze inne podmioty, które nie chcą przekazywać terenu pod funkcjonowanie stacji) oraz czy istnieje konieczność wykonania wypłytowania, które zabiera powierzchnie zieleni oraz wymaga sporządzenia projektu stałej organizacji ruchu.\n\nDo wiadomości:\nIPR ZDM",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"rodzaj": "skrzyzowanie",
+"ulica": "Głębocka",
+"ulica2": "Kartograficzna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Kingi"
+"rodzaj": "skrzyzowanie",
+"ulica": "Głębocka",
+"ulica2": "Sięczna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Ruskowy Bród"
+"rodzaj": "obiekt",
+"ulica": "Grodzisk",
+"nazwa": "Pętla autobusowa"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Mariana Hemara"
+"rodzaj": "skrzyzowanie",
+"ulica": "Skarbka z Gór",
+"ulica2": "Derby"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Olesin"
+"rodzaj": "obiekt",
+"ulica": "Ruskowy Bród",
+"nazwa": "Pętla autobusowa os. Zielona Dolina / rejon szkoły podstawowej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6efc70868d2c",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Głębocka / Kartograficzna",
+"lat": 52.31277,
+"lon": 21.066246,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Kingi",
-"lat": 52.291326,
-"lon": 21.061879,
+"nazwa": "Głębocka / Sieczna",
+"lat": 52.314403,
+"lon": 21.066988,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Grodziska",
+"lat": 52.219389,
+"lon": 20.935082,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Skarbka z Gór / Derby",
+"lat": 52.320174,
+"lon": 21.0574,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Ruskowy Bród",
 "lat": 52.350785,
 "lon": 21.05366,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mariana Hemara",
-"lat": 52.326535,
-"lon": 21.040415,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Olesin",
-"lat": 52.355274,
-"lon": 21.064935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21998,7 +22027,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Białołęka wnioskuje o podjęcie działań w celu rozbudowy sieci stacji Veturilo na wschodniej części dzielnicy. Proponuje uruchomienie nowych stacji w 18 wskazanych lokalizacjach, w tym przy szkołach, przystankach komunikacji miejskiej, stacjach kolejowych oraz terenach rekreacyjnych. Pyta, czy miasto planuje dalszą rozbudowę systemu, czy proponowane lokalizacje były analizowane, które z nich mogłyby zostać uwzględnione w najbliższym etapie oraz jakie kryteria są brane pod uwagę przy wyborze nowych stacji. Zapytała także o możliwość etapowej realizacji propozycji.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że w ramach umowy na lata 2023–2028 finansowane jest funkcjonowanie 304 stacji Veturilo w Warszawie. Rozbudowa systemu jest możliwa poprzez zabezpieczenie środków przez jednostki miejskie w Wieloletniej Prognozie Finansowej oraz dopełnienie formalności. Koszt uruchomienia najmniejszej stacji (5 rowerów) na lata 2027–2028 wynosi 70 142,60 zł. Dotychczas zrealizowano jedną nową stację na wschodniej Białołęce (Ostródzka–Hemara). Analizowane lokalizacje zostały ocenione pod kątem możliwości technicznych i prawnych – część odrzucono ze względu na wąskie pasy drogowe, konieczność dodatkowych prac lub status prawny terenu. ZDM zachęca do finansowania dodatkowych stacji przez dzielnicę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22078,7 +22110,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "gozdek-piotr-interpelacja-nr-1325",
-"updated": "2026-12-20T11:21:33",
+"updated": "2027-01-02T10:51:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1325-interpelacja-skan-DANE.pdf/0cf9ca0a-99c8-85af-820a-e1de81ba6302?t=1785764478781",
 "pdf_pismo_nazwa": "1325-interpelacja-skan-DANE.pdf",
@@ -22095,41 +22127,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Kingi"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa 31"
+"ulica": "Płochocińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1a59dfaffc7c",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Kingi",
-"lat": 52.291326,
-"lon": 21.061879,
+"nazwa": "Płochocińska",
+"lat": 52.323337,
+"lon": 21.026717,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa 31",
-"lat": 52.129801,
-"lon": 21.059191,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22137,13 +22146,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
-"Ursynów"
+"Białołęka"
 ],
 "obszary": [
-"Białołęka",
-"Ursynów"
-]
+"Białołęka"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka zwraca się z prośbą o rozważenie możliwości pomocy finansowej lub podstawienia kontenera na koszt dzielnicy dla mieszkańców planujących rozbiórkę starego, grożącego zawaleniem domu przy ul. Płochocińskiej.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Białołęka przekazuje informację, że Ośrodek Pomocy Społecznej podjął próbę kontaktu z mieszkańcami wskazanego adresu, jednak nie zastano osób zainteresowanych. Obecnie nie ma możliwości ubiegania się o pomoc społeczną z uwagi na brak zamieszkujących tam osób.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22155,7 +22165,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-27",
 "slug": "olszewski-dariusz-interpelacja-nr-1324",
-"updated": "2026-12-20T11:21:52",
+"updated": "2027-01-02T10:51:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1324-interpelacja-skan+%281%29.pdf/94ece9c1-7abd-6465-3ce6-76be41810994?t=1785831805434",
 "pdf_pismo_nazwa": "1324-interpelacja-skan+(1).pdf",
@@ -22176,11 +22186,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Józefa Mehoffera",
+"ulica": "Mehoffera",
 "ulica2": "Czarodzieja"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e823bde2e0ff",
 "lokalizacje": [
 {
@@ -22188,7 +22198,7 @@
 "lat": 52.335679,
 "lon": 20.962707,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22200,7 +22210,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka wnioskuje o podjęcie działań zmierzających do budowy ronda na skrzyżowaniu ul. Mehoffera i ul. Czarodzieja, wskazując na wzrost natężenia ruchu, problemy z bezpieczeństwem i płynnością komunikacji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Białołęka przekazuje stanowisko Biura Zarządzania Ruchem Drogowym, które rekomenduje przeprowadzenie analizy ruchu pod kątem utworzenia siatki ulic jednokierunkowych oraz przebudowy skrzyżowania na rondo, jednak wariant ronda uznaje za nierekomendowany ze względu na zbyt małą odległość między skrzyżowaniami i ryzyko pogorszenia warunków ruchu na drodze nadrzędnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22212,7 +22225,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "olszewska-mariola-interpelacja-nr-1323-1",
-"updated": "2026-12-20T11:22:03",
+"updated": "2027-01-02T10:51:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1323-interpelacja-skan+%281%29.pdf/c06310f9-1c85-d759-b44c-187f735254f0?t=1785913268990",
 "pdf_pismo_nazwa": "1323-interpelacja-skan+(1).pdf",
@@ -22228,30 +22241,21 @@
 "tresc_odpowiedzi": "Warszawa, 11 sierpnia 2026 r.\nZnak sprawy: UD-II-WOR.0003.396.MKA\nPani\nMariola Olszewska\nRadna Dzielnicy Białołęka m.st. Warszawy\nza pośrednictwem\nWydziału Organizacyjnego\ndla Dzielnicy Białołęka m.st. Warszawy\nDotyczy: interpelacji nr 1323\nw odpowiedzi na Pani interpelację nr 1323 dotyczącą możliwości montażu dodatkowych stojaków rowerowych oraz wykonania zadaszenia części dziedzińca na terenie Szkoły Podstawowej nr 110 im. Kazimierza Jeżewskiego przy ul. Bohaterów 41 uprzejmie informuję, co następuje.\nOdnosząc się do kwestii wykonania zadaszenia części dziedzińca szkolnego, informuję, że obecnie nie jest realizowane ani planowane zadanie inwestycyjne obejmujące wykonanie tego typu infrastruktury na terenie szkoły. Jednocześnie zwracamy uwagę, iż teren szkoły na którym prowadzone było zadanie inwestycyjne pn. Modernizacja strefy sportowej przy ul. Bohaterów 41 objęty jest 5-letnią gwarancją.\nW zakresie montażu dodatkowych stojaków rowerowych informuję, że Zarząd Dróg Miejskich prowadzi postępowania związane z zakupem stojaków rowerowych przeznaczonych do montażu na terenie m.st. Warszawy. Przewiduje się, że na początku września br. będzie możliwe określenie liczby stojaków rowerowych, które będą mogły zostać przeznaczone dla przedmiotowej szkoły. Informacja w tym zakresie zostanie przekazana placówce po uzyskaniu ostatecznych ustaleń.\nSprawę prowadzi: Arkadiusz Strzałkowski tel: 22 32-54-193 e-mail:astrzalkowski@um.warszawa.pl.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Bohaterów"
-},
-{
 "rodzaj": "obiekt",
+"ulica": "Bohaterów",
+"numer": "41",
 "nazwa": "Szkoła Podstawowa nr 110 im. Kazimierza Jeżewskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ce92860c736a",
 "lokalizacje": [
-{
-"nazwa": "Bohaterów",
-"lat": 52.338482,
-"lon": 20.992239,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Szkoła Podstawowa nr 110 im. Kazimierza Jeżewskiego",
 "lat": 52.34045,
 "lon": 20.993427,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22263,7 +22267,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o podjęcie działań dotyczących montażu dodatkowych stojaków rowerowych oraz wykonania zadaszenia części dziedzińca przy Szkole Podstawowej nr 110 przy ul. Bohaterów. Pyta, czy możliwy jest montaż dodatkowych stojaków, w jakim terminie i zakresie, oraz czy istnieje możliwość zabezpieczenia środków finansowych na zadaszenie.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich prowadzi postępowania zakupowe, a informacja o liczbie stojaków przeznaczonych dla szkoły zostanie przekazana po uzyskaniu ostatecznych ustaleń na początku września. W sprawie zadaszenia części dziedzińca szkolnego obecnie nie jest realizowane ani planowane takie zadanie inwestycyjne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

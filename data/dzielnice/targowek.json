@@ -6630,7 +6630,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "zielinski-norbert-interpelacja-nr-762-1",
-"updated": "2026-12-20T11:20:13",
+"updated": "2027-01-02T10:50:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_762_wersja_dost%C4%99pna.pdf/b523921d-a203-1141-4123-3c06458dc470?t=1785484923679",
 "pdf_pismo_nazwa": "inter_nr_762_wersja_dostępna.pdf",
@@ -6647,31 +6647,53 @@
 "tresc_odpowiedzi": "+\r\n\r\nLWY\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 13 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.174.2026.MDU\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 762.\r\nSzanowny Panie Radny,\r\n\r\nzałączam pismo Miejskiego Przedsiębiorstwa Oczyszczania w m.st. Warszawie sp. z o.o. — odpowiedź\r\n\r\nna interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
+"rodzaj": "obiekt",
+"ulica": "Zabraniecka",
+"nazwa": "Warszawska Wytwórnia Energii"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Zabraniecka"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "95792c97435b",
 "lokalizacje": [
+{
+"nazwa": "Warszawska",
+"lat": 52.235696,
+"lon": 21.011916,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Zabraniecka",
 "lat": 52.260638,
 "lon": 21.08616,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Targówek"
+"Śródmieście"
 ],
 "obszary": [
+"Śródmieście",
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczynę pożaru śmieciarki na terenie Warszawskiej Wytwórni Energii przy ul. Zabranieckiej oraz o ewentualne straty w infrastrukturze zakładu. Interesuje go także działanie systemów przeciwpożarowych i procedur awaryjnych przed przybyciem straży pożarnej oraz podjęte środki prewencyjne.",
+"podsumowanie_odpowiedz": "Urząd przekazał odpowiedź Miejskiego Przedsiębiorstwa Oczyszczania, która nie zawiera szczegółów dotyczących przyczyny pożaru, strat w infrastrukturze ani funkcjonowania systemów przeciwpożarowych. Wskazano jedynie, że sprawa jest prowadzona przez Wydział Organizacji i Kadr dla Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6683,7 +6705,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "zielinski-norbert-interpelacja-nr-761-1",
-"updated": "2026-12-20T11:20:21",
+"updated": "2027-01-02T10:50:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_761_wersja_dost%C4%99pna.pdf/e63211f1-9b92-dc3f-7c06-79d013823806?t=1785484914838",
 "pdf_pismo_nazwa": "inter_nr_761_wersja_dostępna.pdf",
@@ -6700,55 +6722,26 @@
 "tresc_odpowiedzi": "+\r\n\r\nLWY\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 12 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.173.2026.MDU\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 761.\r\nSzanowny Panie Radny,\r\n\r\nzałączam pismo Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy — odpowiedź na\r\n\r\ninterpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "30"
+"rodzaj": "dzielnica",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c906e7486276",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań na rzecz poprawy bezpieczeństwa pieszych, wskazując na nielegalny i niebezpieczny ruch hulajnóg oraz rowerów elektrycznych po chodnikach i ciągach pieszych, w tym pojazdów modyfikowanych i urządzeń o parametrach motorowerów.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy do dalszego rozpatrzenia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6760,7 +6753,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-25",
 "slug": "zielinski-norbert-interpelacja-nr-760-1",
-"updated": "2026-12-20T11:20:29",
+"updated": "2027-01-02T10:50:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_760_wersja_dost%C4%99pna.pdf/80809b96-fbd3-8aea-abcb-b2bc0c0096e3?t=1785484909064",
 "pdf_pismo_nazwa": "inter_nr_760_wersja_dostępna.pdf",
@@ -6777,42 +6770,25 @@
 "tresc_odpowiedzi": "+\r\n\r\nLWY\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 24 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.172.2026.MDU\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 760.\r\nSzanowny Panie Radny,\r\nzałączam pismo PKP Polskich Linii Kolejowych S.A. — odpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wokQum.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Pohulanka"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Tużycka"
+"rodzaj": "skrzyzowanie",
+"ulica": "Pohulanka",
+"ulica2": "Tużycka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ab15217a5740",
-"lokalizacje": [
-{
-"nazwa": "Pohulanka",
-"lat": 52.277512,
-"lon": 21.085497,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Tużycka",
-"lat": 52.281527,
-"lon": 21.077563,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Pohulanka / Tużycka"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Targówek"
-],
-"obszary": [
-"Targówek"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny pyta, czy Urząd Dzielnicy lub Urząd m.st. Warszawy podejmowały rozmowy z PKP PLK S.A. w sprawie realizacji przejścia podziemnego lub pieszego pod torami kolejowymi w rejonie ul. Pohulanka oraz ul. Tużyckiej, oraz na jakim etapie znajdują się uzgodnienia dotyczące tej inwestycji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał pismo do PKP PLK S.A. w celu uzyskania stanowiska w sprawie realizacji przejścia podziemnego/pieszego. Odpowiedź zarządcy terenu kolejowego została przekazana radnemu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

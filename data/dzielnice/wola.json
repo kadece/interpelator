@@ -20473,7 +20473,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "jurkiewicz-kamil-piotr-interpelacja-nr-817",
-"updated": "2026-12-20T11:17:55",
+"updated": "2027-01-02T10:49:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+817.pdf/fb50bd52-4b1f-825d-93a3-81a04c0864d4?t=1785761652749",
 "pdf_pismo_nazwa": "interpelacja+817.pdf",
@@ -20494,10 +20494,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Wolska",
+"numer": "176",
 "nazwa": "Cmentarz Powstańców Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fc1be222ff5d",
 "lokalizacje": [
 {
@@ -20505,7 +20507,7 @@
 "lat": 52.120316,
 "lon": 21.103171,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20517,7 +20519,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnoszą interpelację dotyczącą zmiany formuły składania wieńców podczas obchodów 82. rocznicy Powstania Warszawskiego na Cmentarzu Powstańców Warszawskich, polegającej na rezygnacji z publicznego odczytywania nazw delegacji. Zwracają uwagę na brak wcześniejszego poinformowania o zmianie oraz proszą o wyjaśnienie przyczyn tej decyzji i kroki mające na celu przywrócenie tradycyjnej formuły w kolejnych latach.",
+"podsumowanie_odpowiedz": "Urząd m.st. Warszawy przekazuje, że decyzję o skróceniu uroczystości i rezygnacji z odczytywania delegacji podjęto z uwagi na ekstremalnie wysokie temperatury oraz czerwony alert pogodowy wydany przez IMGW. Zmiana miała na celu zwiększenie bezpieczeństwa uczestników, w tym kombatantów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20529,7 +20534,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "gosiewska-juliana-interpelacja-nr-817",
-"updated": "2026-12-20T11:18:24",
+"updated": "2027-01-02T10:50:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+817.pdf/fb50bd52-4b1f-825d-93a3-81a04c0864d4?t=1785761652749",
 "pdf_pismo_nazwa": "interpelacja+817.pdf",
@@ -20550,10 +20555,16 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Górczewska",
+"numer": "146/154",
 "nazwa": "Cmentarz Powstańców Warszawy"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fc1be222ff5d",
 "lokalizacje": [
 {
@@ -20561,19 +20572,25 @@
 "lat": 52.120316,
 "lon": 21.103171,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Wilanów"
 ],
 "obszary": [
-"Wilanów"
-]
+"Wilanów",
+"Wola"
+],
+"podsumowanie_pismo": "Radni dzielnicy wnioskują o wyjaśnienie decyzji organizatorów dotyczącej rezygnacji z publicznego odczytywania nazw delegacji składających wieńce podczas obchodów 82. rocznicy Powstania Warszawskiego na Cmentarzu Powstańców Warszawskich. Pytają o powody zmiany formuły, podmiot odpowiedzialny za decyzję oraz kroki mające na celu przywrócenie tradycyjnej formy uroczystości w kolejnych latach.",
+"podsumowanie_odpowiedz": "Urząd m.st. Warszawy wyjaśnia, że decyzję o skróceniu uroczystości podjęto ze względu na ekstremalnie wysokie temperatury i czerwony alert pogodowy. Zmiana formuły miała na celu zwiększenie bezpieczeństwa uczestników, w tym Powstańców Warszawskich.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20585,7 +20602,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-817",
-"updated": "2026-12-20T11:17:26",
+"updated": "2027-01-02T10:49:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+817.pdf/fb50bd52-4b1f-825d-93a3-81a04c0864d4?t=1785761652749",
 "pdf_pismo_nazwa": "interpelacja+817.pdf",
@@ -20606,10 +20623,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Wolska",
+"numer": "174",
 "nazwa": "Cmentarz Powstańców Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fc1be222ff5d",
 "lokalizacje": [
 {
@@ -20617,7 +20636,7 @@
 "lat": 52.120316,
 "lon": 21.103171,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20629,7 +20648,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnioskują o wyjaśnienie, kto podjął decyzję o rezygnacji z wyczytywania delegacji składających wieńce podczas obchodów 82. rocznicy Powstania Warszawskiego na Cmentarzu Powstańców Warszawskich oraz o powody tej zmiany. Zwracają uwagę na brak informacji o zmianie formuły przed uroczystościami i proszą o przywrócenie tradycji publicznego odczytywania delegacji w kolejnych latach.",
+"podsumowanie_odpowiedz": "Urząd m.st. Warszawy poinformował, że decyzję o skróceniu uroczystości podjęto ze względu na ekstremalnie wysokie temperatury i zagrożenie zdrowia uczestników, w tym Powstańców Warszawskich. Zmiana formuły miała na celu skrócenie czasu trwania uroczystości dla zapewnienia bezpieczeństwa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20702,7 +20724,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "jankowski-karol-interpelacja-nr-817",
-"updated": "2026-12-20T11:18:08",
+"updated": "2027-01-02T10:49:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+817.pdf/fb50bd52-4b1f-825d-93a3-81a04c0864d4?t=1785761652749",
 "pdf_pismo_nazwa": "interpelacja+817.pdf",
@@ -20723,10 +20745,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Wolska",
+"numer": "174",
 "nazwa": "Cmentarz Powstańców Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fc1be222ff5d",
 "lokalizacje": [
 {
@@ -20734,7 +20758,7 @@
 "lat": 52.120316,
 "lon": 21.103171,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20746,7 +20770,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o powody rezygnacji z wyczytywania delegacji składających wieńce podczas obchodów 82. rocznicy Powstania Warszawskiego na Cmentarzu Powstańców Warszawskich, którzy zostali poinformowani o zmianie formuły w trakcie uroczystości. Interesuje go, kto podjął decyzję, dlaczego nie poinformowano wcześniej oraz jakie przesłanki uzasadniały pominięcie delegacji społecznych, szkół i rodzin Powstańców.",
+"podsumowanie_odpowiedz": "Urząd m.st. Warszawy podjął decyzję o zmianie formuły ze względu na ekstremalnie wysokie temperatury i czerwony alert pogodowy. Skrócenie uroczystości miało na celu zwiększenie bezpieczeństwa uczestników, w tym Powstańców Warszawskich.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20758,7 +20785,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-817",
-"updated": "2026-12-20T11:17:39",
+"updated": "2027-01-02T10:49:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+817.pdf/fb50bd52-4b1f-825d-93a3-81a04c0864d4?t=1785761652749",
 "pdf_pismo_nazwa": "interpelacja+817.pdf",
@@ -20779,10 +20806,16 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Gorzkowska",
+"numer": "1",
 "nazwa": "Cmentarz Powstańców Warszawy"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fc1be222ff5d",
 "lokalizacje": [
 {
@@ -20790,19 +20823,25 @@
 "lat": 52.120316,
 "lon": 21.103171,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Wilanów"
 ],
 "obszary": [
-"Wilanów"
-]
+"Wilanów",
+"Wola"
+],
+"podsumowanie_pismo": "Radni dzielnicy wnioskują o wyjaśnienie, kto podjął decyzję o rezygnacji z wyczytywania delegacji składających wieńce podczas obchodów 82. rocznicy Powstania Warszawskiego na Cmentarzu Powstańców Warszawskich oraz o uzasadnienie tej zmiany.",
+"podsumowanie_odpowiedz": "Urząd m.st. Warszawy poinformował, że decyzję o skróceniu uroczystości i niewyczytywaniu delegacji podjął z uwagi na ekstremalnie wysokie temperatury i czerwony alert pogodowy. Celem było zwiększenie bezpieczeństwa uczestników, w tym Powstańców Warszawskich.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
