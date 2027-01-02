@@ -3682,7 +3682,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-09",
 "slug": "jedrzejczyk-barbara-interpelacja-nr-470",
-"updated": "2026-12-20T10:46:14",
+"updated": "2027-01-02T10:39:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+470.2026+%281%29.pdf/f780bf1d-f3e0-fa82-70d0-14266a70d382?t=1787743096936",
 "pdf_pismo_nazwa": "Interpelacja+nr+470.2026+(1).pdf",
@@ -3699,24 +3699,21 @@
 "tresc_odpowiedzi": "Sdyd?\r\nżę Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy\r\n\r\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\r\nzoliborz.sekretariatQum.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\r\n\r\nul. Chmielna 120\r\n00-801 Warszawa\r\n\r\nN\r\nWarszawa, Sil sierpnia 2026 r.\r\nZnak sprawy: UD-XVIII-WOR.0003.101.2026.D0WO.\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nUrzad Dzielnicy Zoliborz\r\nWydział Obsługi Rady Dzielnicy Pan\r\ne Łukasz Puchalski\r\nH 2026 -U3- 0 1 Dyrektor Zarządu Dróg Miejskich\r\n\r\nDotyczy: interpelacji nr 470/2026\r\n\r\nSwamoniuy Put Pypetetone\r\n\r\nw załączeniu przesyłam w celu rozpatrzenia zgodnie z właściwością interpelację nr 470/2026 Radnej\r\nDzielnicy Żoliborz m.st. Warszawy Pani Barbary Jędrzejczyk w sprawie planowanej lokalizacji wiaty\r\nprzystankowej Plac Wilsona 03 w ramach przebudowy ul. Mickiewicza oraz możliwości jej korekty na\r\netapie opracowania dokumentacji projektowej. Przedmiotowa droga jest zarządzana i utrzymywana\r\nprzez Zarząd Dróg Miejskich.\r\n\r\nUprzejmie proszę o zajęcie stanowiska i udzielenie odpowiedzi z powołaniem się na numer\r\ninterpelacji.\r\n\r\nU\r\nm WLHQUU CI\r\nZałączniki: R po\r\n\r\nInterpelacja nr 470/2026 ZASTĘPCA BURMISTRZA\r\n\r\nJoanna Kotkowska-Pyzeł\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Barbara Jędrzejczyk Radna Dzielnicy Żoliborz m.st. Warszawy\r\n2. Wydział Obsługi Rady Dzielnicy\r\n\r\n3. Wydział Organizacyjny dla Dzielnicy\r\n\r\n4. aa.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Thomasa Woodrowa Wilsona",
-"numer": "03"
+"rodzaj": "obiekt",
+"ulica": "Plac Wilsona",
+"numer": "03",
+"nazwa": "przystanek"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Adama Mickiewicza"
+"ulica": "Mickiewicza"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Żoliborz"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Plac Wilsona"
+"rodzaj": "obszar",
+"nazwa": "Żoliborz"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "891e91f8564d",
 "lokalizacje": [
 {
@@ -3724,27 +3721,15 @@
 "lat": 52.271758,
 "lon": 20.984133,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Żoliborz",
-"lat": 52.270069,
-"lon": 20.9833,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Plac Wilsona",
-"lat": 52.269262,
-"lon": 20.984497,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [
 "ulica Thomasa Woodrowa Wilsona nie leży w Warszawie"
 ],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Żoliborz"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -3752,7 +3737,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Żoliborz pyta o możliwość korekty lokalizacji wiaty przystankowej planowanej przy przystanku Plac Wilsona 03 w ramach przebudowy ul. Mickiewicza, wnioskując o analizę proponowanego przesunięcia w kierunku lokali usługowych w celu ograniczenia uciążliwości dla mieszkańców.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że dokumentacja projektowa jest na etapie opracowywania przez firmę Wegarten, a uwagi mieszkańców dotyczące lokalizacji wiaty zostały przekazane projektantowi do analizy pod kątem bezpieczeństwa, funkcjonalności i uwarunkowań technicznych. Ostateczna decyzja o korekcie zależy od wyników tej analizy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

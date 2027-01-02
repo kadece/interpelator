@@ -3588,7 +3588,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "grzeszak-jacek-interpelacja-nr-456",
-"updated": "2026-12-20T10:47:09",
+"updated": "2027-01-02T10:40:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/456+2026-08-19.pdf/427f2f8a-9d3e-4192-5e33-5109dd547f37?t=1787143310764",
 "pdf_pismo_nazwa": "456+2026-08-19.pdf",
@@ -3605,19 +3605,20 @@
 "tresc_odpowiedzi": "” Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n% ul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 02, 22443 64 03\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatQ©um.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa, 34 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-IV-WOR.0003.111.2026.MKW\r\n\r\n!\r\n| a | | Pan\r\nŻU20 -59- 3 | | Jacek Grzeszak\r\n\r\n| Radny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 456\r\n\r\n. N\r\nSanok 6 Ko be wę\r\n\r\nW nawiązaniu do Pana interpelacji w sprawie działań mających na celu walkę z nielegalnymi\r\nwyścigami w Al. Polski Walczącej informuję, iż ze względu na konieczność uzyskania informacji\r\n\r\nod zewnętrznych podmiotów odpowiedź na ww. interpelację zostanie Panu udzielona w późniejszym\r\nterminie.\r\n\r\n*\r\n2 a dock\r\n\r\nwz. BURMISTRZA\r\n\r\nPłotr Sławiński\r\nZastępca Eurmistrza\r\nDzielnicy Mokotów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Aleja Polski Walczącej"
+"rodzaj": "skrzyzowanie",
+"ulica": "Polski Walczącej",
+"ulica2": "Batalionu AK „Bałtyk\""
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2b2b7910e5e7",
 "lokalizacje": [
 {
-"nazwa": "Aleja Polski Walczącej",
-"lat": 52.206938,
-"lon": 21.061546,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Aleja Polski Walczącej / Batalionu AK „Bałtyk”",
+"lat": 52.205899,
+"lon": 21.063588,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3629,7 +3630,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o narzędzia, którymi dysponuje m.st. Warszawa do ograniczenia nielegalnych wyścigów w al. Polski Walczącej oraz o dane dotyczące skali problemu, takie jak odsetek kierowców przekraczających prędkość i średnie natężenie hałasu w rejonie skrzyżowania z ul. Batalionu AK „Bałtyk”. Pyta także, jakie dane mogłyby skłonić GITD do montażu fotoradaru na tej ulicy.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów odpowiedź zostanie udzielona w późniejszym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3641,7 +3645,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-11",
 "slug": "grzeszak-jacek-interpelacja-nr-455",
-"updated": "2026-12-20T10:47:19",
+"updated": "2027-01-02T10:40:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/455+2026-08-19.pdf/ea77d655-d52d-2d98-3e35-d1c020635681?t=1787142963401",
 "pdf_pismo_nazwa": "455+2026-08-19.pdf",
@@ -3658,48 +3662,24 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nui. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 02, 22 443 64 03\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow sekretariatOum.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-IV-WOR.0003.110.2026.MKW\r\n(3.MMI.UD-IV-WOD-A)\r\n\r\n%\r\nKOTÓW |\r\n\"CY MOKOTÓW\r\n\r\n| Pan\r\n\r\nI\r\n\r\n| 2026 -08- 2 8\r\n\r\nJacek Grzeszak\r\nRadny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nVIPŁYNĘŁO DNIA\r\n\r\nzs 0 ou 3) ĆNAL=| Oda\r\n\r\nNawiązując do interpelacji, po wystąpieniu do Zarządu Transportu Miejskiego, jednostka ta\r\npoinformowała, że z uwagi na konieczność pozyskania niezbędnych informacji m.in. od spółki Mobilis,\r\nprzekaże zbiorczą informację w sprawie w późniejszym terminie. Przewidywany termin to pierwszy\r\ntydzień września br.\r\n\r\na »\r\nmt\r\nZ R 23 7\r\n\r\n„ BURMISTRZA\r\n\r\ntł\r\nC Zastępca Burmistrza\r\n\r\niotr Sławiński\r\nDzietniey Mokotów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
+"rodzaj": "obszar",
+"nazwa": "Dolny Mokotów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "51120cc29d17",
-"lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Dolny Mokotów"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Mokotów"
-],
-"obszary": [
-"Mokotów"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny pyta, czy uciążliwość hałasu układów klimatyzacyjnych autobusów z numerami bocznymi 98xx (głównie linii 185 i 187) jest zgłaszana do miejskiego systemu 19115, jaki jest powód takiego hałasu oraz czy planowana jest wymiana autobusów w celu ograniczenia uciążliwości dźwiękowej.",
+"podsumowanie_odpowiedz": "Zarząd Transportu Miejskiego poinformował, że z uwagi na konieczność pozyskania informacji od spółki Mobilis, zbiorcza odpowiedź zostanie przekazana w pierwszym tygodniu września.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3711,7 +3691,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "grzeszak-jacek-interpelacja-nr-454",
-"updated": "2026-12-20T10:47:37",
+"updated": "2027-01-02T10:40:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/454+2026-08-19.pdf/2fd6d4fd-076d-d7e8-1ae2-0d0fe9d00caa?t=1787142686962",
 "pdf_pismo_nazwa": "454+2026-08-19.pdf",
@@ -3729,46 +3709,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Artura Grottgera"
+"ulica": "Grottgera"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5972d28a1a1e",
 "lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Artura Grottgera",
 "lat": 52.20528,
 "lon": 21.029456,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3780,7 +3732,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o politykę koszenia terenów zielonych w dzielnicy, obowiązujące zapisy dla firm zajmujących się pielęgnacją zieleni oraz możliwość prowadzenia prac tylko w odpowiednich warunkach. Zgłasza także wątpliwości dotyczące braku uwzględnienia suszy i upałów w praktyce.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że koszenie odbywa się zgodnie z wytycznymi Biura Ochrony Środowiska i Zarządu Zieleni m.st. Warszawy, z uwzględnieniem warunków klimatycznych. W sezonie 2025, z powodu suszy i upałów, zalecano wstrzymanie drugiego koszenia na terenie objętym interpelacją. Zgłoszenie mieszkańca zostało przeanalizowane, a wykonawca otrzymał polecenie ograniczenia koszenia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3792,7 +3747,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "cichosz-michal-interpelacja-nr-453",
-"updated": "2026-12-20T10:48:01",
+"updated": "2027-01-02T10:40:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84707975/453+2026-08-19.pdf/03648965-5703-6b2e-8cbb-4325f1c751ba?t=1787142386014",
 "pdf_pismo_nazwa": "453+2026-08-19.pdf",
@@ -3813,7 +3768,7 @@
 "ulica": "Puławska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "01cc998314cf",
 "lokalizacje": [
 {
@@ -3821,7 +3776,7 @@
 "lat": 52.162995,
 "lon": 21.017579,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3835,7 +3790,10 @@
 "obszary": [
 "Mokotów",
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o kontrole pojazdów z przerobionym wydechem hałasujących w rejonie ul. Puławskiej. Interesuje go liczba przeprowadzonych pomiarów hałasu, wykrytych wykroczeń oraz konsekwencje dla kierowców. Pyta także o liczbę przeszkolonych funkcjonariuszy i posiadane urządzenia pomiarowe.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że odpowiedź na interpelację zostanie udzielona w późniejszym terminie ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -3847,7 +3805,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "grzeszak-jacek-zapytanie-nr-97",
-"updated": "2026-12-20T10:46:25",
+"updated": "2027-01-02T10:40:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/Z+97+2026-08-19.pdf/3835de32-3192-3e0a-6996-b58a27fcb303?t=1787215140168",
 "pdf_pismo_nazwa": "Z+97+2026-08-19.pdf",
@@ -3868,7 +3826,7 @@
 "ulica": "Jazgarzewska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0ed31ab96e1d",
 "lokalizacje": [
 {
@@ -3876,7 +3834,7 @@
 "lat": 52.20034,
 "lon": 21.039,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3888,7 +3846,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zasady organizacji wyjazdów i wjazdów do posesji na ul. Jazgarzewskiej oraz przyczynę niepokrywania się części bram z wyznaczonymi wyjazdami z ulicy, wskazując na zablokowanie tylnej bramy do posesji nr 1 i utrudnienia w odbiorze nieczystości.",
+"podsumowanie_odpowiedz": "Urząd informuje, że ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów odpowiedź na zapytanie zostanie udzielona w późniejszym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -3900,7 +3861,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "grzeszak-jacek-zapytanie-nr-96",
-"updated": "2026-12-20T10:46:34",
+"updated": "2027-01-02T10:40:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/Z+96+2026-08-19.pdf/4b7fcbbb-a8e7-9b8a-9c5a-f5bd265f0210?t=1787214631090",
 "pdf_pismo_nazwa": "Z+96+2026-08-19.pdf",
@@ -3917,59 +3878,63 @@
 "tresc_odpowiedzi": "ul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 02, 22 443 64 03\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatQum.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nA Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, )|sieronia 2026 r.\r\n\r\nZnak sprawy: UD-IV-WOR.0003.114.2026.MKW\r\n3 Key, W)\r\nPan\r\nJacek Grzeszak\r\nRadny\r\nDzielnicy Mokotów m.st. Warszawy\r\n\r\nW sprawie: zapytania nr 96\r\n\r\nzmaoo | GR... < OR,\r\n\r\nInformuję, że odpowiedź w sprawie zostanie przekazana niezwłocznie po otrzymaniu niezbędnych\r\n\r\ninformacji ze Stotecznego Centrum Bezpieczeństwa.\r\n\r\n*\r\nnęzej EX = (Jee) SM\r\nCY MOKOTÓW\r\n\r\nIELNICY MOKOTÓW wz. BURMISTRZA\r\n\r\ns F. 2 | 4\r\n+, /\r\n31 | | ) A iotr —\r\n\r\nZastępca Burmistrza\r\n\r\ncyk | | Dzielnicy Mokotów m.st. Warszawy\r\n\r\nWPŁYNĘŁO DNIA",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
+"rodzaj": "ulica",
+"ulica": "Polskiej"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Mokotowska"
+"ulica": "Marzycieli"
 },
 {
-"rodzaj": "adres",
-"ulica": "Rondo Jazdy Polskiej",
-"numer": "3"
+"rodzaj": "ulica",
+"ulica": "Siekierkowskiej"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "ulica",
+"ulica": "Bluszczańskiej"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kątnej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "390b36179da3",
 "lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Rondo Jazdy Polskiej",
 "lat": 52.216864,
 "lon": 21.0152,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Marzycieli",
+"lat": 52.206823,
+"lon": 21.077511,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Siekierkowska",
+"lat": 52.210194,
+"lon": 21.073816,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Bluszczańska",
+"lat": 52.209184,
+"lon": 21.06676,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kątna",
+"lat": 52.209101,
+"lon": 21.0736,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3978,12 +3943,15 @@
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Mokotów",
-"Wawer"
+"Śródmieście"
 ],
 "obszary": [
 "Mokotów",
-"Wawer"
-]
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny pyta o zwiększoną częstotliwość włamań i prób włamań na terenie Siekierek, w tym na ulicach Polskiej, Marzycieli, Siekierkowskiej, Bluszczańskiej oraz Kątnej. Interesuje go, czy problem jest znany oraz jakie działania podejmuje Policja w celu zapewnienia bezpieczeństwa mieszkańców.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że odpowiedź zostanie przekazana niezwłocznie po otrzymaniu niezbędnych informacji ze Stołecznego Centrum Bezpieczeństwa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -3995,7 +3963,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-03",
 "slug": "grzeszak-jacek-zapytanie-nr-95",
-"updated": "2026-12-20T10:46:47",
+"updated": "2027-01-02T10:40:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/Z+95+2026-08-19.pdf/fa602511-a0e7-5585-8ae0-c775177bdd93?t=1787214387171",
 "pdf_pismo_nazwa": "Z+95+2026-08-19.pdf",
@@ -4013,46 +3981,31 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
+"ulica": "Puławska",
+"numer": "104/106"
 },
 {
 "rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"ulica": "Puławska",
+"numer": "108/112"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "72b46c16e0ac",
 "lokalizacje": [
 {
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
+"nazwa": "Puławska 104/106",
+"lat": 52.195415,
+"lon": 21.023781,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Puławska 108/112",
+"lat": 52.194876,
+"lon": 21.023595,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4060,13 +4013,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów",
-"Wawer"
+"Mokotów"
 ],
 "obszary": [
-"Mokotów",
-"Wawer"
-]
+"Mokotów"
+],
+"podsumowanie_pismo": "Radny pyta o organizację przechowywania i odbioru odpadów z nieruchomości Puławska 104/106, w tym o brak zamykanej altany śmietnikowej i uciążliwości dla mieszkańców spowodowane obecnym sposobem składowania odpadów.",
+"podsumowanie_odpowiedz": "Dotychczasowa wiata śmietnikowa została rozebrana w czerwcu 2024 roku z powodu braku zgodności z przepisami. Właściciel nieruchomości (wspólnota mieszkaniowa) zobowiązany jest do zapewnienia odpowiedniego miejsca gromadzenia odpadów. Zakład Gospodarowania Nieruchomościami prowadzi rozmowy z WM w celu ustalenia nowej lokalizacji wiaty, uwzględniającej obowiązujące przepisy i ograniczającej uciążliwości.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -4078,7 +4032,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-13",
 "slug": "grzeszak-jacek-zapytanie-nr-94",
-"updated": "2026-12-20T10:46:58",
+"updated": "2027-01-02T10:40:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/Z+94+2026-08-19.pdf/c6623f67-ba07-b5da-76ac-4c853ba57acd?t=1787143646105",
 "pdf_pismo_nazwa": "Z+94+2026-08-19.pdf",
@@ -4097,9 +4051,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Jałtańska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Świętego Bonifacego",
+"ulica2": "Jałtańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f5ca10aa1f77",
 "lokalizacje": [
 {
@@ -4107,7 +4066,14 @@
 "lat": 52.182148,
 "lon": 21.05382,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Świętego Bonifacego / Jałtańska",
+"lat": 52.181376,
+"lon": 21.055043,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4119,7 +4085,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny Jacek Grzeszak pyta o powód usunięcia znaku drogowego D-40 z ul. Jałtańskiej oraz o odpowiedzialność za organizację ruchu na tej ulicy. Zwraca także uwagę na brak odmalowania miejsca parkingowego dla osób z niepełnosprawnościami w okolicach skrzyżowania ul. Św. Bonifacego z ul. Jałtańską.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów odpowiedź na interpelację zostanie udzielona w późniejszym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

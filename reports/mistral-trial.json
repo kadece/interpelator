@@ -30199,15 +30199,1026 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "bemowo",
+      "id": "grupa-radnych-interpelacja-nr-1003",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Park Górczewska",
+            "lat": 52.233443,
+            "lon": 20.904176,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Park Górczewska",
+            "lat": 52.233443,
+            "lon": 20.904176,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "grupa-radnych-interpelacja-nr-1002",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Karola Irzykowskiego 1a",
+            "lat": 52.230607,
+            "lon": 20.903099,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Szkoła Podstawowa nr 350 im. Armii Krajowej",
+            "lat": 52.230939,
+            "lon": 20.903349,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa nr 350 im. Armii Krajowej",
+            "lat": 52.230939,
+            "lon": 20.903349,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "dabrowski-jaroslaw-interpelacja-nr-1004",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Generała Mikołaja Bołtucia",
+            "lat": 52.25135,
+            "lon": 20.922542,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Generała Mikołaja Bołtucia",
+            "lat": 52.25135,
+            "lon": 20.922542,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "zoliborz",
+      "id": "jedrzejczyk-barbara-interpelacja-nr-470",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Adama Mickiewicza",
+            "lat": 52.271758,
+            "lon": 20.984133,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Żoliborz",
+            "lat": 52.270069,
+            "lon": 20.9833,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Plac Wilsona",
+            "lat": 52.269262,
+            "lon": 20.984497,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Adama Mickiewicza",
+            "lat": 52.271758,
+            "lon": 20.984133,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "lewandowski-jaroslaw-interpelacja-nr-845",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Dzielna 74",
+            "lat": 52.243158,
+            "lon": 20.980647,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Dzielna 74",
+            "lat": 52.243158,
+            "lon": 20.980647,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "grzelak-anna-magdalena-interpelacja-nr-844",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Emila Zegadłowicza",
+            "lat": 52.227781,
+            "lon": 20.972049,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Szarych Szeregów",
+            "lat": 52.227184,
+            "lon": 20.973088,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Emila Zegadłowicza",
+            "lat": 52.227781,
+            "lon": 20.972049,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Szarych Szeregów",
+            "lat": 52.227184,
+            "lon": 20.973088,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Marcina Kasprzaka",
+            "lat": 52.228163,
+            "lon": 20.96227,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "grzeszak-jacek-zapytanie-nr-97",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Jazgarzewska",
+            "lat": 52.20034,
+            "lon": 21.039,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Jazgarzewska",
+            "lat": 52.20034,
+            "lon": 21.039,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "grzeszak-jacek-zapytanie-nr-96",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rondo Jazdy Polskiej",
+            "lat": 52.216864,
+            "lon": 21.0152,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Warszawa Radość",
+            "lat": 52.181609,
+            "lon": 21.191223,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Rondo Jazdy Polskiej",
+            "lat": 52.216864,
+            "lon": 21.0152,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Marzycieli",
+            "lat": 52.206823,
+            "lon": 21.077511,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Siekierkowska",
+            "lat": 52.210194,
+            "lon": 21.073816,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Bluszczańska",
+            "lat": 52.209184,
+            "lon": 21.06676,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Kątna",
+            "lat": 52.209101,
+            "lon": 21.0736,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "grzeszak-jacek-zapytanie-nr-95",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Warszawa Radość",
+            "lat": 52.181609,
+            "lon": 21.191223,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Puławska 104/106",
+            "lat": 52.195415,
+            "lon": 21.023781,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Puławska 108/112",
+            "lat": 52.194876,
+            "lon": 21.023595,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "grzeszak-jacek-zapytanie-nr-94",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Jałtańska",
+            "lat": 52.182148,
+            "lon": 21.05382,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Jałtańska",
+            "lat": 52.182148,
+            "lon": 21.05382,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Świętego Bonifacego / Jałtańska",
+            "lat": 52.181376,
+            "lon": 21.055043,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "grzeszak-jacek-interpelacja-nr-456",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Aleja Polski Walczącej",
+            "lat": 52.206938,
+            "lon": 21.061546,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Aleja Polski Walczącej / Batalionu AK „Bałtyk”",
+            "lat": 52.205899,
+            "lon": 21.063588,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "grzeszak-jacek-interpelacja-nr-455",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "nierozpoznane",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "grzeszak-jacek-interpelacja-nr-454",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Artura Grottgera",
+            "lat": 52.20528,
+            "lon": 21.029456,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Artura Grottgera",
+            "lat": 52.20528,
+            "lon": 21.029456,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "cichosz-michal-interpelacja-nr-453",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Puławska",
+            "lat": 52.162995,
+            "lon": 21.017579,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Puławska",
+            "lat": 52.162995,
+            "lon": 21.017579,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "zaleska-danuta-interpelacja-nr-1353",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Modlińska 197",
+            "lat": 52.321046,
+            "lon": 20.970499,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Słodka",
+            "lat": 52.34831,
+            "lon": 21.059926,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Leona Berensona",
+            "lat": 52.324159,
+            "lon": 21.067952,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Oknicka",
+            "lat": 52.323341,
+            "lon": 21.079431,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Zdziarska",
+            "lat": 52.341025,
+            "lon": 21.058211,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Słodka",
+            "lat": 52.34831,
+            "lon": 21.059926,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Leona Berensona",
+            "lat": 52.324159,
+            "lon": 21.067952,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Oknicka",
+            "lat": 52.323341,
+            "lon": 21.079431,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Zdziarska",
+            "lat": 52.341025,
+            "lon": 21.058211,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Olesin",
+            "lat": 52.355274,
+            "lon": 21.064935,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-843",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Eustachego Tyszkiewicza 36a",
+            "lat": 52.240931,
+            "lon": 20.967194,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Albina Jakiela",
+            "lat": 52.268687,
+            "lon": 20.992643,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Aleja „Solidarności” 90",
+            "lat": 52.240269,
+            "lon": 20.987841,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Działdowska 6",
+            "lat": 52.234665,
+            "lon": 20.967659,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Nowolipie 31",
+            "lat": 52.241403,
+            "lon": 20.987573,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Eustachego Tyszkiewicza 36A",
+            "lat": 52.240931,
+            "lon": 20.967194,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Aleja „Solidarności” 90",
+            "lat": 52.240269,
+            "lon": 20.987841,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Działdowska 6",
+            "lat": 52.234665,
+            "lon": 20.967659,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Nowolipie 31",
+            "lat": 52.241403,
+            "lon": 20.987573,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Józefa Sowińskiego",
+            "lat": 52.226845,
+            "lon": 20.935637,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-842",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Wola",
+            "lat": 52.240395,
+            "lon": 20.987356,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Wola",
+            "lat": 52.240395,
+            "lon": 20.987356,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-841",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Deotymy 25",
+            "lat": 52.242123,
+            "lon": 20.946772,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Szkoła Podstawowa nr 388 im. Jana Pawła II",
+            "lat": 52.242256,
+            "lon": 20.947343,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Zespół Szkół Stenotypii i Języków Obcych",
+            "lat": 52.240121,
+            "lon": 20.990996,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa nr 388 im. Jana Pawła II",
+            "lat": 52.242256,
+            "lon": 20.947343,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Zespół Szkół Stenotypii i Języków Obcych",
+            "lat": 52.240121,
+            "lon": 20.990996,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-840",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Wola",
+            "lat": 52.240395,
+            "lon": 20.987356,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "zegota-filip-interpelacja-nr-275",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Wojciecha Bogusławskiego 18",
+            "lat": 52.279169,
+            "lon": 20.91892,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Wojciecha Bogusławskiego 16B",
+            "lat": 52.279246,
+            "lon": 20.918198,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Wojciecha Bogusławskiego 18",
+            "lat": 52.279169,
+            "lon": 20.91892,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 1197,
-      "prompt_tokens": 2083415,
-      "completion_tokens": 140381,
-      "cached_tokens": 211224
+      "chat_requests": 1237,
+      "prompt_tokens": 2168777,
+      "completion_tokens": 145401,
+      "cached_tokens": 218788
     }
   }
 }

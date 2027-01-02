@@ -8944,7 +8944,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "zegota-filip-interpelacja-nr-275",
-"updated": "2026-12-20T10:48:09",
+"updated": "2027-01-02T10:41:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+275-2026.pdf/9346e30a-4082-fb13-f89c-41e7f97f32d6?t=1787044094133",
 "pdf_pismo_nazwa": "interpelacja+275-2026.pdf",
@@ -8963,19 +8963,31 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Wojciecha Bogusławskiego",
+"ulica": "Bogusławskiego",
+"numer": "16B"
+},
+{
+"rodzaj": "adres",
+"ulica": "Bogusławskiego",
 "numer": "18"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2fd980cb9da8",
 "lokalizacje": [
+{
+"nazwa": "Wojciecha Bogusławskiego 16B",
+"lat": 52.279246,
+"lon": 20.918198,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Wojciecha Bogusławskiego 18",
 "lat": 52.279169,
 "lon": 20.91892,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8987,7 +8999,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zarządcę terenu zielonego między ul. Bogusławskiego 18 a 16B oraz możliwość uporządkowania go poprzez nasadzenia rodzimych gatunków drzew wzdłuż istniejącego ciągu pieszego.",
+"podsumowanie_odpowiedz": "Teren o dz. ewid. nr 9 z obrębu 7-08-09 należy do Skarbu Państwa, zarządzany przez Prezydenta m.st. Warszawy. Wniosek o darowiznę na rzecz m.st. Warszawy nie został jeszcze rozpatrzony. Inwestor sąsiedniego terenu zobowiązał się do wykonania chodnika i nasadzeń drzew wzdłuż istniejącego ciągu pieszego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

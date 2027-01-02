@@ -18739,7 +18739,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-08",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-845",
-"updated": "2026-12-20T10:45:13",
+"updated": "2027-01-02T10:39:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+845.pdf/8e1c6cc3-876d-2a12-8d36-184ff641f6cf?t=1787136662346",
 "pdf_pismo_nazwa": "interpelacja+845.pdf",
@@ -18760,7 +18760,7 @@
 "numer": "74"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fd402ba0d898",
 "lokalizacje": [
 {
@@ -18768,7 +18768,7 @@
 "lat": 52.243158,
 "lon": 20.980647,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18780,7 +18780,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o zabezpieczenie węzła instalacji gazowej przy ul. Dzielnej 74 poprzez dorobienie drzwiczek rewizyjnych do skrzynki ochraniającej instalację, ze względu na ryzyko wycieku gazu i zagrożenia wybuchem.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola przekazał informację, że sprawa została skierowana do odpowiednich służb technicznych do weryfikacji i podjęcia działań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18792,7 +18795,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-13",
 "slug": "grzelak-anna-magdalena-interpelacja-nr-844",
-"updated": "2026-12-20T10:47:41",
+"updated": "2027-01-02T10:40:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+844.pdf/f4702594-a689-ec19-dfd8-a5f3bfb4a15a?t=1787136016165",
 "pdf_pismo_nazwa": "interpelacja+844.pdf",
@@ -18809,14 +18812,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Emila Zegadłowicza"
+"ulica": "Zegadłowicza"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Szarych Szeregów"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Kasprzaka",
+"nazwa": "szpital"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "951632f6f1a2",
 "lokalizacje": [
 {
@@ -18824,14 +18832,21 @@
 "lat": 52.227781,
 "lon": 20.972049,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Szarych Szeregów",
 "lat": 52.227184,
 "lon": 20.973088,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Marcina Kasprzaka",
+"lat": 52.228163,
+"lon": 20.96227,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18843,7 +18858,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna wnioskuje o przywrócenie miejsc parkingowych zlikwidowanych wzdłuż ulic Zegadłowicza i Szarych Szeregów, wskazując na trudną sytuację parkingową mieszkańców, w tym osób starszych, oraz konieczność zapewnienia miejsc dla odwiedzających szpital przy Kasprzaka.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wola informuje, że likwidacja miejsc parkingowych miała charakter tymczasowy i wynikała z remontu nawierzchni jezdni oraz chodników przeprowadzonego w dniach 25–28 sierpnia. Po zakończeniu prac organizacja ruchu została przywrócona, a zlikwidowane miejsca parkingowe ponownie udostępniono mieszkańcom.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18855,7 +18873,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-25",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-843",
-"updated": "2026-12-20T10:49:51",
+"updated": "2027-01-02T10:41:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+843.pdf/3a9b3a5b-1579-7e6e-bcfd-33d6dc48b588?t=1787056121208",
 "pdf_pismo_nazwa": "interpelacja+843.pdf",
@@ -18873,66 +18891,66 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Eustachego Tyszkiewicza",
-"numer": "36a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Albina Jakiela"
+"ulica": "Tyszkiewicza",
+"numer": "36A"
 },
 {
 "rodzaj": "adres",
-"ulica": "Aleja „Solidarności”",
+"ulica": "Solidarności",
 "numer": "90"
 },
 {
 "rodzaj": "adres",
-"ulica": "Działdowska",
+"ulica": "Działdowskiej",
 "numer": "6"
 },
 {
 "rodzaj": "adres",
 "ulica": "Nowolipie",
 "numer": "31"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Sowińskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d34c32307e5d",
 "lokalizacje": [
 {
-"nazwa": "Eustachego Tyszkiewicza 36a",
+"nazwa": "Eustachego Tyszkiewicza 36A",
 "lat": 52.240931,
 "lon": 20.967194,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Albina Jakiela",
-"lat": 52.268687,
-"lon": 20.992643,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Aleja „Solidarności” 90",
 "lat": 52.240269,
 "lon": 20.987841,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Działdowska 6",
 "lat": 52.234665,
 "lon": 20.967659,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Nowolipie 31",
 "lat": 52.241403,
 "lon": 20.987573,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Józefa Sowińskiego",
+"lat": 52.226845,
+"lon": 20.935637,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18944,7 +18962,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy pyta o przyczyny unieważnienia postępowania na dokumentację projektową termomodernizacji budynku przy ul. Tyszkiewicza 36A, które nastąpiło 17 czerwca 2026 r. oraz o aktualne terminy nowego postępowania, wykonania dokumentacji i zakończenia inwestycji.",
+"podsumowanie_odpowiedz": "Postępowanie unieważniono z powodu odrzucenia wszystkich złożonych ofert: dwie z powodu niespełnienia warunków udziału w postępowaniu, a trzecia z powodu braku zgody na przedłużenie terminu ważności oferty. Nowe postępowanie planowane jest do uruchomienia w III kwartale 2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18956,7 +18977,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-842",
-"updated": "2026-12-20T10:50:04",
+"updated": "2027-01-02T10:41:09+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+842.pdf/d924552b-4a56-5779-6231-e3eff5a0cfef?t=1787056022836",
 "pdf_pismo_nazwa": "interpelacja+842.pdf",
@@ -18977,10 +18998,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"ulica": "Siedlecka",
+"numer": "3",
+"nazwa": "Urząd Dzielnicy Wola m.st. Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8d80c66042be",
 "lokalizacje": [
 {
@@ -18988,7 +19011,7 @@
 "lat": 52.240395,
 "lon": 20.987356,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19000,7 +19023,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Wola pyta o możliwość wprowadzenia w Urzędzie Dzielnicy Wola „cichych godzin” lub stanowiska „cichej obsługi” dla osób ze szczególnymi potrzebami sensorycznymi, w tym osób w spektrum autyzmu. Interesuje go analiza dotychczasowych rozwiązań, pilotażowe wprowadzenie „cichych godzin”, wyodrębnienie stanowiska obsługi, system rezerwacji wizyt oraz szkolenia pracowników w zakresie obsługi osób z tymi potrzebami.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola informuje, że dotychczas nie funkcjonowały stałe „ciche godziny”, ale stosuje indywidualne podejście do obsługi, w tym system rezerwacji wizyt i możliwość obsługi w spokojniejszym miejscu. Pracownicy są przygotowani do obsługi osób ze szczególnymi potrzebami zgodnie z obowiązującymi standardami. Urząd rozważa dalsze dostosowania warunków obsługi, w tym podczas planowanych zmian przestrzeni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19012,7 +19038,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-11",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-841",
-"updated": "2026-12-20T10:50:39",
+"updated": "2027-01-02T10:41:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+841.pdf/a3729e12-41e6-85db-6f89-809fdf4388ac?t=1787055949333",
 "pdf_pismo_nazwa": "interpelacja+841.pdf",
@@ -19029,42 +19055,34 @@
 "tresc_odpowiedzi": "GD Urząd Miasta Stołecznego Warszawy\r\n%e Stołeczne Centrum Bezpieczeństwa\r\n\r\nul. Młynarska 43/45, 01-170 Warszawa, tel. 22 443 11 20,faks 22 443 11 22\r\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\r\nSekretariat.CBQ©um.warszawa.pl, um.warszawa.pl\r\n\r\nWarszawa, 9 września 2026\r\nWEW/512/2026/CB-WIII-OL\r\n\r\nPan\r\n\r\nKrzysztof Strzałkowski\r\nBurmistrz Dzielnicy Wola\r\nm.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na interpelację 22/2026 z dnia 18 sierpnia 2026 r. Radnego Dzielnicy\r\nWola m.st. Warszawy Pana Mateusza Kulińskiego.\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nw odpowiedzi na interpelację radnego dzielnicy Wola, p. Mateusza Kulińskiego, nr 22/2026 z dnia 18\r\nsierpnia 2026 r. informuję, że:\r\n\r\nAd. 1. Obiekty na terenie dzielnicy Wola zlokalizowane w budynku Szkoły Podstawowej nr 388 przy\r\nul. Deotymy 25/33 oraz w budynku Zespołu Szkół Stenotypii i Języków Obcych przy ul. Ogrodowej 16\r\nzostały uznane za budowle ochronne na mocy zarządzenia Prezydenta m.st. Warszawy nr 497/2026\r\n\r\nz 18 marca 2026 r. w sprawie uznania obiektów budowlanych znajdujących się we władaniu\r\n\r\nm.st. Warszawy i jednostek m.st. Warszawy za budowle ochronne. Obiekty te po odpowiedniej\r\nprzebudowie lub dostosowaniu będą mogły spełniać warunki techniczne użytkowania i warunki\r\ntechniczne usytuowania dla zapewnienia funkcji obiektów zbiorowej ochrony.\r\n\r\nJednocześnie należy wskazać, że zgodnie z art. 113 ust. 2. ustawy z dnia 5 grudnia 2024 r. o ochronie\r\nludności i obronie cywilnej (dalej ustawa) danym dotyczącym kategorii odporności, pojemności czy\r\ninnym informacjom o tych obiektach, jak na przykład zakres niezbędnych prac remontowych, nadaje się\r\nklauzulę „zastrzeżone” w rozumieniu ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych.\r\n\r\nAd. 2. i ad. 3. Ww. obiekty zostaną oznaczone zgodnie z art. 105 ustawy w momencie kiedy będą\r\nspełniać warunki techniczne określone w ustawie. Jednocześnie należy wskazać, że oznakowanie\r\nbudowli ochronnej następuje po udostępnieniu jej przez właściciela lub zarządcę danego obiektu\r\n\r\nw przypadku przewidywanego wystąpienia klęski żywiołowej, wprowadzeniu stanu nadzwyczajnego\r\nlub czasu wojny. W odniesieniu do miejsc doraźnego schronienia oznakowanie następuje po ich\r\norganizacji w czasie stanu nadzwyczajnego i w czasie wojny.\r\n\r\nAd. 4. Sprawdzenia 21 obiektów budowlanych zlokalizowanych na terenie Woli dokonywane są\r\nwspólnie przez PINB i PSP. Kolejnym etapem będzie przeprowadzenie ekspertyz technicznych, które\r\nokreślą możliwości dostosowania ich do pełnienia roli obiektów zbiorowej ochrony. Dopiero po\r\nprzeprowadzeniu prac adaptacyjnych i formalnym ich uznaniu za obiekty zbiorowej ochrony będzie\r\nmożliwe podanie lokalizacji. Ponadto zgodnie z art. 113 ust. 2 ustawy danym takim jak sposób\r\nużytkowania obiektu oraz informacje o właścicielu czy zarządcy danego obiektu nadaje się klauzulę\r\n„zastrzeżone” w rozumieniu ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych.\r\n\n\nAd. 5. Dane dotyczące liczby ludności w m.st. Warszawa dostępne są na stronie Głównego Urzędu\r\nStatystycznego https://stat.gov.pl/obszary-tematyczne/ludnosc/ludnosc/.\r\n\r\nAd. 6 i 7. Jak wskazano we wcześniejszej odpowiedzi obecnie na terenie m.st. Warszawy nie ma\r\nschronów i ukryć, które spełniają kryteria dla tego typu budowli, wynikające z przepisów ustawy.\r\nProces planowania i organizacji budowli ochronnych jest w trakcie realizacji i dopiero po dokonaniu\r\nodpowiednich prac adaptacyjnych będzie możliwe określenie ich pojemności. Jednocześnie należy\r\nwskazać, że danym dotyczącym pojemności obiektów zbiorowej ochrony zgodnie z art. 113 ust. 2\r\nnadaje się klauzulę „zastrzeżone” w rozumieniu ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji\r\nniejawnych.\r\n\r\nInformacje dotyczące punktów schronienia znajdują się w aplikacji „Gdzie się ukryć” oraz na stronie\r\ninternetowej https://gdziesieukryc.pl/, której administratorem jest Państwowa Straż Pożarna.\r\n\r\nAd. 8. Tak jak wspomniano we wcześniejszej odpowiedzi ustawodawca nie określił terminu realizacji\r\nzadań opisanych w art. 90 ustawy. Proces ma charakter ciągły i jako zadanie zlecone z zakresu\r\nadministracji rządowej jest realizowany ze środków budżetu Państwa. Środki są przyznawane corocznie\r\nw ramach Programu Ochrony Ludności i Obrony Cywilnej. Warszawa otrzymała od Wojewody\r\nMazowieckiego na cele związane z obiektami zbiorowej ochrony kwotę 68 mln zł. W tym roku planuje\r\nsię remont dwóch obiektów w dzielnicy Wola. Części budynku przy ul. Deotymy 25/33 oraz\r\n\r\nul. Ogrodowej 16. Natomiast działania dotyczące roku 2027 będą planowane po ogłoszeniu nowego\r\nProgramu Ochrony Ludności i Obrony Cywilnej na lata 2027-2031.\r\n\r\nOsoby do kontaktu: Mateusz Krawczyk, mateusz.krawczykQum.warszawa.pl, telefon: 22 443 11 15,\r\noraz Bartłomiej Wancerz, bwancerzQum.warszawa.pl, telefon: 22 443 11 82, adres do korespondencji:\r\nAI. Jerozolimskie 44, 00-024 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-\r\n50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nJarosław Misztal\r\n\r\nDyrektor Biura\r\n\r\nStołeczne Centrum Bezpieczeństwa\r\n9 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
+"rodzaj": "obiekt",
 "ulica": "Deotymy",
-"numer": "25"
+"numer": "25/33",
+"nazwa": "Szkoła Podstawowa nr 388"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 388 im. Jana Pawła II"
-},
-{
-"rodzaj": "obiekt",
+"ulica": "Ogrodowa",
+"numer": "16",
 "nazwa": "Zespół Szkół Stenotypii i Języków Obcych"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e4041e9cad67",
 "lokalizacje": [
-{
-"nazwa": "Deotymy 25",
-"lat": 52.242123,
-"lon": 20.946772,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Szkoła Podstawowa nr 388 im. Jana Pawła II",
 "lat": 52.242256,
 "lon": 20.947343,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Zespół Szkół Stenotypii i Języków Obcych",
 "lat": 52.240121,
 "lon": 20.990996,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19076,7 +19094,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Wola pyta o uzupełnienie informacji dotyczących dwóch obiektów uznanych za budowle ochronne na terenie dzielnicy: Szkoły Podstawowej nr 388 przy ul. Deotymy 25/33 oraz Zespołu Szkół Stenotypii i Języków Obcych przy ul. Ogrodowej 16. Interesuje go data i forma prawna uznania tych obiektów, organ, który to uznał, ich klasyfikacja (schron/ukrycie), docelowa pojemność, zakres prac adaptacyjnych, terminy ich zakończenia oraz środki finansowe na realizację.",
+"podsumowanie_odpowiedz": "Dwa obiekty zostały uznane za budowle ochronne na mocy zarządzenia Prezydenta m.st. Warszawy nr 497/2026 z 18 marca 2026 r. Ich oznaczenie zgodnie z art. 105 ustawy nastąpi po spełnieniu warunków technicznych, co przewidywane jest po zakończeniu prac adaptacyjnych. Koszt remontu dwóch obiektów w 2026 r. wynosi 68 mln zł, przy czym w tym roku planowany jest remont części budynków przy ul. Deotymy 25/33 i ul. Ogrodowej 16.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19088,7 +19109,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-840",
-"updated": "2026-12-20T10:50:49",
+"updated": "2027-01-02T10:41:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+840.pdf/e333a1ec-273a-6248-d7c2-3821c6a8b2b8?t=1787055465987",
 "pdf_pismo_nazwa": "interpelacja+840.pdf",
@@ -19108,31 +19129,26 @@
 "tresc_odpowiedzi": "Warszawa, 26.08.2026 r.\nZnak sprawy: UD-XVII-ZORIL.0003.380.2026.FDO\nZORIL wpłynęło 31.08.2026 r.\nPan\nMateusz Kuliński\nRadny Dzielnicy Wola\nm.st. Warszawy\nza pośrednictwem\nZespołu Obsługi Rady Dzielnicy\nI Inicjatyw Lokalnych\nDotyczy: Interpelacja 21/2026 z dn. 18.08.2026 r. w sprawie możliwości wprowadzenia na terenie Dzielnicy Wola usługi „Mobilny Urzędnik” dla mieszkańców ze szczególnymi potrzebami.\n\ninformuję, iż z uwagi na konieczność przekazania interpelacji zgodnie z właściwością do Biura Organizacji Urzędu jako jednostki właściwej do zajęcia stanowiska w przedmiotowej sprawie, odpowiedź nie może zostać udzielona w ustawowym terminie. W momencie otrzymania ww. informacji niezwłocznie zostanie ona Panu przekazana.\nOsoba do kontaktu: Beata Mirońska, bmironska@um.warszawa.pl telefon: 22 44 35 936, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nBURMISTRZ\nDZIELNICY WOLA M.ST. WARSZAWY\n(-) Krzysztof Strzałkowski\n\nWarszawa, 8 września 2026 r.\nZnak sprawy: UD-XVII-ZORIL.0003.380.2026.FDO\nWpłynęło do ZORIL 08.09.2026\nPan\nMateusz Kuliński\nRadny Rady Dzielnicy Wola m.st. Warszawy\nza pośrednictwem\nZespołu Obsługi Rady Dzielnicy i Inicjatyw Lokalnych dla Dzielnicy Wola\nW sprawie: wprowadzenia o wprowadzenie na terenie Dzielnicy Wola usługi „ Mobilny Urzędnik” dla mieszkańców ze szczególnymi potrzebami\nW odpowiedzi na interpelację nr 21/2026 z dnia 18 sierpnia 2026 r. dotyczącą możliwości wprowadzenia na terenie Dzielnicy Wola usługi „Mobilny Urzędnik” dziękuję za przedstawienie propozycji mającej na celu dalsze zwiększenie dostępności usług publicznych dla mieszkańców, którzy ze względu na wiek, stan zdrowia, niepełnosprawność, ograniczoną mobilność lub inne szczególne potrzeby mogą mieć trudności z osobistym stawiennictwem w Urzędzie. Urząd m.st. Warszawy systematycznie wprowadza rozwiązania mające ułatwiać mieszkańcom dostęp do usług publicznych i ograniczać konieczność osobistego stawiennictwa w urzędzie.\nOdnosząc się do poszczególnych pytań, wyjaśniam:\nPytania numer 1–2\nW Urzędzie Dzielnicy Wola nie funkcjonuje obecnie odrębna usługa „Mobilny Urzędnik” polegająca na kompleksowej obsłudze mieszkańców przez pracownika Urzędu w miejscu ich zamieszkania.\nNależy przy tym zauważyć, że w ostatnich latach rozwijane są rozwiązania, których celem jest ograniczenie konieczności osobistego stawiennictwa mieszkańca w urzędzie. Dotyczy to w szczególności usług elektronicznych oraz możliwości uzyskania informacji i wsparcia za pośrednictwem Miejskiego Centrum Kontaktu Warszawa 19115, działającego całodobowo i umożliwiającego kontakt telefoniczny oraz za pośrednictwem kanałów elektronicznych.\nMieszkańcy mogą również korzystać z usług dostępnych online, co w przypadku części spraw pozwala na ich realizację bez wizyty w Urzędzie.\nPytanie numer 3\nWprowadzenie kompleksowej usługi „Mobilny Urzędnik” wymagałoby analizy zarówno zakresu spraw, które zgodnie z obowiązującymi przepisami mogą być realizowane poza siedzibą Urzędu, jak również uwarunkowań organizacyjnych, kadrowych, technicznych i finansowych.\nNależałoby przy tym uwzględnić konieczność zapewnienia odpowiedniej ochrony danych osobowych, bezpieczeństwa dokumentów, dostępu pracownika do niezbędnych systemów teleinformatycznych oraz zachowania właściwych standardów identyfikacji mieszkańca i dokumentowania dokonywanych czynności.\nPytanie numer 4\nEwentualne rozwiązanie tego rodzaju powinno być skierowane przede wszystkim do osób, które mają rzeczywistą i obiektywną trudność w osobistym stawiennictwie w Urzędzie.\nJednocześnie należy podkreślić, że potrzeby mieszkańców powinny być oceniane indywidualnie. Nie każda niepełnosprawność lub szczególna potrzeba jest widoczna, podobnie jak samo zaliczenie mieszkańca do określonej grupy nie oznacza automatycznie, że wymaga on obsługi w miejscu zamieszkania. Zgodnie ze standardami obowiązującymi w Urzędzie najważniejsze jest ustalenie, jakiej pomocy potrzebuje konkretny mieszkaniec, oraz – w miarę istniejących możliwości – dostosowanie do tych potrzeb sposobu obsługi.\nPytanie numer 5\nMożliwość realizacji poszczególnych spraw podczas wizyty pracownika w miejscu zamieszkania wymagałaby każdorazowego uwzględnienia przepisów regulujących daną procedurę. Nie wszystkie czynności administracyjne mogą być wykonywane poza siedzibą Urzędu, a część z nich wymaga dostępu do specjalistycznych systemów, urządzeń lub dokumentacji. Należy również wskazać, że Urząd już obecnie realizuje określone czynności poza swoją siedzibą, w przypadkach przewidzianych przepisami prawa, w szczególności w zakresie spraw dotyczących dowodów osobistych oraz spraw wyborczych.\nZgodnie z art. 26 ust. 1 ustawy z dnia 6 sierpnia 2010 r. o dowodach osobistych, w przypadku gdy niemożność złożenia wniosku o wydanie dowodu osobistego jest spowodowana chorobą, niepełnosprawnością lub inną niedającą się pokonać przeszkodą, po uprawdopodobnieniu tych okoliczności organ gminy zapewnia przyjęcie wniosku w miejscu pobytu osoby, chyba że okoliczności nie pozwalają na jego przyjęcie. W przypadku miasta na prawach powiatu właściwy jest organ miasta, na którego terenie przebywa dana osoba.\nObsługa mieszkańców poza siedzibą Urzędu występuje również w zakresie realizacji zadań wyborczych. Zgodnie z art. 56 § 1 ustawy z dnia 5 stycznia 2011 r. – Kodeks wyborczy pełnomocnictwa do głosowania udziela się przed wójtem albo innym pracownikiem urzędu gminy upoważnionym do sporządzania aktów pełnomocnictwa. Jednocześnie art. 56 § 5 Kodeksu wyborczego stanowi, że akt pełnomocnictwa do głosowania sporządzany jest w miejscu zamieszkania wyborcy wskazanym we wniosku. Na wniosek wyborcy może on zostać sporządzony również w innym miejscu na obszarze gminy, zgodnie z art. 56 § 6 Kodeksu wyborczego.\nPowyższe rozwiązania stanowią przykłady funkcjonującej już w administracji samorządowej obsługi mieszkańców poza siedzibą Urzędu. Dotyczą one jednak konkretnych kategorii spraw i są realizowane na podstawie szczególnych przepisów prawa.\nRozszerzenie zakresu obsługi w formule „Mobilnego Urzędnika” na inne sprawy wymagałoby zatem uprzedniego określenia katalogu czynności możliwych do realizacji poza siedzibą Urzędu oraz analizy ich podstaw prawnych, organizacyjnych i technicznych. Należałoby uwzględnić w szczególności konieczność zapewnienia ochrony danych osobowych, bezpieczeństwa dokumentów i sprzętu, możliwości dostępu do właściwych systemów teleinformatycznych, potwierdzania tożsamości mieszkańca, a także zapewnienia odpowiednich zasobów kadrowych.\nMając na uwadze potrzebę zwiększania dostępności usług publicznych, w szczególności dla osób starszych, osób z niepełnosprawnościami oraz osób mających trudności z osobistym dotarciem do Urzędu, propozycję rozszerzenia formuły „Mobilnego Urzędnika” należy ocenić jako wartą dalszej analizy. Po zweryfikowaniu zasadności rozwiązania, możliwości organizacyjnych, kosztów jego wdrożenia oraz zakresu spraw, które mogłyby być w ten sposób realizowane, w przypadku pozytywnego wyniku analizy przy możliwe będzie rozważenie wprowadzenia takiego rozwiązania.\n\nPytanie numer 6\nPrzedstawiona przez Pana Radnego propozycja może stanowić jeden z kierunków dalszej dyskusji dotyczącej zwiększania dostępności usług publicznych. Ewentualna decyzja o wdrożeniu rozwiązania, również w formule pilotażowej, powinna jednak zostać poprzedzona analizą zasadności jego uruchomienia, skali potencjalnego zainteresowania mieszkańców oraz możliwości prawnych, organizacyjnych, kadrowych, technicznych i finansowych. Należy przy tym uwzględnić rozwiązania już funkcjonujące w Urzędzie m.st. Warszawy, w szczególności system umawiania wizyt, możliwość wyboru dogodnej lokalizacji przy sprawach odmiejscowionych, usługi elektroniczne oraz wsparcie oferowane za pośrednictwem Warszawa 19115. Urząd będzie nadal podejmował działania służące poprawie dostępności usług i dostosowywaniu sposobu obsługi do indywidualnych potrzeb mieszkańców.\nDziękuję Panu za przedstawioną propozycję oraz za zaangażowanie w działania na rzecz poprawy dostępności usług publicznych dla mieszkańców Dzielnicy Wola.\n\n   Burmistrz\nDzielnicy Wola m.st. Warszawy\n                                                                Krzysztof Strzałkowski\n\nOsoba do kontaktu: Tomasz Mateuszuk, tmateuszuk@um.warszawa.pl, telefon: 22 443 59 31,",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5803310df3a6",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Wola pyta o możliwość wprowadzenia usługi „Mobilny Urzędnik” dla mieszkańców ze szczególnymi potrzebami, umożliwiającej obsługę poza siedzibą urzędu. Interesuje go, czy takie rozwiązanie było analizowane, jakie są możliwości, ograniczenia i zakres spraw możliwych do realizacji w tej formule.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola nie prowadzi obecnie odrębnej usługi „Mobilny Urzędnik”. Wskazuje na istniejące rozwiązania, takie jak usługi elektroniczne, kontakt przez Warszawa 19115 oraz obsługę niektórych spraw poza siedzibą na podstawie przepisów prawa. Ewentualne wprowadzenie takiej usługi wymagałoby analizy prawnych, organizacyjnych i finansowych możliwości, a także określenia zakresu spraw możliwych do realizacji. Propozycja została uznana za wartą dalszej analizy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
