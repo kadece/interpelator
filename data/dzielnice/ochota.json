@@ -9,7 +9,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-22",
 "slug": "gawrys-lukasz-zapytanie-nr-519",
-"updated": "2027-01-01T07:01:36",
+"updated": "2027-01-02T09:43:07+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/519+-+zapytanie_BIP.pdf/9e27fef5-a97a-1c9a-13b9-d8e5f25b9cb1?t=1797937241955",
 "pdf_pismo_nazwa": "519+-+zapytanie_BIP.pdf",
@@ -22,10 +22,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Rakowiecka",
+"numer": "14",
 "nazwa": "Park Szczęśliwicki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e29e4a2914ed",
 "lokalizacje": [
 {
@@ -33,7 +35,7 @@
 "lat": 52.205306,
 "lon": 20.959382,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -45,7 +47,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przyczyny spadku poziomu wody w gliniankach w parku Szczęśliwickim, monitorowanie jego stanu oraz ewentualne działania urzędu mające na celu zatrzymanie dalszego obniżania się poziomu wody i przywrócenie go do poprzedniego stanu.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -57,7 +62,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-22",
 "slug": "gawrys-ukasz-interpelacja-nr-518",
-"updated": "2027-01-01T07:01:30",
+"updated": "2027-01-02T09:43:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/518+-+interpelacja-+BIP.pdf/7fe42739-ddf6-0868-77b2-125b2f6309ba?t=1797936918133",
 "pdf_pismo_nazwa": "518+-+interpelacja-+BIP.pdf",
@@ -69,22 +74,36 @@
 "tresc": "Badljij eta\r\nch beta 32.024\r\n\r\nWICEPRZEWODNICZĄCA RADY\r\n\r\nA Nogi |EA M.ST. Ratcyfo-\r\nSida\r\n+ Radny Dzielnicy Ochota Miasta Stołecznego Warszawy\r\nul. Grójecka 17A. 02-021 Warszawa, tel. 22 443 96 01,22 443 96 14 Magdalena „„eukyła-\r\nochota.worQum.warszawa.pl. um.warszawa.pl, ochota.um.warszawa.pl\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY |\r\nSEKRETARIAT BURMISTRZA\r\n: DZIELNICY OCHOTA .\r\nŁukasz Gawryś j Warszawa, dnia 20.12.2026\r\nRadny Dzielnicy Ochota m.st. Warszawy 2026 -12- 22\r\nZnak sprawy: UD-V-WOR. 0003..GA: = otb. WPŁYNEŁO\r\nIWTEGt Ela CJA NL 5 1% Podpis/nr foc g:\r\nLiczba załączęj| Ś y\r\n\r\nPiotr Krasnodębski\r\nBurmistrz Dzielnicy Ochota\r\n\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\n| podpis u neu (6 16461 | 19lb Pani\r\n\r\npI Sylwii Mróz Przewodniczącej Rady\r\n\r\nDzielnicy Ochota m.st. Warszawy\r\n\r\nINTERPELACJA\r\n\r\nW sprawie: montażu wiaty na przystanku Plac Narutowicza 09\r\n\r\nOpis: Obecnie trwa remont placu Narutowicza polegający m.in. na przebudowie przystanku\r\ntramwajowych. Niestety zakres przewidzianych zmian nie przewiduje montażu wiaty na przystanku\r\ntramwajowych Plac Narutowicza 09. W efekcie mieszkańcy, na noworemontowanym placu, będą\r\ndalej mokli w oczekiwaniu na tramwaj linii 14 i 15.\r\n\r\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy o: podjęcie działań\r\nmających na celu montaż wiaty przystankowej na przystanku Plac Narutowicza 09, który zapewni\r\nkomfort pasażerom komunikacji miejskiej w tym miejscu\r\n\r\nPodpis Radnego\r\n\r\nPODPIS ZAUFANY\r\n\r\nŁUKASZ KAROL\r\nGAWRYS\r\n\r\n20.12.2026 21:06:09 GMT+1\r\nDokument podpisany elektronicznie\r\npodpisem zaufanym",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Gabriela Narutowicza",
-"numer": "09"
+"rodzaj": "obiekt",
+"ulica": "Plac Narutowicza",
+"numer": "09",
+"nazwa": "przystanek tramwajowy Plac Narutowicza 09"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ce9160f6272d",
-"lokalizacje": [],
-"lokalizacja_problemy": [
-"ulica Gabriela Narutowicza nie leży w Warszawie"
+"lokalizacje": [
+{
+"nazwa": "Plac Narutowicza 09",
+"lat": 52.21887,
+"lon": 20.984711,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
 ],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "nierozpoznane",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Ochota"
+],
+"obszary": [
+"Ochota"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań mających na celu montaż wiaty przystankowej na przystanku Plac Narutowicza 09, gdyż obecny remont placu nie przewiduje tej inwestycji, co utrudnia oczekiwanie na tramwaj mieszkańcom.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zarządu Transportu Miejskiego w celu rozpatrzenia możliwości montażu wiaty.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -96,7 +115,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "mroz-sylwia-zapytanie-nr-517",
-"updated": "2027-01-01T07:06:16",
+"updated": "2027-01-02T09:46:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/517+-+zapytanie.pdf/d1ef6c96-8b8b-0396-f907-dbc261086751?t=1797599437151",
 "pdf_pismo_nazwa": "517+-+zapytanie.pdf",
@@ -108,58 +127,26 @@
 "tresc": "k<4\r\n\r\njo Przewodnicząca Rady Dzielnicy Ochota Miasta Stołecznego Warszawy\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 13, 22443 96 14\r\n\r\nochota.worQum.warszawa.pl, ur: ta.um.warszawa.pl\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\n\r\nSEKRETARIAT BURMISTRZA |\r\nDZIELNICY OCHOTA i\r\n\r\nWarszawa, 16.12.2026 r.\r\nSylwia Mróz\r\nPrzewodnicząca Rady Dzielnicy Ochota m.st Marsz\r\nZnak sprawy: UD-V-WOR.0003.:.8..:... op\r\n\r\nZAPUTĄWIE:\r\n\r\nICY OCHOTA\r\n\r\n| WYD LA DZIELNICY OCHOTA Fan\r\n\r\ni Piotr Krasnodębski\r\n\r\n| -19— Burmistrz Dzielnicy Ochota\r\n| 2026 -12 I I m.st. Warszawy\r\n\r\n'ERPELACJA / ZAPYTANIE1\r\n\r\nW sprawie: zapewnienia pacjentkom i pacjentom diet wegańskich w szpitalach na terenie m.st. Warszawy\r\n\r\nOpis: zwracam się zapytaniami dotyczącymi realizacjj obowiązku zapewnienia pacjentkom i pacjentom\r\nhospitalizowanym w szpitalach na terenie m.st. Warszawy odpowiedniego wyżywienia uwzględniającego ich\r\npotrzeby zdrowotne, a także przekonania religijne i światopoglądowe, w szczególności poprzez zapewnienie\r\nmożliwości korzystania z diety wegańskiej.\r\n\r\nZgodnie z rozporządzeniem Ministra Zdrowia z dnia 12 grudnia 2025 r. w sprawie standardu\r\norganizacyjnego żywienia zbiorowego w podmiocie leczniczym (Dz.U. 2025 poz. 1780) - dieta powinna\r\nuwzględniać również preferencje pacjentki/pacjenta dotyczące eliminacji produktów pochodzenia zwierzęcego,\r\nwynikające z jego przekonań religijnych lub światopoglądu, jeżeli nie stoją temu na przeszkodzie względy\r\nzdrowotne. Jak opisuje artykuł Bezpieczna Żywność — dieta roślinna w szpitalu (https://bezpiecznazywnosc.or\r\n2026/12/15/dieta-roslinna-w-szpitalu-prawa-pacjenta-nfz/) termin dostosowania placówek do nowych\r\nwymagań upłynął 1 września 2026 r.\r\n\r\nDieta wegańska została wyodrębniona w oficjalnej nomenklaturze Ministerstwa Zdrowia:\r\n- D04 dla osób dorosłych,\r\n\r\n- - 004 dla kobiet w ciąży i karmiących,\r\n\r\n- - P04 dla dzieci i młodzieży.\r\n\r\nW związku z powyższym zasadne jest sprawdzenie, czy warszawskie szpitale prawidłowo realizują\r\nobowiązujące przepisy i czy pacjentki i pacjenci mają rzeczywistą możliwość korzystania z tego rodzaju żywienia.\r\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy:\r\n\r\n1. W ilu szpitalach działających na terenie m.st. Warszawy zapewniana jest obecnie dieta wegańska?\r\n\r\n2. Czy wszystkie szpitale, których podmiotem tworzącym lub właścicielem jest m.st. Warszawa, wdrożyły\r\nstandardy żywienia określone w rozporządzeniu Ministra Zdrowia?\r\n\r\n3. Czy szpitale posiadają opracowane przez dietetyczki/dietetyków, odpowiednio zbilansowane jadłospisy\r\nwegańskie?\r\n\r\n4.Czy pacjentki/pacjenci są informowani podczas przyjęcia do szpitala o możliwości zgłoszenia potrzeby\r\nstosowania diety wegańskiej?\r\n\r\n5.W jaki sposób pacjentka/pacjent może zgłosić potrzebę stosowania diety wynikającej z przekonań\r\nświatopoglądowych i czy obowiązują w tym zakresie jednolite procedury?\r\n\r\n6. Czy zdarzają się przypadki odmowy zapewnienia diety wegańskiej z przyczyn organizacyjnych lub\r\nekonomicznych? Jeśli tak, jakie działania podejmują szpitale w takich sytuacjach?\r\n\r\n1 Niepotrzebne skreślić\r\n\n\n7.Czy w umowach zawieranych z firmami cateringowymi uwzględniono obowiązek zapewnienia\r\npełnowartościowych posiłków wegańskich?\r\n\r\n8. Czy na terenie m.st. Warszawy monitoruje się realizację obowiązujących standardów żywienia w podległych\r\nmu placówkach medycznych?\r\n\r\n9. Czy przeprowadzano kontrole dotyczące dostępności i jakości diet roślinnych w szpitalach w stolicy? Jeśli tak,\r\nproszę o przedstawienie ich wyników.\r\n\r\n10.Czy planowane jest wprowadzenie jednolitych standardów informowania pacjentek/pacjentów o\r\nprzysługujących im możliwościach wyboru diety?\r\n\r\nPobyt w szpitalu nie powinien oznaczać konieczności rezygnacji z przekonań religijnych, etycznych czy\r\nświatopoglądowych. Dieta wegańska powinna być przygotowywana zgodnie z zasadami prawidłowego żywienia,\r\npod nadzorem dietetyka i z uwzględnieniem indywidualnego stanu zdrowia pacjenta.\r\n\r\nZapewnienie odpowiedniego wyżywienia jest integralną częścią świadczenia zdrowotnego. Poszanowanie\r\nwyborów żywieniowych pacjentek i pacjentów stanowi również element godnego i podmiotowego traktowania\r\nosób hospitalizowanych.\r\n\r\nUprzejmie proszę, żeby warszawskie szpitale nie tylko formalnie spełniały obowiązujące przepisy, ale\r\nprzede wszystkim rzeczywiście realizowały prawa pacjentek i pacjentów.\r\n\r\nPODPIS ZAUFANY\r\n\r\nSYLWIA\r\nMRÓZ\r\n\r\n16.12.2026 16:13:05 GMT+1\r\nDokument podpisany elektronicznie\r\npodpisem zaufanym\r\n\r\nPodpis Przewodniczącej",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Szpital Praski"
+"rodzaj": "dzielnica",
+"nazwa": "Ochota"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3080242c9bb9",
-"lokalizacje": [
-{
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Szpital Praski",
-"lat": 52.250943,
-"lon": 21.028789,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Ochota",
-"Praga-Północ",
-"Śródmieście"
+"dzielnice_tekst": [
+"Ochota"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Ochota",
-"Praga-Północ",
-"Śródmieście"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Ochota pyta o zapewnienie pacjentkom i pacjentom diet wegańskich w warszawskich szpitalach, w tym o liczbę placówek oferujących takie diety, wdrożenie standardów żywienia, procedury zgłaszania potrzeb oraz monitorowanie realizacji przepisów.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Ochota przekazuje zapytanie do Biura Zdrowia i Spraw Społecznych m.st. Warszawy, które odpowiada za koordynację standardów żywienia w szpitalach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -171,7 +158,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-29",
 "slug": "mroz-sylwia-zapytanie-nr-516",
-"updated": "2027-01-01T07:06:36",
+"updated": "2027-01-02T09:46:09+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/516+-+zapytanie.pdf/8c074df0-8a29-3f34-89ae-0b1c0a6fc216?t=1797597671259",
 "pdf_pismo_nazwa": "516+-+zapytanie.pdf",
@@ -188,56 +175,26 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 01, faks 22 32547 00\r\nochota.sskretariatQum.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWa rszawą, Jgrudnia 2026 r.\r\n\r\nPani\r\n\r\nMarta Jakubiak\r\nDyrektor Biura Pomocy\r\ni Projektów Społecznych\r\nUrzędu m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na zapytanie nr 516\r\n\r\nCUDO = R>yrellde\r\n\r\nw załączeniu przesyłam zapytanie Pani Sylwii Mróz Przewodniczącej Rady Dzielnicy Ochota\r\nm.st. Warszawy w sprawie zwiększenia dostępności profilaktyki HIV i innych zakażeń przenoszonych\r\n\r\ndrogą płciową, edukacji zdrowotnej oraz przeciwdziałania stygmatyzacji osób żyjących z HIV\r\nna terenie m.st. Warszawy.\r\n\r\nUprzejmie proszę o przygotowanie odpowiedzi zgodnie z procedurą odpowiadania na interpelacje\r\ni zapytania radnych dzielnic m.st. Warszawy i przesłanie jej drogą elektroniczną na adres\r\n\r\nochota.wszQ©um.warszawa.pl. Jednocześnie informuję, że pismo zostało przekazane wyłącznie drogą\r\nelektroniczną.\r\n\r\nOsoba do kontaktu: Agnieszka Wołk-Pomaska, awolkQum.warszawa.pl, telefon 22 443 98 73, Olga\r\nSyska, osyskaQ©um.warszawa.pl, telefon 22 443 98 72.\r\n\r\n*\r\n+\r\nBURĄUSTRZ\r\nDZIELNICY OCH 24. WARSZAWY\r\n\r\nPiotr Krasnodębski\r\n\r\nDo wiadomości:\r\n1. Wydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy\r\n2. Pani Sylwia Mróz Przewodnicząca Rady Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Nowy Świat"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "obszar",
+"nazwa": "Ochota"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8318266200d9",
-"lokalizacje": [
-{
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Nowy Świat",
-"lat": 52.23307,
-"lon": 21.019576,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Ochota",
-"Śródmieście"
+"dzielnice_tekst": [
+"Ochota"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Ochota",
-"Śródmieście"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o działania profilaktyczne dotyczące HIV i AIDS realizowane na terenie Warszawy, w tym dzielnicy Ochota, oraz o dostępność bezpłatnych i anonimowych testów. Interesuje się także planami uruchomienia lokalnych akcji testowania, współpracą z organizacjami pozarządowymi, edukacją w szkołach i kampaniami przeciwdziałającymi stygmatyzacji osób żyjących z HIV.",
+"podsumowanie_odpowiedz": "Zostało przekazane do Biura Pomocy i Projektów Społecznych Urzędu m.st. Warszawy w celu przygotowania odpowiedzi zgodnie z procedurą.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -249,7 +206,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "mroz-sylwia-zapytanie-nr-515",
-"updated": "2027-01-01T07:06:50",
+"updated": "2027-01-02T09:46:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/515+-+zapytanie.pdf/a2f00f8d-45ac-c81b-732f-96dfa1171ea9?t=1797597000313",
 "pdf_pismo_nazwa": "515+-+zapytanie.pdf",
@@ -261,49 +218,26 @@
 "tresc": "+\r\n\r\nno\r\n\r\nja Przewodnicząca Rady Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 13, 22 443 96 14\r\nochota.worQum.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\n\r\nSEKRETARIAT BURMISTRZA\r\nDZIELNICY OCHOTA Warszawa, 16.12.2026 r.\r\n\r\nSylwia Mróz\r\nPrzewodnicząca Rady Dzielnicy Ochota m.$t. Warszawył026 -|2> | 1\r\nZnak sprawy: UD-V-WOR.0003...\r\n\r\nZAPYTARGENNIO zAwłPodłi\r\n| WYDZIAŁ OBSŁUGI RA NICY OcHdjąść s\r\n| Piotr Krasnodębski\r\n| 2026 -12- i 7 Burmistrz Dzielnicy Ochota\r\n| m.st. Warszawy\r\n\r\n| =\" Oy TEZA / ZAPYTANIE:\r\n\r\nW sprawie: wprowadzenia świątecznych iluminacji zaprojektowanych przez dzieci z przedszkoli i szkół w\r\ndzielnicy Ochota m.st. Warszawy\r\n\r\nOpis: zwracam się z propozycją realizacji na terenie mojej Ochota wyjątkowej inicjatywy angażującej najmłodsze\r\nmieszkanki i mieszkańców w tworzenie świątecznej przestrzeni publicznej. Jak opisuje miesięcznik Zwierciadło\r\nna instagramie w dniu 9 grudnia 2026 roku „Praga ozdobiła jedną z dzielnic dekoracjami zaprojektowanymi\r\nprzez dzieci”.\r\n\r\nInspiracją tego projektu zrealizowanego na praskim Źiżkovie były pomysły dzieci z miejscowych\r\nprzedszkoli, narysowały świąteczne ozdoby, a dzielnica zamieniła ich rysunki w dekoracje przypominające neony.\r\nSpośród nadesłanych prac mieszkanki i mieszkańcy wybrali swoje ulubione projekty, które następnie zostały\r\nprzekształcone w świetlne dekoracje LED, zachowujące oryginalny, dziecięcy charakter 12. rysunków.\r\n\r\nUważam, że podobna inicjatywa mogłaby zostać zrealizowana również na Ochocie, tworząc\r\nniepowtarzalną atmosferę świąteczną i wzmacniając poczucie wspólnoty lokalnej.\r\n\r\nByłby to również piękny sposób na pokazanie dzieciom, że ich pomysły, kreatywność i wyobraźnia mają realny\r\nwpływ na wygląd najbliższego otoczenia.\r\n\r\nW powyższej sprawie zwracam się do Zarządu Dzielnicy Ochota m.st. Warszawy:\r\n\r\n1.Czy Zarząd Dzielnicy Ochota rozważy realizację podobnego projektu świątecznych iluminacji\r\nzaprojektowanych przez dzieci z ochockich przedszkoli i szkół?\r\n\r\n2. Czy możliwe jest zaproszenie placówek oświatowo-wychowawczych do udziału w konkursie na projekty\r\nświątecznych dekoracji?\r\n\r\n3. Czy Zarząd rozważy przeprowadzenie głosowania wśród mieszkanek i mieszkańców, którzy mogliby wybrać\r\nnajciekawsze dziecięce projekty?\r\n\r\n4. Czy wybrane prace mogłyby zostać przekształcone w przestrzenne iluminacje LED i zamontowane na ulicach,\r\nplacach lub skwerach Ochoty?\r\n\r\n5. Czy możliwe jest zabezpieczenie środków finansowych na realizację takiego przedsięwzięcia w budżecie\r\ndzielnicy na 2027 rok?\r\n\r\n6. Czy Zarząd widzi możliwość nawiązania współpracy z lokalnymi przedsiębiorczyniami/przedsiębiorcami lub\r\nsponsorkami/sponsorami w celu współfinansowania projektu?\r\n\r\n7. W jakich lokalizacjach na Ochocie mogłyby zostać zamontowane takie dekoracje?\r\n\r\n1 Niepotrzebne skreślić\r\n\n\nPrzestrzeń publiczna powinna być tworzona z myślą o potrzebach i oczekiwaniach mieszkanek i\r\nmieszkańców, ale przy ich aktywnym udziale. Szczególnie ważne jest włączanie dzieci w inicjatywy lokalne, które\r\nrozwijają kreatywność, poczucie sprawczości i przywiązanie do miejsca zamieszkania.\r\n\r\nProjekt dziecięcych iluminacji byłby nie tylko atrakcyjnym elementem świątecznego wystroju Ochoty, ale\r\nrównież przykładem wartościowej współpracy samorządu, placówek oświatowo-wychowawczych, rodziców i\r\nmieszanek i mieszkańców.\r\n\r\nChciałabym, żeby moja Ochota również mogła pochwalić się świątecznymi dekoracjami, których autorkami/\r\nautorami będą jej najmłodsze mieszkanki i mieszkańcy naszej dzielnicy.\r\n\r\nTo niewielka inicjatywa, może przynieść wiele radości i stać się piękną, lokalną tradycją pod honorowym\r\npatronatem burmistrza Pana Piotra Krasnodębskiego.\r\n\r\nZdjęcia Martin Divisek PAP w miesięczniku Zwierciadło zamieszczone na Instagramie\r\n\r\nnum ZWierciadlo_miesiecznik —\r\n2 Auni - Twinkling Lights (Reimagined)\r\n\r\nzwierciadło\r\n\r\ndekoracjami\r\nprzez dzieci\r\n\r\nO sose Q8 © 157 A)\r\n©' D sylwiamroz i inni użytkownicy lubią to\r\n. zwierciadlo_miesiecznik To wydaje się tak niewia! pygodna, że\r\nwładze musiały potwierdzać, że to nie fake news. Żiżkow, jedna\r\nQ 8069 Qs3 © 157 PY |x| z dzielnie Pragi, ozdobiła w tym roku wice świątecznymi\r\nktóre zostały z:\r\n\r\n©5 2 syiwiamroz i inni użytkownicy lubią to rysunków dzieci To inicjatywa burmistrza dzielnicy, Który\r\n\r\nzwierciadło_miesiecznik To wydaje się tak niewiarygodne, że\r\nwładze musiały potwierdzać, że to nie fake news. Żiżkov, jedna\r\nz dzielnic Pragi, ozdobiła w tym roku ulice świątecznymi\r\nktóre zostały zapr na\r\n/sunków dzieci. To inicjatywa burmistrza dzielnicy, który\r\n\r\nzaprosił lokalne przedszkola do nadsyłania prac dzieci. 12 prac,\r\n\r\nwybranych przez mieszkańców w głosowaniu, zostały\r\n\r\nzaprosił lokalne przedszkoła do nadsyłania prac dzieci. 12 prac,\r\nwybranych przez mieszkańców w głosowaniu, zostały\r\nzamienione w uliczne dekoracje ze światłami LED z\r\n\r\ni ystkich dziecięcych proporcji, ych linii\r\n\r\ndetali.\r\n\r\nPODPIS ZAUFANY\r\n16.12.2026 16:10:29 GMT+1\r\nDokument podpisany elektronicznie\r\npodpisem zaufanym\r\n\r\nPodpis Przewodniczącej",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Światowa"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "dzielnica",
+"nazwa": "Ochota"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7aed9f861382",
-"lokalizacje": [
-{
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Ochota",
-"Śródmieście"
+"dzielnice_tekst": [
+"Ochota"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Ochota",
-"Śródmieście"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o rozważenie realizacji projektu świątecznych iluminacji zaprojektowanych przez dzieci z ochockich przedszkoli i szkół, wzorowanego na podobnej inicjatywie z Pragi. Prosi o ocenę możliwości organizacji konkursu dla placówek oświatowych, przeprowadzenia głosowania mieszkańców, montażu wybranych prac jako iluminacji LED w przestrzeni publicznej oraz zabezpieczenia środków finansowych w budżecie dzielnicy na 2027 rok.",
+"podsumowanie_odpowiedz": "Burmistrz dzielnicy informuje, że projekt wymaga analizy pod względem organizacyjnym, finansowym i technicznym. Zapewnia, że wnioski zostaną przekazane do odpowiednich komórek urzędu w celu oceny możliwości realizacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -366,7 +300,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-22",
 "slug": "wojciechowski-krzysztof-interpelacja-nr-514",
-"updated": "2027-01-01T07:07:17",
+"updated": "2027-01-02T09:46:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/514+-+interpelacja.pdf/9c06296d-3134-b703-fa42-7ae0f4b7ee61?t=1797336073633",
 "pdf_pismo_nazwa": "514+-+interpelacja.pdf",
@@ -384,10 +318,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Stefana Bobrowskiego"
+"ulica": "Bobrowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f713e505de71",
 "lokalizacje": [
 {
@@ -395,7 +329,7 @@
 "lat": 52.208482,
 "lon": 20.970542,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -407,7 +341,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przyczyny stałego oblodzenia ul. Bobrowskiego, które utrudnia przechodzenie pieszym, zwłaszcza w okolicy przedszkola, oraz o działania podjęte przez służby.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że ul. Bobrowskiego objęta jest zimowym utrzymaniem dróg. W ramach prowadzonych akcji posypano jezdnię i usunięto oblodzenie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2633,7 +2570,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "gawrys-lukasz-interpelacja-nr-477",
-"updated": "2026-12-20T08:11:40",
+"updated": "2027-01-02T09:51:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+477.pdf/3607d644-fe6b-4c3a-3921-3a8824014bca?t=1791291984880",
 "pdf_pismo_nazwa": "Interpelacja+nr+477.pdf",
@@ -2650,44 +2587,24 @@
 "tresc_odpowiedzi": "Só\r\nje Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A, 02-021 Warszawa. tel. 22 443 96 01,faks 22 325 47 00\r\nochota.sekretariatQum.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa,/Opaździernika 2026 r.\r\nZnak sprawy: UD-V-WOR.0003.20.2026\r\n\r\nPan\r\nŁukasz Gawryś\r\n2026 -10- 20 I | Radny Dzielnicy Ochota\r\nDĄ | m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 477\r\n\r\nodpowiadając na Pana interpelację w sprawie naprawy urządzeń i przeglądu placu zabaw na placu\r\nBaśniowym informuję, że Zakład Gospodarowania Nieruchomościami m.st. Warszawy w Dzielnicy\r\nOchota wyjaśnił, że naprawy uszkodzonych elementów realizowane są na bieżąco niezwłocznie\r\n\r\npo zgłoszeniu lub wykonanym przeglądzie przez pracowników ZGN Ochota. Plac zabaw zbudowany\r\nz elementów drewnianych funkcjonuje już kilka lat i coraz częściej uszkodzeniu ulegają zmurszałe\r\nod czynników pogodowych elementy. Sprawa uszkodzonej pompy wodnej dla dzieci znana jest\r\n\r\nod dłuższego czasu. Podjęte kilkukrotne próby znalezienia sprzedawcy takiej pomy oraz jej wymiany\r\nnie przyniosły rezultat, takiego modelu brakuje na rynku. ZGN Ochota będzie prowadził dalsze\r\ndziałania w znalezieniu podobnego modelu, który będzie można wymienić. Informuję również,\r\n\r\nże montaż brakującego hamaka zostanie zrealizowany do końca listopada. Zostanie również\r\nzwrócona uwaga na regularne sprzątanie placu zabaw.\r\n\r\nBI RZ\r\nDZIELNICY r ST)\r\n\r\nPiotr Krasnodębski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Baśniowa"
+"rodzaj": "obiekt",
+"nazwa": "Plac Baśniowy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "24f143b597ce",
-"lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Baśniowa",
-"lat": 52.21404,
-"lon": 20.977705,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Plac Baśniowy"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Ochota",
-"Wawer"
-],
-"obszary": [
-"Ochota",
-"Wawer"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań w sprawie naprawy urządzeń i przeglądu placu zabaw na placu Baśniowym, w tym naprawy pompy wodnej, montażu brakującego hamaka, przeglądu i naprawy drewnianych elementów oraz wprowadzenia regularnego sprzątania.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że naprawy uszkodzonych elementów realizowane są na bieżąco po zgłoszeniu lub przeglądzie. ZGN Ochota prowadzi dalsze działania w celu znalezienia modelu pompy do wymiany. Montaż brakującego hamaka zaplanowano do końca listopada, a zwrócono uwagę na regularne sprzątanie placu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2699,7 +2616,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "jonczyk-jerzy-interpelacja-nr-476",
-"updated": "2026-12-20T08:39:39",
+"updated": "2027-01-02T09:59:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+476.pdf/29f3ced1-0d89-b2f8-d19f-0e5f1639c199?t=1790330984454",
 "pdf_pismo_nazwa": "Interpelacja+nr+476.pdf",
@@ -2716,31 +2633,19 @@
 "tresc_odpowiedzi": "+\r\n\r\nzz\r\n\r\nja Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 01, faks 2232547 00\r\nochota.sekretariatQ©um.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa,O9 października 2026 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.19.2026\r\nCY OCHOT. Pan\r\n| Jerzy Jończyk\r\n2026 -10- 03 | | Radny Dzielnicy\r\n| Ochota m.st. Warszawy\r\n\r\nw sprawie: odpowiedzi na interpelację nr 476\r\n\r\nSian Tone. Pendle\r\n\r\nodpowiadając na Pana interpelację w sprawie zatkanych studzienek odpływowych, informuję,\r\n\r\nże zlecono wykonawcy oczyszczenie wszystkich ulic zarządzanych przez Dzielnicę Ochota (w tym\r\nna Starej Ochocie), z uwzględnieniem oczyszczania kratek ściekowych studzienek odpływowych.\r\nPo odbiorze prac zostanie zlecony kolejny cykl oczyszczania.\r\n\r\nBURMISTRZ\r\n\r\nDZIELNICY OCHQ „ST. WARSZAWY\r\n\r\nPiatr Kraśnadębski\r\nDo wiadomości:\r\n\r\n1. Wydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "obszar",
+"nazwa": "Stara Ochota"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6c27c2081e97",
 "lokalizacje": [
 {
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Stara Ochota",
+"lat": 52.217759,
+"lon": 20.975247,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2748,13 +2653,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
-"Wawer"
+"Ochota"
 ],
 "obszary": [
-"Ochota",
-"Wawer"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie niezwłocznych działań w celu oczyszczenia zatkanych studzienek odpływowych na ulicach zarządzanych przez Dzielnicę, które po deszczach powodują zalania jezdni i utrudnienia w ruchu.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że zlecono wykonawcy oczyszczenie wszystkich ulic oraz kratek ściekowych studzienek odpływowych. Po odbiorze prac zaplanowano kolejny cykl oczyszczania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2766,7 +2672,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "jonczyk-jerzy-interpelacja-nr-475",
-"updated": "2026-12-20T08:39:48",
+"updated": "2027-01-02T09:59:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+475.pdf/bf5d3b94-27d5-2a4f-ea57-fe05d52faa66?t=1790330785078",
 "pdf_pismo_nazwa": "Interpelacja+nr+475.pdf",
@@ -2784,23 +2690,13 @@
 "tresc_odpowiedzi": "Warszawa, 12 października 2026 r.\nZnak sprawy: UD-V-WOR.0003.18.2026\nPan\nJerzy Jończyk\nRadny Dzielnicy Ochota\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelacje nr 475\nodpowiadając na Pana interpelację w sprawie odgrodzenia fragmentu ogólnodostępnego terenu SKRY, w załączeniu przesyłam odpowiedź przygotowaną przez Stołeczne Centrum Sportu Aktywna Warszawa.\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Grójecka"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Świętej Marii Magdaleny"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Stołeczne Centrum Sportu AKTYWNA WARSZAWA"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Centrum sportowe"
+"ulica": "Grójecka",
+"numer": "172",
+"nazwa": "SKRY (Stadion Lekkoatletyczny im. Wiesława Maniaka)"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "01aa95522a48",
 "lokalizacje": [
 {
@@ -2808,28 +2704,7 @@
 "lat": 52.210561,
 "lon": 20.975856,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Świętej Marii Magdaleny",
-"lat": 52.297935,
-"lon": 21.017327,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Stołeczne Centrum Sportu AKTYWNA WARSZAWA",
-"lat": 52.225673,
-"lon": 21.035249,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Centrum sportowe",
-"lat": 52.187954,
-"lon": 20.960934,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2837,13 +2712,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
-"Włochy"
+"Ochota"
 ],
 "obszary": [
-"Śródmieście",
-"Włochy"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przyczynę tymczasowego odgrodzenia części terenu SKRY taśmą foliową i tabliczkami zakazującymi wstępu do sektora rzutów lekkoatletycznych. Prosi o informację, czy przebywanie w pobliżu jest niebezpieczne, oraz o trwałe i estetyczne wygrodzenie terenu, jeśli jest to konieczne. Wnioskuje także o wymianę uschniętych drzew posadzonych w ramach modernizacji i o przekazanie podstawy prawnej regulaminu terenu, zakazującego grillowania i wyprowadzania psów bez smyczy.",
+"podsumowanie_odpowiedz": "Urząd przekazał odpowiedź przygotowaną przez Stołeczne Centrum Sportu Aktywna Warszawa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2855,7 +2731,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-08",
 "slug": "kallaur-urszula-interpelacja-nr-474",
-"updated": "2026-12-20T08:50:08",
+"updated": "2027-01-02T10:03:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+474.pdf/3ba3fffa-2d8c-3f88-ccd6-7867d34da6c9?t=1790158353112",
 "pdf_pismo_nazwa": "Interpelacja+nr+474.pdf",
@@ -2873,67 +2749,25 @@
 "tresc_odpowiedzi": "Warszawa, 7 października 2026 r.\nZnak sprawy: UD-V-WOR.0003.17.2026 (474)\nPani\nUrszula Kałłaur\nRadna Dzielnicy Ochota\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelacje nr 474\nodpowiadając na Pani interpelacje w sprawie dostosowania skweru pomiędzy ulicami Pasteura i Grójecką do potrzeb osób z ograniczeniami w poruszaniu się informuję, co następuje. Modernizacja podwórka została zrealizowana na podstawie zleconego projektu obejmującego modernizację chodników, dróg dojazdowych i przebudowę muru oporowego wykonanego przez Biuro Projektowe Studio Budowlane ‘UNITY” S.C. mgr inż. Leszek Tischner. Zrealizowany projekt zapewnia dojście i dojazd dla osób z ograniczeniami w poruszaniu się od strony ul. Pasteura 6. Ze względów technicznych dokumentacja projektowa nie przewidywała pochylni od strony ul. Grójeckiej. Maksymalne nachylenie pochylni dla osób niepełnosprawnych zależy od różnicy wysokości, a ta przekracza 50 cm. W takim przypadku dopuszczalne nachylenie (spadek) na terenie zewnętrznym wynosi 6 %. Nachylenie 6 % oznacza, że rampa obniża się o 6 cm na każdym metrze długości. Biorąc pod uwagę ukształtowanie terenu, wąski odcinek pieszo jezdny nie pozwoliło to projektantowi zaprojektować ramp od strony ul. Grójeckiej. Jednocześnie informuję, że do końca października 2026 r. ZGN w Dzielnicy Ochota m.st. Warszawy dokona przy udziale wykonawcy przeglądu nawierzchni kostki pod względem sprawdzenia zgłaszanych nierówności.\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Pasteura",
-"numer": "6a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Ludwika Pasteura"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Grójecka"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "skrzyzowanie",
+"ulica": "Pasteura",
+"ulica2": "Grójecka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "23b675870501",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Pasteura 6a",
-"lat": 52.214729,
-"lon": 20.981161,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Ludwika Pasteura",
-"lat": 52.213208,
-"lon": 20.982153,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Grójecka",
-"lat": 52.210561,
-"lon": 20.975856,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Ludwika Pasteura / Grójecka"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Ochota",
-"Śródmieście"
-],
-"obszary": [
-"Ochota",
-"Śródmieście"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca uwagę na pogorszenie dostępności architektonicznej skweru pomiędzy ulicami Pasteura i Grójecką dla osób z ograniczeniami w poruszaniu się po remoncie. Wskazuje na brak podjazdów dla wózków oraz nierówności terenu stwarzające ryzyko potknięcia się.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że dojście i dojazd dla osób z ograniczeniami w poruszaniu się zapewniono od strony ul. Pasteura 6. Dokumentacja projektowa nie przewidywała pochylni od strony ul. Grójeckiej ze względu na ukształtowanie terenu. Do końca października 2026 r. ZGN dokona przeglądu nawierzchni kostki pod względem nierówności.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2945,7 +2779,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "kallaur-urszula-interpelacja-nr-473",
-"updated": "2026-12-20T08:50:27",
+"updated": "2027-01-02T10:03:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+473.pdf/faeee461-25a4-61fd-66ae-92c17b89c7fa?t=1790158148210",
 "pdf_pismo_nazwa": "Interpelacja+nr+473.pdf",
@@ -2963,43 +2797,57 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Wiślicka",
+"numer": "7",
+"nazwa": "Siłownia DZiK"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Silva Sport"
+"nazwa": "Park im. Zasława Malickiego"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Stary Rakowiec"
+},
+{
+"rodzaj": "ulica",
+"nazwa": "Skry"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "664c76371fb9",
 "lokalizacje": [
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Wiślicka 7",
+"lat": 52.203819,
+"lon": 20.976049,
+"precyzja": "adres",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Silva Sport",
-"lat": 52.125423,
-"lon": 21.021086,
+"nazwa": "Park Zasława Malickiego",
+"lat": 52.203564,
+"lon": 20.979057,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Stary Rakowiec",
+"wzmianka bez miejsca"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
-"Ursynów"
+"Ochota"
 ],
 "obszary": [
-"Śródmieście",
-"Ursynów"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o możliwość przeniesienia siłowni DZiK z parku im. Zasława Malickiego ze względu na uciążliwy hałas generowany przez obiekt, który sąsiaduje z budynkami mieszkalnymi. Interesuje ją, czy Aktywna Warszawa wyraziła zgodę na przeniesienie siłowni na teren Skry, jakie są alternatywne lokalizacje, kiedy siłownia przestanie funkcjonować w obecnym miejscu oraz czy inwestycja została zrealizowana na podstawie pozwolenia na budowę i czy uzgodniono ją z konserwatorem zabytków.",
+"podsumowanie_odpowiedz": "Aktywna Warszawa nie wyraziła zgody na przeniesienie siłowni na teren Skry. Rozważane są inne lokalizacje na terenie dzielnicy. Na chwilę obecną brak jest informacji dotyczących terminu zaprzestania funkcjonowania siłowni w obecnej lokalizacji. Siłownia została wybudowana na podstawie zgłoszenia robót budowlanych, a inwestycja nie wymagała uzgodnień z konserwatorem zabytków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3011,7 +2859,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-28",
 "slug": "domeradzka-magdalena-interpelacja-nr-472",
-"updated": "2026-12-20T08:57:44",
+"updated": "2027-01-02T10:04:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+472.pdf/20dac1ce-d5cc-ab18-f10f-1b1ea4570365?t=1790158045578",
 "pdf_pismo_nazwa": "Interpelacja+nr+472.pdf",
@@ -3028,31 +2876,20 @@
 "tresc_odpowiedzi": "Sa\r\ne Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A.02-021 Warszawa. tel. 22 443 96 01.faks 22 3254700\r\nochota.sekretoriatQum.warszowa.pl. um.warszawa.pl. ochota.um.warszawa.pl\r\n\r\nWarszawa, 2.5 września 2026 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.15.2026 (472)\r\n\r\nPani\r\nMagdalena Domeradzka\r\nRadna Dzielnicy\r\n\r\nOchota m.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na interpelację nr 472\r\nSL ANGANNND =\r\n\r\nodpowiadając na Pani interpelację w sprawie poprawy stanu infrastruktury oraz pielęgnacji zieleni\r\n\r\nw Parku Malickiego uprzejmie informuję o tym co następuje:\r\n\r\nAd. 1 Stan infrastruktury jest na bieżąco sprawdzany, uszkodzone elementy są zgłaszane wykonawcy\r\n\r\ndo naprawy\r\n\r\nAd. 2 Uzupełnienie oraz wymiana uszkodzonych elementów infrastruktury będzie wykonana po ich\r\n\r\nzakupie\r\n\r\nAd. 3 Oczyszczanie i malowanie tawek w parku Malickiego było przeprowadzone w ubiegłym roku.\r\nWidoczne graffiti są wynikiem aktu wandalizmu. Wydział Ochrony Środowiska zwracał\r\nsię niejednokrotnie do Straży Miejskiej z prośbą o większą ilość kontroli. Ponowne oczyszczanie\r\n\r\ni odmalowanie ławek zostanie wykonane\r\nAd. 4 Zostaną przeprowadzone prace pielęgnacyjne na rabatach i krzewach na terenie parku\r\n\r\nAd. 5 Teren jest na bieżąco monitorowany przez Wydział Ochrony Środowiska oraz wykonawców\r\nzy SMUONODUNC——\r\nDZIELNICY OCHOTA M.S\r\nFior Krasnodzh\r\n\r\nDo wiadomości:\r\n\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Malicka",
+"nazwa": "Park Malicki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b0d76583c0f4",
 "lokalizacje": [
 {
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Aleja Maliny",
+"lat": 52.27626,
+"lon": 21.161338,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3060,13 +2897,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
-"Śródmieście"
+"Rembertów"
 ],
 "obszary": [
-"Ochota",
-"Śródmieście"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o plany poprawy stanu infrastruktury i pielęgnacji zieleni w Parku Malickiego, w tym uzupełnienie brakujących koszy na śmieci, naprawę lub wymianę uszkodzonych ławek, usunięcie graffiti oraz pielęgnację rabat z krzewami ozdobnymi.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że stan infrastruktury jest monitorowany, uszkodzone elementy są zgłaszane do naprawy, a uzupełnienie wyposażenia nastąpi po zakupie. Oczyszczenie i odmalowanie ławek planowane jest po kolejnych aktach wandalizmu, a prace pielęgnacyjne na rabatach zostaną przeprowadzone. Teren jest objęty regularnym monitoringiem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3078,7 +2916,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-28",
 "slug": "domeradzka-magdalena-interpelacja-nr-471",
-"updated": "2026-12-20T08:58:13",
+"updated": "2027-01-02T10:05:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+471.pdf/dc6deff9-efa7-5590-1963-cfc49213fd75?t=1790157999993",
 "pdf_pismo_nazwa": "Interpelacja+nr+471.pdf",
@@ -3091,10 +2929,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Adolfa Pawińskiego"
+"ulica": "Pawińskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "927d66af292b",
 "lokalizacje": [
 {
@@ -3102,7 +2940,7 @@
 "lat": 52.206172,
 "lon": 20.977436,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3114,7 +2952,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o plany uzupełnienia brakującego chodnika po wschodniej stronie ul. Pawińskiego, który jest istotny dla bezpieczeństwa i komfortu pieszych, zwłaszcza w kontekście planowanej stacji metra Wiślicka.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3126,7 +2967,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "domeradzka-magdalena-interpelacja-nr-470",
-"updated": "2026-12-20T08:58:25",
+"updated": "2027-01-02T10:05:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+470.pdf/02c3cb4f-ac05-8158-d0d5-c16516288f57?t=1790157935109",
 "pdf_pismo_nazwa": "Interpelacja+nr+470.pdf",
@@ -3140,9 +2981,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Racławicka"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Ochota"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2a5a3d8f9690",
 "lokalizacje": [
 {
@@ -3150,19 +2995,25 @@
 "lat": 52.196673,
 "lon": 20.993722,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Ochota"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Mokotów"
 ],
 "obszary": [
-"Mokotów"
-]
+"Mokotów",
+"Ochota"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta, czy jednostki miejskie są świadome stanu nawierzchni tymczasowych parkingów przy ul. Racławickiej, które charakteryzują się licznymi ubytkami i nierównościami utrudniającymi bezpieczne korzystanie. Pyta, czy możliwe jest przeprowadzenie prac porządkowych polegających na wyrównaniu i utwardzeniu powierzchni parkingów do czasu realizacji planowanej rozbudowy ulicy.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że stan tymczasowych parkingów przy ul. Racławickiej został zgłoszony do odpowiednich jednostek miejskich. Planowane jest przeprowadzenie wizji lokalnej w celu oceny zakresu niezbędnych prac. Prace porządkowe, w tym wyrównanie terenu, zostaną podjęte w najbliższym możliwym terminie, z uwzględnieniem dostępnych środków i priorytetów inwestycyjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3174,7 +3025,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-28",
 "slug": "gawrys-lukasz-interpelacja-nr-469",
-"updated": "2026-12-20T09:28:30",
+"updated": "2027-01-02T10:14:05+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/469+-+BIP.pdf/fdc8fdb7-fa44-c41f-eeee-60ff0a03be95?t=1788944155705",
 "pdf_pismo_nazwa": "469+-+BIP.pdf",
@@ -3192,18 +3043,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Park Pięciu Sióstr"
+"nazwa": "Skatepark w parku Pięciu Sióstr"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5ab78cbc64e5",
 "lokalizacje": [
 {
-"nazwa": "Park Pięciu Sióstr",
-"lat": 52.216794,
-"lon": 20.966177,
+"nazwa": "Skatepark",
+"lat": 52.210439,
+"lon": 20.891067,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3211,11 +3062,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota"
+"Włochy"
 ],
 "obszary": [
-"Ochota"
-]
+"Włochy"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ochota wnioskuje o podjęcie działań mających na celu naprawę oświetlenia skateparku w parku Pięciu Sióstr oraz zabezpieczenie naprawionej instalacji przed dewastacją, która uniemożliwia jej funkcjonowanie od wiosny.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Ochota informuje, że awarie oświetlenia wynikają z powtarzających się aktów wandalizmu. Podejmowana jest kolejna próba naprawy, a wraz z wykonawcami i projektantami branży elektrycznej poszukiwane są skuteczne metody zabezpieczenia oświetlenia przed dewastacją.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3227,7 +3081,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "domeradzka-magdalena-nr-468",
-"updated": "2026-12-20T09:45:09",
+"updated": "2027-01-02T10:18:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/468+-+BIP.pdf/72f4cbd6-c599-a15d-8939-36f20af725b1?t=1788524907426",
 "pdf_pismo_nazwa": "468+-+BIP.pdf",
@@ -3244,31 +3098,53 @@
 "tresc_odpowiedzi": "O\r\n\r\nec\r\n\r\nfe\r\n\r\nBurmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\nul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 01, faks 22 32547 00\r\nochota.sekretariatQum.warszawa.pl. um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa$października 2026 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.6.0026 (468)\r\n\r\nDotyczy: interpelacji nr 468\r\n\r\nURZAD MIASTA STOŁECZNEGO WARSZAWY\r\nURZAD DZIELNICY OCHOTA ,\r\nWYDZIAŁ OBSŁUGI RADY DLA DZIELNICY OCHOTA Pani\r\n2026 -11- 0 3 Magdalena Domeradzka\r\nRadna Dzielnicy Ochota\r\nm.st. Warszawy\r\np LL EA\r\n\r\nodpowiadając na Pani interpelację dotyczącą wieloletnich i uciążliwych problemów związanych z\r\nhałasem oraz oświetleniem siłowni plenerowej WK DZIK w Parku Malickiego, informuję:\r\n\r\n1.\r\n\r\nZarząd Dzielnicy Ochota posiada dokumentację dotyczącą pomiarów hałasu w związanych z\r\nfunkcjonowaniem siłowni plenerowej WK Dzik. Szczegółowe sprawozdanie z badań pomiaru\r\nhałasu emitowanego do środowiska stanowią załącznik do pisma.\r\nZe względu na brak zmian uwarunkowań mogących mieć wpływ na zmianę poziomu hałasu\r\nbadania takie nie są planowane. Jednocześnie nie oznacza to bagatelizowania problemu\r\njakim dotknięci są Mieszkańcy okolicznych bloków. Podejmowanych jest szereg działań\r\nmających na celu zniwelowanie problemu, który pojawił się w związku z umiejscowieniem\r\nsiłowni w sąsiedztwie mieszkań.\r\nW celu ograniczenia uciążliwości związanych z funkcjonowaniem siłowni, od czerwca 2024\r\nroku podjęto następujące działania:\r\n— skierowano pisma do Policji oraz Straży Miejskiej z prośbą o zwiększenie\r\nczęstotliwości patroli w szczególności w porze nocnej,\r\n— _ wykonano badania pomiaru hałasu emitowanego przez użytkowanie plenerowej\r\nsiłowni,\r\n— _ przeprowadzono kontrolę pracy urządzeń przez osobę posiadającą uprawnienia w\r\ntym zakresie pod kątem prawidłowości działania urządzeń,\r\n— _ wystąpiono do Stołecznego Centrum Sportu Aktywna Warszawa z zapytaniem o\r\nmożliwość przeniesienia siłowni na teren Ośrodka Nowa Skra\r\n— _ podpisaliśmy umowę na wyciszenia obciążeń siłowni\r\nZ uwagi na występujący hałas pracy urządzeń, Wykonawca siłowni, który także montował\r\ndodatkowe elementy gumowe mające na celu wyciszenie urządzeń był wzywany do\r\nwykonania ponownego montażu odbojników w ramach prac gwarancyjnych.\r\nPo przeprowadzeniu kontroli pracy urządzeń wraz z Wykonawcą stwierdzono, że dokonane w\r\nroku 2023 r. wyciszenia są niewystarczające.\r\n\n\n5. Wydział Ochrony Środowiska zlecił wykonanie dodatkowych prac mających na celu\r\nwyciszenie obciążeń. Prace są obecnie realizowane.\r\n\r\n6. Możliwość ograniczenia godzinowego funkcjonowania siłowni jest możliwa wyłącznie po\r\nuchwaleniu przez Radę Miasta st. Warszawy regulaminów korzystania z parków.\r\n\r\nZarząd zwrócił się do Biura Ochrony Środowiska odpowiedzialnego za przygotowanie\r\nregulaminów o ich procedowanie.\r\n\r\n7. Oświetlenie zostanie wyłączone w godzinach nocnych. ,\r\n\r\nZarządcą siłowni jest Wydział Ochrony Środowiska dla Dzielnicy Ochota, który prowadzi\r\ndziałania opisane powyżej. Wielokrotnie były prowadzone bezpośrednie rozmowy z osobami\r\nćwiczącymi na siłowni, w których wskazywano na uciążliwości związane z hałasem podczas\r\nużytkowania obiektu.\r\n\r\n9. Jesteśmy w ciągłym kontakcie ze Strażą Miejską oraz Dzielnicowym. Wystosowano pisemne\r\nprośby o zwiększenie częstotliwości kontroli, w szczególności w godzinach nocnych.\r\n\r\n10. Prowadzone są rozmowy ze Stołecznym Centrum Sportu Aktywna Warszawa w zakresie\r\nmożliwości przeniesienia siłowni na teren Ośrodka Nowa Skra, gdyż nie ma możliwości\r\nprzeniesienia obiektu do innego parku.\r\n\r\n11. We wrześniu br. zostały rozpoczęte prace zmierzające do dodatkowego wyciszenia urządzeń.\r\n\r\nBUBMISTRZ\r\nDZIELNICY OGHOTA\"MYST. WARSZAWY\r\nA\r\n\r\nPlotr Krasnodębski\r\n\r\nDo wiadomości:\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy\r\n\r\nZałącznik:\r\n\r\n- Sprawozdanie z badań pomiaru hałasu emitowanego do środowiska\r\n\r\n2/2",
 "lok_wzmianki": [
 {
+"rodzaj": "adres",
+"ulica": "Wiślicka",
+"numer": "7"
+},
+{
 "rodzaj": "obiekt",
-"nazwa": "Siłownia Plenerowa"
+"nazwa": "Park Malicki"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Wiślicka",
+"nazwa": "Siłownia plenerowa WK DZIK"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e8f6794a013e",
 "lokalizacje": [
 {
-"nazwa": "Siłownia Plenerowa",
-"lat": 52.276999,
-"lon": 20.917165,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Wiślicka 7",
+"lat": 52.203819,
+"lon": 20.976049,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wiślicka",
+"lat": 52.203415,
+"lon": 20.977845,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Park Malicki"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany"
+"Ochota"
 ],
 "obszary": [
-"Bielany"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o działania podejmowane w związku z wieloletnimi problemami hałasu i oświetlenia siłowni plenerowej WK DZIK w Parku Malickiego, zlokalizowanej blisko budynków mieszkalnych. Interesuje ją dokumentacja pomiarów hałasu, plany kolejnych badań, skuteczność dotychczasowych działań, możliwości technicznych i organizacyjnych ograniczenia uciążliwości oraz harmonogram działań.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy posiada dokumentację pomiarów hałasu, nie planuje jednak nowych badań ze względu na brak zmian warunków. Podjęto działania, w tym skierowanie wniosków do Policji i Straży Miejskiej o zwiększenie patroli, przeprowadzono kontrole urządzeń, podpisano umowę na wyciszenie obciążeń i zlecono dodatkowe prace wyciszające. Oświetlenie siłowni zostanie wyłączone w godzinach nocnych. Trwają rozmowy o przeniesieniu siłowni na teren Ośrodka Nowa Skra.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3280,7 +3156,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "domeradzka-magdalena-interpelacja-nr-467",
-"updated": "2026-12-20T09:45:24",
+"updated": "2027-01-02T10:18:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/467+-+BIP.pdf/72025e68-ebd0-b9fd-1f51-778f0682c2f2?t=1788524689013",
 "pdf_pismo_nazwa": "467+-+BIP.pdf",
@@ -3298,43 +3174,20 @@
 "tresc_odpowiedzi": "Warszawa, 23 września 2026 r.\nZnak sprawy: UD-V-WOR.0003.5.2026 (467)\nPani\nMagdalena Domeradzka\nRadna Dzielnicy Ochota\nm.st. Warszawy\nDotyczy: interpelacji nr 467\nodpowiadając na Pani interpelację dotyczącą zmiany lokalizacji stołu do tenisa stołowego w Parku „Forty Korotyńskiego” informuję:\nZarząd Dzielnicy Ochota analizuje alternatywną lokalizację stołów, która pozwalałaby na zachowanie dotychczasowych warunków korzystania z terenu przy jednoczesnym ograniczeniu uciążliwości dla mieszkańców.\nAnalizowane są inne działania mające na celu ograniczenie uciążliwości dla mieszkańców.\nZwróciłem się do właściwych służb o zwiększenie częstotliwości patroli na terenie Fortów Korotyńskiego. Systematycznie kierowane są pisma do Policji oraz Straży Miejskiej z prośbą o intensyfikację patroli, szczególnie w godzinach wieczornych oraz w weekendy. Ostatnie takie pismo zostało wysłane w czerwcu br.\nTak, planując lokalizację infrastruktury rekreacyjnej w parkach uwzględnia się odległości od budynków mieszkalnych oraz potencjalne uciążliwości hałasowe dla mieszkańców.\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski\nDo wiadomości:\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Karola Bohdanowicza"
-},
-{
-"rodzaj": "adres",
-"ulica": "Karola Bohdanowicza",
-"numer": "2"
+"rodzaj": "obiekt",
+"ulica": "Bohdanowicza",
+"nazwa": "Park Fort Korotyńskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c70220cee6c4",
 "lokalizacje": [
-{
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Karola Bohdanowicza",
 "lat": 52.200113,
 "lon": 20.976139,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Karola Bohdanowicza 2",
-"lat": 52.199741,
-"lon": 20.975513,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3346,7 +3199,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o możliwość zmiany lokalizacji stołu do tenisa stołowego w Parku „Fort Korotyńskiego”, znajdującego się w pobliżu budynków mieszkalnych przy ul. Bohdanowicza, ze względu na zgłaszane przez mieszkańców uciążliwości hałasowe, zwłaszcza w godzinach wieczornych i nocnych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Ochota analizuje alternatywną lokalizację stołu, która ograniczyłaby uciążliwości dla mieszkańców. Zwiększono częstotliwość patroli Policji i Straży Miejskiej, szczególnie w godzinach wieczornych i weekendy. Planując lokalizację infrastruktury rekreacyjnej, uwzględnia się odległości od budynków mieszkalnych oraz potencjalne uciążliwości hałasowe.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3358,7 +3214,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "domeradzka-magdalena-interpelacja-nr-466",
-"updated": "2026-12-20T09:45:44",
+"updated": "2027-01-02T10:18:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/466-+BIP.pdf/be59bdb4-53b2-2336-dabc-fa0651ab2283?t=1788524420568",
 "pdf_pismo_nazwa": "466-+BIP.pdf",
@@ -3381,15 +3237,16 @@
 "numer": "184"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Przy Parku"
+"rodzaj": "adres",
+"ulica": "Grójecka",
+"numer": "186"
 },
 {
 "rodzaj": "obiekt",
 "nazwa": "Park Szczęśliwicki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "db0b06fcf9f9",
 "lokalizacje": [
 {
@@ -3397,21 +3254,21 @@
 "lat": 52.201962,
 "lon": 20.967904,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Przy Parku",
-"lat": 52.203789,
-"lon": 20.955532,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Grójecka 186",
+"lat": 52.201484,
+"lon": 20.967596,
+"precyzja": "adres",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Park Szczęśliwicki",
 "lat": 52.205306,
 "lon": 20.959382,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3423,7 +3280,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o nasilający się problem występowania gryzoni w rejonie ul. Grójeckiej 184-186 oraz Parku Szczęśliwickiego, w tym o przeprowadzone deratyzacje, kontrole nieruchomości przy ul. Grójeckiej 184, zaangażowanie służb miejskich oraz planowane działania i terminy ich realizacji.",
+"podsumowanie_odpowiedz": "W Parku Szczęśliwickim nie przeprowadzano deratyzacji ze względu na obecność gatunków objętych ochroną. W odniesieniu do ul. Grójeckiej 184 odpowiedź przekazano przez Zarząd Mienia m.st. Warszawy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -3435,7 +3295,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "gawrys-lukasz-zapytanie-nr-465",
-"updated": "2026-12-20T10:01:46",
+"updated": "2027-01-02T10:24:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/465.pdf/79781f26-5fff-7004-ab31-b9574cc9456e?t=1789378664812",
 "pdf_pismo_nazwa": "465.pdf",
@@ -3453,11 +3313,12 @@
 "tresc_odpowiedzi": "Warszawa, 6 października 2026 r.\nZnak sprawy: UD-V-WOR.0003.2.2026.ALA (465)\nPan\nŁukasz Gawryś\nRadny Dzielnicy Ochota\nm.st. Warszawy\nDotyczy: interpelacji nr 465\n\nw załączeniu przesyłam odpowiedź na interpelację w sprawie modernizacji Placu Narutowicza, udzieloną przez Stołeczny Zarząd Rozbudowy Miasta.\n\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski\n\nDo wiadomości:\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Gabriela Narutowicza"
+"rodzaj": "obiekt",
+"ulica": "Plac Narutowicza",
+"nazwa": "Plac Narutowicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8366d4a23c62",
 "lokalizacje": [],
 "lokalizacja_problemy": [
@@ -3467,7 +3328,10 @@
 "lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o wykonane prace modernizacyjne na placu Narutowicza w okresie od 1 lipca do 31 sierpnia 2026 roku oraz o aktualny harmonogram dalszych prac.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Stołecznego Zarządu Rozbudowy Miasta dotyczącą modernizacji placu Narutowicza.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3479,7 +3343,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "kallaur-urszula-interpelacja-nr-464",
-"updated": "2026-12-20T10:15:35",
+"updated": "2027-01-02T10:28:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/464.pdf/3bc48625-58fb-41e8-3dee-6bfc05057365?t=1787729662612",
 "pdf_pismo_nazwa": "464.pdf",
@@ -3496,27 +3360,27 @@
 "tresc_odpowiedzi": "2\r\n\r\nje Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\nul. Grójecka 17A. 02-021 Warszawa, tel. 22 443 96 01, faks 22 32547 00\r\nochota.sekretariatQum.warszawa.pl. um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawasdkorzaśnia 2026 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.77.2026.KWO (464)\r\n\r\n| Pan Urszula Kałłaur\r\n\r\n| Radny Dzielnicy Ochota\r\n|\r\n|\r\n\r\nm.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 464\r\n\r\nw załączeniu przesyłam odpowiedź na interpelację udzieloną przez Biuro Ochrony Środowiska m.st.\r\nWarszawy w sprawie wyznaczenia obszarów cichych i zanieczyszczenia hałasem na terenie Ochoty.\r\n\r\nPiotr Krasnodębski\r\n\r\nDo wiadomości:\r\n\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy\r\n\n\nUrząd Miasta Stołecznego Warszawy\r\n> Biuro Ochrony Środowiska\r\n\r\nPlac Bankowy 2.00-095 Warszawa, tel. 22 443 25 00,faks 22 443 2502\r\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\r\nSekretariat.BOSQum.warszawa.pl. um.warszawa.pl\r\n\r\nWarszawa, 16 września 2026 r.\r\nZnak sprawy: UD-V-WOR.0003.7/7.2026.KWO (464)\r\n\r\nPan\r\nPiotr Krasnodębski\r\nBurmistrz Dzielnicy Ochota m.st. Warszawy\r\n\r\nDotyczy: interpelacji” nr 464 w sprawie wyznaczenia obszarów cichych i zanieczyszczenia hałasem na\r\nterenie Ochoty.\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nzgodnie z Zarządzeniem Prezydenta miasta stołecznego Warszawy z dnia 18 sierpnia 2017 r.2,\r\nprzekazuję informacje niezbędne do udzielenia odpowiedzi na interpelację radnej dzielnicy?*.\r\n\r\nAd. 1. Badanie stanu akustycznego środowiska całej aglomeracji odbywa się w ramach sporządzania\r\nStrategicznej mapy hatasu m.st. Warszawy (SMH). W SMH Warszawy 2022 nie wskazano obszarów,\r\nktóre spełniają kryteria obszarów cichych.\r\n\r\nStrategiczne mapy hałasu są modelami obliczeniowymi obrazującymi klimat akustyczny całego miasta\r\n\r\ni sa kalibrowane przy pomocy pomiarów w terenie. Mapy hałasu sporządzane są przez specjalistyczne\r\nfirmy posiadające wiedzę i doświadczenie w dziedzinie akustyki środowiska. Pomiary kalibracyjne\r\nwykonywane są przez laboratoria badawcze akredytowane przez Polskie Centrum Akredytacji. Wynika\r\nto z faktu, że akredytowane podmioty zobowiązane są do dostarczenia wiarygodnych i użytecznych\r\ninformacji przy opracowaniu mapy hałasu.\r\n\r\nBiuro Ochrony Środowiska Urzędu m.st. Warszawy (BOŚ) przeprowadziło postępowanie o udzielenie\r\nzamówienia publicznego na wykonanie Strategicznej mapy hałasu m.st. Warszawy (SMH]).\r\nPostępowanie zostało unieważnione na podstawie art. 255 pkt 3 ustawy Prawo zamówień\r\npublicznych*. Obecnie prowadzone jest kolejne postępowanie o udzielenie ww. zamówienia,\r\n\r\nz terminem sktadania ofert do 25 września 2026 r.\r\n\r\nSMH podobnie jak we wszystkich dużych aglomeracjach Unii Europejskiej, tworzone są w cyklu\r\n5-letnim w oparciu o dane dotyczące poprzedniego roku kalendarzowego. Zatem kolejna SMH\r\nuwzględniać będzie dane z 2026 roku i pozwoli na analizę czy na terenie Dzielnicy Ochota są\r\npotencjalne obszary ciche spełniające kryteria planistyczne.\r\n\r\nAd. 2. Na podstawie Strategicznej mapy hałasu m.st. Warszawy wykonanej w 2022 r. szacunkowa\r\nliczba mieszkańców, w zaokrągleniu do najbliższych stu, zlokalizowanych na terenie Dzielnicy Ochota,\r\n\r\n* Przekazanej pismem z 4 września 2026 r., znak: UD-V-WOR.0003.77.2026.KWO (464) (data wpływu\r\ndo tut. Biura 8 września 2026 r.)\r\n\r\n2 8 18. Zarządzenia Nr 1431/2017 Prezydenta miasta stołecznego Warszawy z dnia 18 sierpnia 2017 r.\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy i radnych\r\ndzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi\r\n\r\n* Interpelacja Pani Urszuli Katłaur Radnej Dzielnicy Ochota m.st. Warszawy\r\n\r\n* ustawa z dnia 11 września 2019 r. - Prawo zamówień publicznych (Dz.U. z 2026 r. , poz. 793)\r\n\r\n5 o numerze ZP/JŻE/271/IIl-155/26\r\n\n\nna których występują przekroczenia dopuszczalnych poziomów hałasu drogowego wyrażonych\r\nwskaźnikami długookresowymi wynosi odpowiednio:\r\n\r\ne Lown- 5500\r\ne LN - 4100\r\n\r\nAd.3 BOŚ przekazał zbiorcze informacje do Marszałka Województwa Mazowieckiego w Warszawie\r\nz realizacji działań wskazanych w Programie ochrony środowiska przed hałasem dla obszaru\r\nwojewództwa mazowieckiego5 w okresie 16 lipca 2024 r. - 31 grudnia 2025 r. W załączeniu\r\nprzekazuję pisma z 30 maja 2025 r. i 30 marca 2026 r.”\r\n\r\nOsoba do kontaktu: Krzysztof Hamryszak, khamryszakQum.warszawa.pl, telefon: 22-44-32-566,\r\nZ poważaniem\r\nZastępca Dyrektora\r\n\r\nBiura Ochrony Środowiska\r\n\r\nElektronicznie\r\nMagdalena podpisany przez\r\n. Magdalena Anna\r\n\r\nAnna Rawicka- poieka Polnik\r\nPolnik Data: 2026.09.16\r\n12:40:04 +02'00'\r\n\r\nś Przyjętego Uchwałą nr 49/24 Sejmiku Województwa Mazowieckiego z dnia 16 lipca 2024 r.\r\n(Dz. Urz. Woj. Maz. poz. 7444), http://edziennik.mazowieckie.pl/legalact/2024/7444/ .\r\n7 OS-1.604.235.2025.PNI(23) z 30 maja 2025 r. i OS-1.604.19.2025.PNI(13) z 30 marca 2026 r.\r\n\r\n2/2",
 "lok_wzmianki": [
 {
+"rodzaj": "obszar",
+"nazwa": "Stara Ochota"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Grójecka"
 },
 {
 "rodzaj": "ulica",
+"ulica": "Bitwy Warszawskiej"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kopińska"
+},
+{
+"rodzaj": "ulica",
 "ulica": "Aleje Jerozolimskie"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Aleja Niepodległości"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Wawelska"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b6421817cc98",
 "lokalizacje": [
 {
@@ -3524,35 +3388,28 @@
 "lat": 52.210561,
 "lon": 20.975856,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Bitwy Warszawskiej 1920 roku",
+"lat": 52.214582,
+"lon": 20.967011,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kopińska",
+"lat": 52.217485,
+"lon": 20.977396,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Aleje Jerozolimskie",
 "lat": 52.208129,
 "lon": 20.946597,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Niepodległości",
-"lat": 52.201303,
-"lon": 21.010976,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Wawelska",
-"lat": 52.21643,
-"lon": 20.99266,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3560,11 +3417,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście"
+"Ochota",
+"Włochy"
 ],
 "obszary": [
-"Śródmieście"
-]
+"Ochota",
+"Włochy"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o obszary na terenie Ochoty spełniające kryteria obszarów cichych, szacunkową liczbę osób narażonych na ponadnormatywne poziomy hałasu oraz raport z postępu działań ujętych w programie ochrony środowiska przed hałasem.",
+"podsumowanie_odpowiedz": "Biuro Ochrony Środowiska przekazało, że w Strategicznej Mapie Hałasu Warszawy z 2022 roku nie wskazano obszarów spełniających kryteria obszarów cichych. Szacunkowa liczba mieszkańców Ochoty narażonych na ponadnormatywne poziomy hałasu drogowego wynosi około 5500 osób (wskaźnik Ldwn) i 4100 osób (wskaźnik LN). Raport z realizacji działań programu ochrony środowiska przed hałasem dla województwa mazowieckiego za okres od 16 lipca 2024 r. do 31 grudnia 2025 r. został przekazany do Marszałka Województwa Mazowieckiego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3576,7 +3438,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-04",
 "slug": "zuk-malgorzata-interpelacja-nr-463",
-"updated": "2026-12-20T10:10:34",
+"updated": "2027-01-02T10:28:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/463.pdf/051924bf-088b-eaa1-40f8-d5b56df65965?t=1787729364561",
 "pdf_pismo_nazwa": "463.pdf",
@@ -3594,45 +3456,26 @@
 "tresc_odpowiedzi": "Warszawa, 4 września 2026 r.\nZnak sprawy: UD-V-WOR.0003.76.2026.KWO (463)\nPani\nMałgorzata Żuk\nRadna Dzielnicy Ochota\nm.st. Warszawy\n\nDotyczy: Interpelacji nr 463\nodpowiadając na Pani interpelację w sprawie budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Ochota m.st. Warszawy, które znajdują się na tzw. ,,nieuregulowanych gruntach\" oraz prawie użytkowania wieczystego i dzierżawy informuję jak niżej.\nAd 1. Nieruchomości usytuowane na terenie Dzielnicy Ochota m.st. Warszawy, będące w posiadaniu spółdzielni mieszkaniowych, które korzystają z gruntów bez tytułu prawnego, w stosunku do których prowadzone są postępowania o zapłatę należności z tytułu bezumownego korzystania z nieruchomości przedstawiono w poniższej tabeli:\nLp.\nAdres\nNazwa Spółdzielni\nCzy naliczono należności z tytułu bezumownego korzystania z nieruchomości\n1\nDobosza 2\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\ntak\n2\nDobosza 4/6\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\ntak\n3\nDobosza 5\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\ntak\n4\nDobosza 10\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\ntak\n5\nDobosza 12\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\ntak\n6\nDaleka 1/3\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\ntak\n7\nSąchocka 1\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\ntak\n8\nSąchocka 3\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\ntak\n9\nSąchocka 5\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\ntak\n10\nSierpińskiego 1\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\ntak\n11\nSanocka 1/3\nWarszawska Spółdzielnia Mieszkaniowa \"Rakowiec\"\ntak\n12\nSanocka 5\nWarszawska Spółdzielnia Mieszkaniowa \"Rakowiec\"\ntak\n13\nGrójecka 45\nPierwsza Spółdzielnia Budowlano Mieszkaniowa Organizacji Inteligencji Polskiej\ntak\n\nAd 2. Nieruchomości pozostające w użytkowaniu wieczystym spółdzielni mieszkaniowych przedstawiono w poniższej tabeli. Nabycie użytkowania wieczystego nastąpiło w oparciu o orzeczenia sądowe. Data ustanowienia prawa użytkowania wieczystego jest datą wpisu prawa użytkowania wieczystego do księgi wieczystej prowadzonej dla danej nieruchomości.\n\nLp.\nadres budynku\nNazwa spółdzielni\npierwsza opłata\n1\nKorotyńskiego 17A\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\nbrak\n2\nKorotyńskiego 23\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\nbrak\n3\nKorotyńskiego 21\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\nbrak\n4\nGrójecka 132\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\nbrak\n5\nKorotyńskiego 48\nWarszawska Spółdzielnia Mieszkaniowa \"Ochota\"\nbrak\n6\nFiltrowa 75\nSpółdzielnia Budowlano -Mieszkaniowa Filtrowa\nbrak\n7\nGrójecka 77\nWarszawska Spółdzielnia Mieszkaniowa \"Grójecka\"\nbrak\n\nAd 3. Obecnie nie występują sytuacje, w której spółdzielnia mieszkaniowa dzierżawi grunt, na którym usytuowane są budynki.\n\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski\n\nDo wiadomości:\n1. Wydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "dzielnica",
+"nazwa": "Ochota"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8a95425aefc9",
-"lokalizacje": [
-{
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Ochota",
-"Śródmieście"
+"dzielnice_tekst": [
+"Ochota"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Ochota",
-"Śródmieście"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radna pyta o budynki należące do spółdzielni mieszkaniowych na terenie Dzielnicy Ochota, które znajdują się na gruntach nieuregulowanych, użytkowania wieczystego lub dzierżawy. Prosi o podanie adresów, nazw spółdzielni oraz informacji o naliczanych opłatach lub terminach ustanowienia praw.",
+"podsumowanie_odpowiedz": "Urzad przedstawił listę 13 budynków na gruntach nieuregulowanych, gdzie spółdzielnie mają naliczane należności z tytułu bezumownego korzystania. Dla 7 budynków na użytkowaniu wieczystym brak jest informacji o pierwszej opłacie. Obecnie nie występują budynki dzierżawione przez spółdzielnie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3699,7 +3542,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "konczykowski-andrzej-interpelacja-nr-461",
-"updated": "2026-12-20T10:32:47",
+"updated": "2027-01-02T10:36:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/461.pdf/ff9d800a-0afd-fe15-02e2-62d66b1cdadb?t=1787559757212",
 "pdf_pismo_nazwa": "461.pdf",
@@ -3722,7 +3565,7 @@
 "numer": "184"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e89d46ffc4c3",
 "lokalizacje": [
 {
@@ -3730,7 +3573,7 @@
 "lat": 52.201962,
 "lon": 20.967904,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3742,7 +3585,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o plany zagospodarowania nieruchomości przy ul. Grójeckiej 184, w tym budynku i działki nr 53/4 i 53/3 obręb 2-03-13, oraz wnioskuje o przeprowadzenie kontroli sanitarnej i deratyzacji posesji ze względu na zaniedbanie, graffiti i potencjalne występowanie szczurów.",
+"podsumowanie_odpowiedz": "Zarząd Mienia m.st. Warszawy poinformował, że nieruchomość pozostaje w gestii miasta i trwają prace nad jej zagospodarowaniem, natomiast kontrole sanitarne oraz deratyzacja zostały zaplanowane w ramach standardowych procedur.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3754,7 +3600,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-04",
 "slug": "konczykowski-andrzej-interpelacja-nr-460",
-"updated": "2026-12-20T10:32:55",
+"updated": "2027-01-02T10:36:39+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/460.pdf/d12dad14-9c02-0251-bddd-6595256c7777?t=1787559798097",
 "pdf_pismo_nazwa": "460.pdf",
@@ -3776,7 +3622,7 @@
 "nazwa": "Park Szczęśliwicki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6cca1ea67764",
 "lokalizacje": [
 {
@@ -3784,7 +3630,7 @@
 "lat": 52.205306,
 "lon": 20.959382,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3796,7 +3642,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o zlecenie specjalistycznej analizy określającej zakres i koszty prac związanych z udrożnieniem oraz kompleksową rewitalizacją kanału łączącego stawy w Parku Szczęśliwickim.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że w latach 2022-2023 podczas remontu mostu w dnie kanału pozostawiono odpady budowlane, co uniemożliwiło zachowanie przepływu wód. W 2026 roku wezwano wykonawcę do usunięcia materiału, zlecono inwentaryzację ornitologiczną oraz wybrano wykonawcę robót utrzymaniowych. Prace udrożnieniowe rozpoczną się po uzyskaniu decyzji Regionalnego Dyrektora Ochrony Środowiska.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3808,7 +3657,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-04",
 "slug": "zuk-malgorzata-interpelacja-nr-459",
-"updated": "2026-12-20T10:37:20",
+"updated": "2027-01-02T10:39:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/459..pdf/42b77f83-6cee-37b9-eaa5-f709bd956b3d?t=1787213962314",
 "pdf_pismo_nazwa": "459..pdf",
@@ -3826,11 +3675,12 @@
 "tresc_odpowiedzi": "Warszawa,3 września 2026 r.\nZnak sprawy: UD-V-WOR.0003.72.2026.KWO (459)\nPani\nMałgorzata Żuk\nRadna Dzielnicy Ochota\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 459\nodpowiadając na Pani interpelację w sprawie chodnika na bazarze przy ul. Mołdawskiej informuję, że prace inwestycyjne na tym zadaniu zgodnie z umową nie zostały jeszcze zakończone. Trwają prace wykończeniowe i odbiorowe oraz zgłoszenie do MPWiK przyłączenia instalacji wod.-kan. do sieci w ul. Mołdawskiej.\nWskazane w interpelacji niedociągnięcia i usterki będą usunięte przez Wykonawcę robót przed końcowym odbiorem.\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Mołdawska"
+"rodzaj": "obiekt",
+"ulica": "Mołdawska",
+"nazwa": "bazar przy ul. Mołdawskiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fb31dc734196",
 "lokalizacje": [
 {
@@ -3838,7 +3688,7 @@
 "lat": 52.197428,
 "lon": 20.977482,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3850,7 +3700,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o sprawdzenie jakości wykonanego chodnika na bazarze przy ul. Mołdawskiej, naprawienie nierzetelnie wykonanych fragmentów oraz uzupełnienie brakujących odcinków, uniemożliwiających korzystanie z wejść przez osoby z niepełnosprawnościami.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że prace inwestycyjne nie zostały jeszcze zakończone. Niedociągnięcia i usterki wskazane w interpelacji zostaną usunięte przez Wykonawcę przed końcowym odbiorem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3953,7 +3806,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "gawrys-lukasz-interpelacja-nr-456",
-"updated": "2026-12-20T11:48:21",
+"updated": "2027-01-02T11:01:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/456.pdf/a5bfd599-b1c8-1f97-4399-fb9d321d738d?t=1784552007509",
 "pdf_pismo_nazwa": "456.pdf",
@@ -3971,42 +3824,25 @@
 "tresc_odpowiedzi": "Warszawa, 14 sierpnia 2026 r.\nZnak sprawy: UD-V-WOR.0003.69.2026.KWO (456)\nPan Łukasz Gawryś\nRadny Dzielnicy Ochota\nm.st. Warszawy\nDotyczy: interpelacji nr 456\nw załączeniu przesyłam odpowiedź na interpelację udzieloną przez Stołeczne Centrum Sportu Aktywna Warszawa w sprawie zapewnienia bezpieczeństwa w związku z przebudową ośrodka narciarskiego przy Górce Szczęśliwickiej.\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski\nDo wiadomości:\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
+"rodzaj": "obiekt",
+"ulica": "Górczewska",
+"numer": "124",
+"nazwa": "Górka Szczęśliwicka (Park Szczęśliwicki)"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Park Szczęśliwicki"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "ulica",
+"ulica": "Górczewska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e7699e02769f",
 "lokalizacje": [
-{
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Park Szczęśliwicki",
 "lat": 52.205306,
 "lon": 20.959382,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4014,13 +3850,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
-"Wawer"
+"Ochota"
 ],
 "obszary": [
-"Ochota",
-"Wawer"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o niezwłoczne działania w celu poprawy bezpieczeństwa w związku z poruszaniem się maszyn budowlanych po terenie parku Szczęśliwickiego poza placem budowy, co zagraża bezpieczeństwu pieszych.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Stołecznego Centrum Sportu Aktywna Warszawa dotyczącą zapewnienia bezpieczeństwa w trakcie przebudowy ośrodka narciarskiego przy Górce Szczęśliwickiej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4154,7 +3991,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "urszula-kallaur-1",
-"updated": "2026-12-20T11:50:40",
+"updated": "2027-01-02T11:03:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/453.pdf/eb351973-37b4-c112-a382-4ae87bc96c41?t=1784022963602",
 "pdf_pismo_nazwa": "453.pdf",
@@ -4173,14 +4010,16 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "OSiR Ochota"
+"ulica": "Usypiskowa",
+"numer": "18",
+"nazwa": "kąpielisko otwarte OSiR Ochota"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Park Szczęśliwicki"
+"rodzaj": "obszar",
+"nazwa": "Szczęśliwice"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ac6122888482",
 "lokalizacje": [
 {
@@ -4188,14 +4027,7 @@
 "lat": 52.219656,
 "lon": 21.001629,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Park Szczęśliwicki",
-"lat": 52.205306,
-"lon": 20.959382,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4207,7 +4039,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z wnioskiem o poprawę funkcjonowania kąpieliska otwartego OSiR Ochota w Parku Szczęśliwickim. Prosi o wydłużenie godzin otwarcia basenu do godziny 21 w czerwcu oraz do godziny 20 w lipcu i sierpniu, wprowadzenie możliwości zakupu biletów na godziny zamiast całodziennych oraz umożliwienie opuszczania i powrotu na basen przy bilecie całodziennym.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza poinformował, że polecił Dyrekcji OSiR przygotowanie zmian na kolejny sezon: przesunięcie godzin otwarcia do godziny 20 (z otwarciem o 10) oraz wprowadzenie tańszego biletu na ostatnie dwie godziny otwarcia. Zapowiedział konsultacje w sprawie dalszych usprawnień.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4382,7 +4217,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "kallaur-urszula-interpelacja-nr-449",
-"updated": "2026-12-20T12:28:28",
+"updated": "2027-01-02T11:15:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/449.pdf/2c453194-a86f-56d0-8d14-473d267bb9bf?t=1782979893754",
 "pdf_pismo_nazwa": "449.pdf",
@@ -4399,11 +4234,21 @@
 "tresc_odpowiedzi": "ul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 01, faks 223254700\r\nochota.sekretariatQum.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nże Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nWarszawa, O Osierpnia 2026 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.62.2026.ALA (449)\r\n\r\nPani\r\n\r\nUrszula Kałłaur\r\n\r\n2026 -08- 20 Radna Dzielnicy\r\nOchota m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 449\r\n—c \"l PeLwzdluruąca_\r\n\r\nw załączeniu przekazuję odpowiedź na Pani interpelację w sprawie budowy naziemnego przejścia dla\r\npieszych przez Aleje Jerozolimskie obok Dworca Zachodniego, przygotowaną przez Zarząd Dróg Miejskich.\r\n\r\nBURMISTRZ\r\nDZIELNICY W CJ WARSZAWY\r\n\r\nPiotr Krasnodębski\r\n\r\nDo wiadomości:\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy\r\n\n\n<S)\r\n\r\na Zarząd Dróg Miejskich\r\nul. Chmielna 120, 00-801 Warszawa, tel. 22 5589 000, faks 22620 06 08\r\nkancelario©zdm.waw.pl, zdm.waw.pl, facebook.pl/zdm.warszawa\r\n\r\nWarszawa, 30 lipca 2026 r.\r\n\r\nZnak sprawy: SKS.053.625.2026.MKW\r\n\r\nPan\r\n\r\nPiotr Krasnodębski\r\nBurmistrz Dzielnicy Ochota\r\nul. Grójecka 17a\r\n\r\n02-021 Warszawa\r\n\r\nW odpowiedzi na interpelację radnej Urszuli Kałłaur z 30 czerwca br. (przekazaną pismem o numerze\r\nUD-V-WOR.0003.62.2026.ALA z 8 lipca br. — data wpływu do ZDM 9 lipca br.) w sprawie budowy\r\nnaziemnego przejścia dla pieszych przez Al. Jerozolimskie obok Dworca Zachodniego, Zarząd Dróg\r\nMiejskich podtrzymuje stanowisko przedstawione w piśmie z 26 listopada 2025 r. o znaku\r\nSKS.053.1083.2025.MKW.\r\n\r\nWyznaczenie przejścia dla pieszych przez Al. Jerozolimskie pomiędzy Dworcem Zachodnim a\r\nprzystankiem autobusowym Dworzec Zachodni 01 wymaga budowy sygnalizacji świetlnej. W tym celu\r\nkonieczne jest opracowanie wielobranżowej dokumentacji projektowej. Przed rozpoczęciem prac nad\r\nprzygotowaniem takiej inwestycji, niezbędne jest utworzenie zadania inwestycyjnego w Wieloletniej\r\n\r\nPrognozie Finansowej i wpisanie do niej środków na ten cel przez Radę m.st. Warszawy.\r\n\r\nJednocześnie informujemy, że zaprojektowaliśmy nowe naziemne przejścia dla pieszych w okolicy\r\nDworca Zachodniego, na Rondzie Zesłańców Syberyjskich. Obecnie ruch pieszy w tym miejscu\r\npoprowadzony jest częściowo w tunelu podziemnym, dlatego zależy nam na jak najszybszym\r\n\r\nrozpoczęciu realizacji w terenie.\r\n\r\nLista potrzeb inwestycyjnych jest znacznie dłuższa niż możliwości finansowe i realizacyjne naszej\r\njednostki. W związku z tym zmuszeni jesteśmy nadawać priorytety, koncentrując się w pierwszej\r\n\r\nkolejności na zadaniach już powierzonych do realizacji ZDM.\r\n\r\nPodpisano elektronicznie\r\nŁukasz Puchalski\r\nDyrektor\r\nZarząd Dróg Miejskich\r\n\r\nDo wiadomości:\r\nSSG ZDM",
 "lok_wzmianki": [
 {
+"rodzaj": "obiekt",
+"ulica": "Aleje Jerozolimskie",
+"nazwa": "Dworzec Zachodni"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Aleje Jerozolimskie"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Aleje Jerozolimskie",
+"nazwa": "Park Pięciu Sióstr"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c370a8b0f78e",
 "lokalizacje": [
 {
@@ -4411,7 +4256,14 @@
 "lat": 52.208129,
 "lon": 20.946597,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Park Pięciu Sióstr",
+"lat": 52.216794,
+"lon": 20.966177,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4419,13 +4271,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
-"Włochy"
+"Ochota"
 ],
 "obszary": [
-"Ochota",
-"Włochy"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o status budowy naziemnego przejścia dla pieszych przez Aleje Jerozolimskie obok Dworca Zachodniego, wskazując na problemy z obecnym tunelem i konieczność zapewnienia dostępności dla osób z niepełnosprawnościami oraz pasażerów z bagażami. Wnioskuje o zabezpieczenie środków na inwestycję i rozpoczęcie procedury projektowej.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich podtrzymuje stanowisko, że realizacja inwestycji wymaga utworzenia zadania inwestycyjnego w Wieloletniej Prognozie Finansowej i zabezpieczenia środków przez Radę m.st. Warszawy. Jednocześnie informuje o zaprojektowaniu nowych naziemnych przejść dla pieszych na Rondzie Zesłańców Syberyjskich, które uznano za priorytetowe ze względu na ograniczone możliwości finansowe i realizacyjne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

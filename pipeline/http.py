@@ -32,6 +32,10 @@ def _sleep(attempt: int, retry_after: str) -> None:
     time.sleep(min(wait, 120))
 
 
+class DownloadError(RuntimeError):
+    """Bez adresu, fragmentu odpowiedzi ani danych żądania w komunikacie."""
+
+
 def _request(url: str, *, binary: bool = False):
     last_error = None
     for attempt in range(1, config.MAX_RETRIES + 1):
@@ -45,12 +49,16 @@ def _request(url: str, *, binary: bool = False):
                 if attempt < config.MAX_RETRIES:
                     _sleep(attempt, response.headers.get("Retry-After"))
                 continue
+            if binary:
+                raise DownloadError("BIP HTTP %d" % response.status_code)
             raise RuntimeError("HTTP %d dla %s: %s" % (
                 response.status_code, url, (response.text or "")[:200].replace("\n", " ")))
         except requests.RequestException as error:
-            last_error = str(error)[:200]
+            last_error = type(error).__name__ if binary else str(error)[:200]
             if attempt < config.MAX_RETRIES:
                 time.sleep(2 ** attempt)
+    if binary:
+        raise DownloadError("BIP: %s" % last_error)
     raise RuntimeError("Nie udalo sie pobrac %s: %s" % (url, last_error))
 
 

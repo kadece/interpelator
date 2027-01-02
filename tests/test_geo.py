@@ -447,3 +447,60 @@ def test_local_object_requires_unique_match():
         return geo.verified_points({"dzielnica": "Ursus"}, [far], gaz)
     assert resolve(1)[0]["lon"] == 20.88
     assert not resolve(2)
+
+
+def test_warszawska_is_not_a_suffix_fallback():
+    gaz = _mini_gaz("Warszawska", "Bitwy Warszawskiej 1920 roku", "Zielonej Gęsi")
+    assert gaz.match_street("Bitwy Warszawskiej") == "bitwy warszawskiej 1920"
+    assert gaz.match_street("Warszawskiej") == "warszawska"
+    assert gaz.match_street("Zielona Gęś") == "zielonej gesi"
+    assert gaz.match_street("Cytadeli Warszawskiej") is None
+    assert _mini_gaz("Warszawska").match_street("Bitwy Warszawskiej") is None
+    points = [{"nazwa": "Warszawska", "lat": 52.19, "lon": 20.89}]
+    assert not geo.verified_points({"temat": "Cytadela Warszawska"}, points, gaz)
+    assert geo.verified_points({"temat": "Cytadela Warszawska i ul. Warszawska"}, points, gaz) == points
+
+
+def test_recover_road_from_title_without_mutating_saved_mentions():
+    gaz = _mini_gaz("Dolina Służewiecka", "Warszawska")
+    for title, expected in [("hałasu wzdłuż Doliny Służewieckiej", ["Dolina Służewiecka"]),
+                            ("zieleni w parku Dolinka Służewska", [])]:
+        doc = {"temat": title, "lok_wzmianki_zrodlo": "llm", "lok_wzmianki": []}
+        doc["lok_hash"] = geo.text_hash(doc)
+        for _ in range(2):
+            geo.locate(doc, gaz, use_llm=False)
+            assert [p["nazwa"] for p in doc["lokalizacje"]] == expected
+            assert doc["lok_wzmianki"] == []
+
+
+def test_two_nearby_stop_numbers_are_distinct():
+    data = dict(FAKE_MINI, obiekty=[
+        {"nazwa": "Sympatyczna 0" + str(i), "rodzaj": "highway=bus_stop",
+         "lat": 52.19 + i * .0001, "lon": 20.88} for i in [1, 2]])
+    doc = {"temat": "wiaty na przystankach", "lok_wzmianki_zrodlo": "llm",
+           "lok_wzmianki": [{"rodzaj": "obiekt", "nazwa": m["nazwa"]} for m in data["obiekty"]]}
+    doc["lok_hash"] = geo.text_hash(doc)
+    geo.locate(doc, geo.Gazetteer(data), use_llm=False)
+    assert [p["nazwa"] for p in doc["lokalizacje"]] == ["Sympatyczna 01", "Sympatyczna 02"]
+
+
+def test_manual_border_exception_is_local_to_one_object():
+    item = {"nazwa": "Warszawa Gołąbki", "lat": 52.21015, "lon": 20.88}
+    other = dict(item, nazwa="Po drugiej stronie")
+    gaz = geo.Gazetteer(FAKE_MINI, {"miejsca": [dict(item, tolerancja_granicy_m=25), other]})
+    for name, ok in [(item["nazwa"], True), (other["nazwa"], False)]:
+        point, _ = geo.resolve_mention({"rodzaj": "obiekt", "nazwa": name}, gaz, "llm")
+        assert bool(point) is ok
+
+
+def test_na_skraju_is_the_development_and_not_an_intersection():
+    gaz = _mini_gaz("Na Skraju", "Warszawska", "Henryka Brodatego")
+    doc = {"dzielnica": "Ursus", "temat": "inwestycja Na Skraju przy ul. Brodatego",
+           "tresc": "dojazd od strony ul. Warszawskiej", "lok_wzmianki_zrodlo": "llm",
+           "lok_wzmianki": [{"rodzaj": "obszar", "nazwa": "Na Skraju"},
+                             {"rodzaj": "skrzyzowanie", "ulica": "Brodatego", "ulica2": "Warszawska"},
+                             {"rodzaj": "ulica", "ulica": "Brodatego"}]}
+    doc["lok_hash"] = geo.text_hash(doc)
+    geo.locate(doc, gaz, use_llm=False)
+    assert [p["nazwa"] for p in doc["lokalizacje"]] == ["Henryka Brodatego"]
+    assert len(doc["lok_wzmianki"]) == 3

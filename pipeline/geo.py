@@ -403,11 +403,21 @@ class Gazetteer:
             return None
         if key in self.streets:
             return key
+        # Skróty pełnych nazw, zanim dopasowanie końcówki zgubi ich sens.
+        aliases = {
+            "bitwy warszawskiej": "bitwy warszawskiej 1920",
+            "zielona ges": "zielonej gesi",
+            "doliny sluzewieckiej": "dolina sluzewiecka",
+            "dolinie sluzewieckiej": "dolina sluzewiecka",
+        }
+        if key in aliases:
+            target = aliases[key]
+            return target if target in self.streets else None
         tokens = key.split()
         found = self._tail_match(tokens)
         if strict:
             return found
-        if found is None and len(tokens) > 1:
+        if found is None and len(tokens) > 1 and not tokens[-1].startswith("warszawsk"):
             found = self._tail_match(tokens[-1:])  # "gen. Sosnkowskiego" -> "Sosnkowskiego"
         if found is not None:
             return found
@@ -543,12 +553,18 @@ class Gazetteer:
 
     # ---- obiekty i osiedla
 
+    def allows_object(self, item, streets=()):
+        """Wyjątek graniczny ustawia wyłącznie redakcja w config/miejsca.yml."""
+        return self.allowed(item["xy"], streets) or (
+            "klucze" in item and item.get("tolerancja_granicy_m", 0) > 0
+            and self.distance_to_border(item["xy"]) <= item["tolerancja_granicy_m"])
+
     def match_object(self, name: str):
         key = normalize(name)
         if not key:
             return None
         for item in self.manual:
-            if key in item["klucze"] or any(k and k in key for k in item["klucze"] if len(k) >= 6):
+            if key in item["klucze"] or any(f" {k} " in f" {key} " for k in item["klucze"] if len(k) >= 6):
                 return item
         number = re.search(r"\b(?:nr|numer)?\s*(\d{1,3})\b", key)
         school_like = re.search(r"\b(sp|szkol\w*|przedszkol\w*|liceum|lo|zlob\w*|technikum|zespol)\b", key)
@@ -565,7 +581,8 @@ class Gazetteer:
             return exact[0]
         # "przystanek Regulska 01" zawiera nazwę obiektu "Regulska 01" (całe słowa)
         contained = [item for item in self.objects
-                     if len(item["klucz"]) >= 8 and (" %s " % item["klucz"]) in (" %s " % key)]
+                     if len(item["klucz"]) >= 8 and (" %s " % item["klucz"]) in (" %s " % key)
+                     and item["klucz"] not in {"warszawska", "przychodnia", "przedszkole", "biblioteka"}]
         if contained:
             return max(contained, key=lambda item: len(item["klucz"]))
         digits = set(re.findall(r"\d+", key))
@@ -883,7 +900,7 @@ def _named_place_point(name, gaz, source, exclude_msi=()):
     if item is not None:
         if "lat" in item and "lon" in item and "xy" not in item:
             item = dict(item, xy=to_xy(item["lon"], item["lat"]))
-        if item.get("xy") and gaz.allowed(item["xy"]):
+        if item.get("xy") and gaz.allows_object(item):
             return _point(item["xy"], item["nazwa"], "obiekt", source)
         return None
     rondo = gaz.roundabout_center(name)
@@ -905,7 +922,7 @@ def _named_place_point(name, gaz, source, exclude_msi=()):
     return None
 
 
-def resolve_mention(mention: dict, gaz: Gazetteer, source: str, exclude_msi=()):
+def resolve_mention(mention: dict, gaz: Gazetteer, source: str, exclude_msi=(), *, district=None):
     """Zwraca (punkt albo None, problem albo None)."""
     # model bywa niekonsekwentny: "skrzyżowanie"/"Skrzyzowanie" -> "skrzyzowanie"
     kind = normalize(mention.get("rodzaj") or "") or ("adres" if mention.get("numer") else "ulica")
@@ -936,10 +953,18 @@ def resolve_mention(mention: dict, gaz: Gazetteer, source: str, exclude_msi=()):
 
     if kind == "obiekt" and mention.get("nazwa"):
         item = gaz.match_object(mention["nazwa"])
+        # Obiekt dopasowany tylko po fragmencie nazwy w innej dzielnicy
+        # nie powinien wygrywać z ulicą podaną wprost (np. plac 53KPP).
+        if (item and street and district and item.get("xy")
+                and not re.search(r"\b(stacja|przystanek|metro|pkp)\b", normalize(mention["nazwa"]))
+                and item["klucz"] != normalize(mention["nazwa"])
+                and gaz.msi_at(item["xy"]) != district
+                and district in gaz.msi_for_street(street, exclude_msi)):
+            item = None
         if item is not None:
             if "lat" in item and "lon" in item and "xy" not in item:
                 item = dict(item, xy=to_xy(item["lon"], item["lat"]))
-            if item.get("xy") and gaz.allowed(item["xy"], (street_key(item.get("ulica") or ""), street)):
+            if item.get("xy") and gaz.allows_object(item, (street_key(item.get("ulica") or ""), street)):
                 return _point(item["xy"], item["nazwa"], "obiekt", source), None
         if not street:
             # obiektu nie ma w słowniku: może być osiedlem ("Las Bielański")
@@ -1023,6 +1048,10 @@ def verified_points(document, points, gaz):
     for point in points:
         name = point.get("nazwa")
         source = point.get("zrodlo", "slownik")
+        if name == "Warszawska" and re.search(
+                r"\b(?:bitwy warszawskiej|cytadel\w* warszawsk\w*|warszawsk\w* wytworn\w* energii)\b", text):
+            if not re.search(r"\b(?:ul|ulic[aye]) warszawsk\w*\b", text) and district != "Ursus":
+                continue
         if name == "Warszawska" and re.search(r"\bdo warszawy ulic(?:a|y) warszawsk\w*\b", text):
             # Wzmianka o dojeździe spoza miasta nie wskazuje ulicy w Ursusie.
             if not re.search(r"\bursus\w*|\bul warszawsk\w*", text) and "warszawsk" not in normalize(document.get("temat") or ""):
@@ -1032,6 +1061,9 @@ def verified_points(document, points, gaz):
                 continue
             if name.endswith("Ursynów") and "ursus" in text and "ursynow" not in text:
                 continue
+        if district == "Ursus":
+            if name == "Sasanki" and re.search(r"\bhasank\w*\b", text) and "sasank" not in text:
+                point = _local_object(gaz, district, "hasanka", source)
         if district == "Ursus" and source == "slownik":
             if name in ("Czerska 1", "Czerska") and "czersk" not in text:
                 continue
@@ -1054,6 +1086,37 @@ def verified_points(document, points, gaz):
         if point and not any((p.get("lat"), p.get("lon")) == (point.get("lat"), point.get("lon")) for p in result):
             result.append(point)
     return result
+
+
+def _context_mentions(document, mentions, gaz):
+    title = normalize(document.get("temat"))
+    # Dolina Służewiecka to droga, Dolinka Służewska to park.
+    if (re.search(r"\bdolin(?:a|y|ie|e) sluzewieck\w*\b", title)
+            and "dolina sluzewiecka" in gaz.streets
+            and not any(gaz.match_street(m.get("ulica"), strict=True) == "dolina sluzewiecka"
+                        for m in mentions)):
+        mentions = [m for m in mentions if normalize(m.get("nazwa")) != "dolinka sluzewska"]
+        mentions.append({"rodzaj": "ulica", "ulica": "Dolina Służewiecka"})
+    if document.get("dzielnica") == "Ursynów" and "lasku brzozowym" in title and "tezn" in title:
+        return [{"rodzaj": "obiekt", "nazwa": "Lasek Brzozowy"}]
+    if document.get("dzielnica") != "Ursus":
+        return mentions
+    if "kladce pkp golabki" in title:
+        return [{"rodzaj": "obiekt", "nazwa": "Warszawa Gołąbki"}]
+    if "brodatego" in title and "na skraju" in title:
+        # Kierunek dojazdu nie oznacza, że inwestycja leży na skrzyżowaniu.
+        body = normalize(document.get("tresc"))
+        mentions = [m for m in mentions if normalize(m.get("nazwa")) != "na skraju"
+                    and not ("od strony ul warszawskiej" in body
+                             and normalize(m.get("rodzaj")) == "skrzyzowanie"
+                             and "warszawska" in (street_key(m.get("ulica")), street_key(m.get("ulica2"))))]
+    if "przystank" in title and len(re.findall(r"\b0\d\b", title)) == 1 and re.search(r" 0\d$", title):
+        for item in gaz.objects:
+            if (item.get("rodzaj") == "highway=bus_stop" and re.search(r" 0\d$", item["klucz"])
+                    and title.endswith(" " + item["klucz"])
+                    and gaz.msi_at(item["xy"]) == "Ursus"):
+                return [{"rodzaj": "obiekt", "nazwa": item["nazwa"]}]
+    return mentions
 
 
 def locate(document: dict, gaz: Gazetteer, *, use_llm: bool) -> None:
@@ -1084,6 +1147,9 @@ def locate(document: dict, gaz: Gazetteer, *, use_llm: bool) -> None:
     if re.search(r"\bweso", normalize(text)):
         hinted.add("Wesoła")
     exclude_msi = tuple(m for m in AMBIGUOUS_DUPLICATE_MSI if m not in hinted)
+    # Korekty dotyczą tylko rozwiązywania. Oryginalną odpowiedź modelu
+    # zachowujemy, by można było odtworzyć wynik bez ponownego użycia API.
+    mentions = _context_mentions(document, mentions, gaz)
     for mention in mentions:
         kind = normalize(mention.get("rodzaj") or "")
         if kind in ("dzielnica", "obszar"):
@@ -1091,12 +1157,19 @@ def locate(document: dict, gaz: Gazetteer, *, use_llm: bool) -> None:
             if district and district not in districts:
                 districts.append(district)
         point, problem = resolve_mention(mention, gaz, document.get("lok_wzmianki_zrodlo", "?"),
-                                         exclude_msi=exclude_msi)
+                                         exclude_msi=exclude_msi, district=document.get("dzielnica"))
         if problem:
             problems.append(problem)
         if point is None:
             continue
-        duplicate = any(abs(p["lat"] - point["lat"]) < 0.0002 and abs(p["lon"] - point["lon"]) < 0.0003 for p in points)
+        # Sąsiednie słupki tego samego przystanku mogą leżeć kilkanaście
+        # metrów od siebie. Numer jest tu częścią nazwy obiektu.
+        duplicate = any(
+            abs(p["lat"] - point["lat"]) < 0.0002 and abs(p["lon"] - point["lon"]) < 0.0003
+            and not (p["precyzja"] == point["precyzja"] == "obiekt"
+                     and p["nazwa"] != point["nazwa"]
+                     and re.search(r" 0\d$", p["nazwa"]) and re.search(r" 0\d$", point["nazwa"]))
+            for p in points)
         if not duplicate:
             points.append(point)
     # obszar (osiedle) tylko wtedy, gdy nie ma nic dokładniejszego

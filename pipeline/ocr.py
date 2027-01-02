@@ -1,6 +1,8 @@
 """OCR skanow PDF: Mistral OCR (gdy jest klucz) albo lokalny tesseract + poppler."""
 import base64
+import hashlib
 import os
+from pathlib import Path
 import re
 import shutil
 import subprocess
@@ -23,10 +25,36 @@ def _engine_order() -> list:
     return ["mistral", "tesseract"] if mistral_available() else ["tesseract"]
 
 
+REVIEW_CACHE = config.REPO_ROOT / "pipeline" / "cache" / "review"
+
+
+def _valid_pdf(payload):
+    return payload.lstrip().startswith(b"%PDF-") and b"%%EOF" in payload[-1024:]
+
+
+def review_pdf(pdf_url: str, *, cache=False) -> bytes:
+    """Użyj lokalnej kopii skanu, jeśli wcześniej przygotowano ją bez udziału API."""
+    path = REVIEW_CACHE / (hashlib.sha256(pdf_url.encode()).hexdigest() + ".pdf")
+    if path.is_file():
+        payload = path.read_bytes()
+        if _valid_pdf(payload):
+            return payload
+    payload = http.get_bytes(pdf_url)
+    if not _valid_pdf(payload):
+        raise http.DownloadError("BIP: niepełny PDF lub inny format")
+    if cache:
+        REVIEW_CACHE.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=REVIEW_CACHE) as folder:
+            pending = Path(folder) / path.name
+            pending.write_bytes(payload)
+            pending.replace(path)
+    return payload
+
+
 def _ocr_mistral(pdf_url: str) -> str:
     import requests
 
-    payload = http.get_bytes(pdf_url)
+    payload = review_pdf(pdf_url)
     data_uri = "data:application/pdf;base64," + base64.b64encode(payload).decode("ascii")
     response = requests.post(
         config.MISTRAL_API_BASE + "/ocr",
@@ -35,10 +63,10 @@ def _ocr_mistral(pdf_url: str) -> str:
             "model": config.OCR_MODEL,
             "document": {"type": "document_url", "document_url": data_uri},
         },
-        timeout=300,
+        timeout=300, allow_redirects=False,
     )
     if response.status_code != 200:
-        raise RuntimeError("Mistral OCR HTTP %d: %s" % (response.status_code, response.text[:200]))
+        raise RuntimeError("Mistral OCR HTTP %d" % response.status_code)
     pages = response.json().get("pages", [])
     return "\n\n".join(page.get("markdown", "") for page in pages).strip()
 

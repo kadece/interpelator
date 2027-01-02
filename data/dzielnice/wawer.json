@@ -269,7 +269,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "grupa-radnych-interpelacja-nr-336",
-"updated": "2027-01-01T07:01:24",
+"updated": "2027-01-02T09:42:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49781/94442717/ID-336-MNO..pdf/93d61913-7d78-b1b3-bc7b-005439eed239?t=1797862772529",
 "pdf_pismo_nazwa": "ID-336-MNO..pdf",
@@ -286,10 +286,24 @@
 },
 {
 "rodzaj": "ulica",
+"ulica": "Wilgi"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Otawska"
+},
+{
+"rodzaj": "ulica",
 "ulica": "Izbicka"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Wilgi",
+"numer": "29",
+"nazwa": "Przedszkole nr 107"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "886dd6ef282c",
 "lokalizacje": [
 {
@@ -297,14 +311,35 @@
 "lat": 52.185028,
 "lon": 21.195558,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wilgi",
+"lat": 52.185355,
+"lon": 21.202028,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Otawska",
+"lat": 52.184514,
+"lon": 21.196845,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Izbicka",
 "lat": 52.182435,
 "lon": 21.216266,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przedszkole nr 107 \"Bajkowe Przedszkole\"",
+"lat": 52.185928,
+"lon": 21.196994,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -316,7 +351,10 @@
 ],
 "obszary": [
 "Wawer"
-]
+],
+"podsumowanie_pismo": "Radni Dzielnicy Wawer zwracają się z interpelacją dotyczącą zachowania obecnej organizacji ruchu w rejonie ulic Limby, Wilgi, Otawskiej i Izbickiej. Wnioskują o uwzględnienie stanowiska mieszkańców popierających utrzymanie istniejącego układu drogowego, ze względu na względy bezpieczeństwa ruchu, w tym pieszych korzystających z Przedszkola nr 107 przy ul. Wilgi 29. Proszą o równomierne rozłożenie ruchu samochodowego i analizy bezpieczeństwa przed ewentualnymi zmianami.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

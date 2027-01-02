@@ -5136,7 +5136,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-14",
 "slug": "tyszka-bartlomiej-interpelacja-nr-691",
-"updated": "2026-12-20T08:11:51",
+"updated": "2027-01-02T09:51:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/691_BTyszka.pdf/0d78c62e-9522-b08f-8121-6214e12196b8?t=1790929585791",
 "pdf_pismo_nazwa": "691_BTyszka.pdf",
@@ -5148,15 +5148,28 @@
 "tresc": "UI) - K- AMOR -PD. O003, ŹŻ4, doOć6\r\n\r\nULA rę 634\r\nBartłomiej Tyszka Szanowny Pan\r\nRadny Dzielnicy Śródmieście Aleksander Ferens\r\nm.st. Warszawy Burmistrz Dzielnicy Śródmieście\r\n\r\nm. st. Warszawy\r\n\r\nInterpelacja\r\nOldman (ane Uyrmig) rty\r\n\r\nW ostatnim czasie przy Pl. Powstańców, jadąc od ulicy Szpitalnej w stronę skrzyżowania ze\r\nŚwiętokrzyską, zgodnie z sugestią mieszkańców ulic Chmielnej, Zgody, Szpitalnej, Górskiego\r\noraz przylegających, zmieniona została organizacja ruchu. Poprzedni układ powodował\r\ntworzenie się gigantycznych korków, cieszymy się więc, iż Zarząd Dróg Miejskich zareagował\r\ntak szybko i przywrócił prawidłową przepustowość.\r\n\r\nOprócz oznaczeń pionowych, na jedni naklejone zostały oznaczenia poziome w barwie żółtej\r\nco oczywiście odczytywane powinno być jako aktualne wyznaczenie organizacji i odwołanie\r\norganizacji ruchu w barwie białej. W praktyce jednak, dla przeciętnego kierowcy bardziej\r\nwidoczna jest organizacja w barwie białej co może wprowadzić chaos na końcowym etapie\r\nwyboru pasa ruchu. W imieniu mieszkańców zwracam się do Pana z prośbą o informację, kiedy\r\nta organizacja ruchu zostanie „namalowana” na stałe, by odbierana była przez kierowców w\r\nsposób jednoznaczny i nie wprowadzała w błąd kierowców. Jeśli plan małowania nie został\r\njeszcze określony, proszę, by organ zlecający te prace, w trybie pilnym je zarządził.\r\n\r\nZ Poważaniem",
 "lok_wzmianki": [
 {
+"rodzaj": "skrzyzowanie",
+"ulica": "Plac Powstańców",
+"ulica2": "Świętokrzyska"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Szpitalna"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Chmielna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Zgody"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Górskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0a6917a1d458",
 "lokalizacje": [
 {
@@ -5164,17 +5177,27 @@
 "lat": 52.232976,
 "lon": 21.014888,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Chmielna",
 "lat": 52.229081,
 "lon": 20.999814,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wojciecha Górskiego",
+"lat": 52.233775,
+"lon": 21.015779,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Plac Powstańców",
+"nieznana ulica (spoza Warszawy?): Zgody"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -5185,7 +5208,10 @@
 "obszary": [
 "Śródmieście",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o termin wykonania docelowych oznaczeń poziomych organizacji ruchu przy Placu Powstańców, które miałyby zastąpić tymczasowe oznaczenia żółte i zapewnić jednoznaczność dla kierowców.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Śródmieście przekazał informację, że prace nad docelowymi oznaczeniami poziomymi zostały zaplanowane na najbliższe tygodnie i zostaną zrealizowane w trybie priorytetowym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5197,7 +5223,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "tyszka-bartlomiej-interpelacja-nr-690",
-"updated": "2026-12-20T08:11:58",
+"updated": "2027-01-02T09:51:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/690_BTyszka.pdf/c97d1aa7-0a3e-318b-f76e-814c7e6cf745?t=1790929579220",
 "pdf_pismo_nazwa": "690_BTyszka.pdf",
@@ -5211,16 +5237,44 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.87,
 "tresc_odpowiedzi": "Warszawa, 9 października 2026 r.\nUD-IX-WOR-RD.0003.30.2026\nPan\nBartłomiej Tyszka\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 690\nSzanowny Panie Radny,\nodpowiadając na Pana interpelację dotyczącą czasowego wyłączenia z użytkowania parkingu strzeżonego przy ul. Ptasiej, zlokalizowanego w rejonie Hali Mirowskiej i Hali Gwardii informuję, że Pan Arkadiusz Łapkiewicz, Dyrektor Zarządu Terenów Publicznych przekazał, że przedmiotowy parking został czasowo wyłączony z eksploatacji w związku z realizacją przedsięwzięcia inwestycyjnego obejmującego przebudowę, rewaloryzację i eksploatację budynku Hali Gwardii oraz koniecznością udostępnienia terenu na potrzeby prac przygotowawczych związanych z planowaną inwestycją.\nPodstawę formalnoprawną przekazania terenu stanowią postanowienia umowy o partnerstwie publiczno-prywatnym (PPP), zawartej w dniu 8 grudnia 2025 r. pomiędzy m.st. Warszawą, a CBR Events Sp. z o.o., a także protokół przekazania terenu tymczasowego parkingu strzeżonego przy ul. Ptasiej z dnia 1 kwietnia 2026 r.\nMając na uwadze powyższe teren parkingu został przekazany na potrzeby realizacji przedsięwzięcia, a Zarząd Terenów Publicznych zaprzestał prowadzenia działalności parkingowej w tej lokalizacji.\nPan Arkadiusz Łapkiewicz poinformował, że na ww. obszarze przewidziano przeprowadzenie badań archeologicznych oraz uzupełniających badań geotechnicznych, w tym odwiertów mających na celu weryfikację warunków posadowienia budynku Pałacu Lubomirskich. Prace te stanowią element przygotowania inwestycji obejmującej m.in. rewaloryzację Hali Gwardii, budowę podziemnej części parkingowej, przebudowę infrastruktury technicznej oraz układu komunikacyjnego.\nProwadzenie wskazanych badań archeologicznych zostało objęte decyzją Mazowieckiego Wojewódzkiego Konserwatora Zabytków z dnia 12 czerwca 2026 r., znak WA.5161.1.10.2026.AO, wydaną na rzecz CBR Events Sp. z o.o. Decyzja określa warunki konserwatorskie prowadzenia prac, a pozwolenie zachowuje ważność do dnia 12 czerwca 2027 r.\nNależy zaznaczyć, że przedmiotowy teren znajduje się na obszarze objętym ochroną konserwatorską i archeologiczną. W konsekwencji realizacja prac wymaga przestrzegania warunków określonych przez właściwy organ ochrony zabytków. W przypadku ujawnienia reliktów archeologicznych konieczne może okazać się przeprowadzenie dodatkowych czynności badawczych oraz uzyskanie stosownych uzgodnień konserwatorskich, co może mieć wpływ na harmonogram przedsięwzięcia.\nOdnosząc się do kwestii wskazanego w przedmiotowej interpelacji wcześniejszego zajęcia terenu oraz ograniczenia dostępności miejsc parkingowych dla mieszkańców informuję, że przekazanie terenu zostało formalnie udokumentowane protokołem z dnia 1 kwietnia 2026 r. Udostępnienie terenu nastąpiło na potrzeby realizacji przedsięwzięcia objętego umową o partnerstwie publiczno-prywatnym.\nZarząd Terenów Publicznych nie dysponuje obecnie potwierdzonym terminem rozpoczęcia zasadniczych robót budowlanych związanych z przebudową Hali Gwardii. Ustalenie szczegółowego harmonogramu pozostaje w zakresie właściwości podmiotów odpowiedzialnych za realizację przedsięwzięcia.\nW zakresie skutków finansowych czasowego wyłączenia parkingu z eksploatacji informuję, że średni miesięczny przychód z działalności parkingowej, obliczony dla okresu od października 2025 r. do marca 2026 r., wyniósł 79 629,25zł. Wskazana kwota obrazuje średni poziom miesięcznych przychodów uzyskiwanych przez Zarząd Terenów Publicznych z eksploatacji parkingu przed jego wyłączeniem z użytkowania.\nDyrektor ZTP przekazał, że kwestia dotycząca wysokości miesięcznych wpływów od wykonawcy robót z tytułu zajęcia przedmiotowego terenu wymaga potwierdzenia na podstawie postanowień umowy o partnerstwie publiczno-prywatnym oraz dokumentacji dotyczącej zasad finansowego rozliczania udostępnionego terenu. Przedstawione dane o przychodach parkingowych nie stanowią informacji o należnościach z tego tytułu. Czasowe wyłączenie parkingu z użytkowania nie wynika z awarii infrastruktury parkingowej ani z decyzji dotyczących jego bieżącej eksploatacji, lecz jest bezpośrednio związane z koniecznością udostępnienia terenu na potrzeby realizacji przedsięwzięcia inwestycyjnego. Termin ewentualnego ponownego udostępnienia terenu na cele parkingowe pozostaje uzależniony od przebiegu i zakończenia prac prowadzonych przez inwestora oraz dalszych ustaleń dotyczących docelowego zagospodarowania przedmiotowej nieruchomości.\nJednocześnie informuję, iż Zarząd Terenów Publicznych realizując zadania związane z zarządzaniem parkingami strzeżonymi, przekazał teren przy ul. Ptasiej na potrzeby przedsięwzięcia realizowanego w formule partnerstwa publiczno-prywatnego, zgodnie z przyjętymi ustaleniami i dokumentacją dotyczącą przedmiotowej inwestycji.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Nowy Świat",
+"ulica2": "Krakowskie Przedmieście"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Hala Gwardii"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Pałac Lubomirskich"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2c7bb828ac3b",
 "lokalizacje": [],
-"lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Hala Gwardii",
+"nieznany obiekt: Pałac Lubomirskich"
+],
+"dzielnice_tekst": [
+"Śródmieście"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście pyta o przyczyny czasowego wyłączenia z użytkowania parkingu pomiędzy Halą Gwardii a Pałacem Lubomirskich, o straty finansowe dzielnicy z tytułu braku przychodu oraz o termin rozpoczęcia remontu Hali Gwardii.",
+"podsumowanie_odpowiedz": "Zarząd Terenów Publicznych przekazał, że parking został wyłączony z użytkowania na potrzeby realizacji inwestycji obejmującej przebudowę Hali Gwardii, w tym badania archeologiczne i geotechniczne. Średni miesięczny przychód z parkingu przed wyłączeniem wynosił 79 629,25 zł. Termin ponownego udostępnienia terenu na cele parkingowe zależy od przebiegu prac inwestora.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5232,7 +5286,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "tyszka-bartlomiej-interpelacja-nr-689",
-"updated": "2026-12-20T08:12:04",
+"updated": "2027-01-02T09:51:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/689_BTyszka.pdf/1f0ac962-16dc-0791-cc0f-c97b74a81638?t=1790929574605",
 "pdf_pismo_nazwa": "689_BTyszka.pdf",
@@ -5252,7 +5306,7 @@
 "ulica": "Elektoralna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ab119b43e2ab",
 "lokalizacje": [
 {
@@ -5260,7 +5314,7 @@
 "lat": 52.240254,
 "lon": 20.997723,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5274,7 +5328,10 @@
 "obszary": [
 "Śródmieście",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o powód wyłączenia z parkowania miejsc postojowych na ulicy Elektoralnej, nazwy inwestora i wykonawcy robót, kwotę rekompensaty za zajęcie terenu oraz termin przywrócenia miejsc postojowych.",
+"podsumowanie_odpowiedz": "Urząd informuje, że wyłączenie miejsc postojowych wynika z zatwierdzonego w kwietniu 2025 roku projektu czasowej organizacji ruchu, umożliwiającego manewry pojazdów budowlanych obsługujących rozbudowę budynku w podwórzu ZGN przy Al. Jana Pawła II 34. Inwestycja realizowana jest przez firmę Unibep S.A. na zlecenie Polskiego Holdingu Nieruchomości S.A. Data przywrócenia miejsc postojowych nie jest znana i zależy od postępu prac budowlanych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5286,7 +5343,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "salach-piotr-interpelacja-nr-688",
-"updated": "2026-12-20T08:59:45",
+"updated": "2027-01-02T10:05:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/688_PSalach.pdf/53dfb313-2bec-a525-f6bf-a2b05a5d5b31?t=1789565478551",
 "pdf_pismo_nazwa": "688_PSalach.pdf",
@@ -5300,16 +5357,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.87,
 "tresc_odpowiedzi": "Warszawa, 30 września 2026 r.\nUD-IX-WOR-RD.0003.27.2026\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 688\nSzanowny Panie Wiceprzewodniczący,\nodpowiadając na Pana interpelację w sprawie organizacji zajęć z pierwszej pomocy dla mieszkańców Dzielnicy Śródmieście, poniżej przekazuję co następuje.\nAd 1\nW dniach 19-28 października br. Dzielnica Śródmieście realizować będzie szkolenia dla mieszkańców z zakresu Ochrony Ludności i Obrony Cywilnej. W programie szkolenia wynikającym wprost z rozporządzenia Ministra Spraw Wewnętrznych i Administracji znajduje się odrębny moduł szkoleniowy poświęcony pierwszej pomocy. Szkolenia przewidziane dla ponad 600 mieszkańców Dzielnicy Śródmieście realizowane będą w Ramach Programu OLiOC 2025-2026. Środki na ich realizację przekazał Wojewoda Mazowiecki oraz Miasto Stołeczne Warszawa - Stołeczne Centrum Bezpieczeństwa.\nAd 2\nSzkolenia z pierwszej pomocy realizowane są cyklicznie przez Urząd Dzielnicy Śródmieście. Przykładem takich działań jest program Warszawa Chroni, który obejmuje nie tylko pikniki bezpieczeństwa, ale również szkolenia m.in. z pierwszej pomocy, które odbywały się na sali rady Urzędu Dzielnicy Śródmieście. Dzielnicowym koordynatorem programu Warszawa chroni jest Pan Piotr Szychowski - Naczelnik Wydziału Obsługi Rad i Legislacji dla Dzielnicy Śródmieście m.st. Warszawy.\nAd 3\nUrząd Dzielnicy Śródmieście zrealizował dla Młodzieżowej Rady Dzielnicy Śródmieście szkolenie z medycyny taktycznej. Szkolenie zostało przeprowadzone przez uznanych medyków pola walki, będących byłymi operatorami Jednostki Wojskowej Komandosów - Łukasza Sikorę „Sikora\" i Krzysztofa Plutę „Wira”. Dzięki szkoleniu w każdej szkole znajduje się uczeń przeszkolony m.in. w używaniu staży taktycznej oraz w tamowaniu masywnych krwotoków i innych zagadnieniach medycyny taktycznej. Szkolenie sfinansowano w ramach programu Mazowsze dla Młodzieży.\nAd 4\nW tegorocznym budżecie Dzielnica Śródmieście nie dysponuje środkami umożliwiającymi realizację szkoleń dla mieszkańców z zakresu medycyny taktycznej. Dodatkowo, pragnę przypomnieć, iż w aktualnym stanie prawnym zagadnienia związane z bezpieczeństwem (w tym organizacja szkoleń dla mieszkańców) nie jest zadaniem własnym dzielnicy. Na chwilę obecną trwają zaawansowane prace legislacyjne zmierzające do zmiany wyżej wymienionego stanu rzeczy.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0a2048874896",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny wnioskuje o zorganizowanie przez Dzielnicę Śródmieście bezpłatnych zajęć z pierwszej pomocy dla mieszkańców, w tym z elementami pierwszej pomocy pola walki, oraz pyta o możliwość realizacji programu, dostępne środki i terminy.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że w październiku 2026 roku odbędą się szkolenia z pierwszej pomocy dla ponad 600 mieszkańców w ramach Programu OLiOC 2025-2026, finansowane przez Wojewodę Mazowieckiego i Miasto Stołeczne Warszawa. Dodatkowo, realizowane są cykliczne szkolenia z pierwszej pomocy, a w 2025 roku przeprowadzono szkolenie z medycyny taktycznej dla Młodzieżowej Rady Dzielnicy. Dzielnica nie dysponuje środkami na szkolenia z medycyny taktycznej dla mieszkańców w 2026 roku, a organizacja szkoleń nie jest obecnie zadaniem własnym dzielnicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5321,7 +5390,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "salach-piotr-interpelacja-nr-687",
-"updated": "2026-12-20T08:59:51",
+"updated": "2027-01-02T10:05:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/687_PSalach.pdf/37ed80d4-a6d9-3999-862d-71e06aac3859?t=1789565474378",
 "pdf_pismo_nazwa": "687_PSalach.pdf",
@@ -5335,16 +5404,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.84,
 "tresc_odpowiedzi": "Warszawa, 30 września 2026 r.\nWEW/11032/2026/UD-IX-WOD-ZD\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 687\nSzanowny Panie Wiceprzewodniczący,\nodpowiadając na Pana interpelację dotyczącą nadmiernego hałasu emitowanego przez pojazdy na terenie Dzielnicy Śródmieście m.st Warszawy informuję, że Pan inspektor Marek Żyra, Komendant Rejonowy Policji Warszawa I przekazał, że Funkcjonariusze KRP I oraz pełniący służbę na terenie Dzielnicy Śródmieście policjanci ze stanu Oddziału Prewencji Policji w Warszawie w ramach posiadanych kompetencji zobowiązani są do reagowania i eliminowania wszelkich ujawnionych wykroczeń i przestępstw oraz zapewnienie bezpieczeństwa uczestnikom ruchu drogowego, w tym wyeliminowanie pojazdów emitujących nadmierny hałas. Ponadto, policjanci tutejszej jednostki uczestniczą w działaniach organizowanych przez Wydział Ruchu Drogowego Komendy Stołecznej Policji pt. „Nielegalne wyścigi samochodowe”, „Ciche miasto\", „Trzeźwy kierowca\", „Ciche Śródmieście”, „Motocykle”. Wskazane działania ukierunkowane są na bezwzględną reakcję funkcjonariuszy na wszelkie wykroczenia popełniane przez kierujących pojazdami. Komenda Rejonowa Policji Warszawa I nie dysponuje urządzeniem do pomiaru poziomu hałasu. Wszelkie informacje dotyczące przekraczania dozwolonej prędkości oraz nielegalnych rajdów/wyścigów zostają niezwłocznie przekazywane do Wydziału Ruchu Drogowego KSP, celem podjęcia stosownych działań przez wyspecjalizowane grupy SPEED.\nPan inspektor Marek Żyra poinformował, że po analizie zapisów znajdujących się w systemie Policji za okres od 1 stycznia 2026 r. do 31 sierpnia 2026 r. ustalono, że podlegli mu funkcjonariusze uzyskali następujące wyniki w zakresie przestrzegania przepisów ustawy z dnia 20 czerwca 1997 r.\nPrawo o ruchu drogowym:\ndokonanie kontroli pojazdów - 6.911;\nnałożone mandaty karne - 667;\nsporządzone notatki do dalszych czynności - 772;\nzatrzymanie kierowców pod wpływem alkoholu - 33;\nzatrzymanie kierowców pod wpływem środków odurzających - 31;\nzatrzymanie kierowców, którzy naruszyli wydany zakaz sądowy - 11;\nzatrzymanie kierowców niestosujących się do decyzji o cofnięciu uprawnień do kierowania pojazdem - 13;\nzatrzymanie kierowców poruszających się bez wymaganych uprawnień - 43;\nzatrzymanie praw jazdy - 67;\nzatrzymanie dowodów rejestracyjnych - 155;\nsporządzenie informacji do UFG - 21.\nKomendant Rejonowy Policji Warszawa I dodał, że wskazane wyżej wyniki nie stanowią pełnego odzwierciedlenia całokształtu pracy funkcjonariuszy pionu prewencji tutejszej jednostki Policji. Wskazani funkcjonariusze codziennie realizują szereg zadań wynikających z ustawy z dnia 6 kwietnia 1990 r. o Policji, w szczególności podejmując interwencję zlecone, realizując działania w sytuacjach kryzysowych, a także wykonując zadania związane z prewencyjnym zabezpieczeniem licznych zgromadzeń oraz innych przedsięwzięć organizowanych na terenie Dzielnicy Śródmieście m.st. Warszawy.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "48a64ed3c257",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o przekazanie do Komendy Rejonowej Policji Warszawa I wniosku o przeprowadzenie kolejnych akcji kontrolnych dotyczących nadmiernego hałasu emitowanego przez samochody na terenie Dzielnicy Śródmieście, szczególnie w godzinach wieczornych i nocnych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazał interpelację do Komendy Rejonowej Policji Warszawa I. Policja informuje, że funkcjonariusze podejmują działania w ramach akcji „Ciche Śródmieście” oraz innych interwencji, jednak nie dysponuje urządzeniami do pomiaru poziomu hałasu. Wyniki działań policyjnych z 2026 roku obejmują m.in. 6 911 kontroli pojazdów i 667 mandatów karnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5356,7 +5437,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "salach-piotr-interpelacja-nr-686",
-"updated": "2026-12-20T09:00:01",
+"updated": "2027-01-02T10:05:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/686_PSalach.pdf/90852b55-b71f-1367-092e-6ef7b5cc5dd5?t=1789565471285",
 "pdf_pismo_nazwa": "686_PSalach.pdf",
@@ -5372,11 +5453,11 @@
 "tresc_odpowiedzi": "Warszawa, 6 października 2026 r.\nUD-IX-WOR-RD.0003.25.2026\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 686\nSzanowny Panie Wiceprzewodniczący,\nodpowiadając na Pana interpelację w sprawie remontu schodów przy ul. Górnośląskiej, poniżej przekazuję co następuje.\nAd 1\nObecnie wykonywany jest remont belki konstrukcyjnej schodów oraz wymieniane są płyty okładzinowe z piaskowca.\nAd 2\nZadanie nie zostało ukończone w zakładanym uprzednio terminie z powodu konieczności wprowadzenia zmian projektowych wynikających z okoliczności zaistniałych po wykonaniu prac rozbiórkowych.\nAd 3\nZakończenie prac przewidziane jest na 20 listopada br.\nAd 4\nMając na uwadze dobro mieszkańców ciąg komunikacyjny jest wyłączany okresowo i zamiennie. Schody zostaną udostępnione mieszkańcom przed okresem zimowym.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Górnośląska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f11e3a30874d",
 "lokalizacje": [
 {
@@ -5384,7 +5465,7 @@
 "lat": 52.225169,
 "lon": 21.036101,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5396,7 +5477,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o stan prac remontowych niedokończonych schodów przy ul. Górnośląskiej, przyczyny opóźnienia oraz termin zakończenia inwestycji. Interesuje się także planami zapewnienia bezpieczeństwa użytkownikom w okresie jesienno-zimowym.",
+"podsumowanie_odpowiedz": "Obecnie trwa remont belki konstrukcyjnej schodów oraz wymiana płyt okładzinowych z piaskowca. Opóźnienie wynikało z konieczności wprowadzenia zmian projektowych po pracach rozbiórkowych. Zakończenie prac planowane jest na 20 listopada. Schody zostaną udostępnione mieszkańcom przed okresem zimowym, a ciąg komunikacyjny jest okresowo wyłączany i zamienny.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5408,7 +5492,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "salach-piotr-interpelacja-nr-685",
-"updated": "2026-12-20T10:00:38",
+"updated": "2027-01-02T10:24:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/685_PSalach.pdf/6993ecee-45f2-7d08-99b4-2af3ce712ec2?t=1788175361668",
 "pdf_pismo_nazwa": "685_PSalach.pdf",
@@ -5428,52 +5512,63 @@
 "tresc_odpowiedzi": "Warszawa, 17 września 2026 r.\nWEW/6357/2026/UD-IX-WOD-ZD\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 685\nSzanowny Panie Wiceprzewodniczący,\nodpowiadając na Pana interpelację w sprawie upamiętnienia Wandy Traczyk-Stawskiej „Pączek” poprzez nadanie jej imienia jednej z przestrzeni publicznych w Śródmieściu informuję, że Pan Paweł Piechna, Zastępca Dyrektora Biura Geodezji i Katastru Urzędu m.st. Warszawy przekazał, że zgodnie z Uchwałą Nazewniczą sprawa nadania nazwy zostanie przekazana do opinii Zespołu Nazewnictwa Miejskiego oraz Komisji ds. Nazewnictwa Miejskiego Rady m.st. Warszawy.\nKolejne informacje w przedmiotowej sprawie otrzyma Pan niezwłocznie po zakończeniu posiedzeń ww. gremiów.\nBurmistrz Dzielnicy\nAleksander Ferens\n\nWarszawa, 23 września 2026 r.\nWEW/9120/2026/UD-IX-WOD-ZD\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 685\nSzanowny Panie Wiceprzewodniczący,\nnawiązując do mojej odpowiedzi z 17 września br. na Pana interpelację w sprawie upamiętnienia Wandy Traczyk-Stawskiej „Pączek\" poprzez nadanie jej imienia jednej z przestrzeni publicznych w Śródmieściu informuję, że Pan Paweł Piechna, Zastępca Dyrektora Biura Geodezji i Katastru Urzędu m.st. Warszawy przekazał, że zgodnie z Uchwałą Nazewniczą sprawa ta została przekazana do Zespołu Nazewnictwa Miejskiego oraz Komisji ds. Nazewnictwa Miejskiego Rady m.st. Warszawy. Ww. gremia na posiedzeniach w dniach 09.09.2026 r. i 16.09.2026 r., zajęły się sprawą upamiętnienia Wandy Traczyk-Stawskiej „Pączek\" jednak nie zajęły ostatecznego stanowiska, z uwagi na fakt, iż dwóch innych dzielnic wpłynęły podobne zgłoszenia.\nPan Paweł Piechna poinformował, że przedmiotowa sprawa wymaga dalszych uzgodnień oraz analizy przedstawionych propozycji. Dodał również, iż Prezydent m.st. Warszawy rozważa odstąpienie od 5 letniej karencji dla nadania nazwy pamiątkowej obiektowi miejskiemu, wynikającej z § 9 Uchwały Nazewniczej.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Aleje Jerozolimskie"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Trakt Napoleoński"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Powiśle"
+"nazwa": "Plac Pięciu Rogów"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Nówka Funkiel"
+"rodzaj": "ulica",
+"ulica": "Nowy Świat"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Chmielna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Bracka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Marszałkowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a4f156a2c0f7",
 "lokalizacje": [
 {
-"nazwa": "Aleje Jerozolimskie",
-"lat": 52.208129,
-"lon": 20.946597,
+"nazwa": "Plac Pięciu Rogów",
+"lat": 52.23272,
+"lon": 21.015344,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Trakt Napoleoński",
-"lat": 52.193428,
-"lon": 21.19651,
+"nazwa": "Nowy Świat",
+"lat": 52.23307,
+"lon": 21.019576,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Warszawa Powiśle",
-"lat": 52.234078,
-"lon": 21.029892,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Chmielna",
+"lat": 52.229081,
+"lon": 20.999814,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Nówka Funkiel",
-"lat": 52.247231,
-"lon": 21.083389,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Bracka",
+"lat": 52.230942,
+"lon": 21.018913,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Marszałkowska",
+"lat": 52.230908,
+"lon": 21.010933,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5481,13 +5576,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Południe",
-"Śródmieście"
+"Śródmieście",
+"Wola"
 ],
 "obszary": [
-"Praga-Południe",
-"Śródmieście"
-]
+"Śródmieście",
+"Wola"
+],
+"podsumowanie_pismo": "Radny wnioskuje o rozważenie upamiętnienia Wandy Traczyk-Stawskiej poprzez nadanie jej imienia jednej z przestrzeni publicznych w Śródmieściu, w szczególności Placu Pięciu Rogów lub innej zrewitalizowanej przestrzeni w bezpośrednim sąsiedztwie. Zwraca uwagę na jej wyjątkowe zasługi dla Warszawy, status Honorowej Obywatelki oraz związek z obszarem Śródmieścia, a także możliwość odstąpienia od pięcioletniej karencji w nazewnictwie.",
+"podsumowanie_odpowiedz": "Urząd przekazał sprawę do opinii Zespołu Nazewnictwa Miejskiego oraz Komisji ds. Nazewnictwa Miejskiego Rady m.st. Warszawy. Gremia nie zajęły ostatecznego stanowiska z uwagi na zbieżne wnioski z innych dzielnic. Prezydent rozważa odstąpienie od pięcioletniej karencji w nazewnictwie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5499,7 +5597,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "gorski-krzysztof-interpelacja-nr-684",
-"updated": "2026-12-20T10:08:50",
+"updated": "2027-01-02T10:26:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/684_KG%C3%B3rski.pdf/314d594a-ef18-c71c-9501-264663bdd480?t=1788166588446",
 "pdf_pismo_nazwa": "684_KGórski.pdf",
@@ -5513,16 +5611,38 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.84,
 "tresc_odpowiedzi": "Warszawa, 11 września 2026 r.\nWEW/4143/2026/UD-IX-WOD-ZD\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 684\nSzanowny Panie,\nodpowiadając na Pana interpelację informuję, że Pani Małgorzata Gawęcka, Dyrektor Zakładu Gospodarowania Nieruchomościami w Dzielnicy Śródmieście m.st. Warszawy przekazała, że zadanie inwestycyjne „Remont i przebudowa budynku przy ulicy Rynek Nowego Miasta 7 (dawne kino Wars) oraz pomieszczenia piwnicznego zlokalizowanego na działce nr ewidencyjny 15/3 na wielofunkcyjny obiekt kultury” realizowane jest na podstawie Uchwały Rady Miasta Stołecznego Warszawy nr XCIII/1317/2023 w sprawie budżetu miasta stołecznego Warszawy na 2024 rok, przyjętej przez Radę m.st. Warszawy 14 grudnia 2023 r.\nPani Małgorzata Gawęcka poinformowała, że budynek jest zaprojektowany jako wielofunkcyjny obiekt kultury z wiodącą funkcją teatralną. Wykonano projekt budowlany, projekty techniczne, specyfikacje techniczne wykonania oraz uzyskano decyzje o pozwoleniu na budowę nr 327/SRD/PB/2025 z 24.10.2025 r. Aktualnie trwa analiza ofert złożonych w postępowaniu dotyczącym zamówienia publicznego TZ-133/R/26, data publikacji 26.05.2026 r., na realizację prac.\nTermin realizacji zadania inwestycyjnego polegającego na remoncie i przebudowie obiektu, zgodnie ze Specyfikacją Warunków Zamówienia określony jest na 30.10.2028 r.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Krakowskie Przedmieście",
+"numer": "4",
+"nazwa": "Kino Wars"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5d129de9bf4c",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Krakowskie Przedmieście 4",
+"lat": 52.238477,
+"lon": 21.018019,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny pyta o termin faktycznego oddania do użytku lokalu po dawnym kinie Wars oraz o plany dotyczące jego zagospodarowania.",
+"podsumowanie_odpowiedz": "Zadanie inwestycyjne realizowane jest na podstawie uchwały budżetowej. Wykonano projekt, uzyskano pozwolenie na budowę i trwa analiza ofert na realizację prac. Termin zakończenia remontu i przebudowy określono na 30.10.2028 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5534,7 +5654,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "gorski-krzysztof-interpelacja-nr-683",
-"updated": "2026-12-20T10:08:59",
+"updated": "2027-01-02T10:26:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/683_KG%C3%B3rski.pdf/d35d7262-d646-ceef-d967-c99a784be78a?t=1788166584914",
 "pdf_pismo_nazwa": "683_KGórski.pdf",
@@ -5554,41 +5674,47 @@
 "tresc_odpowiedzi": "Warszawa, 21 września 2026 r.\nWEW/7114/2026/UD-IX-WOD-ZD\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 683\nSzanowny Panie,\nodpowiadając na Pana interpelację w sprawie sygnalizacji świetlnej na skrzyżowaniu ul. Konwiktorskiej z ul. Bonifraterską oraz wyłączenia z ruchu fragmentu ul. Bonifraterskiej informuję, że Pan Łukasz Puchalski, Dyrektor Zarządu Dróg Miejskich przekazał, że remont północnego fragmentu ul. Bonifraterskiej przy skrzyżowaniu z ul. Słomińskiego nie jest możliwy. Brak takiej możliwości wynika z faktu, że zgodnie z informacjami uzyskanymi od Konserwatora Zabytków - pod ulicą znajdują się podziemne fortyfikacje będące w złym stanie technicznym. W przypadku prowadzenia robót budowlanych lub przywrócenia ruchu samochodowego występuje więc potencjalne zagrożenie katastrofą budowlaną. Z tego powodu ul. Bonifraterska jest wyłączona z ruchu na odcinku od ul. Międzyparkowej do ul. Słomińskiego. Zarząd Dróg Miejskich nie ma informacji o żadnych działaniach, które miałyby to zmienić.\nPan Łukasz Puchalski dodał również, że trudno jest jednoznacznie ocenić, czy otwarcie ww. odcinka rzeczywiście przyczyniłoby się do poprawy płynności i bezpieczeństwa ruchu.\nJednocześnie informuję, że wyjaśnienia w zakresie wprowadzenia zmian w sygnalizacji świetlnej na skrzyżowaniu ul. Konwiktorskiej z ul. Bonifraterską otrzyma Pan niezwłocznie po uzyskaniu wyjaśnień od Dyrektora Biura Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy.\nBurmistrz Dzielnicy\nAleksander Ferens\n\nWarszawa, 27 października 2026 r.\nWEW/20617/2026/UD-IX-WOD-ZD\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 683\nSzanowny Panie,\nnawiązują do mojej odpowiedzi z 21.09.2026 . na Pana interpelację, poniżej przekazuję dodatkowe wyjaśnienia w zakresie dotyczącym wprowadzenia zmian w sygnalizacji świetlnej na skrzyżowaniu ul. Konwiktorskiej z ul. Bonifraterską uzyskane od Pana Michała Lejka, p.o. Dyrektora Biura Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy.\nPan Michał Lejk przekazał, że nie widzi możliwości wyłączenia całej ulicy z ruchu kołowego. Zamiast tego, rekomenduje zaślepienie jej na wysokości skrzyżowania ul. Franciszkańskiej z ul. Zakroczymską. Zaznaczył również, że wprowadzenie sygnalizacji świetlnej dedykowanej do skrętu w lewo z ul. Konwiktorskiej w ul. Bonifraterską jest niemożliwe bez ponownej przebudowy tego skrzyżowania.\nKonieczność wyeliminowania ruchu tranzytowego z obszaru Nowego Miasta została potwierdzona przez Biuro Zarządzania Ruchem Drogowym w 2025 roku. Swoje stanowisko w tej sprawie BZRD oparło na przeprowadzonej analizie (w załączeniu).\nPan Michał Lejk poinformował, że nie podziela zawartej w przedmiotowej interpelacji opinii na temat wpływu zamknięcia fragmentu ul. Bonifraterskiej na rozkład ruchu w tym obszarze. Wprowadzenie wydzielonej relacji skrętu w lewo ze wschodu na południe na skrzyżowaniu Bonifraterska - Konwiktorska (sterowanej sygnalizatorem kierunkowym S-3) wymagałoby wydzielenia osobnego pasa ruchu do skrętu w lewo na wschodnim wlocie skrzyżowania. Ze względu na ograniczoną dostępność terenu zmiana taka wiązałaby się z koniecznością zmiany przeznaczenia pasa ruchu do jazdy na wprost na pas do skrętu w lewo. Tym samym po zmianie do jazdy na wprost przeznaczony byłby wyłącznie jeden pas ruchu, co doprowadziłoby do znacznego przeciążenia tej relacji, co w efekcie pogorszyłoby także warunki ruchu dla relacji w lewo. Ponadto skróceniu uległby także sygnał zielony dla wnioskowanej relacji skrętu w lewo (sterowanej sygnalizatorem kierunkowym S-3) w porównaniu do czasu który ta relacja ma obecnie (na sygnale ogólnym S-1), co także wpłynęłoby negatywnie na warunki ruchu. Obecnie skręt w lewo odbywa się na tzw. podfazie, czyli przedziale czasu w którym skrócony zostaje sygnał zielony dla wlotu zachodniego w celu ułatwienia skrętu w lewo na wlocie wschodnim. Rozwiązanie to uznaję za optymalne przy obecnej geometrii skrzyżowania.\nMając na uwadze powyższe Biuro Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy nie wprowadzi dodatkowych zmian w sposobie sterowania sygnalizacją świetlną na tym skrzyżowaniu bez zmiany jego geometrii, co na chwilę obecną nie jest planowane\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
+"rodzaj": "skrzyzowanie",
+"ulica": "Konwiktorska",
+"ulica2": "Bonifraterska"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Franciszkańska"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Konwiktorska"
+"ulica": "Bonifraterska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Bonifraterska"
+"rodzaj": "skrzyzowanie",
+"ulica": "Bonifraterska",
+"ulica2": "Słonimskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fb0c7bab1012",
 "lokalizacje": [
+{
+"nazwa": "Konwiktorska / Bonifraterska",
+"lat": 52.253922,
+"lon": 20.999724,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Franciszkańska",
 "lat": 52.252361,
 "lon": 21.003568,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Konwiktorska",
-"lat": 52.254661,
-"lon": 21.002305,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Bonifraterska",
 "lat": 52.253616,
 "lon": 21.000072,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5600,7 +5726,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość trwałego wyłączenia ulicy Franciszkańskiej z ruchu kołowego oraz wprowadzenia dedykowanej sygnalizacji świetlnej umożliwiającej skręt w lewo z ulicy Konwiktorskiej w ulicę Bonifraterską. Zwraca także uwagę na problem z trwałym wyłączeniem północnego fragmentu ulicy Bonifraterskiej przy skrzyżowaniu z ulicą Słonimskiego.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że remont północnego fragmentu ulicy Bonifraterskiej nie jest możliwy ze względu na zły stan techniczny podziemnych fortyfikacji, co uniemożliwia przywrócenie ruchu samochodowego. Dodatkowo, wprowadzenie dedykowanej sygnalizacji świetlnej na skrzyżowaniu Konwiktorskiej z Bonifraterską nie jest możliwe bez przebudowy skrzyżowania, a obecne rozwiązania są uznawane za optymalne przy jego obecnej geometrii.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5612,7 +5741,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "gorski-krzysztof-interpelacja-nr-682",
-"updated": "2026-12-20T10:09:06",
+"updated": "2027-01-02T10:26:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/682_KG%C3%B3rski.pdf/19c5a552-85be-3816-b421-4834254b7216?t=1788166581698",
 "pdf_pismo_nazwa": "682_KGórski.pdf",
@@ -5626,16 +5755,68 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.84,
 "tresc_odpowiedzi": "Warszawa, 11 września 2026 r.\nWEW/4123/2026/UD-IX-WOD-ZD\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 682\nSzanowny Panie,\nodpowiadając na Pana interpelację w sprawie podjęcia działań zmierzających do skutecznego rozwiązania problemu związanego z plagą szczurów na Muranowie, poniżej przekazuję wyjaśnienia uzyskane od Pana Arkadiusza Łapkiewicza, Dyrektora Zarządu Terenów Publicznych oraz Pani Małgorzaty Gawęckiej, Dyrektora Zakładu Gospodarowania Nieruchomościami w Dzielnicy Śródmieście m.st Warszawy.\nPan Arkadiusz Łapkiewicz przekazał że Zarząd Terenów Publicznych wykonuje zabiegi deratyzacyjne w ramach podpisanej umowy dwuletniej, zawartej w 2025 roku.\nZarząd Terenów Publicznych przeprowadza w systemie ciągłym zabiegi deratyzacji, w okresie od kwietnia do grudnia na terenach administrowanych przez jednostkę, w tym na terenie Muranowa karmniki deratyzacyjne ustawione są we wskazanych lokalizacjach:\nPodwórko ul.\tLewartowskiego (ob. 5-01-06 dz. ew. nr 23/5),\nPodwórko ul.\tNowolipki 9/11 (ob. 5-01-08 dz. ew. nr 36),\nPodwórko ul.\tNowolipie (ob. 5-01-08 część dz. ew. nr 63/20),\nTeren zieleni wokół budynku „Babka Tower” (ob. 2-01-02 dz. ew.\tnr\t2/1, 2/1, 2/3),\nul. Nowolipki\t(ob. 5-01-07 dz. ew. nr 76 oraz ob. 5-01-08 dz. ew.\tnr\t2),\nul. Nowolipie\t9/11-17 (5-01-08 dz. ew. nr 30).\nPan Arkadiusz Łapkiewicz poinformował, że z uwagi na występujący problem szczurów ZTP prowadzi zabiegi w zdecydowanie większym wymiarze niż wynika to z nałożonego Uchwałą nr XCI/3002/2023 Rady m.st. Warszawy z 7 grudnia 2023 roku w sprawie Regulaminu utrzymania czystości i porządku na terenie m.st. Warszawy obowiązku. Deratyzacja jest prowadzona nieprzerwanie przez większą część roku, a nie tylko w kwietniu i grudniu oraz na terenach wyłączonych z obowiązku deratyzacji tj. w pasach drogowych ul. Nowolipki i ul. Nowolipie.\nPani Małgorzata Gawęcka przekazała, że ZGN przeprowadza deratyzacje na wszystkich terenach na Muranowie, które pozostają w jego administrowaniu.\nZe względu na nasilony problem ze szczurami na skarpie znajdującej się za pawilonami handlowymi przy Al. Jana Pawła II (dz. nr ew. 46/1 i 46/2, obręb 5-01-08), stanowiącej teren prywatny\noraz od ulicy Nowolipie przy budynku nr 17, także poza zasobami ZGN, szczególnym nadzorem objęty jest teren od podwórka przy ul. Nowolipie 17,17a, 17b.\nDeratyzacja terenu jest tam zlecana regularnie, a rozstawione stacje deratyzacyjne na ww. terenie są na bieżąco monitorowane i uzupełniane przez firmę świadczącą usługi DDD.\nDodatkowo, po otrzymaniu informacji o problemie występującym na działkach nr 46/1 i 46/2 z obrębu 5-01-08, w dniu 02.07.2026 r. ZGN wystosował pismo do Państwowej Stacji Sanitarno- Epidemiologiczna w Warszawie z prośbą o interwencję.\nPani Małgorzata Gawęcka poinformowała, że ZGN nie otrzymał innych skarg dotyczących dużej ilości szczurów na terenie administrowanym przez ZGN/ADK1. Dodała również, że budynki mieszkalne na Muranowie są administrowane w większości przez Wspólnoty Mieszkaniowe, które są zobowiązane do przeprowadzenia deratyzacji w budynkach, na klatkach schodowych i piwnicach jak również na terenach dzierżawionych pod altany śmietnikowe.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Muranów"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Śródmieście"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Pałac Kultury i Nauki"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Metro Centrum"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Mariensztat"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "15494ce6baaa",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Pałac Kultury i Nauki",
+"lat": 52.231768,
+"lon": 21.006179,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Stacja metra Centrum",
+"lat": 52.231007,
+"lon": 21.010186,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Mariensztat",
+"lat": 52.246106,
+"lon": 21.016556,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"dzielnice_tekst": [
+"Śródmieście"
+],
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie zdecydowanych działań wobec plagi szczurów na Muranowie, która dotyka mieszkańców w przestrzeni publicznej i posesjach prywatnych, stanowiąc zagrożenie zdrowotne i estetyczne.",
+"podsumowanie_odpowiedz": "Zarząd Terenów Publicznych prowadzi deratyzację na Muranowie w ramach umowy dwuletniej, w okresie od kwietnia do grudnia, z częstotliwością większą niż wymagana przepisami. Zakład Gospodarowania Nieruchomościami realizuje deratyzację na terenach administrowanych, w tym na skarpie za pawilonami handlowymi przy Al. Jana Pawła II, oraz monitoruje stacje deratyzacyjne. ZGN wystąpił do Państwowej Stacji Sanitarno-Epidemiologicznej o interwencję w sprawie działek nr 46/1 i 46/2.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5647,7 +5828,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "gorski-krzysztof-interpelacja-nr-681",
-"updated": "2026-12-20T10:09:13",
+"updated": "2027-01-02T10:26:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/681_KG%C3%B3rski.pdf/aab57f87-8295-ef0f-5bfc-e070cccb7a36?t=1788166578086",
 "pdf_pismo_nazwa": "681_KGórski.pdf",
@@ -5665,9 +5846,19 @@
 {
 "rodzaj": "ulica",
 "ulica": "Franciszkańska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Franciszkańska",
+"ulica2": "Sapieżyńska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Franciszkańska",
+"ulica2": "Zakroczymska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "72830e5efd3f",
 "lokalizacje": [
 {
@@ -5675,7 +5866,21 @@
 "lat": 52.252361,
 "lon": 21.003568,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Franciszkańska / Sapieżyńska",
+"lat": 52.252962,
+"lon": 21.005265,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Franciszkańska / Zakroczymska",
+"lat": 52.253518,
+"lon": 21.006857,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5687,7 +5892,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o termin naprawy chodnika na ulicy Franciszkańskiej, na odcinku od Sapieżyńskiej do Zakroczymskiej, który jest w złym stanie i stanowi zagrożenie dla mieszkańców.",
+"podsumowanie_odpowiedz": "Zarząd Terenów Publicznych poinformował, że remont zaplanowano na 2028 rok. Stan chodnika jest monitorowany, a zgłoszenia mieszkańców są analizowane.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5699,7 +5907,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "gorski-krzysztof-interpelacja-nr-680",
-"updated": "2026-12-20T10:09:20",
+"updated": "2027-01-02T10:27:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/680_KG%C3%B3rski.pdf/fd3213e5-cecc-703c-936f-e838f128ead3?t=1788166574499",
 "pdf_pismo_nazwa": "680_KGórski.pdf",
@@ -5715,11 +5923,12 @@
 "tresc_odpowiedzi": "Warszawa, 21 września 2026 r.\nWEW/7049/2026/UD-IX-WOD-ZD\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 680\nSzanowny Panie,\nodpowiadając na Pana interpelację w sprawie wyznaczenia przejścia dla pieszych przy skrzyżowaniu ul. Andersa z ul. Nowolipki oraz między Ogrodem Saskim, a Placem Żelaznej Bramy informuję, że Pan Łukasz Puchalski, Dyrektor Zarządu Dróg Miejskich przekazał, że w ramach przebudowy skrzyżowania ul. Andersa i ul. Nowolipki zostanie utworzone nowe naziemne przejście przez ul. Andersa na wysokości Ogrodu Krasińskich. Razem z przejściem będzie też wykonany przejazd rowerowy, który połączy wybudowane trasy po obu stronach ulicy. Przejście dla pieszych jest zapisane w miejscowym planie zagospodarowania przestrzennego.\nPrzetarg na opracowanie dokumentacji projektowej oraz wykonanie robót budowlanych na jej podstawie dla zadania pn.: „Budowa drogi dla rowerów w ul. Andersa na ode. Nowolipki - al. Solidarności” oraz pielęgnacja zieleni wykonanej w ramach zadania został ogłoszony 27 sierpnia br. Wybrany wykonawca będzie miał 10 miesięcy na wywiązanie się z powierzonego mu zadania.\nPan Łukasz Puchalski poinformował, że w ramach zadania pn. „Budowa nowych przejść dla pieszych” planowane jest zaprojektowanie, a następnie budowa przejścia dla pieszych przez ul. Marszałkowską w rejonie Placu Żelaznej Bramy wraz z budową sygnalizacji świetlnej. Realizację I etapu zadania, obejmującego opracowanie dokumentacji projektowej, planuje się na 2027 r. - pod warunkiem wyłonienia wykonawcy tych prac w przetargu.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Generała Władysława Andersa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Andersa",
+"ulica2": "Nowolipek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "10289ab77589",
 "lokalizacje": [
 {
@@ -5727,7 +5936,7 @@
 "lat": 52.252988,
 "lon": 20.997853,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5739,7 +5948,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o terminy realizacji nowych przejść dla pieszych na skrzyżowaniu ul. Andersa i Nowolipek oraz na wysokości pomnika Tadeusza Kościuszki, które miałyby ułatwić połączenia spacerowe między Ogrodem Krasińskich a Muranowem oraz Ogrodem Saskim a Placem Za Żelazną Bramą.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich poinformował, że na skrzyżowaniu ul. Andersa i Nowolipek powstanie nowe naziemne przejście dla pieszych wraz z przejazdem rowerowym, a realizacja zadania zaplanowana jest w ramach przetargu ogłoszonego 27 sierpnia 2026 r. z terminem realizacji do 10 miesięcy. Przejście przez ul. Marszałkowską w rejonie Placu Żelaznej Bramy z sygnalizacją świetlną planowane jest na 2027 rok, pod warunkiem wyłonienia wykonawcy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5751,7 +5963,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "gorski-krzysztof-interpelacja-nr-679",
-"updated": "2026-12-20T10:09:27",
+"updated": "2027-01-02T10:27:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/679_KG%C3%B3rski.pdf/15e1f72e-560a-58d0-3d6d-8ad5b4b9b8e4?t=1788166570534",
 "pdf_pismo_nazwa": "679_KGórski.pdf",
@@ -5768,11 +5980,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Generała Władysława Andersa",
-"ulica2": "Mordechaja Anielewicza"
+"ulica": "Andersa",
+"ulica2": "Anielewicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f0fba859b2ee",
 "lokalizacje": [
 {
@@ -5780,7 +5992,7 @@
 "lat": 52.249273,
 "lon": 20.998692,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5792,7 +6004,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o poprawę organizacji ruchu na skrzyżowaniu ul. Andersa z ul. Anielewicza, wskazując na problemy z korkami i trudnościami w przejeździe dla kierowców jadących prosto z ul. Anielewicza w ul. Świętojerską.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że w ramach budowy drogi dla rowerów wzdłuż ul. Andersa przebudowano sygnalizację świetlną, wprowadzając wydzielone pasy i fazy dla skrętów w lewo z ul. Anielewicza i ul. Świętojerskiej w ul. Andersa oraz pas do skrętu w prawo z ul. Andersa w ul. Świętojerską. Dodano, że trwa aktualizacja projektu sygnalizacji dla tej lokalizacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5804,7 +6019,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "gorski-krzysztof-interpelacja-nr-678",
-"updated": "2026-12-20T10:09:34",
+"updated": "2027-01-02T10:27:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/678_KG%C3%B3rski.pdf/01c87c9a-0a4f-3f97-02f6-d51de76b8ea0?t=1788166567464",
 "pdf_pismo_nazwa": "678_KGórski.pdf",
@@ -5822,9 +6037,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Mławska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Sapieżyńska",
+"ulica2": "Franciszkańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b531c9348603",
 "lokalizacje": [
 {
@@ -5832,7 +6052,14 @@
 "lat": 52.353166,
 "lon": 20.93732,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Sapieżyńska / Franciszkańska",
+"lat": 52.252962,
+"lon": 21.005265,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5840,11 +6067,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka"
+"Śródmieście"
 ],
 "obszary": [
-"Białołęka"
-]
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny wnioskuje o przywrócenie oficjalnej nazwy bezimiennej uliczce osiedlowej na Nowym Mieście, identyfikowanej jako przedwojenna ulica Mławska, łącząca niegdyś ulice Sapieżyńską i Franciszkańską, ze względu na jej znaczenie historyczne i lokalną tożsamość.",
+"podsumowanie_odpowiedz": "Urząd poinformował, że w dokumentach archiwalnych nie odnaleziono aktu prawnego nadającego nazwę ulicy Mławskiej. Ulica ta nie była wykazywana w oficjalnych spisach ulic ani mapach po wojnie. Ewentualne nadanie tej nazwie w trybie uchwały nie jest możliwe, gdyż nazwa ta istnieje już w Dzielnicy Białołęka.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5856,7 +6086,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "gorski-krzysztof-interpelacja-nr-677",
-"updated": "2026-12-20T10:09:41",
+"updated": "2027-01-02T10:27:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/677_KG%C3%B3rski.pdf/b1f00059-ebcd-306c-fff3-dd3e06a96ccd?t=1788166564701",
 "pdf_pismo_nazwa": "677_KGórski.pdf",
@@ -5870,16 +6100,38 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.9,
 "tresc_odpowiedzi": "Warszawa, 6 października 2026 r.\nWEW/13454/2026/UD-IX-WOD-ZD\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 677\nSzanowny Panie Radny,\nodpowiadając na Pana interpelację w sprawie wygospodarowania miejsc parkingowych dla mieszkańców Osiedla Centrum informuję, że Pan Mikołaj Pieńkos, Zastępca Dyrektora Zarządu Dróg Miejskich przekazał, że ww. obszar objęty jest kompleksowymi zmianami w ramach programu „Nowe Centrum Warszawy\".\nPrzykładem takich działań są zmiany w rejonie ul. Złotej i ul. Zgoda, gdzie mieszkańcy zostali uprzywilejowani poprzez zastrzeżenie na ich potrzeby zdecydowanej większości naziemnych miejsc postojowych pozostałych w tym kwartale. Pozostali kierowcy mają do dyspozycji parking podziemny pod PI. Powstańców Warszawy. Ponadto, wprowadzona organizacja ruchu daje mieszkańcom ww. rejonu wyjątek umożliwiający swobodny dojazd do posesji. W tym celu Zarząd Dróg Miejskich rozpoczął wydawania mieszkańcom identyfikatorów wjazdowych. Pilotażem tych rozwiązań obowiązujących po przebudowie kwartału ulic Złota-Zgoda był identyfikator NC, który obowiązuje od kilku lat w rejonie Placu Pięciu Rogów. Na wjeździe w obszar identyfikatora są ustawione odpowiednie znaki informujące o organizacji ruchu. Docelowo uruchomione zostaną też automatyczne podnoszone słupki, które przed mieszkańcami będą się opuszczały po zeskanowaniu tablicy rejestracyjnej lub po użyciu specjalnej karty. Obecnie trwa ich testowanie.\nPan Mikołaj Pieńkos poinformował, że w ramach organizacji ruchu dla Nowego Centrum Warszawy wyznaczone są i będą wyznaczane na przebudowanych ulicach (Sienkiewicza, Moniuszki, Jasna) miejsca wyłącznie dla mieszkańców posiadających identyfikator B-35, który stanowi integralną część abonamentu mieszkańca. Mieszkańcy posiadający abonament obowiązujący w Strefie Płatnego Parkowania Niestrzeżonego mogą parkować na wyznaczonych, ogólnodostępnych miejscach w ramach zasięgu posiadanego abonamentu SPPN. Jednym z elementów uporządkowania parkowania w tym obszarze było przeniesienie znacznej części parkowania z przestrzeni naziemnej do parkingu podziemnego pod Placem Powstańców Warszawy.\nMiejsca parkingowe na powierzchni są docelowo przeznaczone dla mieszkańców, dostawców oraz osób z niepełnosprawnościami. Pozostali kierowcy mogą parkować na parkingu pod Placem Powstańców Warszawy, który dysponuje 420 miejscami postojowymi, 63 z 420 miejsc postojowych, tj. 15% całej powierzchni parkingowej, zostało przeznaczonych dla mieszkańców zamieszkujących w promieniu ok. 300 metrów od obiektu (w granicach Strefy Buforowej). Dla tych osób przewidziano możliwość wykupienia abonamentu mieszkańca w cenie niższej o 15% w stosunku do stawek dla pozostałych użytkowników parkingu.\nZastępca Dyrektora Zarządu Dróg Miejskich nadmienił, że podobne rozwiązanie, ograniczające dostęp do przestrzeni tylko dla okolicznych mieszkańców, zastosowano również na ulicy Jasnej. W ramach realizacji zadania inwestycyjnego pn. „Przebudowa ulicy Złotej i Zgoda w ramach projektu Nowe Centrum Warszawy\" na ul. Jasnej zostały wyznaczone 32 miejsca postojowe zastrzeżone dla mieszkańców obszaru.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Plac Defilad",
+"numer": "4",
+"nazwa": "parking"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0a7daa595c26",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Parking B",
+"lat": 52.116511,
+"lon": 21.088332,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Ursynów"
+],
+"obszary": [
+"Ursynów"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście wnioskuje o pilne podjęcie działań w celu wygospodarowania miejsc parkingowych dla mieszkańców Osiedla Centrum, sugerując wykorzystanie m.in. parkingu na Placu Defilad.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że w ramach programu „Nowe Centrum Warszawy” wprowadzono rozwiązania uprzywilejowujące mieszkańców, takie jak zastrzeżenie miejsc postojowych na ulicach Złotej i Zgoda oraz na Jasnej, a także udostępnienie parkingu podziemnego pod Placem Powstańców Warszawy z częścią miejsc dla mieszkańców w promieniu 300 metrów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5891,7 +6143,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "gorski-krzysztof-interpelacja-nr-676",
-"updated": "2026-12-20T10:09:49",
+"updated": "2027-01-02T10:27:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/676_KG%C3%B3rski.pdf/f942713c-9e75-3ac0-7dd9-dbc73946618b?t=1788166560450",
 "pdf_pismo_nazwa": "676_KGórski.pdf",
@@ -5907,19 +6159,42 @@
 "tresc_odpowiedzi": "Warszawa, 11 września 2026 r.\nWEW/4457/2026/UD-IX-WOD-ZD\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 676\nSzanowny Panie,\nodpowiadając na Pana interpelację dotyczącą prowadzonych prac remontowych przy ul. Podwale 23 informuję, że Wspólnota Mieszkaniowa, otrzymała kontynuację dotacji na realizację ww. prac remontowych. Pierwszy etap prac został rozpoczęty w 2025 roku. Aktualnie trwają prace nad kolejnymi etapami zadania w ramach przyznanego dofinansowania.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Aleja Wilanowska"
+"rodzaj": "skrzyżowanie",
+"ulica": "Wilanowska",
+"ulica2": "Solec"
+},
+{
+"rodzaj": "adres",
+"ulica": "Kilińskiego"
+},
+{
+"rodzaj": "adres",
+"ulica": "Podwale"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "83251f6fcf48",
 "lokalizacje": [
 {
-"nazwa": "Aleja Wilanowska",
-"lat": 52.174892,
-"lon": 21.044947,
+"nazwa": "Aleja Wilanowska / Solec",
+"lat": 52.231203,
+"lon": 21.040837,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Jana Kilińskiego",
+"lat": 52.24982,
+"lon": 21.008084,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Podwale",
+"lat": 52.248552,
+"lon": 21.00987,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5927,11 +6202,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów"
+"Śródmieście"
 ],
 "obszary": [
-"Mokotów"
-]
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny pyta, dlaczego w okresie sierpniowych obchodów Powstania Warszawskiego przeprowadzano remonty miejsc związanych z upamiętnieniem tych wydarzeń, w tym skweru i krzyża na Solcu oraz budynku przy ul. Podwale 23, który zajmuje Zarząd Terenów Publicznych.",
+"podsumowanie_odpowiedz": "Urząd informuje, że remonty przy ul. Podwale 23 są realizowane przez Wspólnotę Mieszkaniową w ramach dotacji, a prace rozpoczęte w 2025 roku są kontynuowane w kolejnych etapach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5943,7 +6221,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-08-31",
 "slug": "gorski-krzysztof-interpelacja-nr-675",
-"updated": "2026-12-20T10:09:56",
+"updated": "2027-01-02T10:27:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/675_KG%C3%B3rski.pdf/3dcd3f37-740a-2066-1bc3-d0d129f40c71?t=1788166556639",
 "pdf_pismo_nazwa": "675_KGórski.pdf",
@@ -5953,16 +6231,26 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.87,
 "tresc": "uD-IK-WOR-RD DOO) ALS 2026. KCI\r\n\r\nKrzysztof R. Górski\r\nRadny Dz.Śródmieście\r\n\r\nM.st.Warszawy\r\n\r\na\r\n\r\n(4\r\n\r\nDZKAAULRYCU,\r\n\r\n2026-08-27\r\nSródmiescie\r\n\r\nIYDDJĘ UJ\r\n\r\nUD-IX-WOM-KO-RK/138\r\nBoduch\r\n\r\nNarszawa, 25.08.2026\r\n\r\nPan Aleksander Ferens\r\nBurmistrz Dzielnicy Śródmieście\r\n\r\nM.st.Warszawy\r\n\r\n pute. Puta kiee\r\n\r\nPo posiedzeniu ostatniej opi aeziecztw i Spraw Samorzadowych, która\r\n\r\nodbyła się w dniu 12 sierpnię by.,\r\n\r\nwzburzeni mieszkańcy Osiedla Centrum w naszej\r\n\r\nDzielnicy informowali, że nie były z nimi przeprowadzone konsultacje ani też nie\r\nbyła im przekazana finalna informacja odnośnie organizacji ruchu na ich terenie.\r\n\r\nPytanie dotyczy tego, dlaczego w istotnych dla ich funkcjonowania kwestiach,\r\nmieszkańcy danego terenu nie sa informowani i konsultowani. Jeśli zaś takie\r\n„konsultacje” się odbywają, to ich głos często nie jest brany, przy podejmowaniu\r\nfinalnych decyzji pod uwagę. N\r\n\r\nOZ Z WOZUŁUley -)",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Osiedle Centrum"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "093e4c7f0862",
 "lokalizacje": [],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Osiedle Centrum"
+],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [],
+"podsumowanie_pismo": "Radny pyta o przyczyny braku konsultacji społecznych z mieszkańcami Osiedla Centrum dotyczących organizacji ruchu na ich terenie oraz o to, dlaczego ich głos nie jest uwzględniany przy podejmowaniu decyzji.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5974,7 +6262,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "gorski-krzysztof-interpelacja-nr-674",
-"updated": "2026-12-20T10:10:01",
+"updated": "2027-01-02T10:27:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/674_KG%C3%B3rski.pdf/26d4a2bb-a9a5-5111-25db-099a479af3b0?t=1788166552975",
 "pdf_pismo_nazwa": "674_KGórski.pdf",
@@ -5994,7 +6282,7 @@
 "ulica": "Bednarska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6047618111c4",
 "lokalizacje": [
 {
@@ -6002,7 +6290,7 @@
 "lat": 52.245168,
 "lon": 21.018106,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6014,7 +6302,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście pyta o prawdziwość informacji dotyczących planowanych nasadzeń nowych drzew przy ulicy Bednarskiej oraz termin ich realizacji.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Śródmieście odpowiada, że zgodnie z zaleceniami Mazowieckiego Wojewódzkiego Konserwatora Zabytków nie planuje się nasadzeń zieleni wysokiej na odcinku ulicy Bednarskiej od Krakowskiego Przedmieścia do ulicy Dobrej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6026,7 +6317,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "gorski-krzysztof-interpelacja-nr-673",
-"updated": "2026-12-20T10:10:08",
+"updated": "2027-01-02T10:27:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/673_KG%C3%B3rski.pdf/52b02ccd-d5d3-36e0-73aa-950d8f04910c?t=1788166549500",
 "pdf_pismo_nazwa": "673_KGórski.pdf",
@@ -6040,16 +6331,40 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.89,
 "tresc_odpowiedzi": "Warszawa, 11 września 2026 r.\nWEW/4446/2026/UD-IX-WOD-ZD\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 673\nSzanowny Panie,\nodpowiadając na Pana interpelację informuję, że Pani Aneta Subda-Kamola, Zastępca Dyrektora Biura Kultury Urzędu m.st. Warszawy przekazała, że „Urodziny Starówki” to miejskie wydarzenie organizowane od 2023 roku, w którym przypadało 70-lecie rozpoczęcia odbudowy Starego Miasta. Liderem wydarzenia jest Muzeum Warszawy, jednak w obchody „Urodzin Starówki\" corocznie włącza się kilkadziesiąt instytucji kultury, organizacji, stowarzyszeń oraz pracowni artystycznych mających swoje siedziby na Starym i Nowym Mieście oraz w okolicy. W jeden lipcowy weekend zapraszają one do zwiedzania swoich przestrzeni oraz organizują wystawy, koncerty, spotkania, oprowadzania i gry miejskie. W wydarzenie to każdego roku angażują się również wspólnoty mieszkaniowe z rejonu Starego Miasta.\nOrganizacja „Urodzin Starówki” z jednej strony pozwoliła na nawiązanie współpracy pomiędzy instytucjami działającymi w tej części miasta, która zaowocowała realizacją kolejnych wspólnych projektów. Z drugiej strony umożliwiła mieszkańcom Warszawy i turystom poznanie tego wyjątkowego miejsca na mapie miasta również z perspektywy jego mieszkańców.\nPani Aneta Subda-Kamola podkreśliła, że kluczowe jest, aby mieszkańcy Starego i Nowego Miasta oraz okolic traktowali to święto jako swoje. Dlatego w przyszłym roku, w porozumieniu z instytucjami organizującymi „Urodziny Starówki\", dołożone zostaną starania, aby informacje o planowanych wydarzeniach docierały do mieszkańców z odpowiednim wyprzedzeniem oraz aby przy ich organizacji uwzględniane były również kwestie związane z poziomem hałasu. Mieszkańcy Starówki, jak co roku, będą mogli aktywnie włączyć się w przygotowania i obchody „Urodzin Starówki\".\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Nowe Miasto"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Rynek Nowego Miasta"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8494a17fc882",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Rynek Nowego Miasta",
+"lat": 52.252928,
+"lon": 21.008216,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście pyta o uciążliwości związane z obchodzonymi w lipcu „Urodzinami Starówki” na Nowym Mieście, w tym nadmierny hałas i dezorganizację ruchu, oraz o brak uprzedniego informowania mieszkańców o planowanych działaniach.",
+"podsumowanie_odpowiedz": "Urząd Miasta informuje, że „Urodziny Starówki” to miejskie wydarzenie organizowane od 2023 roku, angażujące instytucje kultury i wspólnoty mieszkaniowe. W przyszłym roku planowane jest wcześniejsze informowanie mieszkańców o planowanych wydarzeniach oraz uwzględnianie kwestii hałasu przy ich organizacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6061,7 +6376,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "gorski-krzysztof-interpelacja-nr-672",
-"updated": "2026-12-20T10:10:15",
+"updated": "2027-01-02T10:27:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/672_KG%C3%B3rski.pdf/35d8d3b0-631b-1f88-0320-e81f821f59e7?t=1787920969813",
 "pdf_pismo_nazwa": "672_KGórski.pdf",
@@ -6078,21 +6393,52 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Śródmieście"
+"ulica": "Mariensztacki Rynek",
+"nazwa": "Rynek Mariensztacki"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Skwer Matysiaków",
+"nazwa": "Skwer Matysiaków"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Skwer Janusza Głowackiego",
+"nazwa": "Skwer Janusza Głowackiego"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Mariensztat"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "dbd61d33b43f",
 "lokalizacje": [
 {
-"nazwa": "Warszawa Śródmieście",
-"lat": 52.229402,
-"lon": 21.007588,
+"nazwa": "Matyldy",
+"lat": 52.283425,
+"lon": 21.062895,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Skwer Janusza Głowackiego",
+"lat": 52.244709,
+"lon": 21.01953,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Mariensztat",
+"lat": 52.246106,
+"lon": 21.016556,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Rynek Mariensztacki"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -6101,7 +6447,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość stworzenia na Rynku Mariensztackim Lapidarium w związku z odkryciem fundamentów i fragmentów przedwojennych kamienic. Zwraca także uwagę na potrzebę zwiększenia liczby przenośnych toalet na skwerze Matysiaków, powiększenia pojemników na śmieci oraz systematycznego koszenia trawy na terenie Mariensztatu.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że modernizacja skweru im. Radiowej Rodziny Matysiaków została zakończona w kwietniu 2026 roku i objęta jest 3-letnią gwarancją. Trawnik na skwerze J. Głowackiego został skoszony w dniach 12-13 sierpnia 2026 roku, a kolejne koszenie zaplanowano na przełom września i października. Odpowiedź dotycząca Lapidarium zostanie przekazana niezwłocznie po uzyskaniu wyjaśnień od Dyrektora Zarządu Dróg Miejskich.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6113,7 +6462,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "gorski-krzysztof-interpelacja-nr-671",
-"updated": "2026-12-20T10:10:23",
+"updated": "2027-01-02T10:27:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/671_KG%C3%B3rski.pdf/a85bd436-9a9f-158e-e785-a93bb1ece9e3?t=1787920966690",
 "pdf_pismo_nazwa": "671_KGórski.pdf",
@@ -6131,9 +6480,27 @@
 {
 "rodzaj": "ulica",
 "ulica": "Sapieżyńska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Dołna"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Pamiętajcie o Ogrodach",
+"nazwa": "CH Arkadia"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Zakroczymska"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Zakroczymska",
+"nazwa": "szkoleniowe boisko KSP Polonia"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d5b853fbbfc4",
 "lokalizacje": [
 {
@@ -6141,7 +6508,21 @@
 "lat": 52.253355,
 "lon": 21.002425,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Pamiętajcie o Ogrodach",
+"lat": 52.257688,
+"lon": 20.986939,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Zakroczymska",
+"lat": 52.256255,
+"lon": 21.005114,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6153,7 +6534,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście pyta o postęp realizacji inwestycji deweloperskich przy ul. Sapieżyńskiej, ul. Pamiętajcie o Ogrodach oraz ul. Zakroczymskiej, w tym o opóźnieniach i terminach zakończenia prac.",
+"podsumowanie_odpowiedz": "Urząd przekazuje, że przy ul. Pamiętajcie o Ogrodach inwestycja posiada ważne pozwolenie na budowę, a nadzór nad jej realizacją prowadzi organ nadzoru budowlanego. Dla ul. Sapieżyńskiej decyzja o budowie jest ostateczna, natomiast dla ul. Zakroczymskiej Urząd prosi o podanie numeru działki ewidencyjnej i obrębu w celu udzielenia wyjaśnień dotyczących remontu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6173,11 +6557,42 @@
 "radni": [
 "Suchecki Krystian"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.68,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.8,
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.76,
+"podsumowanie_pismo": "Radny pyta o działania policji i straży miejskiej po zgłoszeniu hałasu i wyrzucenia krzesła z budynku przy ul. Wałowej 3 w nocy z 15 na 16 sierpnia 2026 r.",
+"podsumowanie_odpowiedz": "Policja nie ustaliła organizatorów imprezy ani osoby, która miała wyrzucić krzesło. Nikt nie otworzył drzwi wskazanego lokalu, a funkcjonariusze nie nałożyli mandatów.",
+"podsumowanie_auto": false,
+"tresc": "Zwracam się z prośbą o wyjaśnienie działań podjętych przez Policję i Straż Miejską w związku ze zdarzeniem, do którego doszło w nocy z 15 na 16 sierpnia 2026 r. w rejonie budynku przy ul. Wałowej 3 w Warszawie.\nW budynku przy ul. Wałowej doszło w godzinach pory nocnej i porannych do zakłócenia porządku publicznego w związku z organizowaną imprezą, w postaci wyrzucenia krzesła ogrodowego z tarasu znajdującego się na jednej z wyższych kondygnacji budynku.\nTego rodzaju zachowanie mogło stworzyć bezpośrednie zagrożenie dla zdrowia i życia osób znajdujących się w pobliżu budynku, a także doprowadzić do uszkodzenia pojazdów zaparkowanych przy ul. Wałowej oraz od strony podwórka przy ul. Generała Władysława Andersa.\nW związku z powyższym zwracam się o przedstawienie szczegółowych informacji o podjętych działaniach przez służby.\n1. Ile zgłoszeń dotyczących zakłócenia porządku publicznego, hałasu lub innych uciążliwych zachowań wpłynęło do Policji oraz Straży Miejskiej w wyżej wymienionym okresie?\n2. Ile interwencji zostało podjętych przez służby?\n3. Czy w związku ze zgłoszeniami ustalono kto jest odpowiedzialny za imprezę i kto wyrzucił krzesło? Czy te osoby zostały wylegitymowane?\n4. Czy w związku z zakłóceniem porządku, hałasu i wyrzuceniem krzesła nałożono mandaty na sprawców? Jeżeli nie, to proszę o informację dlaczego?",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Wałowa",
+"numer": "3"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "9f28c4be41c3",
+"lokalizacje": [
+{
+"nazwa": "Wałowa 3",
+"lat": 52.250062,
+"lon": 21.000085,
+"precyzja": "adres",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
 "tresc_odpowiedzi": "Warszawa, 11 września 2026 r.\nWEW/4184/2026/UD-IX-WOD-ZD\nPan\nKrystian Suchecki\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 670\nSzanowny Panie,\nodpowiadając na Pana interpelację dotycząca zdarzenia, do którego doszło w nocy z 15 na 16 sierpnia 2026 r. przy ul. Wałowej 3, poniżej przekazuję wyjaśnienia uzyskane od Pana inspektora Marka Żyry, Komendanta Rejonowego Policji Warszawa I.\nAd 1\nW nocy z 15 na 16 sierpnia 2026 r., w godz. 18:00 - 8:00 odnotowano łącznie 39 interwencji dotyczących zakłócania ładu i porządku publicznego.\nAd 2\nW tym samym okresie, tj. w nocy z 15 na 16 sierpnia 2026 r., w godz. 18:00 - 8:00, funkcjonariusze tutejszej jednostki Policji przeprowadzili 30 interwencji dotyczących zakłócenia ładu i porządku publicznego.\nAd 3\nW toku interwencji podjętej w nocy z 15 na 16 sierpnia 2026 r. przy ul. Wałowej 3 funkcjonariusze nie ustalili osoby/osób odpowiedzialny za organizację imprezy. Nie ustalono również osoby, która miała spowodować zdarzenie polegające na wyrzuceniu krzesła z jednej z kondygnacji budynku.\nAd 4\nW toku podjętych czynności w związku ze zleconą interwencją w nocy z 15 na 16 sierpnia 2026 r. przy ul. Wałowej 3 funkcjonariusze Wydziału Wywiadowczo - Patrolowego Komendy Rejonowej Policji Warszawa I wytypowali lokal, który mógł być miejscem zdarzenia. Jednakże pomimo podjętej próby kontaktu nikt nie otworzył drzwi. W związku z powyższym policjanci nie mieli możliwości dokonania dalszych ustaleń na miejscu, w szczególności zweryfikowania informacji dotyczących organizacji imprezy oraz ustalenie osoby odpowiedzialnej za wskazane zdarzenie. Na miejscu nie zastano również osoby zgłaszającej, która mogłaby wskazać miejsce lub lokal, którego dotyczyło zgłoszenie. Mając na uwadze powyższe funkcjonariusze nie potwierdzili zakłócenia ładu i porządku publicznego oraz nie nałożyli mandatów karnych kredytowanych.\nBurmistrz Dzielnicy\nAleksander Ferens"
 },
 {
@@ -6198,11 +6613,54 @@
 "radni": [
 "Suchecki Krystian"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.72,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.83,
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.87,
+"podsumowanie_pismo": "Radny pyta, kto zarządza chodnikiem po nieparzystej stronie ul. Grzybowskiej od al. Jana Pawła II do numeru 9 oraz czy i kiedy odbędzie się remont.",
+"podsumowanie_odpowiedz": "Prywatny inwestor ma wyremontować odcinek przy swojej działce najpóźniej do końca 2027 r. Na przygotowanie przebudowy dłuższego odcinka przyznano środki na lata 2027–2028.",
+"podsumowanie_auto": false,
+"tresc": "Zwracam się z prośbą o zwrócenie uwagi na bardzo zły stan techniczny chodnika prowadzącego od Al. Jana Pawła II do ul. Grzybowskiej 9, po stronie nieparzystej.\nCiąg pieszy jest w złym stanie i wymaga przeprowadzenia kompleksowych prac remontowych. Nierówna i zniszczona nawierzchnia utrudnia bezpieczne poruszanie się pieszych, a stan chodnika negatywnie wpływa również na estetykę tej części Śródmieścia.\nW związku z powyższym zwracam się z prośbą o:\n1. wskazanie, kto jest zarządcą przedmiotowego terenu i ciągu pieszego\n2. wskazanie, czy planowany jest remont tego ciągu pieszego?\n3. Jeżeli remont jest planowany, proszę o wskazanie przewidywanego terminu jego rozpoczęcia i zakończenia.\n4. Jeżeli remont nie jest obecnie planowany, czy istnieje możliwość i wola ujęcia tego zadania w najbliższych planach remontowych?",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Grzybowska",
+"numer": "9"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Grzybowska",
+"ulica2": "Aleja Jana Pawła II"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "2e1f6e2c9331",
+"lokalizacje": [
+{
+"nazwa": "Grzybowska 9",
+"lat": 52.236201,
+"lon": 20.999034,
+"precyzja": "adres",
+"zrodlo": "reczna"
+},
+{
+"nazwa": "Grzybowska / Aleja Jana Pawła II",
+"lat": 52.236006,
+"lon": 20.99723,
+"precyzja": "skrzyzowanie",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
 "tresc_odpowiedzi": "Warszawa, 15 września 2026 r.\nWEW/4903/2026/UD-IX-WOD-ZD\nPan\nKrystian Suchecki\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 669\nSzanowny Panie,\nodpowiadając na Pana interpelację w sprawie stanu technicznego chodnika prowadzącego od Al. Jana Pawła II do ul. Grzybowskiej 9 po nieparzystej stronie informuję, że Pan Łukasz Puchalski, Dyrektor Zarządu Dróg Miejskich przekazał, że inwestor prywatny na podstawie art. 16 ustawy o drogach publicznych (Dz. U. z 2026 r. poz. 982) został zobowiązany do wykonania remontu chodnika i ścieżki rowerowej na wysokości działki, na której realizuje inwestycję niedrogową (ul. Grzybowska dz. ew. nr 5/16 z obrębu 5-03-06). Termin realizacji to dzień pozwolenia na użytkowanie inwestycji niedrogowej, jednak nie później niż do 31 grudnia 2027 r.\nPan Łukasz Puchalski poinformował, że odcinek ul. Grzybowskiej od Al. Jana Pawła II do PI. Grzybowskiego wymaga kompleksowej modernizacji. We wskazanej lokalizacji brakuje infrastruktury rowerowej. Natomiast infrastruktura piesza wymaga przebudowy i dostosowania do intensywnego natężenia ruchu. Dodał również, że Rada m.st. Warszawy przyznała środki finansowe na prace przygotowawcze dla tej inwestycji w latach 2027-2028. W pierwszej kolejności ZDM planuje posadzić drzewa na ul. Królewskiej przy ul. Krakowskie Przedmieście.\nBurmistrz Dzielnicy\nAleksander Ferens"
 },
 {
@@ -6215,7 +6673,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "kaluska-bolek-anna-interpelacja-nr-668",
-"updated": "2026-12-20T10:07:46",
+"updated": "2027-01-02T10:25:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/668_AKa%C5%82uska-Bolek.pdf/ecd80cb7-cb2b-04b2-305e-5d4fbd6cc687?t=1787912687575",
 "pdf_pismo_nazwa": "668_AKałuska-Bolek.pdf",
@@ -6229,16 +6687,71 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.92,
 "tresc_odpowiedzi": "Warszawa, 14 października 2026 r.\nWEW/16607/2026/UD-IX-WOD-ZD\nPani\nAnna Kałuska-Bolek\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 668\nSzanowna Pani,\nodpowiadając na Pani interpelację w sprawie miejsc parkingowych na ul. Jasnej, ul. Górskiego, ul. Wareckiej oraz ul. Kubusia Puchatka informuję, że Pan Łukasz Puchalski, Dyrektor Zarządu Dróg Miejskich przekazał, że ww. obszar objęty jest kompleksowymi zmianami w ramach programu „Nowe Centrum Warszawy”. Jednym z głównych celów wprowadzanych zmian jest poprawa jakości życia mieszkańców tego rejonu. W wyniku przebudowy kwartału ulic w rejonie ul. Złotej i ul. Zgoda mieszkańcy zostali uprzywilejowani poprzez zastrzeżenie na ich potrzeby zdecydowanej większości naziemnych miejsc postojowych pozostałych w tym kwartale. Pozostali kierowcy mają do dyspozycji parking podziemny pod PI. Powstańców Warszawy. Ponadto, wprowadzona organizacja ruchu daje mieszkańcom ww. rejonu wyjątek umożliwiający swobodny dojazd do posesji. W tym celu Zarząd Dróg Miejskich rozpoczął wydawania mieszkańcom identyfikatorów wjazdowych. Pilotażem tych rozwiązań obowiązujących po przebudowie kwartału ulic Złota-Zgoda był identyfikator NC, który obowiązuje od kilku lat w rejonie Placu Pięciu Rogów. Na wjeździe w obszar identyfikatora są ustawione odpowiednie znaki informujące o organizacji ruchu. Docelowo uruchomione zostaną też automatyczne podnoszone słupki, które przed mieszkańcami będą się opuszczały po zeskanowaniu tablicy rejestracyjnej lub po użyciu specjalnej karty. Obecnie trwa ich testowanie.\nW ramach organizacji ruchu dla Nowego Centrum Warszawy wyznaczone są i będą wyznaczane na przebudowanych ulicach (Sienkiewicza, Moniuszki, Jasna) miejsca wyłącznie dla mieszkańców posiadających identyfikator B-35, który stanowi integralną część abonamentu mieszkańca. Mieszkańcy posiadający abonament obowiązujący w Strefie Płatnego Parkowania Niestrzeżonego mogą parkować na wyznaczonych, ogólnodostępnych miejscach w ramach zasięgu posiadanego abonamentu SPPN.\nLiczba miejsc zastrzeżonych dla mieszkańców według stanu aktualnego, a także docelowego po zakończeniu przebudowy kwartału kształtuje się następująco:\nJasna - 32 miejsca postojowe dla mieszkańców;\nSienkiewicza - 9 miejsc postojowych zastrzeżonych dla mieszkańców obecnie, a po otwarciu brakującego odcinka ul. Sienkiewicza będzie łącznie 27 miejsc dla mieszkańców;\nMoniuszki - obecnie obowiązuje tam kilka projektów czasowej organizacji ruchu; przybliżona docelowa liczba miejsc zastrzeżonych dla mieszkańców to ok. 30.\nPan Łukasz Puchalski poinformował, że w celu opracowania regulaminu oraz zasad dostępu do obszaru Nowego Centrum Warszawy organizowane były posiedzenia zespołu roboczego, pod kierownictwem Pełnomocnika Prezydenta m.st. Warszawy ds. Nowego Centrum Warszawy. W pracach zespołu uczestniczyli mieszkańcy, przedsiębiorcy, przedstawiciele Rad Osiedli, Zarząd Dróg Miejskich, Zarząd Terenów Publicznych oraz Urząd Dzielnicy Śródmieście. Celem tych działań było wypracowanie możliwie najlepszych, czytelnych i sprawiedliwych rozwiązań regulujących sposób poruszania się i parkowania w ww. obszarze, z uwzględnieniem potrzeb mieszkańców oraz charakteru śródmiejskiej przestrzeni.\nJednocześnie informuję, że ostatnim czasie temat wyznaczenia miejsc tylko dla mieszkańców na ul. Górskiego, ul. Kubusia Puchatka, ul. Baczyńskiego oraz ul. Tuwima był poruszany na spotkaniu, które odbyło się w Urzędzie Dzielnicy Śródmieście w sprawie regulaminu NCW. W spotkaniu uczestniczyli przedstawiciele Urzędu Dzielnicy Śródmieście, Zarządu Dróg Miejskich, pracownicy Zarządu Terenów Publicznych, Biura Zarządzania Ruchem Drogowym oraz Pełnomocnik Prezydenta m.st. Warszawy ds. Nowego Centrum Warszawy.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Jasna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Górskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Warecka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kubusia Puchatka"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e9f1070397b0",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Jasna",
+"lat": 52.235116,
+"lon": 21.011249,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wojciecha Górskiego",
+"lat": 52.233775,
+"lon": 21.015779,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Warecka",
+"lat": 52.23511,
+"lon": 21.016026,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Kubusia Puchatka",
+"lat": 52.197285,
+"lon": 21.010556,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Mokotów",
+"Śródmieście"
+],
+"obszary": [
+"Mokotów",
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście pyta o liczbę i lokalizację miejsc parkingowych wyłącznie dla mieszkańców w rejonie ścisłego centrum Warszawy, w szczególności na ulicach Jasnej, Górskiego, Wareckiej i Kubusia Puchatka, oraz o ewentualne dodatkowe miejsca wynikające z planowanych zmian organizacji ruchu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Śródmieście informuje, że w ramach programu „Nowe Centrum Warszawy” wyznaczone są miejsca parkingowe wyłącznie dla mieszkańców na ulicach Jasnej (32 miejsca), Sienkiewicza (docelowo 27 miejsc) i Moniuszki (ok. 30 miejsc). Na ulicach Górskiego, Wareckiej i Kubusia Puchatka nie przewidziano wyłącznie dla mieszkańców. Mieszkańcy mogą korzystać z miejsc w ramach abonamentu SPPN lub identyfikatora B-35.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6250,7 +6763,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-10",
 "slug": "kaluska-bolek-anna-interpelacja-nr-667",
-"updated": "2026-12-20T10:07:52",
+"updated": "2027-01-02T10:26:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/667_AKa%C5%82uska-Bolek.pdf/15ac8cd1-2774-00e6-25d2-6c655a4c17ed?t=1787912676016",
 "pdf_pismo_nazwa": "667_AKałuska-Bolek.pdf",
@@ -6264,16 +6777,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.61,
 "tresc_odpowiedzi": "Warszawa, 7 września 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.141.2026.KCI\nPani\nAnna Kałuska-Bolek\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 667\nodpowiadając na interpelację w sprawie liczny dzieci uczęszczających do szkół podstawowych w Dzielnicy Śródmieście m.st. Warszawy poniżej przekazuję stosowne informację.\nLiczba uczniów i oddziałów – stan na 1 września 2026 r.\nLp.\nNazwa szkoły\nliczba\nuczniów\nogółem\nliczba\nuczniów klas I\nliczba\noddziałów klas I\n1\nSzkoła Podstawowa nr 1 im. Gustawa Morcinka\n318\n28\n2\n2\nSzkoła Podstawowa nr 12 im. Powstańców Śląskich\n522\n78\n3\n3\nSzkoła Podstawowa nr 29 im. Giuseppe Garibaldiego\n237\n25\n1\n4\nSzkoła Podstawowa nr 32 z Oddziałami Integracyjnymi im. Małego Powstańca\n247\n9\n1\n5\nSzkoła Podstawowa z Oddziałami Integracyjnymi nr 41 im. Żołnierzy Armii Krajowej Grupy Bojowej „Krybar”\n519\n72\n4\n6\nSzkoła Podstawowa nr 48 im. Adama Próchnika\n420\n56\n3\n7\nSzkoła Podstawowa nr 75 im. Marii Konopnickiej\n500\n64\n4\n8\nSzkoła Podstawowa nr 158 im. Jana Kilińskiego\n530\n59\n3\n9\nSzkoła Podstawowa nr 203 im. Antoniny i Jana Żabińskich\n314\n25\n1\n10\nSzkoła Podstawowa nr 210 im. Bohaterów Pawiaka\n361\n38\n2\n11\nSzkoła Podstawowa nr 211 z Oddziałami Integracyjnymi i Oddziałami Dwujęzycznymi im. Janusza Korczaka\n492\n53\n3\n12\nSzkoła Podstawowa nr 220 im. Stanisława Kopczyńskiego\n484\n50\n3\n13\nSzkoła podstawowa nr 34 im. Stanisława Dubois w Zespole Szkolno-Przedszkolnym nr 8\n298\n33\n2\n\nOgółem\n5242\n590\n32\nLiczba wolnych miejsc w szkołach podstawowych po zakończeniu rekrutacji\nLp.\nSzkoła\nLiczba wolnych miejsc\n1\nSP nr 29\n2\n2\nSP nr 32\n17\n3\nSP nr 34\n14\n4\nSP nr 48\n11\n5\nSP nr 158\n3\n6\nSP nr 203\n3\n7\nSP nr 210\n11\n8\nSP nr 211\n12\n\nstan na 02.09.2026\n73\n\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cd940e5d5ad8",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście zwraca się z prośbą o przygotowanie informacji dotyczącej liczby dzieci uczęszczających do szkół podstawowych na terenie dzielnicy. Wnioskuje o zestawienie aktualnej liczby uczniów, liczby przyjętych do klas I na rok szkolny 2026/2027, liczby utworzonych oddziałów klas I oraz liczby wolnych miejsc po zakończeniu rekrutacji, z podziałem na poszczególne szkoły.",
+"podsumowanie_odpowiedz": "Urzędnicy przekazali dane dotyczące liczby uczniów, oddziałów klas I oraz wolnych miejsc w szkołach podstawowych na terenie Śródmieścia. Stan na 1 września 2026 roku obejmuje 5242 uczniów, 590 przyjętych do klas I w 32 oddziałach. Liczba wolnych miejsc w 8 szkołach wynosi 73.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6285,7 +6810,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-10",
 "slug": "kaluska-bolek-anna-interpelacja-nr-666",
-"updated": "2026-12-20T10:07:58",
+"updated": "2027-01-02T10:26:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/666_AKa%C5%82uska-Bolek.pdf/f7626e63-8209-ed0d-5bc3-b97e7e49ffc1?t=1787912671597",
 "pdf_pismo_nazwa": "666_AKałuska-Bolek.pdf",
@@ -6299,16 +6824,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.77,
 "tresc_odpowiedzi": "Warszawa, 7 września 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.140.2026.KCI\nPani\nAnna Kałuska-Bolek\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 666\nodpowiadając na interpelację w sprawie obsady pielęgniarskiej w szkołach na terenie Dzielnicy Śródmieście przekazuję poniżej tabelę przedstawiającą porównanie wymiaru zatrudnienia pielęgniarek w poszczególnych placówkach w roku szkolnym 2025/2026 i 2026/2027:\n\nROK SZKOLNY 2025/2026\nROK SZKOLNY 2026/2027\nPLACÓWKA\nczy w szkole jest pielęgniarka?\ntak/nie\njaki jest wymiar czasu pracy pielęgniarki?\nczy w szkole jest pielęgniarka?\ntak/nie\njaki jest wymiar czasu pracy pielęgniarki?\nSzkoła Podstawowa nr 1 im. Gustawa Morcinka\nTAK\n10 godzin tygodniowo\nTAK\n30 godz./tyg.\nSzkoła Podstawowa nr 12 im. Powstańców Śląskich\nNIE\nX\nTAK\n20 godz./tyg.\nSzkoła Podstawowa nr 29 im. Giuseppe Garibaldiego\nNIE\nX\nNIE/WAKAT\nx\nSzkoła Podstawowa nr 32 z Oddziałami Integracyjnymi im. Małego Powstańca\nTAK\n8.00-13.00\nTAK\n25 godz./tyg.\nSzkoła Podstawowa nr 34 im. S. Dubois w Zespole Szkolno-Przedszkolnym nr 8\nNIE\nx\nNIE/WAKAT\nx\nSzkoła Podstawowa z Oddziałami Integracyjnymi nr 41\nTAK\n38 godzin w tygodniu\nTAK\n38 godz./tyg.\nSzkoła Podstawowa nr 48 im. Adama Próchnika\nTAK\n38 godz./tyg.\nTAK\n38 godz./tyg.\nSzkoła Podstawowa nr 75 im. Marii Konopnickiej\nTAK\n3 x w tygodniu\nTAK\n21 godz./tyg.\nSzkoła Podstawowa nr 158 im. Jana Kilińskiego\nTAK\n5 x w tyg. 37,55 h\nTAK\n38 godz./tyg.\nSzkoła Podstawowa nr 203 im. Antoniny i Jana Żabińskich\nNIE\nx\nNIE/WAKAT\nx\nSzkoła Podstawowa nr 210 im. Bohaterów Pawiaka\nNIE\nx\nNIE/WAKAT\nx\nSzkoła Podstawowa z Oddziałami Integracyjnymi i Oddziałami Dwujęzycznymi nr 211 im. Janusza Korczaka\nTAK\npon.-czw. w godzinach 7-14\nTAK\n21 godz./tyg.\nSzkoła Podstawowa nr 220 im. Stanisława Kopczyńskiego\nNIE\nx\nNIE/WAKAT\nx\nII Liceum Ogólnokształcące z Oddziałami Dwujęzycznymi im. Stefana Batorego\nTAK\n38 godz./tyg.\nTAK\n38 godz./tyg.\nV Liceum Ogólnokształcące im. Ks. Józefa Poniatowskiego\nTAK\n40 godzin tygodniowo\nTAK\n32 godz./tyg.\nIX Liceum Ogólnokształcące im. Klementyny Hoffmanowej w Warszawie\nTAK\n7,5 godz./dzień\nTAK\n38 godz./tyg.\nXI Liceum Ogólnokształcące im. Mikołaja Reja\nTAK\netat\nTAK\n40 godz./tyg.\nXV Liceum Ogólnokształcące z Oddziałami Dwujęzycznymi im. N. Żmichowskiej\nTAK\n27 godz./tyg.\nTAK\n27 godz./tyg.\nXVII Liceum Ogólnokształcące z Oddziałami Dwujęzycznymi im. Andrzeja Frycza Modrzewskiego\nTAK\n29 godz./tyg.\nTAK\n29 godz./tyg.\nXVIII Liceum Ogólnokształcące im. Jana Zamoyskiego\nTAK\n37,5 godz./tyg.\nTAK\n37,5 godz./tyg.\nXXVII Liceum Ogólnokształcące im. Tadeusza Czackiego\nTAK\n0,75 etatu\nTAK\n30 godz./tyg.\nXXXVII Liceum Ogólnokształcące im. Jarosława Dąbrowskiego\nTAK\n7,5 h dziennie\nTAK\n37,5 godz./tyg.\nLXII Liceum Ogólnokształcące Mistrzostwa Sportowego im. Generała Broni Władysława Andersa\nTAK\npełen etat\nTAK\n38 godz./tyg.\nLXVII LO im. Jana Nowaka-Jeziorańskiego\nTAK\n7,35 godz.\nTAK\n24 godz./tyg.\nLXXV Liceum Ogólnokształcące im. Jana III Sobieskiego\nTAK\n8:00-15:35\nTAK\n40 godz./tyg.\nLXXXI LO im. A. Fredry\nTAK\n20 godzin/tyg.\nTAK\n25 godz./tyg.\nCLVII LO im. Marii Skłodowskiej-Curie\nTAK\n29 godz./tyg.\nTAK\n32 godz./tyg.\nZespół Szkół Nr 22 im. Emiliana Konopczyńskiego\nTAK\n4x tyg: 8:00-15:30\nTAK\n30,2 godz./tyg.\nZespół Szkół nr 23\nTAK\n1 etat\nTAK\n35 godz./tyg.\nZespół Szkół Poligraficznych im. Marszałka Józefa Piłsudskiego\nTAK\n7:00-15:00\nTAK\n40 godz./tyg.\nZespół Szkół Gastronomicznych im. prof. Eugeniusza Pijanowskiego\nTAK\n8 h (7:30-15:30)\nTAK\n40 godz./tyg.\nZespół Szkół Architektoniczno-Budowlanych i Licealnych im. Stanisława Noakowskiego\nTAK\n0,93 etatu\nTAK\n25 godz./tyg.\nZespół Szkół Licealnych i Ekonomicznych Nr 1\nTAK\n39,35 godz./tyg.\nTAK\n40 godz./tyg.\nTechnikum Kinematograficzno-Komputerowe im. Krzysztofa Kieślowskiego\nTAK\nPoniedziałek – piątek 9:00-14:00\nTAK\n25 godz./tyg.\nJednocześnie zaznaczam, że nie posiadamy informacji dotyczących planowanych zmian w obsadzie pielęgniarek, gdyż nie są one zatrudniane przez szkołę, tylko przez podmiot zewnętrzny świadczący usługi medyczne.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d756b7e3046e",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście pyta o aktualną obsadę pielęgniarską w szkołach na terenie dzielnicy, w tym w których placówkach jest opieka, w jakim wymiarze czasu pracy, które szkoły mają niepełną obsadę lub jej brak oraz czy występują wakaty lub planowane zmiany.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazuje tabelę porównującą wymiar zatrudnienia pielęgniarek w szkołach w latach szkolnych 2025/2026 i 2026/2027, wskazując na szkoły z niepełną obsadą lub wakatami. Informuje, że nie posiada danych o planowanych zmianach w obsadzie, gdyż pielęgniarki są zatrudniane przez zewnętrzny podmiot medyczny.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6320,7 +6857,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "kaluska-bolek-anna-interpelacja-nr-665",
-"updated": "2026-12-20T10:08:05",
+"updated": "2027-01-02T10:26:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/665_AKa%C5%82uska-Bolek.pdf/0863a8f5-de15-927f-05f9-267a048fa8d2?t=1787912665512",
 "pdf_pismo_nazwa": "665_AKałuska-Bolek.pdf",
@@ -6334,16 +6871,38 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.84,
 "tresc_odpowiedzi": "Warszawa, 11 września 2026 r.\nWEW/4433/2026/UD-IX-WOD-ZD\nPani\nAnna Kałuska-Bolek\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 665\nSzanowna Pani,\nodpowiadając na Pani interpelację dotycząca wsparcia dla Fundacji „Po drugie\", poniżej przekazuję wyjaśnienia uzyskane od Pani Katarzyny Jeżewskiej, Zastępcy Dyrektora Biura Pomocy i Projektów Społecznych Urzędu rm.st. Warszawy oraz Pani Małgorzaty Gawęckiej, Dyrektora Zakładu Gospodarowania Nieruchomościami w Dzielnicy Śródmieście m.st. Warszawy.\nPani Małgorzata Gawęcka przekazała, że ZGN Śródmieście podejmował działania zmierzające do wynajęcia lokalu użytkowego na potrzeby prowadzonej przez Fundację działalności. 8 maja 2025 r. Fundacja złożyła do Urzędu Dzielnicy Śródmieście m.st. Warszawy wniosek o przyznanie lokalu na warunkach preferencyjnych. Wniosek został pozytywnie rozpatrzony przez Zarząd Dzielnicy Śródmieście m.st. Warszawy, który polecił ZGN Śródmieście wyszukanie odpowiedniego lokalu. ZGN przedstawił Fundacji kilka propozycji lokali pozostających w zasobie Dzielnicy, które potencjalnie mogły zostać przeznaczone na punkt pomocowy dla bezdomnej młodzieży i młodych dorosłych. Były to lokale przy ul. Wspólnej 61, Marszałkowskiej 140, Przemysłowej 31/33, Nowy Świat 41A oraz przy placu J.H. Dąbrowskiego 5. Przedstawione propozycje nie zostały jednak przyjęte przez Fundację, wskazując na brak możliwości spełnienia przez lokale wszystkich wymagań wynikających ze specyfiki planowanej działalności. Fundacja poszukuje lokalu o powierzchni ponad 200 m2, który usytuowany byłby na dolnej kondygnacji lub jeśli nie z możliwością dostępu dla osób z niepełnosprawnościami, posiadał kuchnię, dwa WC, jedno duże pomieszczenie dla młodzieży (umożliwiające dzienny pobyt), 6 mniejszych pokoi (lub możliwość ich wydzielenia) na gabinety, jedno pomieszczenie do spotkań grupowych oraz pomieszczenie na magazyn.\nPani Małgorzata Gawęcka poinformowała, że na chwilę obecną w zasobach ZGN nie ma wolnego lokalu, który odpowiadałby zgłaszanym przez Fundację potrzebom i wymaganiom, a tym samym nie jest możliwe przedstawienie kolejnej propozycji najmu.\nJednocześnie należy podkreślić, że Dzielnica Śródmieście m.st. Warszawy dostrzega szczególne znaczenie i potrzebę działalności prowadzonej przez Fundację. W przypadku pojawienia się pustostanu lokalu użytkowego, którego parametry i przeznaczenie pozwalałyby na wykorzystanie go na potrzeby prowadzonej przez Fundację działalności, kwestia możliwości jego udostępnienia będzie mogła zostać ponownie poddana analizie.\nPani Katarzyna Jeżewska przekazała, że m.st. Warszawa współpracuje z organizacjami pozarządowymi realizującymi zadania z zakresu przeciwdziałania bezdomności, w tym z Fundacją „Po Drugie”. Wsparcie udzielane organizacjom pozarządowym odbywa się w ramach otwartych konkursów ofert, małych dotacji oraz zamówień publicznych.\nM.st. Warszawa przyznało ww. organizacji dotację na prowadzenie działań:\nod 8 listopada 2024 r. do 31 lipca 2026 r. w ramach otwartego konkursu ofert na realizację zadania publicznego w zakresie przeciwdziałania uzależnieniom i patologiom społecznym w latach 2024-2026 pod nazwą „Prowadzenie programów wsparcia dla osób doświadczających bezdomności znajdujących się na różnych etapach uzależnienia od substancji psychoaktywnych, w tym alkoholu\". Fundacja „Po Drugie\" na zlecenie miasta realizowała zadanie pn. Mniej Więcej 2024-2026. Zadanie było skierowane do osób znajdujących się w kryzysie bezdomności, mających od 18 do 25 lat, będących na różnych etapach uzależnienia od substancji psychoaktywnych, w tym alkoholu,\nod 1 sierpnia 2026 r. do 31 lipca 2028 r, w ramach tegorocznego konkursu, Fundacji „Po Drugie” została przyznana dotacja na dalsze kontynuowanie działań. Aktualnie procedowane jest podpisanie umowy z organizacją na zlecenie realizacji ww. zadania publicznego,\nod 1 sierpnia 2026 r. do 31 lipca 2028 r. w ramach otwartego konkursu ofert na realizację zadania publicznego w zakresie pomocy społecznej, w tym pomocy rodzinom i osobom w trudnej sytuacji życiowej oraz wyrównywania szans tych rodzin i osób w latach 2026-2028 pod nazwą „Działania socjalno-pomocowe na rzecz osób w kryzysie bezdomności” Fundacja „Po Drugie” realizuje zadanie publiczne pn. Punkt Pomocowy dla Młodzieży i Młodych Dorosłych/Działania socjalno-pomocowe na rzecz osób w kryzysie bezdomności. Zadanie jest skierowane do młodzieży i młodych dorosłych (18-25 lat) doświadczających bezdomności i polega na prowadzeniu punktu pomocowego, w którym realizowane są działania ukierunkowane na wychodzenie z bezdomności, redukcję szkód, prewencję w zakresie bezdomności. Aktualnie procedowane jest podpisanie umowy z organizacją na zlecenie realizacji ww. zadania publicznego,\nod 1 września 2026 r. rozpoczęła się realizacji zadania w ramach ogłoszonego konkursu „Prowadzenie mieszkań treningowych dla młodych matek z dziećmi i kobiet w ciąży\", którego celem jest prowadzenie mieszkań treningowych dla młodych matek w wielu 18-25 lat z dziećmi oraz kobiet w ciąży z Warszawy, w szczególności opuszczających domy dla matek z małoletnimi dziećmi i kobiet w ciąży, Warszawski Ośrodek Interwencji Kryzysowej, warszawską pieczę zastępczą lub znajdujące się w kryzysie życiowym.\nZ Fundacją „Po Drugie\" współpracuje również Warszawskie Centrum Integracji „Integracyjna Warszawa\":\nod 1 grudnia 2022 r. do 31 maja 2024 r. Fundacja świadczyła na zlecenie Warszawskiego Centrum Integracji „Integracyjna Warszawa\" usługę wsparcia dla osób w kryzysie bezdomności lub zagrożonych bezdomnością. Usługa była realizowana w 4 lokalach mieszkalnych będących w dyspozycji Fundacji dla 15 osób. Łączna wartość usługi wyniosła 388 682,89 zł.\nod 1 czerwca 2024 r. do 31 maja 2025 r. Fundacja „Po Drugie\" świadczyła na zlecenie Warszawskiego Centrum Integracji „Integracyjna Warszawa” usługę asystentury ukierunkowanej na stabilizację sytuacji życiowej oraz aktywizację społeczną osób z doświadczeniem bezdomności. Usługa skierowana była do 15 osób. Wartość podpisanej umowy wynosiła 297 000 zł.\nw ramach współpracy od 1 czerwca 2026 r. do maja 2027 r. Fundacja Po Drugie dalej świadczy na zlecenie Warszawskiego Centrum Integracji „Integracyjna Warszawa” usługę asystentury ukierunkowanej na stabilizację sytuacji życiowej oraz aktywizację społeczną osób z doświadczeniem bezdomności. Usługa skierowana jest do 15 osób. Wartość podpisanej umowy wynosi 307 224 zł.\nWarszawskie Centrum Pomocy Rodzinie współpracuje z Fundacją „Po Drugie\" w zakresie indywidualnych potrzeb wychowanków rodzinnej i instytucjonalnej pieczy zastępczej.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Wilcza",
+"numer": "74",
+"nazwa": "Fundacja Po Drugie"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "db9dda959653",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Wilcza 74",
+"lat": 52.223197,
+"lon": 21.007186,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście pyta o formy wsparcia udzielanego przez dzielnicę fundacji „Po drugie”, która pomaga młodym osobom w kryzysie bezdomności, w tym o możliwość udostępnienia lokalu użytkowego.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Śródmieście poinformował, że w 2025 roku pozytywnie rozpatrzono wniosek fundacji o przyznanie lokalu na preferencyjnych warunkach, jednak przedstawione propozycje lokali nie spełniły wymagań fundacji. Obecnie w zasobach dzielnicy nie ma wolnego lokalu odpowiadającego potrzebom fundacji. Miasto współpracuje z fundacją poprzez dotacje i konkursy ofert, w tym na prowadzenie mieszkań treningowych i punktów pomocowych dla osób w kryzysie bezdomności.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6355,7 +6914,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "grupa-radnych-interpelacja-nr-664",
-"updated": "2026-12-20T10:08:43",
+"updated": "2027-01-02T10:26:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/664_AKa%C5%82usk-Bolek_BTyszka_PSalach.pdf/df157c2d-189e-8245-f1aa-307d499fe55f?t=1787903692121",
 "pdf_pismo_nazwa": "664_AKałusk-Bolek_BTyszka_PSalach.pdf",
@@ -6375,11 +6934,17 @@
 "ulica": "Rozbrat"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Legia Warszawa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Rozbrat",
+"ulica2": "Górnośląska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Rozbrat",
+"ulica2": "Ronda Sedlaczka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7280a79da056",
 "lokalizacje": [
 {
@@ -6387,14 +6952,21 @@
 "lat": 52.226344,
 "lon": 21.034051,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Legia Warszawa",
-"lat": 52.220496,
-"lon": 21.040914,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Rozbrat / Górnośląska",
+"lat": 52.224959,
+"lon": 21.034573,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rozbrat / Rondo Stanisława Sedlaczka",
+"lat": 52.222041,
+"lon": 21.035509,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6406,7 +6978,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy zwracają się z prośbą o informacje dotyczące liczby zgłoszeń i interwencji Straży Miejskiej dotyczących nieprawidłowego parkowania pojazdów przy ul. Rozbrat w okresie ostatnich 12 miesięcy, ze szczególnym uwzględnieniem dni meczów na stadionie Legii Warszawa. Pytają również o dotychczasowe działania ograniczające to zjawisko oraz plany wprowadzenia dodatkowych rozwiązań organizacyjnych lub infrastrukturalnych.",
+"podsumowanie_odpowiedz": "Straż Miejska odnotowała 217 zgłoszeń mieszkańców i 81 interwencji własnych w okresie od 1 września 2025 r. do 31 sierpnia 2026 r. W dniach meczów Legii Warszawa wpłynęło 50 zgłoszeń i podjęto 12 interwencji. ZDM planuje przebudowę ul. Rozbrat z zatokami parkingowymi i wygrodzeniami trawnikowymi, których wdrożenie oczekuje na zatwierdzenie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6418,7 +6993,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-17",
 "slug": "folta-anna-interpelacja-nr-663",
-"updated": "2026-12-20T10:36:07",
+"updated": "2027-01-02T10:36:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/663_AFolta.pdf/4fde1493-079f-f928-8a54-534a0570ff4a?t=1787558152632",
 "pdf_pismo_nazwa": "663_AFolta.pdf",
@@ -6438,25 +7013,26 @@
 "ulica": "Marszałkowska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Plac Konstytucji"
+"rodzaj": "obiekt",
+"ulica": "Marszałkowska",
+"nazwa": "Plac Konstytucji"
 },
 {
-"rodzaj": "adres",
-"ulica": "Plac Konstytucji",
-"numer": "5"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Chmielna"
+"rodzaj": "obiekt",
+"ulica": "Marszałkowska",
+"nazwa": "Plac Unii"
 },
 {
 "rodzaj": "adres",
 "ulica": "Chmielna",
-"numer": "7"
+"numer": "33 budynków"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Marszałkowska Dzielnica Mieszkaniowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "dcf0fc0cd43b",
 "lokalizacje": [
 {
@@ -6464,38 +7040,19 @@
 "lat": 52.230908,
 "lon": 21.010933,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Plac Konstytucji",
-"lat": 52.222008,
-"lon": 21.015881,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Plac Konstytucji 5",
-"lat": 52.222102,
-"lon": 21.015363,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Chmielna",
-"lat": 52.229081,
-"lon": 20.999814,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Chmielna 7",
-"lat": 52.232518,
-"lon": 21.017833,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Chmielna 33 budynków",
+"lat": 52.231583,
+"lon": 21.012532,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Marszałkowska Dzielnica Mieszkaniowa"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -6504,7 +7061,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście pyta o efekty miejskiego programu dotacji i refundacji na usuwanie pseudograffiti z fasad zabytkowych budynków, w tym liczbę złożonych wniosków, przyznane kwoty, powody odrzucenia oraz średnią wysokość wsparcia w latach 2025–2026. Interesuje się także działaniami Stołecznego Konserwatora Zabytków (BSKZ) wobec powtarzalności aktów wandalizmu i możliwościami uproszczenia procedur dotacyjnych.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Śródmieście przekazuje odpowiedź BSKZ: w 2025 roku złożono 4 wnioski o dotacje, z czego 3 zostały pozytywnie rozpatrzone (łączna kwota 37 400 zł), a jeden odrzucono z powodów formalnych. W 2026 roku do września złożono 4 wnioski o dotacje i 2 o refundacje, z czego 4 dotacje zostały pozytywnie rozpatrzone (kwoty 70–90% kosztów kwalifikowanych). Średnia kwota dotacji w 2025 roku wyniosła 12 466,67 zł. BSKZ wskazuje, że powtarzalność aktów wandalizmu i brak karania sprawców zniechęcają do podejmowania działań, a procedury dotacyjne nie mogą być uproszczone ze względu na wymogi prawne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6516,7 +7076,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "interpelacja-nr-662",
-"updated": "2026-12-20T10:54:21",
+"updated": "2027-01-02T10:44:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/662_KSuchecki.pdf/a9d218c8-3547-3fc0-7186-a548649e0a42?t=1786962694516",
 "pdf_pismo_nazwa": "662_KSuchecki.pdf",
@@ -6534,18 +7094,30 @@
 {
 "rodzaj": "adres",
 "ulica": "Polna",
-"numer": "18"
+"numer": "18/20"
+},
+{
+"rodzaj": "adres",
+"ulica": "Polna",
+"numer": "10/14"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "14484181c850",
 "lokalizacje": [
 {
-"nazwa": "Polna 18",
+"nazwa": "Polna 18/20",
 "lat": 52.215974,
 "lon": 21.018322,
 "precyzja": "adres_przyblizony",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Polna 10/14",
+"lat": 52.21521,
+"lon": 21.019433,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6557,7 +7129,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście pyta o postęp prac dotyczących organizacji ruchu i zapewnienia przejezdności na podwórku przy ul. Polnej 18/20 i 10/14, w tym o termin zakończenia analizy zmian w organizacji ruchu oraz możliwości wprowadzenia zakazu zatrzymywania się w newralgicznych miejscach.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Śródmieście informuje, że Zakład Gospodarowania Nieruchomościami oczekuje na stanowisko Wspólnoty Mieszkaniowej Polna 10/14 w sprawie przystąpienia do programu parkowania dla mieszkańców. W przypadku zgody, planowane jest wprowadzenie organizacji ruchu i zakazu zatrzymywania się przy określonych budynkach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6569,7 +7144,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "salach-piotr-interpelacja-nr-661",
-"updated": "2026-12-20T11:05:01",
+"updated": "2027-01-02T10:45:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/661_PSalach.pdf/8be23aa3-6396-0003-4d40-46e3144336e3?t=1786542663915",
 "pdf_pismo_nazwa": "661_PSalach.pdf",
@@ -6589,23 +7164,20 @@
 "tresc_odpowiedzi": "Warszawa, 27 sierpnia 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.135.2026.IDA\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 661\nodpowiadając na Pana interpelację w sprawie planowanej reorganizacji funkcjonowania ul. Tamka oraz zasadności wyznaczenia dodatkowego przejścia dla pieszych informuję, że Pan Michał Lejk, Zastępca Dyrektora Biura Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy przekazał, że w lutym 2025 r. przedstawiciele BZRD konsultowali z Zarządem Dróg Miejskich różne możliwości zmian organizacji ruchu oraz geometrii na ul. Tamka między Wybrzeżem Kościuszkowskim, a ul. Topiel.\nPan Michał Lejk poinformował, że postulaty Biura Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy zostały przekazane do Zarządu Dróg Miejskich w marcu 2025 r. Od tego czasu trwa opracowywanie wstępnej koncepcji przebudowy ulicy. Zależnie od jej docelowego przekroju, BZRD rozważa wyznaczenie dodatkowego przejścia lub przejść dla pieszych, przede wszystkim przy Solcu, ale także przy ul. Smulikowskiego.\nBurmistrz Dzielnicy\nAleksander Ferens\n\nWarszawa, 6 października 2026 r.\nWEW/13360/2026/UD-IX-WOD-ZD\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 661\nSzanowny Panie Wiceprzewodniczący,\nnawiązując do mojej odpowiedzi z 27 sierpnia br. na Pana interpelację w sprawie planowanej reorganizacji funkcjonowania ul. Tamka oraz zasadności wyznaczenia dodatkowego przejścia dla pieszych, poniżej przekazuję dodatkowe wyjaśnienia uzyskane od Pana Łukasza Puchalskiego, Dyrektora Zarządu Dróg Miejskich.\nAd 1\nW związku z licznymi pomysłami i postulatami dotyczącymi zmian na ul. Tamka, ZDM planuje przygotować koncepcję przebudowy ul. Tamka na odcinku od ul. Topiel do ul. Wybrzeże Kościuszkowskie. Obecnie koncepcja ta nie jest na tyle zaawansowana, by móc udzielić odpowiedzi na pytania o szczegółowy zakres zmian. W pierwszej kolejności ZDM skupia się na przygotowaniu zadań inwestycyjnych powierzonych do realizacji przez Radę m.st. Warszawy (m.in. przebudowa ul. Karowej) oraz na modernizacjach ulic będących w złym stanie technicznym (m.in. Browarna, Rozbrat, Szwoleżerów, a w dalszej kolejności ul. Dobra). Realizacja zmian na ul. Tamka byłaby możliwa pod warunkiem uzyskania odpowiednich środków finansowych od Rady m.st. Warszawy.\nAd 2,4\nWykonanie przejścia dla pieszych przez ul. Tamka na wysokości ul. Solec będzie rozważane podczas przygotowania koncepcji zmian.\nAd 3\nW załączeniu przekazuję analizę ruchu sporządzoną przez Biuro Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Tamka"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Zasadowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Tamka",
+"ulica2": "Solec"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f0c43b202ccc",
 "lokalizacje": [
 {
-"nazwa": "Tamka",
-"lat": 52.237448,
-"lon": 21.026374,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Tamka / Solec",
+"lat": 52.23773,
+"lon": 21.027257,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6617,7 +7189,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zakres i termin planowanej reorganizacji ul. Tamka, w tym możliwość wyznaczenia dodatkowego przejścia dla pieszych w rejonie ul. Solec. Interesuje go także przeprowadzenie analiz ruchu pieszego i samochodowego oraz bezpieczeństwa pieszych.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że w lutym 2025 r. konsultowano zmiany organizacji ruchu na ul. Tamka, a postulaty przekazano do Zarządu Dróg Miejskich. Obecnie trwa opracowywanie koncepcji przebudowy, która może obejmować dodatkowe przejścia dla pieszych, w tym przy ul. Solec. Koncepcja nie jest jeszcze na tyle zaawansowana, by określić szczegółowy zakres zmian. Realizacja zależy od pozyskania środków finansowych. Dołączono analizę ruchu sporządzoną przez Biuro Zarządzania Ruchem Drogowym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6629,7 +7204,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "suchecki-krystian-interpelacja-nr-660",
-"updated": "2026-12-20T11:51:34",
+"updated": "2027-01-02T11:03:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/660_KSuchecki.pdf/cfc0fa61-6fbb-35cf-a6ed-f2b24f5a6648?t=1784109423826",
 "pdf_pismo_nazwa": "660_KSuchecki.pdf",
@@ -6645,15 +7220,12 @@
 "tresc_odpowiedzi": "Warszawa, 24 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.134.2026.IDA\nPan\nKrystian Dominik Suchecki\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: interpelacji nr 660 w sprawie zaległości z tytułu opłat za użytkowanie wieczyste, nieruchomość: ul. Marszałkowska 17, działki nr 44/1 i nr 44/2 (Skwer Oleandrów)\nW odpowiedzi na Pana interpelację nr z rej. 660 z dnia 13 lipca 2026 roku dotyczącą zaległości z tytułu opłat za użytkowanie wieczyste nieruchomości położonej przy ul. Marszałkowskiej 17 stanowiącej działki nr 44/1 i nr 44/2 z obrębu 5-05-10 informuję, że użytkownik posiada zaległości z tytułu opłat rocznych za użytkowanie wieczyste ww. nieruchomości, zadłużenie obejmuje również lata 2024-2026. Postępowania sądowe za lata 2007-2012 zostały prawomocnie zakończone. Na rzecz m.st Warszawy zostały zasądzone kwoty wskazane w pozwach. Postępowania egzekucyjne zostały jednak umorzone, egzekucje okazały się bezskuteczne. Mimo to wierzytelności zostały zabezpieczone hipoteką przymusową. Postępowanie za lata 2013-2015 również zostało zakończone wyrokiem Sądu Apelacyjnego w Warszawie. Sprawy za kolejne lata jak również postępowania egzekucyjne są w toku i są na bieżąco monitorowane. W postępowaniu egzekucyjnym Komornik Sądowy przy Sądzie Rejonowym dla Warszawy Śródmieścia w Warszawie dokonał zajęcia prawa użytkowania wieczystego nieruchomości położonej przy ul. Marszałkowskiej 17 w Warszawie ( egzekucja w toku).\nWszelkie dostępne działania celem zabezpieczenia interesów m.st. Warszawy min. poprzez ustanowienie hipoteki przymusowej zostały podjęte i będą podejmowane kolejne możliwe kroki.\nInformuję również, że Dzielnica Śródmieście podjęła czynności zmierzające do rozwiązania umowy ustanawiającej użytkowanie wieczyste.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Oleandrów"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Skwer Oleandrów"
+"ulica": "Skwer Oleandrów",
+"numer": "44/2"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9ab1f6aece54",
 "lokalizacje": [
 {
@@ -6661,14 +7233,7 @@
 "lat": 52.216751,
 "lon": 21.018377,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Skwer Oleandrów",
-"lat": 52.215975,
-"lon": 21.018913,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6680,7 +7245,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny stan postępowania dotyczącego zaległości z tytułu opłat za użytkowanie wieczyste działki nr 44/2 z obrębu 5-05-10 (Skwer Oleandrów), w tym o etap postępowania sądowego, ewentualne rozstrzygnięcia, przyczyny przedłużania się sprawy oraz podjęte działania egzekucyjne.",
+"podsumowanie_odpowiedz": "Użytkownik wieczysty posiada zaległości z tytułu opłat rocznych za lata 2024-2026. Postępowania sądowe za lata 2007-2015 zostały prawomocnie zakończone, a egzekucje umorzone z powodu bezskuteczności. Obecnie prowadzone są postępowania egzekucyjne, w tym zajęcie prawa użytkowania wieczystego. Dzielnica podjęła działania zmierzające do rozwiązania umowy ustanawiającej użytkowanie wieczyste.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6692,7 +7260,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "suchecki-krystian-interpelacja-nr-659",
-"updated": "2026-12-20T11:51:45",
+"updated": "2027-01-02T11:03:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/659_KSuchecki.pdf/2d67e921-5df4-67d3-270b-6fbe28bd01c3?t=1784109416120",
 "pdf_pismo_nazwa": "659_KSuchecki.pdf",
@@ -6706,16 +7274,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.89,
 "tresc_odpowiedzi": "Warszawa, 28 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.133.2026.IDA\nPan\nKrystian Dominik Suchecki\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 659\nodpowiadając na Pana interpelację w sprawie wprowadzenia dwujęzycznych komunikatów głosowych w pojazdach komunikacji miejskiej przypominających o obowiązku poszanowania komfortu współpasażerów informuję, że Pani Renata Wiśniewska, Dyrektor Pionu Administracyjno- Organizacyjnego Zarządu Transportu Miejskiego przekazała, że podstawową funkcją zapowiedzi głosowych w pojazdach komunikacji miejskiej jest przekazywanie informacji o kolejnych przystankach na trasie danej linii. Wprowadzanie dodatkowych komunikatów mogłoby powodować nadmiar przekazywanych treści (tzw. szum informacyjny), a w konsekwencji utrudniać pasażerom odbiór najważniejszych informacji związanych z podróżą. Ponadto, obecne rozwiązania techniczne stosowane w systemach nagłośnienia pojazdów nie pozwalają na wprowadzenie dodatkowych komunikatów w zakresie wskazanym w przedstawionej propozycji.\nPani Renata Wiśniewska podkreśliła, że na przełomie 2025 i 2026 roku ZTM zrealizował kampanię informacyjną pn. „Oswajamy Podróże\", której celem było zwrócenie uwagi na zasady wzajemnego szacunku oraz dobre praktyki podczas korzystania z transportu publicznego. Dyrektor Pionu Administracyjno-Organizacyjnego Zarządu Transportu Miejskiego zapewniła, że ZTM będzie miał na uwadze omawiane zagadnienie przygotowując kolejne działania informacyjne w przyszłości.\nPan Jerzy Lejk, Prezes Zarządu Metra Warszawskiego Sp. z o.o. poinformował, że zasadniczą funkcją Spółki jest świadczenie usług przewozowych w sposób spełniający oczekiwania i wymogi pasażerów w zakresie zapewnienia między innymi bezpieczeństwa. W warszawskim metrze komunikaty emitowane przez Dźwiękowy System Ostrzegawczy (DSO), przeznaczone są wyłącznie do przekazywania informacji słownych w sytuacji zagrożenia bezpieczeństwa lub innych sytuacjach wymagających szybkiej ewakuacji dużej liczby osób. Emitowane komunikaty są zaimplementowane w system DSO i wyzwalane w sposób automatyczny, w przypadku wykrycia zagrożenia, przez systemy nadzoru lub ręcznie przez dyżurnego stacji lub dyspozytora ruchu. Zakłócenie standardowych komunikatów nadawanych w pociągach może utrudnić odbiór informacji, szczególnie tym pasażerom dla których informacja stanowi ważny element podróży.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1ca63743b80a",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście wnioskuje o wprowadzenie dwujęzycznych komunikatów głosowych w pojazdach komunikacji miejskiej przypominających o obowiązku poszanowania komfortu współpasażerów, emitowanych podczas wjazdu do dzielnicy.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że wprowadzenie dodatkowych komunikatów nie jest możliwe ze względu na ograniczenia techniczne systemów nagłośnienia oraz ryzyko nadmiaru informacji. ZTM prowadzi kampanie informacyjne dotyczące wzajemnego szacunku w transporcie publicznym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6780,7 +7360,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "piotrowska-zofia-interpelacja-nr-657",
-"updated": "2026-12-20T12:16:21",
+"updated": "2027-01-02T11:12:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/657_ZPiotrowska.pdf/614b9293-0ad2-77bb-a256-d238dc3cb235?t=1783411643492",
 "pdf_pismo_nazwa": "657_ZPiotrowska.pdf",
@@ -6797,10 +7377,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Krasińskiego",
 "nazwa": "Ogród Krasińskich"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a8c1941d39d0",
 "lokalizacje": [
 {
@@ -6808,7 +7389,7 @@
 "lat": 52.248157,
 "lon": 21.002156,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6820,7 +7401,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o obowiązywanie zakazu wprowadzania psów do Ogrodu Krasińskich oraz zasadność jego utrzymywania, powołując się na powszechne nieprzestrzeganie zakazu i stanowisko Rzecznika Praw Obywatelskich dotyczące braku podstaw prawnych do ustanawiania generalnych zakazów.",
+"podsumowanie_odpowiedz": "Urząd informuje, że zakaz wprowadzania psów do Ogrodu Krasińskich nadal obowiązuje na podstawie regulaminu z 2014 roku. Ewentualna zmiana wymagałaby nowej uchwały Rady m.st. Warszawy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6832,7 +7416,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "piotrowska-zofia-interpelacja-nr-656",
-"updated": "2026-12-20T12:16:28",
+"updated": "2027-01-02T11:12:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/656_ZPiotrowska.pdf/878c0838-ba61-5239-360b-f34644f08dd9?t=1783411638857",
 "pdf_pismo_nazwa": "656_ZPiotrowska.pdf",
@@ -6846,16 +7430,37 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.84,
 "tresc_odpowiedzi": "Warszawa, 30 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.130.2026.IDA\nPani\nZofia Piotrowska\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 656\nodpowiadając na Pani interpelację w sprawie użytkowania piętra w budynku przy Pasażu Wiecha 4 (Pawilon Zodiak) przedstawiam poniższe wyjaśnienia, przekazane przez Panią Monika Beuth, Zastępcę Dyrektora Biura Marketingu Miasta Urzędu m.st. Warszawy.\nW 2025 r. w sali na 1. piętrze odbyły się łącznie 43 spotkania, w tym 12 konferencji prasowych,\n10 śniadań prasowych, 20 spotkań/warsztatów. Z różną częstotliwością odbywały się tam spotkania robocze - co najmniej jedno w tygodniu. W sali były także realizowane nagrania foto-video na potrzeby mediów społecznościowych Miasta oraz odbyło się kilkadziesiąt spotkań organizacyjnych np. z Zarządem Miasta, spotkania z Wydziałami Biura Marketingu Miasta oraz z Biurami Urzędu m.st. Warszawy.\nW 2026 r. odbyły się łącznie 24 spotkania, w tym: 7 śniadań prasowych, 4 konferencje prasowe,\n13 spotkań/warsztatów. Poza tym także około 10 miesięcznie spotkań roboczych i organizacyjnych np. z Zarządem Miasta, spotkania z Wydziałami Biura Marketingu Miasta oraz z Biurami Urzędu m.st. Warszawy.\nSpośród wyszczególnionych wydarzeń większość to konferencje i śniadania prasowe, które dostępne są przede wszystkim dla dziennikarzy. Na niektóre z nich obowiązują zaproszenia. Wynika to przede wszystkim z ograniczeń technicznych sali. Przed i po spotkaniach musi być przygotowana i doprowadzona do stanu początkowego (ustawienie stołów, sprzętu, itd.).\nSala jest dostępna dla innych biur i podmiotów w miarę możliwości kalendarzowych i po wyrażeniu zgody na przestrzeganie regulaminu przez organizatora spotkania/wydarzenia. Sala pełni rolę profesjonalnej przestrzeni medialnej. Jest wyposażona w specjalistyczny sprzęt do pokazów multimedialnych o znacznej wartości (ściana-monitor LED, specjalne nagłośnienie). Jej powierzchnia ogranicza liczbę osób podczas spotkania do kilkudziesięciu, dlatego nie mogą się tam odbywać duże spotkania publiczne. Sala służy przede wszystkim do organizacji spotkań z dziennikarzami, delegacjami międzynarodowymi, spotkań zespołów działających w ramach Urzędu m.st. Warszawy. Nie ma możliwości najmu komercyjnego.\nNa sali na stałe znajduje się stanowisko pracy dla pracownika zatrudnionego w Wydziale Prasowym Biura Marketingu Miasta. To osoba, która koordynuje kalendarz, dba o bieżącą organizację wydarzeń, ale także realizuje inne zadania, które wynikają z zakresu obowiązków.\nUrząd m.st. Warszawy realizuje swoje zadania w różnych budynkach na terenie Warszawy, a Pawilon Zodiak jest jednym z nich.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Pasaż Wiecha",
+"numer": "4"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "eb15af590e3b",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Pasaż Stefana Wiecheckiego „Wiecha” 4",
+"lat": 52.231479,
+"lon": 21.012286,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o użytkowanie piętra w budynku przy pasażu Wiecha 4 (Pawilon Zodiak), w tym o zarządcę przestrzeni, wydarzenia w latach 2025–2026, ich dostępność publiczną oraz możliwości użytkowania przez inne podmioty.",
+"podsumowanie_odpowiedz": "Urząd informuje, że w 2025 roku na piętrze odbyło się 43 spotkania (w tym konferencje prasowe, śniadania prasowe i warsztaty), a w 2026 roku – 24 spotkania. Większość wydarzeń była skierowana do dziennikarzy i odbywała się na zaproszenie. Sala jest dostępna dla innych biur miejskich w miarę wolnych terminów i po spełnieniu regulaminu, jednak nie jest przeznaczona do komercyjnego najmu ani dużych spotkań publicznych. Zarządza nią Wydział Prasowy Biura Marketingu Miasta.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6892,7 +7497,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "gorski-krzysztof-interpelacja-nr-654",
-"updated": "2026-12-20T12:24:17",
+"updated": "2027-01-02T11:14:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/654_KG%C3%B3rski.pdf/ca54aee6-d508-f1d7-00f2-1b7c1b074c35?t=1783335667620",
 "pdf_pismo_nazwa": "654_KGórski.pdf",
@@ -6912,7 +7517,7 @@
 "ulica": "Franciszkańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "527ad1f1affb",
 "lokalizacje": [
 {
@@ -6920,7 +7525,7 @@
 "lat": 52.252361,
 "lon": 21.003568,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6932,7 +7537,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy zwraca uwagę na zły stan nawierzchni ulicy Franciszkańskiej, która jest nierówna, popękana i dziurawa, co wpływa na komfort i bezpieczeństwo użytkowników oraz estetykę terenu. Zwraca uwagę na duże natężenie ruchu samochodowego na tej ulicy.",
+"podsumowanie_odpowiedz": "Ulica Franciszkańska została wpisana do Wieloletniego Planu Remontów na 2028 rok. Do tego czasu usterki będą usuwane w ramach umowy dotyczącej remontów awaryjnych i cząstkowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6944,7 +7552,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "gorski-krzysztof-interpelacja-nr-653",
-"updated": "2026-12-20T12:24:24",
+"updated": "2027-01-02T11:14:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/653_KG%C3%B3rski.pdf/81711f6d-92cb-b846-fb12-39ee5041809b?t=1783335661965",
 "pdf_pismo_nazwa": "653_KGórski.pdf",
@@ -6960,11 +7568,11 @@
 "tresc_odpowiedzi": "Warszawa, 9 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.127.2026.IDA\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 653\nodpowiadając na Pana interpelację w sprawie budowy stadionu przy ul. Konwiktorskiej informuję, że Pan Marcin Kędzior, Zastępca Dyrektora Biura Sportu i Rekreacji Urzędu m.st. Warszawy przekazał, że termin składania ofert na prośbę uczestników postępowania został przedłużony do 14 września 2026 r.\nPo otrzymaniu ofert zostanie przeprowadzona ich ocena. Po wyborze najkorzystniejszej oferty, w celu uzyskania kontrasygnaty Skarbnika konieczna będzie zmiana uchwały o WPF m.st. Warszawy, polegająca na dostosowaniu wysokości i terminów rocznych płatności z przyszłej umowy Partnerstwa Publiczno-Prywatnego (PPP), do wartości i terminów wskazanych w wybranej ofercie.\nPodpisanie umowy z wybranym Partnerem Prywatnym planowane jest w I kwartale 2027 roku.\nMaksymalne terminy realizacji poszczególnych etapów inwestycji PPP kształtują się w następujący sposób:\nEtap 0 (projektowanie)\nrealizacja w zakresie Etapu 1: do 14 miesięcy od Dnia Zawarcia Umowy;\nrealizacja w zakresie Etapu 2: najpóźniej przed dniem rozpoczęcia Budowy w ramach Etapu 2;\nrealizacja w zakresie Etapu 3: najpóźniej przed dniem rozpoczęcia Budowy w ramach Etapu 3.\nEtap 1 (budowa Parkingu Podziemnego, Hali Sportowej, Centrum Wsparcia Sportu)\nrealizacja maksymalnie do 28 miesięcy po zakończeniu Etapu 0 dla Etapu 1.\nEtap 2 (budowa trzech trybun Stadionu)\nrealizacja maksymalnie do 28 miesięcy (około 7-8 miesięcy jedna trybuna) - po zakończeniu Etapu 1, przy czym dopuszcza się rozpoczęcie Budowy w ramach Etapu 2 przed zakończeniem Etapu 1, jeśli taka możliwość zostanie uwzględniona w Ofercie oraz Umowie.\nEtap 3 (budowa trybuny zachodniej Stadionu)\nrealizacja maksymalnie do 16 miesięcy (po zakończeniu Etapu 2).\nPan Marcin Kędzior poinformował, że jednym z kryteriów oceny ofert jest skrócenie łącznego czasu budowy. Termin zakończenia realizacji przedsięwzięcia jest zależny od wybranej oferty.\nInformacje dotyczące postępowania dostępne na stronie:\nhttps://zamowienia.um.warszawa.pl/pn/umw/demand/notice/public/63855/details\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Konwiktorska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b3660dcaa995",
 "lokalizacje": [
 {
@@ -6972,7 +7580,7 @@
 "lat": 52.254661,
 "lon": 21.002305,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6984,7 +7592,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o realne terminy podjęcia działań związanych z budową stadionu dla Klubu Sportowego Polonia przy ul. Konwiktorskiej, wskazując na wieloletnie opóźnienia i brak postępów w sprawie.",
+"podsumowanie_odpowiedz": "Urząd informuje, że termin składania ofert w postępowaniu na budowę stadionu przedłużono do 14 września 2026 r. Podpisanie umowy z wybranym partnerem planowane jest w I kwartale 2027 roku. Maksymalne terminy realizacji etapów inwestycji kształtują się następująco: projektowanie do 14 miesięcy, budowa parkingu, hali sportowej i centrum wsparcia sportu do 28 miesięcy, budowa trybun do 28 miesięcy, a trybuny zachodniej do 16 miesięcy od zakończenia poprzednich etapów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6996,7 +7607,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "gorski-krzysztof-interpelacja-nr-652",
-"updated": "2026-12-20T12:24:30",
+"updated": "2027-01-02T11:14:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/652_KG%C3%B3rski.pdf/f45706d8-76bd-e60b-4266-3a22bff92599?t=1783335656075",
 "pdf_pismo_nazwa": "652_KGórski.pdf",
@@ -7010,16 +7621,37 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.89,
 "tresc_odpowiedzi": "Warszawa, 14 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.126.2026.IDA\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 652\nodpowiadając na Pana interpelację w sprawie budowy Metra Muranów informuję, że Pan Waldemar Lasek, Zastępca Dyrektora Biura Funduszy Europejskich i Polityki Rozwoju Urzędu m.st. Warszawy przekazał, że Miasto podtrzymuje swoje stanowisko związane z rozbudową pierwszej linii metra Ml w Warszawie.\nPan Waldemar Lasek nadmienił, że nie można wskazać konkretnego terminu realizacji inwestycji, ponieważ nie został on ustalony. Ostateczna realizacja inwestycji będzie uzależniona od dalszych analiz i dostępnych środków.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Muranów",
+"nazwa": "stacja metra Muranów"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "deb674b07bf7",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Stacja metra Muranów",
+"lat": 52.2493,
+"lon": 20.9983,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście pyta o konkretne i wiążące informacje dotyczące planów realizacji budowy stacji metra Muranów na pierwszej linii warszawskiego Metra oraz o realne terminy rozpoczęcia inwestycji.",
+"podsumowanie_odpowiedz": "Urząd m.st. Warszawy informuje, że Miasto podtrzymuje stanowisko dotyczące rozbudowy pierwszej linii metra, jednak nie można wskazać konkretnego terminu realizacji inwestycji, gdyż nie został on jeszcze ustalony. Ostateczna realizacja będzie uzależniona od dalszych analiz i dostępnych środków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7031,7 +7663,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "gorski-krzysztof-interpelacja-nr-651",
-"updated": "2026-12-20T12:24:37",
+"updated": "2027-01-02T11:14:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/651_KG%C3%B3rski.pdf/008ef226-c5a5-10dc-170c-e95eafea356b?t=1783335651568",
 "pdf_pismo_nazwa": "651_KGórski.pdf",
@@ -7045,16 +7677,36 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.85,
 "tresc_odpowiedzi": "Warszawa, 20 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.125.2026.IDA\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 651\nodpowiadając na Pana interpelację dotyczącą przygotowań do wydarzenia „Wianki nad Wisłą informuję, że Pani Aneta Subda-Kamola, Zastępca Dyrektora Biura Kultury Urzędu m.st. Warszawy przekazała, iż z wyjaśnień uzyskanych od Stołecznej Estrady - organizatora wydarzeń wynika, że system nagłośnieniowy został dostarczony na teren imprezy 17 czerwca 2026 r., tj. dwa dni przed rozpoczęciem prób muzycznych.\nMontaż oraz konfiguracja urządzeń zostały zakończone 18 czerwca 2026 r. w godzinach popołudniowych. Dopiero po zakończeniu tych prac przeprowadzono pierwsze testy systemu nagłośnieniowego. W dniu 19 czerwca 2026 r. odbyły się próby muzyczne w godzinach 10:00-20:25.\nNatomiast 20 czerwca br. przeprowadzono ostatnie próby oraz koncert finałowy, który zakończył się około godziny 00:30. Bezpośrednio po zakończeniu wydarzenia system nagłośnieniowy został wyłączony, a następnego dnia tj. 21 czerwca br., zdemontowany i wywieziony z terenu imprezy.\nPowyższe oznacza, że w pozostałych dniach wskazanych przez Pana w przedmiotowej interpelacji system nagłośnieniowy, w tym zestawy niskotonowe (subwoofery), nie znajdował się na terenie wydarzenia i tym samym nie mógł być źródłem jakiejkolwiek emisji dźwięku.\nZarówno podczas prób, jak i podczas koncertu poziom dźwięku był na bieżąco monitorowany przez profesjonalny zespół realizatorów dźwięku oraz kontrolowany zgodnie z obowiązującymi wymaganiami technicznymi. Maksymalny poziom dźwięku nie przekroczył wartości 102 dBA, zgodnie z przyjętymi parametrami realizacji wydarzenia.\nW opinii Stołecznej Estrady - organizatora wydarzeń opisane w przedmiotowej interpelacji uciążliwości, które miały występować przez okres ponad dwóch tygodni poprzedzających wydarzenie, nie mogły pozostawać w związku z przygotowaniem do imprezy „Wianki nad Wisłą\". Jeżeli w tym czasie w okolicy odczuwalne były emisje dźwięków niskotonowych, ich źródło należy wiązać z innymi wydarzeniami lub aktywnościami odbywającymi się na terenie m.st. Warszawy.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Nowe Miasto"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "523b82f9ba06",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Nowe Miasto",
+"lat": 52.254984,
+"lon": 21.006126,
+"precyzja": "obszar",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny dzielnicy pyta, dlaczego ponad dwa tygodnie przed imprezą „Wianki nad Wisłą” mieszkańcy byli nękani wielogodzinnymi próbami z dużym hałasem, w tym dźwiękami basów, które uznano za uciążliwe.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że system nagłośnieniowy został dostarczony i skonfigurowany 17-18 czerwca, a próby przeprowadzono 19 czerwca w godzinach 10:00-20:25. Emisje dźwięku poza tymi terminami nie miały związku z imprezą, a maksymalny poziom dźwięku podczas wydarzenia nie przekroczył 102 dBA.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7066,7 +7718,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-08",
 "slug": "gorski-krzysztof-interpelacja-nr-650",
-"updated": "2026-12-20T12:24:44",
+"updated": "2027-01-02T11:14:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/650_KG%C3%B3rski.pdf/90312a5c-8367-a980-d68d-b7838602c828?t=1783335647256",
 "pdf_pismo_nazwa": "650_KGórski.pdf",
@@ -7083,14 +7735,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 158 imienia Jana Kilińskiego"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Hala sportowa"
+"ulica": "Jana Kilinskiego",
+"numer": "158",
+"nazwa": "Szkoła Podstawowa nr 158 im. J. Kilinskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "68d7d20161fb",
 "lokalizacje": [
 {
@@ -7098,14 +7748,7 @@
 "lat": 52.25165,
 "lon": 21.004955,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Hala sportowa",
-"lat": 52.237083,
-"lon": 21.058528,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7113,13 +7756,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Południe",
 "Śródmieście"
 ],
 "obszary": [
-"Praga-Południe",
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy możliwe byłoby zaadaptowanie nowej hali sportowej przy Szkole Podstawowej Nr 158 na miejsce schronienia w sytuacjach zagrożenia kataklizmem lub wojną, zakładając niewielkie nakłady finansowe.",
+"podsumowanie_odpowiedz": "Burmistrz odpowiada, że sprawa została przekazana do odpowiedniej jednostki w celu analizy możliwości i warunków technicznych adaptacji obiektu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7131,7 +7775,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "gorski-krzysztof-interpelacja-nr-649",
-"updated": "2026-12-20T12:24:51",
+"updated": "2027-01-02T11:14:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/649_KG%C3%B3rski.pdf/0c7cb00b-3093-5c7e-6811-7201da8855c1?t=1783335642996",
 "pdf_pismo_nazwa": "649_KGórski.pdf",
@@ -7146,7 +7790,7 @@
 "ocr_odpowiedz_quality": 0.86,
 "tresc_odpowiedzi": "Warszawa, 13 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.123.2026.IDA\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 649\nodpowiadając na Pana interpelację w oznakowania miejsc schronienia i ochrony (tzw. schronów) informuję, że Pan Ireneusz Rajski, Zastępca Dyrektora Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy przekazał, że na podstawie art. 105 Ustawy z dnia 5 grudnia 2024 r.\no\tochronie ludności i obronie cywilnej planowane jest znakowanie obiektów ujętych w Centralnej Ewidencji Obiektów Zbiorowej Ochrony zwanej dalej „Centralną Ewidencją OZO\", którą zgodnie z ustawą przygotowuje Państwowa Straż Pożarna.\nZastępca Dyrektora SCB nadmienił, że oznakowanie budowli ochronnej następuje po udostępnieniu jej przez właściciela lub zarządcę danego obiektu w przypadku przewidywanego wystąpienia klęski żywiołowej, wprowadzeniu stanu nadzwyczajnego lub czasu wojny.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6275bc5a4952",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
@@ -7154,7 +7798,10 @@
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [],
+"podsumowanie_pismo": "Radny dzielnicy zwraca się z postulatami mieszkańców dotyczącymi fizycznego oznakowania miejsc schronienia i ochrony (tzw. schronów) na wypadek zagrożeń wojennych, kataklizmów lub innych stanów zagrożenia, wskazując na niedostateczność dotychczasowych form informacji cyfrowych w takich sytuacjach.",
+"podsumowanie_odpowiedz": "Burmistrz dzielnicy informuje, że na podstawie planów Państwowej Straży Pożarnej, zgodnie z ustawą o ochronie ludności i obronie cywilnej, przewiduje się oznakowanie obiektów zbiorowej ochrony ujętych w Centralnej Ewidencji Obiektów Zbiorowej Ochrony, jednak proces ten następuje po udostępnieniu obiektu przez jego właściciela lub zarządcę w określonych sytuacjach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7166,7 +7813,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-12",
 "slug": "gorski-krzysztof-interpelacja-nr-648",
-"updated": "2026-12-20T12:25:00",
+"updated": "2027-01-02T11:14:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/648_KG%C3%B3rski.pdf/a11fd892-1f1c-99cd-0802-02815e6b1f69?t=1783335638532",
 "pdf_pismo_nazwa": "648_KGórski.pdf",
@@ -7194,7 +7841,7 @@
 "ulica": "Marszałkowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3e749a5e47a1",
 "lokalizacje": [
 {
@@ -7202,14 +7849,14 @@
 "lat": 52.237441,
 "lon": 21.01306,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Marszałkowska",
 "lat": 52.230908,
 "lon": 21.010933,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7221,7 +7868,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o prowadzony monitoring zasadzonych w dzielnicy drzew, liczbę uschniętych okazów, procedurę uzupełniania oraz odpowiedzialność i koszty ponoszone przez firmy sadzące drzewa.",
+"podsumowanie_odpowiedz": "Zarzad Zieleni m.st. Warszawy informuje, że zasadzone drzewa objęte są trzyletnią pielęgnacją i monitoringiem. Z 62 posadzonych w sezonie 2025/2026 obumarły 2 sztuki, które zostaną wymienione jesienią 2026. Wykonawcy ponoszą koszty wymiany w ramach gwarancji. ZDM przekazuje, że 230 posadzonych drzew przyjęło się prawidłowo, a 4 platany wymienione zostaną z powodu choroby. Drzewa przy ul. Mazowieckiej wymienione zostaną jesienią z powodu problemów z wegetacją.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7233,7 +7883,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "grupa-radnych-interpelacja-nr-647",
-"updated": "2026-12-20T12:23:57",
+"updated": "2027-01-02T11:14:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/647_KG%C3%B3rski_WMChojnowski.pdf/3aa90b7c-e7e2-88b9-11ba-4618becea8bf?t=1783335634155",
 "pdf_pismo_nazwa": "647_KGórski_WMChojnowski.pdf",
@@ -7249,11 +7899,12 @@
 "tresc_odpowiedzi": "Warszawa, 20 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.121.2026.IDA\nPan\nKrzysztof Górski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nPan\nWojciech Maciej Chojnowski\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 647\nodpowiadając na interpelację informuję, że Pani Sylwia Kośnik, Zastępca Dyrektora Biura Architektury i Planowania Przestrzennego Urzędu m.st. Warszawy przekazała, że na chwilę obecną m.st. Warszawa nie planuje realizacji instalacji w formie łuku nawiązującego do wcześniejszej instalacji artystycznej autorstwa Julity Wójcik, funkcjonującej na Placu Zbawiciela w latach 2012- 2015.\nSprawa, do której odnoszą się doniesienia medialne, dotyczy projektu zgłoszonego i wybranego w procedurze budżetu obywatelskiego. Środki przeznaczane na realizację projektów budżetu obywatelskiego są środkami publicznymi ujętymi w budżecie m.st. Warszawy. Nie są to środki prywatne ani środki odrębnej instytucji zewnętrznej. Jednocześnie wybór projektu w głosowaniu mieszkańców nie oznacza automatycznego obowiązku wykonania każdego elementu zgłoszenia w dokładnie takiej formie, w jakiej został opisany lub zilustrowany przez projektodawcę. Na etapie budżetu obywatelskiego projekt ma charakter propozycji zadania publicznego, natomiast jego ostateczna realizacja musi zostać przygotowana przez miasto z uwzględnieniem obowiązujących przepisów prawa, możliwości technicznych, finansowych, organizacyjnych i czasowych.\nPani Sylwia Kośnik poinformowała, że w toku przygotowania zadania stwierdzono istotne ryzyko prawne związane z realizacją instalacji w formie łuku bardzo wyraźnie kojarzącego się z wcześniejszą tęczą na Placu Zbawiciela. Miasto nie dysponuje prawami autorskimi do tamtej instalacji. W konsekwencji wykonanie obiektu w formie możliwie zbliżonej do pierwowzoru mogłoby rodzić ryzyko naruszenia praw autorskich oraz ryzyko sporu prawnego.\nPrzy finansowaniu zadania ze środków publicznych miasto nie może podejmować takiego ryzyka, zwłaszcza jeżeli nie ma akceptowalnego wariantu realizacyjnego, który w sposób wystarczający oddalałby projekt od pierwotnej instalacji. Z tego względu odstąpiono od realizacji instalacji w formie łuku. Tym samym nie jest planowane wydatkowanie środków publicznych na postawienie na Placu Zbawiciela nowej instalacji tego rodzaju. Nie można więc wskazać terminu jej powstania ani wysokości nakładów finansowych przeznaczonych na taką instalację, ponieważ zadanie w tej formie nie będzie realizowane.\nNadmieniła również, iż mając na uwadze ideę projektu oraz społeczne znaczenie symboliki tęczy, miasto zdecydowało się na rozwiązanie alternatywne w postaci kompozycji roślinnej w barwach tęczy. Rozwiązanie to pozwala na symboliczne odniesienie się do wartości, równości i solidarności, bez odtwarzania wcześniejszej instalacji artystycznej i bez podejmowania nadmiernego ryzyka prawnego oraz finansowego.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Plac Zbawiciela"
+"rodzaj": "obiekt",
+"ulica": "Plac Zbawiciela",
+"nazwa": "Plac Zbawiciela"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d6d7f947c0b6",
 "lokalizacje": [
 {
@@ -7261,7 +7912,7 @@
 "lat": 52.219846,
 "lon": 21.018376,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7273,7 +7924,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy zwracają się z prośbą o informację, czy planowane jest postawienie na Placu Zbawiciela instalacji tęczy, za jakie środki (miasta, dzielnicy lub innej instytucji) oraz o termin i wysokość planowanych nakładów finansowych.",
+"podsumowanie_odpowiedz": "Urząd informuje, że miasto nie planuje realizacji instalacji w formie łuku nawiązującego do wcześniejszej tęczy z lat 2012–2015 ze względu na ryzyko prawne. Zamiast tego zaproponowano kompozycję roślinną w barwach tęczy, która nie będzie wymagała wydatków na realizację instalacji w formie łuku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7285,7 +7939,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "grupa-radnych-interpelacja-nr-646",
-"updated": "2026-12-20T12:24:04",
+"updated": "2027-01-02T11:14:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/646_KG%C3%B3rski_WMChojnowski.pdf/a0bb9f15-a8af-fb35-5b5e-134178a2b7df?t=1783335629633",
 "pdf_pismo_nazwa": "646_KGórski_WMChojnowski.pdf",
@@ -7302,18 +7956,20 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Szpital Południowy"
+"ulica": "Solec",
+"numer": "1",
+"nazwa": "dawne budynki Szpitala Solec"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "58101331c1c1",
 "lokalizacje": [
 {
-"nazwa": "Szpital Południowy",
-"lat": 52.146339,
-"lon": 21.035122,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Solec",
+"lat": 52.229286,
+"lon": 21.041753,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7321,11 +7977,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ursynów"
+"Śródmieście"
 ],
 "obszary": [
-"Ursynów"
-]
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radni pytają o plany zagospodarowania niszczejących budynków dawnego Szpitala Solec, wskazując na ich historyczne znaczenie i potrzeby społeczności lokalnej.",
+"podsumowanie_odpowiedz": "Urząd informuje, że budynek przy ul. Solec 93 zostanie zagospodarowany na cele opiekuńczo-lecznicze: oddział geriatryczny na parterze oraz opieka długoterminowa na pierwszym i drugim piętrze.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7352,15 +8011,18 @@
 "ocr_odpowiedz_quality": 0.81,
 "tresc_odpowiedzi": "Warszawa, dnia 2 lipca 2026 r.\nJulia Klimkiewicz\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nPan\nAleksander Ferens\nBurmistrz Dzielnicy\nŚródmieście M. St. Warszawy\nInterpelacja\nw sprawie pielęgniarek w śródmiejskich szkołach\nOpieka zdrowotna nad dziećmi i młodzieżą w wieku szkolnym to jeden z fundamentów bezpiecznego funkcjonowania placówek oświatowych. Zgodnie z ustawą o opiece zdrowotnej nad uczniami, rola pielęgniarek i higienistek szkolnych jest kluczowa - realizują one nie tylko zadania z zakresu profilaktyki i medycyny szkolnej, ale również udzielają pierwszej pomocy w nagłych wypadkach.\nW związku z powyższym, zwracam się z prośbą o udzielenie odpowiedzi na następujące pytania:\nIle jest obecnie pielęgniarek w szkołach podstawowych?\nIle jest obecnie pielęgniarek w szkołach ponadpodstawowych?\nNa jakie etaty są one zatrudnione?\nJaka część pielęgniarek osiągnęła już wiek emerytalny i ile z nich nadal kontynuuje pracę w placówkach oświatowych?",
 "lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "e5e37ac547fa",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [],
+"podsumowanie_pismo": "Radna pyta o liczbę i wymiar zatrudnienia pielęgniarek w śródmiejskich szkołach podstawowych i ponadpodstawowych oraz o liczbę osób pracujących po osiągnięciu wieku emerytalnego.",
+"podsumowanie_odpowiedz": "Plik oznaczony jako odpowiedź powtarza treść interpelacji. Brakuje w nim danych o zatrudnieniu pielęgniarek.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -7372,7 +8034,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "klimkiewicz-julia-interpelacja-nr-644",
-"updated": "2026-12-20T12:28:04",
+"updated": "2027-01-02T11:15:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/644_JKlimkiewicz.pdf/b5cf875e-6098-551a-c5e5-b9933addab8b?t=1783327643895",
 "pdf_pismo_nazwa": "644_JKlimkiewicz.pdf",
@@ -7386,16 +8048,38 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.84,
 "tresc_odpowiedzi": "Warszawa, 14 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.118.2026.IDA\nPani\nJulia Klimkiewicz\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: interpelacji nr 644\nodpowiadając na interpelację zarejestrowaną w rejestrze zapytań i interpelacji Radnych Dzielnicy Śródmieście m.st. Warszawy pod nr 644 w sprawie zamkniętego ujęcia wody oligoceńskiej na Rynku Soleckim informuję, że Zarząd Terenów Publicznych, jako administrator przedmiotowego obiektu przeprowadził inspekcję studni kamerą, a następnie przystąpił do wymiany pompy głębinowej, rur pompowych, przewodu zasilającego pompę armatury oraz zabezpieczenia układu elektrycznego. Po przeprowadzonym remoncie konieczne było wykonanie badań wody.\nW przypadku gdy przeprowadzone badania będą spełniać wszystkie wymogi określone w Rozporządzeniu Ministra Zdrowia z dnia 22 maja 2026 r. (Dz.U. 2026 poz. 748) w sprawie jakości wody przeznaczonej do spożycia przez ludzi, zdrój zostanie niezwłocznie udostępniony mieszkańcom.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Rynek",
+"numer": "Solecki",
+"nazwa": "studnia oligoceńska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "119a67bc808d",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Studnia Oligoceńska",
+"lat": 52.261737,
+"lon": 21.040507,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radna pyta o pilną naprawę uszkodzonego ujęcia wody oligoceńskiej na Rynku Soleckim, które jest ważnym punktem bezpłatnego poboru wody w dzielnicy.",
+"podsumowanie_odpowiedz": "Zarząd Terenów Publicznych przeprowadził inspekcję i remont studni, wymieniając pompę, rury, przewód zasilający oraz układ elektryczny. Po remoncie konieczne są badania wody. Jeśli spełnią wymogi prawne, zdrój zostanie udostępniony mieszkańcom.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7493,7 +8177,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "szulczewska-hanna-interpelacja-nr-640",
-"updated": "2026-12-20T12:26:44",
+"updated": "2027-01-02T11:15:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/640_HSzulczewska.pdf/016922d6-4d94-646c-0aab-a173ba493faa?t=1783327626134",
 "pdf_pismo_nazwa": "640_HSzulczewska.pdf",
@@ -7509,31 +8193,20 @@
 "tresc_odpowiedzi": "Warszawa, 13 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.114.2026.IDA\nPani\nHanna Szulczewska\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: interpelacji nr 640\nodpowiadając na interpelację zarejestrowaną w rejestrze zapytań i interpelacji Radnych Dzielnicy Śródmieście m.st. Warszawy pod nr 640, na podstawie uzyskanej informacji od Zarządu Terenów Publicznych, informuję, że wykonanie nasadzeń zieleni w misie w rejonie skrzyżowania Al. Ujazdowskich i ul. Wilczej będzie realizowane w III kwartale 2026 roku.\nPróba nasadzenia roślin we wskazanej lokalizacji była podejmowana jesienią 2025 roku. Ze względu na wysokie zasolenie gleby oraz mechaniczne niszczenie roślinności poprzez rozjeżdżanie i rozdeptywanie jej a co za tym idzie - niesprzyjające warunki do prawidłowego wzrostu i rozwoju, rośliny nie przetrwały okresu zimowego.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Aleje Ujazdowskie"
-},
-{
-"rodzaj": "adres",
-"ulica": "Wilcza",
-"numer": "1"
+"rodzaj": "skrzyzowanie",
+"ulica": "Al. Ujazdowskie",
+"ulica2": "Wilcza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4103c298c260",
 "lokalizacje": [
 {
-"nazwa": "Aleje Ujazdowskie",
-"lat": 52.221479,
-"lon": 21.024691,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Wilcza 1",
-"lat": 52.226306,
-"lon": 21.022976,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Aleje Ujazdowskie / Wilcza",
+"lat": 52.226494,
+"lon": 21.023426,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7545,7 +8218,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście zwraca się z interpelacją dotyczącą nasadzenia roślinności w nowym klombie przy Al. Ujazdowskich i ul. Wilczej, na prośbę mieszkańców. Wnioskuje o przekazanie sprawy do Zarządu Terenów Zielonych w celu poprawy estetyki reprezentacyjnych ulic.",
+"podsumowanie_odpowiedz": "Urząd poinformował, że nasadzenia zieleni w rejonie skrzyżowania Al. Ujazdowskich i ul. Wilczej będą realizowane w III kwartale 2026 roku. Poprzednia próba nasadzeń nie powiodła się z powodu wysokiego zasolenia gleby i mechanicznego niszczenia roślinności.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

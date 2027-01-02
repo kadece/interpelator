@@ -6216,7 +6216,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-03",
 "slug": "ciukta-kinga-interpelacja-nr-1103",
-"updated": "2026-12-20T08:37:31",
+"updated": "2027-01-02T09:58:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48927/92401120/interpelacja.pdf/4cea1f6a-9016-f9c3-d7b8-3fafc43fa649?t=1791374866592",
 "pdf_pismo_nazwa": "interpelacja.pdf",
@@ -6236,9 +6236,17 @@
 {
 "rodzaj": "obiekt",
 "nazwa": "Bazarek Egipska"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "skwer AdAstra"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Saska Kępa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "dea98efff879",
 "lokalizacje": [
 {
@@ -6246,10 +6254,12 @@
 "lat": 52.225407,
 "lon": 21.070361,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: skwer AdAstra"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -6258,7 +6268,10 @@
 ],
 "obszary": [
 "Praga-Południe"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o wymianę zużytych ławek przy Bazarku Egipska na Saskiej Kępie, wskazując na nieskuteczność dotychczasowych napraw i proponując całkowitą wymianę ławek na nowe, trwałe i estetyczne. Wnioskuje o podanie terminu realizacji oraz jednostki odpowiedzialnej, w tym możliwości wykonania inwestycji jeszcze w 2026 roku.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazał interpelację do rozpatrzenia przez Zarząd Dróg Miejskich. Po uzyskaniu odpowiedzi zostanie ona niezwłocznie przekazana radnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

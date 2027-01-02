@@ -9,7 +9,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-31",
 "slug": "cybulska-przeslaw-lidia-interpelacja-nr-205",
-"updated": "2027-01-01T06:56:53",
+"updated": "2027-01-02T09:40:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49903/62545041/0003.15.2026.pdf/a086b407-188b-e2d8-9e49-748d7b99df19?t=1798019047752",
 "pdf_pismo_nazwa": "0003.15.2026.pdf",
@@ -27,10 +27,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Juliana Ursyna Niemcewicza"
+"ulica": "Niemcewicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "daf2e56f745f",
 "lokalizacje": [
 {
@@ -38,7 +38,7 @@
 "lat": 52.247289,
 "lon": 21.207539,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -50,7 +50,10 @@
 ],
 "obszary": [
 "Wesoła"
-]
+],
+"podsumowanie_pismo": "Radna pyta o podjęcie decyzji o instalacji progów zwalniających w ulicy Niemcewicza oraz o udział Urzędu Dzielnicy Wesoła w opiniowaniu projektu. Wnioskuje o demontaż wadliwych progów i zastąpienie ich innymi rozwiązaniami, takimi jak wyniesione przejścia dla pieszych z oznakowaniem i oświetleniem.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wesoła informuje, że nie opiniował projektu stałej organizacji ruchu dotyczącego montażu progów zwalniających w ulicy Niemcewicza. Interpelacja została przekazana do Zarządu Dróg Miejskich.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -62,7 +65,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-23",
 "slug": "cybulska-przeslaw-lidia-interpelacja-nr-204",
-"updated": "2027-01-01T06:56:58",
+"updated": "2027-01-02T09:40:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49903/62545041/0003.14.2026+%281%29.pdf/f5dda9c9-7b5e-58c8-90a0-744dbd68929e?t=1798019358558",
 "pdf_pismo_nazwa": "0003.14.2026+(1).pdf",
@@ -75,18 +78,30 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Aleja Długa"
+"ulica": "Sosnowa"
+},
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Sosnowa",
+"ulica2": "Długa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5369741f930f",
 "lokalizacje": [
 {
-"nazwa": "Aleja Długa",
-"lat": 52.248398,
-"lon": 21.185111,
+"nazwa": "Aleja Sosnowa",
+"lat": 52.249173,
+"lon": 21.184077,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Sosnowa / Aleja Długa",
+"lat": 52.248281,
+"lon": 21.184596,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -94,13 +109,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
 "Wesoła"
 ],
 "obszary": [
-"Śródmieście",
 "Wesoła"
-]
+],
+"podsumowanie_pismo": "Radna wnioskuje o pilną naprawę uszkodzonego chodnika w ciągu ulicy Sosnowej w Dzielnicy Wesoła, na odcinku pomiędzy ulicą Długą a końcowym odcinkiem w kierunku północnym, ze względu na utrudnienia w bezpiecznym poruszaniu się, w tym dla osób z niepełnosprawnościami i osób starszych.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -112,7 +128,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-23",
 "slug": "piorkowska-karolina-interpelacja-nr-203",
-"updated": "2027-01-01T06:58:06",
+"updated": "2027-01-02T09:42:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49903/62545041/0003.13.2026.pdf/2b060c0a-67cc-808a-7432-455858cd7f70?t=1798011544972",
 "pdf_pismo_nazwa": "0003.13.2026.pdf",
@@ -122,16 +138,45 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.79,
 "tresc": "Urząg Miasta Stp\r\n\r\nWydział Ornac... Wa\r\n\r\n(i, p, A\r\ndla Dzicy zcjly\r\n\r\nRadna Rady Dzielnicy\r\nWesoła m.st. Warszawy\r\n\r\nKarolina Piórkowska\r\n\r\nINTERPELACJA/Z.\r\n\r\nZnak UD - XIV - wob.aoo3/| 4026.\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego przedkładam interpełację\r\n\r\nw sprawie:\r\nZwiększenia pojemności taboru i częstotliwości kursowania autobusów linii 198.\r\n\r\nW związku ze zgłoszeniem Mieszkanki zwracam się z prośbą o pilną interwencję w sprawie\r\nprzepełnienia autobusów linii 198. Według relacji Mieszkanki od września regularnie zdarza się, że jej\r\n\r\nsyn oraz inni uczniowie nie mogą wsiąść da autobusu z powodu braku miejsca.\r\n\r\nProblem dotyczy przede wszystkim porannych dojazdów do szkoły oraz godzin zakończenia\r\nzajęć lekcyjnych. Mieszkanka wskazuje, że również po godz. 12.00 zdarzają się sytuacje, w których\r\nautobus jest tak przepełniony, że nie można zamknąć jego drzwi. Młodzież jest wówczas zmuszona do\r\nszukania alternatywnego połączenia, m.in. dojścia pieszo do przystanku Słowackiego. Jeden z uczniów\r\n\r\nzwrócił się już samodzielnie do ZTM w tej sprawie.\r\n\r\nUprzejmie proszę o przeprowadzenie przez ZTM obserwacji i pomiarów napełnienia\r\nautobusów linii 198, w szczególności przy liceum, w godzinach rozpoczęcia i zakończenia zajęć. Wnoszę\r\no skierowanie na tę linię autobusów przegubowych w godzinach największego zapotrzebowania, o ile\r\npozwalają na to warunki techniczne trasy, lub o zwiększenie liczby kursów.\r\n\r\nProszę również o informację, czy ZTM analizował już zgłoszenia dotyczące przepełnienia\r\nautobusów linii 198, jakie działania zostały podjęte i w jakim terminie Mieszkańcy mogą spodziewać\r\nsię poprawy sytuacji.\r\n\r\nPODPIS ZAUFANY\r\n\r\nKAROLINA\r\nPIORKOWSKA\r\n\r\n22.12.2026 15:02:47 GMT+1\r\nDok pox IE ENPICZNNE\r\npodpńśw anym\r\n\r\n(podpis radnego)\r\n\r\na, Zurgo Ś()26'orszawy\r\n\r\n\n\n\"A STO! ECZNEGO WARSZAWY\r\n\r\nDZIELNICY WESOŁA 2\r\nWYDZIAŁ ORGANIZACYJI\r\nu. TE gle DZIELNIGY.WESOŁA WA = | e ©\r\n„1 Praskiogo Pułku\r\ntel. 22 443 40 00, (BISEZEGJ, p arszawa\r\n(1)\r\n\r\nZnak UD - XIV - wozem 2 .2026.\r\nZarząd Dzielnicy Wesoła m. st. Warszawy\r\n\r\nWydział Organizacyjny Dzielnicy Wesoła m.st. Warszawy przekazuje wg właściwości\r\ninterpelację/zapytanie radnego Rady Dzielnicy Wesoła m.st. Warszawy. Zgodnie z art. 23 ust. 1\r\nustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2001 r. Nr 42 poz. 1591 z późn. zm.)\r\noraz na podstawie załącznika nr 14 Statutu Dzielnicy Wesoła miasta stołecznego Warszawy\r\n\r\n(Uchwała Nr LXX/2182/2010 Rady m.st. Warszawy z dnia 14 stycznia 2010 r.), odpowiedź na\r\ninterpelację/zapytanie powinna być przekazana nie później niż w ciągu 14 dni od dnia otrzymania\r\ninterpelacji/zapytania.",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Słowackiego",
+"nazwa": "przystanek autobusowy linii 198"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wesoła"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ddfd98d6bc85",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Juliusza Słowackiego",
+"lat": 52.270692,
+"lon": 20.977925,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"dzielnice_tekst": [
+"Wesoła"
+],
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Wesoła",
+"Żoliborz"
+],
+"obszary": [
+"Wesoła",
+"Żoliborz"
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o zwiększenie pojemności taboru i częstotliwości kursowania autobusów linii 198 ze względu na regularne przepełnienia, uniemożliwiające wsiadanie pasażerom, szczególnie w godzinach porannych i popołudniowych. Prosi o przeprowadzenie obserwacji napełnienia autobusów przy liceum oraz o skierowanie pojazdów przegubowych lub zwiększenie liczby kursów, jeśli pozwalają na to warunki techniczne. Pyta również o dotychczasowe działania ZTM w tej sprawie i przewidywany termin poprawy sytuacji.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał interpelację do Wydziału Transportu i Komunikacji Urzędu m.st. Warszawy. Wydział potwierdza, że problem przepełnienia autobusów linii 198 został zgłoszony i jest analizowany. Wnioski dotyczące ewentualnych zmian w kursowaniu lub taborze zostaną przekazane do ZTM w terminie do 14 dni od otrzymania interpelacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -143,7 +188,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "piorkowska-karolina-interpelacja-nr-202",
-"updated": "2027-01-01T06:58:17",
+"updated": "2027-01-02T09:42:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49903/62545041/0003.12.2026.pdf/d934cfd4-0d78-e7ff-13f7-f6315c221204?t=1798011447121",
 "pdf_pismo_nazwa": "0003.12.2026.pdf",
@@ -160,30 +205,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Zastępca Burmistrza Dzielnicy Wesoła Miasta Stołecznego Warszawy\r\n\r\nul. 1 Praskiego Pułku 33, 05-075 Warszawa, tel. 22 443 41 06, faks 22 443 40 01\r\nwesola.sekretariatQum.warszawa.pl, um.warszawa.pl, wesola.um.warszawa.pl\r\n\r\nWarszawa, 29 grudnia 2026 r.\r\nZnak sprawy: UD-XIV-WIR-D.1610.6.2026.BOT\r\nZarząd Dróg Miejskich\r\n\r\nul. Chmielna 120\r\n00-801 Warszawa\r\n\r\nDotyczy: Poprawy bezpieczeństwa na przejściu dla pieszych na ul. Trakt Brzeski w rejonie ul.\r\nFabrycznej w dzielnicy Wesoła m.st. Warszawy\r\n\r\nUrząd Dzielnicy Wesoła m.st. Warszawy przesyła w załączeniu zgodnie z właściwością interpelację\r\nradnej pani Karoliny Piórkowskiej dotyczącą pilnego podjęcia działań mających na celu poprawę\r\nbezpieczeństwa na przejściu dla pieszych w ulicy Trakt Brzeski w rejonie skrzyżowania z ulicą\r\nFabryczną na terenie dzielnicy Wesoła.\r\n\r\nProsimy o przesłanie odpowiedzi na interpelację radnej do Urzędu Dzielnicy Wesoła m.st. Warszawy.\r\n\r\nSprawę prowadzi: Tomasz Borowski, tborowskiQum.warszawa.pl, telefon: 22 443 4174, adres do\r\nkorespondencji: ul. 1 Praskiego Pułku 33, 05-075 Warszawa, ADE: AE:PL-98872-12024-SSGSD-15.\r\n\r\nHubert Zieliński\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wesoła\r\n\r\n29 grudnia 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałączniki:\r\nInterpelacja radnej pani Karoliny Piórkowskiej znak UD-XIV-WOD.0008.12.2026 z dnia 22.12.2026r.\r\nDo wiadomości:\r\n\r\n1. Pani Ewa Tucholska Przewodnicząca Rady Dzielnicy Wesoła m.st. Warszawy\r\n2. Pani Karolina Piórkowska Radna Dzielnicy Wesoła m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Trakt Brzeski"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Fabryczna"
+"rodzaj": "skrzyżowanie",
+"ulica": "Trakt Brzeski",
+"ulica2": "Fabryczna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b9aa689b32d0",
 "lokalizacje": [
 {
-"nazwa": "Trakt Brzeski",
-"lat": 52.223594,
-"lon": 21.228383,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Fabryczna",
-"lat": 52.213078,
-"lon": 21.229725,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Trakt Brzeski / Fabryczna",
+"lat": 52.223403,
+"lon": 21.230782,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -195,7 +230,10 @@
 ],
 "obszary": [
 "Wesoła"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o podjęcie działań mających na celu poprawę bezpieczeństwa na przejściu dla pieszych na ul. Trakt Brzeski w rejonie ul. Fabrycznej. Prosi o przeprowadzenie wizji lokalnej, ocenę oznakowania, widoczności i oświetlenia przejścia oraz rozważenie rozwiązań zwiększających jego czytelność i ograniczających blokowanie go przez pojazdy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu podjęcia działań. Termin odpowiedzi nie został określony.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -207,7 +245,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "piorkowska-karolina-interpelacja-nr-201",
-"updated": "2027-01-01T06:58:28",
+"updated": "2027-01-02T09:42:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49903/62545041/0003.11.2026.pdf/370137f2-dece-67bf-6cac-b590bd007add?t=1798011257952",
 "pdf_pismo_nazwa": "0003.11.2026.pdf",
@@ -226,9 +264,29 @@
 {
 "rodzaj": "ulica",
 "ulica": "Trakt Brzeski"
+},
+{
+"rodzaj": "adres",
+"ulica": "Trakt Brzeski",
+"numer": "brak numeru (delikatesy KAM)"
+},
+{
+"rodzaj": "adres",
+"ulica": "Trakt Brzeski",
+"numer": "brak numeru (punkt ubezpieczeń)"
+},
+{
+"rodzaj": "adres",
+"ulica": "Trakt Brzeski",
+"numer": "brak numeru (sklep Dino)"
+},
+{
+"rodzaj": "adres",
+"ulica": "Trakt Brzeski",
+"numer": "brak numeru (salon Suzuki)"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0bf7ce581452",
 "lokalizacje": [
 {
@@ -236,7 +294,7 @@
 "lat": 52.223594,
 "lon": 21.228383,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -248,7 +306,10 @@
 ],
 "obszary": [
 "Wesoła"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Wesoła zwraca się z interpelacją dotyczącą budowy ciągłego chodnika i drogi dla rowerów wzdłuż ul. Trakt Brzeski, zwłaszcza na odcinku południowym od rejonu delikatesów KAM do restauracji KFC. Pyta o przeszkody uniemożliwiające realizację inwestycji, właściwą jednostkę odpowiedzialną oraz możliwości poprawy stanu nawierzchni do czasu budowy docelowej infrastruktury.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wesoła przekazał interpelację do Zarządu Dróg Miejskich, który jest właściwą jednostką w sprawie budowy chodników i dróg rowerowych. Termin odpowiedzi nie został określony w przekazanej dokumentacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -260,7 +321,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-23",
 "slug": "piorkowska-karolina-interpelacja-nr-200",
-"updated": "2027-01-01T06:58:37",
+"updated": "2027-01-02T09:42:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49903/62545041/0003.10.2026.pdf/21e7d2a7-b101-1842-8305-2989cad556d6?t=1798010996573",
 "pdf_pismo_nazwa": "0003.10.2026.pdf",
@@ -273,18 +334,29 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Aleja Armii Krajowej"
+"ulica": "Armii Krajowej"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Armii Krajowej",
+"ulica2": "Żółkiewskiego"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Armii Krajowej",
+"ulica2": "Czarnieckiego"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Wspólna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Dobosza"
+"rodzaj": "skrzyzowanie",
+"ulica": "Wspólna",
+"ulica2": "Przejazdowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6ebf00f5ffaf",
 "lokalizacje": [
 {
@@ -292,21 +364,35 @@
 "lat": 52.276683,
 "lon": 20.972672,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Armii Krajowej / Stanisława Żółkiewskiego",
+"lat": 52.249531,
+"lon": 21.244079,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Armii Krajowej / Stefana Czarnieckiego",
+"lat": 52.24979,
+"lon": 21.239109,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Wspólna",
 "lat": 52.246239,
 "lon": 21.184081,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Dobosza",
-"lat": 52.210989,
-"lon": 20.966991,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Wspólna / Przejazdowa",
+"lat": 52.247894,
+"lon": 21.192594,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -314,17 +400,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
-"Śródmieście",
-"Wesoła",
-"Żoliborz"
+"Wesoła"
 ],
 "obszary": [
-"Ochota",
-"Śródmieście",
-"Wesoła",
-"Żoliborz"
-]
+"Wesoła"
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o podjęcie działań mających na celu uspokojenie ruchu na ulicach Armii Krajowej i Wspólnej oraz zabezpieczenie i dobór progów zwalniających. Prosi o dokonanie pomiarów prędkości i ocenę zasadności montażu progów lub innych urządzeń uspokajających w wskazanych lokalizacjach, a także o rozważenie montażu słupków lub innych zabezpieczeń na ulicy Niemcewicza, aby uniemożliwić omijanie istniejących progów. Dodatkowo prosi o informację na temat planowanych działań, ich terminów oraz sposobu zgłaszania kolejnych lokalizacji wymagających uspokojenia ruchu.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazuje interpelację do Wydziału Dróg i Transportu m.st. Warszawy w celu podjęcia stosownych działań. Termin odpowiedzi nie został określony w przekazanej treści.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -9,7 +9,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "skok-marta-interpelacja-nr-158",
-"updated": "2027-01-01T07:07:30",
+"updated": "2027-01-02T09:46:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/158.M.Skok+%28158-1%29_wcag.pdf/fe9d1f1c-6ef8-d6ec-8c60-fa57e430542c?t=1797587105455",
 "pdf_pismo_nazwa": "158.M.Skok+(158-1)_wcag.pdf",
@@ -22,21 +22,50 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
+"ulica": "Kadrowa"
+},
+{
+"rodzaj": "ulica",
 "ulica": "Kordiana"
+},
+{
+"rodzaj": "adres",
+"ulica": "Kadrowa",
+"numer": "15"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "LI LO im. Tadeusza Kościuszki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "aa2080d15dfe",
 "lokalizacje": [
+{
+"nazwa": "Kadrowa",
+"lat": 52.272131,
+"lon": 21.15785,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Kordiana",
 "lat": 52.261954,
 "lon": 21.16054,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kadrowa 15",
+"lat": 52.265934,
+"lon": 21.167179,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: LI LO im. Tadeusza Kościuszki"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -45,7 +74,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o przyczyny opóźnienia w realizacji przebudowy ul. Kadrowej na odcinku od ul. Kordiana do nieruchomości przy ul. Kadrowej 15 wraz z budową drogi dojazdowej do LI LO im. Tadeusza Kościuszki. Interesuje ją aktualny termin zakończenia prac, ewentualne zmiany harmonogramu, stan zaawansowania inwestycji oraz dokumentacja techniczna i parkingowa.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy Rembertów informuje, że prace nadal trwają, a przewidywany termin zakończenia inwestycji to koniec lutego 2027 r. Wykonawca przedstawił harmonogram uwzględniający opóźnienia. Dokumentacja techniczna i parkingowa zostanie przekazana radnej w terminie do 2 tygodni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -57,7 +89,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "skok-marta-interpelacja-nr-157",
-"updated": "2027-01-01T07:07:44",
+"updated": "2027-01-02T09:46:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/157.M.Skok+%28157-1%29_wcag.pdf/bdb4ea9a-601f-4ee8-7281-b7b56f1ef070?t=1797586795579",
 "pdf_pismo_nazwa": "157.M.Skok+(157-1)_wcag.pdf",
@@ -69,15 +101,11 @@
 "tresc": "Przewodniczący Rady Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa\r\n\r\ntel. 22 443 38 07, 22 443 38 08, 22 443 37 68, faks 22 443 37 83\r\n\r\nrembertow.worQum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 15 grudnia 2026 r.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.16.2026.JRY\r\n\r\nPan\r\n\r\nMaciej Iwanicki\r\n\r\nBurmistrz Dzielnicy Rembertów\r\nm.st. Warszawy\r\n\r\nDotyczy: przekazania interpelacji/zapytania\r\nSzanowny Panie Burmistrzu,\r\nw załączeniu przekazuję interpelację Nr 157 radnej Marty Skok.\r\n\r\nOdpowiedź na zgłoszoną interpelację/zapytanie powinna być udzielona radnej/radnemu, zgodnie z\r\nArt. 24 ust. 6 ustawy o samorządzie gminnym z dnia 8 marca 1990 r. (t.j. Dz. U. z 2026 r. poz. 662,\r\n\r\n912, 1273).\r\nZ wyrazami szacunku\r\nPRZEWODNICZĄCY\r\nRady mai Marszy\"\r\n<SGREIEW Kówalcz uk\r\nw zesole OBSLUGI RADY ELNICY / zeSPOŁU 9 4, ANIA\r\n\r\n: DLAD. rach ŻA\r\n„BYTE nadZ( Obiówcka\r\n\n\nRIL A5T|Ą02G\r\nRPW/589007/2026 — 1P\r\n\r\ne ielnicy Rembertów Miasta Stołecznego Warszawy\r\nM YUWNAK\r\n\r\nal. gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa MIA (0 VII-WOM — RO)\r\ntel. 22 443 38 07, 22 443 38 08, 22 443 37 68. faks 22 443 37 83 Data rejestracji: 2026 — 12— 14\r\n\r\n2028-12-14\r\nrembertow.worQum.warszawa.pl, um.warszawa pl, rembertow.um.warszawa.pl Data wplyw\r\n\r\n| | Warszawa, 14.42.2026 r.\r\n| 2420 -12 | J |\r\n||\r\nZnak sprawy: = J\r\n0) FE\" | |\r\nUrząd Miasta Stołecznego Warszawy (OBY zarząd Bzielnicy Rembertów\r\n2 gpergłii m,st. Warszawy\r\n2026 -12- IE D \"R ZEW DI ZZABY, Al. Gen. A. Chruściela \"Montera” 28\r\n| Rady diś, Rdóltów 04-410 Warszawa\r\nWYDZIAŁ OBSŁUGI EE na eee\r\ndla Dzielnicy kemhberiów ———\r\nLiczba załączników -_Podpis HS: Stamisła walczuk\r\n\r\nINTERPELACJA\r\nDotyczy: inwestycji mieszkaniowej przy ul. Czerwonych Beretów oraz dostępności\r\nogólnodostępnych miejsc parkingowych w jej sąsiedztwie\r\n\r\n/ »\r\nhe b pryrwd hat U\r\n\r\n1\r\n\r\nDziałając na podstawie art. 24 ust. 2—6 ustawy z dnia 8 marca 1990 r. o samorządzie\r\ngminnym, w związku z art. 8 ust. 1 ustawy z dnia 15 marca 2002 r. o ustroju miasta\r\nstołecznego Warszawy, składam interpelację dotyczącą realizowanej inwestycji\r\nmieszkaniowej przy ul. Czerwonych Beretów oraz jej wpływu na dostępność\r\nogólnodostępnych miejsc parkingowych w tej części Rembertowa.\r\n\r\nDo mnie jako radnej docierają sygnały od mieszkańców oraz osób korzystających z\r\npobliskich punktów handlowych i usługowych, dotyczące narastających problemów ze\r\nznalezieniem wolnego miejsca parkingowego. Problem ten występuje również w godzinach\r\nprzedpołudniowych, a więc poza typowymi godzinami największego natężenia ruchu.\r\n\r\nMieszkańcy wyrażają uzasadnione obawy, że realizowana inwestycja, wraz z\r\ntowarzyszącą jej organizacją dojazdu i zagospodarowania terenu, może dodatkowo pogłębić\r\nistniejące problemy parkingowe. Szczególnie istotna jest kwestia ewentualnej likwidacji lub\r\nczasowego wyłączenia z użytkowania dotychczas dostępnych miejsc postojowych, z których\r\nkorzystają mieszkańcy oraz klienci lokalnych przedsiębiorców.\r\n\r\nW związku z powyższym proszę o udzielenie odpowiedzi na następujące pytania:\r\n\r\n1. Ile lokali mieszkalnych, lokali usługowych oraz miejsc parkingowych przewidziano w\r\nzatwierdzonym projekcie inwestycji? Czy przyjęte rozwiązania spełniają\r\nobowiązujące wymagania i wskaźniki dotyczące liczby miejsc parkingowych?\r\n\r\n2. W którym miejscu zaprojektowano wjazd na teren nieruchomości? Ile istniejących,\r\nlegalnych i ogólnodostępnych miejsc parkingowych zostanie w związku z realizacją\r\ninwestycji czasowo wyłączonych z użytkowania, a ile zostanie zlikwidowanych na\r\nstałe?\r\n\n\n3. Czy inwestor uzyskał zezwolenie na zajęcie pasa drogowego w związku z\r\nprowadzonymi pracami? Jeżeli tak, proszę o wskazanie zakresu zajęcia pasa\r\ndrogowego, jego lokalizacji oraz okresu, na jaki wydano zezwolenie.\r\n\r\n4. Czy przed rozpoczęciem inwestycji przeprowadzono analizę jej wpływu na lokalną\r\nsytuację komunikacyjną i parkingową? Czy zawarto z inwestorem umowę dotyczącą\r\nprzebudowy lub rozbudowy infrastruktury drogowej na podstawie art. 16 ustawy o\r\ndrogach publicznych? Jeżeli tak, proszę o wskazanie zakresu przyjętych zobowiązań.\r\n\r\n5. Czy Urząd Dzielnicy przewiduje odtworzenie miejsc parkingowych, które zostaną\r\nzlikwidowane lub trwale wyłączone z użytkowania w związku z inwestycją, bądź\r\nutworzenie dodatkowych ogólnodostępnych miejsc postojowych w jej sąsiedztwie?\r\n\r\nJednocześnie, korzystając z uprawnień przysługujących radnej na podstawie art. 24\r\nust. 2 ustawy o samorządzie gminnym, wnoszę o udostępnienie w formie elektronicznej\r\nnastępującej dokumentacji:\r\n\r\n1. Decyzji o pozwoleniu na budowę wraz z zatwierdzonym projektem zagospodarowania\r\nterenu, zawierającym bilans miejsc parkingowych.\r\n\r\n2. Informacji o podstawie realizacji inwestycji — decyzji o warunkach zabudowy lub\r\nodpowiednich zapisach miejscowego planu zagospodarowania przestrzennego.\r\n\r\n3. Informacji dotyczących lokalizacji zjazdu na teren inwestycji oraz ewentualnego\r\nzajęcia pasa drogowego.\r\n\r\n4. Informacji o ewentualnych uzgodnieniach lub umowach z inwestorem dotyczących\r\nprzebudowy infrastruktury drogowej.\r\n\r\nPonadto wnoszę o przeprowadzenie inwentaryzacji ogólnodostępnych miejsc\r\nparkingowych w promieniu 300 metrów od terenu inwestycji, wraz z oceną stopnia ich\r\nwykorzystania, uwzględniającą różne pory dnia. Pozwoli to określić rzeczywistą dostępność\r\nmiejsc postojowych dla mieszkańców i osób korzystających z lokalnych punktów\r\nhandlowych i usługowych oraz ocenić wpływ inwestycji na istniejącą sytuację parkingową.\r\n\r\nPodkreślam, że zapewnienie odpowiedniej liczby miejsce parkingowych dla przyszłych\r\nmieszkańców nowego budynku nie powinno odbywać się kosztem dotychczasowych\r\nmieszkańców ani klientów lokalnych przedsiębiorców. Rozwój zabudowy mieszkaniowej\r\npowinien uwzględniać istniejące potrzeby komunikacyjne okolicy i nie może prowadzić do\r\npogorszenia dostępności ogólnodostępnej infrastruktury parkingowej.\r\n\r\nProszę o udzielenie pisemnej odpowiedzi w ustawowym terminie 14 dni, zgodnie z\r\n\r\nart. 24 ust. 6 ustawy o samorządzie gminnym, oraz przekazanie wnioskowanej dokumentacji\r\nw zakresie dopuszczonym prawem.\r\n\r\nPad (\" azavntm:\r\n\r\nMarta Skok\r\nRadna Dzielnicy Rembertów m.st. Warszawy\r\n\r\nstr. 2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Czerwonych Beretów"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Dostępna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "72f503993dc6",
 "lokalizacje": [
 {
@@ -85,14 +113,7 @@
 "lat": 52.263013,
 "lon": 21.176958,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Dostępna",
-"lat": 52.260699,
-"lon": 20.90433,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -100,13 +121,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
 "Rembertów"
 ],
 "obszary": [
-"Bemowo",
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o liczbę lokali mieszkalnych, usługowych i miejsc parkingowych w projekcie inwestycji mieszkaniowej przy ul. Czerwonych Beretów, spełnienie wymogów dotyczących miejsc postojowych oraz lokalizację wjazdu i wpływu inwestycji na dostępność ogólnodostępnych miejsc parkingowych. Prosi o udostępnienie dokumentacji, w tym decyzji o pozwoleniu na budowę, informacji o zajęciu pasa drogowego i ewentualnych umowach z inwestorem dotyczących infrastruktury drogowej. Wnioskuje także o przeprowadzenie inwentaryzacji miejsc parkingowych w promieniu 300 metrów od terenu inwestycji.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -118,7 +140,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "grupa-radnych-interpelacja-nr-156-chmielewska-marta-trzaskacz-barbara",
-"updated": "2027-01-01T07:08:43",
+"updated": "2027-01-02T09:47:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/156.Grupa+radnych+%28156-1%29_wcag.pdf/b8570ee7-a058-af7e-1375-a21eab386040?t=1797586199311",
 "pdf_pismo_nazwa": "156.Grupa+radnych+(156-1)_wcag.pdf",
@@ -131,18 +153,20 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Ogólnokształcąca Szkoła Muzyczna I stopnia im. Ignacego Jana Paderewskiego"
+"ulica": "Niepołomicka",
+"numer": "26",
+"nazwa": "Ogólnokształcąca Szkoła Muzyczna I stopnia im. Ignacego Jana Paderewskiego w Zespole Szkół nr 74"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1433fe1dfc7b",
 "lokalizacje": [
 {
-"nazwa": "Ogólnokształcąca Szkoła Muzyczna I stopnia im. Ignacego Jana Paderewskiego",
-"lat": 52.246836,
-"lon": 21.135611,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Niepołomicka 26",
+"lat": 52.246774,
+"lon": 21.135935,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -154,7 +178,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radne dzielnicy pytają o możliwości sfinansowania zakupu sztandaru dla Ogólnokształcącej Szkoły Muzycznej I stopnia w Zespole Szkół nr 74, wskazując na jego znaczenie symboliczne i integracyjne dla społeczności szkolnej oraz proponując rozważenie finansowania ze środków publicznych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Rembertów przekazał zapytanie do Wydziału Edukacji m.st. Warszawy w celu uzyskania stanowiska dotyczącego możliwości finansowania zakupu sztandaru ze środków budżetu m.st. Warszawy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -524,7 +551,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "chmielewska-marta-interpelacja-nr-149",
-"updated": "2026-12-20T08:17:21",
+"updated": "2027-01-02T09:53:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/149.M.Chmielewska+%28149-1%29_wcag.pdf/f0fbfeb2-6122-7b07-8e6e-00ad09eca7b5?t=1791278152426",
 "pdf_pismo_nazwa": "149.M.Chmielewska+(149-1)_wcag.pdf",
@@ -541,52 +568,24 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n%e Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 3777\r\nrembertow.sekretariatQum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 20 października 2026 r.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.8.2026.NDR\r\n\r\nESPÓL OBSŁUGI RADY DZIELNICY Pani\r\npe Dzielni ty Rembertów Marta Chmielewska\r\n\r\nRAAK _G2 Radna Dzielnicy Rembertów\r\n2026 -10- 21 v\r\n\r\n. $t. Warszaw\r\n| / . W, | Y\r\n/2dnpvva ii  aodun\r\n\r\n|\r\n\r\nw odpowiedzi na interpelację z dnia 29 września 2026 r. ws. finansowania ćwiczeń i podręczników dla\r\nuczniów Szkoły Podstawowej nr 217 w Warszawie, przekazuję w załączeniu odpowiedź Pani Moniki\r\nKubackiej —Żurek Dyrektora Szkoły Podstawowej nr 217 w Warszawie.\r\n\r\nJednocześnie informuję, że:\r\n\r\nAd. 6 Dyrektor Szkoły Podstawowej nr 217 w Warszawie nie zwracała się do organu prowadzącego o\r\ndodatkowe środki lub wsparcie w celu zapewnienia uczniom pełnego kompletu materiałów\r\n\r\nćwiczeniowych.\r\n\r\nAd.7 W poprzednich latach szkolnych do Urzędu Dzielnicy nie wpłynęły zgłoszenia dot.\r\nsamodzielnego kupowania przez rodziców materiałów ćwiczeniowych.\r\n\r\n+ Qeve Jan.\r\n\r\n|\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Stanisław Kowalczuk — Przewodniczący Rady Dzielnicy Rembertów m.st. Warszawy\r\n\n\nRPW/245160/2026 — 1P\r\nSZKOŁA PODSTAWOWA nr 217 |\r\nz Oddziałami Integracyjnymi [IDM IW\r\nim. Obrońców Radiostacji AK w Rembertowie Dna etc 02 1-12\r\n04-450 Warszawa ul. [. Paderewskiego 45\r\n\r\ner\r\n\r\nSZKOLA PODST\r\n\r\nz Oddziałami Integracyjnymi Fu\r\n\r\nim. Obrońców Radiostacji AK w Rembertow a | SAY ; TĘ\r\n\r\n04-450 Warszawa, ul. l. Paderewskiego 45 , z j |\r\ntał. (22) 611-64-33, 122) 611-95-72\r\n\r\nSP217.071.87.2026 | | Warszawa, 12.10.2026r.\r\n\r\nW OW\r\n—— z\r\nPan\r\nMaciej Twanicki\r\nBurmistrz\r\nDzielnicy Rembertów (2\r\n\r\nm.st. Warszawa\r\n\r\nZnak pisma: UD-VII-WOR.003.8.2026.NDR\r\nSzanowny Panie Burmistrzu,\r\n\r\nw odpowiedzi na pismo z dnia 7 października 2026 r., dotyczące interpelacji nr 149 radnej\r\nMarty Chmiełewskiej, przedstawiam poniższe wyjaśnienia.\r\n\r\nJako Dyrektor szkoły informuję, że nie kierowałam do rodziców próśb o zakup materiałów\r\nćwiczeniowych we własnym zakresie. Sytuacja opisana w interpelacji nie była wynikiem\r\ndecyzji ani połecenia dyrekcji szkoły.\r\n\r\nPodczas posiedzenia Rady Rodziców jeden z rodziców przekazał informację, że niektórzy\r\nnauczyciele mieli sugerować uczniom zakup ćwiczeń. Po uzyskaniu tej informacji\r\njednoznacznie wyraziłam brak zgody na takie praktyki. Przebieg dyskusji oraz moje\r\nstanowisko zostały odnotowane w protokole z posiedzenia Rady Rodziców.\r\n\r\nŚrodki pochodzące z dotacji celowej zostały wykorzystane zgodnie z przeznaczeniem na\r\nzakup podręczników oraz materiałów ćwiczeniowych do wybranych przedmiotów, w tym\r\njęzyka polskiego, matematyki, języka angielskiego i języka niemieckiego. Wysokość\r\nprzyznanej dotacji jest ograniczona, co wymaga racjonalnego planowania zakupów\r\nz uwzględnieniem potrzeb uczniów oraz dostępnych środków finansowych.\r\n\r\nWysokość środków przyznawanych w ramach dotacji celowej ustalana jest na podstawie\r\nobowiązujących przepisów. Jako Dyrektor szkoły odpowiadam za racjonalne i zgodne\r\nz przeznaczeniem gospodarowanie środkami pozostającymi w dyspozycji placówki.\r\n\r\nInformujemy, że w związku z prowadzoną korespondencją mogą być przetwarzane podane w jej treści dane.\r\nDalsza wymiana korespondencji jest jednoznaczna z potwierdzeniem zapoznania się z obowiązkiem\r\ninformacyjnym zamieszczonym na stronie iniernetowej pod adresem: https://www.sp217.pl/a/ochrona-\r\ndanych-osobowych\r\n\n\nSZKOŁA PODSTAWOWA nr 217\r\nz Oddziałami Integracyjnymi\r\nim. Obrońców Radiostacji AK w Rembertowie\r\n04-450 Warszawa ul. I. Paderewskiego 45\r\n\r\nW celu zwiększenia możliwości zakupu materiałów edukacyjnych prowadzę również\r\n\r\nrozmowy z wydawnictwami współpracującymi ze szkołą, w tym staram się pozyskiwać\r\nnieodpłatne egzemplarze materiałów.\r\n\r\nDodatkowym wyzwaniem jest funkcjonowanie w szkole oddziału dwujęzycznego, którego\r\nspecyficzne potrzeby edukacyjne nie zostały, w mojej ocenie, w wystarczającym stopniu\r\nuwzględnione przy planowaniu wysokości dotacji celowej. Zwracałam uwagę na tę\r\nkwestię Biuru Edukacji już w pierwszym roku pełnienia funkcji Dyrektora szkoły.\r\nKształcenie w oddziale dwujęzycznym wiąże się z koniecznością zapewnienia\r\nodpowiednich materiałów edukacyjnych, co zwiększa zapotrzebowanie na środki\r\nfinansowe.\r\n\r\nW odniesieniu do pytań zawartych w interpelacji przedstawiam następujące wyjaśnienia:\r\n\r\n1. Z jakiego powodu rodzice uczniów zostali poproszeni o zakup ćwiczeń do kilku\r\nprzedmiotów we własnym zakresie?\r\n\r\nNie kierowałam do rodziców prośby o zakup materiałów ćwiczeniowych. Informacja o\r\nsugerowaniu takiego zakupu przez niektórych nauczycieli została poruszona podczas\r\n\r\nposiedzenia Rady Rodziców. Po jej uzyskaniu jednoznacznie wyraziłam brak zgody na\r\ntakie działania.\r\n\r\n2. Do jakich przedmiotów i dla których klas konieczny był zakup dodatkowych\r\nćwiczeń przez rodziców?\r\n\r\nNie podejmowałam decyzji o zobowiązaniu rodziców do zakupu dodatkowych materiałów\r\nćwiczeniowych, dlatego nie wskazuję przedmiotów ani klas objętych takim obowiązkiem.\r\n\r\n3. Co było bezpośrednią przyczyną takiej decyzji?\r\n\r\nNie podejmowałam decyzji o zobowiązaniu rodziców do zakupu materiałów\r\nćwiczeniowych. Zakupy finansowane z dotacji celowej były planowane z uwzględnieniem\r\nwysokości dostępnych środków oraz potrzeb edukacyjnych uczniów.\r\n\r\n4, Ilu uczniów zostało objętych koniecznością zakupu dodatkowych ćwiczeń przez\r\nrodziców?\r\n\r\nNie wprowadziłam obowiązku zakupu dodatkowych materiałów ćwiczeniowych przez\r\nrodziców, w związku z czym nie określałam liczby uczniów objętych takim obowiązkiem.\r\n\r\n5. Czy przed skierowaniem do rodziców prośby o zakup ćwiczeń dyrekcja szkoły\r\nanalizowała możliwość zapewnienia tych materiałów ze Środków pozostających\r\nw dyspozycji szkoły?\r\n\r\nInformujemy, że w związku z prowadzoną korespondencją mogą być przetwarzane podane w jej treści dane.\r\nDalsza wymiana korespondencji jest jednoznaczna z potwierdzeniem zapoznania się z obowiązkiem\r\n\r\ninformacyjnym zamieszczonym na stronie internetowej pod adresem: hups://www.sp217.plla/ochrona-\r\ndanych=osobowych\r\n\r\n\n\nSZKOŁA PODSTAWOWA nr 217\r\nz Oddziałami Integracyjnymi\r\nim. Obrońców Radiostacji AK w Rembertowie\r\n04-450 Warszawa ul. L. Paderewskiego 45\r\n\r\naru\r\n\r\nNie kierowałam do rodziców prośby o zakup materiałów ćwiczeniowych. Środki z dotacji\r\ncelowej zostały rozdysponowane na zakup podręczników i materiałów ćwiczeniowych\r\nzgodnie z przeznaczeniem, z uwzględnieniem dostępnego limitu finansowego oraz potrzeb\r\nuczniów. W odniesieniu do materiałów, których zakup nie był możliwy w ramach\r\ndostępnych środków, konieczne jest stosowanie innych rozwiązań dydaktycznych.\r\nz uwzględnieniem obowiązujących przepisów i zasad organizacji pracy szkoły.\r\n\r\nPodsumowując, podkreślam, że decyzje dotyczące wykorzystania środków finansowych\r\npodejmuję z uwzględnieniem obowiązujących przepisów prawa, wysokości przyznanej\r\ndotacji oraz rzeczywistych potrzeb edukacyjnych uczniów.\r\n\r\nPodstawę prawną działań szkoły w zakresie dotacji celowej stanowią między innymi\r\nrozporządzenie Rady Ministrów z dnia 16 marca 2026 r. w sprawie maksymalnych kwot\r\ndotacji celowej udzielanej na wyposażenie szkół w podręczniki, materiały edukacyjne\r\ni materiały ćwiczeniowe (Dz. U. z 2026 r. poz. 385) oraz rozporządzenie Ministra Edukacji\r\nz dnia 25 marca 2026 r. w sprawie dotacji celowej na wyposażenie szkół w podręczniki,\r\nmateriały edukacyjne i materiały ćwiczeniowe w 2026 r. (Dz. U. z 2026 r. poz. 434).\r\nJednocześnie wskazuję, że podejmuję działania służące jak najlepszemu wykorzystaniu\r\ndostępnych środków, w tym staram się uwzględniać specyficzne potrzeby uczniów\r\noddziału dwujęzycznego oraz możliwości pozyskiwania dodatkowych materiałów\r\nedukacyjnych.\r\n\r\nPozostaję otwarta na merytoryczny dialog i udzielanie wyjaśnień dotyczących\r\nfunkcjonowania szkoły oraz podejmowanych decyzji. Jestem przekonana, że rzetelna\r\nwymiana informacji sprzyja wyjaśnianiu wątpliwości i budowaniu współpracy opartej na\r\nwzajemnym zrozumieniu.\r\n\r\nZ, poważaniem,\r\n\r\nInformujemy, że w związku z prowadzoną korespondencją mogą być przetwarzane podane w jej treści dare.\r\nDalsza wymiana korespondencji jest jednoznaczna z potwierdzeniem zapoznania się z obowiązkiem\r\ninformacyjnym zamieszczonym na stronie internetowej pod adresem: hutps://www.sp217.plwochrona-\r\n\r\ndanych-osobowych",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Rembertowska"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "1"
-},
-{
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 217 im. Obrońców Radiostacji Armii Krajowej"
+"ulica": "Aleja Generała Antoniego Chruściela \"Montera\"",
+"numer": "28",
+"nazwa": "Szkoła Podstawowa nr 217"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3b9e6b6ab92e",
 "lokalizacje": [
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Szkoła Podstawowa nr 217 im. Obrońców Radiostacji Armii Krajowej",
 "lat": 52.263131,
 "lon": 21.156265,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [
-"ulica Rembertowska nie leży w Warszawie"
-],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -595,7 +594,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o powody, dla których rodzice uczniów Szkoły Podstawowej nr 217 zostali poproszeni o zakup dodatkowych ćwiczeń do kilku przedmiotów we własnym zakresie, podczas gdy w innych szkołach podstawowych w dzielnicy materiały te są zapewniane bez dodatkowych opłat. Interesuje ją, do których klas i przedmiotów dotyczyło to zobowiązanie oraz czy dyrekcja szkoły analizowała możliwość sfinansowania tych materiałów ze środków szkoły.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza przekazał odpowiedź dyrektora Szkoły Podstawowej nr 217, który zaprzecza skierowaniu prośby o zakup ćwiczeń przez rodziców. Dyrektor wyjaśnił, że środki z dotacji celowej zostały wykorzystane na zakup podręczników i materiałów ćwiczeniowych, jednak ograniczenia finansowe uniemożliwiły objęcie wszystkich potrzeb. W związku z tym stosowane są inne rozwiązania dydaktyczne. Dyrektor nie zwracał się o dodatkowe środki do organu prowadzącego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -607,7 +609,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "skok-marta-interpelacja-nr-148",
-"updated": "2026-12-20T08:15:31",
+"updated": "2027-01-02T09:53:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/148.M.Skok+%28148-1%29_wcag.pdf/a0d2ff78-db35-c952-82eb-20c796ad9085?t=1791278040497",
 "pdf_pismo_nazwa": "148.M.Skok+(148-1)_wcag.pdf",
@@ -624,56 +626,34 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera\" 28. 04-401 Warszawa. tel. 22 443 38 OI, faks 22 443 37 77\r\nrembertow.sekretariatQOum.warszawa.pl, umworszawa.pl rembertow.um.warszawa.pl\r\n\r\nWarszawa, 12 października 2026\r\n\r\nZnak sprawy: UD -VIII- WOR; 0003, 7 2026 _\r\nUrząd Miast: si |\r\nZESPÓL OB\r\n\r\ndla Dzielnie Ń y Rembertów i Pani\r\nLJ Marta Skok\r\n2026 -10- 12 Radna Dzielnicy Rembertów m.st. Warszawy\r\nw miejscu\r\n\r\nOR. pz PZA\r\n\r\nDotyczy: interpelacji RIZ—-14872636————\r\n\r\n_Szanow 0 Em HEA,\r\n\r\nW odpowiedzi na interpelację z 30 września 2026 r., dotyczącą poprawy bezpieczeństwa w rejonie\r\ndojścia do Przedszkola nr 423 oraz LI Liceum Ogólnokształcącego, w związku z prowadzoną\r\nprzebudową ulicy Kadrowej, informujemy, że czasowa organizacja ruchu dla tego zadania została\r\nzatwierdzona w Biurze Zarządzania Ruchem Drogowym w dniu 30 września 2026 roku. Wykonawca\r\nwprowadził w terenie czasową organizację ruchu 7 października 2026 roku. W celu zapewnienia\r\nbezpieczeństwa obowiązuje zakaz wjazdu w rejon prowadzonej inwestycji, za wyjątkiem służb\r\nratunkowych, służb miejskich oraz zaopatrzenia ww. placówek oświatowych.\r\n\r\nRuch pieszych związany z dojściem do przedszkola oraz liceum odbywa się przez wyznaczone na\r\nterenie robót ciągi. O wszystkich planowanych zmianach, związanych z organizacją ruchu pieszych oraz\r\nprowadzonymi pracami, placówki oświatowe informowane są z odpowiednim wyprzedzaniem.\r\n\r\nDodatkowo informujemy, że teren robót regularnie jest monitorowany i kontrolowany przez\r\npracowników Wydziału Infrastruktury dla Dzielnicy Rembertów, a wszystkie nieprawidłowości\r\nzwiązane z zabezpieczeniem prowadzonych robót są zgłaszane do Wykonawcy. ia\r\n\r\npieszych korzystających z przejścia przez teren robót jest PORZE\r\n\r\nZ wyrazami szacunku\r\n\r\nArkadiusz Piotrowski\r\nZastępca Burmistrza Dzielnicy\r\n\r\nUrząd Dzielnicy Rembertów\r\n12 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nDo wiadomości:\r\n1. Pan Stanisław Kowalczuk - Przewodniczący Rady Dzielnicy Rembertów",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Rembertowska"
-},
-{
 "rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "30"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "29"
-},
-{
-"rodzaj": "ulica",
 "ulica": "Kadrowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "961848475a76",
 "lokalizacje": [
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Kadrowa",
 "lat": 52.272131,
 "lon": 21.15785,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [
-"ulica Rembertowska nie leży w Warszawie"
-],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
 "Rembertów"
 ],
 "obszary": [
-"Bemowo",
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o zapewnienie bezpieczeństwa pieszych, w szczególności dzieci, podczas przebudowy parkingu przy ul. Kadrowej. Zwraca uwagę na brak bezpiecznych dojść do przedszkola i liceum oraz konieczność wyznaczenia tymczasowych, oznakowanych tras dla pieszych i rowerzystów.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że czasowa organizacja ruchu została zatwierdzona 30 września 2026 roku i wprowadzona 7 października 2026 roku. Obowiązuje zakaz wjazdu w rejon inwestycji poza służbami ratunkowymi, miejskimi i zaopatrzeniem placówek. Ruch pieszych odbywa się wyznaczonymi ciągami, a placówki są na bieżąco informowane o zmianach. Teren robót jest monitorowany przez Wydział Infrastruktury.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -685,7 +665,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "prasek-adam-interpelacja-nr-147",
-"updated": "2026-12-20T08:19:48",
+"updated": "2027-01-02T09:55:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/147.A.Prasek+%28147-1%29_wcag.pdf/63d8a98e-fe00-b259-d874-a74788ad9a41?t=1790680062216",
 "pdf_pismo_nazwa": "147.A.Prasek+(147-1)_wcag.pdf",
@@ -702,19 +682,20 @@
 "tresc_odpowiedzi": "GD\r\n\r\nz Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 3777\r\nrembertow.sekretarlat©um.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa dnia, 12 października 2026 r.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.6.2026\r\n\r\n| Urząd ATI\r\n\r\nPan\r\n\r\nAdam Prasek\r\n\r\nRadny Dzielnicy Rembertów\r\nm.st. Warszawy\r\n\r\nw/m\r\n\r\nUD-VIH-WOR\r\n\r\nDotyczy: RIZ/147/2026\r\n\r\n„p Z anoiy\r\nW odpowiedzi na Pana interpelację dotyczącą możliwości opuszczenia terenu LI Liceum\r\n\r\nOgólnokształcącego im. Tadeusza Kościuszki przy ul. Kadrowej 9 informujemy, że na dzień dzisiejszy\r\ndostęp do terenu szkoły zapewniony jest poprzez nieruchomości stanowiące własność m.st. Warszawy\r\n\r\n—Tbule_ Fa A |\r\n\r\noznaczone w ewidencji gruntów jako dz. ew. nr nr 35, 153 oraz 155/1 z obr. 3-09-21.\r\n\r\nDziałki o numerach 35 oraz 155/1 przeszły na własność m.st. Warszawy na mocy decyzji Prezydenta\r\nm.st. Warszawy nr 19/PB/2026 z dnia 31.03.2026 r. o zezwoleniu na realizacje inwestycji drogowej.\r\nDziałka nr 153 wraz z nieruchomością, na której znajduje się budynek edukacyjny wywłaszczona\r\nzostała na rzecz Skarbu Państwa decyzją Prezydium Rady Narodowej w m.st. Warszawie nr GT.V-\r\nli/23/66 z dnia 04.04.1967 r. Następnie dz. ew. nr 153 z obr. 3-09-21 przeszła na rzecz m.st.\r\nWarszawy na mocy decyzji Wojewody Mazowieckiego nr 1622/2020 z dnia 27.05.2020 r.\r\n\r\nJednocześnie informujemy, że „historyczne” przejścia na teren szkoły nie stanowiły oficjalnych dróg do\r\nplacówki, a były jedynie przejściami zwyczajowymi nie mającymi nic wspólnego z rzeczywistym\r\nprzeznaczeniem nieruchomości, na których się znajdowały i nie mającymi żadnego wpływu na\r\npóźniejsze ich zagospodarowanie. Zwrócić również należy uwagę, że przebiegały one przez okoliczne\r\nnieruchomości stanowiące własność osób prywatnych.\r\n\r\nJeżeli chodzi natomiast o wskazanie ewentualnego przebiegu tych przejść, źródłem informacji jest\r\nportal mapowy m.st. Warszawy znajdujący się pod adresem https://mapa.um.warszawa.pl/portal-\r\nhistoryczny/. Udostępniono tam mapy lotnicze z poszczególnych lat, które przedstawiają szlaki\r\nkomunikacyjne m.in. z tego terenu.\r\n\r\nRównocześnie informujemy, że przepisy dotyczące ochrony przeciwpożarowej stanowią, że obowiązek\r\nzapewnienia właściwego stanu bezpieczeństwa pożarowego obiektu oraz jego użytkowników,\r\nSpoczywa na zarządcy budynku. Jednym z podstawowych obowiązków wynikających z prawa jest\r\nopracowanie instrukcji bezpieczeństwa pożarowego (IBP), zawierającej m.in. plany obiektu,\r\n\n\nrozmieszczenie urządzeń przeciwpożarowych, drogi ewakuacyjne i zasady postępowania na wypadek\r\npożaru. Budynek przy ul. Kadrowej 9 ma zapewnioną ochronę przeciwpożarową zgodnie z przepisami\r\nprawnymi.\r\n\r\nW kontekście szerokiego zakresu przedmiotowego i celu złożonej przez Pana „Interpelacji”, pragnę\r\nnadmienić, że wskazana przez Pana potrzeba przeprowadzenia analizy historycznej stanu prawnego\r\nnieruchomości w naszej ocenie nie zawiera się w definicji pojęcia „Interpelacja” określonego w 8 32\r\nStatutu Dzielnicy Rembertów m.st. Warszawy oraz art. 24 ust. 4 ustawy o samorządzie gminnym.\r\nJednakże, mamy nadzieję, że powyższa odpowiedź w petni wyczerpuje zagadnienie z punktu widzenia\r\nspraw o istotnym znaczeniu dla Dzielnicy Rembertów, tj. bezpieczeństwa w placówkach oświatowych.\r\n\r\nz p” OD AEACZ MN\r\n\r\nSprawę prowadzi: Michał Tarapata, mtarapataQum.warszawa.pl, telefon: 22-44-33-919, adres do\r\nkorespondencji: al. Gen. A. Chruściela „Montera” 28, 04-401 Warszawa, ADE AE:PL-97828-90339-\r\nFWEHG-40.\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Liceum Ogólnokształcące"
+"rodzaj": "adres",
+"ulica": "Kadrowa",
+"numer": "9"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e9161d8a3747",
 "lokalizacje": [
 {
-"nazwa": "Liceum Ogólnokształcące",
-"lat": 52.247982,
-"lon": 21.009636,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Kadrowa 9",
+"lat": 52.265258,
+"lon": 21.166922,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -722,11 +703,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście"
+"Rembertów"
 ],
 "obszary": [
-"Śródmieście"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Rembertów pyta o ustalenie historii istniejących w przeszłości dróg i przejść umożliwiających opuszczenie terenu 51 Liceum Ogólnokształcącego im. Tadeusza Kościuszki przy ul. Kadrowej 9, w tym ich lokalizacji, charakteru, statusu prawnego oraz przyczyn i dat likwidacji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Rembertów informuje, że obecnie dostęp do terenu szkoły zapewniają nieruchomości należące do m.st. Warszawy. Historyczne przejścia nie były oficjalnymi drogami, lecz zwyczajowymi i przebiegały przez nieruchomości prywatne. Źródłem informacji o ich przebiegu mogą być historyczne mapy lotnicze udostępnione na portalu m.st. Warszawy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -738,7 +722,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "skok-marta-interpelacja-nr-146",
-"updated": "2026-12-20T08:32:48",
+"updated": "2027-01-02T09:58:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/146.M.Skok+%28146-1%29wcag.pdf/7e2c1cbf-c251-5f57-8d3c-3b5412754f33?t=1790673291017",
 "pdf_pismo_nazwa": "146.M.Skok+(146-1)wcag.pdf",
@@ -755,38 +739,26 @@
 "tresc_odpowiedzi": "a Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01,faks 22 4433777\r\nrembertów.sekretariatQum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nUGI RADY DZIELNICY | Warszawa, 7 października 2026\r\n\r\ndla Dzielnicy kombertów\r\n\r\n$Numer z rejestru pism wew\r\n\r\nWOOD OOO WYW\r\n\r\nUD-VIII-WOR.0003.5.2026.NDR\"—11110 0:\r\n\r\nPani\r\n\r\nMarta Skok\r\n\r\nRadna Dzielnicy Rembertów\r\nm.st Warszawy\r\n\r\nDotyczy: przekazania odpowiedzi na interpelację Nr 146 w sprawie kosztów organizacji Naukowego\r\nEkopikniku w Rembertowie\r\n\r\nSzanowna Pani Radna,\r\n\r\nw odpowiedzi na Pani interpelację z dnia 21 września 2026 r. dotyczącą organizacji Naukowego\r\nEKOpikniku w Rembertowie uprzejmie informuję, że wydarzenie zostało zorganizowane przez Wydział\r\nOchrony Środowiska dla Dzielnicy Rembertów w ramach realizacji zadań z zakresu edukacji\r\nekologicznej, przy współudziale Wydziału Kultury i Promocji.\r\n\r\nPrzedsięwzięcie miało charakter otwartego pikniku edukacyjnego skierowanego do mieszkańców w\r\nróżnym wieku. Jego realizacja była możliwa dzięki współpracy licznych instytucji publicznych, jednostek\r\norganizacyjnych, organizacji społecznych oraz uczelni wyższych, które nieodpłatnie przygotowały\r\nstoiska edukacyjne, warsztaty, pokazy i prezentacje. Partnerami wydarzenia byli m.in. Urząd\r\nMarszałkowski Województwa Mazowieckiego wraz z Mazowieckim Zespołem Parków\r\nKrajobrazowych, Państwowe Gospodarstwo Wodne Wody Polskie, Szkoła Główna Gospodarstwa\r\nWiejskiego w Warszawie, Akademia Sztuki Wojennej, Biuro Ochrony Powietrza i Polityki Klimatycznej\r\nm.st. Warszawy, Biuro Gospodarki Odpadami m.st. Warszawy, Zarząd Zieleni m.st. Warszawy,\r\nStołeczne Centrum Bezpieczeństwa, Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji w m.st.\r\nWarszawie S.A., Dom Kultury Rembertów, Dom Kultury Wygoda, Fundacja „Akademia Iwony\r\nKalaman”, Polski Czerwony Krzyż, Rembertowskie Koło Pszczelarzy, Straż Miejska m.st. Warszawy\r\n(Ekopatrol), Państwowa Straż Pożarna oraz Policja. Udział wszystkich partnerów miał charakter\r\nnieodpłatny.\r\n\r\nWydarzenie spotkało się z bardzo pozytywnym odbiorem mieszkańców, partnerów oraz\r\nuczestniczących instytucji. Organizatorzy otrzymali liczne pozytywne opinie dotyczące różnorodności\r\nprogramu, atrakcyjnej formy edukacji ekologicznej oraz wysokiego poziomu merytorycznego\r\nprzygotowanych aktywności. Szczególnym zainteresowaniem uczestników cieszyły się pokazy\r\nnaukowe, warsztaty ekologiczne oraz stoiska partnerów wydarzenia.\r\n\r\nNaukowy EKOpiknik był wydarzeniem plenerowym trwającym 4 godziny, a uczestnicy przebywali na\r\njego terenie rotacyjnie. Z tego względu fotografie wykonane podczas wydarzenia dokumentują jedynie\r\nwybrane momenty jego przebiegu i nie odzwierciedlają pełnej frekwencji. Urząd Dzielnicy nie\r\n\n\nprowadził rejestracji uczestników wydarzenia. Na podstawie obserwacji organizatorów oraz liczby\r\nrozdanych materiałów edukacyjnych, upominków i nagród szacuje się, że Naukowy EKOpiknik\r\nodwiedziło okoto 850 osób.\r\n\r\nCałkowity koszt organizacji Naukowego EKOpikniku w Rembertowie w 2026 r. wyniósł 41 085,40 zł\r\nbrutto. Szczegółowe zestawienie wydatków związanych z organizacją wydarzenia przedstawia poniższa\r\ntabela.\r\n\r\nLp. Wykonawca / realizator zakres usługi lub zakupu Kwota brutto\r\n\r\n1  GMS Projekty Sp. z 0.0. „strefa VR i robotyki o tematyce ekologicznej 9 963,00 zł\r\nChemical World Kinga stoisko naukowo-ekologiczne oraz pokaz „Teatr\r\n\r\n2 5 904,00 zł\r\n\r\nKurowska, Paweł Kurowski s.c. Nauki”\r\n\r\n3 Krakowskie Biuro Promocji konferansjer, spektakl ekologiczny dla dzieci 5 900.00 zł\r\n0 z\r\nKultury oraz koncert piosenek ekologicznych\r\n4 zakup materiałów na warsztaty 3 787,20zł\r\nWydział Ochrony Środowiska, -- a sce =\r\n\"zakup nagród i materiałów dla uczestników, w\r\n5 gr 3 - 41 095,20zł\r\ntym roślin i owoców\r\nCent Medyczne ALFMED\r\nó bisożów zabezpieczenie medyczne wydarzenia 500,00 zł\r\nSp. z 0.0.\r\npracownia p UaMEWO: wykonanie, montaż i demontaż banera\r\n7 Plastyczna \"SFINKS\" Myszko ; Nea . 799,50 zł\r\n. . promującego wydarzenie\r\nSławomir\r\nMajorka Animatorka” organizacja stoiska promocyjnego Dzielnicy\r\n„Majorka Ani Ą I |\r\nA Rembertów - strefa Rembridża wraz z 3 136,50 zł\r\n\r\nKatarzyna Wierbiłowicz NOA\r\nanimacjami\r\n\r\nRAZEM : 41 085,40 zł\r\n\r\nDodatkowo informuję, że scena oraz sprzęt nagłośnieniowy zostały nieodpłatnie użyczone przez\r\nSzkołę Podstawową nr 217. Montaż i demontaż stoisk, a także obsługa trzech stoisk Wydziału Ochrony\r\n\r\nŚrodowiska zostały wykonane przez pracowników Urzędu Dzielnicy bez ponoszenia dodatkowych\r\nkosztów zewnętrznych.\r\n\r\nWydatki związane z organizacją wydarzenia zostały sfinansowane ze środków budżetowych Dzielnicy\r\nRembertów przeznaczonych na realizację przedsięwzięć ekologicznych oraz działań promocyjnych, tj.\r\n\r\n2/3\r\n\n\nze środków Wydziału Ochrony Środowiska (zadanie B/Ill/4/7, rozdział 90095, paragrafy 4210 i 4300)\r\noraz Wydziału Kultury i Promocji (zadanie B/IX/1/1/1, rozdział 75075, paragraf 4300).\r\n\r\nJednocześnie informuję, że Naukowy EKOpiknik nie był współfinansowany przez sponsorów ani\r\npartnerów zewnętrznych. Partnerzy uczestniczący w wydarzeniu prowadzili własne stoiska\r\ninformacyjne i edukacyjne oraz promowali swoją działalność poprzez udostępnianie materiałów\r\ninformacyjnych, promocyjnych i upominków dla uczestników, nie przekazując środków finansowych na\r\norganizację wydarzenia.\r\n\r\nOsoba do kontaktu: Agnieszka Kozyra, akozyraQum.warszawa.pl, telefon: 22 44 33 794 adres do\r\nkorespondencji: al. gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa,\r\nePUAP:/UMSTWarszawa/ SkrytkaESP, AE:Pl-97828-90339-FWEHG-40\r\n\r\nZ wyrazami szacunku\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n3/3",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Rembertowska"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "25"
+"rodzaj": "obszar",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7955413b82f9",
-"lokalizacje": [
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [
+"Rembertów"
 ],
-"lokalizacja_problemy": [
-"ulica Rembertowska nie leży w Warszawie"
-],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Bemowo"
-],
+"msi": [],
 "obszary": [
-"Bemowo"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o całkowity koszt organizacji Naukowego Ekopikniku w Rembertowie w 2026 roku, szczegółowe zestawienie wydatków, podmioty zaangażowane oraz ich wynagrodzenia, źródła finansowania, ewentualne współfinansowanie zewnętrzne oraz szacunkową liczbę uczestników.",
+"podsumowanie_odpowiedz": "Całkowity koszt organizacji wyniósł 41 085,40 zł brutto. Wydatki obejmowały m.in. stoiska edukacyjne, warsztaty, spektakl, materiały, nagrody, zabezpieczenie medyczne i promocję. Wydarzenie sfinansowano ze środków budżetowych Dzielnicy Rembertów przeznaczonych na ekologię i promocję. Nie było współfinansowania zewnętrznego. Szacunkowa liczba uczestników wynosiła około 850 osób.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -798,7 +770,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "skok-marta-interpelacja-nr-145",
-"updated": "2026-12-20T08:49:23",
+"updated": "2027-01-02T10:03:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/145.M.Skok+%28145-1%29_wcag.pdf/8be6f086-c458-795f-66b1-2c308a2232fb?t=1790673045780",
 "pdf_pismo_nazwa": "145.M.Skok+(145-1)_wcag.pdf",
@@ -818,13 +790,9 @@
 "rodzaj": "adres",
 "ulica": "Cyrulików",
 "numer": "97"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Miejsce Aktywności Lokalnej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "464f3cf60bab",
 "lokalizacje": [
 {
@@ -832,14 +800,7 @@
 "lat": 52.257241,
 "lon": 21.168435,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Miejsce Aktywności Lokalnej",
-"lat": 52.275931,
-"lon": 20.978316,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -847,13 +808,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Rembertów",
-"Żoliborz"
+"Rembertów"
 ],
 "obszary": [
-"Rembertów",
-"Żoliborz"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o zasady funkcjonowania Miejsc Aktywności Lokalnej „Spinacz”, w tym o zatwierdzenie regulaminu, definicję zakazu spotkań politycznych oraz standardy ochrony małoletnich. Interesuje ją, kto opracował regulamin, czy został on uzgodniony z Urzędem Dzielnicy, oraz jakie procedury obowiązują w zakresie bezpieczeństwa dzieci.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy informuje, że odpowiedź na interpelację zostanie udzielona w późniejszym terminie ze względu na konieczność uzyskania dodatkowych informacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -865,7 +827,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "skorupa-kamil-interpelacja-nr-144",
-"updated": "2026-12-20T08:53:42",
+"updated": "2027-01-02T10:04:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/144.K.Skorupa+%28144-1%29_wcag.pdf/815bf8e2-fb8d-45e7-b00e-d606d38755ca?t=1790672827776",
 "pdf_pismo_nazwa": "144.K.Skorupa+(144-1)_wcag.pdf",
@@ -886,11 +848,12 @@
 "ulica": "Chełmżyńska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Rondo Kazimierza Granzowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Chełmżyńska",
+"ulica2": "rondo Granzowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3ac89fdff72b",
 "lokalizacje": [
 {
@@ -898,14 +861,14 @@
 "lat": 52.258828,
 "lon": 21.125015,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Rondo Kazimierza Granzowa",
-"lat": 52.259126,
-"lon": 21.126815,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Chełmżyńska / Rondo Kazimierza Granzowa",
+"lat": 52.259386,
+"lon": 21.127033,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -917,7 +880,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Rembertów zwraca się do Zarządu Dróg Miejskich w Warszawie z prośbą o podjęcie działań w celu budowy ciągłej infrastruktury pieszej i rowerowej w ciągu ulicy Chełmżyńskiej na odcinku od ronda Granzowa do granicy administracyjnej m.st. Warszawy, w szczególności uwzględniając potrzeby rozwijającego się osiedla Leśny Park Rembertów.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Rembertów przekazał interpelację do Zarządu Dróg Miejskich z prośbą o udzielenie odpowiedzi w terminie do 10 dni od daty otrzymania zapytania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -929,7 +895,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "plonka-marcin-interpelacja-nr-143",
-"updated": "2026-12-20T10:02:44",
+"updated": "2027-01-02T10:25:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/143.M.P%C5%82onka+%28143-1%29_wcag.pdf/e8e73650-5a15-5753-19a3-ad04900e5fc0?t=1788181257749",
 "pdf_pismo_nazwa": "143.M.Płonka+(143-1)_wcag.pdf",
@@ -946,11 +912,11 @@
 "tresc_odpowiedzi": "Na\r\n\r\nR Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22.443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatEum.warszawa.pl. um.warszawa.pl, rembertow.um.warszowa.pl\r\n\r\nWarszawa, 14 września 2026 r.\r\nZnak sprawy: UD-VII-WOR.0003.53.2026.NDR\r\n\r\nUD-VUWARO70-52026DKR= |\r\nZA SPOT (ASI (RADY DZU LNICY | Pan\r\n\r\nda Dzielniey Rembertów SR „AR\r\nRadny\r\n\r\nDzielnicy Rembertów m.st. Warszawy\r\n2\r\na. — |ę\r\nHPE WDR „ez HF Tae FR az :\r\nr ERGEG EJAKÓŹ\r\n\r\nDotyczy: interpelacji w sprawie budowy Osiedla Oaza Rembertów przy ulicy Admiralskiej\r\n(RIZ/149/2026)\r\n\r\nodpowiadając na Pana interpelację zarejestrowaną w Urzędzie Dzielnicy Rembertów dnia\r\n31.08.2026 r. informujemy, co następuje:\r\n\r\nInwestor Cordia Development poinformował, że nastąpiło przeniesienie przez Cordia na rzecz Trust\r\nInvestment Projekt całości praw i obowiązków związanych z przygotowywaną inwestycją\r\nmieszkaniową przy ul. Admiralskiej i poprosił o spotkanie w celu przedstawienie nowego Inwestora i\r\nomówienia aktualnego stan przygotowań do realizacji przedsięwzięcia. Realizacji dotychczas\r\ndeklarowanych zobowiązań Inwestorów, także wobec przedszkola zostanie omówiona podczas\r\nspotkania.\r\n\r\nNowy podmiot w celu realizacji inwestycji na podstawie dotychczasowego pozwolenia na budowę,\r\npowinien wystąpić do Biura Architektury i Planowania Przestrzennego Urzędu Miasta Stołecznego\r\nWarszawy o przeniesienie decyzji w trybie art. 40 Prawa budowlanego. Roboty budowlane na\r\npodstawie Pozwolenia na budowę z dnia 20.02.2026 r. (Nr 31/AM/REM/PB/2026) nie zostały jeszcze\r\nrozpoczęte. Za zapewnienie dojazdu technicznego będzie odpowiedzialny nowy Inwestor.\r\n\r\nObecnie prowadzone są prace związane z przebudową sieci ciepłowniczej (zgłoszenie z dnia\r\n14.04.2025r. sygn.: 6743.27.2025 EKO na przebudowę i budowę osiedlowej sieci ciepłowniczej z\r\nbudową przyłącza cieplnego) oraz budowę i przebudową sieci kanalizacyjnej i wodociągowej\r\n(zgłoszenia z dnia 18.07.2025r. sygn.: 6743.10.2025 BIP/EKO i 6743.62.2025 EKO) do budynków\r\nmieszkalnych wielorodzinnych na wspólnej płycie garażowej w rejonie ul. Admiralskiej. Jak informuje\r\ninwestor, wykonawcy zostali poinformowani o obowiązujących na ul. Admiralskiej ograniczeniach\r\ntonażowych. Na ul. Admiralskiej obowiązuje zakaz ruchu pojazdów ciężarowych powyżej 7,5 t DMC.\r\nMieszkańców, którzy zauważą przypadki łamania tego zakazu, prosimy o zgłaszanie ich Policji.\r\n\r\nDziękujemy za zaangażowanie Pana Radnego w tej sprawie i będziemy informować o dalszych\r\n\r\nustaleniach. = EST ZE UEŁ—,\r\n\r\nZASTĘPCA zuasnza\r\nGŹWINICY = zwadj\r\n\r\naaa\r\n\r\nDo wiadomości: EEE a Aykódiusz Piotrowski\r\n- Pan Stanisław Kowalczuk - Przewodniczący Rady Pzielńicy Rembertów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Admiralska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5d44f5f29ca1",
 "lokalizacje": [
 {
@@ -958,7 +924,7 @@
 "lat": 52.262286,
 "lon": 21.183787,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -970,7 +936,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o rozpoczęcie budowy Osiedla Oaza Rembertów przy ulicy Admiralskiej mimo braku wybudowanej deklarowanej drogi dojazdowej dla ciężkiego sprzętu oraz o przekazanie deklarowanych środków finansowych na rzecz przedszkola.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że prace budowlane nie zostały jeszcze rozpoczęte. Nowy inwestor (po przeniesieniu praw i obowiązków) odpowiada za zapewnienie dojazdu technicznego. Dotychczasowe zobowiązania, w tym wobec przedszkola, zostaną omówione podczas spotkania z nowym podmiotem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -982,7 +951,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "skok-marta-interpelacja-nr-142",
-"updated": "2026-12-20T11:01:54",
+"updated": "2027-01-02T10:45:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/142.M.Skok+%28142-1%29_wcag.pdf/a41a2ccd-6403-0022-aceb-029d7b89639a?t=1787130875390",
 "pdf_pismo_nazwa": "142.M.Skok+(142-1)_wcag.pdf",
@@ -1000,22 +969,56 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Rembertów"
+"ulica": "Aleja gen. Antoniego Chruściela \"Montera\"",
+"numer": "28",
+"nazwa": "Biblioteka Publiczna Dzielnicy Rembertów"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Aleja gen. Antoniego Chruściela \"Montera\"",
+"numer": "28",
+"nazwa": "Dom Kultury „Rembertów\""
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Aleja gen. Antoniego Chruściela \"Montera\"",
+"numer": "28",
+"nazwa": "Dom Kultury Wygoda"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1c969f336491",
 "lokalizacje": [
 {
-"nazwa": "Urząd Dzielnicy Rembertów",
-"lat": 52.2589,
-"lon": 21.16184,
+"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
+"lat": 52.259001,
+"lon": 21.161876,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Dom Kultury \"Rembertów\"",
+"lat": 52.254241,
+"lon": 21.163253,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Dom Kultury Wygoda",
+"lat": 52.24866,
+"lon": 21.127546,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Rembertów"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -1023,7 +1026,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o zakres działalności kulturalno-imprezowej Biblioteki Publicznej Dzielnicy Rembertów, w tym o zgodność jej działań ze statutem, oraz o porównanie jej działalności z zadaniami Wydziału Kultury Urzędu Dzielnicy Rembertów. Interesuje ją zatrudnienie w obu jednostkach, liczba i koszty zorganizowanych wydarzeń oraz podział kompetencji między nimi.",
+"podsumowanie_odpowiedz": "W Wydziale Kultury i Promocji zatrudnionych jest 4 etaty (2 obsadzone, 1 nieobsadzony, 1 na stanowisku naczelnika). Biblioteka zatrudnia 14 osób na stanowiskach bibliotekarskich, które realizują także zadania kulturalno-imprezowe. Wydział Kultury zorganizował od stycznia do sierpnia 2026 r. 10 wydarzeń o łącznym koszcie 755 860 zł. Biblioteka zorganizowała 30 wydarzeń o łącznym koszcie 30 500 zł. Wydarzenia Wydziału Kultury dotyczyły głównie uroczystości historycznych, a Biblioteki — spotkań autorskich, warsztatów i koncertów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1035,7 +1041,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-19",
 "slug": "skok-marta-interpelacja-nr-141",
-"updated": "2026-12-20T11:14:10",
+"updated": "2027-01-02T10:48:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/141.M.Skok+%28141-1%29_wcag.pdf/97ddbf0c-153b-e894-ff02-a9aa605c72c4?t=1786016843578",
 "pdf_pismo_nazwa": "141.M.Skok+(141-1)_wcag.pdf",
@@ -1056,7 +1062,7 @@
 "ulica": "Czerwonych Beretów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2e4310c38c91",
 "lokalizacje": [
 {
@@ -1064,7 +1070,7 @@
 "lat": 52.263013,
 "lon": 21.176958,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1076,7 +1082,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Rembertów zwraca się z prośbą o pilną interwencję w sprawie organizacji ruchu tymczasowego na ul. Czerwonych Beretów w związku z budową tunelu. Zwraca uwagę na blokowanie pasa ruchu przez samochody ciężarowe dostarczające materiały budowlane, co powoduje zatory i zagrożenie dla bezpieczeństwa pieszych, zwłaszcza w kontekście zbliżającego się roku szkolnego. Wnioskuje o analizę organizacji ruchu, ograniczenie blokowania pasa drogowego, kontrole przestrzegania zasad zajęcia pasa drogowego oraz podjęcie działań zapewniających bezpieczeństwo dzieci przed rozpoczęciem roku szkolnego.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Rembertów informuje, że wyznaczony przebieg trasy przez ul. Czerwonych Beretów jest kluczowym elementem zatwierdzonej tymczasowej organizacji ruchu i nie ma możliwości jego zmiany ze względu na uwarunkowania techniczne. Sprawa blokowania pasa drogowego przez pojazdy budowlane została zgłoszona do Policji w celu stałych interwencji. Wydział Infrastruktury prowadzi weryfikację wniosku wykonawcy na zajęcie pasa drogowego. Przed rozpoczęciem roku szkolnego przeprowadzono wizję lokalną i zaplanowano usunięcie stwierdzonych nieprawidłowości.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1088,7 +1097,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-19",
 "slug": "skok-marta-interpelacja-nr-140",
-"updated": "2026-12-20T11:14:33",
+"updated": "2027-01-02T10:48:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/140.M.Skok+%28140-1%29_wcag.pdf/6f49a661-9118-9aeb-a393-9bbeb1520f43?t=1786016729243",
 "pdf_pismo_nazwa": "140.M.Skok+(140-1)_wcag.pdf",
@@ -1105,21 +1114,36 @@
 "tresc_odpowiedzi": "Gd\r\n\r\n% Burmistrz Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 00, faks 22 443 37 77\r\nrembertow.sekretarlatQum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 14 sierpnia 2026 r.\r\n\r\nZna sprawy: UDLVIII-WOR. 0003. 50.2026.NDR(2)\r\n3. MSZ. UD-vik \"aku j\r\n\r\nj Urząd Miasta Stołecznego Warszawy\r\n' ZESPÓŁ OBSŁUGI RADY DZIELNICY Pani\r\ndla Dzielnicy Rembertów\r\nMarta Skok\r\n\r\n2026 -08- 17 Radna\r\n\r\nDzielnicy Rembertów m.st. Warszawy\r\n\r\nD-VIII-WOR...... NOZE\r\n\r\nDotyczy: zapytania w sprawie organizacji koncertu z okazji 82. rocznicy Wybuchu Powstania\r\nWarszawskiego, który odbył się 1.08.2026 r. w Bibliotece Publiczną im. Jana Pawła II\r\nw Dzielnicy Rembertów m.st. Warszawy\r\n\r\nodpowiadając na Pani Zapytanie z dnia 4 sierpnia 2026 r. poniżej przekazuję informacje\r\n\r\nw przedmiotowej sprawie.\r\n\r\nAd 1) Całkowity koszt organizacji koncertu: 16845 zł (15.000 zł honoraria; 1845 zł obsługa\r\nakustyczna).\r\n\r\nAd 2) Koncert został sfinansowany z dotacji podmiotowej na 2026 r. Biblioteki Publicznej im. Jana\r\nPawła II w Dzielnicy Rembertów m.st. Warszawy.\r\n\r\nAd 3-7) Obchody rocznic wybuchu Powstania Warszawskiego w Dzielnicy Rembertów tradycyjnie\r\nwspółorganizowane są przez Urząd Dzielnicy Rembertów m.st. Warszawy i Bibliotekę Publiczną\r\n\r\nim. Jana Pawła II w Dzielnicy Rembertów m.st. Warszawy. W roku 2026 za organizację uroczystości\r\nprzy Pomniku Obrońców Radiostacji KG AK odpowiadał Urząd Dzielnicy a za organizację koncertu\r\nBiblioteka Publiczna. Decyzję o wyborze oferty koncertu Pani Niny Nowak z akompaniamentem\r\nfortepianu wspólnie podjęli współorganizatorzy obchodów. Oferta została wybrana ze względu na:\r\n\r\n- opinie o bardzo wysokiej jakości koncertów artystki - zarówno od innej jednostki samorządowej\r\njak również uczestników i organizatorów koncertu pasyjnego artystki, który odbył się w Kościele św.\r\nŁucji w Rembertowie w 2019 r. (organizator — Urząd Dzielnicy w poprzedniej kadencji samorządowej);\r\n\r\n- adekwatność ceny oferowanego koncertu do jego jakości (wysoki poziom artystyczny) oraz\r\nkosztów koncertów organizowanych w Dziełnicy z okazji rocznic wybuchu Powstania Warszawskiego\r\nw latach ubiegłych (2025 r. — 15.150 zł; 2024 r. — 13,500 zł; 2023 r. — 19500 zł).\r\n\n\nOrganizatorzy obchodów przed wyborem oferty zapoznali się z dostępnymi publicznie informacjami\r\nna temat twórczości artystki.\r\n\r\nDo Urzędu Dzielnicy nie dotarły negatywne opinie o zaproponowanym programie obchodów\r\n82. rocznicy Wybuchu Powstania Warszawskiego w Dzielnicy.\r\n\r\nPo koncercie uczestnicy z Powstańcem Warszawskim na czele dziękowali organizatorom za piękną\r\noprawę tegorocznych obchodów ze szczególnym podkreśleniem koncertu patriotycznego który wg\r\nnich był bardzo wysokiej jakości i pozytywnie wyróżnił się spośród ostatnich wydarzeń\r\norganizowanych z tej okazji. Organizatorzy tegorocznych obchodów podzielają te opinie.\r\n\r\nBURMISTRZ.\r\nDZIELNICY REMGU wr ==\r\n\r\nciej Iwanicki\r\n\r\nDo wiadomości:\r\n- Stanisław Kowalczuk\r\nPrzewodniczący Rady Dzielnicy Rembertów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Rembertowska"
+"rodzaj": "obiekt",
+"ulica": "Aleja gen. Antoniego Chruściela \"Montera\"",
+"numer": "28",
+"nazwa": "Biblioteka Publiczna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "612e9f6997b5",
-"lokalizacje": [],
-"lokalizacja_problemy": [
-"ulica Rembertowska nie leży w Warszawie"
+"lokalizacje": [
+{
+"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
+"lat": 52.259001,
+"lon": 21.161876,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
 ],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "nierozpoznane",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Rembertów"
+],
+"obszary": [
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o całkowity koszt organizacji koncertu z okazji 82. rocznicy wybuchu Powstania Warszawskiego, źródło finansowania, osobę decydującą o zaproszeniu wykonawczyni oraz o ewentualną weryfikację jej działalności i kontrowersji przed wydarzeniem.",
+"podsumowanie_odpowiedz": "Całkowity koszt koncertu wyniósł 16 845 zł (15 000 zł honoraria, 1 845 zł obsługa akustyczna). Wydarzenie sfinansowano z dotacji podmiotowej na 2026 rok Biblioteki Publicznej im. Jana Pawła II. Decyzję o wyborze oferty koncertu podjęli wspólnie Urząd Dzielnicy i Biblioteka Publiczna, uwzględniając opinie o wysokiej jakości artystki oraz adekwatność ceny do jakości. Organizatorzy zapoznali się z dostępnymi informacjami o artystce, a po koncercie nie zgłoszono negatywnych opinii.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1131,7 +1155,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "skok-marta-interpelacja-nr-139",
-"updated": "2026-12-20T11:15:00",
+"updated": "2027-01-02T10:49:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/139.M.Skok+%28139-1%29_wcag.pdf/16e22c17-b46b-9a48-bf6c-4961318c3de2?t=1786016562146",
 "pdf_pismo_nazwa": "139.M.Skok+(139-1)_wcag.pdf",
@@ -1149,36 +1173,33 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Rembertowska"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Rondo Stanisława Rembeka"
+"ulica": "Aleja gen. Antoniego Chruściela \"Montera\""
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5db806aa5f5e",
 "lokalizacje": [
 {
-"nazwa": "Rondo Stanisława Rembeka",
-"lat": 52.199934,
-"lon": 20.914313,
+"nazwa": "Aleja Generała Antoniego Chruściela „Montera”",
+"lat": 52.263616,
+"lon": 21.168291,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [
-"ulica Rembertowska nie leży w Warszawie"
-],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Włochy"
+"Rembertów"
 ],
 "obszary": [
-"Włochy"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Rembertów pyta o podjęcie interwencji w sprawie braku oświetlenia tymczasowego przejścia do stacji PKP Rembertów od strony Starego Rembertowa. Zwraca uwagę na zagrożenie bezpieczeństwa mieszkańców korzystających z nieoświetlonej trasy po zmroku.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Rembertów przekazał interpelację do Stołecznego Zarządu Rozbudowy Miasta z prośbą o udzielenie odpowiedzi w terminie 7 dni. Odpowiedź zostanie przesłana po otrzymaniu niezbędnych informacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1190,7 +1211,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-138",
-"updated": "2026-12-20T12:00:20",
+"updated": "2027-01-02T11:04:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/138.M.Chmielewska+%28138-1%29_wcag.pdf/b86ab31e-298a-4e21-aaef-d031c682d258?t=1784104017340",
 "pdf_pismo_nazwa": "138.M.Chmielewska+(138-1)_wcag.pdf",
@@ -1207,30 +1228,19 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatQum.warszawa.pl, um.warszawa pl, rembertow um.warszawa pl\r\n\r\nWarszawa, 23 lipca 2026 r.\r\n\r\nZnak sprawy: WOR.0003.48.2026.NDR\r\n( BRZEUGRY EMOS\r\n\r\n| Pani Marta Chmielewska\r\nRadna Dzielnicy Rembertów\r\n| | 2026 -U/* 21 | m.st. Warszawy\r\n\r\nDotyczy: interpelacji w sprawie modernizacji placu zabaw przy ul. Dwóch Mieczy\r\n\r\nry\r\nAOLNR łfżumn, Lg ań\r\n\r\nw odpowiedzi na Interpelację z dnia 13 lipca 2026 r. w sprawie modernizacji placu zabaw przy\r\n\r\nul. Dwóch Mieczy uprzejmie informuję, że:\r\n\r\n1. Obecnie nie zostały zabezpieczone środki finansowe na realizację kompleksowej modernizacji\r\nplacu zabaw przy ul. Dwóch Mieczy ze środków budżetu Dzielnicy Rembertów ani ze środków\r\nm.st. Warszawy. Jednocześnie w 2026r. na terenie placu zabaw realizowane będzie zadanie\r\ninwestycyjne wybrane przez mieszkańców w ramach Budżetu Obywatelskiego pn.\r\n„Doposażenie terenów przy boiskach i placach zabaw”, obejmujące montaż 2 hamaków oraz\r\n\r\n1 betonowego stołu do gry w piłkarzyki.\r\n\r\n2. Nadzień udzielania odpowiedzi nie są prowadzone dziatania związane z ponownym\r\nubieganiem się o środki zewnętrzne na realizację kompleksowej modernizacji placu zabaw\r\nprzy ul. Dwóch Mieczy. W przypadku pojawienia się programów finansowania\r\nodpowiadających potrzebom Dzielnicy możliwość ubiegania się o takie środki będzie\r\nanalizowana.\r\n\r\n3. Zarząd Dzielnicy Rembertów podjął działania zmierzające do przygotowania procesu\r\nmodernizacji i doposażenia placów zabaw zlokalizowanych na terenie Dzielnicy. W pierwszej\r\nkolejności planowane jest opracowanie dokumentacji projektowo-kosztorysowej, która\r\numożliwi określenie zakresu niezbędnych prac, oszacowanie kosztów ich realizacji oraz\r\nprzygotowanie harmonogramu inwestycji. Ewentualna realizacja poszczególnych inwestycji\r\nbędzie uzależniona od zabezpieczenia odpowiednich środków finansowych oraz przyjętych\r\n\r\n> priorytetów inwestycyjnych.\r\n\r\nDziękuję za podnoszenie kwestii istotnych dla mieszkańców osiedla Nowy Rembertów. Plac zabaw\r\nprzy ul. Dwóch Mieczy jest ważnym miejscem integracji i aktywności najmłodszych mieszkańców,\r\ndlatego wszelkie potrzeby związane z jego funkcjonowaniem i rozwojem pozostają w obszarze\r\n\n\nzainteresowania Dzielnicy i są analizowane w kontekście przyszłych działań inwestycyjnych\r\noraz dostępnych możliwości finansowych.\r\n\r\nOsoba do kontaktu: Renata Domańska, r.domanskaQ_um.warszawa.pl, tel. 22 44 33 909, adres\r\ndo korespondencji: al. gen. A. Chruściela 28, 04 401 Warszawa; ePUAP: /UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nREN\r\n\r\n/\r\nw CA BURMISTRZA\r\n; YJIATOW M ST WARSZ\r\n\r\nAleksander Lesiński\r\n\r\nOtrzymują:\r\n\r\n1. adresat\r\n\r\n2. Pan Stanisław Kowalczuk — Przewodniczący Rady Dzielnicy Rembertów m.st. Warszawy\r\n3. a/a\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Dwóch Mieczy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5b4c44f8d543",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Dwóch Mieczy",
 "lat": 52.251647,
 "lon": 21.166813,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1238,13 +1248,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Rembertów",
-"Wawer"
+"Rembertów"
 ],
 "obszary": [
-"Rembertów",
-"Wawer"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o aktualny stan planów modernizacji placu zabaw przy ul. Dwóch Mieczy, w tym możliwości finansowania inwestycji ze środków dzielnicy lub m.st. Warszawy oraz ewentualnego ubiegania się o zewnętrzne dofinansowanie.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że w 2026 roku realizowane będzie zadanie z Budżetu Obywatelskiego obejmujące montaż hamaków i stołu do gry w piłkarzyki na placu. Obecnie nie są zabezpieczone środki na kompleksową modernizację, ale trwają prace nad przygotowaniem dokumentacji projektowo-kosztorysowej dla placów zabaw w dzielnicy. Realizacja inwestycji uzależniona będzie od dostępności środków finansowych i przyjętych priorytetów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1256,7 +1267,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-137",
-"updated": "2026-12-20T12:00:39",
+"updated": "2027-01-02T11:04:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/137.M.Chmielewska+%28137-1%29_wcag.pdf/a30fb350-7e24-dd3f-137f-2aee4e16f675?t=1784103855720",
 "pdf_pismo_nazwa": "137.M.Chmielewska+(137-1)_wcag.pdf",
@@ -1273,45 +1284,26 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatQum.warszawa.pl. um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 27 lipca 2026 r.\r\n\r\nZnak sprawy: WOR.0003.47.2026.NDR\r\n\r\n(3. ABE WESJ\r\n\r\ni\r\n\r\nLID-VIII WOR... Z\" a |\r\nDotyczy: interpelacji z dnia 13 lipca 2026 r. w sprawie pielęgnacji młodych drzew w okresach\r\n\r\nPani Marta Chmielewska\r\nRadna Dzielnicy Rembertów\r\nm.st. Warszawy\r\n\r\nwysokich temperatur i suszy\r\n\r\n==\r\na\r\n\r\ndziękuję za zainteresowanie tematyką pielęgnacji młodych drzew na terenie Dzielnicy Rembertów,\r\nktóra ma istotne znaczenie dla zachowania i rozwoju lokalnej zieleni.\r\n\r\nW odpowiedzi na interpelację uprzejmie informuję:\r\nAd. 1)\r\n\r\nZasady podlewania młodych drzew wynikają ze „Standardów pielęgnacji i cięcia drzew na terenie\r\nm.st. Warszawy”, wprowadzonych Zarządzeniem Prezydenta m.st. Warszawy nr 353/2024 z dnia\r\n15 lutego 2024 r., z których wynika:\r\n\r\n„Z uwagi na rozwój korzeni głębokich preferuje się metodę rzadszego podlewania dużą ilością wody.\r\nMniej korzystne jest częste podlewanie małą ilością wody, np. z zastosowaniem systemów\r\nrozsączających. Zwróć uwagę, aby przy podlewaniu nie moczyć pnia — zachowaj min. 10 cm odstępu\r\nod nasady pnia. Nawadnianie drzew powinno obejmować glebę na głębokości 7—30 cm\r\n\r\n(w tej warstwie rośnie najwięcej korzeni odpowiedzialnych za pobieranie wody). Pod koronę drzewa\r\nwlewaj około 30 | wody na m?, w godzinach od 20:00 do 8:00. Częstotliwość podlewania uzależnij\r\n\r\nod warunków glebowych i pogodowych oraz od wielkości drzewa i wymagań gatunkowych.”\r\n\r\nRealizacja podlewania odbywa się przez firmy zewnętrzne wykonujące prace związane z utrzymaniem\r\nterenów zieleni na terenie Dzielnicy oraz przez pracowników terenowych Wydziału Ochrony\r\nŚrodowiska, zgodnie z obowiązującymi standardami pielęgnacji zieleni.\r\n\r\nAd. 2)\r\n\r\nW okresach wysokich temperatur zwiększana jest częstotliwość podlewania. Ponadto nie wykonuje\r\nsię cięć żywych gałęzi, a w przypadku braku lub niewystarczającej warstwy kory po podlaniu\r\nuzupełnia się bądź zwiększa warstwę mulczu (ściółki), co pozwala ograniczyć parowanie wody\r\n\r\ni wysychanie gleby.\r\n\n\nAd. 3)\r\n\r\nUrząd Dzielnicy nie prowadzi ewidencji drzew, które obumarły wskutek suszy lub niewłaściwej\r\npielęgnacji. Z obserwacji prowadzonych przez pracowników Wydziału Ochrony Środowiska w ramach\r\nrealizacji bieżących obowiązków wynika, że są to przypadki sporadyczne.\r\n\r\nNależy jednocześnie zaznaczyć, że zgodnie z pkt 3.2 „Standardu przeglądów i analiz dendrologicznych\r\nm.st. Warszawy” stanowiącego załącznik do Zarządzenia nr 688/2025 Prezydenta m.st. Warszawy\r\n\r\nz dnia 25 kwietnia 2025 r. jego postanowień nie stosuje się do drzew, których obwód pnia\r\n\r\nna wysokości 130 cm nie przekracza 60 cm. Z tego względu młode drzewa nie są obejmowane\r\nprzeglądami wykonywanymi na podstawie ww. Standardu. Ich stan jest natomiast monitorowany\r\nprzez pracowników Wydziału Ochrony Środowiska w ramach bieżącego utrzymania terenów zieleni.\r\nWyjątek stanowią nasadzenia zastępcze wykonywane na podstawie decyzji administracyjnych,\r\nktórych stan i zachowanie żywotności podlegają okresowej weryfikacji przez właściwe organy.\r\n\r\nObumarcie młodych nasadzeń może mieć wiele przyczyn, m.in. akty wandalizmu, niewłaściwe\r\nprowadzenie drzew w szkółce ogrodniczej lub przez producenta, przymrozki wiosenne czy niskie\r\ntemperatury występujące w okresie zimowym.\r\n\r\nW przypadku konieczności wykonania ponownych nasadzeń koszty ich realizacji pokrywane są ze\r\nśrodków przeznaczonych na utrzymanie i rozwój terenów zieleni.\r\n\r\nOsoba do kontaktu: Katarzyna Wieczorek, k.wieczorekQ© um .warszawa.pl, tel. 22 44 33 813, adres\r\ndo korespondencji: al. gen. A. Chruściela 28, 04-401 Warszawa; ePUAP: /UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nPAŁTĘPCA Gy\r\n\r\n7 j >\r\nR\r\n\r\nksz '\r\nAleksarMeefosiński\"\r\n\r\nDo wiadomości:\r\n\r\nPan Stanisław Kowalczuk Przewodniczący Rady Dzielnicy Rembertów m. st. Warszawy\r\n\r\nOtrzymują:\r\n1. adresat\r\n2. a/a\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "obszar",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "67daae338a83",
-"lokalizacje": [
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o zasady podlewania młodych drzew na terenie dzielnicy oraz o dodatkowe działania ochronne w okresach wysokich temperatur i suszy. Interesuje się także ewidencją drzew obumarłych z powodu suszy lub niewystarczającej pielęgnacji oraz kosztami ponownych nasadzeń.",
+"podsumowanie_odpowiedz": "Zasady podlewania wynikają ze standardów miejskich, realizowanych przez firmy zewnętrzne i pracowników Wydziału Ochrony Środowiska. W okresach wysokich temperatur zwiększa się częstotliwość podlewania i uzupełnia warstwę mulczu. Urząd nie prowadzi ewidencji obumarłych drzew z powodu suszy, a koszty ponownych nasadzeń pokrywane są ze środków na utrzymanie zieleni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1323,7 +1315,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-136",
-"updated": "2026-12-20T12:01:02",
+"updated": "2027-01-02T11:04:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/136.M.Chmielewska+%28136-1%29_wcag.pdf/7d807fc7-375d-5b13-2204-86aac8ff6aec?t=1784103748409",
 "pdf_pismo_nazwa": "136.M.Chmielewska+(136-1)_wcag.pdf",
@@ -1340,58 +1332,26 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatQOum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 27 lipca 2026 r.\r\n\r\nZnak sprawy: WOR.0003.46.2026.NDR\r\n\r\nZESPÓL OBSLU Gi ' DE Pani Marta Chmielewska\r\nMac Radna Dzielnicy Rembertów\r\n\r\n7, 4 7 m.st. Warszawy\r\n\r\nDotyczy: interpelacji z dnia 43 lipca 2026.r. w-sprawie przeglądu stanu drzew oraz działań\r\npodejmowanych w celu zapewnienia bezpieczeństwa mieszkańców Dzielnicy Rembertów\r\n\r\ndziękuję za interpelację dotyczącą działań podejmowanych w zakresie monitorowania stanu drzew\r\noraz zapewnienia bezpieczeństwa mieszkańców Dzielnicy Rembertów. Podzielam Pani troskę\r\n\r\no zachowanie równowagi pomiędzy ochroną cennej zieleni miejskiej a koniecznością zapewnienia\r\nbezpieczeństwa użytkownikom przestrzeni publicznej.\r\n\r\nW odpowiedzi na zadane pytania uprzejmie informuję:\r\n\r\nAd. 1)\r\n\r\nPo wystąpieniu niekorzystnych zjawisk atmosferycznych stan drzew jest na bieżąco monitorowany\r\nprzez pracowników Urzędu oraz podmioty realizujące prace związane z utrzymaniem zieleni na\r\nzlecenie urzędu. Przeglądy drzew prowadzone są zgodnie ze „Standardami przeglądów i analiz\r\ndendrologicznych”, wprowadzonymi Zarządzeniem nr 1959/2021 Prezydenta m.st. Warszawy\r\n\r\nz dnia 10 grudnia 2021 r. Oględziny wykonywane są przez cały rok, ze szczególnym uwzględnieniem\r\nokresów wiosennego i jesiennego oraz po wystąpieniu zdarzeń losowych lub gwattownych zjawisk\r\npogodowych, które mogły wpłynąć na stan drzew.\r\n\r\nAd. 2)\r\n\r\nOd początku 2026 roku do Urzędu Dzielnicy wpłynęło 11 zgłoszeń dotyczących drzew mogących\r\nstwarzać zagrożenie dla bezpieczeństwa. Zgłoszenia wpływały za pośrednictwem Systemu Warszawa\r\n19 115, poczty elektronicznej oraz w formie pisemnej. Należy zaznaczyć, że nie wszystkie zgłoszenia\r\ndotyczyły drzew znajdujących się na terenach pozostających w zarządzie Dzielnicy Rembertów.\r\nWszystkie zgłoszenia zostały zweryfikowane, a sprawy pozostające w kompetencjach Dzielnicy\r\nzostały zrealizowane lub są prowadzone zgodnie z obowiązującymi procedurami administracyjnymi.\r\n\n\nAd. 3)\r\n\r\nTak, dla drzew rosnących na terenach pozostających w zarządzie Dzielnicy obowiązuje harmonogram\r\nprzeglądów wynikający ze „Standardów przeglądów i analiz dendrologicznych” wprowadzonych\r\nZarządzeniem nr 1959/2021 Prezydenta m.st. Warszawy. Harmonogram opracowywany jest\r\n\r\nna początku każdego roku kalendarzowego i uwzględnia klasy ryzyka przypisane poszczególnym\r\ndrzewom. W przypadku większości drzew rosnących na terenie dzielnicy przeglądy wykonywane\r\n\r\nsą co najmniej raz w roku.\r\n\r\nAd. 4)\r\n\r\nDodatkowe przeglądy drzew wykonywane są zgodnie z obowiązującym harmonogramem przeglądów\r\noraz każdorazowo w sytuacji wystąpienia niekorzystnych warunków atmosferycznych, które mogą\r\nmieć wpływ na stan drzew i bezpieczeństwo użytkowników terenów publicznych.\r\n\r\nZakres i częstotliwość takich kontroli uzależnione są od skali oraz skutków zaistniałych zjawisk\r\npogodowych.\r\n\r\nAd. 5)\r\n\r\nMieszkańcy mogą zgłaszać drzewa stwarzające zagrożenie za pośrednictwem Systemu Warszawa\r\n\r\n19 115, telefonicznie, drogą elektroniczną lub pisemnie.\r\n\r\nCzas realizacji zgłoszenia uzależniony jest od rodzaju stwierdzonego zagrożenia oraz zakresu\r\nniezbędnych działań. W przypadku konieczności uzyskania zezwolenia na usunięcie drzewa procedura\r\ntrwa zazwyczaj od 30 do 60 dni, co wynika z konieczności przeprowadzenia postępowania\r\nadministracyjnego, a w przypadku drzew rosnących w pasie drogowym także uzyskania wymaganych\r\nuzgodnień.\r\n\r\nNatomiast w sytuacjach wymagających niezwłocznego usunięcia zagrożenia, zgodnie\r\n\r\nz obowiązującymi umowami utrzymaniowymi, czas reakcji wykonawcy na terenach skwerów wynosi\r\ndo 2 godzin od zgłoszenia. W przypadku pasów przyulicznych usunięcie drzewa z naruszoną karpą\r\nkorzeniową następuje w czasie do 3 godzin od momentu zgłoszenia przez Zamawiającego.\r\n\r\nDo wiadomości:\r\n\r\nPan Stanisław Kowalczuk Przewodniczący Rady Dzielnicy Rembertów m. st. Warszawy\r\n\r\n. ( (7e di. =\r\nOtrzymują: |\r\nJE. PCA | TRZĄ\r\n1. adresat POŁ VNEKYEACOW MS gs\r\n2. a/a / / Ż\r\n/ Alfsahdon lesński\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "dzielnica",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a95dec3ba138",
-"lokalizacje": [
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o działania podejmowane w związku z ostatnimi zjawiskami atmosferycznymi w zakresie monitorowania stanu drzew oraz zapewnienia bezpieczeństwa mieszkańców. Interesuje ją, czy przeprowadzono przegląd drzew, liczba i realizacja zgłoszeń dotyczących zagrożenia, harmonogram przeglądów, plany dodatkowych kontroli w newralgicznych miejscach oraz sposób zgłaszania zagrożeń przez mieszkańców i średni czas reakcji.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że stan drzew jest monitorowany na bieżąco, a przeglądy prowadzone są zgodnie ze standardami obowiązującymi w Warszawie, z uwzględnieniem okresów wiosennego i jesiennego oraz po zdarzeniach pogodowych. Od początku 2026 roku wpłynęło 11 zgłoszeń, wszystkie zweryfikowane i realizowane lub prowadzone zgodnie z procedurami. Harmonogram przeglądów obowiązuje co najmniej raz w roku, a dodatkowe kontrole są wykonywane po niekorzystnych zjawiskach. Mieszkańcy mogą zgłaszać zagrożenia przez System Warszawa 19115, mail, telefon lub pisemnie. Czas reakcji wynosi do 2 godzin na skwerach i do 3 godzin w pasach przyulicznych w sytuacjach nagłych, natomiast w przypadku konieczności usunięcia drzewa procedura trwa od 30 do 60 dni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1403,7 +1363,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-135",
-"updated": "2026-12-20T12:01:16",
+"updated": "2027-01-02T11:04:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/135.M.Chmielewska+%28135-1%29_wcag.pdf/b80c9582-ef94-59d8-121c-61d1817c3733?t=1784103664195",
 "pdf_pismo_nazwa": "135.M.Chmielewska+(135-1)_wcag.pdf",
@@ -1420,67 +1380,26 @@
 "tresc_odpowiedzi": "Aleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 3777\r\nrembertow.sekretarlatQum.warszawa.pl um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\n$ Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nWa rszawa, 44.07 AZ.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.45.2026.NDR\r\n[>|\r\n(2..AUH.UD-VIII-WIR)\r\n\r\ntEirząd Miasta Śtlolecznega\r\n\r\nBATSZAWY\r\n\r\nZRSPÓL OBSLUGI RADY DZIELNICY Pani\r\ndla Dzielnicy Rembertów Marta Chmielewska\r\n| 2026 -07- 23 Radna Dzielnicy Rembertów m.st. Warszawy\r\nw miejscu\r\nUD-VI-WOR.......... maż\r\n\r\nDotyczy: interpelacji RIZ — 135/2026\r\n— =\r\n\r\nw odpowiedzi na interpelację z dnia 13 lipca 2026 r., w sprawie poprawy bezpieczeństwa w rejonie\r\nplacówek oświatowych przed rozpoczęciem roku szkolnego 2026/2027 informuję, że Wydział\r\nInfrastruktury w sierpniu br przeprowadzi kontrolę ulic gminnych w rejonie placówek oświatowych.\r\nW przypadku stwierdzenia jakichkolwiek nieprawidłowości bądź braków, niezwłocznie podjęte\r\nzostaną działania naprawcze oraz konserwacyjne.\r\n\r\nWszystkie prace zostaną zaplanowane i wykonane w taki sposób, aby zakończyć je przed dniem 1\r\n\r\nwrześnia 2026 r.\r\n\r\nDo wiadomości:\r\n1. Pan Stanisław Kowalczuk - Przewodniczący Rady Dzielnicy Rembertów",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Świętego Stanisława"
-},
-{
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Przedszkole nr 10"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "obszar",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9526c2da7241",
-"lokalizacje": [
-{
-"nazwa": "Świętego Stanisława",
-"lat": 52.246174,
-"lon": 20.964333,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Przedszkole nr 10",
-"lat": 52.245777,
-"lon": 20.992264,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Rembertów wnioskuje o przeprowadzenie przeglądu oznakowania pionowego i poziomego oraz odmalowanie przejść dla pieszych w rejonie placówek oświatowych przed rozpoczęciem roku szkolnego 2026/2027.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Rembertów informuje, że Wydział Infrastruktury przeprowadzi w sierpniu 2026 roku kontrolę ulic gminnych w rejonie placówek oświatowych. W przypadku stwierdzenia nieprawidłowości podjęte zostaną działania naprawcze, a wszystkie prace zakończone będą przed 1 września 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1492,7 +1411,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-134",
-"updated": "2026-12-20T12:01:34",
+"updated": "2027-01-02T11:04:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/134.M.Chmielewska+%28134-1%29_wcag.pdf/448dcfc4-5d00-f56e-883b-e4480f97a849?t=1784103566670",
 "pdf_pismo_nazwa": "134.M.Chmielewska+(134-1)_wcag.pdf",
@@ -1509,58 +1428,26 @@
 "tresc_odpowiedzi": "EZ\r\nZastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 3B 01, faks 22 443 37 77\r\ntembertow.sekretariatQum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 27 lipca 2026 r.\r\n\r\nZnak sprawy: WOR.0003.44.2026.NDR\r\n\r\nZESPÓL OBSLUGI DY ZAM LNICY\r\ndla Dzielniew S\r\n\r\nVy\r\n\r\nPani Marta Chmielewska\r\nRadna Dzielnicy Rembertów\r\nm.st. Warszawy\r\n\r\nUD-VII-WOR mó,\r\n\r\nDotyczy: interpelacji z dnia 13 lipca 2026 r. w sprawie realizacji nasadzeń zastępczych oraz pielęgnacji\r\n\r\nnowo posadzonych drzew na terenie Dzielnicy Rembertów\r\n/ Y) ?\r\nw. | ŁR\r\n, Ą 2 Ą , A\r\n\r\nw odpowiedzi na interpelację z dnia 13 lipca 2026 r. dotyczącą realizacji nasadzeń zastępczych oraz\r\npielęgnacji nowo posadzonych drzew na terenie Dzielnicy Rembertów uprzejmie przekazuję\r\n\r\nnastępujące informacje.\r\n\r\nAd. 1.)\r\nNa terenie Dzielnicy Rembertów w latach 2024-2026 posadzono:\r\n\r\ne w2024r.—214 drzew,\r\n\r\ne w2025r.— 39 drzew,\r\n\r\ne w2026r. — 10 drzew (stan na dzień udzielenia odpowiedzi).\r\nW tym samym okresie usunięto:\r\n\r\ne w2024r.— 7 drzew,\r\n\r\n* w 2025r. — 28 drzew,\r\n\r\n« w2026r. —7 drzew (stan na dzień udzielenia odpowiedzi).\r\n\r\nPrzedstawione dane wskazują, że liczba wykonywanych nasadzeń znacząco przewyższa liczbę\r\nusuwanych drzew, co przyczynia się do utrzymania i rozwoju zasobów zieleni na terenie dzielnicy.\r\nJednocześnie należy podkreślić, że usuwanie drzew odbywa się wyłącznie w uzasadnionych\r\nprzypadkach, przede wszystkim ze względów bezpieczeństwa, gdy ich stan zdrowotny stwarza\r\nzagrożenie dla życia i zdrowia mieszkańców lub mienia.\r\n\n\nAd. 2.)\r\n\r\nInformacje dotyczące wniosków oraz decyzji związanych z usuwaniem drzew są na bieżąco\r\nwprowadzane do serwisu mapowego „Wiem o wycince” zgodnie ze Standardem informowania\r\n\r\na wycinkach drzew w m.st. Warszawie, wprowadzonym Zarządzeniem Prezydenta m.st. Warszawy\r\nnr 1580/2021 z dnia 6 września 2021 r.\r\n\r\nAd. 3.)\r\n\r\nPrzed przystąpieniem do sadzenia materiał szkótkarski jest każdorazowo poddawany kontroli przez\r\nZamawiającego. Oględziny obejmują ocenę jakości i stanu zdrowotnego drzew przeznaczonych\r\ndo nasadzeń. Prace związane z sadzeniem drzew wykonywane są w dni robocze, w obecności\r\npracownika Wydziału Ochrony Środowiska, który nadzoruje prawidłowość realizacji nasadzeń.\r\nCzynności pielęgnacyjne, takie jak podlewanie, nawożenie czy aplikacja grzybni mikoryzowej, są\r\ndokumentowane fotograficznie. Zgodnie z umową Wykonawca gwarantuje należytą jakość\r\nnasadzonych drzew. Wykonane nasadzenia są protokolarnie odbierane komisyjnie.\r\n\r\nAd. 4.)\r\n\r\nW latach 2024-2026 obumarło lub wymagało wymiany 17 nowo posadzonych drzew.\r\n\r\nDziękuję za zainteresowanie sprawami dotyczącymi zieleni na terenie Dzielnicy Rembertów.\r\nOchrona i rozwój zasobów przyrodniczych naszej dzielnicy pozostają ważnym elementem działań\r\nsamorządu, a głos mieszkańców i radnych w tym zakresie stanowi istotne wsparcie w realizacji tych\r\nzadań.\r\n\r\nOsoba do kontaktu: Katarzyna Wieczorek, k.wieczorekQ um.warszawa.pl, tel. 22 44 33 813, adres\r\n\r\ndo korespondencji: al. gen. A. Chruściela 28, 04-401 Warszawa; ePUAP: /UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nDM\r\n\r\nDo wiadomości:\r\n\r\nPan Stanisław Kowalczuk Przewodniczący Rady Dzielnicy Rembertów m. st. Warszawy\r\n\r\nOtrzymują:\r\n1. adresat\r\n2. a/a\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "dzielnica",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "457d24b93dd0",
-"lokalizacje": [
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o liczbę drzew usuniętych i posadzonych w latach 2024–2026, wpisy w systemie „Wiem o wycince”, sposób kontroli i pielęgnacji nowo posadzonych drzew oraz liczbę obumarłych lub wymienionych drzew w tym okresie.",
+"podsumowanie_odpowiedz": "W latach 2024–2026 posadzono 263 drzewa (214 w 2024, 39 w 2025, 10 w 2026) i usunięto 42 drzewa (7 w 2024, 28 w 2025, 7 w 2026). Wszystkie wycięte drzewa zostały wpisane do systemu „Wiem o wycince”. Kontrola nowo posadzonych drzew prowadzona jest przez pracownika Wydziału Ochrony Środowiska, a pielęgnacja dokumentowana fotograficznie. W latach 2024–2026 obumarło lub wymagało wymiany 17 nowo posadzonych drzew.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1572,7 +1459,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-133",
-"updated": "2026-12-20T12:01:55",
+"updated": "2027-01-02T11:04:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/133.M.Chmielewska+%28133-1%29_wcag.pdf/df47cccc-7206-e6b8-1ddd-af4e16de1727?t=1784103478349",
 "pdf_pismo_nazwa": "133.M.Chmielewska+(133-1)_wcag.pdf",
@@ -1589,43 +1476,26 @@
 "tresc_odpowiedzi": "% Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 4433777\r\nrembertow.sekretariatOum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 27 lipca 2026 r\r\n\r\nZnak sprawy: WOR.0003.43.2026.NDR\r\n\r\nlu\r\n\r\nPani Marta Chmielewska\r\n\r\ni | Radna Dzielnicy Rembertów\r\n2026 -07- 27 m.st. Warszawy\r\n\r\n| UD-YIWOR ze . . =\r\nDotyczy: interpelacji z dnia 13 lipca 2026 r. w sprawie zasad utrzymania terenów zielonych na terenie\r\n\r\nDzielnicy Rembertów\r\n\r\nw odpowiedzi na interpelację z dnia 13 lipca 2026 r. dotyczącą zasad utrzymania terenów zielonych\r\n\r\nna terenie Dzielnicy Rembertów, uprzejmie przekazuję następujące informacje.\r\nAd. 1)\r\n\r\nNa terenie Dzielnicy Rembertów wykonywane są prace związane z koszeniem terenów zielonych. W\r\nbieżącym roku harmonogram koszenia był dostosowywany do warunków pogodowych. W okresie\r\ndługotrwałej suszy, a następnie intensywnych opadów deszczu, część prac została czasowo\r\n\r\nograniczona.\r\n\r\nW pierwszej kolejności wykaszane były tereny przeznaczone do organizacji wydarzeń plenerowych\r\n\r\noraz miejsca o szczególnym znaczeniu rekreacyjnym i reprezentacyjnym, w tym:\r\ne teren rekreacyjny przy ul. Strażackiej i Kordiana,\r\ne teren rekreacyjny przy Mokrym Ługu,\r\ne _ pasy przyuliczne na terenie Kolonii Oficerskiej.\r\n\r\nJednocześnie, w celu wspierania bioróżnorodności i ochrony owadów zapyłających, na wybranych\r\nterenach pozostawiane są niewykoszone fragmenty pasów zieleni w okresie kwitnienia roślin.\r\n\r\nAd. 2)\r\n\r\nPrzy ustalaniu częstotliwości koszenia terenów zielonych uwzględniane są przede wszystkim:\r\ne warunki pogodowe i tempo wzrostu roślinności,\r\n» funkcja i sposób użytkowania danego terenu,\r\n\r\n* - względy bezpieczeństwa oraz zapewnienie odpowiedniej widoczności,\r\n\n\ne reprezentacyjny charakter przestrzeni publicznej,\r\n« potrzeby związane z ochroną przyrody i zachowaniem różnorodności biologicznej.\r\nAd. 3)\r\nDo terenów objętych ograniczonym koszeniem lub utrzymywanych w formie tąk kwietnych należą:\r\n» skwer przy ul. Sztandarów i Licealnej („Ptasi Raj”),\r\ne skwer u zbiegu ulic Kordiana i Strażackiej,\r\n\r\ne _ polana przy Alei Chwały wzdłuż ul. Traczy,\r\n\r\nteren przy ul. Zesłańców Polskich,\r\ne teren przy ul. Ziemskiego.\r\n\r\nObecnie tablica informacyjna dotycząca łąki kwietnej znajduje się na skwerze u zbiegu ulic Kordiana i\r\nStrażackiej. Dzielnica planuje sukcesywne wprowadzanie oznaczeń terenów objętych ograniczonym\r\nkoszeniem zgodnie ze standardem oznakowania stosowanym przez Zarząd Zieleni m.st. Warszawy, co\r\npozwoli mieszkańcom łatwiej identyfikować obszary utrzymywane w celu wspierania\r\nbioróżnorodności i ochrony owadów zapylających.\r\n\r\nAd. 4)\r\n\r\nKontrola jakości prac związanych z utrzymaniem terenów zielonych prowadzona jest na kilku\r\npoziomach. Wykonawca realizujący usługi w danym miesiącu jest każdorazowo wprowadzany na\r\nteren robót przez Zamawiającego. Następnie wykonane prace podlegają komisyjnemu odbiorowi pod\r\nkoniec każdego miesiąca.\r\n\r\nPonadto bieżący nadzór nad realizacją prac sprawują kierownik robót oraz pracownicy Wydziału\r\nOchrony Środowiska, którzy monitorują wykonywanie usług w trakcie ich realizacji.\r\n\r\nUwagi mieszkańców przyjmowane są za pośrednictwem Systemu Warszawa 19 115, telefonicznie\r\noraz drogą elektroniczną.\r\n\r\nW 2025 r. za pośrednictwem Systemu Warszawa 19 115 wpłynęło 11 zgłoszeń dotyczących potrzeby\r\nwykoszenia trawników. Nie odnotowano zgłoszeń odnoszących się do jakości wykonanych prac\r\nkoszenia.\r\n\r\nJednocześnie do Urzędu Dzielnicy wpływały również telefoniczne zapytania i uwagi mieszkańców\r\ndotyczące niekoszenia lub czasowego ograniczenia koszenia terenów zielonych w okresach wysokich\r\ntemperatur i suszy. Tego rodzaju sygnały wpisują się w szerszą dyskusję dotyczącą sposobów\r\nutrzymania zieleni miejskiej prowadzoną w catym m.st. Warszawie i nie dotyczyły jakości prac\r\nwykonywanych na zlecenie Dzielnicy Rembertów.\r\n\r\nNatomiast do połowy 2026 r. za pośrednictwem Systemu Warszawa 19 115 wpłynęły 2 zgłoszenia\r\ndotyczące braku koszenia oraz 1 zgłoszenie dotyczące sposobu realizacji zgłoszonej sprawy.\r\n\r\nDziękuję za zainteresowanie tematyką utrzymania terenów zielonych oraz za przekazywanie głosów\r\nmieszkańców w tej sprawie. Wspólna troska o estetykę, bezpieczeństwo i ochronę przyrody na\r\n\r\n2/3\r\n\r\n|\r\n\n\nterenie Dzielnicy Rembertów jest istotnym elementem działań podejmowanych na rzecz naszej\r\nlokalnej społeczności.\r\n\r\nOsoba do kontaktu: Katarzyna Wieczorek, k.wieczorekQ©um.warszawa.pl, tel. 22 44 33 813, adres\r\n\r\ndo korespondencji: al. gen. A. Chruściela 28, 04-401 Warszawa; ePUAP: /UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nZASTĘPCA pÓRMISTRZA\r\n\r\nLIMA, bi WAW WASSZAAW\r\nNiobu\r\n\r\ner Lesiński\r\n\r\nDo wiadomości:\r\n\r\nPan Stanisław Kowalczuk Przewodniczący Rady Dzielnicy Rembertów m. st. Warszawy\r\n\r\nOtrzymują:\r\n1. adresat\r\n2. a/a\r\n\r\n3/3",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Świętego Stanisława"
-},
-{
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
+"rodzaj": "dzielnica",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ae08b4c5b581",
-"lokalizacje": [
-{
-"nazwa": "Świętego Stanisława",
-"lat": 52.246174,
-"lon": 20.964333,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o zasady utrzymania terenów zielonych, w tym częstotliwość koszenia, kryteria wyboru terenów do ograniczonego koszenia lub pozostawienia jako łąki kwietne oraz sposób informowania mieszkańców o takich obszarach. Pyta również o sposób kontroli jakości prac i liczbę zgłoszeń dotyczących niewłaściwego koszenia w latach 2025 i pierwszym półroczu 2026.",
+"podsumowanie_odpowiedz": "Na terenie Dzielnicy Rembertów prowadzone są prace koszenia, dostosowywane do warunków pogodowych, z priorytetem dla terenów rekreacyjnych i reprezentacyjnych. Częstotliwość koszenia uwzględnia tempo wzrostu roślinności, funkcję terenu, bezpieczeństwo, estetykę i ochronę przyrody. Wyznaczone tereny do ograniczonego koszenia lub łąk kwietnych są sukcesywnie oznakowywane. Kontrola jakości prac obejmuje komisyjne odbioru i bieżący nadzór. W 2025 roku wpłynęło 11 zgłoszeń dotyczących potrzeby koszenia, a w pierwszym półroczu 2026 roku – 3 zgłoszenia dotyczące braku koszenia lub sposobu realizacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1637,7 +1507,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-132",
-"updated": "2026-12-20T12:02:18",
+"updated": "2027-01-02T11:05:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/132.M.Chmielewska+%28132-1%29_wcag.pdf/1ec789a3-5478-ddd1-20d6-e248c9cee80a?t=1784103389495",
 "pdf_pismo_nazwa": "132.M.Chmielewska+(132-1)_wcag.pdf",
@@ -1654,44 +1524,26 @@
 "tresc_odpowiedzi": "na”\r\n\r\n% c Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 4433777\r\nrembertow.sekretarlatQum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 24 lipca 2026 r\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.42.2026.NDR\r\n( BrASOzYDVHHvitU)\r\n| Pani\r\nMarta Chmielewska\r\n\r\n|\r\n| 2026 =D 24 Radna\r\n\r\ndla Dzielnicy Kemberigu\r\n\r\nDzielnicy Rembertów m.st. Warszawy\r\n\r\nB-VHI-WOR.,\r\n\r\nDotyczy: interpelacji w sprawie standardów informowania mieszkańców o czasowych zmianach\r\nw organizacji ruchu (RIZ/132/2026)\r\n\r\n= > (B=\r\nZ e GB c „ań agą 24 (AF\r\nZ ZAnowWno * | > adna,\r\n\r\nodpowiadając na Pani interpelację zarejestrowaną w Urzędzie Dzielnicy dnia 14.07.2026 r. informuję,\r\nco następuje.\r\n\r\nUrząd Dzielnicy Rembertów prowadzi bieżącą komunikację dotyczącą utrudnień w ruchu oraz\r\nczasowych zmian organizacji ruchu z wykorzystaniem dostępnych, najszybszych kanałów\r\ninformacyjnych, w szczególności:\r\n\r\n» profilu Dzielnicy Rembertów w mediach społecznościowych (Facebook),\r\n« _ strony internetowej Dzielnicy w zakładce aktualności,\r\n« dedykowanego budowie tunelu banera informacyjnego na stronie internetowej.\r\n\r\nInformacje dotyczące planowanych zamknięć dróg i innych utrudnień publikowane są niezwłocznie\r\npo otrzymaniu przez Urząd Dzielnicy zgłoszenia o planowanej zmianie organizacji ruchu. Termin\r\npublikacji uzależniony jest zatem od terminu przekazania informacji przez podmiot odpowiedzialny\r\nza realizację inwestycji łub robót czy wdrożenie czasowej organizacji ruchu.\r\n\r\nW przypadku inwestycji miejskich o znaczącym wpływie na układ komunikacyjny, takich jak budowa\r\ntunelu w Rembertowie, komunikaty dotyczące utrudnień i zmian w organizacji ruchu publikowane\r\nsą po uprzednich konsultacjach z inwestorem, co pozwala na przekazywanie mieszkańcom informacji\r\nzweryfikowanych i spójnych z harmonogramem realizacji inwestycji.\r\n\r\nDodatkowo, zgodnie z obowiązującymi wytycznymi Biura Zarządzania Ruchem Drogowym,\r\noznakowanie informujące o zmianach ustawiane są co najmniej na 7 dni przed faktycznym terminem\r\nich wprowadzenia. Okres ten jest przewidziany właśnie w celu umożliwienia kierowcom\r\n\r\ni mieszkańcom zapoznania się z nowym oznakowaniem oraz dostosowania się do nadchodzących\r\n\r\nutrudnień.\r\n\n\nOdnosząc się do propozycji wprowadzenia standardu publikowania informacji z co najmniej\r\nsiedmiodniowym wyprzedzeniem, należy wskazać, że Zarząd Dzielnicy dąży do możliwie wczesnego\r\ninformowania mieszkańców o planowanych zmianach. Nie zawsze jednak jest to możliwe, ponieważ\r\nterminy wprowadzania czasowej organizacji ruchu są często uzależnione od bieżącego postępu prac,\r\nwarunków technicznych, decyzji wykonawców oraz innych okoliczności niezałeżnych od Dzielnicy.\r\nW każdym przypadku Urząd publikuje informacje najszybciej jak to możliwe po ich otrzymaniu i\r\npotwierdzeniu.\r\n\r\nJednocześnie informuję, że Urząd Dzielnicy nawiązał współpracę z Policją w zakresie działań\r\nprewencyjnych i edukacyjnych związanych z wprowadzaniem i przestrzeganiem wdrożonych\r\nczasowych organizacji ruchu. Celem tych działań jest zwiększenie świadomości uczestników ruchu\r\ndrogowego, w tym pieszych, oraz ułatwienie mieszkańcom dostosowania się do nowych rozwiązań\r\norganizacyjnych, zwłaszcza w pierwszych dniach obowiązywania zmian.\r\n\r\nDziękujemy równocześnie za zaangażowanie radnych, w tym Pani radnej w zaangażowanie w\r\ninformowanie mieszkańców działaniach Samorządu Dzielnicy Rembertów i Miasta Stołecznego\r\nWarszawy na terenie Rembertowa.\r\n\r\nc\r\n7 P pwOZBNU2M/\r\n\r\niusZ Piotrowski\r\n\r\nDo wiadomości:\r\n- Pan Stanisław Kowalczuk - Przewodniczący Rady Dzielnicy Rembertów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "obszar",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a19ccc5b0fb5",
-"lokalizacje": [
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Śródmieście",
-"Wawer"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Śródmieście",
-"Wawer"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o obowiązujące zasady informowania mieszkańców o czasowych zmianach w organizacji ruchu na terenie Dzielnicy Rembertów, w tym o terminy publikacji komunikatów i kanały komunikacji. Wnioskuje o wprowadzenie standardu publikowania informacji z co najmniej 7-dniowym wyprzedzeniem oraz o podjęcie działań z Policją w celu edukacyjnego podejścia do nowych rozwiązań ruchowych.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że informacje o planowanych zmianach w organizacji ruchu publikowane są niezwłocznie po otrzymaniu zgłoszenia, głównie na profilu Dzielnicy w mediach społecznościowych, stronie internetowej oraz dedykowanym budowie tunelu banerze. W przypadku inwestycji miejskich komunikaty są konsultowane z inwestorem. Zgodnie z wytycznymi, oznakowanie ustawiane jest co najmniej 7 dni przed wprowadzeniem zmian. Urząd współpracuje z Policją w zakresie działań edukacyjnych dotyczących nowych rozwiązań ruchowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1703,7 +1555,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "chmielewska-marta-interpelacja-nr-131",
-"updated": "2026-12-20T12:02:41",
+"updated": "2027-01-02T11:05:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/131.M.Chmielewska+%28131-1%29_wcag.pdf/37b00f66-cab8-3d91-d49c-7507c4c07260?t=1784103294464",
 "pdf_pismo_nazwa": "131.M.Chmielewska+(131-1)_wcag.pdf",
@@ -1721,10 +1573,14 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Rembertów"
+"nazwa": "stacja Warszawa Rembertów"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Aleja Generała A. Chruściela \"Montera\""
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a86abca99696",
 "lokalizacje": [
 {
@@ -1732,7 +1588,14 @@
 "lat": 52.257108,
 "lon": 21.158478,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Generała Antoniego Chruściela „Montera”",
+"lat": 52.263616,
+"lon": 21.168291,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1744,7 +1607,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o działania zapewniające bezpieczeństwo mieszkańców Rembertowa w związku z czasową zmianą organizacji dojścia do peronu stacji Warszawa Rembertów, polegającą na likwidacji przejścia podziemnego i wprowadzeniu tymczasowego dojścia przez przejazd kolejowy. Interesuje ją, czy wprowadzono konsultacje z Zarządem, przeprowadzono analizę ryzyka, planowany czas obowiązywania nowej organizacji ruchu, działania informacyjne i edukacyjne dla mieszkańców oraz ewentualne wzmożone nadzory służb.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Stołecznego Zarządu Rozbudowy Miasta w celu udzielenia odpowiedzi w terminie do 10 dni od otrzymania zapytania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1756,7 +1622,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-130",
-"updated": "2026-12-20T12:02:56",
+"updated": "2027-01-02T11:05:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/130.M.Chmielewska+%28130-1%29_wcag.pdf/40bb4ef5-a46a-74f8-c0f5-fbc41c96d22e?t=1784103197095",
 "pdf_pismo_nazwa": "130.M.Chmielewska+(130-1)_wcag.pdf",
@@ -1773,16 +1639,13 @@
 "tresc_odpowiedzi": "kz\r\n\r\n7 Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa. tel. 22 443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatQum.warszawa.pl. um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 22 lipca 2026 r\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.40.2026.UDR\r\n(2-M2L .UD-NI- GOS-C )\r\nUrzad Miasta STołoc zeczy Iwej Pani\r\npo\" Radna Dzielnicy Rembertów\r\n*028 -U7- 23 m. st. Warszawy\r\n\r\n| D-VII-WOR......... a\r\nDotyczy: zapewnienia możliwości funkcjonowania ujęcia wody oligoceńskiej w sytuacji awarii\r\n\r\nz\r\n\r\nzasilania a\r\n/\r\n!\r\n\r\nw związku z interpelacją w sprawie zapewnienia możliwości funkcjonowania ujęcia wody\r\n\r\noligoceńskiej w sytuacji awarii zasilania informuję, że\r\n\r\n1. Ujęcie wody oligoceńskiej zlokalizowane na terenie Dzielnicy Rembertów obecnie nie posiada\r\nmożliwości funkcjonowania w przypadku długotrwałej przerwy w dostawie energii\r\n\r\nelektrycznej\r\n2. Tak, Urząd planuje do końca roku 2026 wykonać dokumentacje projektowo-kosztorysową\r\nwyposażenia ujęcia w zasilanie awaryjne poprzez agregat prądotwórczy.\r\n\r\nDziękuję Pani Radnej za zainteresowanie sprawami istotnymi dla mieszkańców Dzielnicy Rembertów\r\noraz za podjęcie tego ważnego tematu. Wszelkie działania służące poprawie bezpieczeństwa i jakości\r\nżycia mieszkańców pozostają przedmiotem stałej uwagi Urzędu Dzielnicy.\r\n\r\nOsoba do kontaktu: Marcin Złotkowski tel. 22 443-38-30, e-mail: mzlotkowskiQ©um.warszawa.pl\r\n\r\nDZELNI\r\n\r\nOtrzymują:\r\n1 Pani Marta Chmielewska\r\n2a/a\r\n\r\nDo wiadomości:\r\nPrzewodniczący Rady Dzielnicy Rembertów m. st. Warszawy - Pan Stanisław Kowalczuk",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"ulica": "Aleja Generała A. Chruściela \"Montera\"",
+"numer": "28",
+"nazwa": "ujęcie wody oligoceńskiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1c0bd2fee4bd",
 "lokalizacje": [
 {
@@ -1790,14 +1653,7 @@
 "lat": 52.259001,
 "lon": 21.161876,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1805,13 +1661,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Rembertów",
-"Wawer"
+"Rembertów"
 ],
 "obszary": [
-"Rembertów",
-"Wawer"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta, czy ujęcie wody oligoceńskiej na terenie Rembertowa posiada zasilanie awaryjne umożliwiające funkcjonowanie w przypadku długotrwałej przerwy w dostawie energii elektrycznej. Wnioskuje o informację, czy planowane jest wyposażenie ujęcia w agregat prądotwórczy oraz wskazanie terminu realizacji.",
+"podsumowanie_odpowiedz": "Ujęcie nie posiada obecnie zasilania awaryjnego. Urząd planuje do końca 2026 roku wykonać dokumentację projektowo-kosztorysową wyposażenia ujęcia w agregat prądotwórczy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1823,7 +1680,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-129",
-"updated": "2026-12-20T12:03:17",
+"updated": "2027-01-02T11:05:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/129.M.Chmielewska+%28129-1%29_wcag.pdf/9e4b2e67-3b9a-6b60-16cf-20e183b485ed?t=1784103095489",
 "pdf_pismo_nazwa": "129.M.Chmielewska+(129-1)_wcag.pdf",
@@ -1840,58 +1697,26 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatdum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 22 lipca 2026 r.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.34.2026.NDR\r\n\r\n(3.5FD.UD-VIL-WOW)\r\nTirzad Miasta Stolecznego W!\r\n\r\n5 j ELNICY\r\nSPÓŁ OBSŁUGI RADY DZIELN .\r\n2\" ln Dzielnicy Rembertów Pani\r\n\r\nMarta Chmielewska\r\n2026 -0/- 23 | Radna Dzielnicy Rembertów\r\nPa P \"2 Warszawy\r\np -+440Ń £ę.]\r\nQQ m \"al aq_\r\n\r\nUD-YIL-WOR.....22 2 ana le..aĄ\r\n\r\nw odpowiedzi na interpelację z dnia 13 lipca 2026r. ws. przygotowania pracowników szkół\r\npodstawowych na terenie Dzielnicy Rembertów do udzielania pierwszej pomocy przedmedycznej\r\ninformuję:\r\n\r\n1. Liczba pracowników, którzy ukończyli szkolenia z zakresu pierwszej pomocy, obejmujące\r\nrównież obsługę automatycznego defibrylatora zewnętrznego (AED):\r\n\r\nszkoła: Zespół Szkół nr 74\r\n\r\nacownicy | Pracownicy AO\r\npedagogiczni\r\n\r\n2024| 22 5\r\n\r\n2025 | 53 12\r\n\r\n2026 | 22 5\r\n\r\nszkoła: Szkoła Podstawowa nr 376\r\n\r\ne CY Pracownicy AO\r\npedagogiczni\r\n\r\n2024|11 5\r\n\r\n2025/11 7\r\n\r\n2026|16 4\r\n\r\nszkoła: Szkoła Podstawowa nr 217\r\n\r\nPracownicy . Pracownicy AO\r\npedagogiczni\r\n\r\n2024|4 0\r\n\r\n2025 |56 23\r\n\r\n2026|0 0\r\n\r\n\n\nszkoła: Szkoła Podstawowa nt 189\r\n\r\nPracownicy\r\npedagogiczni\r\n2024|14\r\n\r\n2025|12\r\n\r\n2026|2\r\n\r\nPracownicy AO\r\n\r\nJednocześnie informuję, że Dyrektorzy Szkół nr 217 oraz nr 189 poinformowali, że szkolenia dla\r\n\r\nwszystkich pracowników odbędą się przed rozpoczęciem roku szkolnego 2026/2027\r\n\r\n2. Szkolenia dla pracowników odbywają się cyklicznie, w odstępie nie dłuższym niż 2 lata,\r\nzgodnie z kończącymi się terminami ważności.\r\n\r\n3. Szkolenia z zakresu udzielania pierwszej pomocy przedmedycznej oraz obsługi\r\nautomatycznego defibrylatora zewnętrznego (AED) dla pracowników szkół realizowane\r\nbezpośrednio przez Dyrektorów placówek. Zarząd Dzielnicy nie planuje takich szkoleń.\r\n\r\n4. Szkolenia z pierwszej pomocy dla młodzieży odbywają się każdego roku podczas godzin\r\n\r\nwychowawczych.\r\nki p” TOW\r\n\r\nZASTĘPCĄ/BURMISTRZA\r\n©niCy HEMS/STOW M.ST. WARSZAWY\r\n\r\n( (fs:.\r\n\r\nAlektafóer Lesiński m.\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Stanisław Kowalczuk — Przewodniczący Rady Dzielnicy Rembertów m.st. Warszaw\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "dzielnica",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2d3c936f51f3",
-"lokalizacje": [
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o liczbę pracowników szkół podstawowych na terenie Rembertowa, którzy ukończyli szkolenia z pierwszej pomocy przedmedycznej i obsługi AED w latach 2024-2026, z podziałem na nauczycieli oraz pracowników administracji i obsługi. Interesuje ją także częstotliwość organizowania cyklicznych szkoleń oraz plany objęcia szkoleniami wszystkich grup pracowników szkół.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje o liczbie przeszkolonych pracowników w czterech szkołach podstawowych w latach 2024-2026, z podziałem na grupy. Dodaje, że szkolenia odbywają się cyklicznie co maksymalnie 2 lata, a dla dwóch szkół zaplanowano je przed rozpoczęciem roku szkolnego 2026/2027. Szkolenia dla młodzieży prowadzone są corocznie podczas godzin wychowawczych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1903,7 +1728,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-128",
-"updated": "2026-12-20T12:03:39",
+"updated": "2027-01-02T11:05:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/128.M.Chmielewska+%28128-1%29_wcag.pdf/96814463-0060-0882-e103-afe45264c577?t=1784102978489",
 "pdf_pismo_nazwa": "128.M.Chmielewska+(128-1)_wcag.pdf",
@@ -1920,45 +1745,26 @@
 "tresc_odpowiedzi": "Aleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 O1, faks 22 44337 77\r\nrembertow.sekretariatQum.warszawa.pl, um warszawa.pl, rembertow um.warszawa.pl\r\n\r\nt Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 20 lipca 2026 r.\r\n\r\nZnak sprawy: WOR.0003.38.2026.NDR\r\n\r\nUrząd Nli: sta Slolee -\r\nZESPÓŁ OBSLUGI Pani Marta Chmielewska\r\nRadna Dzielnicy Rembertów\r\n2026 07- 7 ) m.st. Warszawy\r\n\r\nDotyczy: interpelacji w sprawie rekomendacji Komisji Bezpieczeństwa dotyczących modernizacji\r\n\r\nplaców zabaw na terenie Dzielnicy Rembertów\r\n\r\ndziękuję za złożoną w dniu 13 lipca 2026 r. interpelację dotyczącą realizacji rekomendacji Komisji\r\nBezpieczeństwa w zakresie modernizacji, napraw oraz doposażenia placów zabaw na terenie\r\nDzielnicy Rembertów m.st. Warszawy.\r\n\r\nInformuję, że place zabaw podlegają regularnym przeglądom technicznym, a stwierdzane\r\nnieprawidłowości są na bieżąco usuwane zgodnie z zaleceniami wynikającymi z kontroli oraz\r\nobowiązującymi standardami bezpieczeństwa. Nie zmienia to jednak faktu, że część urządzeń\r\nznajdujących się na placach zabaw jest znacznie wyeksploatowana i zbliża się do końca okresu swojej\r\nużytkowej przydatności. W związku z powyższym zasadne jest podjęcie działań mających na celu\r\n\r\nich sukcesywną wymianę, modernizację oraz doposażenie.\r\n\r\nW odpowiedzi na zadane w niej pytania uprzejmie informuję, co następuje:\r\n\r\nAd. 1.\r\n\r\nZarząd Dzielnicy Rembertów podjął działania zmierzające do przygotowania procesu modernizacji\r\ni doposażenia placów zabaw zlokalizowanych na terenie dzielnicy. W pierwszej kolejności\r\nplanowane jest opracowanie dokumentacji projektowo-kosztorysowej, która umożliwi określenie\r\nzakresu niezbędnych prac, oszacowanie kosztów ich realizacji oraz przygotowanie harmonogramu\r\ninwestycji. Działania te wpisują się w rekomendacje zawarte w uchwale nr 1/14/0/2025 Komisji\r\nBezpieczeństwa z dnia 18 listopada 2025 r.\r\n\r\nAd. 2.\r\nDokumentacja projektowo-kosztorysowa obejmie pięć opracowań dotyczących następujących\r\n\r\nlokalizacji:\r\n\n\ne plac zabaw przy ul. Wał Kościuszkowski,\r\n\r\n« plac zabaw przy ul. Dwóch Mieczy 41,\r\n\r\ns teren przy ul. Strażackiej,\r\n\r\ne plac zabaw przy ul. Konwisarskiej,\r\n\r\n« teren pomiędzy ulicami Magenta i Czwartaków.\r\n\r\nZakres planowanych prac zostanie określony na podstawie wykonanej dokumentacji projektowej.\r\n\r\nAd. 3.\r\n\r\nZarząd Dzielnicy zabezpieczył środki finansowe w budżecie bieżącym na wykonanie dokumentacji\r\nprojektowo-kosztorysowej dla wskazanych lokalizacji. Po opracowaniu dokumentacji oraz określeniu\r\nkosztów realizacji poszczególnych inwestycji będą podejmowane dalsze działania zmierzające\r\n\r\ndo zabezpieczenia środków finansowych niezbędnych do wykonania prac modernizacyjnych\r\n\r\ni doposażeniowych, w tym rozważone zostanie wystąpienie o dodatkowe środki z budżetu\r\nm.st. Warszawy.\r\n\r\nJednocześnie zapewniam, że rekomendacje Komisji Bezpieczeństwa stanowią istotny element\r\n\r\nw procesie planowania przedsięwzięć inwestycyjnych i remontowych na terenie dzielnicy. Zarząd\r\nDzielnicy będzie kontynuował działania zmierzające do poprawy stanu technicznego oraz\r\nfunkcjonalności placów zabaw, z uwzględnieniem potrzeb i bezpieczeństwa ich użytkowników.\r\n\r\nOsoba do kontaktu: Renata Domańska, r.domanska Q©um.warszawa.pl, tel. 22 44 33 909, adres\r\n\r\ndo korespondencji: al. gen. A. Chruściela 28, 04-401 Warszawa; ePUAP: /UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nAL WAEKTÓW M 51. WAższ\r\n) 4 . J/\r\n/ / 3\r\n\r\nAleksander Lesiński\r\n\r\nOtrzymują:\r\n\r\n1. adresat\r\n\r\n2. Pan Stanisław Kowalczuk — Przewodniczący Rady Dzielnicy Rembertów m.st. Warszawy\r\n3. a/a\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "dzielnica",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2cde4eb9c7a9",
-"lokalizacje": [
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o działania podjęte lub planowane przez Zarząd Dzielnicy w celu realizacji rekomendacji Komisji Bezpieczeństwa dotyczących modernizacji, napraw i doposażenia placów zabaw na terenie Dzielnicy Rembertów. Interesuje ją, które place zabaw zostały zakwalifikowane do modernizacji w latach 2026–2027 oraz jaki jest planowany harmonogram tych prac. Pyta także o zabezpieczenie środków finansowych w budżecie Dzielnicy lub możliwość pozyskania dodatkowych środków z budżetu m.st. Warszawy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy podjął działania przygotowawcze do modernizacji placów zabaw, w tym opracowanie dokumentacji projektowo-kosztorysowej dla pięciu lokalizacji: przy ul. Wał Kościuszkowski, ul. Dwóch Mieczy 41, ul. Strażackiej, ul. Konwisarskiej oraz terenu pomiędzy ulicami Magenta i Czwartaków. Zabezpieczono środki finansowe na dokumentację, a po jej opracowaniu będą podejmowane dalsze kroki, w tym rozważenie wystąpienia o dodatkowe środki z budżetu m.st. Warszawy. Rekomendacje Komisji Bezpieczeństwa są uwzględniane w planowaniu inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1970,7 +1776,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-127",
-"updated": "2026-12-20T12:03:57",
+"updated": "2027-01-02T11:06:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/127.M.chmielewska+%28127-1%29_wcag.pdf/1bcf5345-4ebc-4fbb-159a-0dddb9027c06?t=1784101183296",
 "pdf_pismo_nazwa": "127.M.chmielewska+(127-1)_wcag.pdf",
@@ -1987,53 +1793,21 @@
 "tresc_odpowiedzi": "Ka\r\n% Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatQum.warszawa.pl, um.warszawo.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 27 lipca 2026 r.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.37.2026.NDR\r\n\r\n_ (4.TGR.UD-VII|-WSZ)-— 1\r\n\r\nM RIŻ 127/2026 |\r\n\r\ndla Dzielnicy Rembertów\r\n\r\na Pani\r\n2026 -07- 27 Marta Chmielewska\r\nRadna Dzielnicy\r\nRembertów m.st. Warszawy\r\n\r\nUD-VIH-WOR —\r\n\r\nDotyczy: Interpelacjj w sprawie informowania mieszkańców o miejskich programach\r\nprofilaktycznych i zdrowotnych realizowanych na terenie Dzielnicy Rembertów\r\nry\r\n\r\nW odpowiedzi na interpelację w sprawie informowania mieszkańców o miejskich programach\r\nprofilaktycznych i zdrowotnych realizowanych na terenie Dzielnicy Rembertów informuję, że Urząd\r\nDzielnicy Rembertów m.st. Warszawy współpracuje z podmiotami leczniczymi na terenie dzielnicy, w\r\nramach posiadanych kompetencji.\r\n\r\nJednocześnie pragnę zaznaczyć, że istnieje możliwość publikacji materiałów informacyjnych na temat\r\nprogramów profilaktycznych i zdrowotnych na profilu Facebook Dzielnicy, na stronie internetowej\r\nDzielnicy oraz w Gazecie Rembertowskiej.\r\n\r\nDo wiadomości:\r\n\r\n1. Stanisław Kowalczuk — Przewodniczący Rady Dzielnicy Rembertów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Zakład Lecznictwa Otwartego"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Samodzielny Zespół Publicznych Zakładów Lecznictwa Otwartego"
+"ulica": "Aleja Generała A. Chruściela \"Montera\"",
+"numer": "28",
+"nazwa": "SZPZLO Warszawa-Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a2a6d8203726",
 "lokalizacje": [
 {
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
+"nazwa": "Warszawa Rembertów",
+"lat": 52.257108,
+"lon": 21.158478,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Zakład Lecznictwa Otwartego",
-"lat": 52.227465,
-"lon": 21.091557,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Samodzielny Zespół Publicznych Zakładów Lecznictwa Otwartego",
-"lat": 52.253154,
-"lon": 21.034321,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2041,17 +1815,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Południe",
-"Praga-Północ",
-"Rembertów",
-"Śródmieście"
+"Rembertów"
 ],
 "obszary": [
-"Praga-Południe",
-"Praga-Północ",
-"Rembertów",
-"Śródmieście"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Rembertów pyta o możliwość publikowania na stronie internetowej i w mediach społecznościowych Dzielnicy informacji o miejskich programach profilaktycznych i zdrowotnych realizowanych przez SZPZLO Warszawa-Rembertów oraz o nawiązaniu stałej współpracy z tym podmiotem w celu przekazywania takich informacji mieszkańcom.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Rembertów informuje, że istnieje możliwość publikacji materiałów informacyjnych o programach profilaktycznych i zdrowotnych na profilu Facebook Dzielnicy, stronie internetowej oraz w Gazecie Rembertowskiej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2063,7 +1834,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-126",
-"updated": "2026-12-20T12:04:14",
+"updated": "2027-01-02T11:06:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/126.M.Chmielewska+%28126-1%29_wcag.pdf/bbdf8310-2ca9-3262-8389-d257698e1799?t=1784101054889",
 "pdf_pismo_nazwa": "126.M.Chmielewska+(126-1)_wcag.pdf",
@@ -2080,69 +1851,26 @@
 "tresc_odpowiedzi": "ks\r\n% Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nAleja gen Antoniego Chruścieła „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 4433777\r\nrembertow.sekretariatQum.warszawa.pl. um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 22 lipca 2026 r.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.36.2026.NDR\r\n(3.5FD.UD-VIII-WOW)\r\n\r\nPani\r\nMarta Chmielewska\r\n| Radna Dzielnicy Rembertów\r\n\r\nz p mf sy) Wapszawy\r\nod\r\nPZAJEMA Pdlaą, dna\r\n\r\nw odpowiedzi na interpelację z dnia 13 lipca 2026r. ws. przygotowania szkół podstawowych\r\n\r\ndo zapewnienia bezpieczeństwa uczniów przed rozpoczęciem roku szkolnego 2026/2026 informuję,\r\nże w każdej rembertowskiej szkole podstawowej obowiązują procedury dot. reagowania oraz\r\npostępowania w przypadku ujawnienia zdarzenia wniesienia na teren placówki niebezpiecznych\r\n\r\nnarzędzi.\r\n\r\nZasady te określone są w statutach szkół, regulaminach BHP, procedurach interwencyjnych. Szkoły\r\ndysponują poradnikiem opracowanymi przez Ministerstwo Obrony Narodowej i Ministerstwo Spraw\r\nWewnętrznych i Administracji oraz poradnikiem „Zasady postępowania w przypadku wystąpienia\r\npożaru i innych zagrożeń” wydanym przez Biuro Bezpieczeństwa i Zarządzania Kryzysowego Urzędu\r\n\r\nm.st. Warszawy.\r\n\r\nW roku szkolnym 2025/2026 pracownicy i dyrektorzy szkół podstawowych uczestniczyli\r\n\r\nw warsztatach i szkoleniach dot. reagowania w sytuacjach kryzysowych były to m.in. XX\r\nogólnopolskie warsztaty praktyczno — techniczne — przygotowanie uczelni, szkół i przedszkoli na\r\nwspółczesne zamachy, spotkania profilaktyczne z przedstawicielami Policji. Dyrektorzy szkół wzięli\r\nudział w spotkaniu dot. bezpieczeństwa w przypadku zagrodzenia bombowego, które zostało\r\nzorganizowane przez Delegaturę Biura Bezpieczeństwa i Zarządzania Kryzysowego.\r\n\r\nPrzed rozpoczęciem roku szkolnego 2026/2027 na posiedzeniach Rad Pedagogicznych zostaną\r\nomówione zasady bezpieczeństwa, a w jednej ze szkół odbędzie się szkolenie z przedstawicielami\r\n\r\nWydziału Bezpieczeństwa Narodowego Akademii Sztuki Wojennej.\r\n7 Douga u.»\r\n\r\n/AMŻA\r\nJOW MZ WARSZAWY\r\n\r\nDo wiadomości: sksśnder Ć\r\n\r\n1. Pan Stanisław Kowalczuk — Przewodniczący Rady Dzielnicy Rembertów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Świętego Stanisława"
-},
-{
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "dzielnica",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bfbe29d9d8bb",
-"lokalizacje": [
-{
-"nazwa": "Świętego Stanisława",
-"lat": 52.246174,
-"lon": 20.964333,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o procedury obowiązujące w szkołach podstawowych w zakresie zapobiegania wnoszeniu niebezpiecznych przedmiotów oraz postępowania w przypadku ich ujawnienia. Interesuje ją także, czy w roku szkolnym 2025/2026 przeprowadzono szkolenia dotyczące reagowania na sytuacje kryzysowe inne niż pożar. Ponadto pyta o plany dodatkowych działań mających na celu zwiększenie bezpieczeństwa przed rozpoczęciem roku szkolnego 2026/2027.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że w każdej rembertowskiej szkole podstawowej obowiązują procedury dotyczące reagowania na ujawnienie niebezpiecznych przedmiotów, określone w statutach szkół, regulaminach BHP oraz procedurach interwencyjnych. W roku szkolnym 2025/2026 pracownicy szkół uczestniczyli w warsztatach i szkoleniach z zakresu reagowania w sytuacjach kryzysowych, w tym z przedstawicielami Policji. Przed rozpoczęciem roku szkolnego 2026/2027 planowane są posiedzenia Rad Pedagogicznych oraz szkolenie w jednej ze szkół z udziałem przedstawicieli Wydziału Bezpieczeństwa Narodowego Akademii Sztuki Wojennej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2154,7 +1882,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-125",
-"updated": "2026-12-20T12:04:36",
+"updated": "2027-01-02T11:06:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/125.M.Chmielewska+%28125-1%29_wcag.pdf/2bea7c5a-a39b-2fff-a7f8-7c9064d20161?t=1784100932262",
 "pdf_pismo_nazwa": "125.M.Chmielewska+(125-1)_wcag.pdf",
@@ -2171,31 +1899,26 @@
 "tresc_odpowiedzi": "Ez\r\n\r\n% Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatdOum warszawa.pl, um.warszawa.pl, rembertow um.warszawa.pl\r\n\r\nWarszawa, 22 lipca 2026 r.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.35.2026.NDR\r\n(3.5FD.UD-VIII-WOW)\r\n\r\nPani\r\n\r\nMarta Chmielewska\r\n\r\nRadna Dzielnicy Rembertów\r\nm. st. Warszawy\r\n\r\n.. B.3\r\nii R. = wa\r\n\r\nw odpowiedzi na interpelację z dnia 13 lipca 2026r. ws. działań podjętych w celu utworzenia Poradni\r\nPsychologiczno- Pedagogicznej w Dzielnicy Rembertów informuję, że zadanie inwestycyjne o nazwie\r\n„Dostosowanie budynku przy Alei Chruściela 1/3 na potrzeby Poradni Psychologiczno - Pedagogicznej\r\nzostało ujęte w Wieloletniej Prognozie Finansowej na lata 2025-2028.\r\n\r\nW 2025 roku zostało wykonane opracowanie pn. „Wykonanie ekspertyzy technicznej oraz oceny\r\nmożliwości przebudowy budynku przy al. Chruściela 1/3 w Warszawie” a w pierwszej połowie roku\r\n2026 została wykonana dokumentacja pn. „Opracowania PFU dla zadania inwestycyjnego pn.\r\n„Dostosowanie budynku przy al. Chruściela 1/3 na potrzeby Poradni Psychologiczno-Pedagogicznej”.\r\nObecnie trwają przygotowania procedury przetargowej na wykonanie dokumentacji projektowo-\r\nkosztorysowej oraz wykonanie prac budowlanych, zagospodarowania terenu i dokonanie nasadzeń\r\noraz uzyskanie pozwolenia na użytkowanie dla zadania inwestycyjnego pn. „Dostosowanie budynku\r\nprzy Alei Chruściela 1/3 na potrzeby Poradni Psychologiczno - Pedagogicznej” w formule projektuj\r\n\r\ni buduj.\r\n\r\nPonadto informuję, że w celu prawidłowej realizacji zadania został powołany Zespół, w skład którego\r\nwchodzą pracownicy Urzędu — przedstawiciele Wydziałów: Infrastruktury, Spraw Społecznych\r\n\r\ni Zdrowia, Zasobów Lokalowych, Administracyjno-Gospodarczego, Informatyki oraz Oświaty\r\n\r\ni Wychowania. Członkowie Zespołu na bieżąco analizują i weryfikują potrzeby przyszłych\r\nużytkowników budynku przy Al. Chruściela 1/3.\r\n\r\nPragnę podkreślić, że potrzeby tak ważnej dla naszych mieszkańców Poradni Psychołogiczno-\r\nPedagogicznej — w szczególności jej funkcjonalność oraz wyposażenie — były konsultowane z\r\ndyrektorami poradni PP z dzielnic Wesoła i Białołęka. Wszystkie uwagi praktyków zostały\r\nuwzględnione w przygotowanej dokumentacji. Pozwoli to uniknąć błędów oraz optymalnie\r\n\r\nwykorzystać dostępną przestrzeń i budżet.\r\n\n\nJednocześnie bardzo dziękuję Pani za wsparcie i aktywność w tworzeniu na terenie Dzielnicy\r\n\r\nRembertów m.st. Warszawy instytucji wspierającej dzieci, młodzież, nauczycieli oraz rodziców.\r\n\r\nDeklaruję otwartość na współpracę oraz gotowość do bieżącego informowania o postępach\r\nw realizacji zadania.\r\n\r\n2\r\n\r\n(29% 932 ue A\r\n\r\nY/CA BURMIGTRZA\r\n\r\nDZIELNICY Jk zab (\r\nDo wiadomości: 3-0 »\r\n\r\nAleksander tesiński\r\n\r\n1. Pan Stanisław Kowalczuk — Przewodniczący Rady Dzielnicy Rembertów m.st. Warszawy\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Poradnia Psychologiczno-Pedagogiczna"
+"rodzaj": "dzielnica",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "56b211ec03fe",
-"lokalizacje": [
-{
-"nazwa": "Poradnia Psychologiczno-Pedagogiczna",
-"lat": 52.22662,
-"lon": 20.915023,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Bemowo"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Bemowo"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o działania podjęte od lipca 2024 roku w celu utworzenia Poradni Psychologiczno-Pedagogicznej w Rembertowie oraz aktualny etap prac i przewidywany harmonogram.",
+"podsumowanie_odpowiedz": "Zadanie inwestycyjne ujęto w Wieloletniej Prognozie Finansowej 2025-2028. W 2025 wykonano ekspertyzę techniczną budynku przy Alei Chruściela 1/3, a w pierwszej połowie 2026 przygotowano dokumentację PFU. Trwają przygotowania procedury przetargowej na dokumentację projektowo-kosztorysową i prace budowlane, w formule projektuj i buduj. Powołano zespół koordynacyjny z udziałem kilku wydziałów urzędu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2207,7 +1930,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-19",
 "slug": "staruch-kamil-interpelacja-nr-124",
-"updated": "2026-12-20T12:16:15",
+"updated": "2027-01-02T11:12:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/124.K.Staruch+%28124-1%29_wcag.pdf/db131ec2-92f8-76d1-979d-5c542131c597?t=1783584322376",
 "pdf_pismo_nazwa": "124.K.Staruch+(124-1)_wcag.pdf",
@@ -2224,50 +1947,25 @@
 "tresc_odpowiedzi": "€\r\n\r\n% Burmistrz Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera' 28. 04-401 Warszawa. tel. 22 443 38 00, faks 22 443 37 77\r\nrembertow sekretariatQ©um.warszawa pl, um.warszawa.pl. rembertow.um.warszawa.pl\r\n\r\nWarszawa, 24 lipca 2026r.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.34.2026.NDR\r\n\r\n(4.ELE.UD-VIII-WBK)\r\n\r\nZESPÓŁ Pan\r\nKamil Staruch\r\n\r\nWiceprzewodniczący Rady Dzielnicy Rembertów\r\n\r\nm.st. Warszawy\r\n\r\nw miejscu\r\n\r\nUD-VII-WÓR.\r\n\r\nDotyczy: interpelacja RIZ — 124/2026- interpelacja problemów z odbiorem odpadów komunalnych\r\nz nieruchomości przy ul. gen. A. Chruściela 29 w Warszawie\r\n\r\nsza da brwscky\r\n\r\nzgodnie zZapisem $ 18 ust.1 Zarządzenia nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia\r\n2017 r. w sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy\r\ni radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi, Pana interpelacja z dnia\r\n\r\nz dnia 6 lipca 2026r. została przekazana zgodnie z zakresem kompetencji do Biura Gospodarki\r\nOdpadami w m.st. Warszawa z prośbą o udzielenie odpowiedzi w terminie 10 dni od daty otrzymania\r\n\r\nrzeczonego pytania.\r\n\r\nZe względu na zakres sprawy, odpowiedź zostanie Panu przesłana niezwłocznie po otrzymaniu\r\nniezbędnych informacji z Biura Gospodarki Odpadami m.st. Warszawy.\r\n\r\nOsoba do kontaktu: Elżbieta Lewandowska, elewandowskaQ©um.warszawa.pl, telefon: 22-44-33-831\r\n\r\nBURMIS (RZ.\r\n\r\n+ vA M.ST. WARSZAWY\r\nDo wiadomości: e 4.\r\n\r\nciej Iwanicki\r\n\r\n1. Pan Stanisław Kowalczuk - Przewodniczący Rady Dzielnicy Re iw m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Rembertowska"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "adres",
+"ulica": "gen. A. Chruściela",
+"numer": "29"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "77036a14ab64",
-"lokalizacje": [
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [
-"ulica Rembertowska nie leży w Warszawie"
+"nieznana ulica (spoza Warszawy?): gen. A. Chruściela"
 ],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Śródmieście",
-"Wawer"
-],
-"obszary": [
-"Śródmieście",
-"Wawer"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny Dzielnicy Rembertów zwraca się z prośbą o podjęcie działań w sprawie problemów z odbiorem odpadów komunalnych z nieruchomości przy ul. gen. A. Chruściela 29. Sygnalizuje brak regularnego odbioru, przepełnienie altany śmietnikowej i konieczność organizowania dodatkowego kontenera przez administrację budynku.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Rembertów przekazał interpelację do Biura Gospodarki Odpadami m.st. Warszawy w celu udzielenia odpowiedzi w terminie 10 dni od daty otrzymania pytania. Odpowiedź zostanie przesłana po uzyskaniu niezbędnych informacji z Biura Gospodarki Odpadami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

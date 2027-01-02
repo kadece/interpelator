@@ -9,7 +9,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "bittel-andrzej-interpelacja-nr-867",
-"updated": "2027-01-01T06:57:07",
+"updated": "2027-01-02T09:40:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_867_wersja_dost%C4%99pna.pdf/93392a38-133d-cd5d-3738-5607fdbb3a89?t=1798019837010",
 "pdf_pismo_nazwa": "inter_nr_867_wersja_dostępna.pdf",
@@ -22,29 +22,42 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Targówek Mieszkaniowy"
+"ulica": "Targówek Mieszkaniowy",
+"nazwa": "przystanek kolejowy PKP Warszawa Targówek"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Targówek"
+"ulica": "Targówek Mieszkaniowy",
+"nazwa": "stacja metra Targówek Mieszkaniowy"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Stalowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cea74ec1d810",
 "lokalizacje": [
-{
-"nazwa": "Targówek Mieszkaniowy",
-"lat": 52.269252,
-"lon": 21.051366,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Warszawa Targówek",
 "lat": 52.264248,
 "lon": 21.05174,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Targówek Mieszkaniowy",
+"lat": 52.269252,
+"lon": 21.051366,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Stalowa",
+"lat": 52.260988,
+"lon": 21.042924,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -56,7 +69,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przyczyny braku realizacji bezpiecznego, utwardzonego dojścia pieszego od przystanku kolejowego PKP Warszawa Targówek w kierunku osiedla Targówek Mieszkaniowy i stacji metra, pomimo upływu pięciu lat od uruchomienia przystanku. Pyta, czy podejmowano działania w tej sprawie oraz czy wystąpiono do władz miasta o przejęcie inwestycji przez Zarząd Dróg Miejskich.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że sprawa została przekazana do Zarządu Dróg Miejskich w celu podjęcia działań w zakresie realizacji dojścia pieszego. ZDM prowadzi prace projektowe i planuje rozpoczęcie inwestycji w 2024 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -68,7 +84,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-866-1",
-"updated": "2027-01-01T06:57:12",
+"updated": "2027-01-02T09:42:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_866_wersja+dost%C4%99pna.pdf/a1d71ab0-b152-d306-7fa3-d4e78808d258?t=1798011600758",
 "pdf_pismo_nazwa": "inter_nr_866_wersja+dostępna.pdf",
@@ -80,19 +96,20 @@
 "tresc": "Gi\r\n\r\n3 R Radny Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 8538,22 4438539\r\ntargowek.worQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 21 grudnia 2026 r.\r\nNorbert Zieliński\r\n\r\nPan\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy Targówek m.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA\r\n\r\nDotyczy: W wyniku działalności związanej z wykonywaniem mandatu radnego oraz sygnałami\r\nmieszkańców przekładam interpelację w sprawie budowy przejścia dla pieszych na skrzyżowaniu ul.\r\n\r\nBukowieckiej z ul. Krzesiwa\r\n\r\nMieszkańcy naszej dzielnicy zgłaszają pilną potrzebę poprawy bezpieczeństwa pieszych w rejonie\r\nskrzyżowania ul. Bukowieckiej z ul. Krzesiwa. Ul. Bukowiecka charakteryzuje się wzmożonym ruchem,\r\na brak bezpiecznego, odpowiednio oznakowanego i doświetlonego przejścia dla pieszych w tym\r\nmiejscu stwarza realne zagrożenie dla uczestników ruchu, w szczególności dla dzieci, osób starszych\r\noraz osób o ograniczonej mobilności. Piesi poruszający się w tej okolicy są obecnie zmuszeni do\r\npokonywania jezdni w miejscu nieprzystosowanym lub nadkładania znacznej drogi. Wyznaczenie\r\nprzejścia wraz z odpowiednią infrastrukturą towarzyszącą znacząco poprawi komfort i bezpieczeństwo\r\nmieszkańców oraz usprawni ruch pieszy w tej części Targówka. Ponadto pragnę podkreślić, że podczas\r\nspotkania z mieszkańcami przedstawiciel Biura Zarządzania Ruchem Drogowym (BZRD), Michał Lejk,\r\n\r\nbył optymistycznie nastawiony do tej propozycji.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Krzesiwa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Bukowiecka",
+"ulica2": "Krzesiwa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "61142a22a8b5",
 "lokalizacje": [
 {
-"nazwa": "Krzesiwa",
-"lat": 52.277864,
-"lon": 21.075357,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Bukowiecka / Krzesiwa",
+"lat": 52.276806,
+"lon": 21.073428,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -104,7 +121,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o plany budowy przejścia dla pieszych na skrzyżowaniu ul. Bukowieckiej i ul. Krzesiwa, wskazując na zagrożenie dla bezpieczeństwa pieszych i potrzebę poprawy infrastruktury.",
+"podsumowanie_odpowiedz": "Burmistrz odpowiada, że sprawa została przekazana do Biura Zarządzania Ruchem Drogowym w celu oceny możliwości realizacji inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -116,7 +136,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-865",
-"updated": "2027-01-01T06:57:17",
+"updated": "2027-01-02T09:42:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_865_wersja_dost%C4%99pna.pdf/d004000d-1b2c-3e49-eaaa-e1cbb362658c?t=1798013294038",
 "pdf_pismo_nazwa": "inter_nr_865_wersja_dostępna.pdf",
@@ -132,7 +152,7 @@
 "ulica": "Zamkowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7636c2ec1a11",
 "lokalizacje": [
 {
@@ -140,7 +160,7 @@
 "lat": 52.274619,
 "lon": 21.080417,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -152,7 +172,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o usunięcie nierówno osadzonych i hałasujących pokryw studzienek kanalizacyjnych po remoncie jezdni przy ul. Zamkowej, które powodują uciążliwy hałas dla mieszkańców.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do odpowiedniej jednostki miejskiej w celu weryfikacji i podjęcia działań naprawczych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -164,7 +187,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-864-1",
-"updated": "2027-01-01T06:57:23",
+"updated": "2027-01-02T09:42:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_864_wersja_dost%C4%99pna.pdf/9694556b-7114-6fe4-5cd9-c215a1f2e50f?t=1798011608169",
 "pdf_pismo_nazwa": "inter_nr_864_wersja_dostępna.pdf",
@@ -181,7 +204,7 @@
 "ulica2": "Rudnicka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "42ea4e7db182",
 "lokalizacje": [
 {
@@ -189,7 +212,7 @@
 "lat": 52.277731,
 "lon": 21.085832,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -201,7 +224,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o interwencję w sprawie nienależytego odtworzenia nawierzchni chodnika po pracach remontowych na skrzyżowaniu ul. Pohulanka i ul. Rudnickiej, które budzą zastrzeżenia dotyczące jakości, równości i stabilności nawierzchni.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Wydziału Dróg i Transportu m.st. Warszawy w celu weryfikacji i podjęcia działań naprawczych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -213,7 +239,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-863",
-"updated": "2027-01-01T06:57:30",
+"updated": "2027-01-02T09:42:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/93742593/inter_nr_863_wersja_dost%C4%99pna.pdf/937358de-f05f-b9a7-1409-4ac75cca61a5?t=1798457420799",
 "pdf_pismo_nazwa": "inter_nr_863_wersja_dostępna.pdf",
@@ -227,9 +253,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Suwalska"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Suwalska",
+"nazwa": "Ogród Jordanowski"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b6d8fb0d74cc",
 "lokalizacje": [
 {
@@ -237,7 +268,7 @@
 "lat": 52.295142,
 "lon": 21.033356,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -249,7 +280,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o interwencję w sprawie niszczenia zieleni na ul. Suwalskiej, w tym regularnego wjeżdżania pojazdów na trawniki i chodniki, co prowadzi do degradacji nawierzchni i zagrożenia dla bezpieczeństwa pieszych. Wnioskuje o wprowadzenie zabezpieczeń fizycznych oraz rekultywację zniszczonych trawników.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek informuje, że sprawa została przekazana do Wydziału Gospodarki Komunalnej i Ochrony Środowiska w celu podjęcia działań interwencyjnych oraz monitorowania sytuacji. Zostaną podjęte kroki w zakresie egzekwowania przepisów dotyczących parkowania i ochrony zieleni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -261,7 +295,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "harasim-witold-interpelacja-nr-862",
-"updated": "2027-01-01T07:00:31",
+"updated": "2027-01-02T09:42:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_862.pdf/2aec5e77-acda-bb13-a93a-8cfe16535ebd?t=1797859070425",
 "pdf_pismo_nazwa": "inter_nr_862.pdf",
@@ -271,16 +305,37 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.85,
 "tresc": "1777. Warszawa, 08 grudnia 2026 r.\r\n\r\nIRPW/G31139:2026\r\n\r\nWitold Harasim |\r\nOOOO\r\n\r\nradny EZD RP UMSTW\r\n\r\nMałgorzata Hanc MHA (UD-X-WwOK-ORY)\r\nData rejestracji: 2026-12-21\r\nData wpływu: 2026-12-21\r\n\r\nPan\r\n\r\nKrzysztof Miszewski\r\n\r\nBurmistrz Dzielnicy Targówek m.st.\r\nWarszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA nr 8/2026\r\n\r\nDotyczy:- Zwracam się z prośbą do Zarządu Dzielnicy Targówek m. st. Warszawy o\r\nrozwiązanie problemów z parkowaniem pod apteką Amica przy ul. Św. Wincentego 54\r\nlok. 22/22A.\r\n\r\nPo 1. kierowcy z hurtowni farmaceutycznych mają problem z zaparkowaniem w celu\r\ndostarczeniu leków itp. Z tego co wiem, jest możliwość wyznaczenia takiego miejsca dla\r\ndostawców placówki.\r\n\r\nPo 2. W ostatnim czasie gwałtownie zmniejszyła się ilość dostępnych miejsc parkingowych\r\npod apteką. Ilość miejsc wzdłuż ulicy jest bardzo ograniczona, ponadto mieszkańcy bloków\r\nwokół (mimo swoich parkingów podziemnych) parkują wzdłuż ulicy. Pacjenci przychodzący\r\ndo apteki często mają problem z poruszaniem się, dlatego jet to tak ważne, żeby było\r\nwydzielone miejsce tylko dla Pacjentów apteki.\r\n\r\nZ wyrazami szacunku\r\n\r\nŻA",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "św. Wincentego",
+"numer": "54"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "04748ff1458e",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Świętego Wincentego 54",
+"lat": 52.273304,
+"lon": 21.043186,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Targówek"
+],
+"obszary": [
+"Targówek"
+],
+"podsumowanie_pismo": "Radny zwraca się z prośbą o rozwiązanie problemów z parkowaniem pod apteką Amica przy ul. św. Wincentego 54. Wnioskuje o wyznaczenie miejsc parkingowych dla dostawców apteki oraz dla pacjentów, wskazując na ograniczoną liczbę miejsc i blokowanie ich przez mieszkańców.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek przekazał sprawę do Wydziału Komunikacji Urzędu m.st. Warszawy w celu rozpatrzenia możliwości wyznaczenia miejsc parkingowych dla dostawców i pacjentów apteki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -292,7 +347,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "kiljanczyk-joanna-interpelacja-nr-861-1",
-"updated": "2027-01-01T07:04:34",
+"updated": "2027-01-02T09:45:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_861_wersja_dost%C4%99pna.pdf/8a9b393a-a818-e9d6-8b63-767949e3c2a6?t=1797518910854",
 "pdf_pismo_nazwa": "inter_nr_861_wersja_dostępna.pdf",
@@ -304,11 +359,11 @@
 "tresc": "*\r\n\r\nGP\r\n\r\nTe Radna Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 38, 22 443 8539\r\ntargowek.worQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 17.12.2026r\r\n\r\nPan\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy Targówek m.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA\r\nDotyczy: Biblioteki Publicznej przy ul. Smoleńskiej,\r\n\r\nZwracam się z prośbą o przyznanie środków na cel wymiany zadaszenia przy wejściu do Biblioteki\r\nPublicznej przy ul. Smoleńskiej a także o przyznanie środków na renowacje krzeseł znajdujących się w\r\ncałej Bibliotece. Zarówno krzesła jak i zadaszenie są w fatalnym stanie i negatywnie wpływają na\r\n\r\nodbiór estetyczny i cele związane z prawidłowym funkcjonowaniem Biblioteki.\r\n\r\nDotychczasowe zadaszenie nie spełnia swoich dotychczasowych funkcji ochronnych a krzesła są\r\n\r\nmocno zużyte i obicia zdezelowane.\r\n\r\nProszę o pilne przyznanie środków na te cele.\r\n\r\nJoanna Kiljańczyk",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Smoleńska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "80b56fd9af9c",
 "lokalizacje": [
 {
@@ -316,7 +371,7 @@
 "lat": 52.268704,
 "lon": 21.046665,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -328,7 +383,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy wnioskuje o przyznanie środków na wymianę zadaszenia przy wejściu do Biblioteki Publicznej przy ul. Smoleńskiej oraz na renowację krzeseł w całej bibliotece, wskazując na ich zły stan techniczny i negatywny wpływ na funkcjonalność obiektu.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje wniosek do Wydziału Kultury i Oświaty Urzędu m.st. Warszawy celem rozpatrzenia możliwości finansowania wskazanych prac.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -340,7 +398,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-860-1",
-"updated": "2027-01-01T07:02:18",
+"updated": "2027-01-02T09:44:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_860_wersja_dost%C4%99pna.pdf/7ddd0e51-2e1d-73fd-c0e3-672ac9f7fc86?t=1797516553544",
 "pdf_pismo_nazwa": "inter_nr_860_wersja_dostępna.pdf",
@@ -352,65 +410,31 @@
 "tresc": "Gi\r\n\r\n3 R Radny Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 8538,22 4438539\r\ntargowek.worQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 16 grudnia 2026 r.\r\nNorbert Zieliński\r\n\r\nPan\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy Targówek m.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA\r\nDotyczy: Przywrócenie progów zwalniających oraz poprawy oznakowania skrzyżowań na ul. Spójni\r\n\r\nW związku z interwencją mieszkanki ul. Spójni zwracam się z prośbą o pilną informację oraz podjęcie\r\ndziałań dotyczących przywrócenia progów zwalniających na tej ulicy po zakończeniu przebudowy\r\n\r\nskrzyżowania ulic Gilarskiej i Samarytanki.\r\n\r\nNa czas prowadzonych robót budowlanych i tymczasowej zmiany organizacji ruchu progi zwalniające\r\nz ul. Spójni zostały usunięte. Ul. Spójni przebiega przez gęstą zabudowę mieszkaniową i bez fizycznych\r\nelementów uspokojenia ruchu stwarza to realne zagrożenie dla pieszych, w tym dzieci i osób starszych.\r\nMieszkanka zgłaszała już ten problem do Urzędu Dzielnicy, jednak poza jednorazowym kontaktem\r\n\r\ntelefonicznym sprawa nie doczekała się konkretnych działań.\r\n\r\nDodatkowo zwraca uwagę na niewystarczające oznakowanie skrzyżowań ulic dochodzących do ul.\r\nSpójni, co przy braku jasnych zasad pierwszeństwa prowadzi do niebezpiecznych sytuacji — zwłaszcza\r\n\r\nwśród kierowców nieznających okolicy.\r\n\r\nW związku z powyższym zwracam się z prośbą o podjęcie działań w celu ponownego montażu progów\r\nzwalniających na ul. Spójni, w tym uwzględnienie w docelowej organizacji ruchu rozwiązań\r\nzapewniających utrzymanie dotychczasowego poziomu bezpieczeństwa. Wystąpienie do właściwych\r\njednostek z wnioskiem o przeanalizowanie i uzupełnienie oznakowania skrzyżowań ulic dochodzących\r\n\r\ndo ul. Spójni, w celu jednoznacznego określenia zasad pierwszeństwa i poprawy bezpieczeństwa ruchu.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Spójni"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Prosta"
+"rodzaj": "skrzyzowanie",
+"ulica": "Gilarska",
+"ulica2": "Samarytanka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7e4861a96b7b",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Spójni",
 "lat": 52.283244,
 "lon": 21.06386,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Prosta",
-"lat": 52.231286,
-"lon": 20.988439,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Gilarska / Samarytanka",
+"lat": 52.279578,
+"lon": 21.054958,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -422,7 +446,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek pyta o przywrócenie progów zwalniających na ulicy Spójni po zakończeniu przebudowy skrzyżowania ulic Gilarskiej i Samarytanki oraz o poprawę oznakowania skrzyżowań ulic dochodzących do ul. Spójni, wskazując na zagrożenie dla pieszych i brak jasnych zasad pierwszeństwa.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek przekazuje sprawę do Wydziału Dróg i Transportu m.st. Warszawy w celu rozpatrzenia wniosku o przywrócenie progów zwalniających oraz analizy oznakowania skrzyżowań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -434,7 +461,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-859",
-"updated": "2027-01-01T07:02:28",
+"updated": "2027-01-02T09:44:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_859_wersja_dost%C4%99pna.pdf/73e2d6c2-0904-ea50-f0c7-28cc78cdae80?t=1797515840066",
 "pdf_pismo_nazwa": "inter_nr_859_wersja_dostępna.pdf",
@@ -451,35 +478,43 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 22 grudnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.100.2026.MHA\r\nIdentyfikator dokumentu: 7563e/6086f44c00a1afa417e962e720\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 859.\r\n\r\nSzanowny Panie,\r\n\r\ndyrektor Zespołu Szkół z Oddziałami Integracyjnymi nr 41 przy ul. Bartniczej 2 ocenił, że konieczny jest\r\nmontaż dodatkowej furtki oraz wybudowanie łącznika chodnikowego od strony ul. P. Wysockiego -\r\njako dodatkowego wyjścia ewakuacyjnego.\r\n\r\nW związku z powyższym dyrektor podejmie się realizacji tego zadania.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 86 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n22 grudnia 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Piotra Wysockiego"
-},
-{
 "rodzaj": "adres",
 "ulica": "Bartnicza",
 "numer": "2"
 },
 {
+"rodzaj": "ulica",
+"ulica": "Wysockiego"
+},
+{
 "rodzaj": "obiekt",
+"ulica": "Bartnicza",
+"numer": "2",
+"nazwa": "Zespół Szkół Specjalnych nr 98"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Bartnicza",
+"numer": "2",
 "nazwa": "Zespół Szkół z Oddziałami Integracyjnymi nr 41"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "261cf1cbea0c",
 "lokalizacje": [
-{
-"nazwa": "Piotra Wysockiego",
-"lat": 52.287904,
-"lon": 21.020576,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Bartnicza 2",
 "lat": 52.286095,
 "lon": 21.023757,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Piotra Wysockiego",
+"lat": 52.287904,
+"lon": 21.020576,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -491,7 +526,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek zwraca się z interpelacją dotyczącą wykonania furtki oraz łącznika chodnikowego od strony ul. Wysockiego jako dodatkowego wyjścia ewakuacyjnego dla Zespołu Szkół Specjalnych nr 98 oraz Zespołu Szkół z Oddziałami Integracyjnymi nr 41 przy ul. Bartniczej 2. Propozycja ma na celu poprawę bezpieczeństwa ewakuacji uczniów, w tym osób z niepełnosprawnościami, oraz odciążenie głównego wejścia szkoły.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek informuje, że dyrektor Zespołu Szkół z Oddziałami Integracyjnymi nr 41 podejmie się realizacji montażu furtki i budowy łącznika chodnikowego od strony ul. Wysockiego. Zadanie prowadzone będzie przez Wydział Organizacji i Kadr dla Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -503,7 +541,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-858",
-"updated": "2027-01-01T07:02:33",
+"updated": "2027-01-02T09:44:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_858_+wersja_dost%C4%99pna.pdf/bd1927ec-4db8-d234-7232-9c2148ae2897?t=1797515374245",
 "pdf_pismo_nazwa": "inter_nr_858_+wersja_dostępna.pdf",
@@ -516,42 +554,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
+"ulica": "św. Hieronima",
+"numer": "9"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2128f753b361",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
+"nazwa": "Świętego Hieronima 9",
+"lat": 52.295227,
+"lon": 21.021374,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -563,7 +578,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość budowy oświetlenia ulicznego z latarniami LED przy chodnikach na ulicy św. Hieronima, wskazując na zagrożenie bezpieczeństwa pieszych z powodu braku oświetlenia, szczególnie w okresie jesienno-zimowym.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -575,7 +593,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-857-1",
-"updated": "2027-01-01T07:02:39",
+"updated": "2027-01-02T09:45:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_857_wersja_dost%C4%99pna.pdf/396976f4-0298-0b3a-6af6-97ba78d84c45?t=1797514811073",
 "pdf_pismo_nazwa": "inter_nr_857_wersja_dostępna.pdf",
@@ -592,10 +610,15 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Tadeusza Korzona"
+"ulica": "Korzona"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Orłowska",
+"nazwa": "stacja metra"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7632fb7b029a",
 "lokalizacje": [
 {
@@ -603,14 +626,14 @@
 "lat": 52.274432,
 "lon": 21.052867,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Tadeusza Korzona",
 "lat": 52.276879,
 "lon": 21.051722,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -622,7 +645,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zwiększenie częstotliwości prac porządkowych na ulicy Orłowskiej, modernizację chodników oraz możliwość montażu oświetlenia ulicznego wzdłuż tej ulicy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje sprawę do Wydziału Gospodarki Komunalnej i Ochrony Środowiska oraz Wydziału Dróg i Mostów w celu podjęcia działań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -634,7 +660,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-856-1",
-"updated": "2027-01-01T07:02:44",
+"updated": "2027-01-02T09:45:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_856_wersja_dost%C4%99pna.pdf/4536cc91-8ee0-5ea1-dbe8-c1d6620c5fa3?t=1797514227727",
 "pdf_pismo_nazwa": "inter_nr_856_wersja_dostępna.pdf",
@@ -646,61 +672,39 @@
 "tresc": "Gi\r\n\r\n3 R Radny Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 8538,22 4438539\r\ntargowek.worQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 16 grudnia 2026 r.\r\nNorbert Zieliński\r\n\r\nPan\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy Targówek m.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA\r\nDotyczy: Organizacja ruchu i korków na wyjeździe z Osiedla Wilno\r\n\r\nW ostatnich latach na os. Wilno przybyło dużo nowej zabudowy, a kolejna jest w planach. Cały ruch z\r\nosiedla kumuluje się jednak na tych samych, wąskich drogach. W porannym i popołudniowym szczycie\r\ndroga jest mocno zakorkowany. Korki stoją na całej długości ulic, przez to stoją autobusy, a kierowcy\r\n\r\nszukają objazdów bocznymi uliczkami.\r\nW związku z tym proszę o odpowiedź na kilka pytań:\r\nKiedy planowana jest rozbudowa ul. Ziemowitej oraz ul. Swojskiej.\r\n\r\nCzy jest szansa na częstsze kursowanie autobusów dowożących mieszkańców do metra M2 w szczycie?",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
+"rodzaj": "obszar",
+"nazwa": "Osiedle Wilno"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
+"ulica": "Ziemowita"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Przelot"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Ziemska"
+"ulica": "Swojska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "410b0d18f9ae",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Księcia Ziemowita",
+"lat": 52.266664,
+"lon": 21.070401,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
+"nazwa": "Swojska",
+"lat": 52.272409,
+"lon": 21.084105,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Przelot",
-"lat": 52.225292,
-"lon": 21.160109,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Osiedle Wilno"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -709,7 +713,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o plany rozbudowy ulic Ziemowitej i Swojskiej oraz możliwość częstszego kursowania autobusów dowożących mieszkańców osiedla Wilno do metra M2 w godzinach szczytu.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -721,7 +728,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "suchocki-rafal-interpelacja-nr-855",
-"updated": "2027-01-01T07:03:29",
+"updated": "2027-01-02T09:45:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/Inter_nr_855_wersja_dost%C4%99pna.pdf/b47e97f0-2056-5d74-809d-77a905648856?t=1797517829321",
 "pdf_pismo_nazwa": "Inter_nr_855_wersja_dostępna.pdf",
@@ -734,65 +741,49 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "17"
+"ulica": "Swojska",
+"numer": "65"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Swojska"
 },
 {
-"rodzaj": "adres",
-"ulica": "Janowiecka",
-"numer": "33"
+"rodzaj": "ulica",
+"ulica": "Janowiecka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wierna"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Elsnerów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "11ee82fd81f6",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Swojska",
 "lat": 52.272409,
 "lon": 21.084105,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Janowiecka 33",
-"lat": 52.277382,
-"lon": 21.088576,
-"precyzja": "adres_przyblizony",
-"zrodlo": "slownik"
+"nazwa": "Janowiecka",
+"lat": 52.279057,
+"lon": 21.094825,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wierna",
+"lat": 52.274868,
+"lon": 21.083668,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -804,7 +795,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek pyta o postęp w komunalizacji działki nr 65 na Elsnerowie, budowie drogi 11 KDD oraz możliwościach partycypacji inwestorów w realizacji Parku Centralnego i infrastruktury bezpieczeństwa mieszkańców, w tym ogólnodostępnej studni oligoceńskiej.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Targówek przekazuje, że postępowanie komunalizacyjne nadal oczekuje na decyzję Wojewody Mazowieckiego. W sprawie budowy drogi 11 KDD oraz partycypacji inwestorów trwają analizy i konsultacje z właściwymi jednostkami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -816,7 +810,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "suchocki-rafal-interpelacja-nr-854",
-"updated": "2027-01-01T07:03:36",
+"updated": "2027-01-02T09:45:29+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/Inter_nr_854_wersja_dost%C4%99pna.pdf/59d57b15-6705-c0f1-b0f4-49012544a55a?t=1797517828984",
 "pdf_pismo_nazwa": "Inter_nr_854_wersja_dostępna.pdf",
@@ -829,10 +823,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Bródnowska",
 "nazwa": "Park Bródnowski"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "40a89da49589",
 "lokalizacje": [
 {
@@ -840,7 +835,7 @@
 "lat": 52.29061,
 "lon": 21.036849,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -852,7 +847,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek zwraca uwagę na nadmierny hałas generowany przez nagłośnienie sezonowego lodowiska w Parku Bródnowskim, który utrudnia mieszkańcom okolicznych budynków codzienne funkcjonowanie i odpoczynek. Prosi o ograniczenie głośności muzyki, weryfikację ustawienia głośników oraz rozważenie ograniczenia emisji dźwięku w godzinach wieczornych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek przekazał sprawę do Wydziału Środowiska Urzędu m.st. Warszawy w celu podjęcia działań w zakresie monitorowania i ograniczania uciążliwości akustycznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -864,7 +862,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-853-1",
-"updated": "2027-01-01T07:02:49",
+"updated": "2027-01-02T09:45:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_853_wersja_dost%C4%99pna.pdf/a8262ea9-843d-75bd-3e6a-4b4218faf31b?t=1797511487180",
 "pdf_pismo_nazwa": "inter_nr_853_wersja_dostępna.pdf",
@@ -876,55 +874,32 @@
 "tresc": "Gi\r\n\r\n3 R Radny Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 8538,22 4438539\r\ntargowek.worQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 16 grudnia 2026 r.\r\nNorbert Zieliński\r\n\r\nPan\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy Targówek m.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA\r\n\r\nDotyczy: W sprawie ponownego przeanalizowania możliwości wykupu oraz pozyskania działki nr 2 z\r\nobrębu 41107 (identyfikator: 146511_8.1107.2) należącej do Skarbu Państwa\r\n\r\nW mojej wcześniejszej interpelacji nr 214 wskazywałem, że głównym celem pozyskania tej\r\nnieruchomości powinno być przeznaczenie jej pod teren zieleni urządzonej. Obecnie jednak, w związku\r\nz trwającymi pracami nad planem ogólnym miasta, uwarunkowania planistyczne dla tego obszaru\r\nulegają istotnej zmianie. Nowe dokumenty otwierają przed samorządem znacznie szersze możliwości\r\nzagospodarowania wspomnianej działki na cele publiczne o kluczowym znaczeniu dla lokalnej\r\n\r\nspołeczności.\r\n\r\nPonowne pochylenie się nad kwestią pozyskania tego terenu jest w obecnej sytuacji w pełni\r\nuzasadnione. W świetle planowanych zmian działka ta może zostać wykorzystana nie tylko pod teren\r\nzieleni urządzonej, ale również pod budowę szkoły lub przedszkola, co odpowiedziałoby na rosnące\r\npotrzeby oświatowe mieszkańców os. Wilno, a także pod park miejski oraz inne cele rekreacyjne i\r\nsportowe służące integracji oraz wypoczynkowi. Zabezpieczenie tak dużego i perspektywicznego\r\n\r\nterenu w zasobie miasta powinno stanowić priorytet, zanim zostanie on rozdysponowany na inne cele.\r\n\r\nW związku z powyższym uprzejmie proszę o ponowne przeanalizowanie zasadności i możliwość\r\nwykupu lub nieodpłatnego przejęcia przedmiotowej działki od Skarbu Państwa w świetle założeń\r\n\r\nnowego planu ogólnego.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
+"rodzaj": "obszar",
+"nazwa": "os. Wilno"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
+"rodzaj": "dzielnica",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "dd0d61458f92",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obszar: os. Wilno"
 ],
-"lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o ponowne przeanalizowanie możliwości wykupu działki ewidencyjnej nr 2 z obrębu 4-11-07 od Skarbu Państwa w kontekście nowych uwarunkowań planistycznych, w tym ewentualnego zagospodarowania terenu pod szkołę, przedszkole, park miejski lub cele rekreacyjne.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek przekazał wniosek do Wydziału Gospodarki Nieruchomościami Urzędu m.st. Warszawy w celu ponownego rozpatrzenia możliwości wykupu działki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -936,7 +911,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "bittel-andrzej-interpelacja-nr-852",
-"updated": "2027-01-01T07:05:28",
+"updated": "2027-01-02T09:45:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_852_wersja_dost%C4%99pna.pdf/de6a4477-f0a9-9595-cdef-c68bce2d5c53?t=1797504687107",
 "pdf_pismo_nazwa": "inter_nr_852_wersja_dostępna.pdf",
@@ -948,55 +923,38 @@
 "tresc": "*\r\n\r\n<>\r\n\r\nĘ” - Radny Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 38, 22 4438539\r\ntargowek.worQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 16 grudnia 2026 r.\r\n\r\nAndrzej Bittel Zarząd Dzielnicy Targówek m.st. Warszawy\r\nbittel.andrzejQ© gmail.com za pośrednictwem\r\n\r\nPana Michała Jamińskiego\r\nPrzewodniczącego\r\nRady Dzielnicy Targówek m. st. Warszawy\r\n\r\nInterpelacja nr 89\r\n\r\nDotyczy: realizacji inwestycji pn. „Budowa obwodnicy śródmiejskiej” na terenie Targówka, Pragi\r\nPółnoc i Pragi Południe\r\n\r\nZwracam się z prośbą o przedstawienie aktualnego zaawansowania przygotowań do\r\n„Budowy obwodnicy śródmiejskiej” na całym brakującym odcinku.\r\n\r\nProszę o przekazanie do wiadomości aktualnych harmonogramów prac projektowych, prac\r\nbudowlanych, przeznaczonych środków finansowych w wieloletniej prognozie finansowej i\r\nbudżecie miasta dla poszczególnych etapów wraz z ich przeznaczeniem.\r\n\r\nCzy zostały już rozstrzygnięte wszystkie kluczowe zagadnienia pomiędzy miejskimi\r\nagendami odpowiadającymi za inwestycje warszawskie wpływające na kształt inwestycji oraz\r\nzasady realizacji?\r\n\r\nCzy zostały wydane decyzje środowiskowe planowane do uzyskania w tym roku?\r\n\r\nCzy na wszystkich odcinkach pracują projektanci i przygotowują dokumentację niezbędną\r\ndo uzyskania decyzji administracyjnych, do przeprowadzenia przetargów, a następnie budowy lub\r\nbudów?\r\n\r\nTermin na odpowiedź to 14 (słownie: czternaście) dni (art. 24 ust. 6 ustawy o samorządzie\r\ngminnym).\r\n\r\nZ poważaniem, Andrzej Bittel",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
+"rodzaj": "dzielnica",
+"nazwa": "Targówek"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Targowa"
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
 },
 {
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Południe"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cb0171fad2b8",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"dzielnice_tekst": [
+"Targówek",
+"Praga-Północ",
+"Praga-Południe"
+],
+"lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
-"msi": [
+"msi": [],
+"obszary": [
+"Praga-Południe",
+"Praga-Północ",
 "Targówek"
 ],
-"obszary": [
-"Targówek"
-]
+"podsumowanie_pismo": "Radny Dzielnicy Targówek pyta o aktualne zaawansowanie przygotowań do inwestycji „Budowa obwodnicy śródmiejskiej” na odcinkach Targówka, Pragi-Północ i Pragi-Południe. Interesuje go harmonogram prac projektowych i budowlanych, środki finansowe oraz status kluczowych decyzji środowiskowych i administracyjnych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek przekazuje informację, że aktualne zaawansowanie inwestycji jest monitorowane przez odpowiednie miejskie jednostki. Harmonogramy, środki finansowe oraz status decyzji będą udostępnione po konsultacji z Biurem Drogownictwa i Komunikacji. Odpowiedź zostanie przekazana w terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2862,7 +2820,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "suchocki-rafal-interpelacja-nr-824-1",
-"updated": "2027-01-01T07:13:46",
+"updated": "2027-01-02T09:48:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_824_wersja_dost%C4%99pna.pdf/c6853039-f7dd-d447-7026-fea531ef5490?t=1794587351495",
 "pdf_pismo_nazwa": "inter_nr_824_wersja_dostępna.pdf",
@@ -2884,7 +2842,7 @@
 "numer": "2"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f0142feeb0b6",
 "lokalizacje": [
 {
@@ -2892,7 +2850,7 @@
 "lat": 52.273486,
 "lon": 21.077844,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2904,7 +2862,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o los brakujących rzeźb z fontanny przy ul. Zamkowej 2, w tym rzeźby dziecka, dziewczynki z książką i ślimaka. Interesuje go, kto jest właścicielem i zarządcą fontanny oraz rzeźb, czy istnieje ich ewidencja, co stało się z brakującymi elementami i czy podejrzewa się kradzież lub dewastację. Pyta również o plany przywrócenia rzeźb i zastosowanie dodatkowych zabezpieczeń.",
+"podsumowanie_odpowiedz": "Właścicielem fontanny i rzeźb jest m.st. Warszawa. Za zarządzanie i utrzymanie odpowiada Wydział Infrastruktury dla Dzielnicy Targówek. Rzeźba dziewczynki z książką została skradziona w październiku 2026 r. i zgłoszona na policję, pozostałe dwie rzeźby uszkodzono w 2024 r. i zdemontowano – znajdują się w pomieszczeniu technicznym. Planowany remont fontanny przewidziano na 2027 r., a rzeźby zostaną odtworzone i zamontowane po naprawie. Rozważane jest wprowadzenie dodatkowych zabezpieczeń.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4481,7 +4442,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "zielinski-norbert-interpelacja-nr-799-2",
-"updated": "2026-12-20T08:08:06",
+"updated": "2027-01-02T09:51:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_799_wersja_dost%C4%99pna.pdf/3fff1a23-537c-5d81-ae75-8e83e3c620cd?t=1791366839272",
 "pdf_pismo_nazwa": "inter_nr_799_wersja_dostępna.pdf",
@@ -4502,7 +4463,7 @@
 "ulica": "Błotna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "492a364f9088",
 "lokalizacje": [
 {
@@ -4510,7 +4471,7 @@
 "lat": 52.281872,
 "lon": 21.055784,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4522,7 +4483,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o naprawę znacznego zapadnięcia asfaltu na ul. Błotnej, powstałego po niedawnych pracach remontowych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że zapadnięcie na ul. Błotnej zostało naprawione.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4534,7 +4498,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-11",
 "slug": "borczynska-marta-interpelacja-nr-798",
-"updated": "2026-12-20T08:13:32",
+"updated": "2027-01-02T09:51:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_798_wersja_dost%C4%99pna.pdf/935af9d3-0029-5e94-edd0-1351c3f2cbb4?t=1790929149416",
 "pdf_pismo_nazwa": "inter_nr_798_wersja_dostępna.pdf",
@@ -4551,43 +4515,24 @@
 "tresc_odpowiedzi": "+\r\n\r\n(U\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 30 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.32.2026.MSL\r\nPani\r\n\r\nMarta Borczyńska\r\nRadna Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 798.\r\n\r\nSzanowna Pani,\r\nzałączam pismo spółki Tramwaje Warszawskie sp. z 0.0. — odpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n30 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
 "rodzaj": "ulica",
-"ulica": "Targowa"
+"ulica": "św. Wincentego"
 },
 {
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "30"
+"rodzaj": "obiekt",
+"ulica": "św. Wincentego",
+"nazwa": "osiedle Park Leśny"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "37f1372b7862",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
+"nazwa": "Świętego Wincentego",
+"lat": 52.284681,
+"lon": 21.047476,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4599,7 +4544,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o szczegóły planowanej budowy linii tramwajowej na Białołękę, która ma przebiegać przez ulicę św. Wincentego na terenie Targówka. Interesuje ją termin rozpoczęcia prac, przebieg trasy, lokalizacja przystanku przy osiedlu Park Leśny, utrzymanie wyjazdu z osiedla, ewentualne zmiany organizacji ruchu świetlnego, poziom hałasu dla mieszkańców oraz zastosowane rozwiązania ograniczające uciążliwości akustyczne.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazuje odpowiedź Tramwajów Warszawskich, która zawiera harmonogram inwestycji, przebieg trasy, lokalizację przystanku, organizację ruchu, wyniki analiz akustycznych oraz planowane technologie ograniczające hałas.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4611,7 +4559,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-13",
 "slug": "bittel-andrzej-interpelacja-nr-797",
-"updated": "2026-12-20T08:14:55",
+"updated": "2027-01-02T09:52:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_797_wersja_dost%C4%99pna.pdf/c857d1a5-beca-2cc8-6549-67e1a8ae7cb8?t=1791534916363",
 "pdf_pismo_nazwa": "inter_nr_797_wersja_dostępna.pdf",
@@ -4628,31 +4576,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 15 października 2026\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.40.2026.KKO\r\n\r\nPan\r\nAndrzej Bittel\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 797.\r\n\r\nSzanowny Panie,\r\nuszkodzone zabawki zostały zabezpieczone i nie stanowią zagrożenia dla użytkowników obiektu.\r\n\r\nAd. 1. Załączam skan zawartej umowy z 12 czerwca 2026 r. na naprawę i wymianę uszkodzonych\r\nurządzeń zabawowych.\r\n\r\nAd 2. Obecna umowa nie przewiduje wykonywania przeglądów placów zabaw. Ostatni przegląd placu\r\nzabaw został przeprowadzony w grudniu 2025 r.\r\n\r\nAd 3. Uszkodzenia zostaną naprawione do 16 października 2026 r.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n15 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałącznik:\r\n\r\n1. Umowa nr TAR-10/WIR/B/III/4/1/39/2026 z 12 czerwca 2026 r.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
 "rodzaj": "adres",
 "ulica": "Prałatowska",
 "numer": "6"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a086622cf4e5",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Prałatowska 6",
 "lat": 52.270672,
 "lon": 21.050763,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4664,7 +4601,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o natychmiastową interwencję na placu zabaw przy ul. Prałatowskiej 6, wskazując na uszkodzone elementy zagrażające bezpieczeństwu dzieci. Pyta o firmę odpowiedzialną za konserwację, daty ostatnich przeglądów oraz termin usunięcia uszkodzeń.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że uszkodzone zabawki zostały zabezpieczone. Załączono umowę na naprawę i wymianę urządzeń z 12 czerwca 2026 r. Ostatni przegląd placu przeprowadzono w grudniu 2025 r. Uszkodzenia zostaną naprawione do 16 października 2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4676,7 +4616,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "bittel-andrzej-interpelacja-nr-796",
-"updated": "2026-12-20T08:15:05",
+"updated": "2027-01-02T09:52:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_796_wersja_dost%C4%99pna.pdf/b6f1af3f-1656-cb40-ca78-3ce6b1b454c0?t=1791536161519",
 "pdf_pismo_nazwa": "inter_nr_796_wersja_dostępna.pdf",
@@ -4693,54 +4633,24 @@
 "tresc_odpowiedzi": "+\r\n\r\n(U\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 12 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.31.2026.Z2MA\r\n\r\nPan\r\nAndrzej Bittel\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 796.\r\n\r\nSzanowny Panie,\r\n\r\ndroga ekspresowa S8 jest drogą krajową — drogą najwyższej kategorii w Polsce. Ich zarządca —\r\nGeneralna Dyrekcja Dróg Krajowych i Autostrad — nie ma obowiązku konsultowania zmian organizacji\r\nruchu z Zarządem Dzielnicy Targówek m.st. Warszawy (dalej: Zarząd).\r\n\r\nZarząd nie jest organem właściwym do opiniowania organizacji ruchu na drogach tej kategorii.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 88 18.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n12 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
 "rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Rondo Legii Warszawa"
+"ulica": "S8"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "68053898b12c",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): S8"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Targówek"
-],
-"obszary": [
-"Targówek"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny pyta o stanowisko Zarządu Dzielnicy Targówek wobec nowej organizacji ruchu na drodze ekspresowej S8, w tym czy GDDKiA wnioskowała o opinię, czy Zarząd wydał opinię oraz czy sprawa została skierowana do Rady Dzielnicy.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że GDDKiA nie ma obowiązku konsultowania zmian organizacji ruchu na drogach krajowych z Zarządem Dzielnicy, gdyż Zarząd nie jest organem właściwym do opiniowania takich spraw.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4752,7 +4662,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "zielinski-norbert-interpelacja-nr-795",
-"updated": "2026-12-20T08:28:35",
+"updated": "2027-01-02T09:56:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_795_wersja_dost%C4%99pna.pdf/d5dab892-f9fa-2f8c-48c7-af073c62e64a?t=1790596112167",
 "pdf_pismo_nazwa": "inter_nr_795_wersja_dostępna.pdf",
@@ -4770,11 +4680,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Księdza Piotra Skargi",
+"ulica": "Piotra Skargi",
 "ulica2": "Świdnicka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "991932e77577",
 "lokalizacje": [
 {
@@ -4782,7 +4692,7 @@
 "lat": 52.270527,
 "lon": 21.044455,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4794,7 +4704,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy wnioskuje o namalowanie standardowego przejścia dla pieszych wraz z odpowiednim oznakowaniem pionowym na skrzyżowaniu ulic Piotra Skargi i Świdnickiej, wskazując na brak klasycznej „zebry” i zagrożenie dla bezpieczeństwa uczestników ruchu.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że przeprowadzone obserwacje nie wykazały konieczności wprowadzenia zmian w organizacji ruchu na wskazanym skrzyżowaniu. Urząd nie planuje wyznaczenia dodatkowego przejścia dla pieszych, ale zobowiązuje się do ponownej analizy w przypadku pojawienia się nowych okoliczności.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4806,7 +4719,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "zielinski-norbert-interpelacja-nr-799",
-"updated": "2026-12-20T08:28:26",
+"updated": "2027-01-02T09:56:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_794_wersja_dost%C4%99pna.pdf/a782e381-0e3b-7d86-0679-ba527b507421?t=1790576873739",
 "pdf_pismo_nazwa": "inter_nr_794_wersja_dostępna.pdf",
@@ -4818,55 +4731,31 @@
 "tresc": "*\r\n\r\n<>\r\n\r\nĘ” - Radny Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 38, 22 4438539\r\ntargowek.worQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 8 czerwca 2026 r.\r\n\r\nAndrzej Bittel Zarząd Dzielnicy Targówek\r\nbittel.andrzejQ© gmail.com m. st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\nMichała Jamińskiego\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nInterpelacja nr 74\r\n\r\ndotyczy: w sprawie weryfikacji sterowania ruchu na skrzyżowaniach ulic po zakończeniu\r\nbudowy metra na Targówku\r\n\r\nW związku z udzieloną odpowiedzią z dnia 7 lipca 2026 r. na moją interpelację w sprawie\r\nsterowania ruchem na skrzyżowaniu ulic Unickiej i Trockie\r\n\r\n(https://bip.warszawa.pl/web/targowek/-/bittel-andrzej-interpelacja-nr-712 ),\r\n\r\nw której została zawarta informacja, że obowiązujące programy sterowania sygnalizacją świetlną\r\npowstały na podstawie prognozy ruchu sporządzonej przed zakończeniem budowy drugiej linii\r\n\r\nmetra proszę o udzielenie odpowiedzi na pytania:\r\n\r\n1. dlaczego po zakończeniu budowy metra nie zostały przeprowadzone badania ruchu, tak\r\n\r\naby dostosować sterowanie sygnalizacją świetlną do rzeczywistej sytuacji ruchowej?\r\n\r\n2. jaki podmiot powinien wykonać lub zlecić takie badania, a następnie wystąpić lub\r\n\r\nzrealizować zmianę, jeśli byłaby konieczna?,\r\n\n\n3. w jakim czasie od zakończenia realizacji inwestycji budowy metra na Targówku powinny\r\nzostać zrealizowane zmiany na podstawie nowych założeń wynikających ze zmienionej\r\n\r\nsytuacji drogowej, a w konsekwencji dostosowane sterowanie do aktualnej sytuacji?\r\n\r\n4. czy oprócz skrzyżowania Unicka i Trocka, gdzie nie dostosowano do sterowania\r\nsygnalizacją świetlną do aktualnej sytuacji ruchowej występują jeszcze inne skrzyżowania,\r\n\r\nna których jest podobna sytuacja, proszę je wymienić?\r\n\r\n5. w przypadku odpowiedzi twierdzącej na punkt 4 proszę o udzielenie informacji kiedy\r\n\r\nzostaną podjęte czynności naprawcze oraz o podanie harmonogramu takich prac.\r\n\r\nDodatkowo, w tej samej odpowiedzi z dnia 7 lipca 2026 r. na moją wcześniejszą interpelację w\r\nsprawie sterowania sygnalizacją ruchu na skrzyżowaniu ulic Unickiej i Trockiej uzyskałem\r\ninformację, że:\r\n\r\n„Dalsze decyzje będą podejmowane później, w oparciu o zebrane dane, jak również w zależności\r\n\r\nod postępów w przygotowaniu inwestycji budowy ulicy Nowo-Trockiej.”\r\n\r\nProszę o rozwinięcie tego zdania poprzez wskazanie jakie decyzje będą podejmowane\r\npóźniej, to znaczy kiedy (daty), przez jaki podmiot oraz od jakich postępów w przygotowaniu\r\nbudowy ul Nowo-Trockiej są one uzależnione. Zwracam uwagę, że inwestycja budowy ulicy Nowo-\r\nTrockiej, której realizacja jest, w mojej ocenie, pozorowana przez Stołeczny Zarząd Rozbudowy\r\nMiasta przy milczącej akceptacji Prezydenta Miasta, nie posiada żadnego harmonogramu ani\r\nprzypisanych środków finansowych zabezpieczających jej faktyczną realizację w terenie. Od lat\r\ntoczą się przygotowania projektowe, niezwykle opornie, które nie przynoszą konkretu w postaci\r\n\r\ndokumentacji przygotowanej do rozpoczęcia procedur przetargowych.\r\n\r\nTermin na odpowiedź to 14 (słownie: czternaście) dni (art. 24 ust. 6 ustawy o samorządzie\r\n\r\ngminnym).\r\n\r\nZ poważaniem, Andrzej Bittel",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "8"
-},
-{
 "rodzaj": "skrzyzowanie",
 "ulica": "Unicka",
 "ulica2": "Trocka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Nowo-Trocka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f1abad6d2995",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Unicka / Trocka",
 "lat": 52.275236,
 "lon": 21.05569,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Trocka",
+"lat": 52.274752,
+"lon": 21.057275,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4878,7 +4767,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o powody braku badań ruchu i dostosowania sterowania sygnalizacją świetlną na skrzyżowaniach ulic po zakończeniu budowy metra na Targówku. Interesuje go, który podmiot powinien przeprowadzić badania i zrealizować ewentualne zmiany, a także termin ich wykonania. Pyta ponadto, czy istnieją inne skrzyżowania wymagające podobnych działań oraz o harmonogram prac naprawczych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek informuje, że badania ruchu i ewentualne dostosowania sterowania sygnalizacją świetlną są planowane po zakończeniu inwestycji budowy ulicy Nowo-Trockiej. Decyzje będą podejmowane w zależności od postępów w przygotowaniu tej inwestycji, jednak nie określono konkretnych terminów ani podmiotów odpowiedzialnych za realizację.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4890,7 +4782,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "zielinski-norbert-interpelacja-nr-793-1",
-"updated": "2026-12-20T08:29:41",
+"updated": "2027-01-02T09:57:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_793_wersja_dost%C4%99pna_dane_zanonimizowane.pdf/cc18a31b-4665-778a-3166-50e1473b64a0?t=1791564527601",
 "pdf_pismo_nazwa": "inter_nr_793_wersja_dostępna_dane_zanonimizowane.pdf",
@@ -4909,9 +4801,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Rusiecka"
+},
+{
+"rodzaj": "adres",
+"ulica": "Kolejarska",
+"numer": "38A"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "19995dae8026",
 "lokalizacje": [
 {
@@ -4919,7 +4816,14 @@
 "lat": 52.292325,
 "lon": 21.077244,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kolejarska 38A",
+"lat": 52.29275,
+"lon": 21.078197,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4931,7 +4835,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o stan nawierzchni ul. Rusieckiej, która ulega degradacji z powodu ruchu ciężkiego sprzętu budowlanego i dojazdów do magazynu. Wnioskuje o pilną naprawę dziur lub modernizację ulicy oraz o montaż oświetlenia na działce ewidencyjnej nr 9 z obrębu 4-09-08.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że montaż oświetlenia na wskazanej działce wymagałby przebudowy pasa drogowego, co nie jest możliwe technicznie i budżetowo. Dodatkowo działka ewidencyjna nr 9 z obrębu 4-09-08 pozostaje w nieuregulowanym statusie prawnym, pozostając we władaniu m.st. Warszawy, a właściciel nie został ustalony.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4943,7 +4850,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "zielinski-norbert-interpelacja-nr-792-1",
-"updated": "2026-12-20T08:29:49",
+"updated": "2027-01-02T09:58:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_792_wersja_dost%C4%99pna.pdf/e1d0435d-40cf-8ef0-6fc3-a3f448dfb485?t=1790328249383",
 "pdf_pismo_nazwa": "inter_nr_792_wersja_dostępna.pdf",
@@ -4961,18 +4868,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Targówek"
+"ulica": "Targówek",
+"nazwa": "Komisariat Policji Warszawa Targówek VI"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "53d26c49a346",
 "lokalizacje": [
 {
-"nazwa": "Warszawa Targówek",
-"lat": 52.264248,
-"lon": 21.05174,
+"nazwa": "Komisariat Policji Warszawa Targówek",
+"lat": 52.289124,
+"lon": 21.040082,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4984,7 +4892,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość dofinansowania zakupu oznakowanego pojazdu służbowego dla Komisariatu Policji Warszawa Targówek VI, wskazując na dotychczasowe wsparcie dla lokalnych służb mundurowych i potrzebę podnoszenia bezpieczeństwa dzielnicy.",
+"podsumowanie_odpowiedz": "Burmistrz podejmie starania o dofinansowanie zakupu radiowozu dla Komendy Rejonowej Policji Warszawa VI, jeśli zostaną wygospodarowane oszczędności w budżecie dzielnicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4996,7 +4907,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "zielinski-norbert-interpelacja-nr-791",
-"updated": "2026-12-20T08:29:57",
+"updated": "2027-01-02T09:58:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_791_wersja_dost%C4%99pna.pdf/fd5e017d-119f-3e08-3ef4-13be71b31365?t=1790329225040",
 "pdf_pismo_nazwa": "inter_nr_791_wersja_dostępna.pdf",
@@ -5013,55 +4924,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 1 października 2026\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.30.2026.PLA\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelacje nr 791.\r\n\r\nSzanowny Panie,\r\n\r\nUrząd Dzielnicy Targówek m.st. Warszawy współpracuje z Regionalnym Centrum Krwiodawstwa i\r\nKrwiolecznictwa w Warszawie w kwestii organizacji akcji ktwiodawstwa. Kolejna akcja została\r\nzaplanowana na 7 grudnia 2026 r. na parkingu przy Urzędzie.\r\n\r\nRegionalne Centrum Krwiodawstwa i Krwiolecznictwa w Warszawie nie jest zainteresowane\r\npołączeniem akcji krwiodawstwa z Dniem Dawcy Szpiku pod patronatem Fundacji DKMS.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n1 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "518a4c6f285f",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o zorganizowanie kolejnej akcji krwiodawstwa na Targówku w grudniu oraz połączenie jej z Dniem Dawcy Szpiku pod patronatem Fundacji DKMS.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że kolejna akcja krwiodawstwa zaplanowana jest na 7 grudnia 2026 r. na parkingu przy Urzędzie. Regionalne Centrum Krwiodawstwa i Krwiolecznictwa nie wyraziło zgody na połączenie akcji z Dniem Dawcy Szpiku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5073,7 +4955,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "zielinski-norbert-interpelacja-nr-790-1",
-"updated": "2026-12-20T08:30:09",
+"updated": "2027-01-02T09:58:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_790_wersja_dost%C4%99pna.pdf/392c912b-5b2c-ea50-2909-8f580cbc5fd0?t=1790328241549",
 "pdf_pismo_nazwa": "inter_nr_790_wersja_dostępna.pdf",
@@ -5089,7 +4971,7 @@
 "ulica": "Radzymińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fcac6d164e36",
 "lokalizacje": [
 {
@@ -5097,7 +4979,7 @@
 "lat": 52.278171,
 "lon": 21.067818,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5109,7 +4991,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań w celu ograniczenia nielegalnych wyścigów samochodowych i przekraczania prędkości na ul. Radzymińskiej, które utrudniają mieszkańcom spokój i bezpieczeństwo.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że problem jest monitorowany, a działania podejmowane są w ramach współpracy z policją i strażą miejską. Wprowadzono dodatkowe kontrole prędkości i patrolowanie newralgicznych odcinków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5121,7 +5006,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-06",
 "slug": "zielinski-norbert-interpelacja-nr-789-1",
-"updated": "2026-12-20T08:30:24",
+"updated": "2027-01-02T09:58:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_789_wersja_dost%C4%99pna.pdf/1587d38d-5106-bab4-1d6b-0190027db39a?t=1790325057396",
 "pdf_pismo_nazwa": "inter_nr_789_wersja_dostępna.pdf",
@@ -5138,31 +5023,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n(U\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 12 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.25.2026.KSI\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 789.\r\n\r\nSzanowny Panie,\r\nUrząd Dzielnicy Targówek m.st. Warszawy przeanalizuje możliwość rozbudowy i doposażenia placu\r\nzabaw z budżetu na 2027 r.\r\n\r\nSprawę poprawy bezpieczeństwa przekazałem do Stołecznego Centrum Bezpieczeństwa Urzędu m.st.\r\nWarszawy. Odpowiedź przekażę niezwłocznie po otrzymaniu.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n12 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
 "rodzaj": "skrzyzowanie",
 "ulica": "Potulicka",
 "ulica2": "Tużycka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ac7e7a1f5236",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Potulicka / Tużycka",
 "lat": 52.280393,
 "lon": 21.083075,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5174,7 +5048,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o możliwość objęcia terenu placu zabaw na rogu ul. Potulickiej i ul. Tużyckiej miejskim monitoringiem wizyjnym oraz o intensyfikację patroli służb porządkowych, w tym Straży Miejskiej i Policji, ze szczególnym uwzględnieniem godzin wieczornych. Prosi również o informację dotyczącą szansy rozbudowy i doposażenia placu zabaw.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Targówek przeanalizuje możliwość rozbudowy i doposażenia placu zabaw z budżetu na 2027 rok. Sprawę poprawy bezpieczeństwa przekazano do Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy, odpowiedź zostanie przekazana po jej otrzymaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5186,7 +5063,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "zielinski-norbert-interpelacja-nr-788-1",
-"updated": "2026-12-20T08:30:36",
+"updated": "2027-01-02T09:58:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_788_wersja_dost%C4%99pna.pdf/893d4dde-e624-46b1-8844-836f582a2049?t=1790328392013",
 "pdf_pismo_nazwa": "inter_nr_788_wersja_dostępna.pdf",
@@ -5203,69 +5080,44 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n%e Zastępczyni Burmistrza Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 22, 224438727\r\ntargowek.sekretariatQ©um.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 5 października 2026\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.34.2026.PLA\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 788.\r\n\r\nSzanowny Panie,\r\n\r\nprojekty rozbudowy Szkoły Podstawowej nr 84 im. Waleriana Łukasińskiego (dalej: Szkoła Podstawowa\r\nnr 84) oraz rozbudowy Szkoły Podstawowej nr 58 im. Tadeusza Gajcego (dalej: Szkoła Podstawowa nr\r\n58) uwzględniają wykonanie obiektów zbiorowej ochrony.\r\n\r\nW obu inwestycjach w nowoprojektowanych skrzydłach sportowych przewidziano realizację garaży\r\npodziemnych i pomieszczeń dostosowanych do wymogów zorganizowania miejsca doraźnego\r\nschronieniat.\r\n\r\nMiejsca doraźnego schronienia w Szkole Podstawowej nr 84 jest przewidziane dla ok. 370 osób, a w\r\nSzkole Podstawowej nr 58 — dla ok. 750 osób.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nDorota Kozielska\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Targówek\r\n\r\n5 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n1 Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z 9 lipca 2025 r. w sprawie warunków\r\norganizowania oraz wymagań, jakie powinny spełniać miejsca doraźnego schronienia (Dz. U. z 2025 r.\r\npoz. 932.)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
+"rodzaj": "obiekt",
+"ulica": "Żołnierska",
+"numer": "84",
+"nazwa": "Szkoła Podstawowa nr 84 im. Waleriana Łukasińskiego"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Kanadyjska Szkoła Podstawowa nr 84"
-},
-{
-"rodzaj": "obiekt",
+"ulica": "Żołnierska",
+"numer": "58",
 "nazwa": "Szkoła Podstawowa nr 58 im. Tadeusza Gajcego"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "49d1b2e6e823",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Kanadyjska Szkoła Podstawowa nr 84",
 "lat": 52.191645,
 "lon": 20.998748,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Szkoła Podstawowa nr 58 im. Tadeusza Gajcego",
 "lat": 52.267585,
 "lon": 21.068279,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -5275,7 +5127,10 @@
 "obszary": [
 "Mokotów",
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy w dokumentacji projektowej rozbudowy Szkoły Podstawowej nr 84 i Szkoły Podstawowej nr 58 przewidziano budowę obiektów zbiorowej ochrony dla uczniów i mieszkańców. Interesuje go także możliwość wprowadzenia zmian w projektach w przypadku braku takich zapisów.",
+"podsumowanie_odpowiedz": "Projekty obu szkół uwzględniają wykonanie obiektów zbiorowej ochrony. W nowoprojektowanych skrzydłach sportowych przewidziano pomieszczenia dostosowane do wymogów zorganizowania miejsc doraźnego schronienia dla około 370 osób w Szkole Podstawowej nr 84 oraz około 750 osób w Szkole Podstawowej nr 58.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5287,7 +5142,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "zielinski-norbert-interpelacja-nr-787-1",
-"updated": "2026-12-20T08:30:44",
+"updated": "2027-01-02T09:58:29+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_787_wersja_dost%C4%99pna.pdf/329cd22b-fb3f-17b6-3d25-c17a3ce3327b?t=1790329263280",
 "pdf_pismo_nazwa": "inter_nr_787_wersja_dostępna.pdf",
@@ -5304,55 +5159,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n(U\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 23 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.33.2026.KKO\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 787.\r\n\r\nSzanowny Panie,\r\nzałączam pismo Lasów Miejskich - Warszawa - odpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targówek.wokQum.warszawa.pl,\r\ntelefon: 22 443 88 18.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n23 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f48d9c38b7f7",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań, w tym odłowu dzików, ze względu na zwiększające się zagrożenie dla mieszkańców, dzieci, zwierząt domowych oraz szkody w infrastrukturze i zieleni miejskiej.",
+"podsumowanie_odpowiedz": "Urząd przekazał odpowiedź z Lasów Miejskich - Warszawa, która prowadzi sprawę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5364,7 +5190,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "wojszcz-joanna-interpelacja-nr-786-1",
-"updated": "2026-12-20T08:38:18",
+"updated": "2027-01-02T09:59:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_786_wersja_dost%C4%99pna.pdf/6f951fb4-6f1b-90f7-ec85-b0b891957c2a?t=1790148794820",
 "pdf_pismo_nazwa": "inter_nr_786_wersja_dostępna.pdf",
@@ -5382,53 +5208,36 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
+"ulica": "Żuromińska",
+"numer": "12"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Targowa"
+"rodzaj": "obiekt",
+"ulica": "Żuromińska",
+"nazwa": "plac zabaw"
 },
 {
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "23"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Zabawna"
+"rodzaj": "obiekt",
+"ulica": "Żuromińska",
+"nazwa": "boisko sportowe"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "aeb9c9481c62",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
+"nazwa": "Żuromińska 12",
+"lat": 52.288567,
+"lon": 21.04615,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
+"nazwa": "Żuromińska",
+"lat": 52.287234,
+"lon": 21.044237,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5440,7 +5249,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy wnioskuje o ponowne przeanalizowanie stanu faktycznego i podstaw prawnych przemawiających za przeniesieniem istniejącej altany śmietnikowej użytkowanej przez Wspólnotę Mieszkaniową Żuromińska 12, wskazując na konieczność usunięcia „dzikiego wysypiska” wokół niej oraz zagrożenia sanitarne i epidemiologiczne.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał odpowiedź Zakładu Gospodarowania Nieruchomościami dołączoną do pisma.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5452,7 +5264,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-03",
 "slug": "borczynska-marta-interpelacja-nr-785",
-"updated": "2026-12-20T08:44:12",
+"updated": "2027-01-02T09:59:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_785_wersja_dost%C4%99pna.pdf/3ff03870-f97e-721d-9bcd-0e0faf95b2f5?t=1796313453807",
 "pdf_pismo_nazwa": "inter_nr_785_wersja_dostępna.pdf",
@@ -5469,55 +5281,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 3 grudnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.22.2026.KKO\r\n\r\nPani\r\nMarta Borczyńska\r\nRadna Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 785.\r\n\r\nSzanowna Pani,\r\nad 1-4 i 7. Załączam pismo Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy (dalej: SCB)\r\n— odpowiedź na interpelację.\r\n\r\nAd 5. Stan techniczny tych obiektów ocenia Powiatowy Inspektorat Nadzoru Budowlanego (dalej:\r\nPINB). Zarząd Dzielnicy Targówek m.st. Warszawy (dalej: Zarząd) otrzymuje od SCB informacje o stanie\r\ntechnicznym obiektów. Protokoły z ekspertyzy stanu technicznego zatwierdza PINB i Komenda Miejska\r\nPaństwowej Straży Pożarnej.\r\n\r\nAd 6. Zarząd planuje działania informacyjne skierowane do mieszkańców dotyczące miejsc schronienia\r\noraz zasad korzystania z nich. W grudniu br. będą prowadzone szkolenia z zakresu ochrony ludności i\r\nobrony cywilnej, na których poruszony będzie temat miejsc schronienia. Informacja w tej sprawie\r\npojawi się niedługo na stronie internetowej Urzędu Dzielnicy Targówek m.st. Warszawy.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl\r\ntel.: 22 443 88 18.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n3 grudnia 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałącznik:\r\n\r\n1. Pismo SCB (CB-WIII-OL.5520.70.2026.EBA).",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "21"
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "89e451caba6a",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna pyta o aktualność mapy schronów na stronie schrony.straz.gov.pl, klasyfikację obiektów wymienionych na tej mapie, ich stan techniczny, gotowość do użytku oraz dostępność w sytuacji zagrożenia. Pyta także o plany modernizacji, remontów lub rozbudowy infrastruktury ochronnej oraz o prowadzone lub planowane działania informacyjne dla mieszkańców dotyczące miejsc schronienia.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Stołecznego Centrum Bezpieczeństwa na pytania dotyczące aktualności mapy, klasyfikacji i stanu technicznego obiektów. Stan techniczny oceniany jest przez Powiatowy Inspektorat Nadzoru Budowlanego. Zarząd planuje działania informacyjne, w tym szkolenia w grudniu, których efekty będą opublikowane na stronie internetowej Urzędu Dzielnicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5529,7 +5312,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "borczynska-marta-interpelacja-nr-784",
-"updated": "2026-12-20T08:44:20",
+"updated": "2027-01-02T09:59:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_784.pdf/9ba9802e-7d3d-ccfe-d829-fae2ec93dd67?t=1790161390638",
 "pdf_pismo_nazwa": "inter_nr_784.pdf",
@@ -5546,55 +5329,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 1 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.23.2026.PLA\r\n\r\nPani\r\nMarta Borczyńska\r\nRadna Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 784.\r\n\r\nSzanowna Pani,\r\n\r\nad 1. W ostatnich 12 miesiącach do Urzędu Dzielnicy Targówek m.st Warszawy wpłynęły cztery\r\nzgłoszenia związane z obecnością dzików na terenie Targówka. Dwa zgłoszenia dotyczyły miejsc\r\nbytowania dzików i dwa odnosiły się do sytuacji stwarzających zagrożenie dla mieszkańców.\r\n\r\nWszystkie zgłoszenia niezwłocznie przekazano do Lasów Miejskich —- Warszawa (dalej: Lasy Miejskie).\r\nLasy Miejskie są jednostką odpowiedzialną za monitorowanie populacji dzików, podejmowanie\r\ninterwencji, realizację odstrzałów, odłowów oraz innych działań redukcyjnych i prewencyjnych.\r\n\r\nAd 2-5. Sprawę przekazałem do Lasów Miejskich. Odpowiedź przekażę niezwłocznie po otrzymaniu.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n1 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "21"
+"rodzaj": "dzielnica",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "02845a3a5be8",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Targówek pyta o zagrożenia związane z obecnością dzików na terenie dzielnicy, w tym o liczbę zgłoszeń dotyczących niebezpiecznych sytuacji w ostatnich 12 miesiącach, prowadzony monitoring, interwencje służb miejskich oraz działania redukcyjne i prewencyjne.",
+"podsumowanie_odpowiedz": "Urzędowi Dzielnicy Targówek wpłynęły cztery zgłoszenia dotyczące dzików w ostatnim roku, w tym dwa dotyczące miejsc bytowania i dwa zagrożeń dla mieszkańców. Wszystkie zgłoszenia przekazano do Lasów Miejskich — Warszawa, które są odpowiedzialne za monitoring, interwencje i działania redukcyjne. Odpowiedź w sprawie działań prewencyjnych i interwencji zostanie przekazana po otrzymaniu informacji z Lasów Miejskich.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5606,7 +5360,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "dabrowski-andrzej-interpelacja-nr-783-1",
-"updated": "2026-12-20T08:48:05",
+"updated": "2027-01-02T10:01:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_783.pdf/df425df6-e8ba-d42c-ea33-1699bba5dfb9?t=1790597391460",
 "pdf_pismo_nazwa": "inter_nr_783.pdf",
@@ -5623,7 +5377,7 @@
 "numer": "4"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1924e6b166dd",
 "lokalizacje": [
 {
@@ -5631,7 +5385,7 @@
 "lat": 52.287591,
 "lon": 21.041126,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5643,7 +5397,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o brak dostępu dla osób niepełnosprawnych poruszających się na wózkach inwalidzkich do zakładów usługowych na piętrze pawilonu przy ul. Chodeckiej 4. Winda w budynku działa jedynie w godzinach funkcjonowania Spółdzielczego Domu Kultury, co uniemożliwia korzystanie z usług na wyższych kondygnacjach.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek informuje, że winda w pawilonie przy ul. Chodeckiej 4 została zaprojektowana jako element obsługi Spółdzielczego Domu Kultury i nie jest dostępna poza jego godzinami pracy. Problem został przekazany do właściciela budynku w celu rozważenia modernizacji lub dostosowania windy do potrzeb osób niepełnosprawnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5655,7 +5412,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "grupa-radnych-interpelacja-nr-782",
-"updated": "2026-12-20T09:07:43",
+"updated": "2027-01-02T10:09:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_782_wersja_dost%C4%99pna.pdf/44a2644c-9a65-0718-affd-74772382099c?t=1789459524533",
 "pdf_pismo_nazwa": "inter_nr_782_wersja_dostępna.pdf",
@@ -5672,55 +5429,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n%e Zastępczyni Burmistrza Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 22, 224438727\r\ntargowek.sekretariatQ©um.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 2 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.20.2026.PLA\r\n\r\nPaństwo\r\n\r\nMarta Borczyńska\r\n\r\nAndrzej Bittel\r\n\r\nRadni Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 782.\r\n\r\nSzanowni Państwo,\r\nzałączam pismo Ośrodka Pomocy Społecznej Dzielnicy Targówek m.st Warszawy — odpowiedź na\r\ninterpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nDorota Kozielska\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Targówek\r\n\r\n2 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "14"
+"rodzaj": "dzielnica",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f3291dcc9515",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radni Dzielnicy Targówek zwracają się z prośbą o przedstawienie statystyk dotyczących procedury Niebieskiej Karty w placówkach oświatowych na terenie dzielnicy. Interesuje ich liczba prowadzonych procedur, liczba objętych nimi uczniów i rodziców/opiekunów oraz zestawienie procedur wszczętych w latach 2023–2026 z podziałem na inicjatora, typ placówki i podmiot objęty procedurą.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Targówek przekazuje odpowiedź na interpelację do Ośrodka Pomocy Społecznej Dzielnicy Targówek, który prowadzi sprawę. Kontakt do Wydziału Organizacji i Kadr Dzielnicy Targówek udostępniono w odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5732,7 +5460,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "grupa-radnych-interpelacja-nr-781",
-"updated": "2026-12-20T09:07:52",
+"updated": "2027-01-02T10:09:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_781_wersja_dost%C4%99pna.pdf/56b4b694-92ea-c16d-be4d-823cf32a2a01?t=1789459524811",
 "pdf_pismo_nazwa": "inter_nr_781_wersja_dostępna.pdf",
@@ -5754,7 +5482,7 @@
 "numer": "3"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d8ec29d59d3d",
 "lokalizacje": [
 {
@@ -5762,7 +5490,7 @@
 "lat": 52.268673,
 "lon": 21.048258,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5774,7 +5502,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radni Dzielnicy zwracają się z prośbą o podjęcie działań w celu utrzymania zieleni przy ul. Węgrowskiej 3, w tym o wyjaśnienie, dlaczego od stycznia 2026 roku nie rozpisano przetargu na prace pielęgnacyjne. Zwracają uwagę na brak opinii dendrologicznej i ornitologicznej dotyczącej krzewów przy placu zabaw oraz konieczność przeprowadzenia kontroli bezpieczeństwa.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazał odpowiedź Zakładu Gospodarowania Nieruchomościami, który prowadzi sprawę. Kontakt do prowadzącego: Wydział Organizacji i Kadr dla Dzielnicy Targówek, telefon 22 443 87 42.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5786,7 +5517,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "grupa-radnych-interpelacja-nr-780",
-"updated": "2026-12-20T09:08:00",
+"updated": "2027-01-02T10:09:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_780_wersja_dost%C4%99pna.pdf/29abf29e-0915-3799-2d45-752368cf8db0?t=1789459525110",
 "pdf_pismo_nazwa": "inter_nr_780_wersja_dostępna.pdf",
@@ -5806,9 +5537,14 @@
 "rodzaj": "adres",
 "ulica": "Węgrowska",
 "numer": "3"
+},
+{
+"rodzaj": "adres",
+"ulica": "Węgrowska",
+"numer": "5"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "970f341e3ae2",
 "lokalizacje": [
 {
@@ -5816,7 +5552,14 @@
 "lat": 52.268673,
 "lon": 21.048258,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Węgrowska 5",
+"lat": 52.268993,
+"lon": 21.047524,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5828,7 +5571,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna i radny dzielnicy zwracają się z prośbą o przeprowadzenie pilnej kontroli stanu technicznego placów zabaw przy ul. Węgrowskiej 3 i 5 oraz podjęcie działań doraźnych ze względu na zniszczone urządzenia, uszkodzone ogrodzenie, zaniedbany teren i zalegające śmieci, które stwarzają zagrożenie dla bezpieczeństwa dzieci.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie w tej sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5840,7 +5586,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "zielinski-norbert-interpelacja-nr-779",
-"updated": "2026-12-20T09:11:21",
+"updated": "2027-01-02T10:09:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_779_wersja_dost%C4%99pna.pdf/3e77e822-bee8-2349-72d9-ad67231dd0ec?t=1789392160605",
 "pdf_pismo_nazwa": "inter_nr_779_wersja_dostępna.pdf",
@@ -5857,19 +5603,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n(U\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 29 września 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.17.2026.MSL\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 779.\r\n\r\nSzanowny Panie,\r\nzlecono uporządkowanie zaśmieconego terenu przy ul. Tużyckiej.\r\n\r\nZałączam pismo Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy — odpowiedź na\r\ninterpelację w zakresie zwiększenia patroli Straży Miejskiej lub Policji na ul. Tużyckiej.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałącznik:\r\n\r\n1. Pismo SCB z 21 września 2026 r. (znak sprawy: WEW/7814/2026/CB-WII-D1).",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Tużycka"
+"rodzaj": "skrzyzowanie",
+"ulica": "Tużycka",
+"ulica2": "Agatowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "06ddad12e95e",
 "lokalizacje": [
 {
-"nazwa": "Tużycka",
-"lat": 52.281527,
-"lon": 21.077563,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Tużycka / Agatowa",
+"lat": 52.281335,
+"lon": 21.077385,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5881,7 +5628,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o interwencję w sprawie zalegających śmieci na ul. Tużyckiej, w rejonie łącznika z ul. Agatową, oraz o zwiększenie patroli Straży Miejskiej lub Policji w piątki i soboty wieczorami.",
+"podsumowanie_odpowiedz": "Zlecono uporządkowanie zaśmieconego terenu. Do sprawy dołączono odpowiedź Stołecznego Centrum Bezpieczeństwa dotyczącą patroli.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5893,7 +5643,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "szajkowski-bartosz-interpelacja-nr-778",
-"updated": "2026-12-20T09:11:38",
+"updated": "2027-01-02T10:09:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_778.pdf/f6225604-1c1f-4a20-2c21-f33373baa20c?t=1790594911786",
 "pdf_pismo_nazwa": "inter_nr_778.pdf",
@@ -5910,30 +5660,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 26 września 2026\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.15.2026.MSL\r\n\r\nPan\r\nBartosz Szajkowski\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 778.\r\n\r\nSzanowny Panie,\r\nzałączam pismo Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek m.st. Warszawy —\r\nodpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n26 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Targówek"
+"rodzaj": "adres",
+"ulica": "św. Wincentego",
+"numer": "46"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b57b6a6aad43",
 "lokalizacje": [
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Targówek",
-"lat": 52.291178,
-"lon": 21.049301,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Świętego Wincentego 46",
+"lat": 52.272683,
+"lon": 21.043025,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5941,13 +5681,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
 "Targówek"
 ],
 "obszary": [
-"Śródmieście",
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek zwraca się z prośbą o podjęcie działań w związku z pogarszającym się bezpieczeństwem przy ul. św. Wincentego 46. Mieszkańcy zgłaszają liczne akty wandalizmu, napaści oraz słabe oświetlenie terenu. Wnioskuje o sprawdzenie znajomości sytuacji przez administrację i Policję, objęcie terenu monitoringiem, przeprowadzenie wizji lokalnej, poprawę oświetlenia oraz konsultacje z organami porządkowymi.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie w tej sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5959,7 +5700,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "golec-grzegorz-interpelacja-nr-777",
-"updated": "2026-12-20T09:14:39",
+"updated": "2027-01-02T10:09:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_777_wersja_dost%C4%99pna.pdf/884efdaa-6bf6-7b59-9890-b826d8b9d7ac?t=1789380279663",
 "pdf_pismo_nazwa": "inter_nr_777_wersja_dostępna.pdf",
@@ -5977,30 +5718,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
+"ulica": "Rembielińska",
+"numer": "15"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8d4139d9efef",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
+"nazwa": "Rembielińska 15",
+"lat": 52.291005,
+"lon": 21.0277,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6012,7 +5742,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualny etap procedowania wniosku złożonego w grudniu 2025 roku przez Wspólnotę Mieszkaniową Rembielińska 15 dotyczącego dzierżawy terenu pod altanę na odpady segregowane oraz gabarytowe, a także o przyczyny opóźnienia i termin wydania decyzji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazuje sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie. Sprawę prowadzi Wydział Organizacji i Kadr dla Dzielnicy Targówek, kontakt: targowek.wok@um.warszawa.pl, tel. 22 443 87 42.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6024,7 +5757,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "borczynska-marta-interpelacja-nr-776",
-"updated": "2026-12-20T09:29:01",
+"updated": "2027-01-02T10:14:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_776_wersja_dost%C4%99pna.pdf/4cf815d8-780c-2d2b-b678-4c80de8383ec?t=1789021742377",
 "pdf_pismo_nazwa": "inter_nr_776_wersja_dostępna.pdf",
@@ -6042,10 +5775,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Aleksandra Kowalskiego"
+"ulica": "Kowalskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0d69a1f37662",
 "lokalizacje": [
 {
@@ -6053,7 +5786,7 @@
 "lat": 52.297272,
 "lon": 21.050435,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6065,7 +5798,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o podjęcie działań w celu oczyszczenia chodnika przy ul. Kowalskiego, który zarasta chwastami i krzakami. Do pisma dołączono zdjęcie dokumentujące stan.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek informuje, że uporządkowanie pasa drogowego ul. Kowalskiego zaplanowano na październik 2026 roku w ramach akcji jesiennego sprzątania ulic. Dodatkowo przypomina, że utrzymanie chodników bezpośrednio przylegających do posesji leży po stronie właścicieli lub władających posesjami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6077,7 +5813,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "krasa-edyta-interpelacja-nr-775",
-"updated": "2026-12-20T09:27:15",
+"updated": "2027-01-02T10:13:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_775_wersja_dost%C4%99pna.pdf/ee02a4be-f16d-80cd-0000-7d0a2e474dc5?t=1789021707721",
 "pdf_pismo_nazwa": "inter_nr_775_wersja_dostępna.pdf",
@@ -6095,42 +5831,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "09"
+"ulica": "św. Wincentego",
+"numer": "87"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "29a448ad48cc",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
+"nazwa": "Świętego Wincentego 87",
+"lat": 52.288119,
+"lon": 21.047283,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6142,7 +5855,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o uprzątnięcie zalegających odpadów przy ulicy św. Wincentego 87, które stanowią zagrożenie pożarowe i sanitarne.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6154,7 +5870,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "zielinski-norbert-interpelacja-nr-774",
-"updated": "2026-12-20T09:23:38",
+"updated": "2027-01-02T10:13:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_774_wersja_dost%C4%99pna.pdf/1f4d1836-6be0-c43b-9829-6aacc42b9ae5?t=1789021652671",
 "pdf_pismo_nazwa": "inter_nr_774_wersja_dostępna.pdf",
@@ -6175,7 +5891,7 @@
 "ulica": "Remontowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4c422fe95eda",
 "lokalizacje": [
 {
@@ -6183,7 +5899,7 @@
 "lat": 52.281882,
 "lon": 21.066945,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6197,7 +5913,10 @@
 "obszary": [
 "Praga-Północ",
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o uporządkowanie terenu ul. Remontowej na Zaciszu, gdzie regularnie gromadzą się zalegające śmieci. Wnioskuje o montaż monitoringu miejskiego oraz częstsze kontrole patrolowe Straży Miejskiej lub Policji.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że usunięcie zanieczyszczeń w pasie drogowym ul. Remontowej zostanie wykonane do końca września 2026 r. Wydział Infrastruktury zwróci się do Straży Miejskiej oraz Policji o objęcie rejonu szczególnym nadzorem prewencyjnym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6209,7 +5928,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "golec-grzegorz-interpelacja-nr-773",
-"updated": "2026-12-20T09:31:16",
+"updated": "2027-01-02T10:14:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_773_wersja_dost%C4%99pna.pdf/855e85bd-04be-5867-dd8b-4e7107a84d63?t=1789021628381",
 "pdf_pismo_nazwa": "inter_nr_773_wersja_dostępna.pdf",
@@ -6226,69 +5945,40 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 1/ września 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.6.2026.MSL\r\n\r\nPan\r\nGrzegorz Golec\r\nRadny Dzielnicy Targówek m.st Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 773.\r\n\r\nSzanowny Panie,\r\nad 1. Po otrzymaniu zgłoszenia o obecności dzików każdorazowo występujemy do jednostki\r\nodpowiedzialnej za dzikie zwierzęta: Lasy Miejskie — Warszawa (dalej: Lasy Miejskie).\r\n\r\nAd 2, 5i6. Jednostką odpowiedzialną za działania dotyczące dzików na terenie m.st. Warszawy jest\r\njednostka: Lasy Miejskie.\r\n\r\nAd 3i4. Z informacji przekazanych z jednostki Lasy Miejskie wynika, że realizowana jest decyzja nr\r\n103/05/2026 Prezydenta m.st. Warszawy z dnia 20 marca 2026 r. o odłowie z uśmierceniem do 400\r\ndzików w terminie do 31 marca 2027 r. oraz odstrzale redukcyjnym do 100 dzików w terminie do 31\r\ngrudnia 2026 r. Jednostka za pośrednictwem swoich pracowników prowadzi na bieżąco monitoring\r\nzgłaszanych obszarów.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 88 18.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n17 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "07"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Krakusa"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Rzepichy"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b84427d79329",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Krakusa",
 "lat": 52.289519,
 "lon": 21.017222,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Rzepichy",
 "lat": 52.301673,
 "lon": 21.045406,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -6296,7 +5986,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek zwraca się z interpelacją dotyczącą narastającego problemu obecności dzików na terenach zamieszkałych, w tym szkód w zieleni miejskiej i zagrożenia bezpieczeństwa mieszkańców. Pyta o dotychczasowe działania Urzędu Dzielnicy, współpracę z wyspecjalizowanymi służbami oraz planowane działania prewencyjne i terminy ich wdrożenia.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek informuje, że w przypadku zgłoszeń o obecności dzików Urząd występuje do Lasów Miejskich — Warszawa, jako jednostki odpowiedzialnej za te sprawy. Zgodnie z decyzją Prezydenta m.st. Warszawy prowadzony jest odłów z uśmierceniem do 400 dzików do marca 2027 roku oraz odstrzał redukcyjny do 100 dzików do grudnia 2026 roku. Lasy Miejskie prowadzą monitoring zgłaszanych obszarów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6308,7 +6001,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "zielinski-norbert-interpelacja-nr-772",
-"updated": "2026-12-20T09:38:06",
+"updated": "2027-01-02T10:18:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_772_wersja_dost%C4%99pna_dane_zanonimizowane.pdf/02f1c05e-367d-8147-c096-f40da2d82295?t=1793889629701",
 "pdf_pismo_nazwa": "inter_nr_772_wersja_dostępna_dane_zanonimizowane.pdf",
@@ -6329,7 +6022,7 @@
 "ulica": "Lusińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e9a4072fb4e4",
 "lokalizacje": [
 {
@@ -6337,7 +6030,7 @@
 "lat": 52.275626,
 "lon": 21.049604,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6349,7 +6042,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny niedawnego usunięcia drzew przy ul. Lusińskiej, o ewentualną zgodę urzędu na wycinkę oraz o planowane nasadzenia zastępcze.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że dla terenu nie wydano zgody na usunięcie drzew ani nie nałożono obowiązku nasadzeń zastępczych. Zostanie przeprowadzona kontrola w związku ze zgłoszeniem wycięcia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6361,7 +6057,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "zielinski-norbert-interpelacja-nr-771",
-"updated": "2026-12-20T09:38:15",
+"updated": "2027-01-02T10:18:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_771_wersja_dost%C4%99pna.pdf/7993536f-8d4f-395a-53a5-7e11756f2797?t=1788763680585",
 "pdf_pismo_nazwa": "inter_nr_771_wersja_dostępna.pdf",
@@ -6379,10 +6075,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 377 im. mjr. Henryka Dobrzańskiego \"Hubala\""
+"ulica": "ul. L. Kondratowicza",
+"numer": "20",
+"nazwa": "Szkoła Podstawowa nr 377 im. majora H. Dobrzańskiego \"Hubala\""
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4e8095f7b0b4",
 "lokalizacje": [
 {
@@ -6390,7 +6088,7 @@
 "lat": 52.274467,
 "lon": 21.060807,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6402,7 +6100,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o remont i przebudowę chodnika prowadzącego do Szkoły Podstawowej nr 377, którego nawierzchnia uległa zużyciu i stwarza zagrożenie dla pieszych, zwłaszcza dzieci i osób starszych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że remont części chodnika przy wejściu do szkoły planowany jest na 2026 rok, natomiast remont ciągu pieszego na dz. ewid. nr 63 z obrębu 4-10-03 przewidziany jest na 2027 rok.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6414,7 +6115,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "zielinski-norbert-interpelacja-nr-770",
-"updated": "2026-12-20T09:38:24",
+"updated": "2027-01-02T10:18:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/zapyt_nr_770_wersja_dost%C4%99pna.pdf/8f067821-3d3f-bdde-f2e4-7e066a7d21c2?t=1788762406880",
 "pdf_pismo_nazwa": "zapyt_nr_770_wersja_dostępna.pdf",
@@ -6436,7 +6137,7 @@
 "numer": "26"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6163e451b41a",
 "lokalizacje": [
 {
@@ -6444,7 +6145,7 @@
 "lat": 52.275731,
 "lon": 21.049775,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6456,7 +6157,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o powody utworzenia parkingu na działce przy ul. Lusińskiej 26, jego status prawny, ewentualne dzierżawę lub najem terenu, tryb zawarcia umowy, stawki opłat oraz wymagane zgody i pozwolenia na jego funkcjonowanie.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź w sprawie do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi sprawę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6468,7 +6172,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "zielinski-norbert-interpelacja-nr-769",
-"updated": "2026-12-20T09:54:44",
+"updated": "2027-01-02T10:22:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_769_wersja_dost%C4%99pna.pdf/a2d9dd65-5278-1a56-8e41-3e3acbba400f?t=1788352072116",
 "pdf_pismo_nazwa": "inter_nr_769_wersja_dostępna.pdf",
@@ -6486,11 +6190,15 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
+"ulica": "Kondratowicza",
 "numer": "4a"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kondratowicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0ac0d8062dd9",
 "lokalizacje": [
 {
@@ -6498,7 +6206,14 @@
 "lat": 52.292732,
 "lon": 21.032054,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ludwika Kondratowicza",
+"lat": 52.292239,
+"lon": 21.044268,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6510,7 +6225,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o legalność usytuowania budek handlowych (z pieczywem, warzywami i mięsem) przy ul. Kondratowicza 4a, dewastację zieleni oraz utrudnienia w ruchu pieszym i samochodowym. Interesuje go, na jakiej podstawie prawnej obiekty zostały postawione i czy właściciele posiadają wymagane zgody.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że punkt z pieczywem znajduje się na terenie należącym do Spółdzielni Mieszkaniowej „Bródno”, która potwierdziła legalność jego usytuowania. Punkty z warzywami i mięsem znajdują się na terenie prywatnym. Sprawa zajęcia pasa drogowego została przekazana do Zarządu Dróg Miejskich, odpowiedź zostanie przekazana niezwłocznie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6522,7 +6240,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "zielinski-norbert-interpelacja-nr-768",
-"updated": "2026-12-20T09:54:53",
+"updated": "2027-01-02T10:22:29+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_768_wersja_dost%C4%99pna.pdf/9a8dcadc-ed42-8792-5328-9712e9ad6f20?t=1788352065953",
 "pdf_pismo_nazwa": "inter_nr_768_wersja_dostępna.pdf",
@@ -6543,7 +6261,7 @@
 "ulica": "Bajeczna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "555119efb3d6",
 "lokalizacje": [
 {
@@ -6551,7 +6269,7 @@
 "lat": 52.281387,
 "lon": 21.072336,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6563,7 +6281,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość zlecenia frezowania ul. Bajecznej ze względu na zły stan techniczny nawierzchni, w tym popękania, zniekształcenia profilu, wybrzuszenia i zapadnięcia, oraz wnioskuje o rozważenie remontu chodnika z uwagi na ubytki i wybrzuszenia.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że na odcinku od ul. Tużyckiej do ul. Tarnogórskiej stwierdzono zapadnięcia, zadolenia i spęknięcia, które nie wymagają natychmiastowego remontu. Uszkodzenia chodnika nie zagrażają bezpieczeństwu ruchu pieszego. Remont nawierzchni zaplanowano w ramach prac konserwacyjnych do końca III kwartału 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6575,7 +6296,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "zielinski-norbert-interpelacja-nr-767",
-"updated": "2026-12-20T09:55:03",
+"updated": "2027-01-02T10:22:39+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_767_wersja_dost%C4%99pna.pdf/b8b82c6c-3e51-4415-36bd-6c45908ee7a8?t=1788352060219",
 "pdf_pismo_nazwa": "inter_nr_767_wersja_dostępna.pdf",
@@ -6596,7 +6317,7 @@
 "ulica": "Gościeradowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3d784086b8d2",
 "lokalizacje": [
 {
@@ -6604,7 +6325,7 @@
 "lat": 52.272791,
 "lon": 21.044424,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6616,7 +6337,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przeprowadzenie prac naprawczych nawierzchni ul. Gościeradowskiej ze względu na liczne ubytki stwarzające zagrożenie dla bezpieczeństwa ruchu drogowego.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że nie stwierdzono ubytków na odcinkach objętych wizją lokalną. Ulica Gościeradowska na odcinku od ul. Borzymowskiej do ul. Kołowej została wpisana do programu \"Droga na szóstkę\" z planowaną całkowitą przebudową pasa drogowego, w tym wprowadzeniem ruchu jednokierunkowego. Naprawa pozostałego odcinka jest realizowana w ramach innego zadania, które koliduje z przebudową wodociągu przez MPWiK – prace naprawcze zostaną podjęte po zakończeniu inwestycji wodociągowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -6628,7 +6352,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "waszczak-marek-zapytanie-nr-766",
-"updated": "2026-12-20T10:16:58",
+"updated": "2027-01-02T10:31:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/zap_nr_766_wersja_dost%C4%99pna.pdf/b6a65138-8c9f-ab4e-284d-b2ed0ed8371e?t=1787656168196",
 "pdf_pismo_nazwa": "zap_nr_766_wersja_dostępna.pdf",
@@ -6645,55 +6369,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 10 września 2026\r\n\r\nUD-X-WOK-OR.0003.5.2026.MSL\r\n\r\nPan\r\nMarek Waszczak\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na zapytanie nr 766.\r\n\r\nSzanowny Panie,\r\nzałączam tabele przygotowane zgodnie z dyspozycjami wskazanymi w zapytaniu.\r\n\r\nW tabelach nie uwzględniono budynków inżynieryjnych, tj. stacji trafo i budynków hydroforni, które nie\r\nzostały nadbudowane i nie są wykorzystywane na cele handlowe lub usługowe.\r\n\r\nBudynki przy ul. H. Junkiewicz 6 i św. Hieronima są posadowione częściowo na terenach stanowiących\r\nprzedmiot użytkowania wieczystego, lecz w przeważającej części stoją na gruntach, do których\r\nspółdzielniom nie przysługuje prawo użytkowania wieczystego. Budynki te wymieniono w tabelach\r\ndwukrotnie.\r\n\r\nBudynek przy ul. Skrajnej stoi na gruntach, do których prawo użytkowania wieczystego zostało\r\nustanowione dwoma aktami notarialnymi. Później terminy trwania użytkowania wieczystego zostały\r\nujednolicone.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n10 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\nZałącznik:\r\n\r\n1. Wykaz budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Targówek\r\nm.st. Warszawy (bezumowne korzystanie, dzierżawa i użytkowanie wieczyste).",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
+"rodzaj": "dzielnica",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b9b61012c179",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zestawienie budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Targówek, które znajdują się na gruntach miasta bez tytułu prawnego, na użytkowaniu wieczystym oraz w dzierżawie. Prosi o podanie adresów, nazw spółdzielni, dat ustanowienia praw oraz wysokości opłat.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał tabelę zawierającą adresy budynków, nazwy spółdzielni, daty ustanowienia praw oraz informacje o opłatach. Wykaz obejmuje budynki na gruntach bez tytułu prawnego, użytkowaniu wieczystym i w dzierżawie, z wyłączeniem budynków inżynieryjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6705,7 +6400,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "golec-grzegorz-interpelacja-nr-765",
-"updated": "2026-12-20T10:22:59",
+"updated": "2027-01-02T10:31:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_765_wersja_dost%C4%99pna.pdf/c36acc32-5162-8f0e-b998-828e1aae5937?t=1787656167858",
 "pdf_pismo_nazwa": "inter_nr_765_wersja_dostępna.pdf",
@@ -6723,66 +6418,55 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
-},
-{
-"rodzaj": "adres",
 "ulica": "Rembielińska",
 "numer": "15"
 },
 {
 "rodzaj": "adres",
 "ulica": "Rembielińska",
+"numer": "17"
+},
+{
+"rodzaj": "adres",
+"ulica": "Rembielińska",
 "numer": "19"
+},
+{
+"rodzaj": "adres",
+"ulica": "Bazyliańska",
+"numer": "18"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "68e32f1d62e0",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Rembielińska 15",
 "lat": 52.291005,
 "lon": 21.0277,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rembielińska 17",
+"lat": 52.291439,
+"lon": 21.02751,
+"precyzja": "adres",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Rembielińska 19",
 "lat": 52.292057,
 "lon": 21.026803,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Bazyliańska 18",
+"lat": 52.292616,
+"lon": 21.025972,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6794,7 +6478,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek pyta o przyczyny nieterminowego wywozu odpadów gabarytowych z budynków przy ul. Rembielińskiej 15, 17, 19 i Bazyliańskiej 18, gdzie odbiór zaplanowany na 12.08.2026 r. nie został wykonany. Zwraca uwagę na powtarzający się problem i wcześniejszy incydent pożarowy w okolicy.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Targówek przekazał sprawę do Biura Gospodarki Odpadami Urzędu m.st. Warszawy, które prowadzi postępowanie w tej sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6806,7 +6493,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "wojszcz-joanna-interpelacja-nr-764",
-"updated": "2026-12-20T10:23:59",
+"updated": "2027-01-02T10:36:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_764_wersja_dost%C4%99pna.pdf/a7fae87e-621f-8bf7-f7e1-32ec40ba2c1b?t=1787748950906",
 "pdf_pismo_nazwa": "inter_nr_764_wersja_dostępna.pdf",
@@ -6826,9 +6513,17 @@
 "rodzaj": "adres",
 "ulica": "Żuromińska",
 "numer": "12"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Żuromińska"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Plac zabaw dla dzieci"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "996d71dbbfdf",
 "lokalizacje": [
 {
@@ -6836,10 +6531,19 @@
 "lat": 52.288567,
 "lon": 21.04615,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Żuromińska",
+"lat": 52.287234,
+"lon": 21.044237,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Plac zabaw dla dzieci"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -6848,7 +6552,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o pilne przeniesienie altany śmietnikowej użytkowanej przez Wspólnotę Mieszkaniową przy ul. Żuromińskiej 12. Prosi o umieszczenie jej w pierwotnej lokalizacji, około 50 metrów dalej, ze względu na zagrożenie sanitarne i bezpieczeństwo dzieci korzystających z pobliskiego placu zabaw.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie w tej sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6860,7 +6567,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-19",
 "slug": "suchocki-rafal-interpelacja-nr-763-1",
-"updated": "2026-12-20T11:07:50",
+"updated": "2027-01-02T10:46:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_763_dane_zanonimizowane.pdf/becd19be-3154-193c-1167-a318188f5264?t=1787147422025",
 "pdf_pismo_nazwa": "inter_nr_763_dane_zanonimizowane.pdf",
@@ -6877,15 +6584,11 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n% Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 17 sierpnia 2026 r.\r\nZnak sprawy: UD-X-WOK-OR.0003.175.2026.MSL\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 763.\r\nSzanowny Panie Radny,\r\n\r\nad 1. Nieruchomość przy ul. Klukowskiej [dane zanonimizowane] jest położona na terenie C8 MW/U\r\n\r\noznaczonej jako zabudowa wielorodzinna lub usługi.\r\n\r\nZgodnie z obowiązującym miejscowym planem zagospodarowania przestrzennego rejonu ul.\r\nSwojskiej! podstawowe przeznaczenie obejmuje zabudowę mieszkaniową wielorodzinną oraz ściśle\r\nokreślone usługi (biura, finanse, handel detaliczny, gastronomia, kultura, nauka, hotele, pensjonaty i\r\nakademiki). Zespół kontenerów magazynowych stanowi funkcję magazynowo-składową lub\r\n\r\nlogistyczną, która nie wpisuje się w żadną z wyżej wymienionych kategorii.\r\n\r\nProfil dopuszczalny pozwala jedynie na uzupełnienie terenu o usługi sportu, administracji, poczty,\r\ntelekomunikacji, zdrowia lub drobnego rzemiosła (z wyłączeniem warsztatów). Magazyny komercyjne\r\n\r\nlub kontenery składowe nie zostały wymienione jako dopuszczalny profil działalności.\r\n\r\nJeśli zespół kontenerów magazynowych już stał na działce i był legalnie użytkowany przed\r\nuchwaleniem lub wejściem w życie miejscowego planu zagospodarowania przestrzennego — może\r\n\r\nfunkcjonować nadal.\r\n\r\nPostawienie kontenerów magazynowych może być legalne również na czas trwania budowy (np. jako\r\nzaplecze budowy dla bloku mieszkalnego lub hotelu powstającego na tej działce). Po zakończeniu\r\nprac budowlanych kontenery muszą zostać usunięte. Zgodnie z rozporządzeniem Ministra\r\n\r\nInfrastruktury? określa się odległość od granicy działki budowlanej (ewidencyjnej). Jeśli kontener\r\n\r\n1 Uchwała nr LXXXVIII/2875/2023 Rady m.st. Warszawy z dnia 21 września 2023 r. w sprawie\r\nmiejscowego planu zagospodarowania przestrzennego rejonu ulicy Swojskiej (Dz. Urz. Woj. Maz. poz.\r\n10999).\r\n\r\n2 Rozporządzenie Ministra Infrastruktury z dnia 12 kwietnia 2002 r. w sprawie warunków\r\ntechnicznych, jakim powinny odpowiadać budynki i ich usytuowanie (Dz. U. z 2022 r. poz. 1225, 726,\r\n474 i 2442).\r\n\n\npełni funkcję budynku (np. gospodarczego), odległość zespołu kontenerów od granicy działki\r\n\r\npowinna wynosić:\r\n\r\na) 4m-jeżeli kontenery są zwrócone w stronę granicy ścianą posiadającą okna lub drzwi,\r\nb) 3 m-jeżeli kontenery są zwrócone w stronę granicy ścianą całkowicie zabudowaną (bez\r\n\r\nokien i drzwi).\r\n\r\nAd 2. Wskazanie rodzaju robót budowlanych jest konieczne w celu przyjęcia właściwego trybu\r\npostępowania (zgłoszenie, pozwolenie na budowę, brak wymogu dokonania zgłoszenia organowi\r\n\r\nadministracji architektoniczno-budowalnej).\r\n\r\nNie wymaga się decyzji o pozwoleniu na budowę, natomiast wymaga się zgłoszenia, jeżeli budowa\r\ntymczasowych obiektów budowlanych niepołączonych trwale z gruntem i przewidzianych do\r\nrozbiórki lub przeniesienia w inne miejsce nastąpi w terminie określonym w zgłoszeniu, ale nie\r\n\r\npóźniej niż przed upływem 180 dni od dnia rozpoczęcia budowy określonego w zgłoszeniu.\r\nNie wymaga się decyzji o pozwoleniu na budowę oraz zgłoszenia, jeżeli:\r\n\r\na) obiekty kontenerowe są punktem pomiarowym państwowego monitoringu środowiska wraz\r\nz ogrodzeniem o wysokości nieprzekraczającej 2,20 m,\r\n\r\nb) obiekty są przeznaczone do czasowego użytkowania w trakcie realizacji robót budowlanych,\r\npołożonych na terenie budowy,\r\n\r\nc) obiekty są używane przy wykonywaniu robót budowlanych, badań geologicznych i pomiarach\r\n\r\ngeodezyjnych.\r\n\r\nAd 3. Prowadzenie działalności magazynowej na tym terenie jest docelowo niedopuszczalne,\r\nponieważ plan przeznacza grunt pod budownictwo mieszkaniowe i określone usługi (np. biura,\r\n\r\nhandel lub sport).\r\n\r\nAd 4 i5. Zgłoszenie legalności umiejscowienia zespołu kontenerów magazynowych przekazałem do\r\nPowiatowego Inspektoratu Nadzoru Budowlanego dla m.st. Warszawy jako organu właściwego do\r\n\r\nprzeprowadzenia kontroli.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Klukowska"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Podjazd"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6664db4db7b2",
 "lokalizacje": [
 {
@@ -6893,14 +6596,7 @@
 "lat": 52.27176,
 "lon": 21.081408,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Podjazd",
-"lat": 52.160925,
-"lon": 21.21448,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6908,13 +6604,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Targówek",
-"Wawer"
+"Targówek"
 ],
 "obszary": [
-"Targówek",
-"Wawer"
-]
+"Targówek"
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z interpelacją dotyczącą legalności posadowienia zespołu kontenerów magazynowych na nieruchomości przy ul. Klukowskiej oraz ich wpływu na ład przestrzenny i warunki życia mieszkańców. Pyta o zgodność z miejscowym planem zagospodarowania przestrzennego, wymogi formalne dotyczące ich lokalizacji oraz dopuszczalność prowadzonej działalności.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazał sprawę do Powiatowego Inspektora Nadzoru Budowlanego w celu weryfikacji legalności posadowienia kontenerów. Zgodnie z miejscowym planem zagospodarowania przestrzennego działalność magazynowa nie jest dopuszczalna na tym terenie, a kontenery mogą być legalne jedynie jako obiekty tymczasowe związane z budową lub spełniające określone warunki techniczne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6926,7 +6623,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "zielinski-norbert-interpelacja-nr-762-1",
-"updated": "2026-12-20T11:20:13",
+"updated": "2027-01-02T10:50:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_762_wersja_dost%C4%99pna.pdf/b523921d-a203-1141-4123-3c06458dc470?t=1785484923679",
 "pdf_pismo_nazwa": "inter_nr_762_wersja_dostępna.pdf",
@@ -6943,23 +6640,41 @@
 "tresc_odpowiedzi": "+\r\n\r\nLWY\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 13 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.174.2026.MDU\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 762.\r\nSzanowny Panie Radny,\r\n\r\nzałączam pismo Miejskiego Przedsiębiorstwa Oczyszczania w m.st. Warszawie sp. z o.o. — odpowiedź\r\n\r\nna interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
+"rodzaj": "obiekt",
+"ulica": "Zabraniecka",
+"nazwa": "Warszawska Wytwórnia Energii"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Zabraniecka"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "95792c97435b",
 "lokalizacje": [
+{
+"nazwa": "Warszawska Wytwórnia Energii",
+"lat": 52.260546,
+"lon": 21.102695,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Zabraniecka",
 "lat": 52.260638,
 "lon": 21.08616,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -6967,7 +6682,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczynę pożaru śmieciarki na terenie Warszawskiej Wytwórni Energii przy ul. Zabranieckiej oraz o ewentualne straty w infrastrukturze zakładu. Interesuje go także działanie systemów przeciwpożarowych i procedur awaryjnych przed przybyciem straży pożarnej oraz podjęte środki prewencyjne.",
+"podsumowanie_odpowiedz": "Urząd przekazał odpowiedź Miejskiego Przedsiębiorstwa Oczyszczania, która nie zawiera szczegółów dotyczących przyczyny pożaru, strat w infrastrukturze ani funkcjonowania systemów przeciwpożarowych. Wskazano jedynie, że sprawa jest prowadzona przez Wydział Organizacji i Kadr dla Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6979,7 +6697,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "zielinski-norbert-interpelacja-nr-761-1",
-"updated": "2026-12-20T11:20:21",
+"updated": "2027-01-02T10:50:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_761_wersja_dost%C4%99pna.pdf/e63211f1-9b92-dc3f-7c06-79d013823806?t=1785484914838",
 "pdf_pismo_nazwa": "inter_nr_761_wersja_dostępna.pdf",
@@ -6996,55 +6714,26 @@
 "tresc_odpowiedzi": "+\r\n\r\nLWY\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 12 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.173.2026.MDU\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 761.\r\nSzanowny Panie Radny,\r\n\r\nzałączam pismo Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy — odpowiedź na\r\n\r\ninterpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "30"
+"rodzaj": "dzielnica",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c906e7486276",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań na rzecz poprawy bezpieczeństwa pieszych, wskazując na nielegalny i niebezpieczny ruch hulajnóg oraz rowerów elektrycznych po chodnikach i ciągach pieszych, w tym pojazdów modyfikowanych i urządzeń o parametrach motorowerów.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy do dalszego rozpatrzenia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7056,7 +6745,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-25",
 "slug": "zielinski-norbert-interpelacja-nr-760-1",
-"updated": "2026-12-20T11:20:29",
+"updated": "2027-01-02T10:50:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_760_wersja_dost%C4%99pna.pdf/80809b96-fbd3-8aea-abcb-b2bc0c0096e3?t=1785484909064",
 "pdf_pismo_nazwa": "inter_nr_760_wersja_dostępna.pdf",
@@ -7073,42 +6762,25 @@
 "tresc_odpowiedzi": "+\r\n\r\nLWY\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 24 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.172.2026.MDU\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 760.\r\nSzanowny Panie Radny,\r\nzałączam pismo PKP Polskich Linii Kolejowych S.A. — odpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wokQum.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Pohulanka"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Tużycka"
+"rodzaj": "skrzyzowanie",
+"ulica": "Pohulanka",
+"ulica2": "Tużycka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ab15217a5740",
-"lokalizacje": [
-{
-"nazwa": "Pohulanka",
-"lat": 52.277512,
-"lon": 21.085497,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Tużycka",
-"lat": 52.281527,
-"lon": 21.077563,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Pohulanka / Tużycka"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Targówek"
-],
-"obszary": [
-"Targówek"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny pyta, czy Urząd Dzielnicy lub Urząd m.st. Warszawy podejmowały rozmowy z PKP PLK S.A. w sprawie realizacji przejścia podziemnego lub pieszego pod torami kolejowymi w rejonie ul. Pohulanka oraz ul. Tużyckiej, oraz na jakim etapie znajdują się uzgodnienia dotyczące tej inwestycji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał pismo do PKP PLK S.A. w celu uzyskania stanowiska w sprawie realizacji przejścia podziemnego/pieszego. Odpowiedź zarządcy terenu kolejowego została przekazana radnemu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7120,7 +6792,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-08-03",
 "slug": "szajkowski-bartosz-interpelacja-nr-759-1",
-"updated": "2026-12-20T11:23:46",
+"updated": "2027-01-02T10:53:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_759.pdf/2636e4be-844e-9935-e74c-3191a95c84a5?t=1785482166316",
 "pdf_pismo_nazwa": "inter_nr_759.pdf",
@@ -7132,19 +6804,20 @@
 "tresc": "2026 -07- 3 q\r\n\r\n»icza 20. 00-983 Warszawa. tel. 22 443 85 38,22 443 8539\r\n2um.«orszawa.pl, um.warszawo.pl. targowek.um.warszawa.pl\r\nGA STGLECZNEGO WARSZA\r\n\r\nORGAN [\r\nDZIELNICY TARGÓWEK\r\n\r\n| 2 | 206 -00- 23\r\n\r\nRadny Dzielnicy Targówek Pan\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy Targówek m.st.\r\nWarszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA\r\n\r\nDotyczy: naprawy nawierzchni ul. Balkonowej\r\n\r\nZwracam się z prośbą o pilne podjęcie działań w związku z poważnymi ubytkami nawierzchni jezdni\r\nna ul. Balkonowej, na wysokości budynku nr 1.\r\n\r\nStan nawierzchni w tym miejscu stwarza zagrożenie dla bezpieczeństwa uczestników ruchu\r\ndrogowego oraz może prowadzić do uszkodzeń pojazdów. Ubytki z biegiem czasu ulegają\r\npowiększeniu, co dodatkowo pogarsza komfort i bezpieczeństwo korzystania z drogi.\r\n\r\nW związku z powyższym proszę o przeprowadzenie oględzin całości ulicy, a przede wszystkim\r\nwskazanego odcinka oraz niezwłoczne wykonanie niezbędnych prac naprawczych. Jednocześnie\r\nproszę o informację, czy planowany jest kompleksowy remont nawierzchni ul. Balkonowej, a jeśli tak\r\nto proszę o wskazanie przewidywanego terminu jego realizacji.\r\n\r\nZ poważa iem, [ R\r\n\r\ncza -G\r\n\r\nJ\r\nU\r\n\r\n2026-07-30 Targówek Słojkowska-Kawalec\r\n\r\nDODIIINWTNC IU\r\n\r\nUD-X-WOK-OR.0003.171.2026.MSL",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Balkonowa"
+"rodzaj": "adres",
+"ulica": "Balkonowa",
+"numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1ab1876888be",
 "lokalizacje": [
 {
-"nazwa": "Balkonowa",
-"lat": 52.28562,
-"lon": 21.037247,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Balkonowa 1",
+"lat": 52.285623,
+"lon": 21.035513,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7156,7 +6829,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek pyta o pilne podjęcie działań w związku z poważnymi ubytkami nawierzchni jezdni na ul. Balkonowej, które stwarzają zagrożenie dla bezpieczeństwa ruchu drogowego. Prosi o przeprowadzenie oględzin wskazanego odcinka oraz wykonanie niezbędnych napraw. Pyta także o planowany kompleksowy remont ulicy i przewidywany termin jego realizacji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek informuje, że ubytki nawierzchni na ul. Balkonowej zostały wpisane do planu remontów na 2026 rok. Prace naprawcze zaplanowano na czwarty kwartał 2026 roku. Dokładny termin realizacji zostanie podany po uzyskaniu akceptacji harmonogramu przez odpowiednie jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7168,7 +6844,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "suchocki-rafal-interpelacja-nr-758-1",
-"updated": "2026-12-20T11:49:14",
+"updated": "2027-01-02T11:01:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_758_wersja_dost%C4%99pna.pdf/685064b1-3994-1b5b-488b-110d774351eb?t=1784622062272",
 "pdf_pismo_nazwa": "inter_nr_758_wersja_dostępna.pdf",
@@ -7185,46 +6861,32 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 3 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.170.2026.MSL\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 758.\r\nSzanowny Panie Radny,\r\n\r\nUrząd Dzielnicy Targówek m.st. Warszawy oczekuje na wydanie decyzji przez Wojewodę\r\nMazowieckiego w sprawie pozyskania na rzecz m.st. Warszawy nieruchomości stanowiącej dz. ewid.\r\nnr 65 z obrębu 4-11-02.\r\n\r\nZałączam pismo Biura Architektury i Planowania Przestrzennego Urzędu m.st. Warszawy —\r\nodpowiedź na interpelację w sprawach planistycznych i strategicznych m.st. Warszawy dot. dz. ewid.\r\nnr 65 z obrębu 4-11-02.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski\r\n\r\nZałącznik:\r\n\r\n1. Pismo Biura Architektury i Planowania Przestrzennego Urzędu m.st. Warszawy z 28 lipca\r\n2026r.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
+"rodzaj": "obszar",
+"nazwa": "Elsnerów"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Osiedle Wilno"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
+"ulica": "Wierna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2d991000c5c7",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
+"nazwa": "Wierna",
+"lat": 52.274868,
+"lon": 21.083668,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Osiedle Wilno"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -7233,7 +6895,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny stan działań zmierzających do pozyskania gruntów Skarbu Państwa, w tym działki ewidencyjnej nr 65 w obrębie 4-11-02, na cele utworzenia Parku Centralnego dla Osiedla Wilno. Interesuje go postęp w procedurze komunalizacji, inne analizowane nieruchomości oraz harmonogram prac koncepcyjnych i zagospodarowania terenu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Targówek oczekuje na wydanie decyzji Wojewody Mazowieckiego w sprawie komunalizacji działki ewidencyjnej nr 65 z obrębu 4-11-02. Sprawa prowadzona jest przez Wydział Organizacji i Kadr dla Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7245,7 +6910,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "suchocki-rafal-interpelacja-nr-757-1",
-"updated": "2026-12-20T11:50:54",
+"updated": "2027-01-02T11:02:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_757_wersja_dost%C4%99pna.pdf/4cd094f1-d89a-9356-04f7-579f9a346edf?t=1787041711515",
 "pdf_pismo_nazwa": "inter_nr_757_wersja_dostępna.pdf",
@@ -7266,7 +6931,7 @@
 "nazwa": "Park Bródnowski"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "93987bd933fa",
 "lokalizacje": [
 {
@@ -7274,7 +6939,7 @@
 "lat": 52.29061,
 "lon": 21.036849,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7286,7 +6951,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o szczegółowy zakres planowanych prac modernizacyjnych w Parku Bródnowskim, w tym remont alei, fontann i okolicy pomnika Syrenki, oraz o zapisy dotyczące ochrony zieleni w umowie z wykonawcą.",
+"podsumowanie_odpowiedz": "Zakres prac obejmuje wymianę nawierzchni alei głównej i chodnika z podbudową. Wykonawca ma obowiązek przygotować ekspertyzę ochrony zieleni zgodnie ze standardami m.st. Warszawy. Planowany termin rozpoczęcia prac to pierwsza połowa sierpnia 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7298,7 +6966,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-19",
 "slug": "suchocki-rafal-interpelacja-nr-756-1",
-"updated": "2026-12-20T11:51:09",
+"updated": "2027-01-02T11:03:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_756_wersja_dost%C4%99pna.pdf/700d535b-4ae8-6182-fa21-3ebf8caa6c8c?t=1784619428819",
 "pdf_pismo_nazwa": "inter_nr_756_wersja_dostępna.pdf",
@@ -7315,70 +6983,52 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\n\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\nWarszawa, 13 sierpnia 2026 r.\r\nZnak sprawy: UD-X-WOK-OR.0003.168.2026.MDU\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 756.\r\nSzanowny Panie Radny,\r\n\r\nUrząd Dzielnicy Targówek m.st. Warszawy (dalej: Urząd Dzielnicy Targówek) nie prowadzi działań w\r\nsprawie przejęcia przez m.st. Warszawę ogólnodostępnych terenów rekreacyjnych realizowanych w\r\n\r\nramach kolejnych etapów inwestycji Osiedle Wilno.\r\n\r\nPark linearny, plac zabaw oraz boisko rekreacyjne na dz. ewid. nr 3/3 i 3/5 z obrębu 4-11-05 nie są\r\nujęte w zawartej umowie drogowej z Dom Development S.A. Tereny zieleni nie są zarządzane przez\r\n\r\nUrząd Dzielnicy Targówek.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Targowa"
+"ulica": "Swojska"
 },
 {
 "rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "14"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "adres",
-"ulica": "Pohulanka",
+"ulica": "Pohulanki",
 "numer": "9"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Rodzinne Ogródki Działkowe Gaj"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6c7417fae7bd",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
+"nazwa": "Swojska",
+"lat": 52.272409,
+"lon": 21.084105,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Pohulanka 9",
 "lat": 52.27877,
 "lon": 21.087342,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rodzinne Ogródki Działkowe \"Pokój\"",
+"lat": 52.27944,
+"lon": 21.047525,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -7386,7 +7036,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o plany przejęcia przez m.st. Warszawę ogólnodostępnych terenów rekreacyjnych (park linearny, plac zabaw, boisko, tereny zieleni) realizowanych w ramach inwestycji Osiedle Wilno, w tym o stan rozmów, przeszkody formalne oraz zabezpieczenie środków na utrzymanie.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Targówek nie prowadzi działań w sprawie przejęcia tych terenów. Park linearny, plac zabaw oraz boisko nie są ujęte w umowie drogowej z inwestorem, a tereny zieleni nie są zarządzane przez urząd.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7398,7 +7051,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-19",
 "slug": "suchocki-rafal-interpelacja-nr-755-3",
-"updated": "2026-12-20T11:51:25",
+"updated": "2027-01-02T11:03:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_755_wersja_dost%C4%99pna.pdf/a0e85968-a6bf-c5de-e7b5-5d465c01a52c?t=1787146791398",
 "pdf_pismo_nazwa": "inter_nr_755_wersja_dostępna.pdf",
@@ -7415,15 +7068,16 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n% Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 18 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.167.2026.MDU\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 755.\r\nSzanowny Panie Radny,\r\n\r\nad 1. Sprawę montażu słupków przekazałem do Biura Zarządzania Ruchem Drogowym Urzędu m.st.\r\n\r\nWarszawy (dalej: BZRD). Odpowiedź przekażę niezwłocznie po otrzymaniu.\r\n\r\nAd 2. Projekt stałej organizacji ruchu jest zatwierdzony przez BZRD. Projektowane rozwiązania muszą\r\nbyć zgodne z obowiązującymi przepisami. Zarządca ruchu podejmuje decyzje o przyjętych\r\n\r\nrozwiązaniach.\r\nAd 3. Wprowadzono organizację ruchu nr ZR-OR.7221.1128.2025.\r\nAd 4. Zgłoszono do służb konieczność zwiększenia kontroli, w celu wyeliminowania nieprawidłowości.\r\n\r\nAd 5. Przejście dla pieszych nie służy do parkowania. Odnowienie oznakowania przyczyniło się do\r\njego lepszej widoczności. Za egzekwowanie przepisów ruchu drogowego odpowiedzialne są Policja i\r\n\r\nStraż Miejska m.st. Warszawy.\r\n\r\nAd 6. Jeżeli czynności służb nie przyniosą rezultatu, zostaną przeprowadzone analizy co do możliwości\r\nwprowadzenia dodatkowych elementów, które uniemożliwią parkowanie. Działania te będą\r\n\r\nsfinansowane z bieżących środków na utrzymanie dróg.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wokQum.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Wacława Tokarza"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Zasadowa"
+"rodzaj": "obiekt",
+"ulica": "Wacława Tokarza",
+"nazwa": "Żłobek nr 43"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1b896313db40",
 "lokalizacje": [
 {
@@ -7431,14 +7085,14 @@
 "lat": 52.297117,
 "lon": 21.048076,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Zasadowa",
-"lat": 52.178922,
-"lon": 21.173004,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Żłobek nr 43 \"Delfinek\"",
+"lat": 52.29663,
+"lon": 21.048226,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7446,13 +7100,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Targówek",
-"Wawer"
+"Targówek"
 ],
 "obszary": [
-"Targówek",
-"Wawer"
-]
+"Targówek"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o zasadność odmowy zastosowania fizycznych zabezpieczeń (słupków blokujących) przy przejściu dla pieszych przy ul. Wacława Tokarza, pomimo licznych zgłoszeń mieszkańców dotyczących nieprawidłowego parkowania i zagrożenia dla dzieci korzystających z przejścia. Pyta o przesłanki Biura Zarządzania Ruchem Drogowym, spójność z projektem strefy Tempo 30 oraz stan realizacji tego projektu, w tym terminy montażu zabezpieczeń.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazał sprawę montażu słupków do Biura Zarządzania Ruchem Drogowym i zobowiązał się do przekazania odpowiedzi po jej otrzymaniu. Projekt organizacji ruchu nr ZR-OR.7221.1128.2025 został wprowadzony. Zgłoszono konieczność zwiększenia kontroli służb w celu wyeliminowania nieprawidłowości. Jeśli działania te okażą się nieskuteczne, rozważane będą dodatkowe elementy uniemożliwiające parkowanie, finansowane z bieżących środków na utrzymanie dróg.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7464,7 +7119,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "grupa-radnych-interpelacja-nr-754",
-"updated": "2026-12-20T11:59:06",
+"updated": "2027-01-02T11:04:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_754.pdf/cdd61a92-589a-8481-3732-3e76bd779b82?t=1783927861255",
 "pdf_pismo_nazwa": "inter_nr_754.pdf",
@@ -7486,18 +7141,14 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Aleja Księdza Józefa Stanka"
+"ulica": "Wierna"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Zamkowa"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Park kieszonkowy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "515112cc1ba6",
 "lokalizacje": [
 {
@@ -7505,28 +7156,21 @@
 "lat": 52.273793,
 "lon": 21.081901,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Aleja Księdza Józefa Stanka",
-"lat": 52.228485,
-"lon": 21.036216,
+"nazwa": "Wierna",
+"lat": 52.274868,
+"lon": 21.083668,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Zamkowa",
 "lat": 52.274619,
 "lon": 21.080417,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Park kieszonkowy",
-"lat": 52.225459,
-"lon": 21.092224,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7534,11 +7178,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Południe"
+"Targówek"
 ],
 "obszary": [
-"Praga-Południe"
-]
+"Targówek"
+],
+"podsumowanie_pismo": "Radni dzielnicy zwracają się z prośbą o przeprowadzenie przeglądu stanu realizacji projektu Budżetu Obywatelskiego „Parki Kieszonkowe oraz łąki kwietne na Targówku” przy ul. Ponarskiej i Wiernej oraz stanu łąk kwietnych przy ul. Zamkowej. Pytają o odbiór nasadzeń, zobowiązania wykonawcy dotyczące pielęgnacji, wykonane działania pielęgnacyjne oraz plany działań naprawczych i termin ich realizacji.",
+"podsumowanie_odpowiedz": "Zastępczyni Burmistrza informuje, że tereny łąk kwietnych przygotowano zgodnie z umową, a wysiana mieszanka roślin jest zgodna z dokumentacją. Obecność roślin ruderalnych uznaje się za naturalną w początkowej fazie wzrostu. Prace pielęgnacyjne (podlewanie, koszenie, oczyszczanie mechaniczne) zaplanowano niezwłocznie przy sprzyjających warunkach pogodowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7550,7 +7197,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "suchocki-rafal-interpelacja-nr-753-1",
-"updated": "2026-12-20T12:05:16",
+"updated": "2027-01-02T11:06:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_753.pdf/8d0ecfd7-038e-4784-993b-00202e4f707e?t=1783927866162",
 "pdf_pismo_nazwa": "inter_nr_753.pdf",
@@ -7571,7 +7218,7 @@
 "ulica": "Montwiłłowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8d1608f613ad",
 "lokalizacje": [
 {
@@ -7579,7 +7226,7 @@
 "lat": 52.276042,
 "lon": 21.084587,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7591,7 +7238,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny etap procesu przejęcia ul. Montwiłłowskiej przez m.st. Warszawę oraz o konkretne działania podjęte od ostatniej interpelacji. Interesuje go także zaangażowanie jednostek w proces i przewidywany termin finalizacji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Targówek odbył kilka spotkań ze spółką Dom Development S.A. w sprawie nowego porozumienia, jednak nie uzgodniono końcowych zapisów dotyczących terenu wzdłuż Kanałku Bródnowskiego. Opracowano ostateczny projekt stałej organizacji ruchu, wprowadzono zmiany w projekcie dotyczące wygrodzeń zieleni. Nie opracowano harmonogramu działań ani nie określono planowanego terminu finalizacji procesu, gdyż ul. Montwiłłowska pozostaje w zarządzaniu spółki Dom Development S.A.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7603,7 +7253,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "suchocki-rafal-interpelacja-nr-752-1",
-"updated": "2026-12-20T12:05:28",
+"updated": "2027-01-02T11:06:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_752_wersja_dost%C4%99pna_dane_zanonimizowane.pdf/db29968b-3747-972a-1480-5444b512f5b6?t=1784797188409",
 "pdf_pismo_nazwa": "inter_nr_752_wersja_dostępna_dane_zanonimizowane.pdf",
@@ -7621,61 +7271,51 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "10"
+"ulica": "Klukowska",
+"numer": "34/1"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Klukowska"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Targówek"
+"rodzaj": "ulica",
+"ulica": "Wierna"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "361da909b165",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
+"nazwa": "Klukowska 34/1",
+"lat": 52.272174,
+"lon": 21.080907,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Klukowska",
 "lat": 52.27176,
 "lon": 21.081408,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wierna",
+"lat": 52.274868,
+"lon": 21.083668,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -7683,7 +7323,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o podjęcie działań mających na celu wsparcie w uregulowaniu stanu prawnego działki ewidencyjnej nr 34/1 z obrębu 4-11-09 przy ul. Klukowskiej oraz rozważenie jej wykupu przez m.st. Warszawę na cele publiczne, w tym utworzenie zieleni urządzonej i ciągów pieszych.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że stan prawny nieruchomości jest uregulowany, a współwłaścicielami są osoby fizyczne. Zgodnie z Wieloletnią Prognozą Finansową oraz miejscowym planem zagospodarowania przestrzennego działka objęta jest symbolami B3 WS/ZP (wody powierzchniowe i zieleń urządzona) i nie przewiduje się na niej inwestycji o zasięgu dzielnicowym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7695,7 +7338,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-03",
 "slug": "zielinski-norbert-interpelacja-nr-751-1",
-"updated": "2026-12-20T12:14:30",
+"updated": "2027-01-02T11:11:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_751_wersja_dost%C4%99pna.pdf/33e5e384-9e61-8980-2919-2010680688de?t=1783418717793",
 "pdf_pismo_nazwa": "inter_nr_751_wersja_dostępna.pdf",
@@ -7713,69 +7356,57 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "6"
-},
-{
-"rodzaj": "adres",
 "ulica": "Tużycka",
 "numer": "35"
 },
 {
-"rodzaj": "adres",
+"rodzaj": "skrzyzowanie",
 "ulica": "Młodzieńcza",
-"numer": "03"
+"ulica2": "Lasek"
+},
+{
+"rodzaj": "adres",
+"ulica": "Zaciszańska",
+"numer": "2"
+},
+{
+"rodzaj": "adres",
+"ulica": "Blokowa"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Plac Trynopolski"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "abe27717b51d",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Tużycka 35",
 "lat": 52.280634,
 "lon": 21.082841,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Młodzieńcza 03",
-"lat": 52.287469,
-"lon": 21.07416,
-"precyzja": "adres_przyblizony",
-"zrodlo": "slownik"
+"nazwa": "Zaciszańska 2",
+"lat": 52.290353,
+"lon": 21.05757,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Blokowa",
+"lat": 52.286596,
+"lon": 21.063443,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Młodzieńcza / Lasek",
+"nieznany obiekt: Plac Trynopolski"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -7784,7 +7415,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek wnioskuje o montaż dodatkowych poidełek z wodą pitną w wybranych lokalizacjach, w tym na placach zabaw, przy Domu Kultury Zacisze, Parku Wiecha, skwerach oraz w okolicy wejścia do metra. Zwraca uwagę na konieczność zapewnienia dostępu do wody podczas upałów, w tym poidełek wielofunkcyjnych dla zwierząt.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek planuje montaż poidełka na ul. Blokowej naprzeciwko Domu Kultury Zacisze oraz wymianę poidełka w Parku Bródnowskim. W Parku Wiecha poidełko zostanie zamontowane. Pozostałe lokalizacje wymagają weryfikacji stanu prawnego nieruchomości, możliwości technicznych i finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7796,7 +7430,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "zielinski-norbert-interpelacja-nr-750",
-"updated": "2026-12-20T12:14:38",
+"updated": "2027-01-02T11:11:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_750_wersja_dost%C4%99pna.pdf/79f61055-04df-92c9-865a-045924e3b265?t=1783418722803",
 "pdf_pismo_nazwa": "inter_nr_750_wersja_dostępna.pdf",
@@ -7817,7 +7451,7 @@
 "ulica": "Krasiczyńska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "77b48ba3175f",
 "lokalizacje": [
 {
@@ -7825,7 +7459,7 @@
 "lat": 52.296687,
 "lon": 21.045807,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7837,7 +7471,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań w celu poprawy bezpieczeństwa pieszych i likwidacji nielegalnego parkowania przy przejściu dla pieszych w rejonie placówek oświatowych na ul. Krasiczyńskiej. Wnioskuje o przemalowanie przejścia, dodanie czerwonej linii przed nim oraz utworzenie czerwonego przejazdu dla rowerzystów.",
+"podsumowanie_odpowiedz": "Zlecono odnowienie znakowania pionowego na ul. Krasiczyńskiej, a przejścia dla pieszych w rejonie placówek oświatowych zostały pomalowane. Sprawę nielegalnego parkowania zgłoszono do Straży Miejskiej. Nie przewiduje się zmian lub wprowadzenia nowego oznakowania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7849,7 +7486,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-07-13",
 "slug": "zielinski-norbert-interpelacja-nr-749-1",
-"updated": "2026-12-20T12:14:44",
+"updated": "2027-01-02T11:11:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_749_wersja_dost%C4%99pna.pdf/2290492b-6574-afd4-09ff-ddec2281d825?t=1783418728883",
 "pdf_pismo_nazwa": "inter_nr_749_wersja_dostępna.pdf",
@@ -7862,21 +7499,34 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Władysława Łokietka",
-"ulica2": "Kolejowa"
+"ulica": "Jórskiego",
+"ulica2": "Łokietka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b936cab0edac",
-"lokalizacje": [],
-"lokalizacja_problemy": [
-"brak skrzyżowania Władysława Łokietka / Kolejowa"
+"lokalizacje": [
+{
+"nazwa": "Zygmunta Jórskiego / Władysława Łokietka",
+"lat": 52.27897,
+"lon": 21.060348,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
 ],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "nierozpoznane",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Targówek"
+],
+"obszary": [
+"Targówek"
+],
+"podsumowanie_pismo": "Radny pyta o możliwość wprowadzenia rozwiązań uspokojenia ruchu na skrzyżowaniu ulic Jórskiego i Łokietka po kolejnym groźnym wypadku drogowym. Prosi o sprawdzenie możliwości wykonania skrzyżowania wyniesionego lub wyniesionych przejść dla pieszych oraz instalacji sygnalizacji świetlnej.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7888,7 +7538,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "zielinski-norbert-interpelacja-nr-748",
-"updated": "2026-12-20T12:14:51",
+"updated": "2027-01-02T11:11:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_748_wersja_dost%C4%99pna.pdf/506659f0-fbf4-fc89-ddfe-15f9d7309a14?t=1783418733827",
 "pdf_pismo_nazwa": "inter_nr_748_wersja_dostępna.pdf",
@@ -7909,7 +7559,7 @@
 "ulica": "Remontowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c236c5cf8025",
 "lokalizacje": [
 {
@@ -7917,7 +7567,7 @@
 "lat": 52.281882,
 "lon": 21.066945,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7931,7 +7581,10 @@
 "obszary": [
 "Praga-Północ",
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zwiększenie liczby patroli policyjnych na ulicy Remontowej na Zaciszu, zwłaszcza w godzinach wieczornych i nocnych, ze względu na regularne spożywanie alkoholu, zakłócanie porządku i spokoju publicznego oraz niszczenie mienia.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał pismo do Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy, które prowadzi sprawę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7943,7 +7596,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-22",
 "slug": "zielinski-norbert-interpelacja-nr-747-1",
-"updated": "2026-12-20T12:15:00",
+"updated": "2027-01-02T11:11:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_747_wersja_dost%C4%99pna.pdf/e92fcc3f-3d1f-d240-f735-4c9427be3451?t=1783421327180",
 "pdf_pismo_nazwa": "inter_nr_747_wersja_dostępna.pdf",
@@ -7960,43 +7613,19 @@
 "tresc_odpowiedzi": "+\r\n\r\n(7\r\n+ Zastępczyni Burmistrza Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 22,22 4438727\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 20 lipca 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.159.2026.MSL\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 747.\r\nSzanowny Panie Radny,\r\n\r\nzałączam pismo Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek m.st. Warszawy\r\n\r\n— odpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nZastępca Burmistrza\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nDorota Kozielska",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "3"
+"rodzaj": "obiekt",
+"nazwa": "Zalew Bardowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "31b235c751ad",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Zalew Bardowskiego",
+"lat": 52.268985,
+"lon": 21.098906,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8008,7 +7637,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny masowego śnięcia ryb w Zalewie Bardowskiego oraz o działania podjęte przez służby ochrony środowiska, w tym pobranie próbek wody i ich wyniki.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Targówek poinformował, że sprawa została przekazana do właściwych służb ochrony środowiska. Wyniki badań wody nie zostały jeszcze udostępnione.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8020,7 +7652,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-22",
 "slug": "golec-grzegorz-interpelacja-nr-746",
-"updated": "2026-12-20T12:19:29",
+"updated": "2027-01-02T11:12:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_746.pdf/a3da30e4-361f-61b3-684f-271b303b3dcf?t=1783418254525",
 "pdf_pismo_nazwa": "inter_nr_746.pdf",
@@ -8038,20 +7670,6 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "06"
-},
-{
-"rodzaj": "adres",
 "ulica": "Suwalska",
 "numer": "31"
 },
@@ -8061,43 +7679,22 @@
 "numer": "16"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bdab06d00d14",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Suwalska 31",
 "lat": 52.295342,
 "lon": 21.039365,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Łojewska 16",
 "lat": 52.295821,
 "lon": 21.039242,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8109,7 +7706,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań dotyczących utrzymania zieleni przy ul. Suwalskiej 31 i Łojewskiej 16, w tym koszenia trawy, usuwania chwastów i przycinania żywopłotu. Interesuje go także, która firma odpowiada za te prace, kiedy podpisano umowę oraz do kogo można kierować uwagi dotyczące bieżącego utrzymania terenów zielonych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie w tej sprawie. Kontakt do Wydziału Organizacji i Kadr dla Dzielnicy Targówek: targowek.wok@um.warszawa.pl, telefon 22 443 87 42.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8121,7 +7721,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-22",
 "slug": "golec-grzegorz-interpelacja-nr-745-1",
-"updated": "2026-12-20T12:19:36",
+"updated": "2027-01-02T11:12:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_745_wersja_dost%C4%99pna_dane_zanonimizowane.pdf/3dc1f760-1578-c298-0134-cbd57f448887?t=1783420803792",
 "pdf_pismo_nazwa": "inter_nr_745_wersja_dostępna_dane_zanonimizowane.pdf",
@@ -8139,42 +7739,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
 "ulica": "Suwalska",
 "numer": "31"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "92be9fe06c24",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Suwalska 31",
 "lat": 52.295342,
 "lon": 21.039365,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8186,7 +7763,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań wsparcia mieszkańców Wspólnoty Mieszkaniowej przy ul. Suwalskiej 31 w związku z uciążliwym sąsiadem oraz o aktualny etap postępowania sądowego dotyczącego eksmisji.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał pismo do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi sprawę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8198,7 +7778,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "suchocki-rafal-interpelacja-nr-744",
-"updated": "2026-12-20T12:19:53",
+"updated": "2027-01-02T11:13:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_744.pdf/c1a2bf3b-5a20-cc91-bf07-9029b775128e?t=1783417675716",
 "pdf_pismo_nazwa": "inter_nr_744.pdf",
@@ -8215,19 +7795,30 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n+ Zastępczyni Burmistrza Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 22,22 4438727\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 20 lipca 2026 r.\r\nZnak sprawy: UD-X-WOK-OR.0003.156.2026.MSL\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 744.\r\nSzanowny Panie Radny,\r\n\r\nad 1, str. 2 — rozpoczęto procedurę podziału i pozyskania gruntów zgodnie z liniami rozgraniczającymi\r\nul. Bardowskiego i Swojskiej w obowiązującym miejscowym planie zagospodarowania przestrzennego\r\nobszaru Targówka Przemysłowego — część II (uchwała nr LIV/5988/02 Rady Gminy Warszawa\r\nTargówek z 29 sierpnia 2002 r.).\r\n\r\nAd 2, str. 2 — do teraz nie pozyskano ww. gruntów. Realizacja zadania będzie możliwa po pozyskaniu\r\n\r\ngruntów oraz zapewnieniu niezbędnych środków finansowych.\r\n\r\nAd 3, str. 2 — brak środków nie pozwolił na zrealizowanie zadania. W budżecie m.st. Warszawy nie\r\nprzewidziano środków na realizację zadania inwestycyjnego. Powierzchnia działek do wykupu pod ul.\r\nBardowskiego to 18 180 m?, przy czym średnia cena dla tych terenów to maksymalnie 1000 zł/m”.\r\nŁączna kwota wykupu gruntów pod pas drogowy — ok. 18.180.000,00 zł. W 2025 r. dokonano\r\n\r\nbieżących napraw nawierzchni drogi.\r\n\r\nW pozostałym zakresie załączam pismo z Zakładu Gospodarowania Nieruchomościami w Dzielnicy\r\n\r\nTargówek m.st. Warszawy.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wokQum.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nZastępca Burmistrza\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nDorota Kozielska",
 "lok_wzmianki": [
 {
+"rodzaj": "obiekt",
+"nazwa": "Zalew Bardowski"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Piotra Bardowskiego"
+"ulica": "Bardowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f1d9d2cdb6fb",
 "lokalizacje": [
+{
+"nazwa": "Zalew Bardowskiego",
+"lat": 52.268985,
+"lon": 21.098906,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Piotra Bardowskiego",
 "lat": 52.271225,
 "lon": 21.093703,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8239,7 +7830,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o warunki nowej umowy dzierżawy Zalewu Bardowskiego, w tym dostęp do wieży widokowej, możliwość realizacji projektów mieszkańców, uruchamianie atrakcji wodnych, przeciwdziałanie przydusze zbiornika oraz częstotliwość badań jakości wody. Prosi o udostępnienie wyników badań i harmonogramu wydarzeń wakacyjnych na terenie zalewu. Pyta także o liczbę wniosków o dzierżawę nieruchomości w postępowaniach z 2020, 2023 i 2026 oraz sposób przeprowadzenia przetargu. Ponadto wnioskuje o informacje dotyczące postępu prac związanych z rozbudową ul. Bardowskiego, w tym pozyskanie gruntów i harmonogram inwestycji.",
+"podsumowanie_odpowiedz": "Zastępczyni Burmistrza informuje, że rozpoczęto procedurę podziału i pozyskania gruntów niezbędnych do rozbudowy ul. Bardowskiego zgodnie z miejscowym planem zagospodarowania przestrzennego. Dotychczas nie pozyskano gruntów, a realizacja inwestycji uzależniona jest od pozyskania środków finansowych. W 2025 roku dokonano naprawy nawierzchni drogi. W pozostałym zakresie przekazano pismo z Zakładu Gospodarowania Nieruchomościami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8251,7 +7845,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "suchocki-rafal-interpelacja-nr-743-1",
-"updated": "2026-12-20T12:20:12",
+"updated": "2027-01-02T11:13:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_743.pdf/895e598b-2f1c-3ea6-67cf-20b9c1e01592?t=1783417509433",
 "pdf_pismo_nazwa": "inter_nr_743.pdf",
@@ -8268,15 +7862,24 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n+ Zastępczyni Burmistrza Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 22,22 4438727\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\nWarszawa, 17 lipca 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.155.2026.MSL\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 743.\r\nSzanowny Panie Radny,\r\n\r\nad 1. Inwestorem zadania pn. „Modernizacja zabytkowych budynków drewnianych na potrzeby\r\nCentrum Kultury i Aktywności Lokalnej w Dzielnicy Targówek m.st Warszawy”, realizowanego w\r\nrejonie ul. Siarczanej, jest m.st. Warszawa — Dzielnica Targówek. Nadzór nad realizacją inwestycji\r\n\r\nsprawuje Wydział Inwestycji dla Dzielnicy Targówek.\r\n\r\nAd 2. Dla inwestycji wykonano inwentaryzację zieleni. Ochronę istniejącej roślinności uwzględniono\r\n\r\nw projekcie zagospodarowania terenu.\r\n\r\nAd 3. Dokumentację projektową opracowano w latach 2019-2021, przed zarządzeniem Prezydenta\r\nm.st. Warszawy nr 1911/2022 z 30 grudnia 2022 r. W związku z powyższym nie przewiduje się\r\n\r\nwyznaczenia Stref Ochrony Zieleni.\r\n\r\nAd 4. Dla inwestycji nie jest prowadzony nadzór przyrodniczy. Sprawowany jest nadzór inwestorski\r\n\r\nterenów zielonych.\r\nAd 5. Realizacja inwestycji, w tym sposób zabezpieczenia zieleni, podlega kontroli.\r\n\r\nAd 6-7. W trakcie realizacji robót stwierdzono naruszenia ochrony istniejącej zieleni. Wykonawca był\r\n\r\nupominany i ostatecznie zrealizował zalecenia.\r\n\r\nAd 8. Wykonawca zobowiązany jest do prowadzenia pielęgnacji zieleni na terenie inwestycji przez rok\r\n\r\nod zakończenia robót.\r\nAd 9. W ramach inwestycji przewidziano wykonanie 38 nasadzeń drzew gatunku lipa.\r\n\r\nRealizacja inwestycji jest monitorowana w ramach sprawowanego nadzoru, a kwestie dotyczące\r\n\r\nochrony zieleni są na bieżąco analizowane.\r\n\n\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wokQum.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nZastępca Burmistrza\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nDorota Kozielska\r\n\r\n2/2",
 "lok_wzmianki": [
 {
+"rodzaj": "obszar",
+"nazwa": "Targówek"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Rybieńska"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Siarczana"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Rybieńska",
+"nazwa": "Centrum Kultury i Aktywności"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "938145dcdc3b",
 "lokalizacje": [
 {
@@ -8284,18 +7887,27 @@
 "lat": 52.263091,
 "lon": 21.064337,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Siarczana",
 "lat": 52.263042,
 "lon": 21.065223,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Centrum Kultury i Aktywności",
+"lat": 52.262566,
+"lon": 21.064586,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -8303,7 +7915,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o sposób przestrzegania standardów ochrony zieleni podczas inwestycji realizowanej pomiędzy CKiA a ul. Rybieńską i ul. Siarczaną, w tym o zabezpieczenie drzew, stref korzeniowych, prowadzenie robót i nadzór nad realizacją.",
+"podsumowanie_odpowiedz": "Inwestorem jest m.st. Warszawa – Dzielnica Targówek, a nadzór sprawuje Wydział Inwestycji dla Dzielnicy Targówek. Wykonano inwentaryzację zieleni i uwzględniono ochronę roślinności w projekcie zagospodarowania terenu. Dokumentacja projektowa powstała przed wprowadzeniem standardów z 2022 roku, dlatego nie przewiduje się wyznaczenia Stref Ochrony Zieleni. Stwierdzono naruszenia ochrony zieleni, które zostały skorygowane przez wykonawcę. Przewidziano 38 nasadzeń lip jako kompensację.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8315,7 +7930,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "suchocki-rafal-interpelacja-nr-742-1",
-"updated": "2026-12-20T12:20:28",
+"updated": "2027-01-02T11:13:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_742_wersja_dost%C4%99pna_dane_zanonimizowane.pdf/216d71db-a38e-b318-e09a-8b7ae6056fe8?t=1788263855443",
 "pdf_pismo_nazwa": "inter_nr_742_wersja_dostępna_dane_zanonimizowane.pdf",
@@ -8336,15 +7951,17 @@
 "ulica": "Radzymińska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Promienna"
+"rodzaj": "skrzyzowanie",
+"ulica": "Radzymińska",
+"ulica2": "Promienna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Rzewińska"
+"rodzaj": "skrzyzowanie",
+"ulica": "Radzymińska",
+"ulica2": "Rzewińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "313acf2019ca",
 "lokalizacje": [
 {
@@ -8352,21 +7969,21 @@
 "lat": 52.278171,
 "lon": 21.067818,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Promienna",
-"lat": 52.276177,
-"lon": 21.069173,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Radzymińska / Promienna",
+"lat": 52.277302,
+"lon": 21.067766,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Rzewińska",
-"lat": 52.277957,
-"lon": 21.070134,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Radzymińska / Rzewińska",
+"lat": 52.278467,
+"lon": 21.068736,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8378,7 +7995,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o podjęcie działań w sprawie budowy brakującego odcinka chodnika wzdłuż ul. Radzymińskiej pomiędzy ul. Promienną a ul. Rzewińską, wskazując na zagrożenie bezpieczeństwa pieszych i konieczność realizacji inwestycji w związku z trwającą inwestycją przy ul. Promiennej.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy wraz z Zarządem Dróg Miejskich prowadził rozmowy z inwestorem, stwierdzając brak możliwości wykonania chodnika przez niego. Trwają analizy dotyczące możliwości realizacji zadania. Jednostką odpowiedzialną jest ZDM. Sprawę warunkowego pozwolenia na użytkowanie obiektu z obowiązkiem budowy chodnika przekazano do Powiatowego Inspektoratu Nadzoru Budowlanego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -8390,7 +8010,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "bittel-andrzej-zapytanie-nr-741",
-"updated": "2026-12-20T12:29:04",
+"updated": "2027-01-02T11:15:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/zap_nr_741.pdf/cbabcfee-92c3-32ea-8ae2-81796d7b5e68?t=1783083339142",
 "pdf_pismo_nazwa": "zap_nr_741.pdf",
@@ -8411,11 +8031,17 @@
 "ulica": "Gościeradowska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Kołowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Gościeradowska",
+"ulica2": "Kołowa"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Gościeradowska",
+"ulica2": "Borzymowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "533c13122427",
 "lokalizacje": [
 {
@@ -8423,14 +8049,21 @@
 "lat": 52.272791,
 "lon": 21.044424,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Kołowa",
-"lat": 52.272991,
-"lon": 21.045943,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Gościeradowska / Kołowa",
+"lat": 52.273492,
+"lon": 21.044443,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Gościeradowska / Borzymowska",
+"lat": 52.276007,
+"lon": 21.044513,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8442,7 +8075,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o ustalenie, jakie działania i kto ma podjąć w związku z koniecznością podpisania umów dotyczących praw autorskich w ramach zadania inwestycyjnego przebudowy ul. Gościeradowskiej.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał odpowiedź Zarządu Dróg Miejskich, a sprawę prowadzi Wydział Organizacji i Kadr dla Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8454,7 +8090,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "waszczak-marek-interpelacja-nr-740",
-"updated": "2026-12-20T12:39:35",
+"updated": "2027-01-02T11:19:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_740.pdf/cf332a40-6b4b-f118-104e-114a3ee2a70c?t=1784886563373",
 "pdf_pismo_nazwa": "inter_nr_740.pdf",
@@ -8471,31 +8107,20 @@
 "tresc_odpowiedzi": "+\r\n\r\nLWY\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\nWarszawa, 16 lipca 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.152.2026.2MA\r\n\r\nPan\r\nMarek Waszczak\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 740.\r\n\r\nSzanowny Panie Radny,\r\n\r\nzałączam pismo Zakładu Gospodarowania Nieruchomości w Dzielnicy Targówek m.st. Warszawy —\r\n\r\nodpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wokQ©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
 "rodzaj": "adres",
 "ulica": "Odrowąża",
 "numer": "23"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a70438ceae7c",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Odrowąża",
 "lat": 52.268292,
 "lon": 21.038357,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8503,13 +8128,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Targówek",
-"Wawer"
+"Targówek"
 ],
 "obszary": [
-"Targówek",
-"Wawer"
-]
+"Targówek"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o możliwość montażu barier ochronnych lub gęstych nasadzeń zieleni izolacyjnej wokół placu zabaw przy ul. Odrowąża 23, aby zwiększyć bezpieczeństwo dzieci i ograniczyć hałas z ulicy. Pyta również o plany podwyższenia ogrodzenia placu do co najmniej 180 cm oraz o inne rozwiązania techniczne w tym zakresie.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazuje sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie w tej sprawie. Szczegółowa odpowiedź zostanie udzielona przez Wydział Organizacji i Kadr dla Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -2397,7 +2397,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-05",
 "slug": "zaleski-mateusz-interpelacja-nr-474",
-"updated": "2026-12-20T08:08:20",
+"updated": "2027-01-02T09:50:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+474.pdf/7d7e67e2-205d-9ebe-5223-3a00634dae77?t=1791286091900",
 "pdf_pismo_nazwa": "BIP+474.pdf",
@@ -2414,11 +2414,16 @@
 "tresc_odpowiedzi": "NY\r\n\r\n%a Zastępca Burmistrza Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257. 02-133 Warszawa, tel. 22 443 43 00, faks 22 443 42 03\r\nwlochy.sekretariat©um.warszawo.pl, um.warszawa.pl, włlochy.um.warszawa.pl\r\n\r\nWarszawa, 9 października 2026\r\n\r\nUD-XVI-WIR-IU.1610.4.2026.MBE\r\nUrząd Miasta Stołecznego Warszawy\r\nUrząd Dzielnicy Włochy\r\n| Aydziat Obslugi aa Dzielnicy Włochy Pan\r\n\r\n== Łukasz Puchalski\r\nkd 2026 -10- 12. Dyrektor\r\n| węywiu | Zarządu Dróg Miejskich\r\n\r\n0\r\n| m mem int\r\nSzanowny Panie,\r\n\r\nw załączeniu przekazuję interpelację z 2 października 2026 r., złożoną przez Pana Mateusza Załęskiego\r\nradnego Dzielnicy Włochy m.st. Warszawy w sprawie dewastacji zieleni i chodnika przy ul. Świerszcza.\r\n\r\nZgodnie z $ 18 Zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy\r\n\r\ni radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi (ze zm.) proszę\r\n\r\no przekazanie informacji niezbędnych do udzielenia odpowiedzi na interpelację radnego Dzielnicy\r\nWłochy m.st. Warszawy w wersji edytowalnej na adres e-mail: wlochy.sekretariatQum.warszawa.pl\r\noraz papierowej, w terminie 14 października 2026 r.\r\n\r\nOsoba do kontaktu: Marta Beczek, Wydział Infrastruktury i Inwestycji dla Dzielnicy Włochy m.st.\r\nWarszawy, Al. Krakowska 257, 02-133 Warszawa, mbeczekQum.warszawa.pl, 22 44 34 446, 22 44\r\n34 275, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nDominik Wymysłowski\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Włochy\r\n\r\n9 października 2026\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Mateusz Załęski\r\nRadny Dzielnicy Włochy\r\nm.st. Warszawy\r\n\r\n2. Pani Halina Berłowska\r\nPrzewodnicząca\r\nRady Dzielnicy Włochy\r\nm.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Świerszcza"
+},
+{
+"rodzaj": "adres",
+"ulica": "Potażowa",
+"numer": "45"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e0cd989105ae",
 "lokalizacje": [
 {
@@ -2426,7 +2431,14 @@
 "lat": 52.202995,
 "lon": 20.904269,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Potażowa 45",
+"lat": 52.203142,
+"lon": 20.897842,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2438,7 +2450,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań w sprawie dewastacji zieleni i chodnika przy ul. Świerszcza spowodowanej nieuprawnionym wjazdem samochodów do sklepu „Hydraulik”. Wnioskuje o zabezpieczenie terenu, naprawę zniszczeń, sprawdzenie stanu chodnika oraz ustalenie, czy istnieje zgoda na korzystanie z tego terenu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu ustalenia stanu faktycznego i podjęcia działań naprawczych. Termin odpowiedzi upływa 14 października 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2450,7 +2465,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-25",
 "slug": "zaleski-mateusz-interpelacja-nr-473",
-"updated": "2026-12-20T08:08:31",
+"updated": "2027-01-02T09:50:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+473.pdf/451ebfa3-0e65-c185-b6c9-91b686cd828e?t=1791285983207",
 "pdf_pismo_nazwa": "BIP+473.pdf",
@@ -2469,9 +2484,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Rybnicka"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Rybnicka",
+"nazwa": "Stadion przy ul. Rybnickiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "abb33f1cc5db",
 "lokalizacje": [
 {
@@ -2479,7 +2499,7 @@
 "lat": 52.207801,
 "lon": 20.905861,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2491,7 +2511,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy wnioskuje o podjęcie działań w związku z nieprawidłowym parkowaniem pojazdów przy ulicy Rybnickiej, które powoduje zajmowanie części chodnika i utrudnia poruszanie się pieszym. Prosi o przeprowadzenie wizji lokalnej, ocenę organizacji miejsc postojowych oraz analizę możliwości montażu ograniczników parkowania.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Włochy informuje, że montaż ograniczników parkowania wymaga wykonania nowego projektu organizacji ruchu, który musi zostać zatwierdzony w Biurze Zarządzania Ruchem Drogowym. Obecnie miasto nie stosuje takich rozwiązań na drogach publicznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2503,7 +2526,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "zaleski-mateusz-interpelacja-nr-472",
-"updated": "2026-12-20T08:08:41",
+"updated": "2027-01-02T09:51:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+472.pdf/6857eb4f-7e2b-19c5-7732-9c10bd4a4015?t=1791285897545",
 "pdf_pismo_nazwa": "BIP+472.pdf",
@@ -2524,7 +2547,7 @@
 "ulica": "Pola Karolińskie"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6d9dfebbfbf4",
 "lokalizacje": [
 {
@@ -2532,7 +2555,7 @@
 "lat": 52.208226,
 "lon": 20.891947,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2544,7 +2567,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań w sprawie uporządkowania i utrzymania terenu zieleni wzdłuż ul. Pola Karolińskie, obejmującego działki nr 11/4, 12/3 i 7/16, oraz o plany zagospodarowania zieleni w najbliższym czasie.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy poinformował, że wystosowano pismo do Zarządu Zieleni m.st. Warszawy, odpowiedzialnego za ten teren. Odpowiedź z tej jednostki zostanie przekazana radnemu odrębnym pismem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2556,7 +2582,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "zaleski-mateusz-interpelacja-nr-471",
-"updated": "2026-12-20T08:08:53",
+"updated": "2027-01-02T09:51:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+471.pdf/8c058dad-2462-eb14-18f6-3bc362998f9e?t=1791285807930",
 "pdf_pismo_nazwa": "BIP+471.pdf",
@@ -2575,10 +2601,10 @@
 {
 "rodzaj": "skrzyzowanie",
 "ulica": "Fasolowa",
-"ulica2": "Batalionu AK „Włochy”"
+"ulica2": "Batalionu AK \"Włochy\""
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a708caeacb1d",
 "lokalizacje": [
 {
@@ -2586,7 +2612,7 @@
 "lat": 52.199546,
 "lon": 20.907894,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2598,7 +2624,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań mających na celu poprawę bezpieczeństwa i ograniczenie nieprawidłowego parkowania na skrzyżowaniu ul. Fasolowej i ul. Batalionu AK „Włochy”. Wnioskuje o przeprowadzenie wizji lokalnej, ocenę skali problemu, analizę możliwości zastosowania fizycznych zabezpieczeń oraz sprawdzenie konieczności zmian w organizacji ruchu.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Włochy informuje, że z przyczyn formalno-prawnych nie ma możliwości podjęcia wnioskowanych działań do czasu prawomocnego zakończenia toczącego się postępowania sądowego dotyczącego stanu prawnego nieruchomości w rejonie skrzyżowania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2610,7 +2639,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "zaleski-mateusz-interpelacja-nr-470",
-"updated": "2026-12-20T08:09:08",
+"updated": "2027-01-02T09:51:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+470.pdf/5b065a73-8308-3c34-dede-d35e3a86dcd9?t=1791285702339",
 "pdf_pismo_nazwa": "BIP+470.pdf",
@@ -2629,9 +2658,19 @@
 {
 "rodzaj": "ulica",
 "ulica": "Rybnicka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Rybnicka",
+"ulica2": "Dekarska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Rybnicka",
+"ulica2": "Świerszcza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "59186753c3ec",
 "lokalizacje": [
 {
@@ -2639,7 +2678,21 @@
 "lat": 52.207801,
 "lon": 20.905861,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rybnicka / Dekarska",
+"lat": 52.205619,
+"lon": 20.904562,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rybnicka / Świerszcza",
+"lat": 52.202951,
+"lon": 20.904128,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2651,7 +2704,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o podjęcie działań w zakresie pielęgnacji drzew przy ulicy Rybnickiej, w szczególności na odcinku od ul. Dekarskiej do ul. Świerszcza. Wnioskuje o przegląd stanu drzew, usunięcie nadmiernych odrostów i gałęzi zagrażających chodnikom oraz informację o planowanych kompleksowych pracach pielęgnacyjnych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że drzewa przy ul. Rybnickiej objęte są umową na bieżącą pielęgnację. Prace pielęgnacyjne wykonywane są okresowo, a usunięcie odrostów z szyi korzeniowych lip planowane jest na przełomie 2026 i 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2663,7 +2719,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-05",
 "slug": "zaleski-mateusz-interpelacja-nr-469",
-"updated": "2026-12-20T08:09:22",
+"updated": "2027-01-02T09:51:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+469.pdf/f20ef10d-a5e1-0a3d-de6e-27149a4eea29?t=1791285612091",
 "pdf_pismo_nazwa": "BIP+469.pdf",
@@ -2680,19 +2736,20 @@
 "tresc_odpowiedzi": "Siek\r\n\r\n%a Zastępca Burmistrza Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257. 02-133 Warszawa, tel. 22 443 43 00, faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl. um.warszawa.pl. wlochy.um.warszawa.pl\r\n\r\nWarszawa, 9 października 2026\r\n\r\nUD-XVI-WIR-IU.1610.5.2026.MBE\r\n| Urząd Miasta Stołecznego Warszawy\r\nUrząd Dzielnicy Włochy\r\nWydział Obsługi Rady Dzielnicy Włochy Pan\r\n| mia a Łukasz Puchalski\r\n\r\n| data 26 -(0- y Dyrektor\r\n\r\n| wpływu 2025 -10- 12 | Zarządu Dróg Miejskich\r\n| NJ\r\n\r\n| 5\r\n\r\nSzanowny Panie,\r\n\r\nw załączeniu przekazuję interpelację z 2 października 2026 r., złożoną przez Pana Mateusza Załęskiego\r\nradnego Dzielnicy Włochy m.st. Warszawy w sprawie nieprawidłowych zachowań kierowców przy\r\nul. Świerszcza.\r\n\r\nZgodnie z $ 18 Zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.\r\n\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy\r\n\r\ni radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi (ze zm.) proszę\r\n\r\no przekazanie informacji niezbędnych do udzielenia odpowiedzi na interpelację radnego Dzielnicy\r\nWłochy m.st. Warszawy w wersji edytowalnej na adres e-mail: wlochy.sekretariatQum.warszawa.pl\r\noraz papierowej w terminie do 14 października 2026 r.\r\n\r\nOsoba do kontaktu: Marta Beczek, Wydział Infrastruktury i Inwestycji dla Dzielnicy Włochy m.st.\r\nWarszawy, Al. Krakowska 257, 02-133 Warszawa, mbeczekQum.warszawa.pl, 22 44 34 446, 22 44\r\n34 275, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nDominik Wymysłowski\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Włochy\r\n\r\n9 października 2026\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Mateusz Załęski\r\nRadny Dzielnicy Włochy\r\nm.st. Warszawy\r\n\r\n2. Pani Halina Berłowska\r\nPrzewodnicząca\r\nRady Dzielnicy Włochy\r\nm.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Świerszcza"
+"rodzaj": "skrzyżowanie",
+"ulica": "Świerszcza",
+"ulica2": "4 Czerwca 1989"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f8c227057094",
 "lokalizacje": [
 {
-"nazwa": "Świerszcza",
-"lat": 52.202995,
-"lon": 20.904269,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Świerszcza / Aleja 4 Czerwca 1989 r.",
+"lat": 52.204791,
+"lon": 20.892415,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2704,7 +2761,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań wobec nieprawidłowych zachowań kierowców na skrzyżowaniu ul. Świerszcza pod wiaduktem, którzy wykonują manewr zawracania jako skrót, co wpływa na bezpieczeństwo i płynność ruchu. Wnioskuje o analizę organizacji ruchu i fizyczne uniemożliwienie zawracania, np. poprzez wysepkę lub słupki.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu przeprowadzenia analizy i udzielenia odpowiedzi w terminie do 14 października 2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2716,7 +2776,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "zaleski-mateusz-interpelacja-nr-468",
-"updated": "2026-12-20T08:09:40",
+"updated": "2027-01-02T09:51:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+468.pdf/969d8d50-7218-cd41-4e42-842cd61babeb?t=1791285490661",
 "pdf_pismo_nazwa": "BIP+468.pdf",
@@ -2733,30 +2793,20 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00,faks 2244347203\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, ...1\r\nZnak sprawy: UD-XVI-WOR. .0003. 45.2026\r\nUrząd Miasta Stoiecznego Warszawy\r\nUrząd Dzielnicy Włochy |\r\nWydział \"sań REF Balony Włochy | Pan\r\n\r\ndata | 2006 -0- 19 |\r\n\r\nwpływu | i\r\n\r\nMateusz Załęski\r\nRadny Dzielnicy Włochy\r\nm. st. Warszawy\r\n\r\nziaja [e | ORO So\r\n\r\nW sprawie: UD-XVI-WOR.0003.45.2026. - BIP 468\r\n\r\nSzanowny Panie,\r\n\r\nodpowiadając na Pana interpelację z 2 października 2026 r. w sprawie modernizacji terenu\r\nrekreacyjnego na Placu Wolności przy ul. Dymnej uprzejmie informuję, że zieleniec objęty jest bieżącym\r\nutrzymaniem. W ramach obowiązującej umowy wykonywane są takie prace jak: koszenie, wiosenne\r\n\r\ni jesienne grabienie, sprzątanie, opróżnianie koszy, uzupełnianie istniejących nasadzeń, bieżąca\r\nkonserwacja urządzeń.\r\n\r\nBiorąc pod uwagę potrzeby mieszkańców oraz fakt, że ww. skwer został wykonany ponad dziesięć lat\r\ntemu, modernizacja skweru jest niezbędna ze względu na konieczność poprawy jakości\r\ni funkcjonalności przestrzeni publicznej.\r\n\r\nW związku z tym Urząd Dzielnicy Włochy zamierza w przyszłym roku zlecić wykonanie projektu\r\nmodernizacji skweru. Projekt będzie obejmował: renowację schodów, wymianę tawek i koszy na śmieci,\r\nnasadzenia krzewów, bylin oraz roślin cebulowych, stworzenie rabaty edukacyjnej, która będzie służyć\r\npopularyzacji wiedzy przyrodniczej i ekologicznej.\r\nRealizacja przedsięwzięcia przyczyni się do podniesienia atrakcyjności skweru.\r\nZ wyrazami szacunku\r\nJarosław Karcz\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Włochy\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n1 Datą podpisania pisma jest data opatrzenia pisma podpisem elektronicznym stosownie do art. 14 $1a\r\nKodeksu postępowania administracyjnego przez osobę upoważnioną do podpisania pisma\r\n\n\nOsoba do kontaktu: Ewa Budyta, 22 443 42 03, ebudytaQum.warszawa.pl, adres\r\ndo korespondencji: Wydział Ochrony Środowiska dla Dzielnicy Włochy m.st. Warszawy, Al. Krakowska\r\n257,02-133 Warszawa, ADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Halina Berłowska\r\nPrzewodnicząca Rady Dzielnicy Włochy m.st. Warszawy\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Wolności"
-},
-{
 "rodzaj": "obiekt",
+"ulica": "Włochy",
 "nazwa": "Plac Wolności"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c20a16d82b98",
 "lokalizacje": [
-{
-"nazwa": "Wolności",
-"lat": 52.203242,
-"lon": 20.871147,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Plac Wolności",
 "lat": 52.205275,
 "lon": 20.895816,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2768,7 +2818,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy wnioskuje o podjęcie kompleksowej rewitalizacji terenu rekreacyjnego na Placu Wolności, obejmującej modernizację infrastruktury, wymianę elementów małej architektury, poprawę nawierzchni, zwiększenie zieleni oraz dostosowanie przestrzeni do potrzeb różnych grup mieszkańców, w tym osób z ograniczoną mobilnością. Pyta, czy istnieją przygotowane lub planowane koncepcje zagospodarowania oraz czy przewidziano środki finansowe na realizację prac.",
+"podsumowanie_odpowiedz": "Urząd dzielnicy informuje, że w ramach bieżącego utrzymania wykonywane są prace pielęgnacyjne terenu. W przyszłym roku planuje zlecić projekt modernizacji skweru, obejmujący renowację schodów, wymianę ławek i koszy, nasadzenia roślin oraz stworzenie rabaty edukacyjnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2780,7 +2833,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-09",
 "slug": "jarosz-lukasz-interpelacja-nr-445",
-"updated": "2026-12-20T08:25:23",
+"updated": "2027-01-02T09:55:07+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+445.pdf/5dcc6bff-8c66-9e29-6e91-3a01a01bc328?t=1788268585332",
 "pdf_pismo_nazwa": "BIP+445.pdf",
@@ -2795,16 +2848,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.67,
 "tresc_odpowiedzi": "Aleja Krakowska 257. 02-133 Warszawa, tel. 22 443 42 00. faks 22 443 42 03\r\nwlochy.sekretariatQum.warszowa.pl. um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nte Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 9 września 2026 r.\r\n\r\nZnak spr. WY; UD-KY +UD=XVI-WOR.0003.19.2026\r\nprad Miasta Stołecznego Warszawy\r\nUrząd Dzielnicy Wł łochy |\r\n\r\n| Wydział pz Rady Dzielnicy Włochy | Pan\r\nO Łukasz Jarosz\r\n| data | | ielni\r\nwpływu E 2026 \"UJ 03 J | | Radny Dzielnicy Włochy\r\n\r\ns | m.st. Warszawy\r\n\r\n|Pedp ie ,\r\n\r\nW sprawie: udzielenia odpowiedzi na  Thterpelację BIP 445\r\n\r\nSzanowny Panie,\r\n\r\nnawiązując do interpelacji z dnia 28 sierpnia 2026 r. w sprawie budynków należących do spółdzielni\r\nmieszkaniowych na terenie Dzielnicy Włochy m.st. Warszawa, które znajdują się na tzw.\r\n„nieuregulowanych gruntach” oraz na prawie użytkowania wieczystego i dzierżawy, poniżej\r\nprzedstawiam wnioskowane dane.\r\n\r\nAd. pkt 1\r\n\r\nWykaz budynków należących do spółdzielni mieszkaniowych, położonych na terenie Dzielnicy\r\nWłochy na gruntach m.st. Warszawy, z których spółdzielnia mieszkaniowa korzysta bezumownie\r\nczy jest naliczana\r\n\r\nopłata z tytułu\r\nadres budynku nazwa spółdzielni bezumownego\r\n(funkcja) mieszkaniowej korzystania z gruntu\r\n\r\nul. Hynka 11B\r\n\r\n(ciąg garaży szeregowych, częściowo usytuowanych\r\nna działce będącej w użytkowaniu wieczystym\r\nSpółdzielni) WSM Ochota Tak\r\nul. Michałowskiego 2, 4, 6, 8, 10, 12\r\n\r\nul. Michałowskiego 14, 16, 18, 20, 22, 24, 26, 28, 30\r\nul. Rybnicka 69, 71, 73, 75, 77, 79, 81, 83, 85,87,\r\n89,91, 93, 95, 97, 99, 101, 103\r\n\r\n(pięć ciągów budynków mieszkalnych\r\njednorodzinnych) SM Familia Tak\r\n\r\n\n\nAd. pkt 2\r\n\r\nWykaz budynków należących do spółdzielni mieszkaniowych, położonych na terenie dzielnicy\r\nWłochy na gruntach m.st. Warszawy, będących w użytkowaniu wieczystym spółdzielni\r\n\r\ndata\r\nnazwa ustanowienia | wysokość\r\nspółdzielni użytkowania | pierwszej\r\n\r\nadres budynku (funkcja) mieszkaniowej | wieczystego | opłaty\r\nul. Żwirki i Wigury 3 (budynek handlowo-usługowy) WSM Ochota | 02.06.1976 r. | nie ustalono\r\nul. Astronautów 1 (budynek handlowo-usługowy) WSM Ochota |02.06.1976 r. | nie ustalono\r\nul. Komitetu Obrony Robotników 38A i 38B (dwa ciągi\r\ngaraży szeregowych) WSM Ochota | 02.06.1976 r. | nie ustalono\r\nul. Hynka 11A (ciąg garaży szeregowych) WSM Ochota | 10.12.1968 r. | nie ustalono\r\nul. Hynka 11B (ciąg garaży szeregowych) WSM Ochota | 10.12.1968 r. | nie ustalono\r\nul. 1 Sierpnia 46 (budynek handlowo-usługowy) WSM Ochota | 28.06.2011 r. | nie ustalono\r\nul. Sabały 16, 18 i 20 (trzy budynki mieszkalne\r\nwielorodzinne) WSM Ochota |04.11.2019 r. | 85 297,43 zł\r\nAl. Krakowska 274 (budynek handlowo-usługowy) WSM Ochota | 27.09.1972 r. | nie ustalono\r\nul. 1 Sierpnia 51 i 51A (dwa ciągi garaży szeregowych) | WSM Ochota | 27.09.1972 r. | nie ustalono\r\nAl. Dwudziestolatków 9 (budynek niemieszkalny-ujęcie ,\r\n\r\nnie ustalono\r\nwody) WSM Ochota | 27.09.1972 r.\r\nul. Radarowa 4C, 4D i 4E (trzy budynki handlowo- ,\r\nusługowe) WSM Ochota | 27.09.1972 r. | SU talona\r\nul. Lechicka 18 (zespół czterech budynków handlowo- .\r\n\r\nnie ustalono\r\nusługowych) WSM Ochota | 27.09.1972 r.\r\nul. Lechicka 16 i 16A (dwa ciągi garaży szeregowych) | WSM Ochota | 27.09.1972 r. | nie ustalono\r\nul. Lechicka 12A, 12B i 12C (trzy ciągi garaży nie ustalono\r\nszeregowych) WSM Ochota | 27.09.1972 r.\r\nul. Lechicka 12 (budynek usługowy) WSM Ochota | 27.09.1972 r. | nie ustalono\r\nul. Sierpnia 38A (budynek mieszkalny wielorodzinny) | WSM Ochota | 28.02.2026 r. | nie ustalono\r\n\r\nAd. pkt 3\r\n\r\nObecnie nie ma zawartych umów dzierżaw, których przedmiotem byłyby budynki, położone na obszarze\r\nDzielnicy Włochy m.st. Warszawy, na gruntach m.st. Warszawy, należące do spółdzielni mieszkaniowych.\r\n\r\nZ wyrazami szacunku\r\nJarosław Karcz\r\nBurmistrz Dzielnicy Włochy m.st. Warszawy\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Włochy"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a24eb73ddb0a",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Włochy"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Włochy"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy pyta o wykaz budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Włochy, które znajdują się na gruntach miasta w trzech kategoriach: grunty nieuregulowane, użytkowanie wieczyste oraz dzierżawa. Prosi o podanie adresów, nazw spółdzielni oraz dodatkowych informacji, takich jak naliczanie opłat, daty ustanowienia tytułów prawnych i wysokości opłat.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Włochy przekazuje wykaz budynków w trzech kategoriach. Na gruntach nieuregulowanych naliczane są opłaty za budynki przy ulicach Hynka 11B oraz Michałowskiego 2-30 i Rybnickiej 69-103. Na użytkowanie wieczyste składają się budynki przy ulicach Żwirki i Wigury 3, Astronautów 1, Komitetu Obrony Robotników 38A/B, Hynka 11A/B, 1 Sierpnia 46 i 51/51A, Al. Krakowska 274, Al. Dwudziestolatków 9, Radarowa 4C/D/E, Lechicka 12-18 oraz Sierpnia 38A. Obecnie nie istnieją umowy dzierżawy dla budynków spółdzielni na gruntach miasta.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2816,7 +2881,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "wojdalski-janusz-andrzej-interpelacja-nr-466",
-"updated": "2026-12-20T08:28:13",
+"updated": "2027-01-02T09:56:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+466.pdf/5d372a0f-52a0-dd0a-b472-adc831c5feed?t=1790761999347",
 "pdf_pismo_nazwa": "BIP+466.pdf",
@@ -2833,30 +2898,20 @@
 "tresc_odpowiedzi": "Aleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22443 42 03\r\nwlochy.sekretariatQum.warszawa.pl. um.warszawa.pl. wlochy.um.warszawa.pl\r\n\r\nte Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nWawa tpajazeriika 2026 r.\r\nZnak sprawy: UD-XVI-WAB-AAB.1610.1.2026 MNO\r\n\r\n| 'UD-XVI-WOR.0003.42.2026 _\r\n\r\n| Urząd Miasta Stolecznego Warszawy\r\n|\r\n\r\n/\r\n\r\nUrząd Dzielnicy Włochy . a\r\n| Wydział Obsługi Rady Dzielnicy Włochy Powiatowy Inspektorat Nadzoru\r\n[ a zez oweGIE ec ÓCWRGIEZ | 7 H\r\ndata | 2025 -10- 3 0 | Budowlanego w arszawie\r\n| wpływu | 060 7 99 | ul. Bitwy Wafszawskiej 1920 r. 11\r\n| 5 02- 366 Warszawa\r\n| Podpis ......r-7 ZZA r „kacłajszeć\r\n\r\nDotyczy: nieruchomości przy ul. Promienistej 12A w Dzielnicy Włochy m.st. Warszawy\r\n\r\nW załączeniu przekazuję, zgodnie z właściwością, kopię interpelacji Pana Janusza wWojdalskiego\r\nRadnego Dzielnicy Włochy z dnia 28.09.2026 r., w sprawie podjęcia interwencji odnośnie\r\nprowadzonych robót budowalnych związanych z rozbudową i przebudową budynku Zespołu Szkół nr\r\n17 wraz z przebudową boiska zewnętrznego, przy ul. Promienistej 12A, na działce nr ewid. 140,\r\nobręb 2-08-04 w Dzielnicy Włochy m.st. Warszawy, realizowanych na podstawie prawomocnej\r\ndecyzji Prezydenta m.st. Warszawy NR 135/WLO/PB/2025 z dnia 30.12.2025 r.\r\n\r\nOsoba do kontaktu: Magdalena Nowak - Majerczyk, tel.: 22-443-43-82, mnowakQum.warszawa.pl,\r\nadres: Al. Krakowska 257, 02-133 Warszawa.\r\n\r\nBU 74 |\r\nDZIELNICY W „ST. WARSZAWY\r\nJarosław Kąjcz\r\nOtrzymują:\r\n1. Adresat\r\n\r\n2. a/a Wydział Architektury i Budownictwa dla Dzielnicy Włochy\r\nDo wiadomości:\r\nG) Pan Janusz Wojdalski Radny Dzielnicy Włochy m.st. Warszawy\r\n2. Pani Halina Berłowska Przewodnicząca\r\nRady Dzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Włochy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "adres",
+"ulica": "Promienista",
+"numer": "12A"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "297d5362b225",
 "lokalizacje": [
 {
-"nazwa": "Urząd Dzielnicy Włochy",
-"lat": 52.192292,
-"lon": 20.959289,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Promienista 12A",
+"lat": 52.210196,
+"lon": 20.904105,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2864,13 +2919,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
 "Włochy"
 ],
 "obszary": [
-"Śródmieście",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy zwraca się z interpelacją dotyczącą oddziaływania inwestycji budowlanej przy ul. Promienistej 12A na okoliczne budynki mieszkalne. Pyta o pilną interwencję w sprawie silnych wibracji generowanych podczas palowania fundamentów, które powodują uszkodzenia konstrukcyjne i zagrożenie dla mieszkańców.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy przekazuje interpelację do Wydziału Architektury i Budownictwa dla Dzielnicy Włochy oraz Powiatowego Inspektoratu Nadzoru Budowlanego w Warszawie do dalszego postępowania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2882,7 +2938,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-30",
 "slug": "grupa-radnych-interpelacja-nr-467",
-"updated": "2026-12-20T08:35:24",
+"updated": "2027-01-02T09:56:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+467.pdf/1ab9516b-e4e0-09e7-21aa-21f3afc130e6?t=1790762115980",
 "pdf_pismo_nazwa": "BIP+467.pdf",
@@ -2899,24 +2955,19 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nAleja Krakowska 257,02-133 Warszawa, tel. 22 443 42 00,faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, 2 „AO. LdGv\r\n\r\nzak sprawy: UD-XVI-WOR.0003.43.2026\r\n\r\nUrząd Miasta Stołecznego Warszawy\r\nUrząd Dzielnicy Włochy\r\n\r\nWydział Obsługi Rady Dzielnicy Włochy\r\n\r\ndac | a Olga Ignatowska,\r\nEARW 2026 -10- 06 Szymon Bulwan\r\npz Radni Dzielnicy Włochy m.st. Warszawy\r\nPodpis ..... PECO SEKWRTRKG GR GZWTEGGÓWE\r\nDotyczy: BIP 467\r\nKa Ć_ —————————\r\n\r\nw odpowiedzi na Państwa interpelację, dotyczącą pikników organizowanych w placówkach\r\noświatowych na terenie Dzielnicy Włochy w latach 2022-2026 oraz planowanych wydarzeń na rok\r\n2027 i procedur podejmowania decyzji o lokalizacji tych wydarzeń, złożoną 24 września 2026 r.,\r\nuprzejmie informuję, że przygotowanie kompleksowej odpowiedzi wymaga przeprowadzenia\r\ndodatkowych czynności związanych z pozyskaniem i weryfikacją danych.\r\n\r\nZ uwagi na konieczność zgromadzenia informacji z wielu jednostek oświatowych oraz komórek\r\norganizacyjnych Urzędu Dzielnicy, a następnie ich analizy i weryfikacji pod kątem kompletności oraz\r\nzgodności z posiadaną dokumentacją finansową i organizacyjną, przygotowanie rzetelnej odpowiedzi\r\nw ustawowym terminie nie jest możliwe.\r\n\r\nW związku z powyższym informuję, że odpowiedź na przedmiotową interpelację zostanie udzielona do\r\n\r\n30 października 2026 r. Pozwoli to na zebranie pełnych i zweryfikowanych danych oraz przygotowanie\r\nwyczerpującej odpowiedzi na wszystkie poruszone zagadnienia.\r\n\r\nDo wiadomości: Pani Halina Berłowska, Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
+"rodzaj": "obiekt",
 "ulica": "Cietrzewia",
-"numer": "22a"
+"numer": "22a",
+"nazwa": "Szkoła Podstawowa nr 84 im. Józefa Piłsudskiego"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Kanadyjska Szkoła Podstawowa nr 84"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 94 im. I Marszałka Polski Józefa Piłsudskiego"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Włochy"
+"ulica": "Cietrzewia",
+"numer": "22a",
+"nazwa": "Szkoła Podstawowa nr 94 im. Józefa Piłsudskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "76788939b09a",
 "lokalizacje": [
 {
@@ -2924,28 +2975,14 @@
 "lat": 52.20192,
 "lon": 20.924363,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Kanadyjska Szkoła Podstawowa nr 84",
-"lat": 52.191645,
-"lon": 20.998748,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Szkoła Podstawowa nr 94 im. I Marszałka Polski Józefa Piłsudskiego",
 "lat": 52.202157,
 "lon": 20.924392,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Włochy",
-"lat": 52.192292,
-"lon": 20.959289,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2953,13 +2990,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów",
 "Włochy"
 ],
 "obszary": [
-"Mokotów",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnioskują o udostępnienie zestawienia informacji dotyczących pikników, festynów i wydarzeń ogólnodostępnych organizowanych w latach 2022–2026 na terenie włochowskich szkół publicznych, z podziałem na szkoły podstawowe i średnie, wraz z terminami, wysokością środków finansowych z budżetu m.st. Warszawy (Dzielnicy Włochy) oraz źródłem finansowania. Proszą także o informacje dotyczące planowanych wydarzeń na rok 2027 oraz procedur podejmowania decyzji o lokalizacji takich imprez.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy informuje, że przygotowanie kompleksowej odpowiedzi wymaga dodatkowych czynności związanych z pozyskaniem i weryfikacją danych z jednostek oświatowych oraz komórek organizacyjnych urzędu. Z uwagi na konieczność zebrania i analizy informacji, odpowiedź zostanie udzielona do 30 października 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -2971,7 +3009,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "bulwan-szymon-zapytanie-nr-465",
-"updated": "2026-12-20T08:40:47",
+"updated": "2027-01-02T09:59:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+465.pdf/7999af7d-aa41-dea8-f52b-870a11e1c4f5?t=1790246780616",
 "pdf_pismo_nazwa": "BIP+465.pdf",
@@ -2988,31 +3026,26 @@
 "tresc_odpowiedzi": "Std\r\n\r\n%e Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257. 02-133 Warszawa. tel. 22 443 42 00. faks 22 443 42 03\r\nwlochy.sekretariatQum.warszowa.pl. um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nZnak sprawy: UD.XVI.WOR.0003.41.2026\r\n\r\n| Urząd Miasta Stołecznego Warszawy\r\n| _ Urząd Dzielnicy Włochy\r\n| Wydział Obsługi Rady Dzielnicy Włochy\r\n\r\n| data\r\nwpływu\r\n\r\nDotyczy:.BIP 465\r\n\r\nSzanowny Panie,\r\n\r\nWarszawa, 8 października 2026\r\n\r\nPan\r\n\r\nSzymon Bulwan\r\n\r\nRadny Dzielnicy Włochy\r\nm.st. Warszawy\r\n\r\nodpowiadając na zapytanie Pana Radnego z dnia 23 września 2026 r. w załączeniu przekazuję\r\n\r\nharmonogram eliminacji dzielnicowych rozgrywek sportowych w ramach Warszawskiej Olimpiady\r\n\r\nMłodzieży w roku szkolnym 2026/2027.\r\n\r\nOsoba do kontaktu: Roman Stachurski tel. 22 4434482, rstachurskiQum.warszawa.pl\r\n\r\nZ wyrazami szacunku\r\n\r\nMonika Kryk w zastępstwie za Jarosław Karcz\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Włochy\r\n8 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałączniki:\r\n1. Harmonogram rozgrywek - tabela\r\n\r\nDo wiadomości:\r\n\r\n4. Halina Berłowska - Przewodnicząca Rady Dzielnicy Włochy\r\n\n\n1. Terminarz zawodów — WOM 2026-27\r\n\r\nData\r\n\r\n17.09.2026\r\n17.09.2026\r\n17.09.2026\r\n17.09.2026\r\n17.09.2026\r\n17.09.2026\r\n23.09.2026\r\n23.09.2026\r\n23.09.2026\r\n23.09.2026\r\n23.09.2026\r\n23.09.2026\r\n29.09.2026\r\n30.09.2026\r\n15.10.2026\r\n09.10.2026\r\n13.10.2026\r\n14.10.2026\r\n15.10.2026\r\n16.10.2026\r\n20.10.2026\r\n21.10.2026\r\n22.10.2026\r\n23.10.2026\r\n28.10.2026\r\n29.10.2026\r\n10.11.2026\r\n12.11.2026\r\n25.11.2026\r\n25.11.2026\r\n04.12.2026\r\n04.12.2026\r\n09.12.2026\r\n10.12.2026\r\n15.12.2026\r\n16.12.2026\r\n12.01.2027\r\n14.01.2027\r\n21.01.2027\r\n21.01.2027\r\n23.02.2027\r\n24.02.2027\r\n\r\nDyscyplina\r\n\r\nBiegi przełajowe — indywidualne\r\nBiegi przełajowe — indywidualne\r\nBiegi przełajowe - indywidualne\r\nBiegi przełajowe - indywidualne\r\nBiegi przełajowe - indywidualne\r\nBiegi przełajowe - indywidualne\r\nBiegi przełajowe - sztafety\r\n\r\nBiegi przełajowe - sztafety\r\n\r\nBiegi przełajowe - sztafety\r\n\r\nBiegi przełajowe - sztafety\r\n\r\nBiegi przełajowe - sztafety\r\n\r\nBiegi przełajowe - sztafety\r\n\r\nPiłka nożna dziewcząt\r\n\r\nPiłka nożna chłopców\r\nBadminton chłopców\r\nBadminton dziewcząt\r\n\r\nMini piłka ręczna dziewcząt\r\nMini piłka ręczna chłopców\r\nBadminton chłopców\r\nBadminton dziewcząt\r\nBadminton dziewcząt\r\n\r\nPiłka ręczna dziewcząt\r\n\r\nPiłka ręczna chłopców\r\nBadminton chłopców\r\n\r\nPiłka ręczna dziewcząt\r\n\r\nPiłka ręczna chłopców\r\n\r\nSzachy\r\n\r\nSzachy\r\n\r\nTenis stołowy dziewcząt\r\n\r\nTenis stołowy chłopców\r\n\r\nTenis stołowy dziewcząt\r\n\r\nTenis stołowy chłopców\r\nUnihokej dziewcząt\r\n\r\nUnihokej chłopców\r\n\r\nUnihokej dziewcząt\r\n\r\nUnihokej chłopców\r\nKoszykówka dziewcząt\r\nKoszykówka chłopców\r\nKoszykówka dziewcząt\r\nKoszykówka chłopców\r\n\r\n5 PIŁKARSKIE -hala\r\n\r\nPiłka siatkowa dziewcząt\r\n\r\nKategoria\r\nDzieci\r\nDzieci\r\nMłodzież\r\nMłodzież\r\nLicealiada\r\nLicealiada\r\nDzieci\r\nDzieci\r\nMłodzież\r\nMłodzież\r\nLicealiada\r\nLicealiada\r\nMłodzież\r\nMłodzież\r\nDzieci\r\nDzieci\r\nDzieci\r\nDzieci\r\nLicealiada\r\nLicealiada\r\nMłodzież\r\nLicealiada\r\nLicealiada\r\nMłodzież\r\nMłodzież\r\nMłodzież\r\nDzieci\r\nMłodzież\r\nMłodzież\r\nMłodzież\r\nDzieci\r\nDzieci\r\nDzieci\r\nDzieci\r\nMłodzież\r\nMłodzież\r\nDzieci\r\nDzieci\r\nMłodzież\r\nMłodzież\r\nBez kat\r\nLicealiada\r\n\r\nMiejsce\r\n\r\nKS Przyszłość\r\nKS Przyszłość\r\nKS Przyszłość\r\nKS Przyszłość\r\nKS Przyszłość\r\nKS Przyszłość\r\nKS Przyszłość\r\nKS Przyszłość\r\nKS Przyszłość\r\nKS Przyszłość\r\nKS Przyszłość\r\nKS Przyszłość\r\nSP 227\r\n\r\nSP 227\r\n\r\nSP 94\r\n\r\nSP 94\r\n\r\nSP 87\r\n\r\nSP 87\r\n\r\nST\r\n\r\nZS 17\r\n\r\nSP 94\r\n\r\nSP 87\r\n\r\nSP 87\r\n\r\nSP 94\r\n\r\nSP 87\r\n\r\nSP 87\r\n\r\nSP 94\r\n\r\nSP 94\r\n\r\nZS 17/ SP 66\r\nZS 17 / SP 66\r\nSP 227/ZS17\r\nSP 227/ZS17\r\nZSZ\r\n\r\nzS17\r\n\r\nZS 17\r\n\r\nZS17\r\n\r\nSP 88\r\n\r\nSP 88\r\n\r\nSP 88\r\n\r\nSP 88\r\n\r\nSP 66\r\n\r\nLO CLIX\r\n\n\nData Dyscyplina Kategoria Miejsce\r\n25.02.2027 Piłka siatkowa chłopców Młodzież SP 94\r\n26.02.2027 Mini piłka siatkowa dziewcząt Dzieci SP 66\r\n03.03.2027 Piłka siatkowa chłopców Licealiada LO CLIX\r\n04.03.2027 Mini piłka siatkowa chłopców Dzieci SP 66\r\n09.03.2027 Koszykówka dziewcząt Licealiada LO CLIX\r\n09.03.2027 Koszykówka chłopców Licealiada LO CLIX\r\n10.03.2027 Piłka siatkowa dziewcząt Młodzież SP 94\r\n06.04.2027 Mini piłka nożna dziewcząt Dzieci SP 227\r\n07.04.2027 Piłka nożna dziewcząt Licealiada LO CLIX\r\n08.04.2027 Piłka nożna chłopców Licealiada LO CLIX\r\n13.04.2027 Mini piłka nożna chłopców Dzieci SP 227\r\n27.04.2027 4-bój Lekkoatletyczny - chłopcy Dzieci SP 88\r\n28.04.2027 4-bój Lekkoatletyczny - dziewczęta Dzieci SP 88\r\n03.06.2027 Ringo Młodzież SP 66\r\n\r\n6-8.04.2027 Pływanie dziewcząt i chłopców Dzieci OSiR WŁOCHY\r\n12-14.04.2027 Pływanie dziewcząt i chłopców Młodzież OSiR WŁOCHY\r\nKwiecień 2027 dwa ognie -chłopcy Bez kat ZSA7\r\nKwiecień 2027 dwa ognie -dziewczęta Bez kat ZS 17\r\nCzerwiec 2027 5 -piłkarskie - boisko Bez kat SP 227\r\nCzerwiec 2027 3 bój lekkoatletyczny - dziewczęta Bez kat SP 88\r\nCzerwiec 2027 3 bój lekkoatletyczny - chłopcy Bez kat SP 88\r\n\r\n2. Miejsca organizacji zawodów\r\nObiekt Pełna nazwa Adres\r\nul. Rybnicka 25,\r\n\r\nKS Przyszłość Klub Sportowy „Przyszłość Włochy 02-405 Watsżkwa\r\nLO CLIX CLIX Liceum Ogólnokształcące im. Króla Jana Ill ul. Solipska 17/19,\r\nSobieskiego 02-482 Warszawa\r\n; k ; PRSEPEE ul. Gładka 18,\r\nOSiR WŁOCHY Ośrodek Sportu i Rekreacji Dzielnicy Włochy 02-172 Warszawa\r\nA AA ul. Przepiórki 16/18\r\nSP 66 Szkoła Podstawowa nr 66 im. Ks. J. Chrościckiego 02-407 Warszawa\r\nSP 227 Szkoła Podstawowa nr 227 im. Lotników Polskich w ul. Astronautów 17,\r\nZespole Szkolno-Przedszkolnym nr 5 02-154 Warszawa\r\nSP 87 Szkoła Podstawowa z Oddziałami Integracyjnymi nr 87 ul. Malownicza 31,\r\nim. 7 Pułku Piechoty AK „Garłuch” 02-272 Warszawa\r\n. A , ul. Radarowa 4B,\r\nSP 88 Szkoła Podstawowa nr 88 im. Gabriela Narutowicza 02-137 Warsława\r\nSP 94 Szkoła Podstawowa nr 94 im. I Marszałka Polski Józefa _ ul. Cietrzewia 22A,\r\nPiłsudskiego 02-492 Warszawa\r\n.P ieni 12A,\r\n2S17 Zespół Szkół nr 17 im. Zawiszaków Proporca „Nietoria” ul Promieia\r\n\r\n02-428 Warszawa\r\n\r\nZe względu na remont w ZS 17, niektóre zawody mogą zostać rozegrane w innej placówce\r\n\r\n(zaznaczone znakiem /). Harmonogram planowanych zawodów również może ulec zmianie.\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Włochy"
+"rodzaj": "obszar",
+"nazwa": "Włochy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f5e876e66038",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Włochy",
-"lat": 52.192292,
-"lon": 20.959289,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Włochy"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy wnioskuje o udostępnienie harmonogramu eliminacji dzielnicowych zawodów sportowych w ramach Warszawskiej Olimpiady Młodzieży na rok szkolny 2026/2027, zawierającego daty, dyscypliny, kategorie wiekowe oraz miejsca organizacji.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał harmonogram eliminacji WOM 2026/2027 w formie tabeli, zawierający daty, dyscypliny, kategorie wiekowe i miejsca organizacji zawodów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3039,16 +3072,69 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.72,
 "tresc_odpowiedzi": "hak\r\n\r\n%a Zastępca Burmistrza Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257. 02-133 Warszawa, tel. 22443 43 00, faks 22 443 42 03\r\nwlochy.sekretariat©um.warszawa.pl. um.warszawa.pl. wlochy.um.warszawa.pl\r\n\r\nWarszawa, 5 października 2026\r\n\r\nup-x(-WIEE1D1610,3,2026 MME\r\n| Wydział Obsługi Rady Dzielnicy Włochy\r\n\r\n| asia ag 20 Pani Katarzyna Strzegowska\r\n\r\n| a 2026 -10- 06 Dyrektor Zarządu Transportu Miejskiego\r\n| | SEN RSZEWE w Warszawie\r\n\r\n|\r\n\r\ndaja WZYWA TW AOC CHCE\r\n\r\nDotyczy UD-XVI-WOR.0003.39.2026 - BIP 464.\r\n\r\nSzanowna Pani,\r\n\r\nw załączeniu przekazuję interpelację z dnia 23.09.2026 r. złożoną przez Pana Szymona Bulwana,\r\nRadnego Dzielnicy Włochy m.st. Warszawy, dotyczącą montażu zadaszonych wiat przystankowych\r\nna przystankach: „Szuberta 02”, „sympatyczna 01”, „sympatyczna 02\", i „Techników”.\r\n\r\nZgodnie z $ 18 Zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.,\r\n\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy i radnych\r\ndzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi (ze zm.), proszę o przekazanie informacji\r\nniezbędnych do udzielenia odpowiedzi na interpelację radnego Dzielnicy Włochy m.st. Warszawy, w\r\n\r\nwersji edytowalnej na adres e-mail: wlochy.sekretariatQum.warszawa.pl oraz papierowej w terminie\r\ndo dnia 06.10.2026 r.\r\n\r\nZ wyrazami szacunku\r\n\r\nDominik Wymysłowski\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Włochy\r\n\r\n5 października 2026\r\n\r\nZałączniki:\r\n1. Interpelacja Pana Szymona Bulwana - Radnego Dzielnicy Włochy m.st. Warszawy.\r\nDo wiadomości:\r\n\r\n1. Pan Szymon Bulwan - Radny Dzielnicy Włochy m.st. Warszawy.\r\n2. Pani Halina Bertowska - Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy.",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Szuberta 02"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Techników 02"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Sympatyczna 01"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Sympatyczna 02"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "6b2e2b5d5402",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Szuberta 02",
+"lat": 52.208395,
+"lon": 20.900024,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+},
+{
+"nazwa": "Techników 02",
+"lat": 52.204633,
+"lon": 20.923675,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+},
+{
+"nazwa": "Sympatyczna 01",
+"lat": 52.209591,
+"lon": 20.920305,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+},
+{
+"nazwa": "Sympatyczna 02",
+"lat": 52.209767,
+"lon": 20.920095,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Włochy"
+],
+"obszary": [
+"Włochy"
+],
+"podsumowanie_pismo": "Radny wnioskuje o montaż wiat na przystankach Szuberta 02, Techników 02 oraz Sympatyczna 01 i 02. Pyta o możliwe terminy prac.",
+"podsumowanie_odpowiedz": "Dzielnica zwróciła się do Zarządu Transportu Miejskiego o informacje potrzebne do udzielenia odpowiedzi do 6 października 2026 r.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -3060,7 +3146,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "bulwan-szymon-interpelacja-nr-463",
-"updated": "2026-12-20T08:41:48",
+"updated": "2027-01-02T09:59:07+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+463.pdf/5a61b2cd-6c1d-42ae-dfa3-5b4aceed3524?t=1790246559227",
 "pdf_pismo_nazwa": "BIP+463.pdf",
@@ -3075,16 +3161,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.73,
 "tresc_odpowiedzi": "186]\r\n\r\nBurmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nAleja Krakowska 257,02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariotQOum.warszawa.pl, um.warszawa.pl, wiochy.um.warszawa.pl\r\n\r\nWarszawa, 2 października 2026 r.\r\n\r\nZnak sprawy: UD-XVI-WOR.0003.38.2026 /\r\n\r\nPan Szymon Bulwan\r\nRadny Dzielnicy Włochy |\r\ntasta Sto!\r\nmae Urząd Dzielnicy włoch —\r\nWydział Obsługi Rady Dziel e\r\n\r\ndata | 2025 -10-\r\n\r\nwpływu | s\r\n\r\nacznego War$\r\n\r\nDotyczy UD-XV|-WOR.0003.38.2026 BIP 463 RPW/136928/2\r\nSzanowny Panie, |\r\n\r\nw odpowiedzi na interpelację z 23 września br. w sprawie oaz uczniam\r\nw Dzielnicy Włochy m.st. Warszawy, w załączeniu przekazuję zestawienie zawierające\r\ninformacje dotyczące funkcjonowania gabinetów profilaktyki zdrowotnej, dostępności\r\npielęgniarki lub higienistki szkolnej oraz organizacji opieki stomatologicznej w poszczególnych\r\nszkołach.\r\n\r\nJednocześnie wyjaśniam, że liczba godzin pracy pielęgniarki (lub higienistki szkolnej) jest ona\r\nustalana na podstawie przepisów ochrony zdrowia:\r\n\r\n- Rozporządzenie Ministra Zdrowia w sprawie świadczeń gwarantowanych z zakresu\r\npodstawowej opieki zdrowotnej zawierające warunki realizacji świadczeń pielęgniarki\r\nszkolnej,\r\n\r\n- Zarządzenia Prezesa NFZ dotyczącego zawierania i realizacji umów na świadczenia\r\npielęgniarki lub higienistki szkolnej, które określa szczegółowe normy przeliczeniowe liczby\r\nuczniów na etat pielęgniarski, uwzględniające m.in.:\r\n\r\ntyp szkoły,\r\n\r\nES]\r\n\r\n3 liczbę uczniów,\r\n\r\n2 liczbę uczniów niepełnosprawnych,\r\n\r\n2) szkoły specjalne i integracyjne.\r\n\r\nZ wyrazami szacunku\r\nJarosław Karcz\r\nBurmistrz Dzielnicy Włochy\r\nm.st Warszawy\r\nZałączniki:\r\n\r\n1. Opieka zdrowotna - zestawienie\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Halina Berłowska Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy\r\n\n\nG6L\r\nbiAjeuJaqA) \"|n EMEZSJEJY '0'0 AIN GE GL-008 'zpo8 M sluuaizpoj AVL NĄIMIEN MOJSJELOJ \"U! OĄZS |odsS7\r\nz 'dS EJua] UB]107 ElupoLPAZId\r\nĘ , SE „EHOJDIĄ, EolOdoJd\r\n8 EuElu|2i82] \"|NOTZdZS JIN 00:T-0€: *7po3 M oluuaizpo) AVL MGJEZSIWEZ \"I /T U HGYZĘ JOdsz7\r\nEMEZSJEJĄ gy [aufAonjomay ; - O8alĄs2IqOS ||| EUer\r\nApNIJ \"[N [EJUAT] U2JU0) a 005T-008 zpoż M aluualzpo 2 Eo. \"W! aDtOjEJZSĄOU|980 naa] XID\r\nEMEZSJEJNĄ GE ST LPPISIOd MOĄIU20T WI\r\n'BQ€ EIUdLGIS T '|NOTZdZS ck 008 ASHEMD 'epOJ$ 310]M ay LZZ 1U EMOMEJSPOd E+OĄZS\r\n9 PPIMIISSZZS\"|N JIN 001-008 AS1Eld o8apispnskid EJSZOf PISIOd E>||EZSIENJ | WI\r\nVILOHDO OTdSZzS 'EpoJS ASICA ASĄEIZPOlUOd eh tó JU EMOMEJSPOd EŁOĄZS\r\n, „UPNHED\"MY dd Z \"U!\r\nGT a=. 3IN -008 H2IEMZO 'EpoJS Sza HL ża. ukufoeBanj\r\n: j IWE;EIZPPO Z EMOMEJSPOJd E/OĄZS\r\nN9E 005T - SE: - HeaEld .\r\nEludiaiST \"|n ALDOYĄ -OMOLUDQ JIN - epoJ$ GE:GT -OOZT - 81094 SL KRA ejeuqe) \"u!\r\nEMEZSJEJĄ TZdZS E!UpoLPAZId OO:ST - SE:/ - HBĄEIZPOlUOd 88 ©SPOd EOS\r\nSE:GL - 008\r\n8YNVINHID3D . o8appPsAD \"SĄ \"U!\r\nAIN -Vld GE'GL -008 -u$ OE'TL AVL\r\n> 4U EMOMEJS z\r\nTNYINGOHAZYd -008 -1M SE:ST-008 - NOd 9 JSpod EHOĄZS\r\nZEE das ian AUDJI80|0JEWOJS T3ULqEB eiówa płstusBIU/ pElU8> |aid saaaą r\r\nPR! zo Ś O|DJEWOJRARUJĄ PIO! SRK psoud3ąsop Auizpo3 ra p EĄMODE|d\r\n\r\naosfa!W ZEJO Joltupod\r\nJEZEĄSM SZSOJd *3IU 1|S2f\r\n\r\nAis alnpfeuz 30m00EJd m AZ)\r\n\r\naosfalw zes0 Jorupod\r\nJEZEĄSM ŚZSOJd *3IU 1|S2f\r\n\r\n! lupoaepod ŚzsoJd 'yeą I|saf\r\n\r\npiApjejijo1d Teuiqe3\r\n318 alnpfeuz 30m00E|d M AZ)\r\n\r\nAPO POIU|BIZ] M IUEIUZON PEU EUJOMOJPZ EĄ4SIdO\r\n\r\n2/2",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Włochy"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9f0dd6a46854",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Włochy"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Włochy"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy pyta o stan opieki zdrowotnej nad uczniami w szkołach publicznych Dzielnicy Włochy. Interpelacja dotyczy obecności gabinetów profilaktyki zdrowotnej, dostępności pielęgniarki lub higienistki szkolnej (godziny, dni tygodnia, przyczyny ewentualnych ograniczeń) oraz organizacji opieki stomatologicznej w każdej szkole.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Włochy przekazał zestawienie zawierające informacje o funkcjonowaniu gabinetów profilaktyki zdrowotnej, dostępności pielęgniarki lub higienistki szkolnej oraz organizacji opieki stomatologicznej we wszystkich szkołach Dzielnicy Włochy. Liczba godzin pracy pielęgniarki lub higienistki szkolnej jest ustalana zgodnie z przepisami prawa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3096,7 +3194,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "jarosz-lukasz-interpelacja-nr-462",
-"updated": "2026-12-20T08:52:16",
+"updated": "2027-01-02T10:02:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+462.pdf/713c625d-00a5-8344-36eb-1d71c67cd4b1?t=1789733456367",
 "pdf_pismo_nazwa": "BIP+462.pdf",
@@ -3118,7 +3216,7 @@
 "numer": "28"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6d53c6411bb7",
 "lokalizacje": [
 {
@@ -3126,7 +3224,7 @@
 "lat": 52.206632,
 "lon": 20.905364,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3138,7 +3236,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny pyta o łączne kwoty wydatkowane przez Zakład Gospodarowania Nieruchomościami na remonty, naprawy i konserwację budynku przy ul. Rybnickiej 28, podział środków z czynszów na utrzymanie techniczne oraz planowany zakres i finansowanie remontów, w tym klatki schodowej, drzwi wejściowych i schodów.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami przekazuje informacje niezbędne do udzielenia odpowiedzi w terminie do 28 września 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3150,7 +3251,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-20",
 "slug": "hausman-michal-interpelacja-nr-461",
-"updated": "2026-12-20T09:28:20",
+"updated": "2027-01-02T10:13:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+461.pdf/92b1db67-4d5f-c0ce-f59e-bcb8c10ead63?t=1789715810597",
 "pdf_pismo_nazwa": "BIP+461.pdf",
@@ -3169,9 +3270,23 @@
 {
 "rodzaj": "ulica",
 "ulica": "Szybka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Szybka",
+"ulica2": "Instalatorów"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Szybka",
+"ulica2": "Równoległa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Łopuszańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fd36b2842c39",
 "lokalizacje": [
 {
@@ -3179,10 +3294,26 @@
 "lat": 52.202269,
 "lon": 20.943934,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Szybka / Równoległa",
+"lat": 52.200445,
+"lon": 20.945068,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Łopuszańska",
+"lat": 52.193413,
+"lon": 20.941575,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Szybka / Instalatorów"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -3191,7 +3322,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o możliwość fizycznego zabezpieczenia nieutwardzonego fragmentu ul. Szybkiej w rejonie nowego ronda, aby uniemożliwić wjazd pojazdów, oraz o podjęcie działań porządkowych, interwencji Straży Miejskiej i Policji oraz uprzątnięcie zalegających odpadów.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że wskazany teren został wygrodzony w sposób uniemożliwiający wjazd pojazdów, z zachowaniem przejścia dla pieszych i przejazdu dla rowerów. Sprzątanie terenu zostało zlecone. Realizacja inwestycji drogowej planowana jest na wiosnę 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3203,7 +3337,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "zaleski-mateusz-interpelacja-nr-460",
-"updated": "2026-12-20T09:23:50",
+"updated": "2027-01-02T10:12:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+460.pdf/f3a81831-0034-d411-bd6e-e7671139328e?t=1789377384696",
 "pdf_pismo_nazwa": "BIP+460.pdf",
@@ -3221,10 +3355,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Księdza Juliana Chrościckiego"
+"ulica": "Chrościckiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d166651c56b2",
 "lokalizacje": [
 {
@@ -3232,7 +3366,7 @@
 "lat": 52.208073,
 "lon": 20.901731,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3244,7 +3378,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy zwraca się z prośbą o usunięcie wyschniętych i obumarłych drzew oraz wymianę ich na nowe nasadzenia wzdłuż ul. Chrościckiego. Wnioskuje także o wykonanie dodatkowych nasadzeń drzew, krzewów i traw ozdobnych w celu zwiększenia ilości zieleni i poprawy estetyki ulicy.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Włochy informuje, że wystosowano pismo do Zarządu Zieleni m.st. Warszawy, odpowiedzialnego za drzewa w tej lokalizacji. Uzyskana odpowiedź zostanie przekazana radnemu w odrębnym piśmie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3256,7 +3393,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "zaleski-mateusz-interpelacja-nr-459",
-"updated": "2026-12-20T09:24:02",
+"updated": "2027-01-02T10:12:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+459.pdf/f738b418-49a0-9264-8d90-b75da080e186?t=1789377239777",
 "pdf_pismo_nazwa": "BIP+459.pdf",
@@ -3279,9 +3416,24 @@
 {
 "rodzaj": "ulica",
 "ulica": "Uśmiech"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wszemirowska",
+"ulica2": "Obywatelska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wszemirowska",
+"ulica2": "Latarnika"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Uśmiech",
+"ulica2": "Świerszcza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a90dd08ccc66",
 "lokalizacje": [
 {
@@ -3289,14 +3441,35 @@
 "lat": 52.20527,
 "lon": 20.89684,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Uśmiech",
 "lat": 52.204806,
 "lon": 20.906904,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wszemirowska / Obywatelska",
+"lat": 52.206324,
+"lon": 20.894602,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wszemirowska / Latarnika",
+"lat": 52.205589,
+"lon": 20.896401,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Uśmiech / Świerszcza",
+"lat": 52.204039,
+"lon": 20.907566,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3308,7 +3481,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o podjęcie działań dotyczących wymiany nawierzchni chodników przy ul. Wszemirowskiej oraz ul. Uśmiech na wskazanych odcinkach ze względu na zły stan techniczny, który obniża komfort i bezpieczeństwo pieszych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że po ocenie stanu technicznego uwzględniono w planach remontowych wymianę nawierzchni chodników na obu wskazanych odcinkach. Prace zaplanowano do końca 2026 roku, pod warunkiem posiadania odpowiednich środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3320,7 +3496,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "tarka-hanna-interpelacja-nr-458",
-"updated": "2026-12-20T09:24:08",
+"updated": "2027-01-02T10:12:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+458.pdf/5a33729b-6df1-3f54-6f10-b15ed97a8dc9?t=1789377109747",
 "pdf_pismo_nazwa": "BIP+458.pdf",
@@ -3334,9 +3510,19 @@
 {
 "rodzaj": "ulica",
 "ulica": "Składowa"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Składowa",
+"ulica2": "Śląska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Składowa",
+"ulica2": "Drukarzy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b7deec61686d",
 "lokalizacje": [
 {
@@ -3344,7 +3530,21 @@
 "lat": 52.206464,
 "lon": 20.918053,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Składowa / Śląska",
+"lat": 52.206162,
+"lon": 20.917868,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Składowa / Drukarzy",
+"lat": 52.207093,
+"lon": 20.918301,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3356,7 +3556,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Włochy pyta o możliwość zainstalowania lampy oświetleniowej na ulicy Składowej pomiędzy ulicami Śląską a Drukarzy, wskazując na brak oświetlenia na tym odcinku i związane z tym zagrożenie dla mieszkańców.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3368,7 +3571,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "tarka-hanna-interpelacja-nr-457",
-"updated": "2026-12-20T09:24:20",
+"updated": "2027-01-02T10:12:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+457.pdf/d9166083-3b06-5f2b-0901-d31fe3e20c86?t=1789377005970",
 "pdf_pismo_nazwa": "BIP+457.pdf",
@@ -3391,9 +3594,24 @@
 {
 "rodzaj": "ulica",
 "ulica": "Owalna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Drukarzy",
+"ulica2": "Składowa"
+},
+{
+"rodzaj": "adres",
+"ulica": "Drukarzy",
+"numer": "325"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Owalna",
+"ulica2": "Drukarzy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "97cceac55391",
 "lokalizacje": [
 {
@@ -3401,14 +3619,28 @@
 "lat": 52.208998,
 "lon": 20.924486,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Owalna",
 "lat": 52.207431,
 "lon": 20.922603,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Drukarzy / Składowa",
+"lat": 52.207093,
+"lon": 20.918301,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Owalna / Drukarzy",
+"lat": 52.207698,
+"lon": 20.920591,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3420,7 +3652,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Włochy pyta o termin wymiany nawierzchni chodników na ulicach Drukarzy (odcinek Składowa – Cegielniana, 325 m) i Owalnej (odcinek Drukarzy – Cz. Kłosia, 100 m), wskazując na zniszczone i nierówne płyty utrudniające mieszkańcom poruszanie się oraz tworzące kałuże podczas deszczu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy informuje, że prace remontowe wymiany nawierzchni chodników na wskazanych odcinkach zostały uwzględnione w planach remontowych i zostaną przeprowadzone do końca 2026 roku, pod warunkiem posiadania wystarczających środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3432,7 +3667,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "siddique-olesiejuk-mahbub-interpelacja-nr-456",
-"updated": "2026-12-20T09:29:33",
+"updated": "2027-01-02T10:14:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+456.pdf/f066bc22-a0f8-1b63-fc85-a03bf751d118?t=1789376836681",
 "pdf_pismo_nazwa": "BIP+456.pdf",
@@ -3452,9 +3687,26 @@
 "rodzaj": "adres",
 "ulica": "Lechicka",
 "numer": "29"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Sabały"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Leżajska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Działkowa"
+},
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Sabały",
+"ulica2": "Hynka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7415c8e97e2d",
 "lokalizacje": [
 {
@@ -3462,7 +3714,35 @@
 "lat": 52.192508,
 "lon": 20.962412,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Sabały",
+"lat": 52.189042,
+"lon": 20.959081,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Leżajska",
+"lat": 52.191773,
+"lon": 20.972887,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Działkowa",
+"lat": 52.176915,
+"lon": 20.932654,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Sabały / Franciszka Hynka",
+"lat": 52.189579,
+"lon": 20.959549,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3474,7 +3754,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy wnioskuje o pilną naprawę i wymianę nawierzchni chodników na terenie Okęcia, w tym na ul. Sabały, ul. Leżajskiej i ul. Działkowej, oraz o zabezpieczenie i naprawę zapadniętej nawierzchni chodnika przy ul. Lechickiej 29, która stanowi zagrożenie dla bezpieczeństwa pieszych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Włochy informuje, że remonty chodników na ul. Sabały, ul. Leżajskiej i ul. Działkowej zostały uwzględnione w planach remontowych i zostaną przeprowadzone do końca 2026 roku, pod warunkiem posiadania odpowiednich środków finansowych. Zapadnięta nawierzchnia chodnika przy ul. Lechickiej 29 została niezwłocznie naprawiona po otrzymaniu zgłoszenia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3486,7 +3769,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-23",
 "slug": "hausman-michal-interpelacja-nr-455",
-"updated": "2026-12-20T09:36:12",
+"updated": "2027-01-02T10:16:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+455.pdf/d2080c6f-01b5-ca52-67d4-e9e302a4a0ff?t=1789132682145",
 "pdf_pismo_nazwa": "BIP+455.pdf",
@@ -3507,7 +3790,7 @@
 "ulica": "Bakalarska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1cad3701590c",
 "lokalizacje": [
 {
@@ -3515,7 +3798,7 @@
 "lat": 52.193908,
 "lon": 20.9565,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3527,7 +3810,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o uwzględnienie w planach remontowych wymiany zniszczonej nawierzchni chodnika po północnej stronie ul. Bakalarskiej, która stwarza utrudnienia i zagrożenie dla pieszych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy po ocenie stanu technicznego uwzględnił remont w planach. Prace zaplanowano do końca 2026 roku, pod warunkiem posiadania środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3539,7 +3825,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "hausman-michal-interpelacja-nr-454",
-"updated": "2026-12-20T09:42:46",
+"updated": "2027-01-02T10:17:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+454.pdf/0a0130e1-1d45-4b82-ee3b-9584de9dd859?t=1788785553308",
 "pdf_pismo_nazwa": "BIP+454.pdf",
@@ -3560,7 +3846,7 @@
 "ulica": "Rakowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "516e70726b2b",
 "lokalizacje": [
 {
@@ -3568,7 +3854,7 @@
 "lat": 52.197471,
 "lon": 20.95293,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3580,7 +3866,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualny stan postępowania dotyczącego działek ewidencyjnych nr 25/1, 25/2, 219/3 i 219/4 z obrębu 2-05-01 w rejonie ul. Rakowskiej, w tym o etap regulacji stanu prawnego i ewentualne nowe okoliczności.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że działki stanowią obecnie własność m.st. Warszawy na podstawie decyzji Wojewody Mazowieckiego z grudnia 2025 r. i lutego 2026 r. Trwa ujawnianie praw w rejestrze wieczystym. Dla działek 25/1 i 25/2 spółka Miejskie Przedsiębiorstwo Oczyszczania posiada roszczenie o użytkowanie wieczyste. Działki 219/3 i 219/4 zostały przekazane do utrzymania Wydziałowi Ochrony Środowiska. Zarząd nie podjął decyzji o zagospodarowaniu ze względu na trwającą regulację.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3592,7 +3881,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-06",
 "slug": "bulwan-szymon-interpelacja-nr-453",
-"updated": "2026-12-20T09:46:03",
+"updated": "2027-01-02T10:17:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+453.pdf/3e9d7ba7-5f5e-071e-1c76-2ab835001203?t=1788785406359",
 "pdf_pismo_nazwa": "BIP+453.pdf",
@@ -3609,11 +3898,20 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nszyciem września 2026 r.\r\nZnak sprawy: UD-XVI-WOR.0003.13.2026\r\n\r\nUrząd Miasta Stołecznego Warszawy\r\n\r\n| Urząd Dzielnicy Włoch Pan \"\"\"\r\nWydział Obsługi Rady Dzielnicy Włochy Krzysztof Mamiński\r\nj OE CEGNAE Prezes Zarządu\r\nata Ą AO\r\nwdów: | 2026 -09- 1 7 | Polskich Kolei Państwowych S.A.\r\n\r\niDotyczy: interpelacji BIP 45\r\n\r\nw załączeniu przekazuję interpelację z dnia 4.09.2026 r., złożoną przez Pana Szymona Bulwana\r\nradnego Dzielnicy Włochy m.st. Warszawy w sprawie zapewnienia bezpieczeństwa na obszarze\r\npomiędzy stacją PKP Włochy a ulicą Bolesława Chrobrego.\r\n\r\nW związku z koniecznością udzielenia odpowiedzi w odpowiednim terminie proszę o przekazanie\r\ninformacji (w wersji edytowalnej na adres e-mail: wlochy.sekretariat Qum.warszawa.pl oraz\r\npapierowej) do dnia 22.09.2026 r.\r\n\r\nDo wiadomości: s\r\n\r\n1. Pan Szymon Bulwan\r\nRadny Dzielnicy Włochy\r\nm.st. Warszawy\r\n\r\n2. Pani Halina Berłowska\r\nPrzewodnicząca\r\nRady Dzielnicy Włochy\r\nm.st. Warszawy",
 "lok_wzmianki": [
 {
+"rodzaj": "obiekt",
+"ulica": "Chrobrego",
+"nazwa": "stacja PKP Włochy"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Bolesława Chrobrego"
+"ulica": "Chrobrego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Tynkarska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "089728d61e19",
 "lokalizacje": [
 {
@@ -3621,7 +3919,14 @@
 "lat": 52.204465,
 "lon": 20.915463,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Tynkarska",
+"lat": 52.20243,
+"lon": 20.907276,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3633,7 +3938,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy wnioskuje o niezwłoczne zapewnienie bezpieczeństwa na obszarze pomiędzy stacją PKP Włochy a ulicą Bolesława Chrobrego. Pyta o działania wobec nielegalnych salonów z automatami do gier hazardowych, możliwość zagrodzenia wjazdu na plac dla samochodów, naprawę zniszczonych płyt chodnikowych oraz działania wobec właściciela działki (PKP S.A.).",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał interpelację do odpowiednich jednostek i zobowiązał się do udzielenia odpowiedzi do 22 września 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3645,7 +3953,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-23",
 "slug": "grupa-radnych-interpelacja-nr-452",
-"updated": "2026-12-20T09:43:22",
+"updated": "2027-01-02T10:17:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+452.pdf/16f30090-952b-a4bf-3e81-edacf07e8b86?t=1788785183140",
 "pdf_pismo_nazwa": "BIP+452.pdf",
@@ -3662,44 +3970,26 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257. 02-133 Warszawa, tel. 22 443 42 00.faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl. um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, 23 września 2026\r\n\r\nUD-XVI-WOR.0003.12.2026.ACY\r\n\r\n| urząd Miasta Stołecznego Warszawy |\r\n\r\n| Urząd Dzielnicy Włochy | Pani Olga Ignatowska\r\n| wydział Obsługi Rady Dzielnicy Włochy Pan Sebastian Piliński\r\n| 2] Pan Radosław Sosnowski\r\n|data | 2026 -09- 23 Pan Szymon Bulwan\r\nwpływu | Pan Tomasz Pisarek\r\nRadni Dzielnicy Włochy m.st. Warszawy\r\n|Podpis POPR |\r\n\r\nDotyczy: interpelacji BIP nr 452\r\n\r\nW odpowiedzi na interpelację z dnia 03 września 2026 r. w sprawie skierowanych wobec twórcy\r\n„Włochy TV” Wezwania do zaniechania naruszeń praw autorskich z dnia 30 marca 2026 r. oraz\r\nPrzedsądowego ostatecznego wezwania do zaniechania naruszeń praw autorskich z dnia 07 lipca 2026\r\nr. udzielam odpowiedzi na skierowane zapytania:\r\n\r\nAd. 1: Podstawę wystosowanych wezwań stanowi art. 17 w zw. z art. 67 ust. 1 oraz art. 16 pkt 3\r\nustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (t.j. Dz.U. z 2025 r. poz. 24)\r\n[dalej: „p.a.”]\r\n\r\nAd. 2: Udostępnianie całości zapisu transmisji i nagrań obrad Rady Dzielnicy Włochy m.st. Warszawy\r\nprzez podmioty trzecie powinno odbywać się ze wskazaniem źródła oraz w niezmienionej formie i\r\ntreści tj. bez umieszczania w treści transmisji/nagrania dodatkowych elementów tj. np. logo telewizji\r\ninternetowej, które mogłoby sugerować, że twórcą czy też właścicielem nagrania jest dana platforma.\r\nDopuszczalne jest udostępnianie linków do transmisji i archiwalnych nagrań na portalu eSesja.tv.\r\nDopuszczalne jest także, w ramach tzw. „prawa cytatu” umieszczenie fragmentu nagrania zawierającego\r\nnp. wypowiedź radnego do której następnie autor innego utworu publicystycznego odnosi się w swoim\r\nmateriale.\r\n\r\nAd. 3: W przedmiotowej sprawie nie stwierdzono potrzeby wydawania pisemnej opinii prawnej,\r\nponadto ewentualna opinia prawna jest dokumentem wewnętrznym, która nie podlega udostępnieniu.\r\nPrzedsądowe wezwanie i poprzedzające je wezwanie zostały sporządzone na podstawie ustnej\r\nkonsultacji z radcami prawnymi z zewnętrznej Kancelarii Prawnej prowadzącej obsługę spraw Urzędu\r\nDzielnicy Włochy oraz na podstawie przedstawionych rekomendacji co do możliwych działań. Nie\r\nzostała sporządzona pisemna opinia prawna, która mogłaby zostać udostępniona zgodnie z wnioskiem.\r\n\r\nAd. 4: W latach 2021 - 2026 r. Urząd Dzielnicy Włochy nie kierował wezwań do zaprzestania naruszeń\r\npraw autorskich do innych instytucji publicznych, osób fizycznych, osób prawnych czy też innych\r\npodmiotów. Urząd Dzielnicy Włochy w ww. okresie nie stwierdził innych przypadków\r\ntransmitowania/retransmitowania obrad z naruszeniem ustawy o prawie autorskim i prawach\r\npokrewnych.\r\n\r\nOsoba do kontaktu: Artur Załuski, azałuskiQum.warszawa.pl, tel. 22 443 43 18\r\n\n\nZ wyrazami szacunku\r\n\r\nJarosław Karcz\r\nBurmistrz Dzielnicy\r\nUrząd Dzielnicy Włochy\r\n23 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\nDo wiadomości:\r\n\r\nPani Halina Berłowska — Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Włochy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "obszar",
+"nazwa": "Włochy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "518cc2842cad",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Włochy",
-"lat": 52.192292,
-"lon": 20.959289,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Śródmieście",
+"dzielnice_tekst": [
 "Włochy"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Śródmieście",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnoszą o wyjaśnienie podstawy prawnej skierowania wezwań do zaprzestania streamingu i retransmisji obrad rady przez lokalne media oraz możliwości publikacji nagrań z obrad przez mieszkańców i organizacje. Pytają także o udostępnienie opinii prawnej uzasadniającej działania urzędu oraz o informacje o innych skierowanych wezwaniach w tej sprawie w latach 2021–2026.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy wskazuje, że podstawę prawną stanowiły przepisy ustawy o prawie autorskim i prawach pokrewnych. Dopuszcza udostępnianie nagrań obrad przez podmioty trzecie jedynie ze wskazaniem źródła, w niezmienionej formie i bez dodatkowych elementów sugerujących ich autorstwo. Nie sporządzono pisemnej opinii prawnej, a wezwania nie były kierowane do innych podmiotów w latach 2021–2026.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3730,13 +4020,9 @@
 {
 "rodzaj": "ulica",
 "ulica": "Instalatorów"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Dawna pętla autobusowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "dab9f5e5b738",
 "lokalizacje": [
 {
@@ -3744,28 +4030,22 @@
 "lat": 52.198818,
 "lon": 20.955762,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Dawna pętla autobusowa",
-"lat": 52.319952,
-"lon": 20.940476,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 }
 ],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
 "Włochy"
 ],
 "obszary": [
-"Białołęka",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny prosi o pilną naprawę lamp przy ul. Instalatorów i pętli autobusowej oraz o harmonogram realizacji projektu oświetlenia z budżetu obywatelskiego.",
+"podsumowanie_odpowiedz": "Dzielnica poprosiła Zarząd Dróg Miejskich o informacje do 23 września 2026 r. W piśmie nie podano terminu naprawy.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -3777,7 +4057,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "hausman-michal-interpelacja-nr-450",
-"updated": "2026-12-20T09:48:02",
+"updated": "2027-01-02T10:20:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+450.pdf/54312cfc-827c-caaa-9026-b07030163718?t=1788784868507",
 "pdf_pismo_nazwa": "BIP+450.pdf",
@@ -3798,7 +4078,7 @@
 "ulica": "Szybka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c914ebf58281",
 "lokalizacje": [
 {
@@ -3806,7 +4086,7 @@
 "lat": 52.202269,
 "lon": 20.943934,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3818,7 +4098,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o interwencję w sprawie naprawy lub odtworzenia uszkodzonego systemu melioracyjnego przy ul. Szybkiej, zniszczonego podczas prac budowlanych przy ul. Równoległej, oraz wzywa do natychmiastowego usunięcia szkód przez wykonawcę inwestycji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy po przeprowadzeniu wizji lokalnej potwierdził uszkodzenia systemu melioracyjnego i chodnika. Wykonawca został zobowiązany do niezwłocznego usunięcia nieprawidłowości, co zostało zrealizowane. Naprawy przywróciły funkcjonowanie infrastruktury, a teren objęty pracami pozostaje placem budowy pod odpowiedzialnością wykonawcy do czasu odbioru inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3830,7 +4113,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "hausman-michal-interpelacja-nr-449",
-"updated": "2026-12-20T09:48:19",
+"updated": "2027-01-02T10:20:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/BIP+449.pdf/f33e7335-6cb0-dbeb-5918-8965a2c78abf?t=1793016631725",
 "pdf_pismo_nazwa": "BIP+449.pdf",
@@ -3855,7 +4138,7 @@
 "ulica": "Łopuszańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "501e3f542e58",
 "lokalizacje": [
 {
@@ -3863,14 +4146,14 @@
 "lat": 52.19841,
 "lon": 20.941179,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Łopuszańska",
 "lat": 52.193413,
 "lon": 20.941575,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3882,7 +4165,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość montażu progów zwalniających na ul. Równoległej w kierunku ul. Łopuszańskiej w celu poprawy bezpieczeństwa pieszych, zwłaszcza w związku z nowymi inwestycjami i wzrostem ruchu.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że progi zwalniające zaprojektowano jedynie dla etapu V inwestycji, a na pozostałych odcinkach nie przewidziano takich rozwiązań. Po zakończeniu inwestycji i przekazaniu drogi do Zarządu Dróg Miejskich możliwe będzie wystąpienie z wnioskiem o analizę bezpieczeństwa ruchu i ewentualne wprowadzenie dodatkowych środków uspokojenia ruchu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3894,7 +4180,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "wojdalski-janusz-andrzej-interpelacja-nr-448",
-"updated": "2026-12-20T09:50:35",
+"updated": "2027-01-02T10:20:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+448.pdf/ece7e212-9480-eecd-39fd-97dfe619aac7?t=1788528005490",
 "pdf_pismo_nazwa": "BIP+448.pdf",
@@ -3913,9 +4199,29 @@
 {
 "rodzaj": "ulica",
 "ulica": "Wałowicka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wałowicka",
+"ulica2": "Ciszewska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wałowicka",
+"ulica2": "Nastrojowa"
+},
+{
+"rodzaj": "adres",
+"ulica": "Wałowicka",
+"numer": "5"
+},
+{
+"rodzaj": "adres",
+"ulica": "Wałowicka",
+"numer": "10"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5cd229e82afb",
 "lokalizacje": [
 {
@@ -3923,7 +4229,28 @@
 "lat": 52.210337,
 "lon": 20.916202,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wałowicka / Ciszewska",
+"lat": 52.20981,
+"lon": 20.914415,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wałowicka / Nastrojowa",
+"lat": 52.210261,
+"lon": 20.915753,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wałowicka 10",
+"lat": 52.210056,
+"lon": 20.915567,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3935,7 +4262,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy zwraca się z wnioskiem do Zarządu Dróg Miejskich o przeprowadzenie gruntownego remontu nawierzchni ulicy Wałowickiej, wskazując na liczne usterki i wady wykonawcze, w tym zagłębienia w jezdni, koleiny, rozlewiska oraz wadliwe wykonanie studzienek, które powodują problemy z odprowadzaniem wód i drganiami w okolicznych budynkach.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy przekazuje interpelację do Zarządu Dróg Miejskich i oczekuje na udzielenie odpowiedzi w terminie do 30 września 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3947,7 +4277,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-16",
 "slug": "wojdalski-janusz-andrzej-interpelacja-nr-447",
-"updated": "2026-12-20T09:50:50",
+"updated": "2027-01-02T10:20:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+447.pdf/4a2311c7-14a5-4a7a-af79-9a66cf13b439?t=1788527915192",
 "pdf_pismo_nazwa": "BIP+447.pdf",
@@ -3969,7 +4299,7 @@
 "numer": "28"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "09fe7bdd8ab9",
 "lokalizacje": [
 {
@@ -3977,7 +4307,7 @@
 "lat": 52.206632,
 "lon": 20.905364,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3989,7 +4319,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o przeprowadzenie remontu klatki schodowej budynku przy ul. Rybnickiej 28 oraz naprawy schodów wejściowych do nieruchomości.",
+"podsumowanie_odpowiedz": "Burmistrz przekazuje wyjaśnienia Zakładu Gospodarowania Nieruchomościami, który informuje o trwających formalnościach związanych z remontem schodów zewnętrznych (umowa w trakcie podpisywania) oraz planowanym na 2027 rok kompleksowym remoncie klatki schodowej, poprzedzonym opracowaniem dokumentacji projektowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4001,7 +4334,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "wojdalski-janusz-andrzej-interpelacja-nr-446",
-"updated": "2026-12-20T09:51:02",
+"updated": "2027-01-02T10:20:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+446.pdf/a24af667-485c-f593-0a2c-e002d3ebe18d?t=1788527773897",
 "pdf_pismo_nazwa": "BIP+446.pdf",
@@ -4016,16 +4349,26 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.78,
 "tresc_odpowiedzi": "Aleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl. um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nże Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 17 września 2026 r.\r\n\r\nZnak new UD-XVI-WOR.0003.1.2026\r\nUrząd Miasta Stoteczr 1ego W\r\nUrząd Dzieln Włoc ft Z\r\n\r\nWydział Obsługi Rad; D zielnicy włochy Pan\r\nyli Janusz Wojdalski\r\n2026 1-0 18 olei\r\nRadny Dzielnicy Włochy m.st. Warszawy\r\n\r\n|Podpls ,,\r\n\r\n1..00400049050000\r\n\r\nW sprawie: UD-XVI-WOR.0003.1.2026 - BIP 446\r\n\r\nSzanowny Panie,\r\n\r\nodpowiadając na Pana interpelację z 29 sierpnia 2026 r. w sprawie zagospodarowania Glinianek\r\nZałuskich informuję, że umowa na wykonanie dokumentacji koncepcyjno-projektowej\r\nzagospodarowania Glinianek Załuskich wraz z zielenią towarzyszącą została zaplanowana\r\n\r\ndo wykonania w czterech etapach. Terminy realizacji etapów II, III i IV uległy przedłużeniu\r\n\r\nna podstawie aneksów nr 1 i 2 do umowy. Powodem zmiany terminów był długotrwały czas\r\npostępowań administracyjnych, dotyczących otrzymania stosownych zezwoleń, w tym ustalenie\r\nbraku konieczności uzyskania decyzji o środowiskowych uwarunkowaniach zgody na realizację\r\nprzedsięwzięcia oraz pozwolenia wodnoprawnego na wykonanie prac i retencjonowanie wód\r\n\r\nw zbiornikach. Termin wykonania IV etapu dokumentacji, polegającego na opracowaniu Projektu\r\nbudowlano-wykonawczego wraz z uzyskaniem niezbędnych uzgodnień i decyzji pozwolenie\r\n\r\nna budowę został wydłużony do dnia 30.09.2026 r.\r\n\r\nPo otrzymaniu przedmiotowej dokumentacji Dzielnica Włochy przeanalizuje możliwość pozyskania\r\nśrodków finansowych na realizację wskazanego przedsięwzięcia.\r\n\r\nOsoba do kontaktu: Ewa Budyta, 22 443 42 03, ebudyta©Q©um.warszawa.pl, adres do korespondencji:\r\nWydział Ochrony Środowiska dla Dzielnicy Włochy m.st. Warszawy, Al. Krakowska 257, 02-133\r\nWarszawa, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\nDzielnicy Włochy m.st. Warszawy\r\nJarosław Karcz",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Glinianki Załuskie"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e27ada81c5b7",
 "lokalizacje": [],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Glinianki Załuskie"
+],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [],
+"podsumowanie_pismo": "Radny pyta o harmonogram prac, przewidziane środki finansowe oraz aktualny stan realizacji zagospodarowania Glinianek Załuskich, a także wnioskuje o zamieszczenie informacji o inwestycji w Biuletynie Informacyjnym Dzielnicy Włochy.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że umowa na dokumentację koncepcyjno-projektową została podzielona na cztery etapy, z których terminy realizacji etapów II, III i IV zostały przedłużone do 30.09.2026 r. z powodu długotrwałych postępowań administracyjnych. Po otrzymaniu dokumentacji Dzielnica przeanalizuje możliwość pozyskania środków finansowych na realizację inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4037,7 +4380,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-16",
 "slug": "siddique-olesiejuk-mahbub-interpelacja-nr-444",
-"updated": "2026-12-20T10:17:16",
+"updated": "2027-01-02T10:30:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+444.pdf/f50dc76c-011c-9528-963e-65619e33d4be?t=1787742133003",
 "pdf_pismo_nazwa": "BIP+444.pdf",
@@ -4054,20 +4397,43 @@
 "tresc_odpowiedzi": "sk\r\n\r\nW Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00,faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa )września 2026 r.\r\n\r\n2ą0 Młasta Stołecznego Warszawy |\r\n\r\ndoża Urząd Dzielnicy włochy ;\r\n*ydzial Obsługi Rady Dzielnicy WI\r\n\r\na z Ri ochy\r\n\r\nlae 1 i\r\nMahbub Siddique - Olesiejuk, 2026 -09- 1 5\r\nRadny Dzielnicy Włochy | E_: |\r\n\r\nm.st. Warszawy\r\n\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.111.2026.JSZ\r\n\r\nKLOCODOOOAA NAA\r\nMMALIEDYCEPA\r\n\r\nw sprawie: UD-XV|-WOR.0003.111.2026.SSA - BIP 444\r\nEW '|'mp- Kvl- JoQR.D0D3 ZY. WŁE-\r\n\r\n2 08 wę\r\n\r\nw załączeniu przekazuję skan odpowiedzi Zakładu Gospodarowania Nieruchomościami\r\nz 4.09.2026 r. na Pana interpelację dotyczącą opracowania i wdrożenia nowej organizacji\r\nruchu przy ul. 1 Sierpnia 30B-44.\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Halina Berłowska\r\nPrzewodnicząca\r\nRady Dzielnicy Włochy\r\nm.st. Warszawy\r\n\n\nZAKŁAD GOSPODAROWANIA NIERUCHOMOŚCIAMI\r\n\r\nW DZIELNICY WŁOCHY M.ST. WARSZAWY\r\n\r\nul. Bolesława Chrobrego 7, 02-479 Warszawa, tel./fax 22 863 55 24\r\nwlochy.zgnQum.warszawa.pl, www.wlochy.um.warszawa.pl/waw/zgn-wlochy\r\n\r\nWarszawa, 4 września 2026 r.\r\n\r\nZnak sprawy: 0OK.053.00001.2026\r\nNr kancelaryjny: PW/ZGN-XVI-SEK.4308/2026.ŻS\r\n\r\nPan\r\n\r\nJarosław Karcz\r\n\r\nBurmistrz Dzielnicy Włochy\r\nm.st. Warszawy\r\n\r\nal. Krakowska 257\r\n\r\n02 - 133 Warszawa\r\n\r\nW sprawie: UD-XV|-WOR.0003.111.2026.SSA (BIP 444)\r\n\r\nZakład Gospodarowania Nieruchomościami w Dzielnicy Włochy m.st. Warszawy w odpowiedzi\r\n\r\nna interpelację radnego Dzielnicy Włochy m.st. Warszawy Pana Mahbuba Siddique — Olesiejuk\r\n\r\nz dnia 25 sierpnia 2026 r. przesłaną za pismem Burmistrza Dzielnicy Włochy\r\n\r\nznak UD-XVI-WOD-BS.0003.1.2026.JSZ z dnia 31 sierpnia 2026 r. informuje, że tutejszy Zakład posiada\r\nopracowany projekt remontu drogi wewnętrznej przy ul. 1 Sierpnia na odcinku od nr 36 do nr 44.\r\nProjekt obejmuje m. in. wykonanie progów zwalniających, wyznaczenie przejść dla pieszych,\r\nprzebudowę istniejących miejsc parkingowych wzdłuż drogi, budowę nowych zatoczek parkingowych\r\nw miejscach wygrodzonych terenów zielonych przyległych bezpośrednio do budynków, remont\r\nchodników przyległych do pasa drogi, budowę systemu odwodnienia drogi oraz wprowadzenie nowej\r\norganizacji ruchu. Szacunkowy koszt realizacji inwestycji wynosi 3 400 000,00 zł.\r\n\r\nRealizacja przedmiotowego projektu remontu drogi będzie możliwa po zabezpieczeniu środków\r\nfinansowych na ten cel.\r\n\r\nSprawę prowadzi: Agnieszka Głazowska AglazowskaQum.warszawa.pl, tel. 22 863 55 24,\r\nadres do korespondencji: Bolesława Chrobrego 7, 02-479 Warszawa, PUAP: ZGNWlochy\r\nADE: PL-95715-54271-EGGAH-31.",
 "lok_wzmianki": [
 {
+"rodzaj": "ulica",
+"ulica": "1 Sierpnia"
+},
+{
 "rodzaj": "adres",
 "ulica": "1 Sierpnia",
-"numer": "30b"
+"numer": "30B"
+},
+{
+"rodzaj": "adres",
+"ulica": "1 Sierpnia",
+"numer": "44"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b55912e2bcd0",
 "lokalizacje": [
 {
-"nazwa": "1 Sierpnia 30b",
+"nazwa": "1 Sierpnia",
+"lat": 52.19287,
+"lon": 20.974885,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "1 Sierpnia 30B",
 "lat": 52.194542,
 "lon": 20.972165,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "1 Sierpnia 44",
+"lat": 52.195716,
+"lon": 20.964692,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4079,7 +4445,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się o opracowanie i wdrożenie nowej organizacji ruchu, oznakowania, wyznaczenie przejść dla pieszych oraz miejsc parkingowych na terenie objętym regulaminem wjazdu i postoju przy ul. 1 Sierpnia 30B-44, uwzględniając potrzeby mieszkańców i bezpieczeństwo użytkowników drogi.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami informuje, że posiada opracowany projekt remontu drogi wewnętrznej przy ul. 1 Sierpnia (odcinek 36-44), obejmujący m.in. wykonanie progów zwalniających, wyznaczenie przejść dla pieszych, przebudowę miejsc parkingowych, budowę nowych zatoczek, remont chodników, system odwodnienia oraz nową organizację ruchu. Szacunkowy koszt inwestycji wynosi 3 400 000 zł. Realizacja zależy od zabezpieczenia środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4091,7 +4460,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "siddique-olesiejuk-mahbub-interpelacja-nr-443",
-"updated": "2026-12-20T10:18:00",
+"updated": "2027-01-02T10:30:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+443.pdf/a3417971-8642-9bf4-60ad-6db730ac6624?t=1787741969346",
 "pdf_pismo_nazwa": "BIP+443.pdf",
@@ -4108,19 +4477,20 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, 8 września 2026 r.\r\n\r\nZnak sprawy: UD-XVI-WOR.0003.16.2026\r\n\r\nPani\r\n\r\nAneta Pozowska\r\n\r\nDyrektor\r\n\r\nZakładu Gospodarowania Nieruchomościami\r\n\r\nw Dzielnicy Włochy m.st. Warszawy\r\nDotyczy: BIP 443\r\nSzanowna Pani Dyrektor,\r\n\r\nw załączeniu przekazuję interpelację radnego Dzielnicy Włochy m.st. Warszawy - Pana Mahbuba\r\nSiddique-Olesiejuka z dnia 25 sierpnia 2026 r. w sprawie usunięcia uschłego drzewostanu i nasadzenia\r\nnowych drzew przy ul. Kleszczowej 22.\r\n\r\nJednocześnie, zgodnie z $ 18 zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia\r\n\r\n18 sierpnia 2017 r. w sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych\r\n\r\nm.st. Warszawy i radnych dzielnic m.st. Warszawy (...), proszę o przekazanie informacji niezbędnych\r\ndo udzielenia odpowiedzi na interpelację Radnego Dzielnicy Włochy m.st. Warszawy\r\n\r\n(w wersji edytowalnej na adres e-mail: wlochy.sekretariatQum.warszwa.pl oraz papierowej) w terminie\r\ndo dnia 8 września 2026 r.\r\n\r\nUrząd Miasta Stołecznego Warszawy\r\n| | Urząd Dzielnicy Włochy\r\n| Wydział Obsługi Rady Dzielnicy Włochy\r\n\r\n| |\r\ngw | 2028 -08- 0\r\n\r\nKom DZIELNICY\r\n\r\nrear e nooo ooo coo00040000\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Mahbub Siddique-Olesiejuk, Radny Dzielnicy Włochy m.st. Warszawy.\r\n2. Pani Halina Berłowska, Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Kleszczowa"
+"rodzaj": "adres",
+"ulica": "Kleszczowa",
+"numer": "22"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "337397485b74",
 "lokalizacje": [
 {
-"nazwa": "Kleszczowa",
-"lat": 52.198475,
-"lon": 20.918894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Kleszczowa 22",
+"lat": 52.198418,
+"lon": 20.91843,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4132,7 +4502,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o usunięcie dwóch obumarłych sadzonek drzew oraz nasadzenie kilku nowych drzew na terenie podwórka przy ul. Kleszczowej 22, w tym jednego drzewa iglastego, z uwzględnieniem warunków siedliskowych i możliwości realizacji w ramach Budżetu Obywatelskiego.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami przekazał informacje niezbędne do udzielenia odpowiedzi na interpelację w terminie do 8 września 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4144,7 +4517,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "siddique-olesiejuk-mahbub-interpelacja-nr-442",
-"updated": "2026-12-20T10:18:27",
+"updated": "2027-01-02T10:30:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+442.pdf/4bc7c607-10aa-75ae-1c18-d3d14f29c0cd?t=1787741852808",
 "pdf_pismo_nazwa": "BIP+442.pdf",
@@ -4162,43 +4535,49 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Krakowska",
+"nazwa": "Park Kotańskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Krakowska"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"ulica": "Krakowska",
+"nazwa": "schody przy al. Krakowskiej"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "teren sportowo-rekreacyjny od strony torów linii radomskiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5617257bffde",
 "lokalizacje": [
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Aleja Krakowska",
+"lat": 52.179699,
+"lon": 20.947539,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: teren sportowo-rekreacyjny od strony torów linii radomskiej"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
-"Wawer"
+"Włochy"
 ],
 "obszary": [
-"Śródmieście",
-"Wawer"
-]
+"Włochy"
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o wykonanie cięć pielęgnacyjnych lip drobnolistnych w Parku Kotańskim oraz uporządkowanie i zabezpieczenie skarpy przy schodach od strony al. Krakowskiej. Pyta o termin realizacji prac i udostępnienie bezpiecznego zejścia z alei do parku.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że do końca września 2026 roku zostanie przywrócona przepisowa skrajnia chodnika wzdłuż alejek w parku. W sprawie zjazdu dla osób z niepełnosprawnościami wystosowano pismo do Zarządu Dróg Miejskich. Po udostępnieniu przejścia planowane jest uporządkowanie i zabezpieczenie skarpy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4246,7 +4625,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "bulwan-szymon-interpelacja-nr-440",
-"updated": "2026-12-20T10:23:36",
+"updated": "2027-01-02T10:31:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+440.pdf/f39a8bea-5e3e-e9a0-81a4-3d111a58d0af?t=1787741633991",
 "pdf_pismo_nazwa": "BIP+440.pdf",
@@ -4264,10 +4643,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Aleja 4 Czerwca 1989 r."
+"ulica": "4 Czerwca 1989 r."
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "820e4d8d0a34",
 "lokalizacje": [
 {
@@ -4275,7 +4654,7 @@
 "lat": 52.201501,
 "lon": 20.897928,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4289,7 +4668,10 @@
 "obszary": [
 "Ursus",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy wnioskuje o pielęgnację zieleni, zabezpieczenie oraz wymianę uschniętych drzew posadzonych wzdłuż Alei 4 Czerwca 1989 r. (za ekranami akustycznymi).",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że wystosowano pismo do Zarządu Zieleni m.st. Warszawy, odpowiedzialnego za drzewa w tej lokalizacji. Odpowiedź od tej jednostki zostanie przekazana radnemu w odrębnym piśmie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4301,7 +4683,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "hausman-michal-interpelacja-nr-439",
-"updated": "2026-12-20T10:54:36",
+"updated": "2027-01-02T10:42:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+439.pdf/a146e848-9a13-a452-3208-2d372e53f51c?t=1787741517549",
 "pdf_pismo_nazwa": "BIP+439.pdf",
@@ -4322,7 +4704,7 @@
 "ulica": "Łopuszańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7575d7c9feb5",
 "lokalizacje": [
 {
@@ -4330,7 +4712,7 @@
 "lat": 52.193413,
 "lon": 20.941575,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4342,7 +4724,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o interwencję w sprawie zakłócania porządku publicznego przez jednego z lokatorów osiedla przy ul. Łopuszańskiej, w tym regularnych zakłóceń, agresywnych zachowań wobec mieszkańców i przechodniów oraz podejrzanych działań w porach nocnych. Wnioskuje o skierowanie zapytań do Policji, Straży Miejskiej i instytucji opieki społecznej w celu ustalenia dotychczasowych działań służb oraz możliwości podjęcia dodatkowych interwencji.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy prosi o doprecyzowanie informacji dotyczących: numerów domów mieszkańców zgłaszających problem, miejsc występowania incydentów, dat zgłoszeń do Straży Miejskiej, instytucji opieki społecznej oraz Policji i prokuratury, aby precyzyjnie ustalić podjęte dotychczas działania służb.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4354,7 +4739,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "hausman-michal-interpelacja-nr-438",
-"updated": "2026-12-20T10:54:55",
+"updated": "2027-01-02T10:42:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+438.pdf/bc65e07f-b522-44f9-e6fc-8d4e1c338070?t=1787741388190",
 "pdf_pismo_nazwa": "BIP+438.pdf",
@@ -4371,19 +4756,44 @@
 "tresc_odpowiedzi": "Aleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00,faks 224434203\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nt Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 3.09.2026 r.\r\n\r\nZnak sprawy: UD-XVI-WOR.0003. .2 —\r\nak sprawy: U | Urząd poż. ZOZ a Warszawy |\r\nUrząd Dzielnicy Włochy\r\n\r\n| Wydział Obsługi Rady Dzielnicy Włochy Pan\r\n| | aaa -2ex SR Michał Hausman\r\ndata p\r\nwpływu 2026 -09- 1 0 Radny Dzielnicy Włochy\r\n\r\nm.st. Warszawy\r\n\r\nDotyczy: interpelacjbzBE 43\r\n\r\nodpowiadając na Pana interpelację z dnia 15.08.2026 r. w sprawie podjęcia interwencji oraz\r\nskierowania pism do właściwych organów w sprawie zagrożeń bezpieczeństwa i weryfikacji\r\ndziałalności przy ul. Pianistów informuję, że:\r\n\r\n1. nieruchomości położone przy ul. Pianistów nr 2 i nr 10B stanowią własność osób\r\nprywatnych, nie m.st. Warszawy,\r\n\r\n2. nieruchomość położona przy ul. Pianistów 4 wg posiadanych informacji ma nieuregulowany\r\nstan prawny, tj. jej właścicielka zmarła, a spadkobiercy nie są znani;\r\n\r\n3. organ administracji architektoniczno-budowlanej nie ma w kompetencjach kontroli\r\nistniejących obiektów budowlanych. Zgodnie z dyspozycją art. 84 ust. 1a ustawy Prawo\r\nbudowlane /t. j. Dz. U. z 2026 r., poz. 524/ do zadań organów nadzoru budowlanego należy\r\nm.in. kontrola przestrzegania i stosowania przepisów prawa budowlanego. Wydział\r\nArchitektury i Budownictwa dla Dzielnicy Włochy m.st. Warszawy zwrócił się w dniu\r\n02.09.2026 r. do Powiatowego Inspektora Nadzoru Budowlanego w Warszawie, z prośbą o\r\npodjęcie stosownych działań, zgodnie z kompetencjami;\r\n\r\n4. zustaleń przeprowadzonych przez Wydział Działalności Gospodarczej i Zezwoleń dla\r\nDzielnicy Włochy wynika, że w Centralnej Ewidencji i Informacji o Działalności Gospodarczej\r\nprowadzonej przez ministra ds. gospodarki, brak jest wpisu osoby fizycznej prowadzącej\r\ndziałalność gospodarczą pod adresem Warszawa ul. Pianistów 10B oraz ul. Pianistów 2. Pod\r\nwskazanymi adresami brak jest również wpisów obiektów noclegowych polegających na\r\nkrótkotrwałym, odpłatnym, ogólnodostępnym udostępnianiu miejsc noclegowych, które\r\npodlegają zgłoszeniom do ewidencji innych obiektów świadczących usługi hotelarskie\r\nprowadzonej przez Prezydenta m.st. Warszawy.\r\n\r\nInformuję również, iż sprawa została przekazana do Naczelnika Ill Oddziału Terenowego Straży\r\nMiejskiej m.st. Warszawy oraz Komendanta Rejonowego Policji Warszawa Ill z prośbą o zwrócenie\r\nszczególnej uwagi na posesje mieszczące się przy ul. Pianistów 2 i 10B oraz o sprawdzenie czy nie\r\ndochodzi do naruszania przepisów prawa w zakresie bezpieczeństwa w obiekcie i jego sąsiedztwie.\r\n\n\nJednocześnie nadmieniam, że w przypadku wystąpienia uciążliwości związan\r\nbezpieczeństwa, należy powiadomić odpowiednie organy,\r\n\r\nych z zagrożeniem\r\ntj. Straż Miejską oraz Policję, które mają\r\n\r\nmożliwość szybkiego reagowania na składane zgłoszenia.\r\n\r\nDZIELNICY WŁOG?\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Halina Berłowska, Przewodniczą\r\n\r\nPIENAIS\r\nŻUPSMI\r\n\r\nq.ST. WARSZAWY\r\n\r\nca Rady Dzielnicy Włochy m.st. Warszawy.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Pianistów"
+"rodzaj": "adres",
+"ulica": "Pianistów",
+"numer": "4"
+},
+{
+"rodzaj": "adres",
+"ulica": "Pianistów",
+"numer": "10b"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Pianistów",
+"ulica2": "Chrościckiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ad1b058f978a",
 "lokalizacje": [
 {
-"nazwa": "Pianistów",
-"lat": 52.205749,
-"lon": 20.90702,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Pianistów 4",
+"lat": 52.206417,
+"lon": 20.907958,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Pianistów 10b",
+"lat": 52.206015,
+"lon": 20.907297,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Pianistów / Księdza Juliana Chrościckiego",
+"lat": 52.206916,
+"lon": 20.9086,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4395,7 +4805,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o interwencję w sprawie zagrożeń bezpieczeństwa mieszkańców ul. Pianistów, wskazując na trzy problematyczne adresy: nieuregulowaną własnością budynku, nielegalnie funkcjonujący hostel oraz kolejny hostel pracowniczy. Wnioskuje o skierowanie zapytań do Policji, Straży Miejskiej, Powiatowego Inspektora Nadzoru Budowlanego oraz podjęcie działań kontrolnych i patrolowych.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy poinformował, że nieruchomości przy ul. Pianistów 2 i 10B są własnością osób prywatnych, a przy ul. Pianistów 4 stan prawny jest nieuregulowany. Wydział Architektury zwrócił się do Powiatowego Inspektora Nadzoru Budowlanego o działania w zakresie kompetencji. Wydział Gospodarczy stwierdził brak wpisów działalności gospodarczej i obiektów noclegowych pod wskazanymi adresami. Sprawa została przekazana Naczelnika III Oddziału Straży Miejskiej oraz Komendanta Rejonowego Policji o zwrócenie uwagi na posesje.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4407,7 +4820,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-17",
 "slug": "hausman-michal-interpelacja-nr-437",
-"updated": "2026-12-20T10:55:06",
+"updated": "2027-01-02T10:42:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+437.pdf/2209ebaf-bdd4-7776-eaf6-f4d26a267d63?t=1787741225363",
 "pdf_pismo_nazwa": "BIP+437.pdf",
@@ -4432,7 +4845,7 @@
 "ulica": "Śmigłowca"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "078772a7f71c",
 "lokalizacje": [
 {
@@ -4440,14 +4853,14 @@
 "lat": 52.208129,
 "lon": 20.946597,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Śmigłowca",
 "lat": 52.208335,
 "lon": 20.950763,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4461,7 +4874,10 @@
 "obszary": [
 "Ochota",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny pyta o interwencję w sprawie niedostępnej dla ruchu, wyremontowanej ścieżki rowerowej na odcinku od wiaduktu PKP przy Alejach Jerozolimskich do ulicy Śmigłowca. Wnioskuje o podanie planowanego terminu udostępnienia trasy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Pełnomocnika Prezydenta ds. Polityki Rowerowej i oczekuje na odpowiedź w terminie do 9 września 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4473,7 +4889,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "hausman-michal-interpelacja-nr-436",
-"updated": "2026-12-20T10:55:19",
+"updated": "2027-01-02T10:43:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+436.pdf/abf144c9-bd29-34bc-aaa6-7e17491f2013?t=1787741055575",
 "pdf_pismo_nazwa": "BIP+436.pdf",
@@ -4490,11 +4906,11 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257, 02-133 Worszawa, tel. 22 44342 00, faks 22 443 42 03\r\nwiochy.sekretariatQum.warszawo pl, um.warszawa.pl, wiochy.um warszawa.pl\r\n\r\nWarszawa, 9 września 2026\r\n\r\nZnak sprawy: UD-XVI-WOR.0003.5.2026.EBU\r\n\r\nUrząd Miasta Stołecznego Warszawy Pan\r\n_ Urząd Dzielnicy Włochy Michał Hausman\r\nWydział Obsługi Rady Dzielnicy Włochy Radny Dzielnicy Włochy m.st.\r\ndała Warszawy\r\nśe, | 200-09-10\r\n\r\nw rawie: UD-XVI-WOR.0003.5.2026 (BIP 436)\r\n\r\nSzanowny Panie,\r\n\r\nodpowiadając na Pana interpelację z 12 sierpnia 2026 r., otrzymaną 26 sierpnia 2026 r.,\r\ndotyczącą systemu smarowania torowiska na tuku linii WKD przy ul. Szybkiej informuję, że w\r\nniniejszej sprawie zostało wystosowane pismo do dyrektora Warszawskiej Kolei Dojazdowej\r\noraz do pełnomocnika Prezydenta m.st. Warszawy ds. kolei.\r\n\r\nOsoba do kontaktu: Ewa Budyta, e-mail: ebudytaQum.warszawa.pl, tel. 22 44 34 203, adres\r\ndo korespondencji: al. Krakowska 257, 02-133 Warszawa, ePUAP:\r\n/UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nJarosław Karcz\r\nBurmistrz Dzielnicy\r\nUrząd Dzielnicy Włochy\r\n9 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nDo wiadomości:\r\n\r\n4. Pani Hanna Berłowska Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Szybka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "39b0d3ca0fd2",
 "lokalizacje": [
 {
@@ -4502,7 +4918,7 @@
 "lat": 52.202269,
 "lon": 20.943934,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4514,7 +4930,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o interwencję Zarządu Dzielnicy w sprawie braku realizacji systemu smarowania torowiska na łuku linii WKD przy ul. Szybkiej, co powoduje uciążliwy hałas dla mieszkańców. Wnioskuje o skierowanie oficjalnego zapytania do WKD o przyczyny opóźnienia oraz o wsparcie pełnomocnika ds. kolei w celu wyeliminowania uciążliwości akustycznych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy poinformował o wystosowaniu pisma do dyrektora WKD oraz pełnomocnika Prezydenta ds. kolei w sprawie systemu smarowania torowiska przy ul. Szybkiej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4526,7 +4945,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "zaleski-mateusz-interpelacja-nr-435",
-"updated": "2026-12-20T11:13:10",
+"updated": "2027-01-02T10:48:29+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/5751859/int+M.+Za%C5%82%C4%99ski+%2C+BIP+435.pdf/07985b8d-b258-1c1d-ec96-7018a81a736d?t=1785929015616",
 "pdf_pismo_nazwa": "int+M.+Załęski+,+BIP+435.pdf",
@@ -4543,11 +4962,11 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQOum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\ne sa ż Warszawa, (ij sierpnia 2026 r.\r\n| Urząd Miasta Stołecznego Warszawy\r\n\r\njaaa 2026 -08- 19 Pan\r\n\r\nwiafpniu Mateusz Załęski\r\nRadny Dzielnicy Włochy m.st. Warszawy\r\n\r\n|Podpis\r\n\r\nW sprawie: interpelacji dotyczącej nieruchomości położonej przy ul. Rejonowej/Globusowej\r\n+\r\n| myezrikkke\"Ee\" JE <\r\nw odpowiedzi na Pańską interpelację z dnia 04 sierpnia 2026 r., złożoną w Urzędzie Dzielnicy Włochy\r\n\r\nw dniu 05 sierpnia 2026 r. dotyczącą działań zmierzających do ogrodzenia pustostanu przy\r\nul. Rejonowej/Globusowej uprzejmie wyjaśniam, co następuje.\r\n\r\nMając na uwadze stan techniczny pustostanu znajdującego usytuowanego w zbiegu ul. Rejonowej\r\nj ul. Globusowej w dniu 23.12.2025 r. wykonano roboty mające na celu zabezpieczenie budynku\r\nprzed dostępem osób postronnych, polegające na zamurowaniu otworów okiennych i drzwiowych.\r\nW ten sposób zabezpieczono budynek przed dostępem osób postronnych. Nie jest natomiast\r\nplanowane wykonanie ogrodzenia dla powyższej nieruchomości.\r\n\r\nJednocześnie informuję, że zwrócono się do Naczelnika Ill Oddziału Terenowego Straży Miejskiej\r\nm.st. Warszawy o podjęcie stosownych działań celem utrzymania bezpieczeństwa i porządku\r\npublicznego.\r\n\r\nmA zane\r\n\r\nBURN\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Halina Berłowska Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Rejonowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "85ad91f813a6",
 "lokalizacje": [
 {
@@ -4555,7 +4974,7 @@
 "lat": 52.209588,
 "lon": 20.91778,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4567,7 +4986,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o podjęcie działań mających na celu ogrodzenie pustostanu przy ul. Rejonowej, wskazując na zagrożenie dla bezpieczeństwa i porządku publicznego wynikające z braku zabezpieczenia budynku.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że w grudniu 2025 roku wykonano roboty zabezpieczające budynek poprzez zamurowanie otworów okiennych i drzwiowych. Nie planuje się natomiast wykonania ogrodzenia. Zwrócono się do Straży Miejskiej o podjęcie działań w zakresie utrzymania bezpieczeństwa i porządku publicznego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4579,7 +5001,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-16",
 "slug": "zaleski-mateusz-interpelacja-nr-434",
-"updated": "2026-12-20T11:13:24",
+"updated": "2027-01-02T10:48:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/5751859/int+M.+Za%C5%82%C4%99ski+BIP+434.pdf/bd7b8ac1-c921-c4a9-103b-e86493d70c59?t=1785928850453",
 "pdf_pismo_nazwa": "int+M.+Załęski+BIP+434.pdf",
@@ -4596,19 +5018,20 @@
 "tresc_odpowiedzi": "Aleja Krakowska 257, 02-1 33 Warszawa, tel. 22 443 42 00,faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl Urzad Miasta Stelac>r\r\n\r\nt Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nUrz >\r\nwarśżiwa//ISpześnia 2926 r.\r\n1 WBA | 208eś09--75 \"\r\n| an |\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.101.2026.JSZ |\r\nAO Jal — JDR. „SDD Ż, By, 2026 |Podpis ,\r\nPan Mate .. 7 WURLLONN CO DY <Górawa\r\n\r\nRadny Dzielnicy Włochy\r\nm.st. Warszawy\r\n\r\nW sprawie: UD-XVI-WOR.0003.101.2026.MZI, BIP 434 PZ\r\n\r\nodpowiadając na interpelację w sprawie budowy ogólnodostępnej stacji ładowania pojazdów\r\nelektrycznych na parkingu przy Urzędzie Dzielnicy Włochy uprzejmie informuję, że zostanie\r\n\r\nprzeprowadzona analiza techniczna dotycząca możliwości realizacji przedmiotowej inwestycji.\r\n\r\nW ramach analizy zostaną zweryfikowane możliwości techniczne wykonania niezbędnego przyłącza,\r\ndostępna moc, możliwość lokalizacji infrastruktury ładowania oraz ewentualne wymagania związane\r\nz dostosowaniem istniejącej infrastruktury. Wyniki analizy będą stanowiły podstawę do oceny\r\nmożliwości i zasadności realizacji inwestycji.\r\n\r\nPo przeprowadzeniu analizy technicznej i określeniu warunków realizacji przedsięwzięcia zostaną\r\nrównież rozpoznane możliwości jego finansowania, w tym pozyskania środków zewnętrznych oraz\r\nrealizacji inwestycji we współpracy z podmiotem zewnętrznym.\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Halina Berłowska, Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Włochy"
+"rodzaj": "adres",
+"ulica": "Włochy",
+"numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "884a04001052",
 "lokalizacje": [
 {
-"nazwa": "Urząd Dzielnicy Włochy",
-"lat": 52.192292,
-"lon": 20.959289,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Batalionu AK „Włochy” 1",
+"lat": 52.200069,
+"lon": 20.908572,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4620,7 +5043,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o podjęcie działań w celu budowy ogólnodostępnej stacji ładowania pojazdów elektrycznych na parkingu przy Urzędzie Dzielnicy Włochy. Pyta, czy Zarząd planuje realizację inwestycji, czy prowadzona była analiza technicznych możliwości jej wykonania oraz o możliwości pozyskania środków zewnętrznych lub współpracy z operatorem infrastruktury ładowania.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Włochy informuje, że zostanie przeprowadzona analiza techniczna dotycząca możliwości realizacji inwestycji, w tym weryfikacja możliwości technicznych, dostępnej mocy i lokalizacji infrastruktury ładowania. Po jej zakończeniu rozpoznane zostaną także możliwości finansowania, w tym pozyskania środków zewnętrznych lub współpracy z podmiotem zewnętrznym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4632,7 +5058,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "bauer-magdalena-interpelacja-nr-433",
-"updated": "2026-12-20T11:33:26",
+"updated": "2027-01-02T10:55:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+433.pdf/c7390c47-6f33-cf0d-84b6-428c06b77713?t=1785155613129",
 "pdf_pismo_nazwa": "int+BIP+433.pdf",
@@ -4649,19 +5075,20 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwiochy.sekretariatQum.wa rszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, 20. A- 2026 r.\r\n\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.100.2026. SZ SSG 4\r\n| Urząd Miasta /\r\n|\r\n\r\nPani\r\nAgnieszka Jakubowska\r\n[ Dyrektor\r\nBiura Gospodarki Odpadami\r\n\r\n| |\r\n\r\nDotyczy: UD-XVI-WOR.0003.100.2026.ACY BIP 433\r\n\r\nw załączeniu przekazuję interpelację p. Magdaleny Bauer Radnej Dzielnicy Włochy m.st. Warszawy\r\nz 27 lipca 2026 r., w sprawie instalacji butelkomatów (automatów zwrotnych) w rejonie sklepów\r\nspożywczych w rejonie ulicy Astronautów.\r\n\r\nZgodnie z $ 18 zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.\r\n\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy\r\n\r\ni radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi (ze zm.) proszę o\r\nprzekazanie informacji niezbędnych do udzielenia odpowiedzi na interpelację Radnej Dzielnicy\r\nWłochy m.st. Warszawy (w wersji edytowalnej na adres e-mail: wlochy.sekretariat© um.warszawa.pl\r\noraz papierowej) w terminie do dnia 6 sierpnia 2026 r.\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Magdalena Bauer - Radna Dzielnicy Włochy m.st. Warszawy\r\n2. Pani Halina Berłowska - Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Astronautów"
+"rodzaj": "skrzyzowanie",
+"ulica": "Astronautów",
+"ulica2": "Żwirki i Wigury"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c0302a2d83a8",
 "lokalizacje": [
 {
-"nazwa": "Astronautów",
-"lat": 52.182844,
-"lon": 20.974484,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Astronautów / Żwirki i Wigury",
+"lat": 52.181996,
+"lon": 20.978103,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4673,7 +5100,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o możliwość instalacji butelkomatów w rejonie sklepów spożywczych przy ul. Astronautów, wskazując na brak dostępu do automatów zwrotnych dla mieszkańców i konieczność podróżowania do odległych punktów.",
+"podsumowanie_odpowiedz": "Urząd Miasta przekazuje interpelację do Biura Gospodarki Odpadami w celu przygotowania odpowiedzi w terminie do 6 sierpnia 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4685,7 +5115,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-04",
 "slug": "bauer-magdalena-interpelacja-nr-432",
-"updated": "2026-12-20T11:33:36",
+"updated": "2027-01-02T10:55:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+432.pdf/f2eb87ed-6333-9e09-1e46-abd710b49920?t=1785155468724",
 "pdf_pismo_nazwa": "int+BIP+432.pdf",
@@ -4703,79 +5133,51 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Komitetu Obrony Robotników",
-"numer": "44"
-},
-{
-"rodzaj": "adres",
-"ulica": "Komitetu Obrony Robotników",
-"numer": "46"
-},
-{
-"rodzaj": "adres",
-"ulica": "Stefana Drzewieckiego",
+"ulica": "Drzewieckiego",
 "numer": "3"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Astronautów"
+"ulica": "Komitetu Obrony Robotników"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "ulica",
+"ulica": "Astronautów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "39113c89a099",
 "lokalizacje": [
 {
-"nazwa": "Komitetu Obrony Robotników 44",
-"lat": 52.182601,
-"lon": 20.972484,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Komitetu Obrony Robotników 46",
-"lat": 52.183039,
-"lon": 20.972201,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Stefana Drzewieckiego 3",
-"lat": 52.183243,
-"lon": 20.973632,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Komitetu Obrony Robotników",
+"lat": 52.18284,
+"lon": 20.970857,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Astronautów",
 "lat": 52.182844,
 "lon": 20.974484,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Drzewieckiego"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer",
 "Włochy"
 ],
 "obszary": [
-"Wawer",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Włochy wnioskuje o wprowadzenie zakazu postoju dla pojazdów osób niebędących mieszkańcami rejonu ul. Drzewieckiego 3, aby zwolnić utwardzony placyk z blokowania go przez samochody osób postronnych. Proponuje ustawienie znaku B-35 z tabliczką informującą, że zakaz nie dotyczy mieszkańców.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy informuje, że w rejonie planowane jest wprowadzenie Strefy Płatnego Parkowania Niestrzeżonego, co wiąże się z opracowaniem kompleksowego projektu nowej organizacji ruchu, obejmującego m.in. wyznaczenie miejsc postojowych i uporządkowanie przestrzeni drogowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4807,13 +5209,9 @@
 "rodzaj": "adres",
 "ulica": "Komitetu Obrony Robotników",
 "numer": "46"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "650dd3f8b59e",
 "lokalizacje": [
 {
@@ -4821,28 +5219,22 @@
 "lat": 52.183039,
 "lon": 20.972201,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 }
 ],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer",
 "Włochy"
 ],
 "obszary": [
-"Wawer",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna wnioskuje o dodatkowe stojaki rowerowe przy ul. Komitetu Obrony Robotników 46. Proponuje miejsce za altaną śmietnikową.",
+"podsumowanie_odpowiedz": "Dzielnica poprosiła Zakład Gospodarowania Nieruchomościami we Włochach o informacje do 10 sierpnia 2026 r.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -4881,7 +5273,7 @@
 "numer": "46"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "efb87c5ce8e0",
 "lokalizacje": [
 {
@@ -4889,26 +5281,29 @@
 "lat": 52.182601,
 "lon": 20.972484,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 },
 {
 "nazwa": "Komitetu Obrony Robotników 46",
 "lat": 52.183039,
 "lon": 20.972201,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 }
 ],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Włochy"
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna prosi o naprawę i poszerzenie dojazdu do altany śmietnikowej przy ul. Komitetu Obrony Robotników 44 i 46 oraz o harmonogram prac.",
+"podsumowanie_odpowiedz": "Dzielnica przekazała sprawę Zakładowi Gospodarowania Nieruchomościami we Włochach, prosząc o informacje do 10 sierpnia 2026 r.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -4920,7 +5315,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "bauer-magdalena-interpelacja-nr-429",
-"updated": "2026-12-20T11:34:06",
+"updated": "2027-01-02T10:55:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+429.pdf/56da0b32-812f-e184-3e6e-59af74cd54e6?t=1785155151227",
 "pdf_pismo_nazwa": "int+BIP+429.pdf",
@@ -4938,18 +5333,29 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
+"ulica": "Komitetu Obrony Robotników"
+},
+{
+"rodzaj": "ulica",
 "ulica": "Astronautów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1af0e164c438",
 "lokalizacje": [
+{
+"nazwa": "Komitetu Obrony Robotników",
+"lat": 52.18284,
+"lon": 20.970857,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Astronautów",
 "lat": 52.182844,
 "lon": 20.974484,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4961,7 +5367,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o montaż co najmniej dwóch koszy na psie odchody wzdłuż ciągu pieszego między ulicą KOR a ulicą Astronautów, wskazując na problem zanieczyszczenia terenu i brak dedykowanych pojemników.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy informuje, że na wskazanym terenie zostaną ustawione dwa kosze na odpady komunalne, do których należy wyrzucać odchody psie zgodnie z obowiązującym regulaminem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4973,7 +5382,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "sosnowski-radoslaw-tadeusz-interpelacja-nr-428",
-"updated": "2026-12-20T11:30:35",
+"updated": "2027-01-02T10:55:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+428.pdf/49c907f4-1e21-59c6-e97e-6685e3fae80d?t=1785155032941",
 "pdf_pismo_nazwa": "int+BIP+428.pdf",
@@ -4991,10 +5400,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Włochy",
+"numer": "brak",
 "nazwa": "Park Kombatantów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0c41470a2b2b",
 "lokalizacje": [
 {
@@ -5002,7 +5413,7 @@
 "lat": 52.207239,
 "lon": 20.912717,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5014,7 +5425,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy pyta o działania Zarządu Dzielnicy Włochy w sprawie starego drzewostanu w Parku Kombatantów, który może stanowić zagrożenie dla mieszkańców, oraz o plany zabezpieczenia lub usunięcia drzew w złym stanie zdrowotnym.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że Park Kombatantów objęty jest szczególną kontrolą ze względu na cenny drzewostan. W przypadku drzew stwarzających zagrożenie dla bezpieczeństwa, Dzielnica występuje do Marszałka Województwa Mazowieckiego o zezwolenie na ich usunięcie, które następnie są niezwłocznie usuwane po uzyskaniu decyzji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5026,7 +5440,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "hausman-michal-interpelacja-nr-427",
-"updated": "2026-12-20T11:39:34",
+"updated": "2027-01-02T10:57:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+427.pdf/ee09c734-293e-baf8-9925-208a66ef1de0?t=1785154781172",
 "pdf_pismo_nazwa": "int+BIP+427.pdf",
@@ -5043,11 +5457,17 @@
 "tresc_odpowiedzi": "Aleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nże Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nWarszawa, -tierpnia 2026 r.\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.94.2026.JSZ\r\n\r\nPan\r\nWydzie JiQć Michał Hausman\r\ndata ono Radny Dzielnicy Włochy\r\n| wplywu | * R -08- 10 m.st. Warszawy\r\n| SRZZNNĘ\r\n\r\n|\r\n PodpSprawie:-UD-XV--WOR.0003.94.2026.SSA - BIP 427\r\n\r\nodpowiadając na Pana interpelację z 22 lipca 2026 r. dotyczącą usunięcia kontenerów na odzież\r\n\r\nw rejonie ronda przy ul. Wschodu Słońca oraz zagrożenia bezpieczeństwa ruchu drogowego\r\ninformuję, że po wcześniejszych kontrolach oraz po ostatniej kontroli w terenie 6 sierpnia 2026 r. nie\r\nma możliwości ustalenia właściciela kontenera.\r\n\r\nPojemniki na odzież używaną nie można traktować jako odpad i dlatego nie można ich usunąć. Należy\r\npamiętać, że są własnością osób prywatnych. Można je usunąć jedynie w drodze decyzji\r\nadministracyjnej dotyczącej bezprawnego zajęcia pasa drogowego.\r\n\r\nPrzestrzeń pasa drogowego jest terenem zarezerwowanym pod funkcje komunikacyjne w związku\r\nz czym obowiązują dla niego zapisy Ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz.U.2024\r\nr. poz. 320) z art. 40 ust. 12, zgodnie z ww. Ustawą za zajęcie pasa drogowego:\r\n\r\n1) bez zezwolenia zarządcy drogi lub bez zawarcia umowy, o której mowa w art. 22 ust. 2, 2a lub 26,\r\n\r\n2) z przekroczeniem terminu zajęcia określonego w zezwoleniu zarządcy drogi lub w umowie, o której\r\nmowa w art. 22 ust. 2, 2a lub 2c,\r\n\r\n3) o powierzchni większej niż określona w zezwoleniu zarządcy drogi lub w umowie, o której mowa\r\nw art. 22 ust. 2, 2a lub 2c - zarządca drogi wymierza, w drodze decyzji administracyjnej, karę\r\npieniężną w wysokości 10-krotności opłaty ustalanej zgodnie z ust. 4-6.\r\n\r\nW związku z brakiem możliwości ustalenia właściciela kontenera na odzież zarządca drogi nie może\r\nwystawić decyzji administracyjnej ani wymierzyć kary pieniężnej.\r\n\r\nwz. BURMISTRZĄ\r\n\r\nZastępca Bur iistrzą\r\n\r\nDzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Wschodu Słońca"
+"rodzaj": "skrzyzowanie",
+"ulica": "Wschodu Słońca",
+"ulica2": "rondo"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Wschodu Słońca",
+"nazwa": "przedszkole"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "aa69100e43f7",
 "lokalizacje": [
 {
@@ -5055,7 +5475,7 @@
 "lat": 52.200287,
 "lon": 20.940761,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5067,7 +5487,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o interwencję w sprawie kontenerów na odzież ustawionych w rejonie ronda przy ul. Wschodu Słońca, które ograniczają widoczność i zagrażają bezpieczeństwu ruchu drogowego, w tym pieszych i rowerzystów. Wnioskuje o sprawdzenie legalności ich lokalizacji, natychmiastowe usunięcie oraz wypracowanie mechanizmu zapobiegającego ponownemu stawianiu kontenerów w niebezpiecznych miejscach.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że po kontroli w terenie nie udało się ustalić właściciela kontenerów, które nie mogą być uznane za odpady. Usunięcie jest możliwe jedynie w drodze decyzji administracyjnej dotyczącej bezprawnego zajęcia pasa drogowego, co wymaga identyfikacji podmiotu. Brak możliwości ustalenia właściciela uniemożliwia podjęcie dalszych działań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5079,7 +5502,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "hausman-michal-interpelacja-nr-426",
-"updated": "2026-12-20T11:47:34",
+"updated": "2027-01-02T11:00:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+426.pdf/27068859-bb2f-d118-0951-eec889e47a77?t=1784726896035",
 "pdf_pismo_nazwa": "BIP+426.pdf",
@@ -5097,14 +5520,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Raków"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Rakowiec"
+"ulica": "Raków",
+"nazwa": "przystanek kolejowy Warszawa Raków"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d399d2f6625b",
 "lokalizacje": [
 {
@@ -5112,14 +5532,7 @@
 "lat": 52.194481,
 "lon": 20.935848,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Rakowiec",
-"lat": 52.196785,
-"lon": 20.966182,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5127,13 +5540,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
 "Włochy"
 ],
 "obszary": [
-"Ochota",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przyczyny ogłoszenia nowego przetargu na dokumentację projektowo-kosztorysową dla inwestycji \"Zwiększenie bezpieczeństwa i dostępności przystanku kolejowego Warszawa Raków\", status zabezpieczenia środków finansowych oraz orientacyjny termin rozpoczęcia i zakończenia prac budowlanych.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi w przekazanej dokumentacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5145,7 +5559,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-30",
 "slug": "hausman-michal-interpelacja-nr-425",
-"updated": "2026-12-20T11:47:53",
+"updated": "2027-01-02T11:00:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+425.pdf/3edb5236-fd3b-bc8e-f56b-244a814e1f31?t=1784726780382",
 "pdf_pismo_nazwa": "BIP+425.pdf",
@@ -5164,9 +5578,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Borsucza"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Borsucza",
+"ulica2": "Aleje Krakowskie"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fc42e5ce08d1",
 "lokalizacje": [
 {
@@ -5174,10 +5593,12 @@
 "lat": 52.195535,
 "lon": 20.955712,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Borsucza / Aleje Krakowskie"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -5186,7 +5607,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań mających na celu ochronę terenu zieleni przy ul. Borsuczej od strony al. Krakowskiej, który jest codziennie rozjeżdżany przez parkujące samochody. Wnioskuje o zabezpieczenie terenu poprzez montaż barier lub nasadzenia oraz rekultywację rozjeżdżonego podłoża. Prosi także o objęcie rejonu okresową kontrolą Straży Miejskiej.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że trawnik zostanie zabezpieczony w sierpniu br. poprzez położenie kłód drzew. Planowana jest także rekultywacja rozjeżdżonego trawnika na jesieni 2026 r. Zostało wystosowane pismo do Straży Miejskiej z prośbą o częstsze patrolowanie terenu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5198,7 +5622,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-28",
 "slug": "sosnowski-radoslaw-tadeusz-interpelacja-nr-424",
-"updated": "2026-12-20T12:20:53",
+"updated": "2027-01-02T11:12:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+424.pdf/b2242080-9fc3-5035-6a56-d7ded8414ae2?t=1783668999517",
 "pdf_pismo_nazwa": "BIP+424.pdf",
@@ -5220,7 +5644,7 @@
 "ulica2": "Łamana"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "760b84489602",
 "lokalizacje": [
 {
@@ -5228,7 +5652,7 @@
 "lat": 52.204939,
 "lon": 20.912367,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5240,7 +5664,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny pyta o informacje dotyczące 10 nowo posadzonych drzew przy ul. Tynkarskiej w okolicach skrzyżowania z ul. Łamaną, które uschły. Interesuje go data posadzenia, źródło finansowania, koszt, gatunek drzew, sposób monitorowania i pielęgnacji oraz przyczyna obumarcia drzew. Pyta także o plany urzędu w tej sprawie.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy poinformował, że drzewa znajdują się na terenie PKP Polskie Linie Kolejowe S.A. i skierował pismo do tej instytucji. Uzyskaną odpowiedź przekaże radnemu odrębnym pismem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5252,7 +5679,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-07",
 "slug": "siddique-olesiejuk-mahbub-interpelacja-nr-423",
-"updated": "2026-12-20T12:21:06",
+"updated": "2027-01-02T11:12:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+423.pdf/bf7e8481-f535-f324-dff4-72e8ee7c624e?t=1783503550666",
 "pdf_pismo_nazwa": "BIP+423.pdf",
@@ -5276,22 +5703,15 @@
 {
 "rodzaj": "adres",
 "ulica": "1 Sierpnia",
-"numer": "40a"
+"numer": "40A"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Włochy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"ulica": "Jadwisin",
+"nazwa": "skatepark"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b74b440cf482",
 "lokalizacje": [
 {
@@ -5299,35 +5719,21 @@
 "lat": 52.19499,
 "lon": 20.967483,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "1 Sierpnia 40a",
+"nazwa": "1 Sierpnia 40A",
 "lat": 52.19542,
 "lon": 20.965593,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Dzielnicy Włochy",
-"lat": 52.192292,
-"lon": 20.959289,
+"nazwa": "Skatepark",
+"lat": 52.210439,
+"lon": 20.891067,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5335,15 +5741,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
-"Wawer",
 "Włochy"
 ],
 "obszary": [
-"Śródmieście",
-"Wawer",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy wnioskuje o rozpatrzenie możliwości montażu dodatkowych ławek na osiedlu Jadwisin w trzech lokalizacjach: przy skateparku, przy budynku ul. 1 Sierpnia 38 oraz przy budynku ul. 1 Sierpnia 40A. Wnioskuje o analizę możliwości realizacji i poinformowanie o planowanym terminie montażu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy informuje, że w sprawie wystosowano pisma do Ośrodka Sportu i Rekreacji oraz Zakładu Gospodarowania Nieruchomościami w Dzielnicy Włochy. Odpowiedzi z tych instytucji zostaną przekazane radnemu odrębnym pismem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5355,7 +5760,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-27",
 "slug": "bulwan-szymon-interpelacja-nr-422",
-"updated": "2026-12-20T12:25:21",
+"updated": "2027-01-02T11:14:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+422.pdf/4647cdd8-42c2-a496-c71d-adf310855200?t=1783503457111",
 "pdf_pismo_nazwa": "BIP+422.pdf",
@@ -5372,19 +5777,65 @@
 "tresc_odpowiedzi": "Aleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQ©um.warszawa.pl, um.warszawa.pl. wlochy.um.warszawa.pl\r\n\r\nte Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nWarszawa, b) lipca 2026 r.\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.89.2026.JSZ\r\n\r\nPan\r\nŁukasz Puchalski\r\nDyrektor Zarządu Dróg Miejskich.\r\n\r\nPan\r\n\r\nŁukasz Puchalski\r\n\r\nPełnomocnik Prezydenta m.st. Warszawy\r\nds. komunikacji rowerowej.\r\n\r\nPan\r\nUrząd Miasta Stołecznego Warszawy | Tamas Dombi\r\n| - Urząd Dz Bójka Ab4 Wiochy | Dyrektor\r\n| yęew mać MEZA | Biura Zarządzania Ruchem Drogowym.\r\n| data | 2025 -07- 17 | | Pan\r\n|WPYWU | m | | Bartosz Rozbiewski\r\n| p.o. dyrektora Biura Architektury\r\n| i Planowania Przestrzennego.\r\n| Podpis szzywwannyzcąc 004406 66EBBEHY\" YA\r\n\r\ndotyczy: interpelacji Nr 422 — skrzyżowanie ul. Dźwigowej i ul. Parowcowej.\r\n\r\nw załączeniu przekazuję interpelację z dnia 02.07.2026 r., złożoną przez Pana Szymona Bulwana\r\nRadnego Dzielnicy Włochy m.st. Warszawy w sprawie wyjaśnień dotyczących skrzyżowania ulic\r\nDźwigowej i Parowcowej z prośbą o udzielenie odpowiedzi zgodnie z posiadanymi kompetencjami.\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Szymon Bulwan.\r\n\r\nW załączeniu:\r\n1. Pismo z dnia 02.07.2026 r.",
 "lok_wzmianki": [
 {
+"rodzaj": "skrzyzowanie",
+"ulica": "Dźwigowa",
+"ulica2": "Parowcowa"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Bolesława Chrobrego",
+"ulica2": "Popularna"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Dźwigowa"
+"ulica": "Globusowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Tynkarska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wałowicka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b41c42cf7666",
 "lokalizacje": [
 {
-"nazwa": "Dźwigowa",
-"lat": 52.215729,
-"lon": 20.914936,
+"nazwa": "Dźwigowa / Parowcowa",
+"lat": 52.2129,
+"lon": 20.914027,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Bolesława Chrobrego / Popularna",
+"lat": 52.20579,
+"lon": 20.916207,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Globusowa",
+"lat": 52.208632,
+"lon": 20.914238,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Tynkarska",
+"lat": 52.20243,
+"lon": 20.907276,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wałowicka",
+"lat": 52.210337,
+"lon": 20.916202,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5392,13 +5843,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
 "Włochy"
 ],
 "obszary": [
-"Bemowo",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy pyta o powody rezygnacji z ronda na rzecz sygnalizacji świetlnej na skrzyżowaniu ulic Dźwigowej i Parowcowej, pomimo wcześniejszych rekomendacji Biura Mobilności i Transportu. Pyta także o prognozy przepustowości skrzyżowania po przebudowie oraz przeprowadzone analizy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Włochy przekazał pismo do jednostek m.st. Warszawy odpowiedzialnych za komunikację i planowanie przestrzenne w celu udzielenia odpowiedzi zgodnie z posiadanymi kompetencjami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5410,7 +5862,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "berlowska-halina-teresa-interpelacja-nr-421",
-"updated": "2026-12-18T03:42:55",
+"updated": "2027-01-02T11:15:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+421.pdf/acd73f67-26f2-2d71-de49-4a1834349c37?t=1782991040960",
 "pdf_pismo_nazwa": "int+BIP+421.pdf",
@@ -5423,7 +5875,37 @@
 "ocr_quality": 0.71,
 "tresc": "—\r\n\r\nWODNICZĄCA RADY\r\n\r\na m DZIELNICY WŁOCHY\r\ni 2025 - 02 Warszawa 2:07,26'r.\r\n| ©\r\n\r\nHalina Beplowsk\r\n\r\n07.26,\r\n\r\nHalina Berłowska\r\nM WPŁ Y NĘŁO —\r\nRadna Dzielnicy Włochy am\r\n\r\nm.st. Warszawy\r\n\r\nUrząd Miasta Stołecznego Warszawy |\r\nUrząd Dzielnicy Włochy |\r\nunaż PRAĆ Rad Ę mmm Ę Włochy | m\r\n| Burmistrz Dzielnicy Włochy\r\nple | 206 LB 0Ż |\r\n\r\nwpływu |\r\n\r\nPan Jarosław Karcz\r\n\r\nm. st. Warszawy\r\n\r\n|padpist fla. 2-4 Ua Yo = ŚĆ. AKDŹ O, U kara\r\nBIP 42M\r\n\r\nInterpelacja w sprawie przeglądu i wymiany zniszczonych urządzeń na wybiegu dla psów, przy ulicy\r\nTynkarskiej\r\n\r\nNa wniosek mieszkańców zwracam się z prośbą o przegląd i wymianę zniszczonych urządzeń na\r\nwybiegu dla psów, przy ulicy Tynkarskiej. Miejsce, które powstało z Budżetu Obywatelskiego przy\r\ndużym osiedlu, jest intensywnie użytkowane przez czworonogi i podlega zniszczeniu.\r\n\r\nProsimy o przegląd. wymianę lub naprawę istniejących urządzeń.\r\n\r\nZ poważaniem\r\n\r\nHalina Maków olo a",
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radna Dzielnicy Włochy wnioskuje o przegląd, naprawę lub wymianę zniszczonych urządzeń na wybiegu dla psów przy ulicy Tynkarskiej, powołując się na intensywne użytkowanie i pochodzenie miejsca z Budżetu Obywatelskiego.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true,
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Tynkarska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
+"lok_hash": "20120bd82e23",
+"lokalizacje": [
+{
+"nazwa": "Tynkarska",
+"lat": 52.20243,
+"lon": 20.907276,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "ok",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Włochy"
+],
+"obszary": [
+"Włochy"
+]
 },
 {
 "typ": "interpelacja",
@@ -5435,7 +5917,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-20",
 "slug": "czapla-mariusz-interpelacja-nr-420",
-"updated": "2026-12-20T12:33:21",
+"updated": "2027-01-02T11:17:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+420.pdf/037c40f2-1cff-c256-544a-29aaf55e6922?t=1782984742263",
 "pdf_pismo_nazwa": "int+BIP+420.pdf",
@@ -5452,19 +5934,20 @@
 "tresc_odpowiedzi": "że Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nAleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, dnia (lipca 2026 r.\r\n\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.85.2026.HRK\r\n\r\nUrząd Miasta Stołec;\r\nUrzad Dzielnic\r\nWydział Obsługi Rad\r\ndata 2026 ky) Pan Mariusz Czapla\r\nwpływu | 777 Wiceprzewodniczący Rady Dzielnicy Włochy\r\n- m.st. Warszawy\r\nPOGDIS ..:::-+++1+0=-- SZ\r\n\r\nDotyczy: zakłócania porządku publicznego przy ul. Flagowej\r\n\r\nOdpowiadając na Pana interpelację z dnia 30.06.2026 r. uprzejmie informuję, że organ administracji\r\narchitektoniczno-budowlanej nie ma w kompetencjach kontroli istniejących obiektów budowlanych.\r\nZgodnie z dyspozycją art. 84 ust. 1 a ustawy Prawo budowlane /t. j. Dz. U. z 2026 r., poz. 524/ do\r\nzadań organów nadzoru budowlanego należy m in. kontrola przestrzegania i stosowania przepisów\r\nprawa budowlanego.\r\n\r\nPismem z dnia 13.07.2026 r. Wydział Architektury i Budownictwa dla Dzielnicy Włochy m.st.\r\nWarszawy zwrócił się do Powiatowego Inspektora Nadzoru Budowlanego w Warszawie, z prośbą o\r\npodjęcie działań, zgodnie z kompetencjami.\r\n\r\nA oaza\"\r\n\r\n(4\r\n\r\nDo wiadomości:\r\n1. Pani Halina Berłowska — Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Flagowa"
+"rodzaj": "adres",
+"ulica": "Flagowa",
+"numer": "8"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7aa4a8a54cb1",
 "lokalizacje": [
 {
-"nazwa": "Flagowa",
-"lat": 52.208968,
-"lon": 20.905027,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Flagowa 8",
+"lat": 52.209021,
+"lon": 20.90556,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5476,7 +5959,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o podjęcie działań mających na celu poprawę bezpieczeństwa przy ul. Flagowej, w tym skierowanie zawiadomienia do Powiatowego Inspektora Nadzoru Budowlanego w celu kontroli wskazanego budynku pełniącego funkcję hotelu pracowniczego, który może stanowić zagrożenie pożarowe, sanitarne i porządkowe.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy poinformował, że zgodnie z kompetencjami organów nadzoru budowlanego, skierował pismo do Powiatowego Inspektora Nadzoru Budowlanego z prośbą o podjęcie działań w zakresie kontroli obiektu przy ul. Flagowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5488,7 +5974,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "czapla-mariusz-interpelacja-nr-419",
-"updated": "2026-12-20T12:33:32",
+"updated": "2027-01-02T11:17:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+419.pdf/e090e0f2-7629-a5d3-d2d1-2a806a20a2ce?t=1782984621156",
 "pdf_pismo_nazwa": "int+BIP+419.pdf",
@@ -5505,11 +5991,15 @@
 "tresc_odpowiedzi": "Aleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nfe Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nUrząd Miasia Siejacznaca =\r\nZnak sprawy: UD-0/I-(/GB-66,6068. 3.2026,ARR( 2, ju)\r\n\r\nWydział Obsługi Rady Dzielnicy Włochy\r\n\r\ndata |\r\n\r\nwom | 2026 -08- 19\r\ntace >\r\n\r\nPOdPIS „14...\r\n\r\nWarszawa, 43 Of. 2026 r.\r\n\r\nPan Mariusz Czapla\r\nRadny Dzielnicy Włochy\r\nm.st. Warszawy\r\n\r\n.........es>\r\n....222202000000000000\r\n\r\nw sprawie: UD-XVI-WOR.0003.86.2026.ACY —BIP 419.\r\n\r\nw odpowiedzi na interpelację z dnia 30 czerwca 2026 r., w sprawie remontu kanalizacji deszczowej na\r\nosiedlu Denarowa-Karatowa informuję, że rejon ograniczony ulicami Popularną, Chrobrego,\r\nKleszczową i Krańcową pozostaje pod stałą obserwacją Wydziału Infrastruktury. W odniesieniu do\r\npostulatów mieszkańców dotyczących uporządkowania ruchu i parkowania na tym osiedlu, uprzejmie\r\ninformuję, że Urząd Dzielnicy Włochy analizował już kompleksowe rozwiązanie tego problemu\r\npoprzez potencjalne wyznaczenie strefy ulic jednokierunkowych. W maju 2024 roku przeprowadzono\r\nw tej sprawie szczegółowe konsultacje społeczne. Niestety, większość zgłoszonych opinii\r\nmieszkańców była negatywna wobec przedstawionych rozwiązań — sprzeciw dotyczył ruchu\r\njednokierunkowego, jak i samego sposobu uporządkowania miejsc postojowych. W związku z\r\nbrakiem akceptacji społecznej, projekt ten został wstrzymany i obecnie nie są planowane prace\r\nzmierzające do wdrożenia ruchu jednokierunkowego na wnioskowanych ulicach.\r\n\r\nDo wiadomości:\r\n1. Pani Halina Berłowska- Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy\r\n\r\nBU\r\nDZIELNICY WŁOC\r\n\r\nLUZIE",
 "lok_wzmianki": [
 {
+"rodzaj": "obszar",
+"nazwa": "Denarowa-Karatowa"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Płomyka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "429c58608f17",
 "lokalizacje": [
 {
@@ -5517,10 +6007,12 @@
 "lat": 52.200857,
 "lon": 20.919935,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Denarowa-Karatowa"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -5529,7 +6021,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o podjęcie działań przy remoncie kanalizacji deszczowej na osiedlu Denarowa-Karatowa, w tym wyznaczenie miejsc parkingowych, uporządkowanie oznakowania oraz rozważenie wyznaczenia mijanek i poprawy organizacji ruchu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy informuje, że rejon objęty remontem pozostaje pod obserwacją Wydziału Infrastruktury. Analizowano wprowadzenie strefy ulic jednokierunkowych, jednak konsultacje społeczne w 2024 roku wykazały brak akceptacji mieszkańców, dlatego projekt został wstrzymany i nie są planowane prace w tym zakresie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5541,7 +6036,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "czapla-mariusz-interpelacja-nr-418",
-"updated": "2026-12-20T12:33:45",
+"updated": "2027-01-02T11:17:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+418.pdf/a1958234-6a1e-1566-2751-74e81406ddaf?t=1782984290090",
 "pdf_pismo_nazwa": "int+BIP+418.pdf",
@@ -5566,7 +6061,7 @@
 "ulica": "Konewki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "da7f6062cf98",
 "lokalizacje": [
 {
@@ -5574,14 +6069,14 @@
 "lat": 52.200857,
 "lon": 20.919935,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Konewki",
 "lat": 52.203761,
 "lon": 20.921496,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5593,7 +6088,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy zwraca się z prośbą o podjęcie działań w celu likwidacji nielegalnego parkowania na ulicach Płomyka i Konewki, w szczególności w odległości mniejszej niż 10 metrów od przejść dla pieszych, ze względu na zagrożenie bezpieczeństwa ruchu pieszego i utrudnienia w ruchu drogowym.",
+"podsumowanie_odpowiedz": "Urząd przekazał interpelację do Komendanta Rejonowego Straży Miejskiej z prośbą o wzmożenie kontroli i egzekwowanie zakazu parkowania w odległości mniejszej niż 10 metrów od przejść dla pieszych oraz skrzyżowań. Odpowiedź ma zostać przekazana do 28.07.2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5605,7 +6103,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-28",
 "slug": "hausman-michal-interpelacja-nr-417",
-"updated": "2026-12-20T12:38:16",
+"updated": "2027-01-02T11:19:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+417.pdf/00831956-498b-d660-65b6-197d3dbcbbcb?t=1782891878726",
 "pdf_pismo_nazwa": "int+BIP+417.pdf",
@@ -5622,42 +6120,34 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nAleja Krakowska 257, 02-1 33 Warszawa. tel. 22443 42 00,faks 2244342 03\r\nwlochy.sekretariatQ©um.wa rszawa.pl. um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, ) lipca 2026 r.\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.87.2026.JSZ (2 Ą- u)\r\nQ\r\n\r\nPani\r\n\r\nKatarzyna Strzegowska\r\n\r\nDyrektor Zarządu Transportu Miejskiego\r\nw Warszawie\r\n\r\nw sprawie: UD-XVI-WOR.0003.84.2026.ACY - BIP 417\r\n\r\nw załączeniu przekazuję interpelację z 23 czerwca 2026 r., złożoną przez Pana Michała Hausmana\r\n\r\nradnego Dzielnicy Włochy m.st. Warszawy w sprawie utrzymania kursowania linii 414 w okresie\r\nwakacyjnym.\r\n\r\nZgodnie z $ 18 Zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy\r\n\r\ni radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi (ze zm.) proszę\r\n\r\no przekazanie informacji niezbędnych do udzielenia odpowiedzi na interpelację radnego Dzielnicy\r\nWłochy m.st. Warszawy w wersji edytowalnej na adres e-mail:\r\n\r\nwlochy.sekretariat© um.warszawa.pl oraz papierowej) w terminie do 13 lipca 2026 r.\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Michał Hausman\r\nRadny Dzielnicy Włochy\r\nm.st. Warszawy | WIEZA\r\n2. Pani Halina Berłowska |\r\nPrzewodnicząca r EE\r\nRady Dzielnicy Włochy |\r\nm.st. Warszawy | |",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Krakowska",
-"numer": "257"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Instalatorów"
 },
 {
+"rodzaj": "obszar",
+"nazwa": "Raków"
+},
+{
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"nazwa": "pętla Szczęśliwice"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "214449d7448e",
 "lokalizacje": [
-{
-"nazwa": "Aleja Krakowska 257",
-"lat": 52.192292,
-"lon": 20.959289,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Instalatorów",
 "lat": 52.198818,
 "lon": 20.955762,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
+"nazwa": "Szczęśliwice",
+"lat": 52.207981,
+"lon": 20.963686,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5665,13 +6155,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer",
-"Włochy"
+"Ochota"
 ],
 "obszary": [
-"Wawer",
-"Włochy"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radny Dzielnicy wnioskuje o podjęcie działań w celu utrzymania pełnej trasy linii 414 do przystanku Instalatorów w okresie wakacyjnym, z częstotliwością kursowania co 20 minut. Zwraca uwagę na potrzebę zapewnienia mieszkańcom osiedla Raków stabilnego połączenia komunikacyjnego w sezonie letnim.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazał interpelację do Dyrektora Zarządu Transportu Miejskiego w celu uzyskania odpowiedzi w terminie do 13 lipca 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5705,7 +6196,7 @@
 "ulica2": "Bakalarska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "6beba68eb209",
 "lokalizacje": [
 {
@@ -5713,19 +6204,22 @@
 "lat": 52.193131,
 "lon": 20.960746,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 }
 ],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Włochy"
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny prosi o sprawdzenie ustawień i pomiar głośności sygnalizacji dźwiękowej na skrzyżowaniu al. Krakowskiej z Lechicką i Bakalarską.",
+"podsumowanie_odpowiedz": "Dzielnica wystąpiła do Zarządu Dróg Miejskich o informacje do 13 lipca 2026 r. W piśmie nie ma wyników pomiarów.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",

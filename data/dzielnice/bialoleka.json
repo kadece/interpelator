@@ -253,7 +253,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-29",
 "slug": "gut-sebastian-interpelacja-nr-1678",
-"updated": "2027-01-01T07:05:10",
+"updated": "2027-01-02T09:45:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1678-intrpelacja.pdf/872329fb-00ba-411d-ae71-042467fa0f29?t=1797864784134",
 "pdf_pismo_nazwa": "1678-intrpelacja.pdf",
@@ -269,66 +269,49 @@
 "tresc_odpowiedzi": "Warszawa, 29 grudnia 2026 r. WEW/35322/2026/UD-II-WOD-OZ\nÌ1HYVC1VDHVA55QNQ4Î\nPani\nUrszula Świerżewska-Chrzan\nDyrektor\nBiura Funduszy Europejskich i\nPolityki Rozwoju\nW sprawie: interpelacja nr 1678\nSzanowna Pani Dyrektor,\nw załączeniu przesyłam interpelację nr 1678 Pana Sebastiana Guta Radnego Dzielnicy Białołęka m.st. Warszawy w sprawie uwzględnienia inwestycji tramwajowych na Białołęce w załączniku inwestycyjnym do nowej umowy wieloletniej z Tramwajami Warszawskimi, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 4 stycznia 2027 r. oraz przesłanie jej w wersji elektronicznej, a także w wersji edytowalnej na adres e-mail:\nbialoleka.interpelacje@um.warszawa.pl\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP,   ADE: AE:PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n29 grudnia 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\nZałączniki:\n\t1.\tInterpelacja nr 1678\nDo wiadomości:\n\t1.\tPan Sebastian Gut Radny Dzielnicy Białołęka m.st. Warszawy\n\nWarszawa, 29 grudnia 2026 r.\nZnak sprawy: UD-II-WOD-OZ.1610.102.2026.MKO\nPani\nKatarzyna Strzegowska\nDyrektor\nZarządu Transportu\nMiejskiego\nPan\nWojciech Bartelski\nPrezes\nTramwajów Warszawskich\nSp. z o.o.\nW sprawie: interpelacja nr 1678\nSzanowni Państwo,\nw załączeniu przesyłam interpelację nr 1678 Pana Sebastiana Guta Radnego Dzielnicy Białołęka m.st. Warszawy w sprawie uwzględnienia inwestycji tramwajowych na Białołęce w załączniku inwestycyjnym do nowej umowy wieloletniej z Tramwajami Warszawskimi, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 4 stycznia 2027 r. oraz przesłanie jej w wersji elektronicznej, a także w wersji edytowalnej na adres e-mail:\nbialoleka.interpelacje@um.warszawa.pl .\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP,   ADE: AE:PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n29 grudnia 2026\n(dokument podpisany kwalifikowanym podpisem\nelektronicznym)\nZałączniki:\n\t1.\tInterpelacja nr 1678\nDo wiadomości:\n\t1.\tPan Sebastian Gut Radny Dzielnicy Białołęka",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Modlińska"
 },
 {
-"rodzaj": "skrzyzowanie",
-"ulica": "Płochocińska",
-"ulica2": "Modlińska"
-},
-{
-"rodzaj": "skrzyzowanie",
-"ulica": "Modlińska",
-"ulica2": "Płochocińska"
+"rodzaj": "ulica",
+"ulica": "Płochocińska"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Zaułek"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Tarchomin"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Nowodwory"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cf4fdfe593d2",
 "lokalizacje": [
-{
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Modlińska",
 "lat": 52.325977,
 "lon": 20.968986,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Płochocińska / Modlińska",
-"lat": 52.308025,
-"lon": 20.98295,
-"precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Modlińska / Płochocińska",
-"lat": 52.307901,
-"lon": 20.983408,
-"precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"nazwa": "Płochocińska",
+"lat": 52.323337,
+"lon": 21.026717,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Zaułek",
 "lat": 52.325086,
 "lon": 21.066182,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -340,7 +323,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęki wnioskuje o uwzględnienie w załączniku inwestycyjnym do nowej umowy wieloletniej z Tramwajami Warszawskimi inwestycji tramwajowych na Białołęce, w tym trasy wzdłuż Trasy Mostu Północnego, połączenia z Zieloną Białołęką, trasy od zajezdni Annopol do ul. Płochocińskiej, przedłużenia trasy od ul. Zaułek oraz trasy wzdłuż ul. Modlińskiej. Pyta o kryteria wyboru inwestycji, źródła finansowania, terminy realizacji, szacunkowe koszty oraz możliwość uzupełniania listy inwestycji w trakcie obowiązywania umowy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Białołęki przekazał interpelację do Zarządu Transportu Miejskiego i Tramwajów Warszawskich w celu przygotowania odpowiedzi, która zostanie udzielona w terminie do 4 stycznia 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12476,7 +12462,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "gozdek-piotr-interpelacja-nr-1497",
-"updated": "2026-12-20T08:07:12",
+"updated": "2027-01-02T09:50:07+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1497-interpelacja-skan.pdf/7af0bfc5-12ea-98c3-1350-88b34c7fb890?t=1791285863304",
 "pdf_pismo_nazwa": "1497-interpelacja-skan.pdf",
@@ -12494,9 +12480,26 @@
 {
 "rodzaj": "ulica",
 "ulica": "Zbyszka z Bogdańca"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Juranda ze Spychowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Elfów"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Juranda ze Spychowa",
+"nazwa": "Szkoła Podstawowa"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7783593abcdf",
 "lokalizacje": [
 {
@@ -12504,11 +12507,27 @@
 "lat": 52.311528,
 "lon": 21.035015,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Juranda ze Spychowa",
+"lat": 52.317967,
+"lon": 21.039176,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Elfów",
+"lat": 52.315433,
+"lon": 21.033547,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Białołęka"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -12516,7 +12535,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o utwardzenie nawierzchni ul. Zbyszka z Bogdańca asfaltem oraz o informację, czy ulica spełnia warunki do realizacji takiej inwestycji. Prosi także o podanie terminu naprawy oświetlenia ulicznego na ul. Zbyszka z Bogdańca i ul. Elfów, które zostało uszkodzone w lipcu 2026 roku.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że wykonanie nawierzchni asfaltowej na ul. Zbyszka z Bogdańca wymaga poszerzenia pasa drogowego, co nie jest możliwe bez wprowadzenia zadania do Wieloletniej Prognozy Finansowej lub udziału inwestora zewnętrznego. Naprawa oświetlenia nie została jeszcze zrealizowana, ponieważ inwestor prywatny nie przekazał kompletnej dokumentacji powykonawczej, uniemożliwiając odbior techniczny i przejęcie infrastruktury przez Miasto.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12817,7 +12839,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "gut-sebastian-interpelacja-nr-1491",
-"updated": "2026-12-22T14:07:45",
+"updated": "2027-01-02T09:49:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1491-interpelacja-skan.pdf/fb3d483c-823a-3950-b7b4-ddf1dc3fc68d?t=1791284957806",
 "pdf_pismo_nazwa": "1491-interpelacja-skan.pdf",
@@ -12833,7 +12855,7 @@
 "nazwa": "Park Magiczna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b6c0c48fc96b",
 "lokalizacje": [
 {
@@ -12841,7 +12863,7 @@
 "lat": 52.312306,
 "lon": 21.058587,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12857,7 +12879,10 @@
 "docx_odpowiedz_url": "https://bip.warszawa.pl/documents/48439/0/1491-1-odpowied%C5%BA.docx/bfe8a939-88b2-85d5-7c78-e70e3bd6c3da?t=1792582398813",
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.85,
-"tresc_odpowiedzi": "Warszawa, 14 października 2026\nZnak sprawy: UD-II-WOR.0003565.2026\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nMiasta Stołecznego Warszawy\nW sprawie: Odpowiedź na interpelację nr 1491.\nSzanowny Panie,\nodpowiadając na interpelację nr 1491 w sprawie koordynacji realizowanych inwestycji na terenie Parku Magiczna informuję, że nie wystąpiły żadne kolizje w realizacji inwestycji na terenie Parku Magiczna.\nBudowa toru rowerowego została zakończona wcześniej niż przewidywała umowa. Wprowadzenie na budowę odbyło się 24 lipca 2026 r., a zakończenie prac i podpisanie protokołu końcowego odbioru było już 15 września 2026 r.\nUmowa, na wymianę nawierzchni boiska wielofunkcyjnego z trawy syntetycznej wraz z wymianą bramek, remontem konstrukcji koszy do koszykówki, remontem trybun oraz wymianą piłkochwytu z siatki w Parku Magiczna, została podpisana 30 lipca 2026 roku.\nWykonawcy tych dwóch zadań tylko kilka dni wykonywali prace w tym samym czasie. Kierownicy robót z obu firm uzgodnili między sobą organizację ruchu, tak aby nie wchodzić w kolizje, nie stanowiło to żadnego problemu.\nTrzecia zaplanowana na 2026 rok inwestycja - Wykonanie robót budowlanych polegających na rozbiórce i odbudowie elementów małej architektury na skateparku zlokalizowanym w Parku Magiczna na terenie sportowo – rekreacyjnym przy ul. Skarbka z Gór w Warszawie, nie została zrealizowana. Procedura wyboru wykonawcy została przygotowana i przeprowadzona, jednak postępowanie  unieważniono ponieważ cena najkorzystniejszej oferty  przewyższała kwotę, którą zamawiający zamierzał przeznaczyć na sfinansowanie zamówienia.\nDzielnica Białołęka wystąpi do Rady Miasta St. Warszawy o przywrócenie środków finansowych na  budowę skateparku w 2027 roku. Jak tylko pieniądze znajdą się w budżecie Dzielnicy Białołęka zostanie rozpisany kolejny przetarg na wybór wykonawcy.\nZ wyrazami szacunku\nMariusz Wajszczak\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n14 października 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)"
+"tresc_odpowiedzi": "Warszawa, 14 października 2026\nZnak sprawy: UD-II-WOR.0003565.2026\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nMiasta Stołecznego Warszawy\nW sprawie: Odpowiedź na interpelację nr 1491.\nSzanowny Panie,\nodpowiadając na interpelację nr 1491 w sprawie koordynacji realizowanych inwestycji na terenie Parku Magiczna informuję, że nie wystąpiły żadne kolizje w realizacji inwestycji na terenie Parku Magiczna.\nBudowa toru rowerowego została zakończona wcześniej niż przewidywała umowa. Wprowadzenie na budowę odbyło się 24 lipca 2026 r., a zakończenie prac i podpisanie protokołu końcowego odbioru było już 15 września 2026 r.\nUmowa, na wymianę nawierzchni boiska wielofunkcyjnego z trawy syntetycznej wraz z wymianą bramek, remontem konstrukcji koszy do koszykówki, remontem trybun oraz wymianą piłkochwytu z siatki w Parku Magiczna, została podpisana 30 lipca 2026 roku.\nWykonawcy tych dwóch zadań tylko kilka dni wykonywali prace w tym samym czasie. Kierownicy robót z obu firm uzgodnili między sobą organizację ruchu, tak aby nie wchodzić w kolizje, nie stanowiło to żadnego problemu.\nTrzecia zaplanowana na 2026 rok inwestycja - Wykonanie robót budowlanych polegających na rozbiórce i odbudowie elementów małej architektury na skateparku zlokalizowanym w Parku Magiczna na terenie sportowo – rekreacyjnym przy ul. Skarbka z Gór w Warszawie, nie została zrealizowana. Procedura wyboru wykonawcy została przygotowana i przeprowadzona, jednak postępowanie  unieważniono ponieważ cena najkorzystniejszej oferty  przewyższała kwotę, którą zamawiający zamierzał przeznaczyć na sfinansowanie zamówienia.\nDzielnica Białołęka wystąpi do Rady Miasta St. Warszawy o przywrócenie środków finansowych na  budowę skateparku w 2027 roku. Jak tylko pieniądze znajdą się w budżecie Dzielnicy Białołęka zostanie rozpisany kolejny przetarg na wybór wykonawcy.\nZ wyrazami szacunku\nMariusz Wajszczak\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n14 października 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
+"podsumowanie_pismo": "Radny Dzielnicy pyta o sposób koordynacji trzech równolegle realizowanych inwestycji sportowo-rekreacyjnych w Parku Magiczna: odtworzenia toru pumptrack, modernizacji boiska oraz wymiany urządzeń skateparku, które nakładają się na siebie w okresie wrzesień-październik. Interesuje go, czy opracowano wspólny harmonogram, zasady korzystania ze wspólnych dróg i powierzchni oraz czy przeanalizowano ryzyko wzajemnych utrudnień w realizacji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że nie wystąpiły kolizje w realizacji inwestycji. Budowa toru pumptrack została zakończona przed terminem, a modernizacja boiska była prowadzona przez wykonawców w uzgodnionym czasie bez wzajemnych utrudnień. Trzecia inwestycja (skatepark) nie została zrealizowana z powodu unieważnienia przetargu z powodu przekroczenia budżetu; Dzielnica wystąpi o przywrócenie środków w 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12869,7 +12894,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "gozdek-piotr-interpelacja-nr-1490",
-"updated": "2026-12-20T08:07:22",
+"updated": "2027-01-02T09:50:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1490-interpelacja-skan-DANE.pdf/7660ec26-f626-3ef7-2b2b-57d6d4c531f2?t=1791284905905",
 "pdf_pismo_nazwa": "1490-interpelacja-skan-DANE.pdf",
@@ -12887,9 +12912,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Smugowa"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Smugowa",
+"ulica2": "Jeżowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b34c17ab845f",
 "lokalizacje": [
 {
@@ -12897,7 +12927,14 @@
 "lat": 52.324905,
 "lon": 21.004752,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Smugowa / Jeżowa",
+"lat": 52.324784,
+"lon": 21.002344,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12909,7 +12946,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie kompleksowych działań w celu poprawy bezpieczeństwa na ul. Smugowej, w tym budowy chodnika na odcinku od ul. Jeżowej. Prosi o informację na temat aktualnego etapu regulacji stanu prawnego działek nr ... z obrębów 4-05-21 i 4-05-24, objętych planem miejscowym jako droga dojazdowa.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że wiosną 2025 r. wykonano 200-metrowy odcinek pobocza tłuczniowego po stronie północnej ul. Smugowej, które obecnie jest koszone i uzupełniane kruszywem. Budowa chodnika wymaga wpisania do Wieloletniej Prognozy Finansowania m.st. Warszawy oraz uregulowania stanu prawnego gruntów w pasie drogowym. Dla części działek złożono wnioski o komunalizację na podstawie art. 73 ustawy z 13 października 1998 r., postępowania są w toku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13032,7 +13072,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-13",
 "slug": "gut-sebastian-interpelacja-nr-1487",
-"updated": "2026-12-20T08:05:24",
+"updated": "2027-01-02T09:49:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1487-interpelacja-skan+%281%29.pdf/82b7e2b2-c2c3-217b-3fed-a78cf6f4b89f?t=1791283932747",
 "pdf_pismo_nazwa": "1487-interpelacja-skan+(1).pdf",
@@ -13049,53 +13089,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "04"
-},
-{
-"rodzaj": "ulica",
 "ulica": "Konik Polny"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Plac Miejski"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9f34b407b99c",
 "lokalizacje": [
-{
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Konik Polny",
 "lat": 52.319291,
 "lon": 21.078251,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Plac Miejski",
-"lat": 52.16206,
-"lon": 21.081094,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13103,13 +13108,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
-"Wilanów"
+"Białołęka"
 ],
 "obszary": [
-"Białołęka",
-"Wilanów"
-]
+"Białołęka"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualny stan postępowania dotyczącego pozwolenia na budowę zabudowy wielorodzinnej przy ul. Konik Polny, w tym o weryfikację zgodności inwestycji z miejscowym planem zagospodarowania przestrzennego, w szczególności dotyczącą limitu 30% udziału terenów pod zabudowę wielorodzinną na terenie MN.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazuje odpowiedź Biura Architektury i Planowania Przestrzennego, informując, że postępowanie zostało zawieszone na wniosek inwestora w maju 2026 roku. Z uwagi na zawieszenie, nie jest możliwe udzielenie aktualnych informacji dotyczących bilansu zagospodarowania terenu MN ani weryfikacji limitu 30%.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13121,7 +13127,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "gut-sebastian-interpelacja-nr-1486",
-"updated": "2026-12-20T08:05:44",
+"updated": "2027-01-02T09:50:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1486-interpelacja-skan.pdf/1c9b8df0-bfc8-ebbe-836a-dd2d72ffc56a?t=1791282083562",
 "pdf_pismo_nazwa": "1486-interpelacja-skan.pdf",
@@ -13138,45 +13144,41 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Zastępca Burmistrza Dzielnicy Białołęka Miasta Stołecznego Warszawy\r\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 05, faks 22 443 83 00\r\nbialoleka.sekretariatQum.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\r\n\r\nWarszawa, 16 października 2026\r\n\r\nZnak sprawy: UD-II-WOR.0003.560.2026.DJA\r\n\r\nPan Sebastian Gut\r\nKlub Radnych\r\nStowarzyszenie Razem dla Białołęki\r\n\r\nDotyczy: Interpelacji nr 1486 w sprawie zagospodarowania ternu parku miejskiego przy pływalni\r\nOstródzka\r\n\r\nSzanowny Panie,\r\n\r\nodpowiadając na Pana interpelację z dnia 4 października 2026 r. dotyczącą rezygnacji ze ścieżki wzdłuż\r\nRowu Brzezińskiego w projekcie realizacyjnym pływalni Ostródzka, uprzejmie przedstawiam poniższe\r\nwyjaśnienia i uwarunkowania formalno-prawne.\r\n\r\nZgodnie z zapisami Uchwały Nr XXVII/528/2004 Rady m.st. Warszawy z dnia 25 marca 2004 r.\r\n\r\nw sprawie miejscowego planu zagospodarowania przestrzennego rejonu Grodzisk, teren inwestycji\r\noraz sąsiadujący z nim ciek podlegają ściśle określonym zasadom zagospodarowania.\r\n\r\nZacytowany przez Pana $ 14 pkt 2 uchwały nakłada obowiązek lokalizowania dróg serwisowych\r\n(eksploatacyjnych) o minimalnej szerokości 2 m wyłącznie wzdłuż wschodnich linii brzegowych Kanału\r\nBródnowskiego i Rowu Brzezińskiego. Teren ten stanowi odrębną działkę ewidencyjną, która znajduje\r\nsię całkowicie poza zakresem i obszarem opracowania realizowanego projektu pływalni Ostródzka.\r\nInwestor nie ma podstaw prawnych do dysponowania tym terenem na cele budowlane.\r\n\r\nZgodnie z $ 14 pkt 7 uchwały, wzdłuż Rowu Brzezińskiego po obu jego stronach ustala\r\n\r\nsię pozostawienie ogólnodostępnego pasa o szerokości minimum 3 m. Wymóg ten został w projekcie\r\nzachowany.\r\n\r\nOdnosząc się do kwestii rekreacyjnego wykorzystania tego obszaru przez mieszkańców, pragnę\r\npoinformować, że w projekcie zagospodarowania terenu pływalni zaprojektowano ścieżkę okrężną.\r\n\r\nJej przebieg został zaplanowany w taki sposób, aby wprowadzać odwiedzających w głąb urządzanego\r\nterenu zielonego, bezpośrednio pomiędzy istniejące drzewa. Pozwala to na pełne wykorzystanie\r\nwalorów przyrodniczych parku, a jednocześnie celowo nie kieruje ruchu pieszego bezpośrednio do\r\nsamego Rowu Brzezińskiego, co sprzyja ochronie naturalnego ekosystemu nadwodnego.\r\n\r\nOstateczny projekt budowlany został w pełni uzgodniony z Wydziałem Ochrony Środowiska dla\r\nDzielnicy Białołęka, który sprawuje bieżące utrzymanie i konserwację tego cieku wodnego. W celu\r\numożliwienia właściwej eksploatacji, w projekcie zapewniono i zabezpieczono dojazd serwisowy wraz z\r\nplacem manewrowym. Rozwiązanie to w pełni gwarantuje służbom technicznym możliwość\r\nswobodnego dostępu do rowu, w tym wykonywania prac takich jak koszenie trawy.\r\n\r\nSprawę prowadzi: Dorota Jankowska, dorota.jankowskaQum.warszawa.pl, telefon: (22) 443-84-01,\r\nadres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\n\nMariusz Wajszczak\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Białołęka\r\n\r\n16 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"rodzaj": "obiekt",
+"ulica": "Ostródzka",
+"nazwa": "pływalnia Ostródzka"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Plac Miejski"
+"rodzaj": "ulica",
+"ulica": "Rów Brzeziński"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a2a557510f83",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Plac Miejski",
-"lat": 52.16206,
-"lon": 21.081094,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Ostródzka",
+"lat": 52.322706,
+"lon": 21.049272,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Rów Brzeziński"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
-"Wilanów"
+"Białołęka"
 ],
 "obszary": [
-"Białołęka",
-"Wilanów"
-]
+"Białołęka"
+],
+"podsumowanie_pismo": "Radny pyta o rezygnację ze ścieżki wzdłuż Rowu Brzezińskiego w projekcie zagospodarowania terenu parku miejskiego przy pływalni Ostródzka, która miała pełnić funkcję dojazdu technicznego. Zwraca uwagę na obowiązek realizacji obustronnych dróg serwisowych o szerokości co najmniej 2 m.",
+"podsumowanie_odpowiedz": "Urząd wyjaśnia, że teren Rowu Brzezińskiego stanowi odrębną działkę ewidencyjną poza zakresem inwestycji. Zapewniono natomiast ogólnodostępny pas o szerokości minimum 3 m oraz dojazd serwisowy z placem manewrowym, gwarantujący dostęp służb technicznych do rowu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13824,7 +13826,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "gut-sebastian-interpelacja-nr-1473",
-"updated": "2026-12-20T08:26:09",
+"updated": "2027-01-02T09:55:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1473-interpelacja-skan.pdf/b115341b-e6cf-7d01-2a9e-5f6615e21038?t=1791270158703",
 "pdf_pismo_nazwa": "1473-interpelacja-skan.pdf",
@@ -13840,44 +13842,26 @@
 "tresc_odpowiedzi": "Warszawa, 16 października 2026 r.\nZnak sprawy: UD-II-WOR.0003.547.2026\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nm.st. Warszawy\nDotyczy: w sprawie zasad zabezpieczania środków w Wieloletniej Prognozie Finansowej na dokumentacje projektową zadań inwestycyjnych – interpelacja nr 1473\nw odpowiedzi na interpelację dotyczącą zasad zabezpieczania środków w Wieloletniej Prognozie Finansowej na dokumentacje projektową zadań inwestycyjnych informuję, że wszystkie procedury związane z wprowadzeniem nowych projektów inwestycyjnych do budżetu/WPF m.st. Warszawy reguluje zarządzenie nr 138/2020 Prezydenta Miasta Stołecznego Warszawy z dnia 5 lutego 2020 r. w sprawie systemu planowania i monitorowania projektów inwestycyjnych m.st. Warszawy.\nOsoba do kontaktu: Eryka Pamięta, Epamieta@um.warszawa.pl, telefon: 22-443-82-19.\nAnna Majchrzak\nBurmistrz Dzielnicy\nUrząd Dzielnicy Białołęka\n14 października 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "8"
+"rodzaj": "dzielnica",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "eba4f7cc33cb",
-"lokalizacje": [
-{
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Białołęka"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podstawę prawną lub wewnętrzną regulację m.st. Warszawy dotyczącą warunku zabezpieczenia w Wieloletniej Prognozie Finansowej pełnych szacowanych kosztów realizacji zadania inwestycyjnego przy zabezpieczaniu środków na dokumentację projektową. Interesuje go, czy jest to wymóg wynikający z przepisów, przyjęta praktyka, czy obowiązuje we wszystkich przypadkach oraz możliwość tworzenia odrębnych zadań dla dokumentacji bez zabezpieczania pełnych kosztów robót budowlanych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy wskazuje, że procedury wprowadzania nowych projektów inwestycyjnych do budżetu i WPF reguluje zarządzenie nr 138/2020 Prezydenta m.st. Warszawy z dnia 5 lutego 2020 r. w sprawie systemu planowania i monitorowania projektów inwestycyjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13889,7 +13873,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "gut-sebastian-interpelacja-nr-1472",
-"updated": "2026-12-20T08:26:28",
+"updated": "2027-01-02T09:55:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1472-interpelacja-skan-DANE.pdf/b3858e90-82cd-d82d-49f1-0d1559535732?t=1791270031222",
 "pdf_pismo_nazwa": "1472-interpelacja-skan-DANE.pdf",
@@ -13906,35 +13890,33 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"ulica": "Ostródzka",
+"numer": "GB"
 },
 {
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "8"
+"rodzaj": "ulica",
+"ulica": "Ostródzka"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6c9a6fc24430",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
+"nazwa": "Ostródzka",
+"lat": 52.322706,
+"lon": 21.049272,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Białołęka"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -13942,7 +13924,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o wpływ inwestycji mieszkaniowej przy ul. Ostródzkiej na sąsiednie nieruchomości i ujęcia wody. Zgłaszane są obawy mieszkańców dotyczące obniżenia poziomu wód gruntowych w wyniku odwodnienia wykopów oraz braku uznania ich działek za strony postępowania o pozwolenie na budowę.",
+"podsumowanie_odpowiedz": "Biuro Architektury i Planowania Przestrzennego informuje, że działki sąsiednie nie zostały objęte obszarem oddziaływania inwestycji, a ich właściciele nie byli stronami postępowania. Inwestor posiada pozwolenie wodnoprawne na odwodnienie wykopów, a monitoring poziomu wód gruntowych przewidziano w dokumentacji. Zgłoszenia dotyczące ewentualnych nieprawidłowości należy kierować do Powiatowego Inspektora Nadzoru Budowlanego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14045,7 +14030,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "gut-sebastian-interpelacja-nr-1469",
-"updated": "2026-12-20T08:26:42",
+"updated": "2027-01-02T09:55:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1469-interpelacja-skan.pdf/11e06be8-30bf-a505-1edc-ba0d44132738?t=1791269281955",
 "pdf_pismo_nazwa": "1469-interpelacja-skan.pdf",
@@ -14063,9 +14048,22 @@
 {
 "rodzaj": "ulica",
 "ulica": "Sieczna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kartograficzna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Geometryczna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Kartograficzna",
+"ulica2": "Geometryczna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "84ce44bfd25d",
 "lokalizacje": [
 {
@@ -14073,7 +14071,21 @@
 "lat": 52.315031,
 "lon": 21.070631,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kartograficzna",
+"lat": 52.312546,
+"lon": 21.071859,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Geometryczna",
+"lat": 52.312786,
+"lon": 21.071815,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14085,7 +14097,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualne rozwiązania komunikacyjne przyjęte w ramach budowy szkoły podstawowej przy ul. Kartograficznej i Geometrycznej, w tym organizację ruchu, infrastrukturę rowerową, miejsca typu „kiss and ride” oraz wpływ inwestycji na istniejący układ drogowy. Interpelacja nawiązuje do wcześniejszych pytań z marca 2026 roku i dotyczy modyfikacji, uzgodnień z Biurem Zarządzania Ruchem Drogowym oraz konsultacji z wydziałami urzędu.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że wszystkie kluczowe założenia z marca 2026 roku zostały utrzymane i stanowią podstawę dokumentacji projektowej. Projekt organizacji ruchu zatwierdzono 09.09.2026 r. przez Biuro Zarządzania Ruchem Drogowym, wprowadzając m.in. znaki ostrzegawcze „dzieci”, ograniczenia zatrzymywania się w godzinach 7.30–8.15 oraz bariery ochronne. Konsultacje z Wydziałem Infrastruktury i Wydziałem Inwestycji Drogowych prowadzone są od września 2026 roku. Strefa „kiss and ride” przewidziana jest od ul. Geometrycznej. Analiza wpływu szkoły na układ drogowy oparto na uzgodnieniach z BZRD, bez konieczności dodatkowej zewnętrznej analizy ruchowej. W ramach budżetu inwestycji szkolnej realizowana będzie przebudowa ul. Kartograficznej i odcinka drogi rowerowej przy ul. Geometrycznej, natomiast budowa ścieżki rowerowej do ul. Siecznej pozostaje odrębnym zadaniem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -15130,7 +15145,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "gut-sebastian-interpelacja-nr-1449",
-"updated": "2026-12-20T08:47:46",
+"updated": "2027-01-02T10:01:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1449-interpelacja-skan.pdf/314ada25-dc34-fff2-68f9-3cc01445a91f?t=1790333733766",
 "pdf_pismo_nazwa": "1449-interpelacja-skan.pdf",
@@ -15146,42 +15161,39 @@
 "tresc_odpowiedzi": "Warszawa, 13 października 2026\nUD-II-WIR-UR.1610.3.2026.MWO\nPan Sebastian Gut Radny Dzielnicy Białołęka\nm.st. Warszawy\nDotyczy: Interpelacji 1449 w sprawie ul. Ostródzkiej\nSzanowny Panie.\nW odpowiedzi na Pana interpelację nr 1449 w sprawie planów modernizacji ul. Ostródzkiej oraz zapewnienia właściwej obsługi komunikacyjnej powstającej pływalni przekazuję poniższe informacje odnośnie:\nnapraw nawierzchni ul. Ostródzkiej informuję, że co roku wykonujemy bieżące remonty nawierzchni oraz gruntowne naprawy na kolejnych odcinkach ulicy. Do czasu zakończenia inwestycji związanej z rozbudową ul. Białołęckiej i funkcjonującym objazdem brak jest możliwości wykonywania kompleksowych remontów na dłuższych odcinkach drogi.\nbudowy brakujących chodników informuję, że Dzielnica Białołęka nie posiada wolnych środków finansowych w Wieloletniej Prognozie Finansowej m.st. Warszawy (WPF), na wprowadzenie nowego zadania z zakresu budowy dróg. Należy podkreślić, że wiele z aktualnie realizowanych zadań boryka się z deficytem budżetowym. Podejmujemy rozmowy z inwestorami w zakresie przebudowy ul. Ostródzkiej na odcinkach przyległych do planowanych inwestycji.\ndokumentacji projektowej przebudowy ww. ulicy informuję, że do czasu wprowadzenia zadania przebudowy ul. Ostródzkiej do WPF brak jest możliwości finansowania kosztów opracowania takiej dokumentacji.\nanalizy wpływy powstającej pływali na układ komunikacyjny informuję, że nie przeprowadziliśmy oraz nie planujemy przeprowadzić odrębnej analizy wpływu obiektu na układ komunikacyjny w jego otoczeniu, w tym na ul. Ostródzką.\nprzyjętych rozwiązań w zakresie obsługi komunikacyjnej informuję, że w celu zapewnienia prawidłowego i bezpiecznego funkcjonowania obiektu, zaplanowaliśmy przebudowę ulicy Ostródzkiej poprzez wybudowanie dwóch wyniesionych przejść dla pieszych wraz z przejazdami rowerowymi. Przy przejściach powstanie nowa infrastruktura chodnikowa. Dodatkowo, w związku z nową geometrią układu drogowego, zlikwidowany zostanie fragment dotychczasowej drogi rowerowej. W celu usprawnienia transportu zbiorowego i poprawy komfortu pasażerów przewidziano zmianę geometrii zatoki autobusowej oraz zmianę lokalizacji peronu przystankowego. W obszarze obsługi ruchu kołowego zaplanowano zmianę organizacji ruchu, która obejmie m.in. likwidację istniejącego zjazdu zlokalizowanego powyżej północnego przejścia dla pieszych.\nzakresu robót drogowych w ramach realizowanej pływalni informuję, że planujemy przed oddaniem obiektu do użytkowania konkretne prace ukierunkowane na poprawę bezpieczeństwa pieszych, ciągłości chodników oraz infrastruktury rowerowej, natomiast pozostałe elementy (jak stan nawierzchni czy oświetlenie) wykraczają poza obecny zakres prac przewidzianych do realizacji w ramach inwestycji.\nplanowanych działań inwestycyjnych informuję, że została zawarta umowa w trybie art. 16 ustawy o drogach publicznych, z inwestorem prywatnym, której przedmiotem jest rozbudowa ul. Ostródzkiej na odcinku od ul. Zdziarskiej do kładki pieszo-rowerowej nad rzeką Długą. W ramach zadania przewidziano wykonanie nowej nawierzchni asfaltowej, chodników, zjazdów, wyniesionych przejść dla pieszych, kanalizacji deszczowej, oświetlenia oraz doświetlenia przejść dla pieszych. Procedujemy również zawarcie kolejnej umowy z inwestorem zewnętrznym obejmującej wykonanie frezowania i nakładki asfaltowej na dalszym odcinku ul. Ostródzkiej do skrzyżowania z ul. Fajną. Dodatkowo realizowane będą kolejne inwestycje obejmujące przebudowę jezdni i chodników, budowę ronda z przyszłą drogą Nowo-Kowalskiego oraz budowę nowych odcinków chodników.\nMając na uwadze skalę prowadzonych i przygotowywanych inwestycji drogowych w ciągu ul. Ostródzkiej, należy wskazać, że ich realizacja będzie przyczyniała się do poprawy stanu technicznego elementów drogi, bezpieczeństwa ruchu, komfortu użytkowników. Po zakończeniu przebudowy ul. Białołęckiej przeprowadzimy w ul. Ostródzkiej remonty nawierzchni jezdni i chodników, na kolejnych odcinkach drogi, sukcesywnie przez kolejne lata, w miarę możliwości finansowych.\nSprawę prowadzi: Monika Wójtowicz, bialoleka.sekretariat.wir@um.warszawa.pl, tel.: 22 443 82 25, ADE: AE:PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n13 października 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Ostródzka"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Białołęcka"
+},
+{
+"rodzaj": "adres",
+"ulica": "Ostródzka"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Ostródzka",
+"nazwa": "pływalnia"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "831b92152819",
 "lokalizacje": [
-{
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Ostródzka",
 "lat": 52.322706,
 "lon": 21.049272,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Białołęcka",
 "lat": 52.327914,
 "lon": 21.031354,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15193,7 +15205,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka pyta o plany modernizacji ul. Ostródzkiej w związku z jej rosnącym znaczeniem komunikacyjnym, w tym z powodu przebudowy ul. Białołęckiej i budowy pływalni. Interesuje go zakres planowanych napraw nawierzchni, budowy chodników, dokumentacji projektowej, analiz wpływu pływalni na układ komunikacyjny oraz rozwiązań obsługi komunikacyjnej pływalni.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Białołęka informuje, że rocznie prowadzone są bieżące remonty nawierzchni ul. Ostródzkiej, jednak kompleksowe prace są ograniczone z powodu objazdów związanych z przebudową ul. Białołęckiej. Brakujące chodniki nie są finansowane z budżetu dzielnicy, prowadzone są natomiast rozmowy z inwestorami w sprawie przebudowy odcinków przyległych. Planowane są inwestycje prywatne obejmujące m.in. nową nawierzchnię, chodniki, wyniesione przejścia dla pieszych, oświetlenie oraz kanalizację deszczową. Przed oddaniem pływalni do użytku przewidziano prace poprawiające bezpieczeństwo pieszych i ciągłość chodników, natomiast pozostałe elementy (np. stan nawierzchni) będą realizowane sukcesywnie po zakończeniu przebudowy ul. Białołęckiej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -15205,7 +15220,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "gut-sebastian-interpelacja-nr-1448",
-"updated": "2026-12-20T08:47:58",
+"updated": "2027-01-02T10:01:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1448-interpelacja-skan.pdf/f04ecd77-1fff-e6ea-66cf-e4fcecb1d20e?t=1790329250051",
 "pdf_pismo_nazwa": "1448-interpelacja-skan.pdf",
@@ -15222,30 +15237,62 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"ulica": "Ostródzka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Nowo-Kowalskiego"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Inowłodzka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Białotęcka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Sieczna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f3889840db1c",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Ostródzka",
+"lat": 52.322706,
+"lon": 21.049272,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleksandra Kowalskiego",
+"lat": 52.297272,
+"lon": 21.050435,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Inowłodzka",
 "lat": 52.29971,
 "lon": 21.020548,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Leszka Białego",
+"lat": 52.206906,
+"lon": 20.861954,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Sieczna",
+"lat": 52.315031,
+"lon": 21.070631,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15253,11 +15300,18 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka"
+"Białołęka",
+"Targówek",
+"Ursus"
 ],
 "obszary": [
-"Białołęka"
-]
+"Białołęka",
+"Targówek",
+"Ursus"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka pyta o wpływ pozyskanego dofinansowania zewnętrznego (łącznie 53,38 mln zł) na budżet inwestycyjny dzielnicy w kontekście budowy pływalni przy ul. Ostródzkiej. Interesuje go, czy dofinansowanie spowoduje zmniejszenie środków własnych m.st. Warszawy zabezpieczonych na inwestycję oraz czy uwolnione środki pozostaną w dyspozycji dzielnicy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Białołęka informuje, że pozyskane dofinansowanie nie zmniejsza łącznej kwoty środków m.st. Warszawy przeznaczonych na inwestycję, lecz jedynie klasyfikację źródeł finansowania. W latach 2026–2027 środki własne dzielnicy zmniejszą się o odpowiednio 21,46 mln zł i 23,33 mln zł. Uwolnione środki nie pozostają w dyspozycji dzielnicy, gdyż stanowią część ogólnego budżetu m.st. Warszawy. Zarząd analizuje możliwość wystąpienia z wnioskiem o przeznaczenie zaoszczędzonych środków na inne inwestycje w dzielnicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16062,7 +16116,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-01",
 "slug": "rogos-ewa-zapytanie-nr-1431",
-"updated": "2026-12-20T09:00:30",
+"updated": "2027-01-02T10:07:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1431-zapytanie-skan_DANE.pdf/367b446d-b909-06ae-e316-72b20aed6ff4?t=1790065540650",
 "pdf_pismo_nazwa": "1431-zapytanie-skan_DANE.pdf",
@@ -16079,10 +16133,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Józefa Mehoffera"
+"ulica": "Mehoffera"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3431e4d6b9d7",
 "lokalizacje": [
 {
@@ -16090,7 +16144,7 @@
 "lat": 52.338077,
 "lon": 20.966023,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16102,7 +16156,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna pyta o możliwość pokrycia asfaltem odcinka ulicy Mehoffera przylegającego do określonych posesji, wskazując na nierówną nawierzchnię, tworzące się kałuże oraz utrudniony ruch kołowy i pieszy, w tym dla rodziców z dziećmi z pobliskiego przedszkola.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że planowane jest doraźne wyrównanie nawierzchni drogi wewnętrznej bez nazwy odchodzącej od ulicy Mehoffera. Opracowanie dokumentacji niezbędnej do wykonania tymczasowej nawierzchni asfaltowej możliwe będzie nie wcześniej niż w 2027 roku, a realizacja zadania uzależniona jest od przyznania środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16377,7 +16434,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "pelc-filip-interpelacja-nr-1425",
-"updated": "2026-12-20T09:12:18",
+"updated": "2027-01-02T10:09:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1425-interpelaacja-skan.pdf/aa582f78-e4ec-d3ea-f5f8-df50beb3592e?t=1790065543359",
 "pdf_pismo_nazwa": "1425-interpelaacja-skan.pdf",
@@ -16397,54 +16454,20 @@
 "tresc_odpowiedzi": "Warszawa, 23 września 2026\nUD-II-WOD-OZ.1610.10.2026.MKO\nPan\nŁukasz Puchalski\nDyrektor\nZARZĄDU ZARZĄD DRÓG MIEJSKICH\nul. Chmielna 120\n00-801 Warszawa\nDotyczy: interpelacji nr 1425\nSzanowny Panie Dyrektorze,\nw załączeniu przesyłam interpelację nr 1425 Pana Filipa Pelca Radnego Dzielnicy Białołęka m.st. Warszawy w sprawie wyników badań składu spalin emitowanych przy ul. Marywilskiej na wysokości ul. Sygnałowej, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 1 października 2026 r. oraz przesłanie jej w wersji elektronicznej poprzez e-doręczenie, a także w wersji edytowalnej na adres e-mail: bialoleka.interpelacje@um.warszawa.pl.\nOsoba do kontaktu: Aleksandra Czarniakowska tel.22 443 82 51, aczarniakowska@um.warszawa.pl , adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE: PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n23 września 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\nZałączniki:\nInterpelacja 1425\nDo wiadomości:\nPan Filip Pelc Radny Dzielnicy Białołęka.\n\nWarszawa, 2 listopada 2026\nUD-II-WOR.0003.498.2026\nPan\nFilip Pelc\nRadny Dzielnicy Białołęka\nm.st. Warszawy\nW sprawie: interpelacji nr 1425\nSzanowny Panie Radny,\nw załączeniu przekazuję odpowiedź na interpelację nr 1425 udzieloną przez Pana Łukasza Puchalskiego Dyrektora Zarządu Dróg Miejskich w sprawie wyniku badań składu spalin emitowanych przy ul. Marywilskiej na wysokości ul. Sygnałowej.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel. 22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP:\n/UMSTWarszawa/SkrytkaESP, ADE: AE: PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n2 listopada 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\nZałącznik:\n\t1.\tpismo SKS.053.807.2026.MKW\n\nWarszawa, 28 października 2026 r.\nZnak sprawy: SKS.053.807.2026.MKW\nPani\nAnna Majchrzak\nBurmistrz Dzielnicy Białołęka\nul. Modlińska 197 03-122 Warszawa\nW odpowiedzi na interpelację radnego Filipa Pelca z 13 września br. (przekazaną pismem o numerze UD-II-WOD-OZ.1610.10.2026.MKO z 23 września br. – data wpływu do ZDM 23 września br.) w sprawie wyniku badań składu spalin emitowanych przy ul. Marywilskiej na wysokości ul. Sygnałowej, Zarząd Dróg Miejskich informuje, że raport z tych badań nie został nam jeszcze udostępniony.\nProjekt badawczy, w ramach którego przeprowadzone zostały pomiary, prowadzony jest przez belgijski instytut badawczy VITO przy współpracy Politechniki w Grazu – pomiary emisji w ramach projektu zaplanowane zostały w Antwerpii, Warszawie i w Berlinie. Ponieważ pomiary prowadzone w Warszawie nie były jedynymi realizowanymi w ramach projektu, dlatego raport będzie miał charakter przekrojowy i obejmie nie tylko wyniki pomiarów, ale również stosowane metody oraz techniki pomiarowe. ZDM otrzyma to opracowanie, ale nie ma wpływu na metodologię i harmonogram prowadzenia niezależnego naukowego projektu. Częścią raportu będzie oczywiście analiza wskazująca na rolę poszczególnych grup pojazdów w emisji wybranych zanieczyszczeń do powietrza ze spalin, zwłaszcza w zakresie emisji dwutlenków azotu.\nInstytut badawczy VITO, odpowiedzialny za naukową stronę projektu, zapowiadał wstępnie opracowanie pełnej wersji dokumentu na przełom 2026 i 2027 roku.\nPo otrzymaniu pełnej i ostatecznej wersji raportu badawczego będziemy gotowi udzielić odpowiedzi na przedstawione pytanie oraz, w razie potrzeby, omówić zawarte w nim dane i wnioski.\nPodpisano elektronicznie\nŁukasz Puchalski\nDyrektor\nZarząd Dróg Miejskich\nDo wiadomości: SSA ZDM",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "13"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Marywilska"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Sygnałowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Marywilska",
+"ulica2": "Sygnałowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3b2272f82a1d",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Marywilska",
-"lat": 52.308299,
-"lon": 21.005764,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Sygnałowa",
-"lat": 52.317053,
-"lon": 20.997929,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Marywilska / Sygnałowa",
+"lat": 52.317037,
+"lon": 20.998851,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16456,7 +16479,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o wyniki badań składu spalin emitowanych przez pojazdy przy ul. Marywilskiej na wysokości ul. Sygnałowej.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że raport z badań nie został jeszcze udostępniony. Pełna wersja dokumentu zapowiadana jest na przełom 2026 i 2027 roku. Po otrzymaniu raportu udzielona zostanie odpowiedź na pytanie radnego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -17472,7 +17498,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "gut-sebastian-interpelacja-nr-1405",
-"updated": "2026-12-20T09:36:41",
+"updated": "2027-01-02T10:17:05+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1405-interpelacja-skan+%281%29.pdf/86c1b700-9107-ebc1-6e9b-88deb3a8d935?t=1788958606358",
 "pdf_pismo_nazwa": "1405-interpelacja-skan+(1).pdf",
@@ -17490,9 +17516,26 @@
 {
 "rodzaj": "ulica",
 "ulica": "Kartograficzna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Geometryczna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Sieczna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Geodezyjna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Kartograficzna",
+"ulica2": "Geometryczna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f3a1775bd962",
 "lokalizacje": [
 {
@@ -17500,7 +17543,28 @@
 "lat": 52.312546,
 "lon": 21.071859,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Geometryczna",
+"lat": 52.312786,
+"lon": 21.071815,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Sieczna",
+"lat": 52.315031,
+"lon": 21.070631,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Geodezyjna",
+"lat": 52.310358,
+"lon": 21.075814,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -17512,7 +17576,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przygotowanie układu komunikacyjnego rejonu ulic Kartograficznej, Geometrycznej, Siecznej i Geodezyjnej do planowanej budowy nowej szkoły oraz rozwoju zabudowy mieszkaniowej. Wnioskuje o analizę obsługi komunikacyjnej (ruch samochodowy, pieszy, rowerowy i komunikacja miejska), przebudowę skrzyżowania Kartograficznej i Geometrycznej, budowę dróg rowerowych oraz zapewnienie połączenia rejonu Siecznej z Geodezyjną.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy nie przeprowadził ani nie zlecił kompleksowej analizy obsługi komunikacyjnej. Planuje wprowadzić zmiany w organizacji ruchu na skrzyżowaniu Kartograficznej i Geometrycznej, w tym strefę zamieszkania. Budowa drogi Konik Polny jest planowana, jednak brak środków finansowych i rezerw terenu uniemożliwia realizację dróg rowerowych oraz przejęcie ul. Geodezyjnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -17524,7 +17591,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-28",
 "slug": "gut-sebastian-interpelacja-nr-1404",
-"updated": "2026-12-20T09:37:01",
+"updated": "2027-01-02T10:17:09+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1404-interpelacja-skan.pdf/a050d1e3-9fa7-7d85-dfdb-04bec189674f?t=1788956990911",
 "pdf_pismo_nazwa": "1404-interpelacja-skan.pdf",
@@ -17544,11 +17611,15 @@
 "tresc_odpowiedzi": "Warszawa, 16 września 2026\nUD-II-WIR-IP.1610.1.2026.KKO\nPani\nRenata Tomusiak\nPrezes Zarządu\nMiejskiego Przedsiębiorstwa\nWodociągów i Kanalizacji\nw m.st. Warszawie S.A.\nPl. S. Starynkiewicza 5\n02-015 Warszawa\nW sprawie: przyspieszenia działań na rzecz skanalizowania os. Przedwiośnie przy ul. Długorzecznej. Szanowna Pani Prezes,\nw załączeniu przekazuję interpelację nr 1404 Pana Sebastiana Guta, Radnego Dzielnicy Białołęka, z prośbą o udzielenie odpowiedzi według posiadanych kompetencji w sprawie przyspieszenia działań na rzecz skanalizowania osiedla Przedwiośnie przy ul. Długorzecznej.\nOdpowiedź w powyższej sprawie proszę przesłać w wersji papierowej i edytowalnej na adres email:\nbialoleka.sekretariat.wir@um.warszawa.pl\nJednocześnie zwracam się z prośbą o udzielenie odpowiedzi do dnia 02.10.2026 r. zgodnie z § 18. p.1.\nZarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.\nOsoba do kontaktu: Krystyna Kochmańska-Borucka, bialoleka.sekretariat.wir@um.warszawa.pl, tel. 22 44 38 339, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, AE:PL-92714-87755-WRAEC-27.\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n16 września 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\nZałączniki:\n\t1.\tInterpelacja nr 1404 z dn. 09.09.2026 r.\nDo wiadomości:\n\t1.\tPan Sebastian Gut- Radny Dzielnicy Białołęka.\n\nWarszawa, 27 października 2026\nDane osobowe podlegające ochronie\nUD-II-WOR.0003.477.2026\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nW sprawie: przyspieszenia działań na rzecz skanalizowania osiedla Przedwiośnie przy ul. Długorzecznej.\nSzanowny Panie,\nw załączeniu przekazuję odpowiedź na interpelację nr 1404, w sprawie przyspieszenia działań na rzecz skanalizowania osiedla Przedwiośnie przy ul. Długorzecznej w Dzielnicy Białołęka, przesłaną przez Zarząd Miejskiego Przedsiębiorstwa Wodociągów i Kanalizacji w m. st. Warszawie S.A.\nOsoba do kontaktu: Krystyna Kochmańska-Borucka, bialoleka.sekretariat.wir@um.warszawa.pl, tel. 22 44 38 339, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, AE:PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n27 października 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\nZałączniki:\n\t1.\tPismo MPWiK z dnia 19.10.2026 r., znak sprawy: PRO.810.3175.24476.2026.PW\n\nWarszawa, 19 października 2026 r.\nZnak sprawy: PRO.810.3175.244766.2026.PW\nPani\nAnna Majchrzak\nBurmistrz\nDzielnicy Białołęka m.st. Warszawy\nul. Modlińska 197\n03-122 Warszawa\nDotyczy: przyspieszenia działań na rzecz skanalizowania osiedla Przedwiośnie przy\nul. Długorzecznej.\nw odpowiedzi na pismo znak: UD-II-WIR-IP. 1610.1.2026.KKO z 16.09.2026 r. i przekazaną interpelację nr 1404 z 6.09.2026 r. Pana Sebastiana Guta, Radnego Dzielnicy Białołęka, w sprawie przyspieszenia działań na rzecz skanalizowania osiedla Przedwiośnie przy ul. Długorzecznej, poniżej informujemy.\nW zakresie pkt 1.\nZe względu na priorytetowy charakter przedmiotowej sprawy, w sprawie możliwości skanalizowania osiedla Przedwiośnie w kontekście decyzji Prezesa Wód Polskich, 8.09.2026 r. odbyło się spotkanie przedstawicieli Spółki z Panią Anną Brzezińską, Członkiem Zarządu Województwa Mazowieckiego, Panią Anną Majchrzak, Burmistrzem Dzielnicy Białołęka oraz Panią Agnieszką Powałą, Wójtem Gminy Nieporęt. Na spotkaniu omówiono aktualną sytuację dotyczącą prowadzonych działań zmierzających do skanalizowania tego rejonu dzielnicy Białołęka, jak również określono ewentualne możliwe scenariusze awaryjne.\nW zakresie pkt 2.\nDo dzisiaj nie została uzgodniona dokumentacja techniczna przepompowni ścieków wraz z przewodami tłocznymi oraz kanałów grawitacyjnych, umożliwiających skanalizowanie osiedla Przedwiośnie. Termin ważności warunków technicznych oraz porozumienia zawartego z firmą Il WJA APARTAMENTY Sp. z o.o. Sp. k., do którego powinna zostać uzgodniona w Spółce dokumentacja techniczna, upływa 29.01.2027 r.\nW zakresie pkt 3.\n28.09.2026 r. odbyło się spotkanie przedstawicieli Spółki z przedstawicielami inwestora, tj. firmy Il WJA APARTAMENTY Sp. z o.o. Sp. k., na którym zostaliśmy poinformowani o działaniach prowadzonych w zakresie przygotowania dokumentacji oraz decyzji administracyjnych, zarówno w zakresie inwestycji mieszkaniowej, jak również sieci' kanalizacyjnej. Zgodnie z deklaracją inwestora, dokumentacja techniczna ma zostać uzgodniona w Spółce w terminie ważności warunków technicznych.\nW zakresie pkt 4.\nSpółka nie jest adresatem ani stroną postępowania administracyjnego prowadzonego w związku z decyzją Prezesa Państwowego Gospodarstwa Wodnego Wody Polskie i nie posiada informacji niezbędnych do udzielenia odpowiedzi na zadane pytanie.\nW zakresie pkt 5.\nSpółka monitoruje proces realizacji zobowiązań inwestora prywatnego, a rozbudowa sieci w tym rejonie Dzielnicy Białołęka jest priorytetowa.\nW zakresie pkt 6.\n69860161559052W chwili obecnej Spółka nie analizuje możliwości przejęcia inicjatywy, w zakresie przygotowania dokumentacji technicznej i w dalszej kolejności realizacji sieci kanalizacyjnej. Należy podkreślić, że podjęcie działań przez Spółkę wiązać by się musiało w pierwszej kolejności z pozyskaniem działki niezbędnej do posadowienia przepompowni ścieków, co w głównej mierze miało by wpływ na terminy realizacji zadania przez MPWiK.\nW zakresie pkt 7.\nPodjęcie działań zmierzających do przygotowania dokumentacji technicznej dla budowy sieci kanalizacji w ul. Długorzecznej oraz ul. Płochocińskiej będzie możliwe po wykonaniu sieci kanalizacyjnej wraz z przepompownią ścieków będących przedmiotem zawartego porozumienia z inwestorem prywatnym. Jest to związane z koniecznością nawiązania do konkretnych rozwiązań technicznych sieci, która będzie odbiornikiem ścieków dla nieruchomości położonych wzdłuż wyżej wymienionych ulic. Z uwagi na stan zaawansowania prac dotyczących realizacji porozumienia, nie jest możliwe określenie na dzień dzisiejszy szczegółowego harmonogramu związanego ze skanalizowaniem tych ulic.\nW zakresie pkt 8.\nOdpowiedź zawarta w pkt 5 i 6.\nW zakresie pkt 9.\nJak wskazaliśmy powyżej, realizacja sieci kanalizacyjnej w tym rejonie Dzielnicy Białołęka jest priorytetowa. Spółka będzie działała we współpracy z Urzędem Dzielnicy na rzecz jak najszybszego wykonania zobowiązań inwestora, wynikających z zawartego porozumienia I docelowego skanalizowania osiedla Przedwiośnie.\nPodkreślamy, że Spółka równolegle prowadzi działania zmierzające do oceny możliwości wykorzystania sieci kanalizacyjnej zlokalizowanej na terenie osiedla Grabina w Gminie Nieporęt, jako tymczasowego odbiornika ścieków z terenu osiedla Przedwiośnie. W tym celu przeprowadzone zostały pomiary dotyczące przepustowości sieci, które obecnie są analizowane i będą podstawą do kolejnych działań Spółki w przedmiotowym zakresie.\nZgodnie z procedurą obowiązującą w Urzędzie m.st. Warszawy, przesyłamy niniejszą informację w celu udzielenia odpowiedzi przez Panią Burmistrz Radnej Dzielnicy Białołęka.\nOsoba do kontaktu: [dane zanonimizowane]\nDo wiadomości:\nPani Anna Śledź - Zastępca Dyrektora Biura Infrastrukt00",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Długorzeczna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Płochocińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b17277b9a7d7",
 "lokalizacje": [
 {
@@ -17556,7 +17627,14 @@
 "lat": 52.360697,
 "lon": 21.029717,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płochocińska",
+"lat": 52.323337,
+"lon": 21.026717,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -17568,7 +17646,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka pyta o aktualny status działań dotyczących skanalizowania osiedla Przedwiośnie przy ulicy Długorzecznej, w tym o postęp prac prywatnego inwestora, terminy realizacji oraz skutki decyzji Prezesa Wód Polskich dotyczącej lokalnej oczyszczalni.",
+"podsumowanie_odpowiedz": "MPWiK informuje, że dokumentacja techniczna nie została jeszcze uzgodniona, a termin ważności porozumienia z inwestorem upływa 29 stycznia 2027 r. Spółka monitoruje postęp prac inwestora i prowadzi analizy dotyczące możliwości wykorzystania istniejącej sieci w Gminie Nieporęt jako tymczasowego odbiornika ścieków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18127,7 +18208,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-23",
 "slug": "solarek-kinga-interpelacja-nr-1393",
-"updated": "2026-12-20T10:00:12",
+"updated": "2027-01-02T10:24:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1393-interpelacja-skan.pdf/bbababc8-1893-10d2-e0e0-6c11a2c30c6d?t=1788435841363",
 "pdf_pismo_nazwa": "1393-interpelacja-skan.pdf",
@@ -18144,11 +18225,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Vincenta van Gogha",
+"ulica": "Van Gogha",
 "numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "29a7aa362d91",
 "lokalizacje": [
 {
@@ -18156,7 +18237,7 @@
 "lat": 52.313514,
 "lon": 20.953647,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18168,7 +18249,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o postęp w konserwacji oznakowania, podpisanie umowy z wykonawcą, szacowany koszt organizacji ruchu oraz weryfikację i zabezpieczenie nasadzeń zieleni przy ul. Van Gogha 1.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że wykonawca został wyłoniony, jednak umowa nie została jeszcze podpisana z powodu odwołania do KIO, które zostało oddalone. Prace mają zostać zrealizowane do końca 2026 roku. Koszt organizacji ruchu jest szacunkowy, środki są zabezpieczone w budżecie. Weryfikacja nasadzeń odbędzie się po koszeniu trawnika, a ewentualne wymiany krzewów i montaż wygrodzeń zaplanowano na jesień.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18180,7 +18264,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-16",
 "slug": "solarek-kinga-interpelacja-nr-1392",
-"updated": "2026-12-20T10:00:19",
+"updated": "2027-01-02T10:24:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1392-interpelacja-skan.pdf/f24f8b94-0cad-460b-e40a-f76c33133c7b?t=1788435840882",
 "pdf_pismo_nazwa": "1392-interpelacja-skan.pdf",
@@ -18197,30 +18281,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Rondo Legii Warszawa"
+"ulica": "Książkowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "22544e101210",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
+"nazwa": "Książkowa",
+"lat": 52.329026,
+"lon": 20.944612,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18232,7 +18304,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna pyta o aktualny etap prac dotyczących wyznaczenia przejścia dla pieszych w ul. Książkowej przy BOS oraz uporządkowania postoju pojazdów po południowej stronie ulicy, podkreślając konieczność poprawy bezpieczeństwa dzieci w związku z nadchodzącym rokiem szkolnym.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy poinformował, że zlecono jednostce zewnętrznej opracowanie projektu organizacji ruchu, który zakłada m.in. wyznaczenie przejścia dla pieszych i wprowadzenie zakazu zatrzymywania się po stronie południowej. Ostateczny zakres i termin realizacji zależą od zatwierdzenia projektu przez Biuro Zarządzania Ruchem Drogowym oraz zabezpieczenia środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18308,7 +18383,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-09",
 "slug": "gut-sebastian-interpelacja-nr-1390",
-"updated": "2026-12-20T10:01:09",
+"updated": "2027-01-02T10:24:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1390-interpelacja-skan.pdf/76b06083-aa9a-4c92-df2e-c7f64ae20b6a?t=1788435839940",
 "pdf_pismo_nazwa": "1390-interpelacja-skan.pdf",
@@ -18324,31 +18399,26 @@
 "tresc_odpowiedzi": "Warszawa, 9 listopada 2026\nUD-II-WOD-OZ.1610.6.2026.MKO\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nm.st. Warszawy\nDotyczy : interpelacji nr 1390\nSzanowny Panie Radny,\nW odpowiedzi na Pana interpelację nr 1390 w sprawie organizacji obsługi mieszkańców w Urzędzie Dzielnicy Delegatura Biura Administracji i Spraw Obywatelskich w Dzielnicy Białołęka poinformowała, że obsługa klientów w zakresie wydawania praw jazdy odbywa się na 2 stanowiskach.\nDziennie na tych stanowiskach pracownicy obsługują ok. 100 osób. Czas obsługi jednego klienta trwa od 10 do 60 minut. Jest on uzależniony od sprawy, z którą mieszkaniec zwraca się do Urzędu i stopnia jej skomplikowania.\nŚredni czas oczekiwania na obsługę wynosi 1,26 minut. Na tle innych porównywalnych Dzielnic (Targówek, Ursynów) jest on wydłużony o ok. 50 minut.\nAktualnie podejmowane są czynności zmierzające do zwiększenia liczby stanowisk w zakresie wydawania praw jazdy do 4 oraz zwiększenia liczby pracowników Delegatury BAiSO.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE:\nAE:PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n9 listopada 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Białołęka"
+"rodzaj": "dzielnica",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "18da93ae3d47",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Białołęka",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Białołęka"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o organizację obsługi mieszkańców w Urzędzie Dzielnicy Białołęka, w szczególności dotyczącej spraw związanych z prawami jazdy, w tym liczbę stanowisk, średni czas oczekiwania oraz plany zwiększenia obsady.",
+"podsumowanie_odpowiedz": "Urząd informuje, że obsługa praw jazdy odbywa się na 2 stanowiskach, obsługując dziennie około 100 osób. Średni czas oczekiwania wynosi 1,26 minuty, co jest wydłużone o około 50 minut w porównaniu do innych dzielnic. Planowane jest zwiększenie liczby stanowisk do 4 oraz zatrudnienie dodatkowych pracowników.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18360,7 +18430,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-09",
 "slug": "gut-sebastian-interpelacja-nr-1389",
-"updated": "2026-12-20T10:01:17",
+"updated": "2027-01-02T10:24:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1389-interpelacja-skan.pdf/e4d9be47-6dab-9428-de06-27b609232034?t=1788435839521",
 "pdf_pismo_nazwa": "1389-interpelacja-skan.pdf",
@@ -18376,21 +18446,13 @@
 "tresc_odpowiedzi": "Warszawa, 7 września 2026\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nm. st. Warszawy\nDotyczy: aktualnego harmonogramu realizacji Parku Botewa\nodpowiadając na interpelację nr 1389 w sprawie aktualnego harmonogramu realizacji Parku Botewa, uprzejmie informuję, iż inwestycja uzyskała już prawomocne pozwolenie na użytkowanie obiektu oraz został podpisany protokół końcowy odbioru inwestycji. Aktualnie trwa procedura przekazania parku do Zakładu Gospodarowania Nieruchomościami dla Dzielnicy Białołęka, poprzez uzgadnianie wzoru Zarządzenie Prezydenta m.st. Warszawy. Po jej zakończeniu park wraz z pawilonem zostanie udostępniony mieszkańcom.\nOsoba do kontaktu: Leszek Papież, lpapiez@um.warszawa.pl, telefon: 22 443 83 75, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa. ePUAP: /UMSTWarszawa/SkrytkaESP, ADE:\nAE:PL-79408-50689-FDSVF-21.\nZ wyrazami szacunku\nMariusz Wajszczak\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n7 września 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "30"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Miejsce Aktywności Lokalnej"
+"ulica": "Modlińska",
+"numer": "197",
+"nazwa": "Park Botewa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e71ee674f122",
 "lokalizacje": [
 {
@@ -18398,21 +18460,7 @@
 "lat": 52.321046,
 "lon": 20.970499,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Miejsce Aktywności Lokalnej",
-"lat": 52.275931,
-"lon": 20.978316,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18420,13 +18468,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
-"Żoliborz"
+"Białołęka"
 ],
 "obszary": [
-"Białołęka",
-"Żoliborz"
-]
+"Białołęka"
+],
+"podsumowanie_pismo": "Radny pyta o aktualny stan realizacji Parku Botewa, prace pozostałe do wykonania, przewidywany termin zakończenia inwestycji oraz ewentualne dalsze przesunięcia terminu. Interesuje go także, czy wszystkie elementy, w tym pawilon z Miejscem Aktywności Lokalnej, zostaną oddane jednocześnie.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że inwestycja uzyskała pozwolenie na użytkowanie oraz podpisano protokół końcowy odbioru. Trwa procedura przekazania parku do Zakładu Gospodarowania Nieruchomościami dla Dzielnicy Białołęka. Po jej zakończeniu park wraz z pawilonem zostanie udostępniony mieszkańcom.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18548,7 +18597,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "gut-sebastian-interpelacja-nr-1384",
-"updated": "2026-12-20T10:08:21",
+"updated": "2027-01-02T10:28:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1384-interpelacja-skan.pdf/6c88513f-b01f-ecbc-d26d-3efa1ed9112a?t=1788435837537",
 "pdf_pismo_nazwa": "1384-interpelacja-skan.pdf",
@@ -18568,67 +18617,26 @@
 "tresc_odpowiedzi": "Warszawa, 17 września 2026\nUD-II-WOD-OZ.1610.5.2026.MKO\nPan\nŁukasz Puchalski\nDyrektor\nZARZĄDU DRÓG MIEJSKICH W WARSZAWIE\nul. Chmielna 120\n00-801 Warszawa\nDotyczy : interpelacji nr 1384\nSzanowny Panie Dyrektorze,\nw załączeniu przesyłam interpelację nr 1384 Pana Sebastiana Guta Radnego Dzielnicy Białołęka m.st. Warszawy w sprawie zakresu rzeczowego oraz planowanych inwestycji realizowanych w ramach zadań: „Rozwój sieci tras rowerowych Warszawy-etap III” oraz „ Rozwój sieci tras rowerowych Warszawy-etap IV”, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 24 września 2026 r. oraz przesłanie jej w wersji elektronicznej poprzez e-doręczenie, a także w wersji edytowalnej na adres e-mail: bialoleka.interpelacje@um.warszawa.pl.\nOsoba do kontaktu: Aleksandra Czarniakowska tel.22 443 82 51, aczarniakowska@um.warszawa.pl , adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE: PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n17 września 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\nZałączniki:\nInterpelacja nr 1384\nDo wiadomości:\nPan Sebastian Gut Radny Dzielnicy Białołęka\n\nWarszawa, 16 października 2026\nUD-II-WOD-OZ.1610.5.2026.MKO\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 1384\nSzanowny Panie Radny,\nw załączeniu przekazuję odpowiedź na interpelację nr 1384 udzieloną przez Pana Łukasza Puchalskiego Dyrektora Zarządu Dróg Miejskich w sprawie zakresu rzeczowego oraz planowanych inwestycji realizowanych w ramach zadań: „Rozwój sieci tras rowerowych Warszawy – etap III” oraz „Rozawój sieci tras rowerowych Warszawy etap-IV”.\nOsoba do kontaktu: Aleksandra Czarniakowska tel.22 443 82 51, aczarniakowska@um.warszawa.pl , adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE: PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nJan Mackiewicz w zastępstwie za Piotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n16 października 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\nZałączniki:\nSKS.053.840.2026.MKW\n\nWarszawa, 9 października 2026 r.\nZnak sprawy: SKS.053.840.2026.MKW\nPani\nAnna Majchrzak\nBurmistrz Dzielnicy Białołęka\nul. Modlińska 197 03-122 Warszawa\nW odpowiedzi na interpelację radnego Sebastiana Guta z 27 sierpnia br. (przekazaną pismem o numerze UD-II-WOD-OZ.1610.5.2026.MKO z 17 września br. – data wpływu do ZDM 22 września br.) w sprawie zakresu rzeczowego oraz planowanych inwestycji realizowanych w ramach zadań: „Rozwój sieci tras rowerowych Warszawy – etap III” oraz „Rozwój sieci tras rowerowych Warszawy etap – IV”, Zarząd Dróg Miejskich przekazuje poniższe informacje.\nAd 1. Inwestycje ujęte w ramach zadania „Rozwój sieci tras rowerowych Warszawy – etap III”\nLista inwestycji \tjest dostępna na stronie internetowej pod adresem:\nhttps://zdm.waw.pl/dzialania/projekty-miedzynarodowe/zintegrowane-inwestycje-terytorialne-etapiii/\nAd 2. Inwestycje ujęte w ramach zadania „Rozwój sieci tras rowerowych Warszawy etap – IV”\nLista inwestycji jest dostępna na stronie internetowej pod adresem:\nhttps://zdm.waw.pl/dzialania/projekty-miedzynarodowe/zintegrowane-inwestycje-terytorialne-etapiv/\nAd 3. Inwestycje na terenie Dzielnicy Białołęka w ramach ww. programów:\n•\tZIT III: budowa drogi dla rowerów wzdłuż ul. Światowida od ul. Mehoffera do ul. Ćmielowskiej – zakończone;\n•\tZIT IV: przebudowa drogi dla rowerów wzdłuż ul. Światowida na odcinku od ul. Mehoffera do Ćmielowskiej- zakończone.\nAd 4. Inwestycje niezakwalifikowane do realizacji\nInwestycje są wybierane przez Biuro Funduszy Europejskich i Polityki Rozwoju, które zwracało się do ZDM o wytypowanie swoich inwestycji zrealizowanych, bądź będących na odpowiednim etapie przygotowania projektu, aby spełnić wymagania konkursu naborowego. Oznacza to, że we wniosku konkursowym trzeba było przedłużyć projekt lub program funkcjonalno-użytkowy. Takie kryteria spełniły inwestycje wzdłuż ul. Światowida, które są ujęte w programach.\nAd 5. Łączna wartość inwestycji rowerowych na terenie Dzielnicy Białołęka w ramach ww.\nprogramów:\n•\tZIT III: budowa drogi dla rowerów wzdłuż ul. Światowida od ul. Mehoffera do ul. Ćmielowskiej: 1 691 682,01 zł\n•\tZIT IV: przebudowa drogi dla rowerów wzdłuż ul. Światowida na odcinku od ul. Mehoffera do ul. Ćmielowskiej: 925 698,43 zł\nAd 6. Czy w ramach programów przewidziano realizację drogi dla rowerów pomiędzy ul. Bystrą a granicą Warszawy?\nNie. Przyczyną jest brak dokumentacji projektowej pozwalającej zgłosić inwestycję we wniosku naborowym.\nAd 7. Czy w planowaniu rozwoju warszawskiej sieci tras rowerowych uwzględniono działania podejmowane przez sąsiednie samorządy?\nWspółpracą z innymi samorządami w ramach Zintegrowanych Inwestycji Terytorialnych zajmuje się Biuro Funduszy Europejskich i Polityki Rozwoju. W ramach umowy ZIT III realizowane są również odcinki miast partnerów.\nAd 8. Kryteria zastosowane przy wyborze inwestycji do programów:\nGłównymi kryteriami był stan zaawansowania prac projektowych oraz wypełnianie przez inwestycje punktowanych kryteriów konkursowych np.:\n•\tSpełnianie standardów projektowych Marszałka województwa Mazowieckiego (lub uzyskanie od nich odstępstwa);\n•\tWpływ na spójność sieci tras rowerowych - liczba połączeń tras rowerowych w ramach projektu z istniejącymi przebiegami tras rowerowych;\n•\tBezpośrednie połączenia ze środkami publicznego transportu zbiorowego;\n•\tPowiązanie z obiektami użyteczności publicznej;\n•\tRedystrybucja przestrzeni jezdni (projekt nie zakłada ograniczania powierzchni zielonych (netto) na co najmniej 70% długości oraz projekt nie zakłada ograniczania ciągów pieszych (netto) na co najmniej 70% długości);\n•\tTowarzysząca infrastruktura rowerowa poprawiająca bezpieczeństwo (strefy uspokojonego ruchu „tempo 30” na obszarze przylegającym do planowanej ścieżki rowerowej); śluzy rowerowe lub pasy filtrujące (na jezdni albo wydzielone z jezdni) na drogach poprzecznych z planowaną ścieżką rowerową; kontrapasy lub ruch rowerowy „pod prąd” (kontraruch) na drogach jednokierunkowych poprzecznych z planowaną ścieżką rowerową; parkingi i stojaki\ndla rowerów; rozdzielenie miejsc, gdzie mogą poruszać się piesi, od infrastruktury rowerowej; podpórki pod stopy; punkty samoobsługi serwisowej; przejazdy dla rowerzystów poprowadzone na wyniesieniu z zachowaniem ciągłości nawierzchni i niwelety drogi dla rowerów.\nAd 9. Czy przy wyborze inwestycji uwzględniano potrzeby dzielnic o intensywnym rozwoju mieszkaniowym?\nSkupiano się na kryteriach konkursowych, tak aby uzyskać dofinansowanie.\nAd 10. Czy lista inwestycji jest ostateczna?\nLista jest ostateczna, umowa o dofinansowanie zawiera konkretne odcinki dróg dla rowerów. Zmiany będą możliwe w przypadku niemożności wykonania inwestycji, na którą przyznano dofinansowanie. Wtedy po uzyskaniu zgody Mazowieckiej Jednostki Wdrażania Programów Unijnych można podpisać aneks do umowy na budowę drogi dla rowerów w innym miejscu, która będzie spełniać podobne warunki jak zastępowana droga dla rowerów.\nAd 11. Inwestycje planowane do realizacji na terenie Dzielnicy Białołęka w ramach etapów III i IV Inwestycje w ramach ZIT III i ZIT IV na terenie Dzielnicy Białołęka zostały już zrealizowane.\n•\tZIT III: budowa drogi dla rowerów wzdłuż ul. Światowida od ul. Mehoffera do ul. Ćmielowskiej (370 m nowej infrastruktury),\n•\tZIT IV: przebudowa drogi dla rowerów wzdłuż ul. Światowida na odcinku od ul. Mehoffera do ul. Ćmielowskiej (620 m przebudowanej drogi dla rowerów).\nJeśli Państwa jednostka chciałaby zwiększyć szanse na realizację dróg dla rowerów w ramach funduszy unijnych należy zwrócić się do Biura Funduszy Europejskich i Polityki Rozwoju w celu uwzględnienia inwestycji na drogach zarządzanych przez dzielnicę, lub zaangażować się przygotowanie koncepcji lub projektu dróg dla rowerów zarządzanych przez ZDM. Następne konkursy naborowe będą prawdopodobnie po ustaleniu podziału środków i zasad naborów do konkursów w następnej perspektywie finansowej Unii Europejskiej na lata 2028-2034. Z doświadczeń wynika, że konkurs naborowy powinien pojawić się pod koniec 2029 r. lub w 2030 r. Inwestycje z gotową dokumentacją projektową będą miały największe szanse na dofinansowanie.\nPodpisano elektronicznie\nŁukasz Puchalski\nDyrektor\nZarząd Dróg Miejskich\nDo wiadomości: IPR ZDM",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Bystra"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Graniczna"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "obszar",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "599d6003b922",
-"lokalizacje": [
-{
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Bystra",
-"lat": 52.293626,
-"lon": 21.078924,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Graniczna",
-"lat": 52.238632,
-"lon": 21.072193,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Białołęka",
-"Wawer"
+"dzielnice_tekst": [
+"Białołęka"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Białołęka",
-"Wawer"
-]
+"Białołęka"
+],
+"podsumowanie_pismo": "Radny pyta o zakres rzeczowy oraz planowane inwestycje rowerowe w ramach zadań „Rozwój sieci tras rowerowych Warszawy – etap III” i „Rozwój sieci tras rowerowych Warszawy – etap IV”, w tym konkretne lokalizacje, status, terminy realizacji i łączną wartość inwestycji na Białołęce. Interesuje go także lista inwestycji niezakwalifikowanych, kryteria wyboru, współpraca z sąsiednimi samorządami oraz łączna długość nowych tras planowanych na Białołęce.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje, że inwestycje na terenie Białołęki w ramach etapów III i IV zostały zrealizowane: budowa i przebudowa drogi dla rowerów wzdłuż ul. Światowida (odcinek od ul. Mehoffera do ul. Ćmielowskiej). Łączna wartość inwestycji wynosi 2 617 380,44 zł. Lista inwestycji jest ostateczna, a zmiany możliwe jedynie w przypadku braku możliwości realizacji. Informacje o wszystkich inwestycjach dostępne są na stronach ZDM.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18640,7 +18648,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-11",
 "slug": "gut-sebastian-interpelacja-nr-1383",
-"updated": "2026-12-20T10:08:36",
+"updated": "2027-01-02T10:28:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1383-interpelacja-skan.pdf/6f1f3d6c-4cb4-4787-6f31-d5dfa222ef0d?t=1788435837050",
 "pdf_pismo_nazwa": "1383-interpelacja-skan.pdf",
@@ -18656,57 +18664,40 @@
 "tresc_odpowiedzi": "Warszawa, 10 września 2026 r.\nZnak sprawy: UD-II-WOR.0003.455.2026.MKO\nPan\nLeszek Drogosz\nBiuro Infrastruktury\nW sprawie: interpelacji nr 1383\nSzanowni Państwo,\nw załączeniu przesyłam Interpelację nr 1383 Pana Sebastiana Guta Radnego Dzielnicy Białołęka m.st. Warszawy w sprawie stanowiska nr 12/2026 Rady Dzielnicy Białołęka m.st. Warszawy z dnia\n9 marca 2026 r. dotyczącego zabezpieczenia środków finansowych w Wieloletniej Prognozie Finansowej m.st. Warszawy na realizację ulicy Nowo-Kowalskiego wraz z wiaduktem nad Trasą S8, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 16 września 2026 r. oraz przesłanie jej w wersji elektronicznej, a także w wersji edytowalnej na adres e-mail: bialoleka.interpelacje@um.warszawa.pl .\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel. 22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP,   ADE: AE:PL-92714-87755-WRAEC-27.\nZ poważaniem\nJan Mackiewicz w zastępstwie za Piotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n(pismo podpisane kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "27"
+"rodzaj": "ulica",
+"ulica": "Nowo-Kowalskiego"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"nazwa": "Trasa S8"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "30cb2732966d",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
+"nazwa": "Aleksandra Kowalskiego",
+"lat": 52.297272,
+"lon": 21.050435,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Trasa S8"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
-"Wawer"
+"Targówek"
 ],
 "obszary": [
-"Białołęka",
-"Wawer"
-]
+"Targówek"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka zwraca się z interpelacją dotyczącą stanowiska nr 12/2026 Rady Dzielnicy z 9 marca 2026 r. w sprawie zabezpieczenia środków finansowych w Wieloletniej Prognozie Finansowej m.st. Warszawy na realizację ulicy Nowo-Kowalskiego wraz z wiaduktem nad Trasą S8. Pyta o stanowisko Prezydenta wobec postulatów, ujęcie zadania w WPF, działania przywracające inwestycji rangę oraz harmonogram realizacji. Interpelacja skierowana została do Prezydenta i właściwych jednostek miejskich 11 marca 2026 r.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Białołęki przekazał interpelację do Biura Infrastruktury z prośbą o zajęcie stanowiska w sprawie i udzielenie odpowiedzi w terminie do 16 września 2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19444,7 +19435,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "gut-sebastian-interpelacja-nr-1370",
-"updated": "2026-12-20T10:35:36",
+"updated": "2027-01-02T10:37:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1370-interpelacja-skan.pdf/71f65d6b-425f-21d5-b67b-6b40dba2b321?t=1787821687276",
 "pdf_pismo_nazwa": "1370-interpelacja-skan.pdf",
@@ -19463,9 +19454,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Dudka"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "wydma Olesin"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "330a62bd29eb",
 "lokalizacje": [
 {
@@ -19473,10 +19468,12 @@
 "lat": 52.336648,
 "lon": 21.062025,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: wydma Olesin"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -19485,7 +19482,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualny status postępowania dotyczącego oceny oddziaływania na środowisko planowanej inwestycji deweloperskiej przy ul. Dudka, w tym statusu odwołania inwestora od postanowienia Prezydenta z listopada 2025 roku oraz ewentualnego rozstrzygnięcia Samorządowego Kolegium Odwoławczego.",
+"podsumowanie_odpowiedz": "Samorządowe Kolegium Odwoławcze wydało postanowienie w sprawie odwołania inwestora, zobowiązujące do przeprowadzenia oceny oddziaływania na środowisko z określonym zakresem badań i warunkami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19497,7 +19497,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "gut-sebastian-interpelacja-nr-1369",
-"updated": "2026-12-20T10:35:46",
+"updated": "2027-01-02T10:37:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1369-interpelacja-skan-DANE.pdf/30d3c5a5-bc36-d8e8-c5f4-3acfbbbe9348?t=1787821686200",
 "pdf_pismo_nazwa": "1369-interpelacja-skan-DANE.pdf",
@@ -19514,23 +19514,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Białołęka"
+"ulica": "Okrągła"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "db8333e3e928",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Okrągła",
+"lat": 52.318956,
+"lon": 21.064103,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19542,7 +19537,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęki pyta o status wniosku o ustanowienie użytku ekologicznego na działce przy ul. Okrągłej, w tym o działania podjęte przez Zarząd Dzielnicy od września 2025 roku, stanowisko Zarządu oraz etapy procedury prowadzonej przez Biuro Ochrony Środowiska.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Białołęki informuje, że zakończono etap gromadzenia materiałów, w tym przeprowadzono oględziny nieruchomości, sporządzono dokumentację zdjęciową oraz pozyskano niezbędne opinie. Projekt uchwały dotyczącej wyrażenia opinii planowany jest do złożenia do końca października 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19611,7 +19609,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "senko-mateusz-interpelacja-nr-1367",
-"updated": "2026-12-20T10:25:46",
+"updated": "2027-01-02T10:37:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1367-interpelacja-skan-DANE.pdf/d3599a5a-a31e-5152-e318-bb1ead5136df?t=1787821685938",
 "pdf_pismo_nazwa": "1367-interpelacja-skan-DANE.pdf",
@@ -19628,30 +19626,30 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"ulica": "Kupiecka",
+"numer": "1"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Kupiecka"
+"rodzaj": "obszar",
+"nazwa": "Port Żerański"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2f383f82c332",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Kupiecka 1",
+"lat": 52.316956,
+"lon": 21.001079,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Kupiecka",
-"lat": 52.317853,
-"lon": 21.006122,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Port Żerański",
+"lat": 52.296677,
+"lon": 20.982647,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19663,7 +19661,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka wnioskuje o wezwanie właścicieli dwóch działek na Żeraniu (ul. Kupiecka oraz Port Żerański) do usunięcia zalegających odpadów komunalnych, które stanowią zagrożenie sanitarne.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Białołęka poinformował, że wystosowano zobowiązania do właścicieli wskazanych działek w celu usunięcia odpadów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19675,7 +19676,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-23",
 "slug": "klimiuk-wiktor-interpelacja-nr-1366",
-"updated": "2026-12-20T10:33:06",
+"updated": "2027-01-02T10:37:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1366-interpelaacja-skan.pdf/2dd9d038-f097-bcf1-fe62-6e5bf1794cbd?t=1787821686769",
 "pdf_pismo_nazwa": "1366-interpelaacja-skan.pdf",
@@ -19699,7 +19700,7 @@
 "ulica": "Białołęcka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "74c2c7675291",
 "lokalizacje": [
 {
@@ -19707,7 +19708,7 @@
 "lat": 52.327914,
 "lon": 21.031354,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19719,7 +19720,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka wnioskuje o udostępnienie dokumentacji technicznej dotyczącej przebudowy ul. Białołęckiej, w tym analiz ruchu, wskaźników efektywności ekonomicznej, projektów budowlanego, technicznego i wykonawczego oraz kosztorysu ofertowego. Prosi także o przedstawienie chronologicznego procesu podejmowania decyzji dotyczącej wyboru wariantu przebudowy.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Białołęka przekazuje odpowiedź Stołecznego Zarządu Rozbudowy Miasta, informując, że prace projektowe nie obejmowały wyboru wariantu przebudowy, a zatwierdzone rozwiązania projektowe zostały określone decyzją Prezydenta m.st. Warszawy. Dokumentacja projektowa i kosztorys ofertowy zostały udostępnione pod wskazanym linkiem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19821,7 +19825,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-03",
 "slug": "solarek-kinga-interpelacja-nr-1363",
-"updated": "2026-12-20T10:38:21",
+"updated": "2027-01-02T10:39:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1363-interpelacja+-skan.pdf/64ff643a-06e6-b0b9-e37b-dae5f12db6ae?t=1787582651734",
 "pdf_pismo_nazwa": "1363-interpelacja+-skan.pdf",
@@ -19838,11 +19842,11 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Zastępca Burmistrza Dzielnicy Białołęka Miasta Stołecznego Warszawy\r\n\r\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 05, faks 22 443 83 00\r\nbialoleka.sekretariatQum.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\r\n\r\nWarszawa, 3 września 2026\r\n\r\nUD-II-WOR.0003.436.2026.MKA\r\n\r\nPani\r\n\r\nKinga Solarek\r\n\r\nRadna Dzielnicy Białołęka m.st. Warszawy\r\nKlub Radnych Koalicji Obywatelskiej\r\n\r\nW sprawie: rozbudowy szkoły przy ul. Leśnej Polanki\r\nSzanowna Pani,\r\n\r\nodpowiadając na Pani interpelację nr 1363 dotyczącą rozbudowy szkoły przy ul. Leśnej Polanki\r\ninformuję, że w zapytaniu ofertowym został wybrany Wykonawca na: Wykonanie studium wykonalności\r\nrozbudowy Szkoły Podstawowej z Oddziałami Integracyjnymi nr 154 im. Pawła Edmunda Strzeleckiego\r\n\r\nw Warszawie. Wskazane wyżej opracowanie ma na celu analizę możliwości, zakresu i sposobu\r\nrozbudowy szkoły oraz analizę możliwości wykorzystania działek ew. 2/2 i 3 z obrębu 4-01-09 celem\r\nprzeniesienia tam boisk sportowych. Przedmiotowa dokumentacja zostanie opracowana do końca\r\nbieżącego roku.\r\n\r\nOsoba do kontaktu: Daniel Komuda, dkomudaQum.warszawa.pl, telefon: (22) 443-84-66, adres do\r\nkorespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-\r\n79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nMariusz Wajszczak\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Białołęka\r\n\r\n3 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Leśnej Polanki"
+"rodzaj": "adres",
+"ulica": "Leśna Polanki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "85fa71166d45",
 "lokalizacje": [
 {
@@ -19850,7 +19854,7 @@
 "lat": 52.334894,
 "lon": 20.949871,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19862,7 +19866,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna pyta, czy rozważana jest rozbudowa szkoły przy ul. Leśnej Polanki oraz czy zaplanowano już działania w tym zakresie.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że wybrany został wykonawca studium wykonalności rozbudowy szkoły, które ma zostać opracowane do końca roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19978,7 +19985,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-16",
 "slug": "zaleska-danuta-interpelacja-nr-1360",
-"updated": "2026-12-20T10:37:44",
+"updated": "2027-01-02T10:39:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1360-interpelacja-skan_DANE.pdf/259bed86-6a76-8974-9cfb-d6d6a01acfa6?t=1787582650910",
 "pdf_pismo_nazwa": "1360-interpelacja-skan_DANE.pdf",
@@ -19994,32 +20001,53 @@
 "tresc_odpowiedzi": "Warszawa, 2 września 2026 r.\nDane osobowe podlegające ochronie\nZnak sprawy: UD-II-WOR.0003.433.2026.MKA\nPani\nDanuta Zaleska\nKlub Radnych Stowarzyszenie Razem dla Białołęki\nW sprawie: Interpelacja Nr 1360\nOdnosząc się do interpelacji nr 1360, złożonej 25 sierpnia 2026 r., w sprawie pozwolenia na budowę – decyzja Nr 312/BIA/PB/2026 dotycząca budowy budynku usługowego (szkoły) z infrastrukturą techniczną i zagospodarowaniem terenu, na działce nr [dane zanonimizowane] z obrębu 4-6-35 przy ulicy Piasta Kołodzieja informuję, że Wydział Architektury i Budownictwa dla Dzielnicy Białołęka nie dysponuje obecnie aktami sprawy objętych ww. decyzją.\nW związku z wniesieniem odwołania od tej decyzji do Wojewody Mazowieckiego, kompletna dokumentacja budowlana wraz z aktami sprawy została przekazana do organu odwoławczego,\nco powoduje, że tut. organ nie dysponuje materiałem źródłowym niezbędnym do zweryfikowania podniesionych zagadnień.\nBez wglądu w kluczowe dla sprawy dokumenty, nie ma możliwości udzielenia szczegółowej i rzetelnej odpowiedzi na pytania zawarte w przedmiotowej interpelacji z przyczyn niezależnych od organu,\nco stanowi barierę o charakterze obiektywnej niemożliwości świadczenia.\nJednocześnie informuję, że niezwłocznie po rozpatrzeniu odwołania przez organ II instancji\ni zwrocie akt sprawy, tut. organ dokona szczegółowej analizy pytań i udzieli pełnej odpowiedzi na interpelację.\nOtrzymują:\nAdresat\naa.",
 "lok_wzmianki": [
 {
+"rodzaj": "ulica",
+"ulica": "Nowo-Kowalskiego"
+},
+{
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"ulica": "Nowo-Kowalskiego",
+"numer": "7/4"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ca5ed0ad9b53",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Aleksandra Kowalskiego",
+"lat": 52.297272,
+"lon": 21.050435,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleksandra Kowalskiego 7/4",
+"lat": 52.296107,
+"lon": 21.049585,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Białołęka"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka"
+"Targówek"
 ],
 "obszary": [
-"Białołęka"
-]
+"Białołęka",
+"Targówek"
+],
+"podsumowanie_pismo": "Radna dzielnicy zwraca się z prośbą o informacje dotyczące pozwolenia na budowę szkoły nr 312/BIA/PB/2026, w tym o analizę komunikacyjną, sposób obsługi placówki, koncepcję drogową ul. Nowo-Kowalskiego oraz wpływ inwestycji na układ drogowy i organizację ruchu.",
+"podsumowanie_odpowiedz": "Urząd informuje, że dokumentacja sprawy została przekazana do organu odwoławczego z powodu złożonego odwołania. Bez dostępu do akt nie można udzielić odpowiedzi na pytania. Po rozpatrzeniu odwołania i zwrocie dokumentów urząd zobowiązuje się do udzielenia pełnej odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20397,7 +20425,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "zaleska-danuta-interpelacja-nr-1353",
-"updated": "2026-12-20T10:44:45",
+"updated": "2027-01-02T10:40:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1353-inerpelacja-skan.pdf/e8a92ac6-e1d1-3b23-c836-d032548f4850?t=1787582649209",
 "pdf_pismo_nazwa": "1353-inerpelacja-skan.pdf",
@@ -20413,17 +20441,12 @@
 "tresc_odpowiedzi": "Warszawa, 9 września 2026r.\nUD-II-WOR.0003.426.2026.ASZ\nPani\nDanuta Zaleska\nRadna Dzielnicy Białołęka\nDotyczy: interpelacja nr 1353 w sprawie budowy oświetlenia\nSzanowna Pani,\nW odpowiedzi na Pani interpelację z 19 sierpnia 2026 r., dotyczącą przedstawienia aktualnego stanu przygotowania i realizacji budowy oświetlenia ulicznego w trzech lokalizacjach na terenie Dzielnicy Białołęka, przedstawiam szczegółowe informacje w tym zakresie:\nUlica Słodka\nUrząd Dzielnicy dysponuje kompletną dokumentacją projektową oświetlenia wraz z kosztorysem inwestorskim dla tej lokalizacji. Opracowanie zostało wykonane przez firmę: ELTRA – Grzegorz Wietrzykowski i odebrane przez Urząd Dzielnicy pod koniec kwietnia bieżącego roku.\nPrzedmiotowa inwestycja ujęta została w utworzonym zadaniu inwestycyjnym pn.: „Budowa oświetlenia i doświetlenia przejść dla pieszych na terenie dzielnicy”, który obejmuje łącznie sześć lokalizacji oświetlenia ulic (ul.: Jarzębinowa, Portowa, Małego Rycerza, Pszeniczna, Natalii Gąsiorowskiej oraz Słodka). Ze względu na to, że łączne szacunki inwestorskie dla wszystkich sześciu ulic przekroczyły pierwotnie zabezpieczone środki finansowe, podjęto decyzję o podziale realizacji tych zadań na dwa etapy. W pierwszym etapie ogłosiliśmy postępowanie przetargowe dla pięciu ulic, natomiast w drugim etapie znalazła się ulica Słodka. \nUzyskane w pierwszym przetargu korzystne ceny pozwoliły nam na wygenerowanie oszczędności, które następnie – dzięki decyzji Radnych m.st. Warszawy na czerwcowej sesji budżetowej – zostały uzupełnione o dodatkowe fundusze w kwocie 300 tys. złotych, z okresem wykorzystania w 2027 roku. Dzięki pełnemu zabezpieczeniu finansowania, pod koniec bieżącego roku planujemy wszcząć procedurę przetargową (opracowanie Specyfikacji Warunków Zamówienia – SWZ) w trybie podstawowym ustawy Prawo zamówień publicznych w celu wyłonienia wykonawcy oświetlenia ulicy Słodkiej. Zakładamy, że podpisanie umowy nastąpi na początku przyszłego roku, a realizację prac w terenie przeprowadzimy w okresie od lutego do lipca 2027 roku, z uwzględnieniem uwarunkowań technologicznych i atmosferycznych wymaganych przy układaniu instalacji kablowych. \nUlica Berensona (odcinek od ul. Oknickiej do granicy miasta)\nRealizacja oświetlenia na fragmencie od ul. Oknickiej do granicy miasta stołecznego Warszawy odbywa się dwuetapowo. Odcinek od skrzyżowania z ul. Oknicką do granicy działki ew. nr 59/3 z obrębu 4-16-29 realizowany jest przez inwestora prywatnego – Spółkę J.W. Construction, w ramach umowy drogowej.\nZ informacji przekazanych przez Spółkę wynika, że zasadnicze prace przy infrastrukturze oświetleniowej, takie jak montaż latarni oraz ułożenie linii kablowej, zbliżają się do finału. Na dzień przygotowania tej odpowiedzi, trwa procedura przekazania wybudowanej instalacji do formalnego przejęcia w eksploatację i utrzymanie przez Zarząd Dróg Miejskich w Warszawie.\nFakt zaawansowania prac energetyczno- kablowych prowadzonych przez dewelopera otworzył Urzędowi Dzielnicy możliwość przystąpienia do dokończenia oświetlenia na drugim fragmencie drogi – tj. od dz. ew. nr 59/3 do granicy miasta z Gminą Marki. Przypomnę, że odcinek ten został wybudowany bezpośrednio przez Urząd Dzielnicy i warunkowo oddany do eksploatacji w 2020 roku bez dedykowanego oświetlenia ulicznego właśnie z uwagi na wcześniejszy brak możliwości zasilania latarń.\nZ uwagi na to, że posiadana dokumentacja techniczna (opracowana w 2017 roku) dla odcinka realizowanego przez Miasto utraciła ważność (w tym warunki zasilania oraz uzgodnienia z Zarządem Dróg Miejskich), konieczne stało się jej ponowne opracowanie. W związku z tym 14 lipca 2026 r. podpisano umowę z biurem projektowym ELTRA – Grzegorz Wietrzykowski (na kwotę 24 108,00 zł) z terminem realizacji do 3 listopada 2026 r. Po uzyskaniu nowej uzgodnionej dokumentacji i wyłonieniu wykonawcy w trybie podstawowym ustawy Prawo zamówień publicznych, realizacja prac w terenie zaplanowana jest na pierwsze półrocze 2027.\nUlica Zdziarska (odcinek od ul. Olesin do ul. Kroczewskiej)\nUprzejmie informuję, że budowa oświetlenia we wskazanej lokalizacji nie jest obecnie ujęta w planach finansowych zadania inwestycyjnego pn.: „Budowa oświetlenia i doświetlenia przejść dla pieszych na terenie dzielnicy”, a w budżecie m.st. Warszawy na rok bieżący nie ma zabezpieczonych środków na ten cel. Szacunkowy koszt realizacji tej inwestycji wynosi obecnie około 800 tysięcy złotych.\nNadmienię, że projekt ten był w minionych latach zgłaszany był kilkukrotnie przez mieszkańców do realizacji w ramach Budżetu Obywatelskiego i każdorazowo przechodził pozytywną weryfikację merytoryczną Urzędu Dzielnicy. W finałowych etapach głosowania projekt ten nigdy nie uzyskiwał jednak wymaganej liczby głosów gwarantującej jego skierowanie do realizacji w ramach dedykowanej puli tych środków.\nZ uwagi na istotny koszt inwestycji, jej ewentualne wdrożenie do planów budżetowych będzie analizowane przy konstruowaniu założeń finansowych na kolejne lata budżetowe, w miarę dostępności wolnych środków inwestycyjnych.\nOsoba do kontaktu: Andrzej Szewczyk, andrzejszewczyk@um.warszawa.pl, telefon: 22 44-38-326.\nZ wyrazami szacunku\nJan Mackiewicz\nZ-ca Burmistrza Dzielnicy Białołęka Miasta Stołecznego Warszawy\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Słodka"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Leona Berensona"
+"ulica": "Berensona"
 },
 {
 "rodzaj": "ulica",
@@ -20432,45 +20455,49 @@
 {
 "rodzaj": "ulica",
 "ulica": "Zdziarska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Olesin"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "aaf9743c684f",
 "lokalizacje": [
-{
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Słodka",
 "lat": 52.34831,
 "lon": 21.059926,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Leona Berensona",
 "lat": 52.324159,
 "lon": 21.067952,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Oknicka",
 "lat": 52.323341,
 "lon": 21.079431,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Zdziarska",
 "lat": 52.341025,
 "lon": 21.058211,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Olesin",
+"lat": 52.355274,
+"lon": 21.064935,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20482,7 +20509,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Białołęka wnioskuje o przedstawienie aktualnego stanu przygotowania i realizacji budowy oświetlenia ulicznego na trzech lokalizacjach: ul. Słodka, ul. Berensona (od ul. Oknickiej do granicy miasta) oraz ul. Zdziarska (odcinek od ul. Olesin do ul. Kroczewskiej).",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Białołęka informuje, że: 1) ul. Słodka – dokumentacja projektowa gotowa, przetarg planowany na koniec 2026 roku, realizacja w 2027; 2) ul. Berensona – część odcinka realizowana przez inwestora prywatnego, drugi fragment w fazie przygotowań dokumentacyjnych, realizacja planowana na pierwszą połowę 2027; 3) ul. Zdziarska – brak środków w planach finansowych, ewentualna realizacja analizowana w kolejnych latach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20601,7 +20631,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-09",
 "slug": "olszewska-mariola-interpelacja-nr-1350",
-"updated": "2026-12-20T10:52:07",
+"updated": "2027-01-02T10:44:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1350-interpelacja-skan.pdf/63c0269f-fe07-8f0f-100b-b3946e925b7b?t=1787582647964",
 "pdf_pismo_nazwa": "1350-interpelacja-skan.pdf",
@@ -20620,13 +20650,9 @@
 "rodzaj": "adres",
 "ulica": "Bohaterów",
 "numer": "41"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 110 im. Kazimierza Jeżewskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2e3ada6572b1",
 "lokalizacje": [
 {
@@ -20634,14 +20660,7 @@
 "lat": 52.340215,
 "lon": 20.993627,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Szkoła Podstawowa nr 110 im. Kazimierza Jeżewskiego",
-"lat": 52.34045,
-"lon": 20.993427,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20653,7 +20672,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o ponowne przeanalizowanie możliwości wykonania zadaszenia części dziedzińca Szkoły Podstawowej nr 110, proponując lekkie i nieinwazyjne rozwiązania, takie jak montaż żagla przeciwsłonecznego, które nie naruszyłyby gwarancji na modernizację strefy sportowej.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy podziela troskę o komfort użytkowania dziedzińca, jednak montaż zadaszenia lub żagla przeciwsłonecznego wymagałby trwałych punktów mocowania, co wiązałoby się z ryzykiem naruszenia warunków gwarancji. Przeprowadzono wizję lokalną i konsultacje z dyrekcją szkoły, a analiza możliwych rozwiązań trwa. Decyzja zostanie podjęta po zakończeniu ustaleń.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20955,7 +20977,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "olszewska-mariola-interpelacja-nr-1344",
-"updated": "2026-12-20T11:04:13",
+"updated": "2027-01-02T10:45:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1344-interpelacja-skan.pdf/032e4b1f-ec41-8305-0fd2-e79bf2a3e673?t=1786713344338",
 "pdf_pismo_nazwa": "1344-interpelacja-skan.pdf",
@@ -20977,21 +20999,82 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Poprawna",
-"ulica2": "Rozwojowa"
+"ulica": "Płochocińska",
+"ulica2": "Kobiałka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Płochocińska",
+"ulica2": "Szamocin"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Płochocińska",
+"ulica2": "Wilkowiecka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Płochocińska",
+"ulica2": "Cieślewskich"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Płochocińska",
+"ulica2": "Nowiny"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "99a07b983f10",
-"lokalizacje": [],
-"lokalizacja_problemy": [
-"brak skrzyżowania Poprawna / Rozwojowa"
+"lokalizacje": [
+{
+"nazwa": "Płochocińska / Kobiałka",
+"lat": 52.355734,
+"lon": 21.02847,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płochocińska / Szamocin",
+"lat": 52.34924,
+"lon": 21.029064,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płochocińska / Wilkowiecka",
+"lat": 52.345697,
+"lon": 21.028535,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płochocińska / Cieślewskich",
+"lat": 52.32806,
+"lon": 21.029205,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płochocińska / Nowiny",
+"lat": 52.334606,
+"lon": 21.029632,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
 ],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "nierozpoznane",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+],
+"podsumowanie_pismo": "Radna Dzielnicy wnioskuje o podjęcie działań w zakresie kompleksowej przebudowy skrzyżowań ul. Płochocińskiej z ulicami Kobiałka, Szamocin, Wilkowiecka, Cieślewskich, Nowiny, Kukuczki i Długorzeczną, w tym budowę rond na wybranych skrzyżowaniach oraz bezpiecznych przejść dla pieszych z azylami. Wnioskuje również o uwzględnienie w planach rozwoju infrastruktury rowerowej, w tym zabezpieczenie terenu pod przyszłą drogę rowerową i zapewnienie jej ciągłości.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że budowa rond na wskazanych skrzyżowaniach wymagałaby pozyskania dodatkowych gruntów, często prywatnych, co wiąże się z ograniczeniami terenowymi i brakiem finansowania. Nie dysponuje obecnie koncepcjami przebudowy tych skrzyżowań. Planowana jest jedynie doraźna poprawa bezpieczeństwa na skrzyżowaniu ul. Szamocin z ul. Płochocińską, a docelowo trwa etap projektowy przebudowy tego skrzyżowania. W ramach inwestycji niedrogowej ATAL S.A. realizowany jest fragment ul. Płochocińskiej z budową przejść dla pieszych z azylami, w tym przy ul. Nowiny. Docelowa budowa ciągłej drogi rowerowej wymaga ujęcia w wieloletnich planach inwestycyjnych miasta i pozyskania dodatkowego terenu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21060,43 +21143,34 @@
 "tresc_odpowiedzi": "Warszawa, 17 sierpnia 2026 r.\nZnak sprawy: UD-II-WOR.0003.415.2026.MKA\nPan\nŁukasz Puchalski\nDyrektor\nZarządu Dróg Miejskich\nul. Chmielna 120\n00-801 Warszawa\nW sprawie: interpelacji nr 1342\nSzanowny Panie Dyrektorze,\nw załączeniu przesyłam interpelację nr 1342 Pani Marioli Olszewskiej Radnej Dzielnicy Białołęka m.st. Warszawy w sprawie budowy trasy pieszo-rowerowej wzdłuż Kanału Żerańskiego i realizacji przebiegu trasy EuroVelo 11 na terenie Białołęki, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 27 sierpnia 2026 r. oraz przesłanie jej w wersji elektronicznej poprzez e-doręczenie, a także w wersji edytowalnej na adres e-mail: bialoleka.interpelacje@um.warszawa.pl.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZ poważaniem\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy Białołęka\n(pismo podpisane kwalifikowanym podpisem elektronicznym)\nZałączniki:\nInterpelacja nr 1342\nDo wiadomości:\nPani Mariola Olszewska Radna Dzielnicy Białołęka.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
 "rodzaj": "obiekt",
 "nazwa": "Park Żerański"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "024beb254c37",
 "lokalizacje": [
-{
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Park Żerański",
 "lat": 52.305338,
 "lon": 20.994692,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 }
 ],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Białołęka"
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna pyta o przygotowania, finansowanie i harmonogram budowy trasy pieszo-rowerowej EuroVelo 11 wzdłuż Kanału Żerańskiego i przez Park Żerański.",
+"podsumowanie_odpowiedz": "Dzielnica przekazała interpelację Zarządowi Dróg Miejskich z prośbą o zajęcie stanowiska do 27 sierpnia 2026 r.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -21553,7 +21627,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "solarek-kinga-interpelacja-nr-1332",
-"updated": "2026-12-20T11:13:46",
+"updated": "2027-01-02T10:49:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1332-interpelacja-skan.pdf/5d158d5c-a13b-505f-983e-c76813687e4e?t=1785926254237",
 "pdf_pismo_nazwa": "1332-interpelacja-skan.pdf",
@@ -21569,19 +21643,20 @@
 "tresc_odpowiedzi": "Warszawa, 18 sierpnia 2026 r.\nDane osobowe podlegające ochronie\nZnak sprawy: UD-II-WOR.0003.405.2026.MKA\nZGN-II-RUZ.054.5.2026.WK/\nZGN-II.RUZ./3105/2026/PZ\nPani\nKinga Solarek\nRadna Dzielnicy Białołęka m. st. Warszawy\nDotyczy: interpelacji nr 1332.\nw odpowiedzi na interpelację nr 1332 uprzejmie informuję, że zgodnie z decyzją Marszałka Województwa Mazowieckiego nr 1366/2025/PE-ZD-II z dnia 23 września 2025 r. nasadzenia zastępcze w liczbie 12 drzew zostaną wykonane do końca roku, pod warunkiem wyłonienia wykonawcy oraz zabezpieczenia wystarczających środków finansowych na realizację tego zadania.\nJednocześnie informuję, że Zakład Gospodarowania Nieruchomościami w Dzielnicy Białołęka pismem nr ZGN-II.RUZ.4220.68.2026.WK/947 ZGN-II.RUZ./2783/2026/PZ z dnia 27 lipca 2026 r. ponownie wystąpił o udzielenie informacji dotyczących ewentualnych roszczeń oraz aktualnego stanu prawnego nieruchomości położonej przy ul. Modlińskiej [dane zanonimizowane]. Obecnie oczekujemy na odpowiedź.\nOdnosząc się do pytania dotyczącego działań podjętych w zakresie utrzymania przedmiotowego terenu oraz ich odzwierciedlenia w planach finansowych, informuję, że obecnie nie są przewidziane żadne działania inwestycyjne ani środki finansowe przeznaczone na tę nieruchomość.\nSprawę prowadzi: Weronika Kurek, tel. (22) 811 68 59 wew. 102, email: wkurek@zgnbialoleka.waw.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Modlińska"
+"rodzaj": "skrzyzowanie",
+"ulica": "Modlińska",
+"ulica2": "Kowalczyka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3dda94edaeb7",
 "lokalizacje": [
 {
-"nazwa": "Modlińska",
-"lat": 52.325977,
-"lon": 20.968986,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Modlińska / Jana Kowalczyka",
+"lat": 52.303612,
+"lon": 20.989288,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21593,7 +21668,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna pyta o termin realizacji nasadzeń na terenie przy ul. Modlińskiej róg Kowalczyka oraz o status roszczeń zwrotnych i odszkodowawczych dotyczących tej nieruchomości. Interesuje ją także, jakie działania utrzymaniowe zostały podjęte i czy są one uwzględnione w planach finansowych.",
+"podsumowanie_odpowiedz": "Zarząd informuje, że nasadzenia zastępcze 12 drzew zaplanowano do końca roku, pod warunkiem wyłonienia wykonawcy i zabezpieczenia środków finansowych. W sprawie roszczeń zwrotnych i stanu prawnego nieruchomości oczekuje się na odpowiedź organu nadrzędnego. Nie przewiduje się działań inwestycyjnych ani środków finansowych na utrzymanie terenu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21605,7 +21683,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "gut-sebastian-interpelacja-nr-1331",
-"updated": "2026-12-20T11:15:40",
+"updated": "2027-01-02T10:49:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1331-interpelacja-skan.pdf/3133cc7e-cb9d-e960-847c-54bdc7665780?t=1785926255367",
 "pdf_pismo_nazwa": "1331-interpelacja-skan.pdf",
@@ -21622,31 +21700,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "3"
+"ulica": "Ostródzka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d5bb3497d047",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
+"nazwa": "Ostródzka",
+"lat": 52.322706,
+"lon": 21.049272,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21658,7 +21723,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta, czy w projekcie budowanej pływalni przy ul. Ostródzkiej przewidziano montaż ogólnodostępnych poidełek z wodą pitną na hali basenowej i w strefie fitness. Zadaje także, czy istnieje możliwość uwzględnienia takich poidełek przed zakończeniem inwestycji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że w dokumentacji pływalni nie przewidziano poidełek na hali basenowej, natomiast zaprojektowano je w strefie wypoczynkowej saun. W strefie fitness nie zaplanowano poidełek. Urząd wystąpi do wykonawcy i autora projektu o ocenę możliwości wprowadzenia zmian, pod warunkiem braku negatywnego wpływu na harmonogram, koszty i przepisy sanitarne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21670,7 +21738,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "gut-sebastian-interpelacja-nr-133",
-"updated": "2026-12-20T11:15:50",
+"updated": "2027-01-02T10:49:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1330-interpelacja.pdf/cbf83328-46c9-3bd9-f653-14ac27f5c3b7?t=1785927754632",
 "pdf_pismo_nazwa": "1330-interpelacja.pdf",
@@ -21694,7 +21762,7 @@
 "ulica": "Białołęcka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c22c5aef65f5",
 "lokalizacje": [
 {
@@ -21702,7 +21770,7 @@
 "lat": 52.327914,
 "lon": 21.031354,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21714,7 +21782,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o postęp prac przy przebudowie ul. Białołęckiej oraz działania ograniczające utrudnienia dla mieszkańców, w tym zgodność z harmonogramem, przyczyny ewentualnych opóźnień, zaangażowanie kadrowe i sprzętowe wykonawcy, standard dojazdu do posesji oraz podejmowane działania w odpowiedzi na zgłoszenia mieszkańców.",
+"podsumowanie_odpowiedz": "Zarząd Rozbudowy Miasta informuje, że inwestycja realizowana jest do czerwca 2028 r. z uwzględnieniem zmian harmonogramu wynikających z koordynacji z zadaniami MPWiK. Wykonawca zobowiązany jest zapewniać dostęp do posesji, a zgłoszenia mieszkańców są weryfikowane. Mobilizacja kadrowa i sprzętowa dostosowana jest do etapu prac.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21762,7 +21833,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "zaleska-danuta-interpelacja-nr-1328-1",
-"updated": "2026-12-20T11:20:41",
+"updated": "2027-01-02T10:51:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1328-interpelacja-skan.pdf/459a0e5a-d548-4b70-8b32-e2b766dcdd4b?t=1785926255661",
 "pdf_pismo_nazwa": "1328-interpelacja-skan.pdf",
@@ -21787,10 +21858,18 @@
 },
 {
 "rodzaj": "ulica",
+"ulica": "Wyszkowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Chudoba"
+},
+{
+"rodzaj": "ulica",
 "ulica": "Zdziarska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ea520332de76",
 "lokalizacje": [
 {
@@ -21798,14 +21877,28 @@
 "lat": 52.337325,
 "lon": 21.082471,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wyszkowska",
+"lat": 52.334549,
+"lon": 21.068494,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Stanisława Chudoby",
+"lat": 52.332288,
+"lon": 21.073486,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Zdziarska",
 "lat": 52.341025,
 "lon": 21.058211,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21817,7 +21910,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o podjęcie działań przeciwdziałających nielegalnemu składowaniu odpadów budowlanych oraz zaśmiecaniu terenów w rejonie ulic Kroczewskiej, Wyszkowskiej, Chudoby i Zdziarskiej. Wnioskuje o przekazanie sprawy do Straży Miejskiej, Policji i Nadleśnictwa w celu rozważenia montażu fotopułapek oraz o informację o podjętych działaniach od czasu poprzedniej interpelacji.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy informuje, że usunięto wskazane odpady budowlane. Podejmowane są działania wobec właścicieli nieruchomości w celu zobowiązania ich do uporządkowania terenu. Odpady usunięto z ośmiu lokalizacji, a cztery kolejne są w trakcie. Przekazano sprawę do Policji w związku z podejrzeniem nielegalnego deponowania odpadów w godzinach nocnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21829,7 +21925,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "zaleska-danuta-interpelacja-nr-1327",
-"updated": "2026-12-20T11:20:56",
+"updated": "2027-01-02T10:51:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1327-interpelacja-skan.pdf/f8d6a7a2-811e-4b72-2a6f-3e7ff1368baf?t=1785764479367",
 "pdf_pismo_nazwa": "1327-interpelacja-skan.pdf",
@@ -21849,64 +21945,68 @@
 "tresc_odpowiedzi": "Warszawa, 5 sierpnia 2026 r.\nZnak sprawy: UD-II-WOR.0003.400.2026.MKA\nPan\nŁukasz Puchalski\nDyrektor\nZarządu Dróg Miejskich\nul. Chmielna 120\n00-801 Warszawa\nW sprawie: interpelacji nr 1327\nSzanowny Panie Dyrektorze,\nw załączeniu przesyłam interpelację nr 1327 Pani Danuty Zaleskiej Radnej Dzielnicy Białołęka m.st. Warszawy w sprawie rozbudowy sieci Veturilo na wschodniej Białołęce, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 14 sierpnia 2026 r. oraz przesłanie jej w wersji elektronicznej poprzez e-doręczenie, a także w wersji edytowalnej na adres e-mail: bialoleka.interpelacje@um.warszawa.pl.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZ poważaniem\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy Białołęka\n(pismo podpisane kwalifikowanym podpisem elektronicznym)\nZałączniki:\nInterpelacja nr 1327\nDo wiadomości:\nPani Danuta Zaleska Radna Dzielnicy Białołęka.\n\nWarszawa, 20 sierpnia 2026 r.\nZnak sprawy: UD-II-WOR.0003.400.2026.MKA\nPani\nDanuta Zaleska\nRadna Dzielnicy Białołęka\nW sprawie: interpelacji nr 1327\nw załączeniu przekazuję odpowiedź na interpelację nr 1327 przesłaną przez Pana Łukasza Puchalskiego Dyrektora Zarządu Dróg Miejskich w sprawie rozbudowy sieci Veturilo na wschodniej Białołęce.\n Osoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZałącznik:\npismo SKS.053.692.2026.MKW\n\nWarszawa, 12 sierpnia 2026 r.\nZnak sprawy: SKS.053.692.2026.MKW\nPani\nAnna Majchrzak\nBurmistrz Dzielnicy Białołęka ul. Modlińska 197 03-122 Warszawa\n W odpowiedzi na interpelację radnej Danuty Zaleskiej z 31 lipca br. (przekazaną pismem o numerze UD-II-WOR.0003.400.2026.MKA z 5 sierpnia br. – data wpływu do ZDM 6 sierpnia br.) w sprawie rozbudowy sieci Veturilo na wschodniej Białołęce, Zarząd Dróg Miejskich informuje, że w ramach umowy na lata 2023-2028 posiadamy finansowanie na funkcjonowanie 304 stacji na terenie m.st.\nWarszawy.\nMamy świadomość, że wspomniane wyżej 304 stacje nie pokrywają pełnego zapotrzebowania mieszkańców Warszawy na łatwy, szybki i wygodny dostęp do systemu Veturilo zwłaszcza, że system Warszawskiego Roweru Publicznego, po raz pierwszy w historii swojego funkcjonowania, objął swoim zasięgiem wszystkie osiemnaście dzielnic stolicy. Między innymi dlatego Zarząd Dróg Miejskich w nowej umownie na obsługę systemu WRP Veturilo przewidział możliwość rozszerzania tego projektu o dodatkowe stacje i rowery w ramach środków budżetowych zainteresowanych jednostek miejskich. Uruchomienie i włączenie do systemu dodatkowych stacji będzie możliwe po zabezpieczeniu przez jednostki (np. Urzędy Dzielnic m.st. Warszawy) odpowiedniej kwoty w Wieloletniej Prognozie Finansowej oraz dopełnieniu obowiązków formalno-prawnych.\nPonadto chcemy zaznaczyć, że ZDM wystąpił z pismem do wszystkich Urzędów Dzielnic m.st. Warszawy z informacją, że przewidział możliwość skorzystania z tzw. \"prawa opcji\" w ramach nowej umowy z wybranym w trybie przetargu operatorem WRP Veturilo. Konstrukcja nowej umowy zapewnia Warszawie opcję dokupienia do 2500 rowerów, czy to w ramach \"stacji dzielnicowych\", czy w wyniku decyzji miasta, a także dopuszcza możliwość przyłączenia stacji finansowanych przez podmioty prywatne. Dotychczas z wspomnianego wyżej prawa opcji skorzystały już urzędy dzielnic: Rembertowa, Ursynowa, Włoch, Ochoty, Targówka, Wilanowa i Ursusa. Dzięki temu system wzbogacił się o 21 stacji i 134 dodatkowe rowery finansowane przez dzielnice oraz 21 stacji i 206 rowerów finansowanych przez podmioty prywatne.\nW związku z powyższym zachęcamy do włączenia się Dzielnicy Białołęka w rozwój systemu Veturilo. Aktualnie uruchomienie najmniejszej stacji z 5 rowerami na lata 2027-2028 (do końca aktualnej umowy) to 70 142,60 zł.\nPrzypominamy, że w 2025 r. Rada m.st. Warszawy przyznała środki na rozszerzenie systemu o 4 stacje z czego jedna została uruchomiona właśnie na wschodniej Białołęce. Mowa o stacji Ostródzka-Hemara.\nLokalizacja dodatkowej stacji została uzgodniona z Państwa jednostką.\nAnalizując poszczególne zgłoszone lokalizacje:\nGłębocka – Kartograficzna - lokalizacja brana pod uwagę przy rozszerzeniu systemu w 2025 r., jednak ze względu na wąski pas drogowy nie znaleziono odpowiedniego miejsca na ulokowanie stacji;\nGłębocka – Sieczna - wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu - zwykle trwa to około roku, ze względu na konieczność zebrania szeregu niezbędnych opinii jednostek miejskich;\nPętla Grodzisk – możliwość uruchomienia stacji z wykorzystaniem istniejących stojaków ustawionych przez ZTM - konieczność uzyskania zgody ZTM i finansowania uruchomienia stacji;\nSkarbka z Gór - Derby - wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania należy wykonać dedykowanie wypłytowanie w pasie drogowym ul. Derby, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\nPętla autobusowa Zielona Dolina - wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania należy wykonać dedykowanie wypłytowanie co wiąże się z przygotowaniem i\nzatwierdzeniem projektu stałej organizacji ruchu;\nHemara – Warzelnicza – w związku z uruchomieniem w 2025 r. stacji Ostródzka – Hemara nie widzimy zasadności kolejnej stacji w okolicy;\nPętla Białołęcka – Hemara – w projekcie przebudowy ul. Białołęckiej (inwestor SZRM), który obejmuje budowę pętli nie przewiduje odpowiedniego miejsca na zlokalizowanie stacji Veturilo;\nPętla Olesin - możliwość uruchomienia stacji z wykorzystaniem istniejących stojaków ustawionych przez ZTM - konieczność uzyskania zgody ZTM i finansowania uruchomienia stacji;\nOdlewnicza - Annopol - w celu uruchomienia stacji oprócz sfinansowania należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\nDaniszewska – Szlachecka - możliwość uruchomienia stacji na istniejących stojakach przy zapewnieniu finansowania;\nPętla Augustów - w celu uruchomienia stacji oprócz sfinansowania jej należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\nPrzykoszarowa - Wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania jej należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\nBerensona/Kąty Grodziskie - wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\nGeodezyjna – w celu uruchomienia stacji oprócz sfinansowania, należy wykonać dodatkowe wypłytowanie, co może być niemożliwe ze względu na status prawny ulicy, która nie została przejęta przez Państwa jednostkę w zarządzanie i znajduje się we władaniu podmiotu prywatnego;\nPKP Płudy – lokalizacje przy stacjach kolejowych są dobrym pomysłem na stację Veturilo. W tym przypadku jednak większość terenów w okolicy stacji znajduje się we władaniu PKP. Poprosiliśmy o uwzględnienie miejsca na stację Veturilo w projekcie rozbudowy ul. Szynowej – inwestycję realizuje SZRM;\nPKP Choszczówka - możliwość uruchomienia stacji z wykorzystaniem istniejących stojaków na B&R\nPKP Choszczówka - konieczność pozyskania finansowania uruchomienia stacji;\nParcelacyjna - możliwe umieszczenie stacji na chodniku obok przystanku Parcelacyjna 01 konieczność pozyskania finansowania uruchomienia stacji;\nPark Henrykowski - w celu uruchomienia stacji oprócz sfinansowania należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu;\n17. Szkoła Podstawowa przy ul. Podróżniczej - wąski pas drogowy, w celu uruchomienia stacji oprócz sfinansowania należy wykonać dodatkowe wypłytowanie, co wiąże się z przygotowaniem i zatwierdzeniem projektu stałej organizacji ruchu.\nZDM nie posiada dodatkowych środków na rozbudowę systemu Veturilo, w ramach obecnej umowy, dlatego nie planujemy rozbudowy systemu o nowe stacje. Państwa jednostka ma możliwość skorzystania z prawa opcji i sfinansowania nowej stacji. Inną możliwością jest zakup stacji sponsorskiej przez podmiot prywatny.\nWiększość z zaproponowanych lokalizacji była analizowana pod kątem możliwości ustawienia stacji Veturilo - przy otrzymaniu dodatkowych środków mogłbyby być uruchomione. Takich potencjalnych lokalizacji mamy zinwentaryzowane w całym mieście ponad 100.\nWpływ na wybór lokalizacji nowych stacji mają zgłoszenia mieszkańców, gęstość zaludnienia, bliskość do budynków użyteczności publicznej oraz dostępność infrastruktury rowerowej. Znaczenie ma też dostępność terenu (czy nie są zarządzane prze inne podmioty, które nie chcą przekazywać terenu pod funkcjonowanie stacji) oraz czy istnieje konieczność wykonania wypłytowania, które zabiera powierzchnie zieleni oraz wymaga sporządzenia projektu stałej organizacji ruchu.\n\nDo wiadomości:\nIPR ZDM",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"rodzaj": "skrzyzowanie",
+"ulica": "Głębocka",
+"ulica2": "Kartograficzna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Kingi"
+"rodzaj": "skrzyzowanie",
+"ulica": "Głębocka",
+"ulica2": "Sięczna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Ruskowy Bród"
+"rodzaj": "obiekt",
+"ulica": "Grodzisk",
+"nazwa": "Pętla autobusowa"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Mariana Hemara"
+"rodzaj": "skrzyzowanie",
+"ulica": "Skarbka z Gór",
+"ulica2": "Derby"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Olesin"
+"rodzaj": "obiekt",
+"ulica": "Ruskowy Bród",
+"nazwa": "Pętla autobusowa os. Zielona Dolina / rejon szkoły podstawowej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6efc70868d2c",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Głębocka / Kartograficzna",
+"lat": 52.31277,
+"lon": 21.066246,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Kingi",
-"lat": 52.291326,
-"lon": 21.061879,
+"nazwa": "Głębocka / Sieczna",
+"lat": 52.314403,
+"lon": 21.066988,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Grodziska",
+"lat": 52.219389,
+"lon": 20.935082,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Skarbka z Gór / Derby",
+"lat": 52.320174,
+"lon": 21.0574,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Ruskowy Bród",
 "lat": 52.350785,
 "lon": 21.05366,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mariana Hemara",
-"lat": 52.326535,
-"lon": 21.040415,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Olesin",
-"lat": 52.355274,
-"lon": 21.064935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21918,7 +22018,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Białołęka wnioskuje o podjęcie działań w celu rozbudowy sieci stacji Veturilo na wschodniej części dzielnicy. Proponuje uruchomienie nowych stacji w 18 wskazanych lokalizacjach, w tym przy szkołach, przystankach komunikacji miejskiej, stacjach kolejowych oraz terenach rekreacyjnych. Pyta, czy miasto planuje dalszą rozbudowę systemu, czy proponowane lokalizacje były analizowane, które z nich mogłyby zostać uwzględnione w najbliższym etapie oraz jakie kryteria są brane pod uwagę przy wyborze nowych stacji. Zapytała także o możliwość etapowej realizacji propozycji.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że w ramach umowy na lata 2023–2028 finansowane jest funkcjonowanie 304 stacji Veturilo w Warszawie. Rozbudowa systemu jest możliwa poprzez zabezpieczenie środków przez jednostki miejskie w Wieloletniej Prognozie Finansowej oraz dopełnienie formalności. Koszt uruchomienia najmniejszej stacji (5 rowerów) na lata 2027–2028 wynosi 70 142,60 zł. Dotychczas zrealizowano jedną nową stację na wschodniej Białołęce (Ostródzka–Hemara). Analizowane lokalizacje zostały ocenione pod kątem możliwości technicznych i prawnych – część odrzucono ze względu na wąskie pasy drogowe, konieczność dodatkowych prac lub status prawny terenu. ZDM zachęca do finansowania dodatkowych stacji przez dzielnicę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21998,7 +22101,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "gozdek-piotr-interpelacja-nr-1325",
-"updated": "2026-12-20T11:21:33",
+"updated": "2027-01-02T10:51:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1325-interpelacja-skan-DANE.pdf/0cf9ca0a-99c8-85af-820a-e1de81ba6302?t=1785764478781",
 "pdf_pismo_nazwa": "1325-interpelacja-skan-DANE.pdf",
@@ -22015,41 +22118,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Kingi"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa 31"
+"ulica": "Płochocińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1a59dfaffc7c",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Kingi",
-"lat": 52.291326,
-"lon": 21.061879,
+"nazwa": "Płochocińska",
+"lat": 52.323337,
+"lon": 21.026717,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa 31",
-"lat": 52.129801,
-"lon": 21.059191,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22057,13 +22137,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
-"Ursynów"
+"Białołęka"
 ],
 "obszary": [
-"Białołęka",
-"Ursynów"
-]
+"Białołęka"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka zwraca się z prośbą o rozważenie możliwości pomocy finansowej lub podstawienia kontenera na koszt dzielnicy dla mieszkańców planujących rozbiórkę starego, grożącego zawaleniem domu przy ul. Płochocińskiej.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Białołęka przekazuje informację, że Ośrodek Pomocy Społecznej podjął próbę kontaktu z mieszkańcami wskazanego adresu, jednak nie zastano osób zainteresowanych. Obecnie nie ma możliwości ubiegania się o pomoc społeczną z uwagi na brak zamieszkujących tam osób.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22075,7 +22156,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-27",
 "slug": "olszewski-dariusz-interpelacja-nr-1324",
-"updated": "2026-12-20T11:21:52",
+"updated": "2027-01-02T10:51:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1324-interpelacja-skan+%281%29.pdf/94ece9c1-7abd-6465-3ce6-76be41810994?t=1785831805434",
 "pdf_pismo_nazwa": "1324-interpelacja-skan+(1).pdf",
@@ -22096,11 +22177,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Józefa Mehoffera",
+"ulica": "Mehoffera",
 "ulica2": "Czarodzieja"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e823bde2e0ff",
 "lokalizacje": [
 {
@@ -22108,7 +22189,7 @@
 "lat": 52.335679,
 "lon": 20.962707,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22120,7 +22201,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka wnioskuje o podjęcie działań zmierzających do budowy ronda na skrzyżowaniu ul. Mehoffera i ul. Czarodzieja, wskazując na wzrost natężenia ruchu, problemy z bezpieczeństwem i płynnością komunikacji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Białołęka przekazuje stanowisko Biura Zarządzania Ruchem Drogowym, które rekomenduje przeprowadzenie analizy ruchu pod kątem utworzenia siatki ulic jednokierunkowych oraz przebudowy skrzyżowania na rondo, jednak wariant ronda uznaje za nierekomendowany ze względu na zbyt małą odległość między skrzyżowaniami i ryzyko pogorszenia warunków ruchu na drodze nadrzędnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22132,7 +22216,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "olszewska-mariola-interpelacja-nr-1323-1",
-"updated": "2026-12-20T11:22:03",
+"updated": "2027-01-02T10:51:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1323-interpelacja-skan+%281%29.pdf/c06310f9-1c85-d759-b44c-187f735254f0?t=1785913268990",
 "pdf_pismo_nazwa": "1323-interpelacja-skan+(1).pdf",
@@ -22148,30 +22232,21 @@
 "tresc_odpowiedzi": "Warszawa, 11 sierpnia 2026 r.\nZnak sprawy: UD-II-WOR.0003.396.MKA\nPani\nMariola Olszewska\nRadna Dzielnicy Białołęka m.st. Warszawy\nza pośrednictwem\nWydziału Organizacyjnego\ndla Dzielnicy Białołęka m.st. Warszawy\nDotyczy: interpelacji nr 1323\nw odpowiedzi na Pani interpelację nr 1323 dotyczącą możliwości montażu dodatkowych stojaków rowerowych oraz wykonania zadaszenia części dziedzińca na terenie Szkoły Podstawowej nr 110 im. Kazimierza Jeżewskiego przy ul. Bohaterów 41 uprzejmie informuję, co następuje.\nOdnosząc się do kwestii wykonania zadaszenia części dziedzińca szkolnego, informuję, że obecnie nie jest realizowane ani planowane zadanie inwestycyjne obejmujące wykonanie tego typu infrastruktury na terenie szkoły. Jednocześnie zwracamy uwagę, iż teren szkoły na którym prowadzone było zadanie inwestycyjne pn. Modernizacja strefy sportowej przy ul. Bohaterów 41 objęty jest 5-letnią gwarancją.\nW zakresie montażu dodatkowych stojaków rowerowych informuję, że Zarząd Dróg Miejskich prowadzi postępowania związane z zakupem stojaków rowerowych przeznaczonych do montażu na terenie m.st. Warszawy. Przewiduje się, że na początku września br. będzie możliwe określenie liczby stojaków rowerowych, które będą mogły zostać przeznaczone dla przedmiotowej szkoły. Informacja w tym zakresie zostanie przekazana placówce po uzyskaniu ostatecznych ustaleń.\nSprawę prowadzi: Arkadiusz Strzałkowski tel: 22 32-54-193 e-mail:astrzalkowski@um.warszawa.pl.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Bohaterów"
-},
-{
 "rodzaj": "obiekt",
+"ulica": "Bohaterów",
+"numer": "41",
 "nazwa": "Szkoła Podstawowa nr 110 im. Kazimierza Jeżewskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ce92860c736a",
 "lokalizacje": [
-{
-"nazwa": "Bohaterów",
-"lat": 52.338482,
-"lon": 20.992239,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Szkoła Podstawowa nr 110 im. Kazimierza Jeżewskiego",
 "lat": 52.34045,
 "lon": 20.993427,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22183,7 +22258,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o podjęcie działań dotyczących montażu dodatkowych stojaków rowerowych oraz wykonania zadaszenia części dziedzińca przy Szkole Podstawowej nr 110 przy ul. Bohaterów. Pyta, czy możliwy jest montaż dodatkowych stojaków, w jakim terminie i zakresie, oraz czy istnieje możliwość zabezpieczenia środków finansowych na zadaszenie.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich prowadzi postępowania zakupowe, a informacja o liczbie stojaków przeznaczonych dla szkoły zostanie przekazana po uzyskaniu ostatecznych ustaleń na początku września. W sprawie zadaszenia części dziedzińca szkolnego obecnie nie jest realizowane ani planowane takie zadanie inwestycyjne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -22631,7 +22709,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "gozdek-piotr-interpelacja-nr-1313",
-"updated": "2026-12-20T11:33:11",
+"updated": "2027-01-02T10:55:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1313-intrpelacja-skan.pdf/9f42f3ca-cee9-fa73-88bd-a6334427767f?t=1785764482231",
 "pdf_pismo_nazwa": "1313-intrpelacja-skan.pdf",
@@ -22648,10 +22726,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Henrykowska",
 "nazwa": "Park Henrykowski"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2b558e0968fd",
 "lokalizacje": [
 {
@@ -22659,7 +22738,7 @@
 "lat": 52.331238,
 "lon": 20.967788,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22671,7 +22750,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka wnioskuje o zainstalowanie dodatkowych huśtawek w parku Henrykowskim, wskazując na zbyt małą liczbę istniejących urządzeń i długie kolejki.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Białołęka informuje, że instalacja nowych huśtawek wymaga dokumentacji projektowej i zgłoszenia budowy. Obecnie trwa rozbudowa placu zabaw w parku Henrykowskim, w ramach której zostanie zamontowana huśtawka wahadłowa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -23531,7 +23613,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "zaleska-danuta-interpelacja-nr-1297",
-"updated": "2026-12-20T11:44:22",
+"updated": "2027-01-02T11:01:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1297-interpelacja-skan-DANE...pdf/543a802d-c226-c89a-a023-847ecf1183ab?t=1784721249877",
 "pdf_pismo_nazwa": "1297-interpelacja-skan-DANE...pdf",
@@ -23553,9 +23635,25 @@
 {
 "rodzaj": "ulica",
 "ulica": "Białołęcka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Ojca Aniceta"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wielkiego Dębu"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Echa Leśne"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Juranda ze Spychowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "896b7625f507",
 "lokalizacje": [
 {
@@ -23563,7 +23661,35 @@
 "lat": 52.327914,
 "lon": 21.031354,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ojca Aniceta",
+"lat": 52.305745,
+"lon": 21.038991,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wielkiego Dębu",
+"lat": 52.307563,
+"lon": 21.03506,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Echa Leśne",
+"lat": 52.312339,
+"lon": 21.038901,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Juranda ze Spychowa",
+"lat": 52.317967,
+"lon": 21.039176,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -23575,7 +23701,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Białołęka pyta o status realizacji budowy sieci kanalizacji sanitarnej w rejonie ul. Białołęckiej, w tym sieci w ulicach Ojca Aniceta, Wielkiego Dębu, Echa Leśne i Juranda ze Spychowa, przepompowni P8 przy ul. Śliwkowej oraz sieci w ul. Białołęckiej z przepompownią PB. Interpelacja dotyczy także stopnia zaawansowania dokumentacji projektowej, terminów uzyskania decyzji administracyjnych oraz planowanego rozpoczęcia robót budowlanych.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy Białołęka przekazuje, że dla I etapu inwestycji (ulice Ojca Aniceta, Wielkiego Dębu, Echa Leśne) opracowano dokumentację projektową, złożono wnioski o pozwolenie na budowę i trwają postępowania administracyjne. Dla II etapu (ulice Echa Leśne, Śliwkowej, Juranda ze Spychowa) podpisano umowę o udostępnienie gruntu i trwają prace projektowe. Realizacja robót budowlanych uzależniona jest od zakończenia inwestycji drogowej w ul. Białołęckiej, planowanej na czerwiec 2028 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -24011,7 +24140,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "klimiuk-wiktor-interpelacja-nr-1288",
-"updated": "2026-12-20T11:58:28",
+"updated": "2027-01-02T11:06:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1288-interpelacja-skan.pdf/a085491c-a8f1-2437-29f8-d2476a470a69?t=1784638661907",
 "pdf_pismo_nazwa": "1288-interpelacja-skan.pdf",
@@ -24032,19 +24161,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"ulica": "Portu Żerańskiego",
+"numer": "5"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "61cb068e0f01",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Żerańska",
+"lat": 52.303045,
+"lon": 20.988289,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -24056,7 +24185,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przewidziane rozwiązania obsługi komunikacyjnej, kołowej i pieszej dla planowanej inwestycji w Porcie Żerańskim oraz o podmiot ponoszący koszty tych rozwiązań.",
+"podsumowanie_odpowiedz": "Biuro Architektury i Planowania Przestrzennego informuje, że masterplan dla Portu Żerańskiego przewiduje m.in. modernizację ulicy Elektronowej, budowę łączników drogowych, ciągów pieszych i rowerowych oraz dwóch kładek. Koszty realizacji będą doprecyzowane na etapie inwestycji i zabezpieczone umowami przez zarządców dróg.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -24184,7 +24316,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-30",
 "slug": "klimiuk-wiktor-interpelacja-nr-1284",
-"updated": "2026-12-20T11:58:51",
+"updated": "2027-01-02T11:06:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1284-interpelacja-skan-DANE.pdf/771211ed-9fd1-4a3c-00ac-42da6fbe5662?t=1784638656954",
 "pdf_pismo_nazwa": "1284-interpelacja-skan-DANE.pdf",
@@ -24201,30 +24333,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Emilii Plater"
+"ulica": "Portu Żerańskiego",
+"numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "58b906d39f60",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Emilii Plater",
-"lat": 52.230107,
-"lon": 21.004725,
+"nazwa": "Żerańska",
+"lat": 52.303045,
+"lon": 20.988289,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -24236,7 +24357,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualność informacji o własności terenów w Porcie Żerańskim oraz ich zgodność z planami inwestycyjnymi, wskazując, że część terenu nie należy do Miasta Warszawa.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy potwierdza aktualność informacji o własności terenów. Dla powierzchni powyżej 10 ha istnieją dwie decyzje Prezydenta m.st. Warszawy dotyczące realizacji Parku Port Żerański wraz z infrastrukturą towarzyszącą.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -24971,7 +25095,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "zaleska-danuta-interpelacja-nr-1269",
-"updated": "2026-12-20T12:15:18",
+"updated": "2027-01-02T11:12:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1269-interpelscja-skan.pdf/42213c2c-2d63-6639-c70b-e674b3111f7e?t=1783587293491",
 "pdf_pismo_nazwa": "1269-interpelscja-skan.pdf",
@@ -24987,32 +25111,26 @@
 "tresc_odpowiedzi": "Warszawa, 26 sierpnia2026 r.\nDane osobowe podlegające ochronie\nZnak sprawy: UD-II-WOR.0003.342.2026.KDY\nPani\nDanuta Zaleska\nRadna Dzielnicy Białołęka\nm.st. Warszawy\nDotyczy: interpelacji nr 1269\nw załączeniu przekazuję odpowiedź na interpelację nr 1269 przesłaną przez Zarząd Zieleni m.st. Warszawy w sprawie budowy i przebudowy wejść na Wał Wiślany na terenie Dzielnicy.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZałączniki:\npismo DOW.054.70.2026\n\nWarszawa, 2026-08-20\nZnak sprawy: DOW.054.70.2026\nPani\nAnna Majchrzak\nBurmistrz Dzielnicy Białołęka m.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 1269 z 07.07.2026 r. w sprawie budowy i przebudowy wejść wałowych na wał Wiślany na terenie dzielnicy Białołęka (nawiązanie do interpelacji 1212). Szanowna Pani Burmistrz,\nw odpowiedzi na interpelację przesłaną pismem z 13 lipca 2026 r., znak: UD-II-WOR.0003.342.2026.KDY, Zarząd Zieleni m.st. Warszawy informuje, że:\n1. odnośnie pytania nr 1\nMiasto przejęło wały jako urządzenia wodne, hydrotechniczne, przeciwpowodziowe w dniu 30.04.2015 r. Przedmiotem przejęcia nie były grunty pod wałami bowiem własność urządzeń wodnych nie jest związana z własnością gruntu. Właścicielem gruntów pod wałem Rajszewskim w większości jest Skarb Państwa a władanie jest przypisane RZGW. Część gruntów pod wałem ma nieuregulowany stan prawny (właściciel nieustalony), część stanowi własność prywatną.\nMiasto nie ma podpisanego Porozumienia z PGW Wody Polskie ani z Biurem Mienia Miasta i Skarbu Państwa, które regulowałoby prawo do dysponowania gruntami pod wałami.\nDo realizacji inwestycji budowlanej wymagane jest oświadczenie o prawie do dysponowania nieruchomością na cele budowlane. Z uwagi na kwestie formalnoprawne PGW Wody Polskie nie wyda naszej jednostce zgody na dysponowanie gruntami.  Dla potrzeb zmian w ewidencji gruntów konieczne jest dokonanie geodezyjnego podziału działek i uzyskania przez PGW decyzji Wojewody Mazowieckiego na podstawie\nart. 258 § 10 w związku z art. 258 ust. 5 i 8 ustawy Prawo wodne  stwierdzających, że nie są właściwi do reprezentowania Skarbu Państwa.\nodnośnie pytania nr 2\nWały są na stanie m.st. Warszawy. Administrowanie i zarządzanie wałami powierzone zostało naszej jednostce w styczniu 2018 r. Jednostką właściwą do planowania, projektowania, realizacji przebudowy lub modernizacji obwałowania jest ZZW. Inwestycje wałowe prowadzone będą w oparciu o spec ustawę wałową. Decyzją o pozwoleniu na realizację inwestycji zatwierdza się podział nieruchomości. Decyzja stanowi podstawę do wprowadzenia zmian w ewidencji gruntów.  Realizacja w obwałowaniu wyłącznie schodów czy zjazdów wałowych bez przebudowy/modernizacji obwałowania nie kwalifikuje się do realizacji w ramach tej ustawy.\nodnośnie pytania nr 3\nMiasto w 2018 r. wykonało „Inwentaryzację, ocenę i koncepcje modernizacji elementów systemu biernej ochrony przeciwpowodziowej Warszawy od strony rzeki Wisły i jej dopływów”. W ramach opracowania sporządzony został Harmonogram realizacji zadań inwestycyjnych. Zgodnie z nim w pierwszej kolejności przebudowane będą: wał Miedzeszyński (wskaźnik harmonogramu realizacji zadań inwestycyjnych 71,6% przy rentowności 98.6%) i wał Średnicowy (wskaźnik harmonogramu realizacji zadań inwestycyjnych 70,7 % przy rentowności 98,7 %). Wał Rajszewski jest dopiero na 9 pozycji z uwagi na wskaźnik harmonogramu realizacji zadań inwestycyjnych na poziomie 18,2 %.\nNa stronie internetowej naszej jednostki znajdują się informacje o zakończonym postępowaniu na opracowanie dokumentacji projektowej dla zadania „Modernizacja wału Miedzeszyńskiego od km 4+888 do km 6+152 wraz z uzyskaniem niezbędnych decyzji administracyjnych”. Wyłoniony został wykonawca prac i podpisana została umowa. Obecnie jesteśmy na etapie opracowania dokumentacji na „Modernizację wału Średnicowego od km 0+000 do km 0+995 wraz z uzyskaniem niezbędnych decyzji administracyjnych”. Sporządzone dokumentacje będą stanowiły podstawę do wszczęcia postępowania przetargowego na wykonanie modernizacji obydwu obwałowań.\nOkreślenie przewidywanego terminu realizacji prac modernizacyjnych wału Rajszewskiego jest na obecną chwilę niemożliwe.\nodnośnie pytania nr 4\nW dokumentacji projektowej na modernizację wału Rajszewskiego można zawrzeć wszelkie niezbędne dla potrzeb obsługi i zapewnienia ochrony przed powodzią elementy, w tym wykonanie nowej infrastruktury lub przebudowę istniejącej np. zjazdów/wjazdów wałowych czy schodów. Realizacja inwestycji prowadzona winna być w oparciu o spec ustawę wałową. Wniosek o wydanie decyzji o pozwoleniu na realizację inwestycji zawierać musi elementy wskazane w art. 6 spec ustawy wałowej oraz rozporządzenia w sprawie warunków technicznych, jakim powinny odpowiadać budowle hydrotechniczne i ich usytuowanie.\nPodtrzymujemy swoje stanowisko, że ewentualne wykonanie dodatkowych, bezpiecznych przejazdów wałowych i schodów mogłoby zostać rozważone wyłącznie w przypadku przyszłej, kompleksowej i gruntownej modernizacji całego wału przeciwpowodziowego. W obrębie korpusu wału nie wykonuje się działań doraźnych w postaci budowy infrastruktury niezwiązanej z obsługą wału, jeżeli dla potrzeb ochrony przeciwpowodziowej konieczne będzie zmodernizowanie obwałowania.\nodnośnie pytania nr 5\nAnaliza techniczna konkretnych lokalizacji wskazanych w interpelacji 1212 wykonana została w oparciu o obowiązujące przepisy prawa oraz o Inwentaryzację. Dla potrzeb sporządzenia odpowiedzi na interpelację 1212 pracownicy Działu Rozwoju Wód nie potrzebowali tworzyć odrębnego dokumentu. Posiadana wiedza i informacje zawarte w Inwentaryzacji były wystarczające do wydania stanowiska.\nodnośnie pytania nr 6\nOd 30.04.2015 r. Miasto jest właścicielem wałów Wiślanych na terenie Warszawy. Nie zwracaliśmy się do PGW Wody Polskie o zajęcie stanowiska w sprawie możliwości realizacji inwestycji w postaci budowy schodów czy zjazdów/wjazdów wałowych.\nodnośnie pytania nr 7 i 8\nNasza jednostka zarządza wałami od 2018 r. Na wale Rajszewskim nie realizowaliśmy inwestycji wałowych ani modernizacji, związanych z wykonaniem nawierzchni na koronie wału, wjazdów/zjazdów wałowych ani schodów dla potrzeb zapewnienia komunikacji mieszkańcom wybudowanych osiedli mieszkaniowych. Dlatego nie jesteśmy właściwi do wskazania podstawy prawnej wykonanych w obrębie obwałowania robót budowlanych.\nPrzed 2017 r. część inwestycji wałowych wykonywał Dyrektor Wojewódzkiego Zarządu Melioracji i Urządzeń Wodnych Oddział w Warszawie (WZMiUW) – poprzedni administrator wałów, a część z ramienia Miasta - Zarząd Mienia m.st. Warszawy (ZMM). Z serwisu mapowego m.st. Warszawy wynika, że część inwestycji realizowana była przed lub w roku 2005 przez WZMiUW a część powstała po roku 2015 (ZMM). Większość schodów na wale Rajszewskim wybudowana została wyłącznie dla potrzeb mieszkańców osiedli mieszkaniowych wygrodzonych w ostrej granicy (przy stopie wału od strony odpowietrznej), bez zachowania dostępu dla służb miejskich. Tylko nieliczne schody są ogólnodostępne.\nodnośnie pytania nr 9\nKażda inwestycja realizowana w obrębie wału ingeruje w jego konstrukcję, bowiem każdy obiekt musi być posadowiony w gruncie, aby był stabilny. Każda inwestycja realizowana poza spec ustawą wymaga decyzji o lokalizacji celu publicznego (gdy nie ma miejscowego planu zagospodarowania przestrzennego), decyzji zwalniającej z zakazów i pozwolenia na budowę. Do realizacji inwestycji budowlanej wymagane jest oświadczenie o prawie do dysponowania nieruchomością na cele budowlane. Brak oświadczenia uniemożliwia wydanie pozwolenia na budowę.\nOdnośnie pytania nr 10.\nGłówną funkcją wałów przeciwpowodziowych jest ochrona przed powodzią. Wały nie były budowane dla potrzeb zapewnienia po nich ruchu pieszego czy rowerowego. Ruch rowerowy oraz pieszy został dopuszczony na wałach w 2014 r. Zjazdy/wjazdy wałowe lub schody wałowe buduje się przede wszystkim dla potrzeb utrzymania wału i prowadzenia akcji powodziowych. Nie można osłabiać konstrukcji wałowej budową co kilkanaście metrów pochylni czy schodów z każdej drogi dochodzącej lub biegnącej wzdłuż wału czy wygrodzonego osiedla mieszkaniowego. Rozstaw wjazdów/zjazdów wałowych zależy od potrzeb eksploatacyjnych i zapewnienia dojazdu służb ratowniczych z dróg publicznych do wału oraz zapewnienia wjazdu ciężkiego sprzętu (piaskarek, samochodów z kruszywem) w czasie zagrożenia powodziowego lub na potrzeby bieżących prac konserwacyjnych (koszenie, naprawa skarp). Nie wykonuje się takiej infrastruktury wyłącznie dla potrzeb zapewnienia ruchu rowerowego czy pieszego.\nWjazdy/zjazdy wałowe są usytuowane:\nw rejonie skrzyżowania ul. Kępa Tarchomińska z ul. Aluzyjną (samochody, rowery, piesi),\nprzed osiedlem mieszkaniowym ul. Odkryta 53C (samochody, rowery, piesi),\nw rejonie zabudowy przy ul. Odkrytej 5 (rowery, piesi),\nna przedłużeniu ul. Łącząca (samochody, rowery, piesi),\nw rejonie zabudowy przy ul. J. Mehoffera 2 (rowery, piesi),\nza mostem Marii Skłodowskiej-Curie w Warszawie (samochody, rowery, piesi).\nPrzebudowa wejść w sposób zapewniający dostępność dla osób z niepełnosprawnościami wiąże się z koniecznością wykonania pochylni w skarpie wałowej równolegle do korony wału z co najmniej dwukrotną zmianą kierunku i spocznikami w celu zapewnienia bezpiecznego spadku, co wiąże się z ingerencją w obwałowanie. Wykonanie takiej infrastruktury wiąże się z konieczności uzyskania pozwolenia na budowę. Na działkach o nieuregulowanym stanie prawnym jest to niemożliwe.\nNasza jednostka nie ma obowiązku sporządzania analiz zaspokojenia potrzeb pieszych i rowerzystów pod kątem dostępności obejmującej odległości pomiędzy przejazdami, dostępności dla osób z ograniczoną mobilnością i innych czynników na wałach przeciwpowodziowych. Ten obszar nie ma klasyfikacji drogi publicznej ani ścieżki rowerowej/drogi dla rowerów. Do czasu modernizacji wału mieszkańcy muszą korzystać z wykonanej infrastruktury.\nSprawę prowadzi: [dane zanonimizowane], telefon:\n22 277 42 18, kom. [dane zanonimizowane] adres do korespondencji: ul. Hoża 13a, 00-528 Warszawa.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"rodzaj": "obszar",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "063de4b60a8d",
-"lokalizacje": [
-{
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Białołęka"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Białołęka pyta o możliwości budowy i przebudowy wejść na Wał Wiślany na terenie dzielnicy, w tym o stan prawny gruntów, wymagane zgody, właściwe organy do planowania i realizacji inwestycji, aktualne plany modernizacji wału oraz warunki techniczne i formalne dla dodatkowych przejazdów wałowych. Interesuje ją także, czy przeprowadzono analizę techniczną wskazanych lokalizacji, czy zwrócono się do właściciela wału o stanowisko oraz jakie prace na wale były realizowane w ostatnich 10 latach.",
+"podsumowanie_odpowiedz": "Zarząd Zieleni m.st. Warszawy odpowiada, że Miasto przejęło wały jako urządzenia wodne przeciwpowodziowe w 2015 roku, jednak nie posiada podpisanego porozumienia z PGW Wody Polskie regulującego prawo do dysponowania gruntami pod wałami. Wały są administrowane przez miasto od 2018 roku, a jednostką właściwą do planowania i realizacji modernizacji jest Zarząd Zieleni. Aktualny harmonogram modernizacji obejmuje wały Miedzeszyński i Średnicowy, natomiast wał Rajszewski jest na późniejszym etapie. Ewentualne dodatkowe przejazdy wałowe mogłyby być rozważone jedynie podczas kompleksowej modernizacji wału. Na wale Rajszewskim nie realizowano inwestycji wałowych w ostatnich latach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -25164,7 +25282,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "interpelacja-nr-1265",
-"updated": "2026-12-20T12:22:50",
+"updated": "2027-01-02T11:13:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1265-interpalcja-skan.pdf/7900e36b-3418-7fcd-7d28-d1b75a90f003?t=1783414035846",
 "pdf_pismo_nazwa": "1265-interpalcja-skan.pdf",
@@ -25184,20 +25302,33 @@
 "tresc_odpowiedzi": "Warszawa, 9 lipca 2026 r.\nZnak sprawy: UD-II-WOR.0003.338.2026.KDY\nPani\nKatarzyna Strzegowska\nDyrektor\nZarządu Transportu Miejskiego\nul. Grochowska 316/320\n03-839 Warszawa\nW sprawie: interpelacji 1265\nSzanowna Pani Dyrektor,\nw załączeniu przesyłam interpelację nr 1265 Pana Filipa Pelca Radnego Dzielnicy Białołęka m.st. Warszawy w sprawie budowy pełnowymiarowego przystanku autobusowego z wiatą i zadaszeniem na przystanku Ostródzka Szkoła 03, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 17 lipca 2026 r. oraz przesłanie jej w wersji elektronicznej poprzez e-doręczenie, a także w wersji edytowalnej na adres e-mail: bialoleka.interpelacje@um.warszawa.pl.\nOsoba do kontaktu: Izabela Nowocin, e-mail: inowocin@um.warszawa.pl, tel.  22 4438336, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZ poważaniem\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy Białołęka\n(pismo podpisane kwalifikowanym podpisem elektronicznym)\nZałączniki:\nInterpelacja nr 1265\nDo wiadomości:\nPan Filip Pelc Radny Dzielnicy Białołęka.\n\nWarszawa, 20 lipca 2026 r.\nZnak sprawy: UD-II-WOR.0003.338.2026.KDY\nPan\nFilip Pelc\nRadny Dzielnicy Białołęka\nW sprawie: interpelacji nr 1265\nw załączeniu przekazuję odpowiedź na interpelację nr 1265 przesłaną przez Pana Tomasza Rupiewicza Zastępcę Dyrektora Pionu Ekonomiczno-Finansowego Zarządu Transportu Miejskiego w  sprawie budowy pełnowymiarowego przystanku autobusowego z wiatą i zadaszeniem na przystanku Ostródzka 03.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZastępca Burmistrza\nDzielnicy Białołęka m.st. Warszawy\nPiotr Cieszkowski\nZałącznik:\npismo OKP.054.127.2026.RCZ\n\nOKP.054.127.2026.RCZ\nPan\nPiotr Cieszkowski\nZastępca Burmistrza\nDzielnicy Białołęka\nul. Modlińska 197\n03-122 Warszawa\nDotyczy: interpelacji 1265\nSzanowny Panie Burmistrzu,\nw odpowiedzi na interpelację Radnego m.st. Warszawy Pana Filipa Pelca dotyczącą możliwości ustawienia wiaty przystankowej na przystanku Ostródzka – Szkoła 03, uprzejmie informujemy, że przeprowadziliśmy szczegółową analizę warunków technicznych oraz możliwości realizacji tego zadania.\nZ przykrością informujemy, iż w tym przypadku nie możemy przedstawić oczekiwanego rozwiązania. Przeprowadzona analiza wykazała bowiem, że ustawienie wiaty w obecnej lokalizacji nie jest możliwe bez naruszenia obowiązujących wymagań technicznych i bezpieczeństwa.\nOgraniczenia wynikają z faktu, iż w miejscu potencjalnej lokalizacji występują kolizje z istniejącą podziemną siecią uzbrojenia terenu.\nW związku z powyższym, pomimo podjętych działań i przeprowadzenia analizy nie ma obecnie możliwości ustawienia wiaty na przedmiotowym przystanku zgodnie z obowiązującymi przepisami.\nZ poważaniem\nDo wiadomości:\nZTM - PPI",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"rodzaj": "obiekt",
+"ulica": "Ostródzka",
+"numer": "03",
+"nazwa": "przystanek Ostródzka Szkoła"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Ostródzka",
+"numer": "03",
+"nazwa": "szkoła"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Ostródzka",
+"numer": "03",
+"nazwa": "kościół"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b8301fd501c8",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Ostródzka 03",
+"lat": 52.297856,
+"lon": 21.050481,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -25205,11 +25336,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka"
+"Targówek"
 ],
 "obszary": [
-"Białołęka"
-]
+"Targówek"
+],
+"podsumowanie_pismo": "Radny pyta o możliwość budowy pełnowymiarowego przystanku autobusowego z wiatą i zadaszeniem na przystanku Ostródzka Szkoła 03, wskazując na brak infrastruktury dla pasażerów korzystających z tego miejsca, zwłaszcza w trudnych warunkach atmosferycznych.",
+"podsumowanie_odpowiedz": "Zarząd Transportu Miejskiego informuje, że ustawienie wiaty w obecnej lokalizacji nie jest możliwe ze względu na kolizje z podziemną siecią uzbrojenia terenu, co uniemożliwia realizację inwestycji zgodnie z obowiązującymi wymaganiami technicznymi i bezpieczeństwa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -25320,7 +25454,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-15",
 "slug": "interpelacja-nr-1262",
-"updated": "2026-12-20T12:23:13",
+"updated": "2027-01-02T11:14:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1262-interplacja-skan.pdf/ce57a642-3617-64f6-bcd2-2ffa50d564d2?t=1783414039492",
 "pdf_pismo_nazwa": "1262-interplacja-skan.pdf",
@@ -25336,20 +25470,43 @@
 "tresc_odpowiedzi": "Warszawa,14 lipca 2026 r.\nZnak sprawy: UD-II-WOR.0003.335.2026.KDY\nPan\nFilip Pelc\nRadny Dzielnicy Białołęka m.st. Warszawy\nW sprawie: Interpelacji nr 1262\nW odpowiedzi na interpelację nr 1262 w sprawie ubytku w jezdni ul. Przytulnej informuję, że wykonaliśmy naprawę ubytku po otrzymaniu informacji z Miejskiego Przedsiębiorstwa Wodociągów i Kanalizacji w m.st. Warszawa (w ramach realizacji zgłoszeń Miejskiego Centrum Kontaktu Warszawa 19115), że przewód kanalizacji sanitarnej na osi zapadnięcia nie jest uszkodzony i nie przyczynił się do zapadnięcia jezdni.\nSprawę prowadzi: Karolina Gumowska, bialoleka.sekretariat.wir@um.warszawa.pl, tel.: 22 443 82 24, ADE: AE:PL-79408-50689-FDSVF-21.\nZastępca Burmistrza\nDzielnicy Białołęka m.st. Warszawy\nPiotr Cieszkowski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"rodzaj": "ulica",
+"ulica": "Przytulna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Przytulna",
+"ulica2": "Henrykowska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Przytulna",
+"ulica2": "Raciborska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "09e669700522",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Przytulna",
+"lat": 52.35643,
+"lon": 20.98223,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przytulna / Henrykowska",
+"lat": 52.355867,
+"lon": 20.980633,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przytulna / Raciborska",
+"lat": 52.356191,
+"lon": 20.981626,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -25361,7 +25518,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny powstania i pilną interwencję w związku z dużą dziurą na ul. Przytulnej, która zagraża bezpieczeństwu ruchu drogowego.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy poinformował, że naprawiono ubytek w jezdni po otrzymaniu informacji od MPWiK, iż przewód kanalizacji sanitarnej nie był uszkodzony i nie przyczynił się do zapadnięcia jezdni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -25471,7 +25631,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "kaminski-waldemar-interpelacja-nr-1259",
-"updated": "2026-12-20T12:37:49",
+"updated": "2027-01-02T11:19:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1259-interpelacja-skan-DANE.pdf/6cdc8478-628d-f770-e55d-a1f81365126c?t=1782982291544",
 "pdf_pismo_nazwa": "1259-interpelacja-skan-DANE.pdf",
@@ -25493,9 +25653,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Modlińska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Chlubna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d2bcb0971801",
 "lokalizacje": [
 {
@@ -25503,7 +25667,14 @@
 "lat": 52.325977,
 "lon": 20.968986,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Chlubna",
+"lat": 52.358914,
+"lon": 20.975173,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -25515,7 +25686,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o plany zmian organizacji ruchu oraz inwestycji poprawiających bezpieczeństwo i wygodę uczestników ruchu w sąsiedztwie budowy osiedla „My Forest” przy ul. Modlińskiej.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Białołęka przekazuje, że inwestor zobowiązany jest do sfinansowania i wykonania rozbudowy ul. Chlubnej wraz z fragmentem ul. Modlińskiej, co obejmuje przebudowę skrzyżowania, jezdni, chodnika, ścieżki rowerowej, zjazdów, oświetlenia, odwodnienia i oznakowania. Zmiany organizacji ruchu oraz inwestycje drogowe mają poprawić bezpieczeństwo wszystkich uczestników ruchu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -25646,7 +25820,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "pelc-filip-interpelacja-nr-1256",
-"updated": "2026-12-20T12:40:05",
+"updated": "2027-01-02T11:19:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1256-interpelacja-skan.pdf/b62bdef9-8424-c211-ee40-ab8327c8354a?t=1782981656617",
 "pdf_pismo_nazwa": "1256-interpelacja-skan.pdf",
@@ -25666,20 +25840,20 @@
 "tresc_odpowiedzi": "Warszawa, 7 lipca 2026 r.\nZnak sprawy: UD-II-WOR.0003.329.2026.AAD\nPan\nŁukasz Puchalski\nDyrektor\nZarządu Dróg Miejskich\nul. Chmielna 120\n00-801 Warszawa\nW sprawie: interpelacji nr 1256\nSzanowny Panie Dyrektorze,\nw załączeniu przesyłam interpelację nr 1256 Pana Filipa Pelca Radnego Dzielnicy Białołęka m.st. Warszawy w sprawie zamontowanych kamer przy ul. Marywilskiej na wysokości ul. Sygnałowej, z prośbą o zajęcie stanowiska w zakresie kwestii poruszonych w interpelacji.\nProszę o udzielenie odpowiedzi w terminie do 14 lipca 2026 r. oraz przesłanie jej w wersji elektronicznej poprzez e-doręczenie, a także w wersji edytowalnej na adres e-mail: bialoleka.interpelacje@um.warszawa.pl.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZ poważaniem\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy Białołęka\n(pismo podpisane kwalifikowanym podpisem elektronicznym)\nZałączniki:\nInterpelacja nr 1256\nDo wiadomości:\nPan Filip Pelc Radny Dzielnicy Białołęka.\n\nWarszawa, 21 lipca 2026 r.\nZnak sprawy: UD-II-WOR.0003.329.2026.AAD\nPan\nFilip Pelc\nRadny Dzielnicy Białołęka\nW sprawie: interpelacji nr 1256\nw załączeniu przekazuję odpowiedź na interpelację nr 1256 przesłaną przez Pana Łukasza Puchalskiego Dyrektora Zarządu Dróg Miejskich w sprawie kamer zamontowanych przy ul. Marywilskiej na wysokości ul. Sygnałowej.\nOsoba do kontaktu: Magdalena Kołaczek, e-mail: mkolaczek@um.warszawa.pl, tel.  22 4438298, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZastępca Burmistrza\nDzielnicy Białołęka m.st. Warszawy\nPiotr Cieszkowski\nZałącznik:\npismo SKS.053.609.2026.MKW\n\nWarszawa, 16 lipca 2026 r.\nZnak sprawy: SKS.053.609.2026.MKW\nPani\nAnna Majchrzak\nBurmistrz Dzielnicy Białołęka\nul. Modlińska 197 03-122 Warszawa\nOdpowiadając na interpelację radnego Filipa Pelca z 26 czerwca br. (przekazaną pismem o numerze  UD-II-WOR.0003.329.2026.AAD z 7 lipca br. – data wpływu do ZDM 7 lipca br.) w sprawie kamer zamontowanych przy ul. Marywilskiej na wysokości ul. Sygnałowej, Zarząd Dróg Miejskich informuje, że urządzenia, o których mowa służą do pomiaru składu spalin emitowanych przez przejeżdżające pojazdy. Pomiary mają wymiar czysto badawczy i przyniosą aktualną wiedzę statystyczna nt. roli pojazdów (transportu) w zanieczyszczeniu powietrza w Warszawie poszczególnymi substancjami.\nTesty prowadzone są metodą teledetekcji, czyli przy pomocy wiązki światła przecinającej strugę spalin przejeżdżających pojazdów. Urządzenia działają, jak „bramka” - system w ułamkach sekundy rejestruje skład spalin przejeżdżającego obok samochodu. Dodatkowo zapisuje on dane, które pomogą zidentyfikować rodzaj pojazdu i porównać rzeczywistą emisję z deklarowaną przez producenta. Efektem końcowym – istotnym dla Warszawy - będzie analiza wskazująca na rolę poszczególnych grup pojazdów w emisji wybranych zanieczyszczeń do powietrza ze spalin, zwłaszcza w zakresie emisji dwutlenków azotu.\nPomiary mają przynieść ok. 80 tys. „próbek” spalin i razem z prowadzonymi w zeszłym roku na przełomie września i października badaniami prowadzonymi taką samą techniką, pozwolą na aktualizację wiedzy o roli transportu w Warszawie w zakresie zanieczyszczenia powietrza.\nPierwsza taka kampania pomiarowa odbyła się w Warszawie w październiku 2020 roku. Zebrano wtedy 160 tys. pomiarów. Obecna kampania prowadzona jest od 23 czerwca br. w dwóch lokalizacjach w Warszawie. Pomiary zakończą się do 17 lipca br. Projekt badawczy prowadzony jest we współpracy z belgijskim instytutem naukowym Vito – pomiary realizuje on w Antwerpii, Warszawie i w Berlinie.\nDo wiadomości: SSA ZDM",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"rodzaj": "skrzyzowanie",
+"ulica": "Marywilska",
+"ulica2": "Sygnałowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6c6f165431bd",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Marywilska / Sygnałowa",
+"lat": 52.317037,
+"lon": 20.998851,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -25691,7 +25865,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o cel montażu kamer na Marywilskiej na wysokości Sygnałowej, które zostały zgłoszone przez mieszkańca.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że urządzenia służą do pomiaru składu spalin emitowanych przez pojazdy metodą teledetekcji w ramach badań naukowych dotyczących zanieczyszczenia powietrza w Warszawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

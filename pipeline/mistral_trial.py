@@ -4,6 +4,7 @@ import base64
 import collections
 import copy
 import datetime as dt
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -24,7 +25,7 @@ def review_attachments(doc):
             for kind, field, prefix in d.ATTACHMENTS
             if doc.get(prefix + "_review") and not doc.get(field)
             and (kind == "pismo" or doc.get("status") == "udzielono")
-            and doc.get("pdf_" + kind + "_url")]
+            and d.reviewable_pdf(doc, kind)]
 
 
 def needs_summary(doc):
@@ -68,9 +69,24 @@ class ApiStop(RuntimeError):
     """Zakończ próbę przy błędzie API; odpowiedzi i klucze nigdy nie trafiają do logu."""
 
 
+class Incomplete(ValueError):
+    """Stały opis brakującego pola, bez treści modelu."""
+
+
+def prepare_scans(chosen):
+    """Przed pierwszym wydatkiem sprawdź komplet skanów, także dla współautorów."""
+    urls = dict.fromkeys(url for _, doc in chosen for *_, url in review_attachments(doc))
+    for url in urls:
+        if not url.startswith(config.BIP_BASE + "/"):
+            raise http.DownloadError("Załącznik spoza BIP")
+        ocr.review_pdf(url, cache=True)
+    return len(urls)
+
+
 class Meter:
     def __init__(self):
         self.by_model = {}
+        self.scans = {}
         self.last = 0.0
         self.key = os.environ.get("MISTRAL_API_KEY", "").strip()
         self.model = os.environ.get("MISTRAL_MODEL", "").strip() or config.SUMMARY_MODEL
@@ -148,17 +164,21 @@ class Meter:
         return parsed
 
     def scan(self, pdf_url):
-        payload = http.get_bytes(pdf_url)
-        if b"%PDF-" not in payload[:1024]:
-            raise ValueError("Załącznik BIP nie jest PDF-em")
+        payload = ocr.review_pdf(pdf_url)
+        digest = hashlib.sha256(payload).digest()
+        if digest in self.scans:
+            if not self.scans[digest]:
+                raise Incomplete("Pusty wynik OCR")
+            return self.scans[digest]
         result = self.post("/ocr", {
             "model": config.OCR_MODEL,
             "document": {"type": "document_url", "document_url":
                          "data:application/pdf;base64," + base64.b64encode(payload).decode("ascii")},
         }, 300)
         text = "\n\n".join(p.get("markdown", "") for p in result.get("pages", [])).strip()
+        self.scans[digest] = text
         if not text:
-            raise ValueError("Pusty wynik OCR")
+            raise Incomplete("Pusty wynik OCR")
         return text
 
 
@@ -174,15 +194,15 @@ def process(doc, meter, gaz):
         return
     if needs_summary(doc):
         parsed = meter.chat(summarize.summary_prompt(doc))
-        if not doc.get("podsumowanie_pismo") and not summarize._as_text(parsed.get("pismo")):
-            raise ValueError("Brak streszczenia pisma")
-        if doc.get("tresc_odpowiedzi") and not doc.get("podsumowanie_odpowiedz") and not summarize._as_text(parsed.get("odpowiedz")):
-            raise ValueError("Brak streszczenia odpowiedzi")
         summarize.apply_summary(doc, parsed)
+        if not doc.get("podsumowanie_pismo"):
+            raise Incomplete("Brak streszczenia pisma")
+        if needs_summary(doc):
+            raise Incomplete("Brak streszczenia odpowiedzi")
     if needs_location(doc):
         parsed = meter.chat(geo.mentions_prompt(doc))
         if not isinstance(parsed.get("miejsca"), list):
-            raise ValueError("Brak listy miejsc w odpowiedzi")
+            raise Incomplete("Brak listy miejsc w odpowiedzi")
         temp = copy.deepcopy(doc)
         geo.apply_mentions(temp, parsed)
         geo.locate(temp, gaz, use_llm=False)
@@ -225,15 +245,23 @@ def main(argv=None):
     parser.add_argument("--review-limit", type=int, default=20)
     parser.add_argument("--plan", action="store_true", help="bez płatnych wywołań")
     parser.add_argument("--preflight", action="store_true", help="tylko GET /models")
+    parser.add_argument("--prepare-scans", action="store_true",
+                        help="tylko pobierz i sprawdź skany z planu, bez klucza i bez API")
     parser.add_argument("--checkpoint", action="store_true", help="zapisuj wyniki na gałęzi próby")
     args = parser.parse_args(argv)
-    config.load_secrets()
     all_docs = {row["slug"]: d.load_documents(row["slug"]) for row in d.load_dzielnice()}
     chosen, ready, review = select(all_docs, args.limit, args.review_limit)
     review_count = sum(bool(review_attachments(doc)) for _, doc in chosen)
     print("Plan: %d unikalnych pism, w tym %d ze słabym OCR; kolejki: tekst %d, OCR %d" %
           (len(chosen), review_count, ready, review), flush=True)
     print("W wybranej partii Ursus: %d" % sum(slug == "ursus" for slug, _ in chosen), flush=True)
+    if args.prepare_scans:
+        try:
+            print("Sprawdzono adresów PDF: %d" % prepare_scans(chosen))
+        except http.DownloadError as error:
+            raise SystemExit(str(error)) from None
+        return 0
+    config.load_secrets()
     if args.plan:
         if args.preflight:
             Meter().preflight()
@@ -242,6 +270,10 @@ def main(argv=None):
         raise SystemExit("Próba wymaga gałęzi zapisu i potwierdzonego pomiaru limitu przed startem.")
     meter = Meter()
     meter.preflight()
+    try:
+        prepare_scans(chosen)
+    except http.DownloadError as error:
+        raise SystemExit("Przerwano przed płatnymi wywołaniami: %s" % error) from None
     gaz_data = gazetteer.load(refresh_if_stale=False)
     if not gaz_data:
         raise SystemExit("Brak słownika OSM")
@@ -268,6 +300,8 @@ def main(argv=None):
             except ApiStop as error:
                 status = str(error)
                 stop = True
+            except (http.DownloadError, Incomplete) as error:
+                status = "incomplete: " + str(error)
             except Exception as error:
                 # Załącznik/niepełna odpowiedź: zapis częściowych wyników, bez ponawiania ID.
                 status = "incomplete: " + type(error).__name__
