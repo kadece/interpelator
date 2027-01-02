@@ -5974,7 +5974,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "pomianowski-antoni-interpelacja-nr-570",
-"updated": "2026-12-20T11:34:54",
+"updated": "2027-01-02T10:56:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/667276/570_Interpelacja0001.pdf/eb2ef7cc-f7ed-1031-8ad9-e3ce1c79e47b?t=1785488379895",
 "pdf_pismo_nazwa": "570_Interpelacja0001.pdf",
@@ -5992,62 +5992,22 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Świętego Antoniego"
-},
-{
-"rodzaj": "adres",
 "ulica": "Dereniowa",
-"numer": "6"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Ursynów"
+"numer": "6-6A"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0889b82a9bce",
 "lokalizacje": [
 {
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Dereniowa 6",
+"nazwa": "Dereniowa 6-6A",
 "lat": 52.145366,
 "lon": 21.043917,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Ursynów",
-"lat": 52.14894,
-"lon": 21.045699,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [
-"ulica Świętego Antoniego nie leży w Warszawie"
-],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -6056,7 +6016,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy Urząd Dzielnicy Ursynów prowadził lub prowadzi czynności dotyczące ewentualnego rozwiązania umowy użytkowania wieczystego nieruchomości przy ul. Dereniowej 6-6A (działki 27/2 i 27/3 z obrębu 1-10-22).",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Ursynów nie prowadził ani nie prowadzi postępowań w sprawie rozwiązania umowy użytkowania wieczystego dla wskazanych nieruchomości.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

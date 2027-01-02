@@ -21074,7 +21074,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-10",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-812",
-"updated": "2027-01-01T07:14:57",
+"updated": "2027-01-02T10:56:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/zapytanie+812.pdf/86807ddb-3312-3640-eca2-296e730cc9a4?t=1784886369614",
 "pdf_pismo_nazwa": "zapytanie+812.pdf",
@@ -21084,18 +21084,30 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.8,
 "tresc": "Zapytanie\r\n\r\nInterpelacja z dnia: 23.07.2026 21:36\r\nAutor: Jarosław LEWANDOWSKI\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego przedkładam zapytania w następującej\r\nsprawie :\r\n\r\nW związku w coraz częściej pojawiającymi się problemami wynajmu krótkoterminowego proszę o odpowiedź na\r\nnastępujące pytania :\r\n\r\nCzy Zarząd Dzielnicy Wola zamierza wydawać pozwolenia / koncesje na prowadzenie wynajmu\r\nkrótkoterminowego na terenie naszej Dzielnicy ?\r\n\r\nCzy władze naszej Dzielnicy zamierzają w jakiś inny sposób uregulować problem niedogodności dla sąsiadów\r\nzwiązanych z wynajmem krótkoterminowym ?\r\n\r\nCzy Zarząd Dzielnicy Wola bierze pod uwagę możliwość zakazu wynajmu krótkoterminowego na wybranych\r\nobszarach Woli ?\r\n\r\nZ poważaniem\r\n\r\n24.07.2026 | Wygenerowano za pomocą app.esesja.pl",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9ba33b4130c5",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": [],
+"obszary": [
+"Wola"
+],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny pyta, czy Zarząd Dzielnicy Wola zamierza wydawać pozwolenia lub koncesje na prowadzenie wynajmu krótkoterminowego na terenie dzielnicy oraz w jaki sposób władze planują uregulować problemy sąsiedzkie z tym związane. Interesuje go także możliwość wprowadzenia zakazu wynajmu krótkoterminowego na wybranych obszarach.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21107,7 +21119,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-10",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-811",
-"updated": "2027-01-01T07:14:59",
+"updated": "2027-01-02T10:56:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+811.pdf/a8d83d06-d81c-5fda-3b94-132305737fb5?t=1784886492405",
 "pdf_pismo_nazwa": "interpelacja+811.pdf",
@@ -21119,33 +21131,25 @@
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 23.07.2026 14:41\r\nAutor: Mateusz KULIŃSKI\r\n\r\nWarszawa, dnia 23 lipca 2026 r.\r\n\r\nInterpelacja nr 16/2026\r\nRadnego Rady Dzielnicy Wola m.st. Warszawy\r\nw sprawie możliwości ustawienia urzędomatu przy Urzędzie Dzielnicy Wola m.st. Warszawy\r\n\r\nSzanowni Państwo,\r\n\r\ndziałając na podstawie art. 24 ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz.U. z 2025 r.\r\npoz. 1153 z późn. zm.), w związku z ustawą z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy\r\noraz Statutem Dzielnicy Wola m.st. Warszawy, składam niniejszą interpelację.\r\n\r\nJednym z kierunków rozwoju nowoczesnej administracji publicznej jest zwiększanie dostępności usług\r\nświadczonych na rzecz mieszkańców. Urzędomaty umożliwiają odbiór przygotowanych dokumentów\r\nurzędowych przez całą dobę, bez konieczności oczekiwania w kolejce oraz bez ograniczeń wynikających z\r\ngodzin pracy urzędu. Rozwiązanie to stanowi istotne ułatwienie zwłaszcza dla osób aktywnych zawodowo,\r\nktóre nie zawsze mają możliwość osobistego stawienia się w urzędzie w godzinach jego funkcjonowania.\r\n\r\nMając na uwadze liczbę mieszkańców Dzielnicy Wola oraz potrzebę dalszego podnoszenia jakości obsługi\r\ninteresantów, zwracam się z prośbą o udzielenie odpowiedzi na następujące pytania:\r\n\r\n1. Czy Zarząd Dzielnicy Wola analizował możliwość ustawienia urzędomatu przy siedzibie Urzędu Dzielnicy\r\nWola m.st. Warszawy?\r\n\r\n2. Czy istnieją przeszkody organizacyjne, techniczne lub finansowe uniemożliwiające instalację urzędomatu\r\nprzy Urzędzie Dzielnicy Wola? Jeżeli tak, proszę o ich wskazanie.\r\n\r\n3. Czy Zarząd Dzielnicy planuje podjęcie działań zmierzających do uruchomienia urzędomatu przy Urzędzie\r\nDzielnicy Wola? Jeżeli tak, proszę o wskazanie przewidywanego harmonogramu tych działań.\r\n\r\n4. W przypadku braku takich planów, czy Zarząd Dzielnicy rozważy podjęcie działań w tym zakresie?\r\n\r\nUstawienie urzędomatu przy Urzędzie Dzielnicy Wola pozwoliłoby zwiększyć dostępność usług publicznych,\r\nskrócić czas obsługi mieszkańców oraz umożliwić odbiór dokumentów w dogodnym dla nich terminie. Byłoby to\r\nrozwiązanie odpowiadające współczesnym oczekiwaniom mieszkańców wobec administracji samorządowej i\r\nstanowiłoby kolejny krok w kierunku poprawy jakości świadczonych usług publicznych.\r\n\r\nZ poważaniem\r\n\r\nMateusz Kuliński\r\nRadny Rady Dzielnicy Wola m.st. Warszawy\r\n\r\n24.07.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "adres",
+"ulica": "Siedlecka",
+"numer": "11"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "73855c959432",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Wola"
-],
-"obszary": [
-"Wola"
-],
+"msi": [],
+"obszary": [],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny dzielnicy pyta, czy Zarząd Dzielnicy Wola analizował możliwość ustawienia urzędomatu przy Urzędzie Dzielnicy oraz czy istnieją przeszkody organizacyjne, techniczne lub finansowe uniemożliwiające instalację. Pyta także, czy planowane są działania w tym zakresie i jaki byłby ich harmonogram.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wola nie analizował dotychczas możliwości ustawienia urzędomatu przy Urzędzie Dzielnicy. W odpowiedzi na interpelację poinformowano, że sprawa zostanie przekazana do odpowiednich komórek Urzędu m.st. Warszawy w celu oceny możliwości realizacji wniosku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21157,7 +21161,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-03",
 "slug": "pruszczynska-agata-interpelacja-nr-810",
-"updated": "2026-12-20T11:38:35",
+"updated": "2027-01-02T10:56:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+810.pdf/46b38444-8308-0096-b9f2-d694f21105c0?t=1784814206339",
 "pdf_pismo_nazwa": "interpelacja+810.pdf",
@@ -21177,7 +21181,7 @@
 "nazwa": "Park Moczydło"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0d6227d741f1",
 "lokalizacje": [
 {
@@ -21185,7 +21189,7 @@
 "lat": 52.241005,
 "lon": 20.952973,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21197,7 +21201,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni Dzielnicy Wola zwracają się z prośbą o podjęcie działań dotyczących bezpieczeństwa drzewostanu w Parku Moczydło, w szczególności w rejonie stawu oraz miejsc często odwiedzanych przez mieszkańców. Zwracają uwagę na przypadki odłamywania się gałęzi i wyrażają obawy o bezpieczeństwo osób korzystających z parku.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że drzewa w Parku Moczydło objęte są przeglądem zgodnym z obowiązującymi standardami. Przegląd z 2025 roku wykazał drzewa do usunięcia, do dalszych badań oraz do pielęgnacji. W lipcu 2026 roku rozpoczęto wycinkę drzew zagrażających bezpieczeństwu oraz prace pielęgnacyjne. Każde wycięte drzewo zostanie zastąpione nowym nasadzeniem. Planowane są coroczne przeglądy i nasadzenia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21209,7 +21216,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-03",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-810",
-"updated": "2026-12-20T11:38:59",
+"updated": "2027-01-02T10:57:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+810.pdf/46b38444-8308-0096-b9f2-d694f21105c0?t=1784814206339",
 "pdf_pismo_nazwa": "interpelacja+810.pdf",
@@ -21229,7 +21236,7 @@
 "nazwa": "Park Moczydło"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0d6227d741f1",
 "lokalizacje": [
 {
@@ -21237,7 +21244,7 @@
 "lat": 52.241005,
 "lon": 20.952973,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21249,7 +21256,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnioskują o podjęcie działań dotyczących bezpieczeństwa drzewostanu w Parku Moczydło, w szczególności w rejonie stawu i miejsc częstego przebywania mieszkańców. Zwracają uwagę na przypadki odłamywania się gałęzi i wyrażają obawy o bezpieczeństwo użytkowników parku.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy informuje, że drzewa objęte są przeglądem zgodnym z obowiązującymi standardami. Przegląd z 2025 roku wykazał drzewa do usunięcia, do dalszych badań oraz do pielęgnacji. W 2026 roku planowany jest kolejny przegląd. Od czerwca prowadzone są prace pielęgnacyjne i wycinkowe, a każde wycięte drzewo zostanie zastąpione nasadzeniem zastępczym. Corocznie wykonywane są także nowe nasadzenia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21261,7 +21271,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-03",
 "slug": "jankowski-karol-interpelacja-nr-810",
-"updated": "2026-12-20T11:39:15",
+"updated": "2027-01-02T10:57:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+810.pdf/46b38444-8308-0096-b9f2-d694f21105c0?t=1784814206339",
 "pdf_pismo_nazwa": "interpelacja+810.pdf",
@@ -21281,7 +21291,7 @@
 "nazwa": "Park Moczydło"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0d6227d741f1",
 "lokalizacje": [
 {
@@ -21289,7 +21299,7 @@
 "lat": 52.241005,
 "lon": 20.952973,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21301,7 +21311,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Wola pyta o stan drzewostanu w Parku Moczydło, w szczególności w rejonie stawu i miejscach uczęszczanych przez mieszkańców, oraz o plany działań związanych z bezpieczeństwem drzew, w tym przeglądy dendrologiczne, wycinkę zagrożonych drzew, nasadzenia zastępcze i wieloletni plan wymiany drzew.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wola informuje, że drzewa w Parku Moczydło objęte są przeglądem zgodnym z obowiązującymi standardami. Przegląd z 2025 roku wykazał drzewa do usunięcia, do badania oraz do pielęgnacji, a w lipcu 2026 rozpoczęto wycinkę zagrożonych drzew i prace pielęgnacyjne. Każde wycięte drzewo zostanie zastąpione nowym nasadzeniem, a corocznie prowadzone są nasadzenia młodych drzew.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -21313,7 +21326,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-30",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-809",
-"updated": "2027-01-01T07:15:00",
+"updated": "2027-01-02T10:57:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/zapytanie+809.pdf/45c76276-17b4-ecd5-4e96-e6b2916eedaf?t=1784814131914",
 "pdf_pismo_nazwa": "zapytanie+809.pdf",
@@ -21325,33 +21338,28 @@
 "tresc": "Zapytanie\r\n\r\nInterpelacja z dnia: 23.07.2026 00:10\r\nAutor: Jarosław LEWANDOWSKI\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego przedkładam zapytanie w następującej\r\nsprawie :\r\n\r\nW związku z informacją prasową o ponad 20 000 vacatów w oświacie proszę o odpowiedzi na następujące\r\npytania :\r\n\r\nCzy, a jeżeli tak, to ile jest vacatów nauczycielskich w wolskich placówkach oświatowych podlegających\r\nwładzom Dzielnicy Wola ?\r\n\r\nJak to się ma do analogicznych okresów trzech ubiegłych lat ?\r\n\r\nW jaki sposób Urząd Dzielnicy Wola zamierza zlikwidować ten problem w naszej Dzielnicy ?\r\n\r\nZ poważaniem\r\n\r\n23.07.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "abc938df043f",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny pyta o liczbę vacatów nauczycielskich w wolskich placówkach oświatowych podlegających władzom Dzielnicy Wola oraz porównanie tej liczby z analogicznymi okresami trzech ubiegłych lat. Interesuje go także sposób, w jaki Urząd Dzielnicy Wola zamierza rozwiązać ten problem.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21363,7 +21371,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-25",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-808",
-"updated": "2026-12-20T11:39:05",
+"updated": "2027-01-02T10:57:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+808.pdf/e71ddb37-aaf0-1c50-db21-50ee0e916edc?t=1784813099205",
 "pdf_pismo_nazwa": "interpelacja+808.pdf",
@@ -21383,11 +21391,11 @@
 "ulica": "Dzielna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Prosta"
+"rodzaj": "obszar",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e4b8e4a18fc2",
 "lokalizacje": [
 {
@@ -21395,18 +21403,13 @@
 "lat": 52.244678,
 "lon": 20.986821,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Prosta",
-"lat": 52.231286,
-"lon": 20.988439,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -21416,7 +21419,10 @@
 "obszary": [
 "Śródmieście",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny zwraca się o podjęcie działań wobec pojawiających się dzików na terenie Woli, w tym odłowienie zwierząt, zlokalizowanie osób dokarmiających dziki, ustawienie tablic zakazujących ich karmienia oraz rozważenie zakupu płynu odstraszającego do smarowania infrastruktury miejskiej. Prosi także o wywieszenie informacji o konieczności zamykania pojemników na śmieci.",
+"podsumowanie_odpowiedz": "Urząd informuje, że realizowana jest decyzja Prezydenta m.st. Warszawy o odłowie z uśmierceniem do 400 dzików do marca 2027 roku oraz odstrzale redukcyjnym do 100 dzików do grudnia 2026 roku. Do 12 sierpnia 2026 roku zredukowano 242 dziki. Ze względu na obowiązujące rozporządzenie unijne, obecnie nie ma możliwości odłowu z przemieszczaniem. W przypadku bezpośredniego zagrożenia należy kontaktować się z pracownikami terenowymi Lasów Miejskich. Zakaz dokarmiania dzików obowiązuje na terenie całej stolicy, a przypadki należy zgłaszać do Powiatowego Lekarza Weterynarii. Materiały edukacyjne są dostępne na stronie Lasów Miejskich. Stosowanie zapachowych środków odstraszających uznano za mało skuteczne w warunkach miejskich.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21428,7 +21434,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-25",
 "slug": "jankowski-karol-interpelacja-nr-808",
-"updated": "2026-12-20T11:39:21",
+"updated": "2027-01-02T10:57:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+808.pdf/e71ddb37-aaf0-1c50-db21-50ee0e916edc?t=1784813099205",
 "pdf_pismo_nazwa": "interpelacja+808.pdf",
@@ -21448,11 +21454,11 @@
 "ulica": "Dzielna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Prosta"
+"rodzaj": "obszar",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e4b8e4a18fc2",
 "lokalizacje": [
 {
@@ -21460,18 +21466,13 @@
 "lat": 52.244678,
 "lon": 20.986821,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Prosta",
-"lat": 52.231286,
-"lon": 20.988439,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -21481,7 +21482,10 @@
 "obszary": [
 "Śródmieście",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny i radna dzielnicy zwracają się z prośbą o podjęcie działań wobec pojawiających się dzików na terenie Woli, w tym odłowienie zwierząt, zlokalizowanie osób dokarmiających dziki, ustawienie tablic zakazujących karmienia oraz rozważenie zakupu płynu odstraszającego. Proszą także o wywieszenie informacji o konieczności zamykania pojemników na śmieci.",
+"podsumowanie_odpowiedz": "Urząd informuje, że realizowana jest decyzja Prezydenta o odłowie z uśmierceniem do 400 dzików do marca 2027 roku oraz odstrzale redukcyjnym do 100 dzików do grudnia 2026 roku. Do 12 sierpnia 2026 roku zredukowano 242 dziki. Ze względu na obowiązujące przepisy unijne dotyczące afrykańskiego pomoru świń, obecnie nie ma możliwości przemieszczania odłowionych dzików. W przypadku bezpośredniego zagrożenia należy kontaktować się z pracownikami terenowymi Lasów Miejskich. Zakaz dokarmiania dzików obowiązuje na terenie całej stolicy, a przypadki należy zgłaszać do Powiatowego Lekarza Weterynarii. Skuteczność środków odstraszających w warunkach miejskich jest ograniczona.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

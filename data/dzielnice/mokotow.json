@@ -4157,7 +4157,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-31",
 "slug": "mendelewska-sylwia-interpelacja-nr-452",
-"updated": "2026-12-20T11:36:23",
+"updated": "2027-01-02T10:56:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83918244/452+2026-07-24.pdf/5354703b-aad3-fa32-13a7-af23590f63f1?t=1784885691044",
 "pdf_pismo_nazwa": "452+2026-07-24.pdf",
@@ -4178,7 +4178,7 @@
 "ulica": "Marzycieli"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ec5aa48a0de9",
 "lokalizacje": [
 {
@@ -4186,7 +4186,7 @@
 "lat": 52.206823,
 "lon": 21.077511,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4198,7 +4198,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o stan techniczny oraz organizację ruchu na ul. Marzycieli, w tym o formalne przekazanie ulicy przez inwestora, odpowiedzialność za utrzymanie, przeprowadzone oceny stanu technicznego, plany napraw uszkodzeń, ograniczenia parkowania na chodnikach oraz wprowadzenie stałej organizacji ruchu.",
+"podsumowanie_odpowiedz": "Ulica Marzycieli nie została formalnie przejęta przez Zarządcę drogi – za jej utrzymanie odpowiada inwestor (spółka YIT) na podstawie umowy z art. 16 ustawy o drogach publicznych. Inwestor uzupełnia braki formalne w dokumentacji powykonawczej, a w przypadku uszkodzeń zobowiązany jest do ich niezwłocznego usuwania. Zatwierdzony projekt stałej organizacji ruchu przewiduje zakaz zatrzymywania się, a jego wprowadzenie nastąpi po kategoryzacji ulicy do dróg publicznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4210,7 +4213,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "mendelewska-sylwia-interpelacja-nr-451",
-"updated": "2026-12-20T11:36:37",
+"updated": "2027-01-02T10:56:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83918244/451+2026-07-24.pdf/b9abc73b-0d47-b8c4-5c17-8347166b37c5?t=1784885239309",
 "pdf_pismo_nazwa": "451+2026-07-24.pdf",
@@ -4227,19 +4230,20 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n% ul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 02, 22 443 64 03\r\n\r\nadres do korespandencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatQOum.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa, 5,0%. 2026 r.\r\n\r\nZnak sprawy: UD-IV-WOR.0003.105.2026.MKW\r\n(3.ERZ.UD-IV-WIR)\r\n\r\nPani\r\n\r\nź |\r\n| | Radna Dzielnicy Mokotów\r\nw J\r\n\r\nWPŁYNĘŁO DNIA\r\n\r\n|\r\n\r\n| 2026 -08- 0 5 | | Sylwia Mendelewska\r\n|\r\n| m.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 451\r\n\r\nW nawiązaniu do Pani interpelacji w sprawie wykonania oznakowania poziomego na przejściu\r\ndla pieszych na ul. Piniowej, informuję, iż ze względu na konieczność uzyskania informacji\r\nod zewnętrznych podmiotów odpowiedź na ww. interpelację zostanie Pani udzielona w późniejszym\r\n\r\nterminie.\r\n\r\nBURMISTRZ\r\nDZIELNICY MOłĄjTÓW M.S7/ WARSZAWY\r\n\r\nRafat Mastowski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Piniowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Piniowa",
+"ulica2": "Bluszczańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cf416e23397d",
 "lokalizacje": [
 {
-"nazwa": "Piniowa",
-"lat": 52.21054,
-"lon": 21.071027,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Piniowa / Bluszczańska",
+"lat": 52.209403,
+"lon": 21.07114,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4251,7 +4255,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Mokotów wnioskuje o wykonanie oznakowania poziomego na przejściu dla pieszych przy skrzyżowaniu ul. Piniowej z ul. Bluszczańską, wskazując na brak widoczności i konieczność poprawy bezpieczeństwa uczestników ruchu drogowego.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Mokotów informuje, że ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów odpowiedź na interpelację zostanie udzielona w późniejszym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4263,7 +4270,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-13",
 "slug": "mendelewska-sylwia-interpelacja-nr-450",
-"updated": "2026-12-20T11:36:54",
+"updated": "2027-01-02T10:56:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83918244/450+2026-07-24.pdf/e7e33bb4-ecf2-5db8-da73-d0c2d6ac4937?t=1784882749436",
 "pdf_pismo_nazwa": "450+2026-07-24.pdf",
@@ -4282,9 +4289,19 @@
 {
 "rodzaj": "ulica",
 "ulica": "Antoniewska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Antoniewska",
+"ulica2": "Kaloryczna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Antoniewska",
+"ulica2": "Wolicka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3ccc81b1edd2",
 "lokalizacje": [
 {
@@ -4292,7 +4309,14 @@
 "lat": 52.198779,
 "lon": 21.081148,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Antoniewska / Wolicka",
+"lat": 52.203277,
+"lon": 21.074724,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4304,7 +4328,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o działania podejmowane w celu zapewnienia bezpieczeństwa mieszkańców ul. Antoniewskiej podczas prowadzonych inwestycji deweloperskich, w tym o ograniczenie zapylenia, hałasu, drgań oraz zagrożeń dla pieszych i mienia.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów odpowiedź na interpelację zostanie udzielona w późniejszym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

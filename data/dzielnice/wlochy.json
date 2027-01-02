@@ -5406,7 +5406,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "hausman-michal-interpelacja-nr-427",
-"updated": "2026-12-20T11:39:34",
+"updated": "2027-01-02T10:57:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+427.pdf/ee09c734-293e-baf8-9925-208a66ef1de0?t=1785154781172",
 "pdf_pismo_nazwa": "int+BIP+427.pdf",
@@ -5423,11 +5423,17 @@
 "tresc_odpowiedzi": "Aleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nże Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nWarszawa, -tierpnia 2026 r.\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.94.2026.JSZ\r\n\r\nPan\r\nWydzie JiQć Michał Hausman\r\ndata ono Radny Dzielnicy Włochy\r\n| wplywu | * R -08- 10 m.st. Warszawy\r\n| SRZZNNĘ\r\n\r\n|\r\n PodpSprawie:-UD-XV--WOR.0003.94.2026.SSA - BIP 427\r\n\r\nodpowiadając na Pana interpelację z 22 lipca 2026 r. dotyczącą usunięcia kontenerów na odzież\r\n\r\nw rejonie ronda przy ul. Wschodu Słońca oraz zagrożenia bezpieczeństwa ruchu drogowego\r\ninformuję, że po wcześniejszych kontrolach oraz po ostatniej kontroli w terenie 6 sierpnia 2026 r. nie\r\nma możliwości ustalenia właściciela kontenera.\r\n\r\nPojemniki na odzież używaną nie można traktować jako odpad i dlatego nie można ich usunąć. Należy\r\npamiętać, że są własnością osób prywatnych. Można je usunąć jedynie w drodze decyzji\r\nadministracyjnej dotyczącej bezprawnego zajęcia pasa drogowego.\r\n\r\nPrzestrzeń pasa drogowego jest terenem zarezerwowanym pod funkcje komunikacyjne w związku\r\nz czym obowiązują dla niego zapisy Ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz.U.2024\r\nr. poz. 320) z art. 40 ust. 12, zgodnie z ww. Ustawą za zajęcie pasa drogowego:\r\n\r\n1) bez zezwolenia zarządcy drogi lub bez zawarcia umowy, o której mowa w art. 22 ust. 2, 2a lub 26,\r\n\r\n2) z przekroczeniem terminu zajęcia określonego w zezwoleniu zarządcy drogi lub w umowie, o której\r\nmowa w art. 22 ust. 2, 2a lub 2c,\r\n\r\n3) o powierzchni większej niż określona w zezwoleniu zarządcy drogi lub w umowie, o której mowa\r\nw art. 22 ust. 2, 2a lub 2c - zarządca drogi wymierza, w drodze decyzji administracyjnej, karę\r\npieniężną w wysokości 10-krotności opłaty ustalanej zgodnie z ust. 4-6.\r\n\r\nW związku z brakiem możliwości ustalenia właściciela kontenera na odzież zarządca drogi nie może\r\nwystawić decyzji administracyjnej ani wymierzyć kary pieniężnej.\r\n\r\nwz. BURMISTRZĄ\r\n\r\nZastępca Bur iistrzą\r\n\r\nDzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Wschodu Słońca"
+"rodzaj": "skrzyzowanie",
+"ulica": "Wschodu Słońca",
+"ulica2": "rondo"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Wschodu Słońca",
+"nazwa": "przedszkole"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "aa69100e43f7",
 "lokalizacje": [
 {
@@ -5435,7 +5441,7 @@
 "lat": 52.200287,
 "lon": 20.940761,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5447,7 +5453,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o interwencję w sprawie kontenerów na odzież ustawionych w rejonie ronda przy ul. Wschodu Słońca, które ograniczają widoczność i zagrażają bezpieczeństwu ruchu drogowego, w tym pieszych i rowerzystów. Wnioskuje o sprawdzenie legalności ich lokalizacji, natychmiastowe usunięcie oraz wypracowanie mechanizmu zapobiegającego ponownemu stawianiu kontenerów w niebezpiecznych miejscach.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że po kontroli w terenie nie udało się ustalić właściciela kontenerów, które nie mogą być uznane za odpady. Usunięcie jest możliwe jedynie w drodze decyzji administracyjnej dotyczącej bezprawnego zajęcia pasa drogowego, co wymaga identyfikacji podmiotu. Brak możliwości ustalenia właściciela uniemożliwia podjęcie dalszych działań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -14473,7 +14473,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-10",
 "slug": "szyszko-karol-interpelacja-nr-198",
-"updated": "2026-12-20T11:37:20",
+"updated": "2027-01-02T10:57:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/0/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C.pdf/233ecbb9-53c7-311b-8a71-cc87512dba16?t=1786353724570",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,.pdf",
@@ -14494,9 +14494,14 @@
 "rodzaj": "adres",
 "ulica": "Łochowska",
 "numer": "41"
+},
+{
+"rodzaj": "adres",
+"ulica": "Łochowska",
+"numer": "43"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "df8b61fca171",
 "lokalizacje": [
 {
@@ -14504,7 +14509,7 @@
 "lat": 52.259822,
 "lon": 21.05622,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14516,7 +14521,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ wnioskuje o pilną interwencję w sprawie naprawy zdewastowanego ogrodzenia trawnika na podwórku przy nieruchomościach przy ulicy Łochowskiej 41 i 43.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Praga-Północ informuje, że ogrodzenie zieleńca zostało naprawione.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14528,7 +14536,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-04",
 "slug": "szyszko-karol-interpelacja-nr-197",
-"updated": "2026-12-20T11:38:13",
+"updated": "2027-01-02T10:57:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2814%29.pdf/95b7366b-60b0-21eb-627a-ade5d676b305?t=1784807004790",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(14).pdf",
@@ -14551,7 +14559,7 @@
 "numer": "41"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "348a00644518",
 "lokalizacje": [
 {
@@ -14559,7 +14567,7 @@
 "lat": 52.259822,
 "lon": 21.05622,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14571,7 +14579,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o stan altany śmietnikowej przy ul. Łochowskiej 41, która generuje uciążliwości zapachowe i sanitarne. Interesuje się, do kogo należy altana, które nieruchomości z niej korzystają oraz jakie podjęto działania w zakresie jej utrzymania i modernizacji.",
+"podsumowanie_odpowiedz": "Urzędnik wyjaśnia, że altana należy do m.st. Warszawy i korzystają z niej mieszkańcy budynków komunalnych oraz wspólnot mieszkaniowych z okolicznych ulic. Został sporządzony harmonogram sprzątania, a w lipcu br. porządek został przywrócony po interwencji. Obecnie trwają prace nad dokumentacją nowej altany, której realizacja przewidziana jest do końca 2026 roku. Dodatkowo informuje o harmonogramie wywozu odpadów wielkogabarytowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14583,7 +14594,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-24",
 "slug": "szyszko-karol-interpelacja-nr-196",
-"updated": "2026-12-20T11:38:25",
+"updated": "2027-01-02T10:58:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2813%29.pdf/83829d18-0e84-5537-a45e-dd1b3ababe3a?t=1784806915550",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(13).pdf",
@@ -14603,9 +14614,24 @@
 {
 "rodzaj": "ulica",
 "ulica": "Białostocka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Białostocka",
+"ulica2": "Markowska"
+},
+{
+"rodzaj": "adres",
+"ulica": "Białostocka",
+"numer": "22"
+},
+{
+"rodzaj": "adres",
+"ulica": "Plac Konesera",
+"numer": "7"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "94ba1850cd4d",
 "lokalizacje": [
 {
@@ -14613,7 +14639,28 @@
 "lat": 52.25581,
 "lon": 21.042077,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Białostocka / Markowska",
+"lat": 52.255556,
+"lon": 21.041359,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Białostocka 22",
+"lat": 52.254855,
+"lon": 21.040065,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Plac Konesera 7",
+"lat": 52.256036,
+"lon": 21.043301,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14625,7 +14672,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o przyczynę zalegania kilkunastu kontenerów na śmieci na ul. Białostockiej, ich dysponentów oraz zgodę na zajęcie pasa drogowego i terenu zieleni. Wnioskuje o zabezpieczenie chodnika i trawnika oraz rekultywację, a także o zobligowanie zarządców nieruchomości do przestrzegania prawa.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Praga-Północ informuje, że Wydział Infrastruktury wystąpił do zarządców nieruchomości o podjęcie działań mających na celu wyeliminowanie nieprawidłowości oraz niedopuszczenie do zajmowania terenu zieleni i chodnika przez kontenery. Zlecono także odtworzenie terenów zieleni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

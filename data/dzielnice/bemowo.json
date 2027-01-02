@@ -9838,7 +9838,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-15",
 "slug": "oborski-jaroslaw-interpelacja-nr-982",
-"updated": "2026-12-20T11:35:34",
+"updated": "2027-01-02T10:56:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+982.pdf/a68a9f8e-17aa-3961-e61b-2c34a24f031d?t=1785399264467",
 "pdf_pismo_nazwa": "Interpelacja+982.pdf",
@@ -9856,30 +9856,69 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Lazurowa"
+"ulica": "S8"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Chrzanów"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Konotopa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Łazurowej"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4c68b2ae0d61",
 "lokalizacje": [
+{
+"nazwa": "Chrzanowska",
+"lat": 52.218204,
+"lon": 20.898029,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Konotopska",
+"lat": 52.206902,
+"lon": 20.867316,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Lazurowa",
 "lat": 52.232267,
 "lon": 20.896693,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): S8"
+],
+"dzielnice_tekst": [
+"Bemowo"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo"
+"Bemowo",
+"Ursus"
 ],
 "obszary": [
-"Bemowo"
-]
+"Bemowo",
+"Ursus"
+],
+"podsumowanie_pismo": "Radny pyta o aktualny stan budowy ekranów akustycznych oddzielających Chrzanów od trasy S8 na odcinku od węzła Konotopa do ul. Lazurowej oraz o przewidywany termin ich instalacji.",
+"podsumowanie_odpowiedz": "Została przesłana do Generalnej Dyrekcji Dróg Krajowych i Autostrad w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9891,7 +9930,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-24",
 "slug": "oborski-jaroslaw-interpelacja-nr-981",
-"updated": "2026-12-20T11:36:04",
+"updated": "2027-01-02T10:56:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+981+%281%29.pdf/6720ce96-9989-91e4-c1db-c94e7c4497ce?t=1785398927060",
 "pdf_pismo_nazwa": "Interpelacja+981+(1).pdf",
@@ -9909,10 +9948,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Jana Heweliusza"
+"ulica": "Heweliusza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "18c36d3bd829",
 "lokalizacje": [
 {
@@ -9920,7 +9959,7 @@
 "lat": 52.226413,
 "lon": 20.882193,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9932,7 +9971,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o przeprowadzenie intensywnych sadzeń drzew i krzewów na ulicy Heweliusza, wskazując na niewystarczające obecne zazielenienie.",
+"podsumowanie_odpowiedz": "Urzad informuje, że ulica Heweliusza nie została jeszcze przejęta w utrzymanie przez Wydział Inwestycji dla Dzielnicy Bemowo, dlatego nie są obecnie planowane nowe nasadzenia drzew i krzewów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
