@@ -6069,7 +6069,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-28",
 "slug": "hausman-michal-interpelacja-nr-417",
-"updated": "2026-12-20T12:38:16",
+"updated": "2027-01-02T11:19:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+417.pdf/00831956-498b-d660-65b6-197d3dbcbbcb?t=1782891878726",
 "pdf_pismo_nazwa": "int+BIP+417.pdf",
@@ -6086,42 +6086,34 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nAleja Krakowska 257, 02-1 33 Warszawa. tel. 22443 42 00,faks 2244342 03\r\nwlochy.sekretariatQ©um.wa rszawa.pl. um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, ) lipca 2026 r.\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.87.2026.JSZ (2 Ą- u)\r\nQ\r\n\r\nPani\r\n\r\nKatarzyna Strzegowska\r\n\r\nDyrektor Zarządu Transportu Miejskiego\r\nw Warszawie\r\n\r\nw sprawie: UD-XVI-WOR.0003.84.2026.ACY - BIP 417\r\n\r\nw załączeniu przekazuję interpelację z 23 czerwca 2026 r., złożoną przez Pana Michała Hausmana\r\n\r\nradnego Dzielnicy Włochy m.st. Warszawy w sprawie utrzymania kursowania linii 414 w okresie\r\nwakacyjnym.\r\n\r\nZgodnie z $ 18 Zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy\r\n\r\ni radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi (ze zm.) proszę\r\n\r\no przekazanie informacji niezbędnych do udzielenia odpowiedzi na interpelację radnego Dzielnicy\r\nWłochy m.st. Warszawy w wersji edytowalnej na adres e-mail:\r\n\r\nwlochy.sekretariat© um.warszawa.pl oraz papierowej) w terminie do 13 lipca 2026 r.\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Michał Hausman\r\nRadny Dzielnicy Włochy\r\nm.st. Warszawy | WIEZA\r\n2. Pani Halina Berłowska |\r\nPrzewodnicząca r EE\r\nRady Dzielnicy Włochy |\r\nm.st. Warszawy | |",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Krakowska",
-"numer": "257"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Instalatorów"
 },
 {
+"rodzaj": "obszar",
+"nazwa": "Raków"
+},
+{
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"nazwa": "pętla Szczęśliwice"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "214449d7448e",
 "lokalizacje": [
-{
-"nazwa": "Aleja Krakowska 257",
-"lat": 52.192292,
-"lon": 20.959289,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Instalatorów",
 "lat": 52.198818,
 "lon": 20.955762,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
+"nazwa": "Szczęśliwice",
+"lat": 52.207981,
+"lon": 20.963686,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6129,13 +6121,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer",
-"Włochy"
+"Ochota"
 ],
 "obszary": [
-"Wawer",
-"Włochy"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radny Dzielnicy wnioskuje o podjęcie działań w celu utrzymania pełnej trasy linii 414 do przystanku Instalatorów w okresie wakacyjnym, z częstotliwością kursowania co 20 minut. Zwraca uwagę na potrzebę zapewnienia mieszkańcom osiedla Raków stabilnego połączenia komunikacyjnego w sezonie letnim.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazał interpelację do Dyrektora Zarządu Transportu Miejskiego w celu uzyskania odpowiedzi w terminie do 13 lipca 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -8098,7 +8098,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "waszczak-marek-interpelacja-nr-740",
-"updated": "2026-12-20T12:39:35",
+"updated": "2027-01-02T11:19:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_740.pdf/cf332a40-6b4b-f118-104e-114a3ee2a70c?t=1784886563373",
 "pdf_pismo_nazwa": "inter_nr_740.pdf",
@@ -8115,31 +8115,20 @@
 "tresc_odpowiedzi": "+\r\n\r\nLWY\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\nWarszawa, 16 lipca 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.152.2026.2MA\r\n\r\nPan\r\nMarek Waszczak\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 740.\r\n\r\nSzanowny Panie Radny,\r\n\r\nzałączam pismo Zakładu Gospodarowania Nieruchomości w Dzielnicy Targówek m.st. Warszawy —\r\n\r\nodpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wokQ©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
 "rodzaj": "adres",
 "ulica": "Odrowąża",
 "numer": "23"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a70438ceae7c",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Odrowąża",
 "lat": 52.268292,
 "lon": 21.038357,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8147,13 +8136,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Targówek",
-"Wawer"
+"Targówek"
 ],
 "obszary": [
-"Targówek",
-"Wawer"
-]
+"Targówek"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o możliwość montażu barier ochronnych lub gęstych nasadzeń zieleni izolacyjnej wokół placu zabaw przy ul. Odrowąża 23, aby zwiększyć bezpieczeństwo dzieci i ograniczyć hałas z ulicy. Pyta również o plany podwyższenia ogrodzenia placu do co najmniej 180 cm oraz o inne rozwiązania techniczne w tym zakresie.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazuje sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie w tej sprawie. Szczegółowa odpowiedź zostanie udzielona przez Wydział Organizacji i Kadr dla Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

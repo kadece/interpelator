@@ -10661,7 +10661,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "sosnowski-andrzej-interpelacja-nr-969",
-"updated": "2026-12-20T12:34:27",
+"updated": "2027-01-02T11:19:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+969.pdf/c5080eed-9aaa-329e-6336-286d17582268?t=1783320904309",
 "pdf_pismo_nazwa": "Interpelacja+969.pdf",
@@ -10679,10 +10679,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Kazimierza Deyny",
+"numer": "7",
 "nazwa": "Szkoła Podstawowa nr 407"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7c6f9251d23e",
 "lokalizacje": [
 {
@@ -10690,7 +10692,7 @@
 "lat": 52.226045,
 "lon": 20.88278,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10702,7 +10704,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny pyta o sytuację organizacyjną i kadrową w Szkole Podstawowej nr 407, w tym o ewentualne zmiany kadrowe w klasach I-II, liczbę nauczycieli, których nie przedłużono zatrudnienia, zakres rekrutacji na nowe stanowiska oraz plany dotyczące liczby oddziałów klas pierwszych od września 2026 roku.",
+"podsumowanie_odpowiedz": "Z informacji dyrektorki szkoły wynika, że w klasie pierwszej wystąpiły trudności w pracy opiekuńczo-wychowawczej w świetlicy, co doprowadziło do nieobecności nauczycielki i odejścia wychowawcy klasy. Dyrektorka nie przedłużyła umów o pracę 9 nauczycielom, w tym 4 początkującym w pełnym wymiarze, 2 mianowanym i dyplomowanym w niepełnym wymiarze oraz 3 początkującym w niepełnym wymiarze. Obecnie prowadzona jest rekrutacja na stanowiska wychowawców świetlicy, nauczyciela współorganizującego proces kształcenia oraz edukacji wczesnoszkolnej. Szkoła planuje utworzyć 6 oddziałów klas pierwszych, z możliwością zwiększenia liczby w związku z napływem nowych podań. Na dzień dzisiejszy planuje przyjąć około 135 uczniów, co odpowiada możliwościom organizacyjnym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10714,7 +10719,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-30",
 "slug": "oborski-jaroslaw-interpelacja-nr-968",
-"updated": "2026-12-20T12:37:15",
+"updated": "2027-01-02T11:19:29+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+968.pdf/eac99e37-1a92-c716-7feb-46034fa3d217?t=1783319208843",
 "pdf_pismo_nazwa": "Interpelacja+968.pdf",
@@ -10734,13 +10739,9 @@
 "rodzaj": "adres",
 "ulica": "Puszczy Solskiej",
 "numer": "6"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0b961048bead",
 "lokalizacje": [
 {
@@ -10748,14 +10749,7 @@
 "lat": 52.22784,
 "lon": 20.908626,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10763,13 +10757,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
-"Śródmieście"
+"Bemowo"
 ],
 "obszary": [
-"Bemowo",
-"Śródmieście"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o podjęcie działań wobec osób bezdomnych przebywających na podwórku przy ul. Puszczy Solskiej 6, które utrudniają korzystanie z nieruchomości przez mieszkańców.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że udzielenie odpowiedzi wymaga pozyskania dodatkowych informacji od właściwych służb i jednostek, a następnie niezwłocznie udzieli szczegółowej odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10781,7 +10776,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-07",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-967",
-"updated": "2026-12-20T12:40:18",
+"updated": "2027-01-02T11:19:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+967.pdf/ec9d8bdb-a324-014d-e748-ffe68c3e62f2?t=1783085003650",
 "pdf_pismo_nazwa": "Interpelacja+967.pdf",
@@ -10798,8 +10793,17 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQ©um.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nWarszawa, /5,0f. LOJE\r\nZnak sprawy: UD-I-WOR.0003.208.2026.MPE\r\n(4.KKA)\r\n\r\nPan\r\n\r\nURZĄD e\r\n\r\nD DZIELNICY BEMO'ę0\r\nWYDZIAŁ OBSŁUG! RAD i\r\nDLA DZIELNICY BEMOWO\r\n\r\n, NE - 5\r\nTA STOŁECZNEGO WARSZAWY hi kolo Meola LNY k, Mikołaj Ojrzanowski\r\n\r\nRadny Dzielnicy Bemowo\r\n\r\nWpłynęło\r\n\r\nPRZEWODNICZĄCY RADY m.st. Warszawy\r\n\r\n2026 -07- 15 | -2- DZIELNICY BEMQWO M.ST. WARSZAWY 7a pośrednictwem\r\n\r\nPrzewodniczącego Rady\r\n\r\nDzielnicy Bemowo\r\nJarosław Dąbrowski m.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 967 2026 -07- 1\r\n\r\n2 Bam Utd Kg\r\n\r\nw odpowiedzi na interpelację nr 967 w sprawie planowanego przystanku kolejowego Ulrychów\r\ninformuję, że została ona przekazana do PKP Polskich Linii Kolejowych S.A. w celu uzyskania\r\ninformacji w przedmiotowej sprawie. Po otrzymaniu niezbędnych danych niezwłocznie udzielę Panu\r\n\r\nszczegółowej odpowiedzi.\r\n\r\nOsoba do kontaktu: Karolina Kaczyńska, e-mail: kkaczynskaQ©um.warszawa.pl, telefon: 22 44 37 653,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nRAJISTRZA\r\n\r\nI. WARSZAWY\r\n\r\nDo wiadomości:\r\n1. Wydział Organizacyjny Urzędu i Funduszy Europejskich dla Dzielnicy Bemowo\r\n\r\nm.st. Warszawy.",
 "lok_wzmianki": [
 {
+"rodzaj": "obiekt",
+"ulica": "Górczewska",
+"nazwa": "przystanek kolejowy Ulrychów"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Górczewska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Grodkowska"
 },
 {
 "rodzaj": "adres",
@@ -10811,29 +10815,43 @@
 "ulica": "Połczyńska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c7a93d3ed386",
 "lokalizacje": [
+{
+"nazwa": "Ulrychów",
+"lat": 52.240331,
+"lon": 20.929865,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Górczewska",
 "lat": 52.240179,
 "lon": 20.933356,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Grodkowska",
+"lat": 52.241352,
+"lon": 20.924721,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Grodkowska 2",
 "lat": 52.241957,
 "lon": 20.924956,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Połczyńska",
 "lat": 52.216974,
 "lon": 20.901026,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10841,11 +10859,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo"
+"Bemowo",
+"Wola"
 ],
 "obszary": [
-"Bemowo"
-]
+"Bemowo",
+"Wola"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca się o udostępnienie informacji od PKP PLK S.A. dotyczących planowanej inwestycji budowy przystanku kolejowego Ulrychów, w tym harmonogramu realizacji, wstępnego projektu oraz zakresu infrastruktury pasażerskiej. Pyta także o ewentualne budowę ekranów akustycznych w rejonie projektowanej stacji oraz o rozważenie lokalizacji przystanku w rejonie ul. Połczyńskiej i parkingu P+R Połczyńska.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że interpelacja została przekazana do PKP Polskich Linii Kolejowych S.A. w celu uzyskania niezbędnych informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10857,7 +10880,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-966",
-"updated": "2026-12-20T12:40:32",
+"updated": "2027-01-02T11:20:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+966.pdf/546454d2-ffef-26d4-bf32-1b95c4554735?t=1783084648828",
 "pdf_pismo_nazwa": "Interpelacja+966.pdf",
@@ -10874,31 +10897,40 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nfe Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 2026 1T- 1 6\r\n\r\nZnak sprawy: UD-I-WOR.0003.207.2026.MPE\r\n\r\nWpiynęio\r\n\r\n(..AKR.UD--WID)\r\nPan\r\np — 7 „2026 -07- 2 Mikołaj Ojrzanowski\r\n| kolo (0 I(ZQUOŁ) 4, __ Radny Dzielnicy Bemowo\r\n| m.st. Warszawy\r\n\r\n; za pośrednictwem\r\nPoraj yi Te ry r\r\nUŻb uf” 10 \"e ZEWODNICZĄCY RADY Przewodniczącego Rady\r\n\r\nDZIELNKCY BEMOWO M.ST. WARSZAWY Dzielnicy Bemowo\r\nm.st. Warszawy\r\n\r\nDotyczy: zapytania nr 966\r\n\r\nw odpowiedzi na zapytanie nr 966 w sprawie budowy fragmentu drogi 16KD-L na Chrzanowie\r\ninformuję, że 26 maja 2026 r. została zawarta umowa nr BEM-WID/5/2026 na budowę brakującego\r\nfragmentu drogi oznaczonej w MPZP Chrzanów symbolem 16KD-L. Zgodnie z zapisami umowy, w celu\r\nrealizacji dokumentacji projektowej zostało udzielone pełnomocnictwo dalsze dla jednostki\r\n\r\nprojektowej działającej w imieniu Inwestora/Miasta. Terminy realizacji zostaty określone\r\n\r\nw paragrafie 7 umowy w sposób następujący, cyt.:\r\n„Terminy realizacji\r\n1. Strony ustalają następujące terminy realizacji budowy Drogi, w tym kanału technologicznego:\r\n\r\n1) przekazanie Miastu przez Inwestorów kompletu dokumentów, niezbędnych do wystąpienia\r\nprzez Miasto z wnioskiem o wydanie Decyzji ZRID najpóźniej w terminie 12 miesięcy od dnia\r\n\r\npodpisania niniejszej Umowy;\r\n\r\n2) rozpoczęcie budowy Drogi — w terminie do 12 (dwunastu) miesięcy po uzyskaniu ostatecznej\r\nlub natychmiast wykonalnej Decyzji ZRID i protokolarnym przekazaniu Inwestorom przez\r\nMiasto Nieruchomości Przeznaczonych Pod Drogę oraz Nieruchomości Miasta\r\nPrzeznaczonych Pod Drogę, celem wykonania robót budowlanych;\r\n\r\n3) zakończenie budowy Drogi (robót) - w terminie 12 miesięcy od dnia rozpoczęcia prac\r\n\r\nbudowlanych;\r\n\n\n4) podpisanie protokołu końcowego odbioru technicznego Drogi i kanału technologicznego,\r\na następnie protokołu przejęcia Drogi do eksploatacji nastąpi po prawidłowym wykonaniu\r\nzobowiązań wynikających z Umowy, w tym dostarczeniu kompletnej dokumentacji\r\n\r\npowykonawczej, wymienionej w 8 2 ust. 1 pkt 16) Umowy.”\r\n\r\nOsoba do kontaktu: Agnieszka Krysiak, akrysiakQum.warszawa.pl, telefon: 22 443 7666,\r\nWydział Inwestycji dla Dzielnicy Bemowo, Bemowo.WIDQ©um.warszawa.pl\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nRAZEM\r\n\r\nZASTĘP/A BURMISTRZ\r\nEP/ USTRZA\r\nDZIELNICY BER M] ST. WARSZAWY",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "obszar",
+"nazwa": "Chrzanów"
+},
+{
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bdca2beced85",
 "lokalizacje": [
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Chrzanów",
+"lat": 52.224299,
+"lon": 20.885635,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bemowo"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście"
+"Bemowo"
 ],
 "obszary": [
-"Śródmieście"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny pyta o etap procedury uzgadniania umowy dotyczącej budowy odcinka drogi 16 KD-L na Chrzanowie oraz przewidywane terminy rozpoczęcia i zakończenia inwestycji.",
+"podsumowanie_odpowiedz": "26 maja 2026 r. została zawarta umowa nr BEM-WID/5/2026 na budowę drogi. Rozpoczęcie budowy przewidziano w terminie do 12 miesięcy po uzyskaniu Decyzji ZRID, zakończenie – w ciągu 12 miesięcy od rozpoczęcia prac.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

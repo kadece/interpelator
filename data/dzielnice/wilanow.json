@@ -3064,7 +3064,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-13",
 "slug": "grupa-radnych-interpelacja-nr-398",
-"updated": "2026-12-20T12:38:51",
+"updated": "2027-01-02T11:19:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+398.pdf/4ac914ea-be13-bff0-8e2a-6eba510e9f4e?t=1782814305653",
 "pdf_pismo_nazwa": "Interpelacja+398.pdf",
@@ -3081,52 +3081,21 @@
 "tresc_odpowiedzi": "std\r\n\r\n%e Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22 443 50 03,faks 22 443 50 04\r\nwilanow.sekretariatQaum.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 10 lipca 2026 roku\r\nUD-XV-WOR-0003.75.2026.RGO\r\n( Z.MWA.UD-XV-WBK)\r\nPani\r\nEwa Puchalska\r\nRadna Dzielnicy Wilanów m.st. Warszawy\r\n\r\nPani\r\n\r\nUrszula Włodarska-Sęk\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY - . . -\r\nURZĄD DZIELNICY WILANÓW Radna Dzielnicy Wilanów m.st. Warszawy\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\nPan\r\n13 -0/- 2026 Przemysław Szymański\r\nWPŁYNĘŁO Radny Dzielnicy Wilanów m.st. Warszawy\r\n[> ZEECNA\r\nPOdDIS .......oonoaaanaanaoneanacn sani ane naae WO Pan\r\n\r\nHubert Królak\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 398 Radnych Dzielnicy Wilanów\r\n\r\nOdpowiadając na interpelację Nr 398 z 29 czerwca 2026 roku, data wpływu 30 czerwca 2026 roku,\r\ninformuję, iż zgodnie z wystąpieniami Komendy Rejonowej Policji Warszawa II, Dzielnica Wilanów\r\nprzeznaczyła w tym roku środki dła Komisariatu Policji Warszawa Wilanów w wysokości:\r\n\r\n1. 170.000 zł z przeznaczeniem na zakup dwóch samochodów osobowych nieoznakowanych,\r\n\r\n2. 120.000 zł z przeznaczeniem na zakup dwóch quadów,\r\n\r\n3. 25.000 zł z przeznaczeniem na nagrody dla funkcjonariuszy Komisariatu Policji Warszawa\r\n\r\nWilanów.\r\n\r\nZakup wnioskowanego przez Państwa bezzałogowego statku powietrznego (drona), na potrzeby ww.\r\nKomisariatu, w chwili obecnej byłby sprzętem niewykorzystywanym przez funkcjonariuszy ponieważ\r\n\r\nKomisariat nie ma pracowników posiadających certyfikaty do obsługi drona.\r\n\r\nUrząd Dzielnicy został poinformowany o fakcie zgłoszenia na szkolenie certyfikowane policjantów\r\nGarnizonu Stołecznego organizowane przez Komendę Główną. Termin szkoleń nie został jeszcze\r\n\r\nwyznaczony.\r\n\r\nA BURMISTRZA\r\nCY WILANOJW\r\nWARSZAWY\r\n\r\nArtur Buczyński",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "4"
-},
-{
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "2"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Willowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "29"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wilanów"
+"ulica": "Wilanowska",
+"numer": "2",
+"nazwa": "Komisariat Policji Warszawa Wilanów KRP II"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e9605e624eb9",
 "lokalizacje": [
 {
-"nazwa": "Franciszka Klimczaka 4",
-"lat": 52.164505,
-"lon": 21.081641,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Franciszka Klimczaka 2",
-"lat": 52.164609,
-"lon": 21.082653,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Komisariat Policji Warszawa Wilanów",
+"lat": 52.179881,
+"lon": 21.06669,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3134,11 +3103,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wilanów"
+"Mokotów"
 ],
 "obszary": [
-"Wilanów"
-]
+"Mokotów"
+],
+"podsumowanie_pismo": "Radni wnioskują o rozważenie zakupu bezzałogowego statku powietrznego (drona) wraz z wyposażeniem oraz sfinansowanie szkolenia dla co najmniej dwóch funkcjonariuszy Komisariatu Policji Warszawa Wilanów KRP II. Urządzenie miałoby wspierać działania prewencyjne i interwencyjne, w tym monitorowanie ucieczek pojazdami elektrycznymi, identyfikację zagrożeń oraz dokumentowanie zdarzeń.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy poinformował, że w bieżącym roku przeznaczono środki na zakup dwóch samochodów, dwóch quadów oraz nagrody dla funkcjonariuszy Komisariatu Policji Warszawa Wilanów. Zakup drona nie został uwzględniony, gdyż komisariat nie posiada pracowników z certyfikatami do jego obsługi. Urząd został poinformowany o planowanych szkoleniach certyfikowanych dla policjantów, których termin nie został jeszcze wyznaczony.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3150,7 +3122,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-03",
 "slug": "wlodarska-sek-urszula-interpelacja-nr-397",
-"updated": "2026-12-20T12:33:55",
+"updated": "2027-01-02T11:19:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+397.pdf/25197686-275e-77ba-b18f-3c50a0b1ac21?t=1782811426766",
 "pdf_pismo_nazwa": "Interpelacja+397.pdf",
@@ -3167,62 +3139,61 @@
 "tresc_odpowiedzi": "no 4\r\n\r\n%e Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22 443 50 03,faks 22 443 50 04\r\nwilanow.sekretariatQOum.warszawa.pi, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nZnak sprawy: UD-XV-WOR.0003.74.2026.INO0\r\n(A mt UD=XR- H m)\r\n\r\nPani Urszula Włodarska - Sęk\r\nRadna Dzielnicy Wilanów m.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 397 w sprawie iluminacji świątecznych na terenie Dzielnicy Wilanów m.st.\r\nWarszawy\r\n\r\nw odpowiedzi na interpelację nr 397 z dnia 30 czerwca 2026 r., informuję, że rozmieszczenie dekoracji\r\nświątecznych stanowi istotny element kształtowania estetyki przestrzeni publicznej oraz wpływa na\r\n\r\npoczucie komfortu i zadowolenia mieszkańców.\r\n\r\nPrzy planowaniu organizacji iluminacji świątecznych w kolejnych latach analizowana będzie możliwość\r\nzwiększenia liczby dekoracji oraz bardziej równomiernego rozmieszczenia elementów iluminacji na\r\nterenie całej Dzielnicy Wilanów. Działania te będą realizowane z uwzględnieniem dostępnych środków\r\nfinansowych, a także uwarunkowań technicznych i organizacyjnych związanych z montażem oraz\r\n\r\neksploatacją dekoracji.\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZĄ\r\nWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndła DZIELNICY WILANÓW\r\n\r\n0 3 -07- 2026\r\n\r\nWPŁYNĘŁO\r\n\r\nArtur Buczyński",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "4"
+"rodzaj": "obszar",
+"nazwa": "Miasteczko Wilanów"
 },
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "2"
+"rodzaj": "obszar",
+"nazwa": "Zawady"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Aleja Wilanowska"
+"rodzaj": "obszar",
+"nazwa": "Powsin"
 },
 {
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "29"
+"rodzaj": "obszar",
+"nazwa": "Wilanów Wysoki"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wilanów"
+"rodzaj": "obszar",
+"nazwa": "Kępa Zawadowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "393c96184174",
 "lokalizacje": [
 {
-"nazwa": "Franciszka Klimczaka 4",
-"lat": 52.164505,
-"lon": 21.081641,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Zawady",
+"lat": 52.173515,
+"lon": 21.118596,
+"precyzja": "obszar",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Franciszka Klimczaka 2",
-"lat": 52.164609,
-"lon": 21.082653,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Powsin",
+"lat": 52.129352,
+"lon": 21.111192,
+"precyzja": "obszar",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Aleja Wilanowska",
-"lat": 52.174892,
-"lon": 21.044947,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Wilanów Wysoki",
+"lat": 52.172071,
+"lon": 21.071525,
+"precyzja": "obszar",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Kępa Zawadowska",
+"lat": 52.147057,
+"lon": 21.138786,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Miasteczko Wilanów"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -3231,7 +3202,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o zaplanowanie w roku bieżącym oraz kolejnych latach zwiększenia liczby iluminacji świątecznych i ich bardziej równomiernego rozmieszczenia na terenie całej dzielnicy, uwzględniając wszystkie jej rejony.",
+"podsumowanie_odpowiedz": "Urząd informuje, że przy planowaniu iluminacji świątecznych w kolejnych latach analizowana będzie możliwość zwiększenia ich liczby oraz bardziej równomiernego rozmieszczenia na terenie dzielnicy, z uwzględnieniem dostępnych środków finansowych i uwarunkowań technicznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3243,7 +3217,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-09",
 "slug": "grupa-radnych-interpelacja-nr-396",
-"updated": "2026-12-20T12:41:25",
+"updated": "2027-01-02T11:19:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+396.pdf/9f0f2f58-b7bd-0958-46a1-0748c9b5a773?t=1782480355055",
 "pdf_pismo_nazwa": "Interpelacja+396.pdf",
@@ -3260,68 +3234,39 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 5002, 2244350 03, faks 22 443 50 04\r\nwilanow.sekretariatQ©um.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 09.07.2026 r.\r\nZnak sprawy: UD-XV-WOR.0003.73.2026.ACZ\r\n\r\nPani Ewa Puchalska\r\n\r\nRadna Dzielnicy Wilanów m.st Warszawy,\r\nPani Patrycja Kozera\r\n\r\nRadna Dzielnicy Wilanów m.st Warszawy\r\n\r\nDotyczy: Interpelacji nr 396\r\n\r\nLHP ZaMOM 1 0- seże Łażlna. /\r\n\r\nW odpowiedzi na interpelację nr 396 w sprawie montażu kurtyn i zraszaczy wodnych na terenie\r\nDzielnicy Wilanów uprzejmie informuję, że w bieżącym roku tutejszy Urząd przeprowadził analizę\r\n\r\ndotyczącą możliwości podłączenia kurtyn wodnych.\r\n\r\nW porozumieniu z Miejskim Przedsiębiorstwem Wodociągów i Kanalizacji w m.st. Warszawie S.A.\r\nzweryfikowano możliwości instalacji urządzeń zraszających w różnych lokalizacjach Dzielnicy\r\n\r\nWilanów, m. in. na terenie Wilanowa Wysokiego, Błoniach Wilanowskich, Powsinie oraz Zawadach.\r\n\r\nZe względu na specyfikę usytuowania hydrantów ziemnych większość lokalizacji nie uzyskała\r\nakceptacji Miejskiego Przedsiębiorstwa Wodociągów i Kanalizacji w m.st. Warszawie S.A., jednakże\r\n\r\nprzeprowadzone analizy pozwoliły wytypować dwa miejsca montażu kurtyn wodnych.\r\n\r\nDo tej pory zostały zainstalowane kurtyny wodne w:\r\ne Lokalizacja 1 —PI. Vogla,\r\n* Lokalizacja 2 — Aleja Rzeczpospolitej / ul. Branickiego,\r\n* Lokalizacja 3 — Plac przed Ratuszem — zgodnie z umową zawartą z Miejskim\r\n\r\nPrzedsiębiorstwem Wodociągów i Kanalizacji w m.st. Warszawie S.A.\r\n\r\nDodatkowo w Dzielnicy Wilanów zostały wyznaczone miejsca, gdzie mieszkańcy mogą schłodzić się w\r\n\r\nuRzypalnerdnitałkczwańeywiiejsca Chłodu” zlokalizowane w:\r\n\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndła DZIELNICY WILANÓW\r\n\r\n03 -07- 2026\r\n\r\nWPŁYNĘŁO\r\n\n\n1) Filii Centrum Kultury Wilanów przy ul. Kolegiackiej 3,\r\n2) Filii Centrum Kultury Wiłanów przy ul. Radosnej 11,\r\n3) Budynku Urzędy Dzielnicy Wilanów przy ul. Klimczaka 2.\r\n\r\nmowi\r\n\r\nsr A\r\nŚCOE CWÓW\r\n\r\np” r” ARS :ZAWY\r\n\r\nMarek Kwiatkawski\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "4"
-},
-{
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "2"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Aleja Wilanowska"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Aleja Rzeczypospolitej"
+"rodzaj": "skrzyzowanie",
+"ulica": "Rzeczypospolitej",
+"ulica2": "Osi Królewskiej"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 300 im. Wandy Rutkiewicz"
+"ulica": "Wysockiego",
+"numer": "300",
+"nazwa": "Szkoła Podstawowa nr 300"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Błonia Wilanowskie"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wilanów Wysoki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "382dfb14fa6c",
 "lokalizacje": [
-{
-"nazwa": "Franciszka Klimczaka 4",
-"lat": 52.164505,
-"lon": 21.081641,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Franciszka Klimczaka 2",
-"lat": 52.164609,
-"lon": 21.082653,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Wilanowska",
-"lat": 52.174892,
-"lon": 21.044947,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Rzeczypospolitej",
-"lat": 52.160917,
-"lon": 21.071417,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Szkoła Podstawowa nr 300 im. Wandy Rutkiewicz",
 "lat": 52.173715,
 "lon": 21.0695,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Aleja Rzeczypospolitej / Osi Królewskiej"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -3330,7 +3275,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radni pytają o możliwość montażu kurtyn i zraszaczy wodnych na terenie Dzielnicy Wilanów, w szczególności na Błoniach Wilanowskich i w rejonie Szkoły Podstawowej nr 300, oraz o działania podejmowane w celu ograniczania skutków upałów w przestrzeni publicznej.",
+"podsumowanie_odpowiedz": "Urząd poinformował o przeprowadzeniu analizy możliwości instalacji kurtyn i zraszaczy wodnych, które zostały zainstalowane w trzech lokalizacjach: Placu Vogla, Alei Rzeczpospolitej / ul. Branickiego oraz Placu przed Ratuszem. Dodatkowo wyznaczono trzy punkty „Miejsca Chłodu” w filiach Centrum Kultury Wilanów i budynku Urzędu Dzielnicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

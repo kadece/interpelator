@@ -23004,7 +23004,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-06",
 "slug": "chrzanowska-edyta-interpelacja-nr-576",
-"updated": "2026-12-20T12:39:05",
+"updated": "2027-01-02T11:18:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/87958676/interpelacja+780.pdf/331328d5-8ae4-5f70-2d4c-e110c7316ed2?t=1782737961577",
 "pdf_pismo_nazwa": "interpelacja+780.pdf",
@@ -23025,7 +23025,7 @@
 "numer": "31"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "adf0716250ee",
 "lokalizacje": [
 {
@@ -23033,7 +23033,7 @@
 "lat": 52.234964,
 "lon": 20.974083,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -23045,7 +23045,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy zwraca się z prośbą o pilne zabezpieczenie obiektu przy ul. Wolskiej 31, którego stan techniczny budzi zastrzeżenia ze względu na odpadające fragmenty tynku i muru oraz osypujący się gruz zagrażający bezpieczeństwu pieszych.",
+"podsumowanie_odpowiedz": "Urząd skierował pisma do Powiatowego Inspektora Nadzoru Budowlanego, Stołecznego Konserwatora Zabytków oraz Zarządu Dróg Miejskich w celu podjęcia działań zabezpieczających. Wezwano również właściciela nieruchomości do usunięcia zaniedbań i poprawy stanu technicznego budynku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -23057,7 +23060,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-06",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-779",
-"updated": "2026-12-20T12:37:32",
+"updated": "2027-01-02T11:18:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/87958676/interpelacja+778.pdf/0ce5d133-a9c7-2649-c9df-e7d65c443401?t=1782737611452",
 "pdf_pismo_nazwa": "interpelacja+778.pdf",
@@ -23078,7 +23081,7 @@
 "numer": "43"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5c8b5ff596df",
 "lokalizacje": [
 {
@@ -23086,7 +23089,7 @@
 "lat": 52.230625,
 "lon": 20.992719,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -23098,7 +23101,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o usunięcie słupka drogowego znajdującego się w trawniku przy chodniku wzdłuż ulicy Prostej, przed budynkiem przy al. Jana Pawła II 15, uznając go za pozostałość nieaktualnego znaku drogowego.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Wola, który udzielił odpowiedzi w załączonym piśmie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -23110,7 +23116,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-778",
-"updated": "2026-12-20T12:37:37",
+"updated": "2027-01-02T11:18:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/87958676/interpelacja+778.pdf/0ce5d133-a9c7-2649-c9df-e7d65c443401?t=1782737611452",
 "pdf_pismo_nazwa": "interpelacja+778.pdf",
@@ -23126,11 +23132,11 @@
 "tresc_odpowiedzi": "Warszawa, dnia 08.07.2026\nZnak sprawy: UD-XVII-WID-RD.0003.    102     .2026.RMA\n(UD-XVII-ZORIL.0003.311.2026.FDO)\nWpłynęło do ZORIL 14.07.2026\nPani\nAgata Pruszczyńska\nRadni Dzielnicy Wola m.st. Warszawy\nza pośrednictwem\nZespołu Obsługi Rady Dzielnicy\ni Inicjatyw Lokalnych dla Dzielnicy Wola\n\nDotyczy: interpelacji nr 771/311/2026, z dnia  23 czerwca 2026 r. Pani Agaty Pruszczyńskiej,   – Radnej Dzielnicy Wola, w sprawie stanu nawierzchni chodnika na ul. Żytniej  w rejonie skrzyżowania z ul. Tyszkiewicza.\n\nW odpowiedzi na Pani interpelację uprzejmie informuję, że została ona przekazana zgodnie\nz kompetencjami do Zarządu Dróg Miejskich (ZDM).\nOdpowiedź zostanie przekazana niezwłocznie po otrzymaniu informacji z ZDM.\n\nZastępca Burmistrza\nDzielnicy Wola m.st. Warszawy\nAdam Hać",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Prosta"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "36657ceff46c",
 "lokalizacje": [
 {
@@ -23138,7 +23144,7 @@
 "lat": 52.231286,
 "lon": 20.988439,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -23150,7 +23156,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o usunięcie słupka drogowego znajdującego się w trawniku przy chodniku wzdłuż ulicy Prostej, uznając go za pozostałość nieaktualnego znaku drogowego.",
+"podsumowanie_odpowiedz": "Sprawa została przekazana do Zarządu Dróg Miejskich (ZDM) w celu podjęcia działań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -23162,7 +23171,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-28",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-777",
-"updated": "2027-01-01T07:15:15",
+"updated": "2027-01-02T11:17:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/87958676/zapytanie+777.pdf/6fdbbc38-5c8f-4c93-5b1c-2a509b50db96?t=1782737411309",
 "pdf_pismo_nazwa": "zapytanie+777.pdf",
@@ -23174,33 +23183,28 @@
 "tresc": "Zapytanie\r\n\r\nInterpelacja z dnia: 26.06.2026 21:03\r\nAutor: Jarosław LEWANDOWSKI\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego przedkładam zapytania w następującej\r\nsprawie :\r\n\r\nW związku z nadchodzącą falą upałów chciałbym zadać następujące pytania :\r\n\r\nJakie działania Urząd Dzielnicy Wola podjął w celu przeciwdziałaniu obecnej fali upałów?\r\n\r\nCzy zamontowano jakieś kurtyny wodne dla mieszkańców, a jeżeli tak, to gdzie i kiedy?\r\n\r\nCzy zamówiono beczkowozy z wodą pitną do ustawienia w różnych miejscach naszej Dzielnicy?\r\n\r\nCzy zadbano o wystawienie poideł dla zwierząt? Jeżeli tak, to przez kogo i jak często są napełniane?\r\n\r\nZ poważaniem\r\n\r\n29.06.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f228189b783c",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny pyta o działania podjęte przez Urząd Dzielnicy Wola w celu przeciwdziałania fali upałów, w tym o montaż kurtyn wodnych, dostępność beczkowozów z wodą pitną oraz o poidła dla zwierząt.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola poinformował o uruchomieniu punktów nawadniania w wybranych lokalizacjach, w tym poideł dla zwierząt, które są regularnie napełniane. Brak informacji o kurtynach wodnych i beczkowozach z wodą pitną.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -23212,7 +23216,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-07",
 "slug": "makowiecka-dorota-agata-interpelacja-nr-776",
-"updated": "2026-12-20T12:40:59",
+"updated": "2027-01-02T11:19:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/87958676/interpelacja+776.pdf/18f2bee2-d54f-0e64-67e0-b23274a7c439?t=1782472798590",
 "pdf_pismo_nazwa": "interpelacja+776.pdf",
@@ -23229,11 +23233,12 @@
 "tresc_odpowiedzi": "Dział Kontaktu z Pasażerem\r\n\r\nul. Grochowska 316/320, 03-839 Warszawa\r\ntel. 22 278 49 01,22 278 4903\r\nztmQztmwaw.pl, www.ztm.waw.pl\r\n\r\nja Zarząd Transportu Miejskiego\r\n\r\nWarszawa, 2026-07-23\r\nOKP.054.136.2026.AWE\r\n\r\nPan\r\n\r\nAdam Hać\r\n\r\nZastępca Burmistrza Dzielnicy Wola\r\nMiasta Stołecznego Warszawy\r\n\r\nAleja Solidarności 90\r\n\r\n01-003 Warszawa\r\n\r\nDotyczy: interpelacji nr 776/316/2026 Radnej Doroty Makowieckiej ws. biletomatu w\r\nkompleksie przystanków Reduta Wolska.\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nodpowiadając na interpelację nr 776/316/2026 Radnej Doroty Makowieckiej w sprawie\r\nmontażu biletomatu w kompleksie przystanków Reduta Wolska, informujemy, że sprzedaż\r\nbiletów w automacie znajdującym się w rejonie zespołu przystankowego Reduta Wolska\r\nzostała zakończona 10 września 2024 r. Decyzja ta była związana z bardzo niskim poziomem\r\nsprzedaży biletów odnotowywanym w tym urządzeniu.\r\n\r\nSieć dystrybucji biletów jest kształtowana m.in. na podstawie analiz zachowań transportowych\r\npasażerów oraz wyników sprzedaży biletów. Stacjonarne automaty biletowe stanowią jeden z\r\nelementów tej sieci, a decyzje dotyczące ich lokalizacji uwzględniają zarówno potrzeby\r\npasażerów, jak i zasadność ekonomiczną utrzymywania danego punktu sprzedaży.\r\n\r\nInformujemy, iż bilety komunikacji miejskiej można nabywać przez całą dobę, siedem dni w\r\ntygodniu, w automatach biletowych zainstalowanych w pojazdach Warszawskiego Transportu\r\nPublicznego, tj. w autobusach, tramwajach oraz pociągach Szybkiej Kolei Miejskiej. Tym samym\r\nwe wszystkich autobusach i tramwajach obsługujących przystanki Reduta Wolska można kupić\r\nbilety ZTM.\r\n\r\nJednocześnie wyjaśniamy, iż w pobliżu zespołu przystankowego Reduta Wolska nadal dostępne\r\nsą stacjonarne automaty biletowe:\r\n\r\n- biletomat nr 70 przy przystanku Sowińskiego (około 390 m od zespołu przystankowego\r\nReduta Wolska),\r\n\r\n- biletomat nr 2800 przy przystanku Ordona-WSA (około 700 m od zespołu przystankowego\r\nReduta Wolska).\r\n\r\n\n\nDodatkowo pasażerowie mają możliwość zakupu biletów za pomocą aplikacji mobilnych, w tym\r\nmoBilet, SkyCash, Jakdojade, zBiletem.pl i GoPay, a także aplikacji mobiWAWA.\r\n\r\nMamy nadzieję, ze wszystkie przekazane powyżej informacje uzna Pan za istotne i\r\nsatysfakcjonujące w przedstawionej w interpelacji sprawie..\r\n\r\nZ poważaniem\r\n\r\nTomasz RUPIEWICZ\r\n\r\nZastępca Dyrektora, Dyrektor Pionu\r\nEkonomiczno-Finansowego\r\n2026-07-23\r\n\r\nwww.ztm.waw.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Wolska"
+"rodzaj": "obiekt",
+"ulica": "Wolska",
+"nazwa": "Reduta Wolska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "555105d88b6f",
 "lokalizacje": [
 {
@@ -23241,7 +23246,7 @@
 "lat": 52.229292,
 "lon": 20.950891,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -23253,7 +23258,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna wnioskuje o przywrócenie automatu biletowego w kompleksie przystanków Reduta Wolska, który został zlikwidowany w 2024 roku. Zwraca uwagę na znaczenie lokalizacji jako węzła przesiadkowego i brak alternatywnego punktu sprzedaży biletów w pobliżu.",
+"podsumowanie_odpowiedz": "Urząd informuje, że biletomat w rejonie Reduty Wolskiej został zlikwidowany z powodu niskiej sprzedaży biletów. Bilety można nabywać w automatach w pojazdach oraz w dwóch pobliskich biletomatach stacjonarnych (Sowińskiego i Ordona-WSA) oraz za pomocą aplikacji mobilnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -23265,7 +23273,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "makowiecka-dorota-agata-interpelacja-nr-775",
-"updated": "2026-12-20T12:41:09",
+"updated": "2027-01-02T11:19:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/87958676/interpelacja+775.pdf/03032218-6dcb-dedc-8ae6-1c2a1a2cc585?t=1782472676129",
 "pdf_pismo_nazwa": "interpelacja+775.pdf",
@@ -23284,16 +23292,51 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.81,
 "tresc_odpowiedzi": "Warszawa, 07.07.2026 r.\nZnak sprawy: UD-XVII-WID-RD.0003.100.2026.BKO\n(UD-XVII-ZORIL.0003.315.2026.KRE)\n\nZORIL wpłynęło 09.07.2026 r.\t\t\t\t\tPani Dorota Makowiecka\nRadna Dzielnicy Wola\nza pośrednictwem\nZespół Obsługi Rady i Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 775/315/2026 z dnia 26 czerwca 2026 r. w sprawie poprawy dostępności informacji pasażerskiej na przystankach tramwajowych Reduta Wolska 03 i 04.\n\nInformuję, iż z uwagi na konieczność przekazania ww. interpelacji zgodnie z kompetencjami do Spółki Tramwaje Warszawskie, jako jednostki właściwej do zajęcia stanowiska w przedmiotowej sprawie, odpowiedź nie może zostać udzielona w ustawowym terminie.\nWobec powyższego, odpowiedź na Pani interpelację zostanie udzielona niezwłocznie po uzyskaniu informacji z ww. jednostki.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY WOLA M.ST. WARSZAWY\n(-) Adam Hać\n\nSprawę prowadzi: Bogumiła Kołecka, bkolecka@um.warszawa.pl, tel. 22 44 35 635,\nAdres do korespondencji: Wydział Infrastruktury Drogowej, ul. Żelazna 99, 01-017 Warszawa\n\nWarszawa, dnia 04.08.2026 r.\nZnak sprawy:\nUD-XVII-WID-RD.0003.100.2026.BKO\n(UD-XVII-ZORIL.0003.315.2026.KRE)\n\nZORIL wpłynęło 06.10.2026 r.\t\t\t\t\tPani Dorota Makowiecka\nRadna Dzielnicy Wola\nza pośrednictwem\nZespół Obsługi Rady i Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 775/315/2026 z dnia 26 czerwca 2026 r. w sprawie poprawy dostępności informacji pasażerskiej na przystankach tramwajowych Reduta Wolska 03 i 04.\n\nZarząd Dzielnicy Wola w załączeniu przekazuje pismo Zarządu Transportu Miejskiego z dnia\n15 września 2026 r., znak: OKP.054.150.2026.IKR, będące odpowiedzią na interpelację\nnr 775/315/2026 w sprawie poprawy dostępności informacji pasażerskiej na przystankach tramwajowych Reduta Wolska 03 i 04.\n\nwz.\nZastępca Burmistrza\nDzielnicy Wola m.st. Warszawy\nWojciech Lesiuk\n\nSprawę prowadzi: Bogumiła Kołecka, bkolecka@um.warszawa.pl , tel. 22 44 35 635.\n\n00\n\nWarszawa, 2026-09-15\nOKP.054.150.2026.IKR\n\nPan\nAdam Hać\nZastępca Burmistrza Dzielnicy Wola\nAl. Solidarności 90\n01-003 Warszawa\n\nDotyczy:   interpelacji   radnej   Doroty   Makowieckiej   przekazanej   pismem UD-XVII-WID-RD.0003.100.2026.BKO\n\nSzanowny Panie Burmistrzu,\nW odpowiedzi na interpelację dotyczącą wyposażenia przystanków Reduta Wolska 03 i 04 wyjaśniamy,  iż  łatwy  dostęp  do  informacji  pasażerskiej  ma  istotne  znaczenie dla komfortu podróżowania komunikacją, szczególnie w zakresie czasu przyjazdu pojazdu na przystanek. Z tego powodu na przystankach tramwajowych Reduta Wolska funkcjonują tablice Systemu Informacji Pasażerskiej (SIP), prezentujące w sposób dynamiczny rzeczywiste czasy przyjazdu tramwajów.\n\nJednocześnie informujemy, że tramwaje po dojeździe do przystanku zatrzymują się w przedniej części peronu. Z tego względu zachęcamy pasażerów do oczekiwania na pojazd właśnie w tej strefie, co pozwala na wygodne i sprawne wejście do tramwaju. Dodatkowo linie 13 i 27 są obsługiwane krótkimi składami tramwajowymi, dlatego na przystanku Reduta Wolska 04 pełna informacja pasażerska została zlokalizowana w pierwszej wiacie, czyli w miejscu najczęściej wykorzystywanym przez pasażerów korzystających z ww. linii. Natomiast ze względu na uwarunkowania techniczne na przystanku Reduta Wolska 03 wiata nie mogła zostać na samym przodzie przystanku, jednak jak wspomniano powyżej do dyspozycji pasażerów jest w tym miejscu tablica SIP.\n\nNadmieniamy również, że na obu przystankach wiaty zlokalizowane są tuż obok siebie (ok. 1,5-2,0 m). Z tego powodu gabloty z rozkładami jazdy znajdują się tylko w jednej wiacie na każdym z przystanków, a przejście pomiędzy wiatami nie powinno stanowić problemu.\n\nPonadto, rozkłady jazdy są także dostępne na stronie internetowej Warszawskiego Transportu Publicznego oraz w aplikacjach mobilnych podmiotów zewnętrznych, np. jakdojade.pl.\n\n5365389555492Mając na uwadze obecny sposób organizacji informacji pasażerskiej na tych przystankach oraz dostępność informacji w różnych kanałach, obecnie nie przewidujemy zmian w zakresie lokalizacji gablot. Dziękujemy jednak za podzielenie się swoją opinią. Takie sygnały są dla nas cennym źródłem informacji o potrzebach pasażerów i pomagają nam oceniać funkcjonowanie infrastruktury przystankowej.\n\nZ poważaniem\nTomasz RUPIEWICZ\nZastępca Dyrektora, Dyrektor Pionu Ekonomiczno-Finansowego\n2026-09-15\n\nDo wiadomości:\n- ZTM: PPI",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Reduta Wolska",
+"numer": "03",
+"nazwa": "przystanek tramwajowy Reduta Wolska 03"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Reduta Wolska",
+"numer": "04",
+"nazwa": "przystanek tramwajowy Reduta Wolska 04"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5d63ea24378f",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Reduta Wolska 03",
+"lat": 52.226332,
+"lon": 20.941667,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Reduta Wolska 04",
+"lat": 52.22628,
+"lon": 20.941057,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radna wnioskuje o poprawę dostępności informacji pasażerskiej na przystankach tramwajowych Reduta Wolska 03 i 04 poprzez instalację dodatkowych tablic z rozkładami jazdy w miejscach najczęściej wykorzystywanych przez pasażerów oraz uzupełnienie o rozkłady jazdy niewykorzystanych tablic.",
+"podsumowanie_odpowiedz": "Zarząd Transportu Miejskiego przekazuje, że na przystankach funkcjonują dynamiczne tablice Systemu Informacji Pasażerskiej (SIP) prezentujące rzeczywiste czasy przyjazdu tramwajów. Obecnie nie przewiduje się zmian w lokalizacji gablot, gdyż tramwaje zatrzymują się w przedniej części peronu, a rozkłady są dostępne także w aplikacjach mobilnych i na stronie internetowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

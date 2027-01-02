@@ -4768,7 +4768,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-10",
 "slug": "jedrzejczyk-barbara-interpelacja-nr-453",
-"updated": "2026-12-20T12:38:05",
+"updated": "2027-01-02T11:17:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+453.2026.pdf/b9ac36c9-a12f-c128-9231-1ebf51b0bf7a?t=1782900013012",
 "pdf_pismo_nazwa": "interpelacja+nr+453.2026.pdf",
@@ -4786,10 +4786,16 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Gdańska"
+"ulica": "Słowackiego",
+"numer": "1",
+"nazwa": "stacja Warszawa Gdańska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "ks. Romana Indrzejczyka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9d09295231f7",
 "lokalizacje": [
 {
@@ -4797,7 +4803,14 @@
 "lat": 52.259096,
 "lon": 20.992359,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Księdza Romana Indrzejczyka",
+"lat": 52.259476,
+"lon": 20.993743,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4809,7 +4822,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Żoliborz pyta o termin zakończenia naprawy i ponownego uruchomienia nieczynnych schodów ruchomych na stacji Warszawa Gdańska przy wyjściu w kierunku ul. ks. Romana Indrzejczyka oraz wnioskuje o umieszczenie przy nich informacji o przewidywanym terminie naprawy lub etapie prowadzonych prac.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Żoliborz przekazał interpelację do Polskiego Kolei Państwowych S.A. w celu zajęcia stanowiska i udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4878,7 +4894,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-10",
 "slug": "smoczny-konrad-interpelacja-nr-449",
-"updated": "2026-12-20T12:36:45",
+"updated": "2027-01-02T11:17:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+449.2026.pdf/9656bbe9-b25a-2f94-48a1-82558f944250?t=1782822650374",
 "pdf_pismo_nazwa": "interpelacja+nr+449.2026.pdf",
@@ -4895,31 +4911,26 @@
 "tresc_odpowiedzi": "+\r\n\r\nRz\r\n\r\n%e Burmistrz Dzielnicy Żoliborz Miasta Stołecznego Warszawy\r\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 02, faks 22 443 90 03\r\nzoliborz.sekretariatQ©um.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\r\n\r\nWarszawa, 6 lipca 2026 r.\r\nZnak sprawy: UD-XVIII-WOR.0003.80.2026.WCZ( 4 EMA.UD-XVIII-WAB)\r\n\r\nrzzye prz\r\nSc Ę STOŁECZNEG! ) WARSZAW |\r\nURZĄD NEO Dzielnicy Żoliborz |\r\nDZA i Rady Dzielnicy | Pan\r\n\r\nWydział Ob ;ługi Rady |\r\n\r\n| Konrad Smoczny\r\n\r\n2026 -07- 06 | Radny Dzielnicy Żoliborz\r\n\r\n|\r\n\r\nm.st. Warszawy\r\n\r\nWpłynęło\r\n\r\nL.GZ. -useeaeeacec00000000$* prsauoseaaana00004490000 |\r\n\r\npodpis woo” ————\r\n\r\ndotyczy: interpelacji nr 449/2026 w sprawie standardów umieszczania oklein, reklam i oznaczeń\r\n\r\npunktów usługowych na elewacjach budynków znajdujących się na obszarze Żoliborza objętym\r\nochroną konserwatorską\r\n\r\nee\r\nW nawiązaniu do ww. interpelacji uprzejmie informuję, że sżodhiEzię treścią przekazano ją do Biura\r\nStołecznego Konserwatora Zabytków z prośbą o udzielenie odpowiedzi na postawione pytania.\r\nOdpowiedź zostanie Panu przekazana niezwłocznie po otrzymaniu informacji od Biura.\r\n\r\nW załączeniu przekazuję pismo skierowane Biura Stołecznego Konserwatora Zabytków z 6 lipca 2026 r.\r\nZałączniki:\r\n- pismo do BSK z 6 lipca 2026 r.\r\n\r\nKontakt w sprawie : Wydział Architektury i Budownictwa dla Dzielnicy Żoliborz, telefon: 22 443 88 63,\r\n22 443 88 65 Zoliborz.WABQ©um.warszawa.pl, |\r\n\r\nZ OJO W —\r\nM MISTRZ\r\nSSI\r\n\r\nDZIELNICY ŻOLIBORZ M WARSZAWY",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Żoliborz"
+"rodzaj": "dzielnica",
+"nazwa": "Żoliborz"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ec1c0ca84a0e",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Żoliborz",
-"lat": 52.270069,
-"lon": 20.9833,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Żoliborz"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny pyta o obowiązujące wytyczne Biura Stołecznego Konserwatora Zabytków dotyczące umieszczania oklein, reklam, oznaczeń punktów usługowych oraz innych nośników wizualnych na elewacjach budynków na Żoliborzu objętym ochroną konserwatorską, w tym m.in. zaklejania witryn, grafik wielkoformatowych, kasetonów reklamowych, podświetlanych szyldów i ekranów LED.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał interpelację do Biura Stołecznego Konserwatora Zabytków z prośbą o udzielenie odpowiedzi na postawione pytania. Odpowiedź zostanie przekazana radnemu po otrzymaniu informacji od Biura.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
