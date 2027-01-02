@@ -8509,7 +8509,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "turek-ewa-interpelacja-nr-282",
-"updated": "2026-12-20T10:24:16",
+"updated": "2027-01-02T10:36:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+282-2026.pdf/552028c5-7de8-c5db-97d7-41d8d0718898?t=1787573883388",
 "pdf_pismo_nazwa": "interpelacja+282-2026.pdf",
@@ -8528,30 +8528,63 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Gwiaździsta",
+"numer": "50A",
+"nazwa": "Ogród Działkowy „Sady Żoliborskie\""
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "pętla „Gwiaździsta\""
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "przystanek Gwiaździsta 02"
+},
+{
+"rodzaj": "ulica",
 "nazwa": "Kępa Potocka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "80240d14630d",
 "lokalizacje": [
 {
-"nazwa": "Kępa Potocka",
-"lat": 52.281409,
-"lon": 20.985541,
+"nazwa": "Gwiaździsta 50A",
+"lat": 52.286171,
+"lon": 20.981027,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Gwiaździsta",
+"lat": 52.289762,
+"lon": 20.976295,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Gwiaździsta 02",
+"lat": 52.287861,
+"lon": 20.976734,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"wzmianka bez miejsca"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Żoliborz"
+"Bielany"
 ],
 "obszary": [
-"Żoliborz"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o możliwość czasowego umożliwienia pasażerom autobusów wysiadania na pętli „Gwiaździsta” w okresie remontu kładki na Kępie Potockiej, co ułatwiłoby działkowcom dotarcie do ogrodów działkowych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Transportu Miejskiego w Warszawie, który udzielił odpowiedzi w piśmie z 18 września 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8563,7 +8596,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-07",
 "slug": "turek-ewa-interpelacja-nr-281",
-"updated": "2026-12-20T10:24:24",
+"updated": "2027-01-02T10:36:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+281-2026.pdf/8551ed7a-15d5-2e98-74f8-45c550adb104?t=1787573777321",
 "pdf_pismo_nazwa": "interpelacja+281-2026.pdf",
@@ -8582,57 +8615,31 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Carla Goldoniego",
-"numer": "1"
-},
-{
-"rodzaj": "adres",
 "ulica": "Samogłoska",
 "numer": "9"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 77 im. Wandy Chotomskiej"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "adres",
+"ulica": "Goldoniego",
+"numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b19510d739fd",
 "lokalizacje": [
-{
-"nazwa": "Carla Goldoniego 1",
-"lat": 52.284775,
-"lon": 20.935768,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Samogłoska 9",
 "lat": 52.310745,
 "lon": 20.91996,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Carla Goldoniego 1",
+"lat": 52.284775,
+"lon": 20.935768,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8640,13 +8647,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Śródmieście"
+"Bielany"
 ],
 "obszary": [
-"Bielany",
-"Śródmieście"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna wnioskuje o sfinansowanie zajęć ruchowych (tańca użytkowego) dla dorosłych w Szkole Podstawowej nr 77, proponując termin dwóch spotkań tygodniowo w okresie od 1 października do 15 grudnia.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bielany informuje, że zajęcia tańca użytkowego zostały przewidziane do sfinansowania przez Bielański Ośrodek Kultury w proponowanym terminie i zakresie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8658,7 +8666,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-07",
 "slug": "turek-ewa-interpelacja-nr-280-1",
-"updated": "2026-12-20T10:24:33",
+"updated": "2027-01-02T10:37:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+280-2026.pdf/b8b39017-939e-236f-d5b0-5eba33c4cec2?t=1787573700182",
 "pdf_pismo_nazwa": "interpelacja+280-2026.pdf",
@@ -8677,64 +8685,45 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Carla Goldoniego",
-"numer": "1"
-},
-{
-"rodzaj": "adres",
 "ulica": "Kiwerska",
 "numer": "3"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"ulica": "Kiwerska",
+"numer": "3",
+"nazwa": "Liceum Ogólnokształcące im. Joachima Lelewela"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Liceum Ogólnokształcące"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Goldoniego",
+"numer": "1",
+"nazwa": "Bielański Ośrodek Kultury"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "732392122b37",
 "lokalizacje": [
-{
-"nazwa": "Carla Goldoniego 1",
-"lat": 52.284775,
-"lon": 20.935768,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Kiwerska 3",
 "lat": 52.283401,
 "lon": 20.970482,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Liceum Ogólnokształcące",
 "lat": 52.247982,
 "lon": 21.009636,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
+"nazwa": "Bielański Ośrodek Kultury",
+"lat": 52.284718,
+"lon": 20.935601,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8748,7 +8737,10 @@
 "obszary": [
 "Bielany",
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radna pyta o sfinansowanie zajęć ruchowych (tańca latino solo) dla osób w wieku 40+, proponując ich przeprowadzenie raz w tygodniu w Liceum Ogólnokształcącym im. Joachima Lelewela w okresie od 1 października do 15 grudnia.",
+"podsumowanie_odpowiedz": "Zastępca burmistrza informuje, że zajęcia tańca latino solo zostały przewidziane do sfinansowania przez Bielański Ośrodek Kultury w proponowanym terminie i zakresie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8760,7 +8752,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "sroczynski-radoslaw-interpelacja-nr-279",
-"updated": "2026-12-20T10:25:31",
+"updated": "2027-01-02T10:37:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+279-2026.pdf/44f94d7f-a13a-dc13-0eb7-bb0f84219a02?t=1787573527932",
 "pdf_pismo_nazwa": "interpelacja+279-2026.pdf",
@@ -8780,9 +8772,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Horacego"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Bielany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "392f441f5d50",
 "lokalizacje": [
 {
@@ -8790,11 +8786,13 @@
 "lat": 52.281157,
 "lon": 20.928903,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bielany"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -8802,7 +8800,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bielany zwraca uwagę na zaniedbany stan zieleni na skwerze przy ul. Horacego, wskazując na niekoszoną trawę, zachwaszczenie i zagłuszone nasadzenia. Wnioskuje o podjęcie działań porządkowych i pielęgnacyjnych oraz zabezpieczenie nasadzeń zgodnie ze sztuką ogrodniczą.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Bielany poinformował, że wykonawca odpowiedzialny za utrzymanie zieleni został zobowiązany do niezwłocznego wykonania prac porządkowych, w tym usunięcia chwastów, wykoszenia trawników oraz pielęgnacji nasadzeń. Zwrócono mu także uwagę na konieczność monitorowania stanu utrzymywanych terenów zieleni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

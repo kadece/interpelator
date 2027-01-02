@@ -6919,7 +6919,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-17",
 "slug": "folta-anna-interpelacja-nr-663",
-"updated": "2026-12-20T10:36:07",
+"updated": "2027-01-02T10:36:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/663_AFolta.pdf/4fde1493-079f-f928-8a54-534a0570ff4a?t=1787558152632",
 "pdf_pismo_nazwa": "663_AFolta.pdf",
@@ -6939,25 +6939,26 @@
 "ulica": "Marszałkowska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Plac Konstytucji"
+"rodzaj": "obiekt",
+"ulica": "Marszałkowska",
+"nazwa": "Plac Konstytucji"
 },
 {
-"rodzaj": "adres",
-"ulica": "Plac Konstytucji",
-"numer": "5"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Chmielna"
+"rodzaj": "obiekt",
+"ulica": "Marszałkowska",
+"nazwa": "Plac Unii"
 },
 {
 "rodzaj": "adres",
 "ulica": "Chmielna",
-"numer": "7"
+"numer": "33 budynków"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Marszałkowska Dzielnica Mieszkaniowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "dcf0fc0cd43b",
 "lokalizacje": [
 {
@@ -6965,38 +6966,19 @@
 "lat": 52.230908,
 "lon": 21.010933,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Plac Konstytucji",
-"lat": 52.222008,
-"lon": 21.015881,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Plac Konstytucji 5",
-"lat": 52.222102,
-"lon": 21.015363,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Chmielna",
-"lat": 52.229081,
-"lon": 20.999814,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Chmielna 7",
-"lat": 52.232518,
-"lon": 21.017833,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Chmielna 33 budynków",
+"lat": 52.231583,
+"lon": 21.012532,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Marszałkowska Dzielnica Mieszkaniowa"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -7005,7 +6987,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście pyta o efekty miejskiego programu dotacji i refundacji na usuwanie pseudograffiti z fasad zabytkowych budynków, w tym liczbę złożonych wniosków, przyznane kwoty, powody odrzucenia oraz średnią wysokość wsparcia w latach 2025–2026. Interesuje się także działaniami Stołecznego Konserwatora Zabytków (BSKZ) wobec powtarzalności aktów wandalizmu i możliwościami uproszczenia procedur dotacyjnych.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Śródmieście przekazuje odpowiedź BSKZ: w 2025 roku złożono 4 wnioski o dotacje, z czego 3 zostały pozytywnie rozpatrzone (łączna kwota 37 400 zł), a jeden odrzucono z powodów formalnych. W 2026 roku do września złożono 4 wnioski o dotacje i 2 o refundacje, z czego 4 dotacje zostały pozytywnie rozpatrzone (kwoty 70–90% kosztów kwalifikowanych). Średnia kwota dotacji w 2025 roku wyniosła 12 466,67 zł. BSKZ wskazuje, że powtarzalność aktów wandalizmu i brak karania sprawców zniechęcają do podejmowania działań, a procedury dotacyjne nie mogą być uproszczone ze względu na wymogi prawne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

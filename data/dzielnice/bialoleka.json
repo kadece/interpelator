@@ -19602,7 +19602,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "senko-mateusz-interpelacja-nr-1367",
-"updated": "2026-12-20T10:25:46",
+"updated": "2027-01-02T10:37:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1367-interpelacja-skan-DANE.pdf/d3599a5a-a31e-5152-e318-bb1ead5136df?t=1787821685938",
 "pdf_pismo_nazwa": "1367-interpelacja-skan-DANE.pdf",
@@ -19619,30 +19619,30 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"ulica": "Kupiecka",
+"numer": "1"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Kupiecka"
+"rodzaj": "obszar",
+"nazwa": "Port Żerański"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2f383f82c332",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Kupiecka 1",
+"lat": 52.316956,
+"lon": 21.001079,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Kupiecka",
-"lat": 52.317853,
-"lon": 21.006122,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Port Żerański",
+"lat": 52.296677,
+"lon": 20.982647,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19654,7 +19654,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka wnioskuje o wezwanie właścicieli dwóch działek na Żeraniu (ul. Kupiecka oraz Port Żerański) do usunięcia zalegających odpadów komunalnych, które stanowią zagrożenie sanitarne.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Białołęka poinformował, że wystosowano zobowiązania do właścicieli wskazanych działek w celu usunięcia odpadów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

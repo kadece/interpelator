@@ -13894,7 +13894,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-08",
 "slug": "skibinska-joanna-interpelacja-nr-208",
-"updated": "2026-12-20T10:25:39",
+"updated": "2027-01-02T10:36:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2827%29.pdf/70f20992-1692-2402-c2a5-7d9c201f1b6d?t=1787648615200",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(27).pdf",
@@ -13912,43 +13912,26 @@
 "tresc_odpowiedzi": "W odpowiedzi na Pani interpelację uprzejmie informuję, że Zarząd Dzielnicy dostrzega potrzebę wyznaczenia dodatkowych przestrzeni do legalnego graffiti. Wystąpimy z kolejną prośbą o ich wskazanie m.in. do ZDM i ZGN Praga Północ.\nOdnośnie pomysłu na festiwal, na obecną chwilę budżet na kulturę jest już ustalony na 2027 rok. Będziemy pamiętać o inicjatywie w przypadku wystąpienia oszczędności lub pojawienia się dodatkowych środków. Jednocześnie proponujemy rozważyć realizację takiej inicjatywy w ramach działań środowiska NGO (dotacje na działanie kulturalne w ramach konkursu ofert).",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Praga"
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cc94264d529b",
-"lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Praga",
-"lat": 52.277511,
-"lon": 21.022353,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Praga-Północ"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o wyznaczenie nowych miejsc do tworzenia legalnego street artu na terenie dzielnicy oraz pyta o możliwość organizacji festiwalu poświęconego tej tematyce.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy dostrzega potrzebę wyznaczenia dodatkowych przestrzeni do legalnego graffiti i wystąpi z wnioskiem o ich wskazanie do odpowiednich jednostek. W sprawie festiwalu informuje, że budżet na kulturę jest już ustalony na 2027 rok, ale inicjatywa może zostać rozważona w ramach działań NGO lub w przypadku pojawienia się dodatkowych środków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

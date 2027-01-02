@@ -3546,7 +3546,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "konczykowski-andrzej-interpelacja-nr-461",
-"updated": "2026-12-20T10:32:47",
+"updated": "2027-01-02T10:36:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/461.pdf/ff9d800a-0afd-fe15-02e2-62d66b1cdadb?t=1787559757212",
 "pdf_pismo_nazwa": "461.pdf",
@@ -3569,7 +3569,7 @@
 "numer": "184"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e89d46ffc4c3",
 "lokalizacje": [
 {
@@ -3577,7 +3577,7 @@
 "lat": 52.201962,
 "lon": 20.967904,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3589,7 +3589,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o plany zagospodarowania nieruchomości przy ul. Grójeckiej 184, w tym budynku i działki nr 53/4 i 53/3 obręb 2-03-13, oraz wnioskuje o przeprowadzenie kontroli sanitarnej i deratyzacji posesji ze względu na zaniedbanie, graffiti i potencjalne występowanie szczurów.",
+"podsumowanie_odpowiedz": "Zarząd Mienia m.st. Warszawy poinformował, że nieruchomość pozostaje w gestii miasta i trwają prace nad jej zagospodarowaniem, natomiast kontrole sanitarne oraz deratyzacja zostały zaplanowane w ramach standardowych procedur.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3601,7 +3604,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-04",
 "slug": "konczykowski-andrzej-interpelacja-nr-460",
-"updated": "2026-12-20T10:32:55",
+"updated": "2027-01-02T10:36:39+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/460.pdf/d12dad14-9c02-0251-bddd-6595256c7777?t=1787559798097",
 "pdf_pismo_nazwa": "460.pdf",
@@ -3623,7 +3626,7 @@
 "nazwa": "Park Szczęśliwicki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6cca1ea67764",
 "lokalizacje": [
 {
@@ -3631,7 +3634,7 @@
 "lat": 52.205306,
 "lon": 20.959382,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3643,7 +3646,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o zlecenie specjalistycznej analizy określającej zakres i koszty prac związanych z udrożnieniem oraz kompleksową rewitalizacją kanału łączącego stawy w Parku Szczęśliwickim.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że w latach 2022-2023 podczas remontu mostu w dnie kanału pozostawiono odpady budowlane, co uniemożliwiło zachowanie przepływu wód. W 2026 roku wezwano wykonawcę do usunięcia materiału, zlecono inwentaryzację ornitologiczną oraz wybrano wykonawcę robót utrzymaniowych. Prace udrożnieniowe rozpoczną się po uzyskaniu decyzji Regionalnego Dyrektora Ochrony Środowiska.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -6500,7 +6500,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "wojszcz-joanna-interpelacja-nr-764",
-"updated": "2026-12-20T10:23:59",
+"updated": "2027-01-02T10:36:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_764_wersja_dost%C4%99pna.pdf/a7fae87e-621f-8bf7-f7e1-32ec40ba2c1b?t=1787748950906",
 "pdf_pismo_nazwa": "inter_nr_764_wersja_dostępna.pdf",
@@ -6520,9 +6520,17 @@
 "rodzaj": "adres",
 "ulica": "Żuromińska",
 "numer": "12"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Żuromińska"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Plac zabaw dla dzieci"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "996d71dbbfdf",
 "lokalizacje": [
 {
@@ -6530,10 +6538,19 @@
 "lat": 52.288567,
 "lon": 21.04615,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Żuromińska",
+"lat": 52.287234,
+"lon": 21.044237,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Plac zabaw dla dzieci"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -6542,7 +6559,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o pilne przeniesienie altany śmietnikowej użytkowanej przez Wspólnotę Mieszkaniową przy ul. Żuromińskiej 12. Prosi o umieszczenie jej w pierwotnej lokalizacji, około 50 metrów dalej, ze względu na zagrożenie sanitarne i bezpieczeństwo dzieci korzystających z pobliskiego placu zabaw.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie w tej sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

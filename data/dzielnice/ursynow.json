@@ -4136,7 +4136,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "rojewski-mateusz-interpelacja-nr-597",
-"updated": "2026-12-20T10:28:54",
+"updated": "2027-01-02T10:35:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/597_interpelacja.pdf/b608638a-c0ce-c860-f21d-bd185ec11b50?t=1788262071614",
 "pdf_pismo_nazwa": "597_interpelacja.pdf",
@@ -4157,11 +4157,17 @@
 "ulica": "Kłobucka"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Postępu"
+"rodzaj": "skrzyzowanie",
+"ulica": "Kłobucka",
+"ulica2": "Złoty Potok"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Kłobucka",
+"ulica2": "Koprowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "57c106409511",
 "lokalizacje": [
 {
@@ -4169,7 +4175,21 @@
 "lat": 52.164298,
 "lon": 20.992257,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kłobucka / Złoty Potok",
+"lat": 52.161772,
+"lon": 20.992314,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kłobucka / Hilarego Koprowskiego",
+"lat": 52.159144,
+"lon": 20.992368,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4181,7 +4201,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualny stan realizacji przebudowy ul. Kłobuckiej, w tym które elementy postulatów mieszkańców zostały zrealizowane, które są w trakcie realizacji, a które nie mają zapewnionego finansowania. Pyta również o termin zakończenia prac na odcinku Kłobucka 6-6D oraz o działania Dzielnicy wobec ZDM i inwestorów w celu zapewnienia spójnej przebudowy całej ulicy.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza przekazał interpelację do Zarządu Dróg Miejskich w celu zajęcia stanowiska i udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4193,7 +4216,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-02",
 "slug": "rojewski-mateusz-interpelacja-nr-596",
-"updated": "2026-12-20T10:29:01",
+"updated": "2027-01-02T10:35:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/596_interpelacja.pdf/1eba8c3d-9f90-d677-21fa-d60b920538ac?t=1788262071366",
 "pdf_pismo_nazwa": "596_interpelacja.pdf",
@@ -4205,15 +4228,12 @@
 "tresc": "al. Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 18\r\nursynow.zorQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nte Radny Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 16 sierpnia 2026 r.\r\n\r\nPan\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nINTERPELACJA\r\nw sprawie bezpiecznego połączenia rowerowego ul. Dereniowej z ul. Romera\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nMieszkańcy wskazują na brak krótkiego i legalnego połączenia rowerowego pomiędzy ciągiem w ul.\r\nDereniowej a ul. Romera. W praktyce rowerzyści korzystają z istniejących przejść i chodników, mimo\r\nże niewielka inwestycja mogłaby uporządkować ruch i stworzyć spokojne połączenie\r\nwewnątrzosiedlowe.\r\n\r\nPostulat takiego łącznika pojawiał się w społecznych koncepcjach tras rowerowych już wiele lat temu.\r\nProszę o ponowną analizę możliwości wykonania krótkiego ciągu pieszo-rowerowcgo, drogi dla\r\nrowerów albo dopuszczenia ruchu rowerowego w istniejącym układzie.\r\n\r\nW związku z powyższym proszę o odpowiedź na następujące pytania;\r\n\r\n1. Kto jest właścicielem i zarządcą terenu na najkrótszym połączeniu ul. Dereniowej z ul. Romera?\r\n\r\n2. Czy wykonanie legalnego łącznika jest możliwe technicznie i własnościowo; jeżeli nie, jakie są\r\nkonkretne przeszkody?\r\n\r\n3. Czy Dzielnica zleci przygotowanie wariantu organizacji ruchu i oszacowanie kosztów realizacji?\r\n\r\n7 ażaniem\r\n( | (o.\r\nMateu$ż Rojewski\r\n\r\nRadny Dzielnicy Ursynów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Dereniowa"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Eugeniusza Romera"
+"rodzaj": "skrzyzowanie",
+"ulica": "Dereniowa",
+"ulica2": "Ramera"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "62aa595c5e4a",
 "lokalizacje": [
 {
@@ -4221,14 +4241,7 @@
 "lat": 52.147518,
 "lon": 21.042555,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Eugeniusza Romera",
-"lat": 52.155886,
-"lon": 21.023432,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4240,7 +4253,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o możliwość stworzenia bezpiecznego połączenia rowerowego między ulicami Dereniową a Romera. Interesuje go, kto jest zarządcą terenu na najkrótszej trasie, czy inwestycja jest możliwa technicznie i własnościowo oraz czy dzielnica zleci przygotowanie wariantu organizacji ruchu i szacunek kosztów.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Biura Drogownictwa i Komunikacji m.st. Warszawy w celu analizy możliwości realizacji połączenia rowerowego. Odpowiedź zostanie udzielona po zakończeniu postępowania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4252,7 +4268,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "rojewski-mateusz-interpelacja-nr-595",
-"updated": "2026-12-20T10:29:10",
+"updated": "2027-01-02T10:35:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/595_interpelacja.pdf/590b5f1a-5034-dc82-da7a-896672416b60?t=1788262071112",
 "pdf_pismo_nazwa": "595_interpelacja.pdf",
@@ -4271,9 +4287,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Karczunkowska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Karczunkowska",
+"ulica2": "Puławska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c4e193c767d9",
 "lokalizacje": [
 {
@@ -4281,7 +4302,14 @@
 "lat": 52.109802,
 "lon": 20.997078,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Karczunkowska / Puławska",
+"lat": 52.111281,
+"lon": 21.018366,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4293,7 +4321,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualny harmonogram rozbudowy ul. Karczunkowskiej od ul. Puławskiej do granicy miasta, w tym etapy dokumentacji, decyzji środowiskowej i przygotowania wniosku o ZRID oraz przyczyny dotychczasowych opóźnień. Interesuje go także przewidywany termin uzyskania ZRID, zabezpieczenia finansowania i rozpoczęcia robót oraz planowane naprawy nawierzchni i zabezpieczenia dla pieszych do czasu kompleksowej rozbudowy.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał pismo do Stołecznego Zarządu Rozbudowy Miasta w celu zajęcia stanowiska i udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4305,7 +4336,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-02",
 "slug": "rojewski-mateusz-interpelacja-nr-594",
-"updated": "2026-12-20T10:29:16",
+"updated": "2027-01-02T10:35:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/594_interpelacja.pdf/510d0b4c-0aae-74ce-3a4d-e79e43088902?t=1788262070864",
 "pdf_pismo_nazwa": "594_interpelacja.pdf",
@@ -4317,76 +4348,26 @@
 "tresc": "al. Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 7118\r\nursynow.zorQ©um.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nże Radny Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 16 sierpnia 2026 r.\r\n\r\nPan\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nINTERPELACJA\r\nw sprawie możliwości utworzenia ogólnodostępnej pływalni odkrytej na Ursynowie\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nMieszkańcy zwracają uwagę na duże zainteresowanie pływalnią letnią w Parku Kultury w Powsinie oraz\r\nkolejki występujące w okresach wysokich temperatur. Na terenie Ursynowa działają pływalnie kryte\r\nUCSiR, jednak brakuje dzielnicowego, ogólnodostępnego obiektu odkrytego o charakterze\r\nrekreacyjnym.\r\n\r\nProszę o ocenę, czy Dzielnica analizowała utworzenie sezonowej pływalni odkrytej, wodnego kąpieliska\r\nmiejskiego albo mniejszego kompleksu basenów i wodnego placu zabaw.\r\n\r\nW związku z powyższym proszę o odpowiedź na następujące pytania:\r\n\r\n1. Czy prowadzono dotychczas analizę zapotrzebowania i możliwych lokalizacji takiego obiektu?\r\n2. Czy istnieje nieruchomość miejska, którą można byłoby przeznaczyć na ten cel?\r\n\r\n3. Czy Zarząd Dzielnicy wystąpi o analizę wykonalności, wstępne oszacowanie kosztów i możliwy\r\n\r\nmodel realizacji inwestycji?\r\n\r\n_/”Łpoważaniem\r\n\r\nMątęusz Rojewski\r\n\r\nRadny Dzielnicy Ursynów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Park Kultury w Powsinie"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Pływalnia letnia"
+"rodzaj": "obszar",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "11df28941398",
-"lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Park Kultury w Powsinie",
-"lat": 52.113415,
-"lon": 21.091026,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pływalnia letnia",
-"lat": 52.115937,
-"lon": 21.092817,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy Zarząd Dzielnicy analizował możliwość utworzenia sezonowej pływalni odkrytej, wodnego kąpieliska miejskiego lub mniejszego kompleksu basenów i wodnego placu zabaw na Ursynowie, uwzględniając zapotrzebowanie mieszkańców i potencjalne lokalizacje.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy nie prowadził dotychczas analizy dotyczącej utworzenia pływalni odkrytej. W odpowiedzi na interpelację przekazano, że temat zostanie uwzględniony w planach inwestycyjnych na kolejne lata.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4398,7 +4379,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-02",
 "slug": "rojewski-mateusz-interpelacja-nr-593",
-"updated": "2026-12-20T10:29:23",
+"updated": "2027-01-02T10:35:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/593_interpelacja.pdf/9f226d49-d986-88a8-d20d-0962cfa22383?t=1788262070442",
 "pdf_pismo_nazwa": "593_interpelacja.pdf",
@@ -4414,15 +4395,12 @@
 "ulica": "Rolna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Makolągwy"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pustułeczki"
+"rodzaj": "skrzyzowanie",
+"ulica": "Makolągwy",
+"ulica2": "Pustułeczki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "683256d9b5d2",
 "lokalizacje": [
 {
@@ -4430,35 +4408,24 @@
 "lat": 52.175842,
 "lon": 21.0266,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Makolągwy",
-"lat": 52.144836,
-"lon": 21.026298,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pustułeczki",
-"lat": 52.144147,
-"lon": 21.025034,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Makolągwy / Pustułeczki"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów",
-"Ursynów"
+"Mokotów"
 ],
 "obszary": [
-"Mokotów",
-"Ursynów"
-]
+"Mokotów"
+],
+"podsumowanie_pismo": "Radny pyta o przeprowadzenie oględzin odcinka ul. Rolnej między ul. Makolągwy a ul. Pustułeczki oraz przedstawienie informacji o stanie technicznym, zarządcy drogi i celu ustawienia słupków. Pyta o terminy napraw doraźnych, planowaną przebudowę nawierzchni oraz możliwość korekty lokalizacji słupków.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4470,7 +4437,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-17",
 "slug": "rojewski-mateusz-interpelacja-nr-592",
-"updated": "2026-12-20T10:29:51",
+"updated": "2027-01-02T10:35:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/592_interpelacja.pdf/db1d712b-29a1-0658-8267-12f4d8663f7f?t=1788262070194",
 "pdf_pismo_nazwa": "592_interpelacja.pdf",
@@ -4487,54 +4454,26 @@
 "tresc_odpowiedzi": "ge Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\n\r\nĘ Jo» ie Aleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01, faks 22443 7291\r\nNo ursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\ngź\r\n\r\nWarszawa, 14 września 2026 r.\r\nZnak sprawy: UD-XII-ZOR.0003.133.2026.AKU\r\n\r\nPan\r\nMateusz Rojewski\r\nRadny Dzielnicy Ursynów m.st. Warszawy\r\n\r\nDotyczy: interpelacji w sprawie sposobu organizacji pracy przedszkoli w okresie wakacyjnym.\r\n\r\nASLA ME <j |\r\nodpowiadając na Pana interpelację w sprawie sposobu organizacji pracy przedszkoli w okresie\r\nwakacyjnym, zarejestrowaną pod nr 592, informuję, że:\r\n\r\nAd1\r\n\r\nW zapisach na dyżur wakacyjny mogły brać udział jedynie dzieci, które w roku szkolnym 2025/2026\r\nuczęszczały do przedszkoli lub oddziałów przedszkolnych w szkołach podstawowych prowadzonych\r\nprzez m.st. Warszawę. Każde dziecko miało zapewnione miejsce w czasie dyżuru w swoim\r\nmacierzystym przedszkolu. W czasie przerwy dzieci mogły korzystać z zajęć w innym przedszkolu\r\n\r\nlub oddziale przedszkolnym w szkole na terenie całego m.st. Warszawy. We wniosku o przyjęcie\r\ndziecka na dyżur wakacyjny, w każdym z trzech turnusów, rodzice mogli wybrać nieograniczoną liczbę\r\nplacówek. Kolejność przyjęć na dyżur wakacyjny ustalał dyrektor przedszkola lub szkoły.\r\nPierwszeństwo w przyjęciu miały dzieci uczęszczające do danego przedszkola lub oddziału\r\nprzedszkolnego, a następnie dzieci z innych przedszkoli i oddziałów przedszkolnych w dzielnicy.\r\n\r\nNa pozostałe wolne miejsca przyjmowane były dzieci z przedszkoli i oddziałów przedszkolnych\r\n\r\nz innych dzielnic. Jeżeli o przyjęcie na dyżur ubiegało się więcej dzieci niż przedszkole miało wolnych\r\nmiejsc, w pierwszej kolejności do przyjęcia kwalifikowane były dzieci rodziców/opiekunów prawnych\r\npracujących. W przypadku grupy kandydatów spełniających te same kryteria, kolejność przyjęć ustalał\r\ndyrektor przedszkola lub szkoły.\r\n\r\nZ dostępnych danych wynika, że w 2026 r. na dyżury wakacyjne do ursynowskich przedszkoli zostało\r\nprzyjętych 3375 dzieci (I turnus - 1046, II turnus — 948, III turnus - 1381), z czego 98,82% stanowiły\r\ndzieci zamieszkate na terenie Warszawy.\r\n\r\nAd 2\r\n\r\nZ informacji uzyskanej od operatora systemu, firmy Asseco, liczba dzieci, które nie otrzymały miejsc\r\n\r\nw pełnym wnioskowanym okresie (w tym dzieci, które nie zostały zakwalifikowane na wszystkie\r\nwybrane turnusy), w pierwszej rekrutacji wyniosła 1674.\r\n\r\nNależy podkreślić, że w tym roku zapisy uzupełniające były prowadzone w elektronicznym systemie\r\nzapisów zgodnie z harmonogramem oraz na wolne miejsca w poszczególnych tygodniach danego\r\nturnusu. Dzieci były kwalifikowane do przyjęcia na każdy tydzień oddzielnie, dlatego jeśli kandydat\r\naplikował na trzy pojedyncze tygodnie, a dostał się na dwa, również został ujęty w tej statystyce.\r\nUrząd Dzielnicy Ursynów m.st. Warszawy nie posiada informacji statystycznych nt. końcowej liczby\r\ndzieci, które nie zostały zakwalifikowane na wybrane we wnioskach turnusy w rekrutacji uzupełniającej\r\ni w wyniku późniejszych zapisów na wolne miejsca, ponieważ prowadzone były one bezpośrednio przez\r\ndyrektorów placówek.\r\n\r\nAd 3\r\nNa dyżury wakacyjne w dzielnicy Ursynów w 2026 r. przygotowano 3831 miejsc.\r\n\n\nZ uwagi na zmniejszoną liczbę oddziałów przedszkolnych oferowanych miejsc było nieco mniej\r\n\r\nniż w latach ubiegłych (przy mniejszej liczbie oddziałów placówki dysponują mniej liczną kadrą\r\npedagogiczną). W tym roku, decyzją Biura Edukacji m.st. Warszawy, w rekrutacji miejskiej nie brali też\r\nudziału wychowankowie publicznych przedszkoli, dla których m.st. Warszawa nie jest organem\r\nprowadzącym. W konsekwencji miejsca oferowane przez te przedszkola, również nie były wskazywane\r\nw ofercie.\r\n\r\nAd 4\r\n\r\nDyżur wakacyjny był organizowany przez wszystkie ursynowskie przedszkola prowadzone przez\r\nm.st. Warszawę. Ze względu na remont nie odbył się jedynie w oddziale przedszkolnym w Szkole\r\nPodstawowej z Oddziałami Integracyjnymi nr 318 im. J. Ch. Andersena. Należy podkreślić, że dyżur\r\nw Przedszkolu nr 79, zamiast w macierzystej siedzibie, odbył się w budynku Przedszkola nr 126\r\nprzy ul. Wokalnej 1.\r\n\r\nAd5\r\n\r\nW bieżącym roku zapisy uzupełniające na dyżur wakacyjny były prowadzone w elektronicznym\r\nsystemie zapisów zgodnie z harmonogramem oraz na wolne miejsca w poszczególnych tygodniach\r\ndanego turnusu. Dzieci były kwalifikowane do przyjęcia na każdy tydzień oddzielnie.\r\n\r\nPo zakończeniu zapisów uzupełniających, 17 czerwca br., na stronie Biura Edukacji m.st. Warszawy\r\nzostał opublikowany wykaz wolnych miejsc w dyżurujących przedszkolach i szkołach na terenie całego\r\nm.st. Warszawy — zapisy na wolne miejsca trwały przez całe wakacje i prowadzone były bezpośrednio\r\nprzez dyrektorów. W celu zapisu dziecka do placówki, która dysponowała wolnymi miejscami, rodzice\r\nzgłaszali się do dyżurującej jednostki. Wykaz wolnych miejsc dostępny byt w systemie rekrutacyjnym.\r\n\r\nAd 6\r\n\r\nZarówno m.st. Warszawa, jak i dzielnica Ursynów każdego roku monitorują liczbę dostępnych miejsc\r\nna dyżury wakacyjne, z których mogą korzystać kandydaci. Pojawiające się w systemie wolne miejsca\r\nprzed rozpoczęciem dyżuru lub w trakcie jego trwania są oferowane innym dzieciom. Zapisami zajmują\r\nsię już konkretne placówki, do których aplikują kandydaci.\r\n\r\nAd 7\r\n\r\nMiasto Stołeczne Warszawa każdego roku prowadzi analizy dotyczące zapotrzebowania na miejsca\r\npodczas dyżurów wakacyjnych oraz monitoruje sytuację. Przy ustalaniu sieci przedszkoli dyżurujących\r\nuwzględnia się możliwości organizacyjne i lokalowe przedszkola, liczbę zgłoszeń rodziców,\r\nzaplanowane w placówkach na okres wakacyjny prace remontowo-modernizacyjne, a także prawo\r\nnauczycieli oraz pracowników obsługi i administracji do urlopu wypoczynkowego.\r\n\r\nAd8\r\n\r\nZauważalne jest, że w Warszawie każdego roku zwiększa się liczba rodziców i opiekunów prawnych\r\nzainteresowanych zapisem dziecka aż na trzy turnusy dyżurów wakacyjnych, czyli na cały okres\r\nwakacji. Według danych pozyskanych z placówek z ubiegłorocznych dyżurów wakacyjnych wynika\r\njednak, że w okresie dyżuru do przedszkoli uczęszcza blisko ok. 70% dzieci zapisanych na dyżur.\r\n\r\nNa terenie dzielnicy Ursynów średnia dzienna frekwencja w poszczególnych przedszkolach wynosiła\r\nw tym roku od 51 do 88%. Biuro Edukacji m.st. Warszawy nieustannie apeluje więc do rodziców\r\n\r\no rozsądne i przemyślane planowanie opieki wakacyjnej dla swoich dzieci. Pomimo tego, często\r\nzdarzają się sytuacje, że rodzice zapisują dziecko na dany dyżur i w ostatnim momencie rezygnują\r\n\r\nz miejsca. Prawo nie pozwala jednak na wprowadzenie jakichkolwiek sankcji dla rodziców, którzy\r\nblokują miejsca innym dzieciom.\r\n\r\n* ia ;\r\n\r\nDo wiadomości:\r\n1. a/a\r\n\r\nBFI Kemp\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Tennis Spot"
+"rodzaj": "dzielnica",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5e1d6bfd3923",
-"lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Tennis Spot",
-"lat": 52.14086,
-"lon": 20.994902,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o organizację dyżurów wakacyjnych w ursynowskich przedszkolach, w tym o liczbę przyjętych i nieprzyjętych dzieci, liczbę przygotowanych miejsc w latach 2024–2026, placówki nieorganizujące dyżuru oraz możliwości lepszego dostosowania oferty do potrzeb rodziców.",
+"podsumowanie_odpowiedz": "Przyjęto 3375 dzieci na dyżury wakacyjne w 2026 roku (I turnus – 1046, II – 948, III – 1381). Liczba nieprzyjętych dzieci w pierwszej rekrutacji wyniosła 1674. Przygotowano 3831 miejsc, co stanowiło spadek w porównaniu do lat ubiegłych. Dyżur nie odbył się jedynie w oddziale przedszkolnym SP nr 318 z powodu remontu, natomiast w Przedszkolu nr 79 dyżur zorganizowano w innej lokalizacji. Wolne miejsca były udostępniane w trakcie wakacji poprzez system rekrutacyjny i bezpośrednie zapisy w placówkach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4546,7 +4485,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "nowocien-pawel-interpelacja-nr-591",
-"updated": "2026-12-20T10:31:25",
+"updated": "2027-01-02T10:35:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/591+interpelacja.pdf/807e6b6c-e656-033b-99c1-6d2bb8e4aec3?t=1788258175948",
 "pdf_pismo_nazwa": "591+interpelacja.pdf",
@@ -4563,19 +4502,66 @@
 "tresc_odpowiedzi": "+\r\n\r\nGŁ\r\n\r\n%e Zastępca Burmistrza Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 15, faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 11 września 2026\r\nUD-XII-WIR-B.1610.1.2026.JCT\r\n\r\nZARZĄD DRÓG MIEJSKICH\r\nUL. CHMIELNA 120\r\n00-801 WARSZAWA\r\n\r\nDotyczy: Interpelacja nr 591\r\n\r\nW związku ze złożoną interpelacją Radnego Dzielnicy Ursynów Pana Pawła Nowocienia\r\nzarejestrowaną pod nr 591 w sprawie poprawy bezpieczeństwa w rejonie przystanku Taborowa 02,\r\n\r\nw związku z przebudową ul. Kłobuckiej na odcinku Kłobucka 10a - Kłobucka 18, zwracam się z prośbą\r\no zajęcie stanowiska i przesłanie odpowiedzi do tutejszej jednostki.\r\n\r\nW odpowiedzi prosimy o podanie numeru interpelacji: 591\r\n\r\nZ wyrazami szacunku\r\n\r\nKlaudiusz Ostrowski\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Ursynów\r\n\r\n11 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałączniki:\r\n\r\n1. Interpelacja nr 591\r\n\r\nOtrzymują:\r\n1. Adresat\r\n2. Wydział Organizacyjny Dzielnicy Ursynów m. st. Warszawy\r\n3. Zespół Obsługi Rady Dzielnicy Ursynów m. st. Warszawy\r\n4. a/a",
 "lok_wzmianki": [
 {
+"rodzaj": "adres",
+"ulica": "Kłobucka",
+"numer": "10a"
+},
+{
+"rodzaj": "adres",
+"ulica": "Kłobucka",
+"numer": "18"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Taborowa",
+"nazwa": "przystanek Taborowa 02"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Taborowa"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Kłobucka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7ba5c55997ff",
 "lokalizacje": [
+{
+"nazwa": "Kłobucka 10a",
+"lat": 52.165589,
+"lon": 20.992766,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kłobucka 18",
+"lat": 52.167352,
+"lon": 20.994019,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Taborowa 02",
+"lat": 52.166992,
+"lon": 20.993098,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Taborowa",
+"lat": 52.165419,
+"lon": 20.995586,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Kłobucka",
 "lat": 52.164298,
 "lon": 20.992257,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4587,7 +4573,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań mających na celu poprawę bezpieczeństwa w rejonie przystanku Taborowa 02, położonego na wzniesieniu. Prosi o dostawienie bariery ochronnej na krawędzi podwyższenia oraz o uzupełnienie oznakowania poziomego wskazującego przejście przez drogę dla rowerów w rejonie dojścia do przystanku.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu zajęcia stanowiska i przygotowania odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4599,7 +4588,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-08",
 "slug": "nowocien-pawel-interpelacja-nr-590",
-"updated": "2026-12-20T10:31:41",
+"updated": "2027-01-02T10:35:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/590+interpelacja.pdf/68e8bac8-2e6b-cf09-099b-01320baeac61?t=1788258172652",
 "pdf_pismo_nazwa": "590+interpelacja.pdf",
@@ -4616,63 +4605,32 @@
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\n\r\n%e Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01, faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 7 grudnia 2026 r.\r\n\r\nPan\r\nPaweł Nawocień\r\nRadny Dzielnicy Ursynów m.st Warszawy\r\n\r\nDotyczy: stanu małej architektury przy siłowniach plenerowych na skwerze u zbiegu ul.\r\nBokserskiej i Kłobuckiej oraz u zbiegu ul. Poleczki i Wyczółki\r\n\r\nSzanowny Panie,\r\n\r\nW odpowiedzi na interpelację w sprawie stanu małej architektury znajdującej się przy siłowniach\r\nplenerowych na skwerze u zbiegu ul. Bokserskiej i Kłobuckiej oraz na skwerze u zbiegu ul. Poleczki i\r\nWyczółki, informuję, że:\r\n\r\n1. Elementy małej architektury znajdujące się na skwerze u zbiegu ul. Bokserskiej i Kłobuckiej\r\nzostały zdemontowane. Do końca 2026 r. planowany jest montaż nowej ławki oraz kosza na\r\nodpady.\r\n\r\n2. Elementy małej architektury znajdujące się na skwerze u zbiegu ul. Poleczki i Wyczółki zostaną\r\nnaprawione do końca 2026 r., prace w tym zakresie zostały zlecone.\r\n\r\nZ wyrazami szacunku\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy\r\nUrząd Dzielnicy Ursynów\r\n7 grudnia 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Bokserska"
+"rodzaj": "skrzyzowanie",
+"ulica": "Bokserska",
+"ulica2": "Kłobucka"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Kłobucka"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Poleczki"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Wyczółki"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Siłownia Plenerowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Poleczki",
+"ulica2": "Wyczółki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b42ef7031b4e",
 "lokalizacje": [
 {
-"nazwa": "Bokserska",
-"lat": 52.169328,
-"lon": 20.998593,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Bokserska / Kłobucka",
+"lat": 52.169587,
+"lon": 20.997159,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Kłobucka",
-"lat": 52.164298,
-"lon": 20.992257,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Poleczki",
-"lat": 52.1562,
-"lon": 21.000939,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Wyczółki",
-"lat": 52.157482,
-"lon": 21.004499,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Siłownia Plenerowa",
-"lat": 52.276999,
-"lon": 20.917165,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Poleczki / Wyczółki",
+"lat": 52.154817,
+"lon": 21.007041,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4680,11 +4638,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany"
+"Mokotów",
+"Ursynów"
 ],
 "obszary": [
-"Bielany"
-]
+"Mokotów",
+"Ursynów"
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań naprawczych lub wymianę zdegradowanych ławek i koszy na śmieci przy siłowniach plenerowych na dwóch skwerach: u zbiegu ul. Bokserskiej i Kłobuckiej oraz u zbiegu ul. Poleczki i Wyczółki.",
+"podsumowanie_odpowiedz": "Na skwerze u zbiegu ul. Bokserskiej i Kłobuckiej elementy zostały zdemontowane, a do końca 2026 r. planowany jest montaż nowej ławki i kosza. Na skwerze u zbiegu ul. Poleczki i Wyczółki zaplanowano naprawę elementów do końca 2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4696,7 +4659,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "nowocien-pawel-interpelacja-nr-589",
-"updated": "2026-12-20T10:31:55",
+"updated": "2027-01-02T10:35:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/589+interpelacja.pdf/b35df9e8-1d16-a8ef-3d79-6ae3d3a1a033?t=1788258168175",
 "pdf_pismo_nazwa": "589+interpelacja.pdf",
@@ -4713,43 +4676,26 @@
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\n\r\n%e Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01,faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 11 września 2026\r\nZnak sprawy: UD-XII-ZOR.0003.130.2026.AKU\r\n\r\nPan\r\nPaweł Nowocień\r\nRadny Dzielnicy Ursynów m. st. Warszawy\r\n\r\nDotyczy: odpowiedź na Interpelację nr 589\r\n\r\nSzanowny Panie,\r\n\r\nW odpowiedzi na Pana interpelację z 24 sierpnia 2026 r. zarejestrowaną pod numerem 589, w sprawie\r\nmontażu instalacji fotowoltaicznych na budynkach wchodzących w skład gminnego zasobu lokalowego\r\nDzielnicy Ursynów m. st. Warszawy, informuję, jak niżej.\r\n\r\nAd. 1. Budynki wchodzące w skład gminnego zasobu lokalowego Dzielnicy Ursynów nie są wyposażone\r\nw instalacje fotowoltaiczne.\r\n\r\nAd. 2. Aktualnie trwa postępowanie przetargowe o udzielenie zamówienia publicznego, którego\r\nprzedmiotem jest: Zaprojektowanie i wykonanie instalacji fotowoltaicznych na dachach budynków\r\nmieszkalnych: przy ul. Kłobuckiej 14, ul. Kłobuckiej 16A/18B, ul. Kłobuckiej 18C, ul. Kłobuckiej\r\n16B/18D, należących do zasobu lokalowego Dzielnicy Ursynów w Warszawie. Po wyłonieniu\r\nWykonawcy, zostanie podpisana umowa na realizację instalacji fotowoltaicznych na wyżej wskazanych\r\nbudynkach komunalnych jeszcze w bieżącym roku.\r\n\r\nMoc poszczególnych instalacji fotowoltaicznych kształtuje się następująco:\r\n\r\n- budynek przy ul. Kłobuckiej 14 - 36 kWp,\r\n\r\n- budynek przy ul. Kłobuckiej 16A/18B - 20 kwp,\r\n\r\n- budynek przy ul. Kłobuckiej 18C - 16 kwp,\r\n\r\n- budynek przy ul. Kłobuckiej 16B/18D - 29 kWp.\r\n\r\nW kolejnym etapie planujemy montaż instalacji na następujących budynkach: przy ul. Kłobuckiej 16/18,\r\nprzy ul. Kłobuckiej 18A, przy ul. Kłobuckiej 1 oraz przy ul. Rtm. W. Pileckiego 109 w Warszawie.\r\n\r\nAd. 3. Dla budynków wchodzących w skład gminnego zasobu lokalowego Dzielnicy Ursynów\r\n\r\nm. st. Warszawy przy ul. Ktobuckiej 14, ul. Kłobuckiej 16A/18B, ul. Kłobuckiej 18C, ul. Kłobuckiej\r\n16B/18D w Warszawie przeprowadzono analizę techniczną dotyczącą możliwości wykonania instalacji\r\nfotowoltaicznych.\r\n\r\nW ramach przygotowania inwestycji opracowano w listopadzie 2025 roku ekspertyzy konstrukcyjne\r\ndotyczące możliwości dodatkowego obciążenia konstrukcji dachów panelami fotowoltaicznymi.\r\nEkspertyza obejmowała analizę stanu technicznego budynków oraz konstrukcji dachów pod kątem\r\nmożliwości montażu instalacji fotowoltaicznych. Na podstawie przeprowadzonych analiz stwierdzono\r\nmożliwość wykonania instalacji paneli fotowoltaicznych na analizowanych stropodachach budynków,\r\nprzy zachowaniu warunków i zaleceń określonych w ekspertyzie.\r\n\r\nPonadto 10.12.2025 r. opracowano Program Funkcjonalno-Użytkowy dla zadania polegającego na\r\nzaprojektowaniu i wybudowaniu instalacji fotowoltaicznych o mocy maksymalnej 36 kWp, 20 kwp,\r\n\n\n16 kWp, 29 kWp (dla wyżej wskazanych budynków). Dokumenty określają zakres oraz wymagania\r\ntechniczne, funkcjonalne i użytkowe dotyczące planowanej inwestycji, w szczególności w zakresie\r\nwykonania dokumentacji projektowej, doboru i rozmieszczenia modułów fotowoltaicznych,\r\nfalowników, konstrukcji wsporczej, instalacji elektrycznej, zabezpieczeń, monitoringu pracy instalacji,\r\na także wykonania prób i odbioru inwestycji.\r\n\r\nPlanowane instalacje będą służyć produkcji energii elektrycznej na potrzeby budynków, co powinno\r\nprzyczynić się do ograniczenia ilości energii pobieranej z sieci elektroenergetycznej, a tym samym do\r\nzmniejszenia kosztów zakupu energii elektrycznej.\r\n\r\nNa obecnym etapie przygotowania inwestycji nie została sporządzona analiza ekonomiczna obejmująca\r\nszczegółowe wyliczenia przewidywanych oszczędności oraz okresu zwrotu nakładów inwestycyjnych.\r\nOcena efektów ekonomicznych przedsięwzięcia będzie możliwa po określeniu rzeczywistych kosztów\r\nrealizacji inwestycji oraz przy uwzględnieniu przewidywanej produkcji energii, poziomu jej zużycia na\r\npotrzeby budynków i cen energii elektrycznej.\r\n\r\nZ wyrazami szacunku\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy\r\nUrząd Dzielnicy Ursynów\r\n11 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nDo wiadomości:\r\n\r\n1. Wydział Organizacyjny dla Dzielnicy Ursynów m.st. Warszawy.\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Otwarta"
+"rodzaj": "dzielnica",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ca3b54669598",
-"lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Otwarta",
-"lat": 52.237438,
-"lon": 21.148061,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ursynów pyta o możliwość montażu instalacji fotowoltaicznych na budynkach gminnego zasobu lokalowego w celu obniżenia kosztów utrzymania nieruchomości wspólnych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Ursynów informuje, że budynki gminnego zasobu lokalowego nie posiadają instalacji fotowoltaicznych. Aktualnie trwa postępowanie przetargowe na montaż instalacji na czterech budynkach przy ul. Kłobuckiej o łącznej mocy 101 kWp, z planowanym zakończeniem w bieżącym roku. W kolejnym etapie planowany jest montaż na kolejnych czterech budynkach. Przeprowadzono analizy techniczne, natomiast analiza ekonomiczna nie została jeszcze sporządzona.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4761,7 +4707,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "bartosik-michal-interpelacja-nr-588",
-"updated": "2026-12-20T10:37:02",
+"updated": "2027-01-02T10:35:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/588+interpelacja.pdf/41376355-3351-45cf-4249-2f626dbec5cb?t=1788258164284",
 "pdf_pismo_nazwa": "588+interpelacja.pdf",
@@ -4780,9 +4726,18 @@
 {
 "rodzaj": "ulica",
 "ulica": "Leśna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Leśna",
+"ulica2": "Kajakowa"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Głaz upamiętniający deszyfrantów Enigmy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6297320a48c1",
 "lokalizacje": [
 {
@@ -4790,10 +4745,13 @@
 "lat": 52.128918,
 "lon": 21.033845,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Leśna / Kajakowa",
+"nieznany obiekt: Głaz upamiętniający deszyfrantów Enigmy"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -4802,7 +4760,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o możliwość wykonania frezowania istniejącej nawierzchni oraz ułożenia nowej warstwy asfaltowej na ul. Leśnej, na odcinku od ul. Kajakowej do głazu upamiętniającego deszyfrantów Enigmy, ze względu na zły stan nawierzchni i sygnały mieszkańców.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że ul. Leśna została zakwalifikowana do remontu nawierzchni asfaltowej w 2027 roku. Do tego czasu prowadzone będzie bieżące utrzymanie, w tym uzupełnianie ubytków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
