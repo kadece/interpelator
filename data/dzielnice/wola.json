@@ -14076,7 +14076,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "jankowski-karol-interpelacja-nr-909",
-"updated": "2026-12-20T08:47:22",
+"updated": "2027-01-02T10:00:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+909+Radny+Karol+Jankowski.pdf/1c3d0948-98c5-fabe-c814-021fa4421680?t=1790076994276",
 "pdf_pismo_nazwa": "Interpelacja+909+Radny+Karol+Jankowski.pdf",
@@ -14097,7 +14097,7 @@
 "numer": "25"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "878358c344e4",
 "lokalizacje": [
 {
@@ -14105,7 +14105,7 @@
 "lat": 52.244115,
 "lon": 20.953364,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14117,7 +14117,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o pilne zabezpieczenie niestabilnego włazu w chodniku przy ul. Magistrackiej 25, który stanowi zagrożenie dla pieszych, oraz o ustalenie gestora infrastruktury i termin naprawy.",
+"podsumowanie_odpowiedz": "Zastępca burmistrza informuje, że interpelacja została przekazana gestorowi sieci podziemnej, którym jest Orange S.A., a odpowiedź zostanie udzielona po otrzymaniu informacji od gestora.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14129,7 +14132,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-908",
-"updated": "2026-12-20T08:47:04",
+"updated": "2027-01-02T10:00:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+908+Radny+Jaros%C5%82aw+Lewandowski.pdf/4fc2c15a-422d-77a9-c9e4-1df3b5e30374?t=1790076849688",
 "pdf_pismo_nazwa": "Interpelacja+908+Radny+Jarosław+Lewandowski.pdf",
@@ -14146,19 +14149,15 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Jana Długosza",
+"ulica": "Długosza",
 "numer": "2"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Cmentarz Ewangelicko-Augsburski"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Cmentarz ewangelicki"
+"rodzaj": "ulica",
+"ulica": "Młynarska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "33f34c5594cc",
 "lokalizacje": [
 {
@@ -14166,21 +14165,14 @@
 "lat": 52.241227,
 "lon": 20.970014,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Cmentarz Ewangelicko-Augsburski",
-"lat": 52.242424,
-"lon": 20.972086,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Cmentarz ewangelicki",
-"lat": 52.349893,
-"lon": 21.053797,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Młynarska",
+"lat": 52.239972,
+"lon": 20.970897,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14188,13 +14180,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
 "Wola"
 ],
 "obszary": [
-"Białołęka",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o naprawienie muru cmentarza ewangelicko-augsburskiego od strony ulicy Młynarskiej, na wysokości budynku przy ul. Długosza 2, ze względu na odpadający tynk i widoczne ubytki w cegłach, które mogą stanowić zagrożenie dla uczęszczanego chodnika.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy przekazał sprawę do Parafii Ewangelicko-Augsburskiej Świętej Trójcy w Warszawie w celu ustosunkowania się do problemu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14206,7 +14199,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-28",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-907",
-"updated": "2026-12-20T08:47:14",
+"updated": "2027-01-02T10:00:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+907+Radny+Jaros%C5%82aw+Lewandowski.pdf/b97b5f91-9bcb-6fd3-2da0-0fef8d051ab0?t=1790076571295",
 "pdf_pismo_nazwa": "Interpelacja+907+Radny+Jarosław+Lewandowski.pdf",
@@ -14224,11 +14217,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Jana Długosza",
+"ulica": "Długosza",
 "numer": "2"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9af3991b39c1",
 "lokalizacje": [
 {
@@ -14236,7 +14229,7 @@
 "lat": 52.241227,
 "lon": 20.970014,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14248,7 +14241,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość zaadoptowania dawnego schronu znajdującego się przy ul. Długosza 2 na potrzeby aktualnego miejsca schronienia.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Zakładu Gospodarowania Nieruchomościami w Dzielnicy Wola, która nie wyraża zgody na adaptację schronu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14282,7 +14278,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "gawrys-konrad-andrzej-interpelacja-nr-905",
-"updated": "2027-01-01T07:14:26",
+"updated": "2027-01-02T10:02:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+905++Radny+Konrad+Gawry%C5%9B.pdf/be341ce5-e595-9e57-d7b6-4aab5fc7dba2?t=1789736168616",
 "pdf_pismo_nazwa": "Interpelacja+905++Radny+Konrad+Gawryś.pdf",
@@ -14292,18 +14288,28 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.9,
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 18.09.2026 12:43\r\nAutor: Konrad GAWRYŚ\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu Radnego Dzielnicy Wola m.st. Warszawy składam\r\ninterpelację w sprawie zwiększenia wymiaru etatu fizjoterapeuty w Międzyszkolnym Ośrodku Sportowym nr 6\r\nWola oraz zabezpieczenia środków finansowych na zakup sprzętu niezbędnego do prowadzenia fizjoterapii.\r\n\r\nMOS Wola od wielu lat prowadzi szkolenie sportowe dzieci i młodzieży, osiągając bardzo dobre wyniki oraz\r\nliczne sukcesy sportowe na poziomie warszawskim, wojewódzkim i ogólnopolskim. Zawodnicy reprezentujący\r\nOśrodek regularnie uczestniczą w rozgrywkach i turniejach, zdobywając medale oraz zajmując wysokie miejsca\r\nw zawodach rangi mistrzowskiej. Osiągnięcia te są efektem systematycznej pracy zawodników, trenerów oraz\r\ncałego zespołu zaangażowanego w proces szkoleniowy.\r\n\r\nWysoki poziom szkolenia sportowego wiąże się jednocześnie ze znacznymi obciążeniami treningowymi. W\r\nprzypadku dzieci i młodzieży szczególnie istotne jest zapewnienie odpowiedniej profilaktyki urazów, szybkiej\r\npomocy w przypadku kontuzji oraz profesjonalnej fizjoterapii umożliwiającej bezpieczny powrót do treningów.\r\n\r\nDostępność fizjoterapeuty powinna być zatem dostosowana do liczby trenujących zawodników oraz\r\nintensywności prowadzonego szkolenia. Zwiększenie wymiaru etatu umożliwiłoby objęcie większej liczby\r\nzawodników bieżącą opieką fizjoterapeutyczną, prowadzenie działań profilaktycznych, wsparcie procesu\r\npowrotu do sprawności po urazach oraz właściwe przygotowanie zawodników do ponownego podjęcia pełnej\r\naktywności sportowej.\r\n\r\nRównie ważne jest zapewnienie fizjoterapeucie odpowiednich warunków pracy. Skuteczna fizjoterapia wymaga\r\ndostępu do profesjonalnego sprzętu i wyposażenia umożliwiającego prowadzenie terapii, ćwiczeń\r\nusprawniających, wzmacniających i stabilizacyjnych, a także działań związanych z regeneracją oraz\r\nprofilaktyką przeciążeń i urazów.\r\n\r\nMając na uwadze liczbę dzieci i młodzieży trenujących w MOS Wola, intensywność procesu szkoleniowego\r\noraz odnoszone przez zawodników sukcesy sportowe, wnoszę o zwiększenie wymiaru etatu fizjoterapeuty do\r\npoziomu odpowiadającego rzeczywistym potrzebom Ośrodka oraz o przyznanie dodatkowych środków\r\nfinansowych na zakup sprzętu niezbędnego do prowadzenia profesjonalnej fizjoterapii.\r\n\r\nZapewnienie odpowiedniej opieki fizjoterapeutycznej oraz właściwego wyposażenia stanowi inwestycję w\r\nzdrowie i bezpieczeństwo młodych sportowców. Jest również istotnym elementem tworzenia profesjonalnych\r\nwarunków szkolenia, umożliwiających zawodnikom MOS Wola dalszy rozwój oraz osiąganie kolejnych\r\nsukcesów sportowych.\r\n\r\nZ poważaniem\r\nKonrad Gawryś\r\n\r\n18.09.2026 | Wygenerowano za pomocą app.esesja.pl",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Międzyszkolny Ośrodek Sportowy nr 6 Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "82b8508e7efb",
 "lokalizacje": [],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Międzyszkolny Ośrodek Sportowy nr 6 Wola"
+],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
 "obszary": [],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny wnioskuje o zwiększenie wymiaru etatu fizjoterapeuty w Międzyszkolnym Ośrodku Sportowym nr 6 Wola oraz o przyznanie środków finansowych na zakup sprzętu niezbędnego do prowadzenia fizjoterapii.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wola przekazał wniosek do odpowiednich komórek organizacyjnych Urzędu m.st. Warszawy w celu rozpatrzenia możliwości zwiększenia etatu i zabezpieczenia środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14315,7 +14321,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "giemza-kamil-interpelacja-nr-904",
-"updated": "2026-12-20T08:52:39",
+"updated": "2027-01-02T10:02:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+904+Radny+Kamil+Giemza.pdf/197cbb15-dbbc-2994-c58c-a1bc28b7685e?t=1789736051594",
 "pdf_pismo_nazwa": "Interpelacja+904+Radny+Kamil+Giemza.pdf",
@@ -14332,12 +14338,19 @@
 "numer": "2"
 },
 {
-"rodzaj": "adres",
-"ulica": "Towarowa",
-"numer": "35"
+"rodzaj": "ulica",
+"ulica": "Towarowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Jaktorowska"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "854ab897394d",
 "lokalizacje": [
 {
@@ -14345,18 +14358,27 @@
 "lat": 52.234776,
 "lon": 20.979875,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Towarowa 35",
-"lat": 52.234972,
-"lon": 20.980273,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Towarowa",
+"lat": 52.230038,
+"lon": 20.985133,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Jaktorowska",
+"lat": 52.234333,
+"lon": 20.979137,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -14364,7 +14386,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o liczbę i charakter zgłoszeń dotyczących zakłócania porządku na terenie zielonym między budynkiem przy ul. Jaktorowskiej 2 a ul. Towarową 35 oraz o podejmowane interwencje służb. Interesuje go także termin usunięcia ławki przy Jaktorowskiej 2, wpływ likwidacji ławki na liczbę zgłoszeń oraz możliwość określenia głównych źródeł problemów. Ponadto wnioskuje o informację dotyczącą liczby mandatów nałożonych w wyniku interwencji oraz o podjęcie działań zwiększających bezpieczeństwo, w tym dodatkowe patrole i uzupełnienie infrastruktury w zakresie koszy na odpady.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazuje, że na wskazanym terenie prowadzone są regularne patrole Straży Miejskiej i Policji. Zgłoszenia dotyczące zakłócania porządku są rejestrowane i obsługiwane zgodnie z procedurami. Informacje dotyczące liczby interwencji, mandatów oraz analizy źródeł problemów zostaną przekazane w odrębnym piśmie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14376,7 +14401,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-30",
 "slug": "jankowski-karol-interpelacja-nr-903",
-"updated": "2026-12-20T08:52:25",
+"updated": "2027-01-02T10:02:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+903+Radni+Jaros%C5%82aw+Lewandowski%2C+Karol+Jankowski.pdf/9561232a-74d1-063b-aad9-a79c51c12d4b?t=1789735684449",
 "pdf_pismo_nazwa": "Interpelacja+903+Radni+Jarosław+Lewandowski,+Karol+Jankowski.pdf",
@@ -14391,16 +14416,38 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.76,
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\nTe Burmistrz Dzielnicy Wola Miasta Stołecznego Warszawy\r\n\r\nAleja „Solidarności\" 90, 01-003 Warszawa, tel. 22 443 56 06\r\nwola.sekretariatQum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 29 września 2026\r\n\r\n$Numer z rejestru pism wew\r\n\r\nPan\r\n\r\nJarosław Lewandowski\r\n\r\nRadny Dzielnicy Wola\r\n\r\nm. st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nZespół Obsługi Rady Dzielnicy\r\nI Inicjatyw Lokalnych wm.\r\n\r\nDotyczy: interpelacji nr 903 z dnia 17.09.2026 r. (UD-XVII-ZORIL.0003.38.2026) RPW/113897/2026\r\n\r\nSzanowny Panie,\r\n\r\nw związku z ww. interpelacją informuję, że w tej sprawie zwrócono się do Wydziału Spraw Społecznych\r\ni Zdrowia o przeanalizowanie przedstawionego zagadnienia i udzielenia odpowiedzi zgodnie z\r\nkompetencjami. Po uzyskaniu odpowiedzi zostanie ona Panu niezwłocznie przekazana.\r\n\r\nSprawę prowadzi: Dorota Glonkowska, dglonkowskaQum.warszawa.pl, telefon: 22-443-57-42,\r\nadres do korespondencji: Aleja „Solidarności” 90, 01-003 Warszawa,\r\nePUAP: / UMSTWarszawa / Urząd Dzielnicy Wola/ SkrytkaESP/ AE:PL-91593-27775-SARRD-35\r\n\r\nWojciech Lesiuk\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Saska",
+"numer": "73",
+"nazwa": "Progresja"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3e109e61b73d",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Saska 73",
+"lat": 52.233034,
+"lon": 21.059757,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+],
+"podsumowanie_pismo": "Radni wnioskują o zwrócenie się do Samodzielnego Publicznego Zakładu Opieki Zdrowotnej Wola - Śródmieście o sporządzenie opinii lekarskiej dotyczącej wpływu hałasu z koncertów i prób klubu muzycznego \"Progresja\" na zdrowie mieszkańców, w tym dzieci, osób starszych i osób z nerwicami.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza poinformował, że sprawa została przekazana do Wydziału Spraw Społecznych i Zdrowia celem analizy i udzielenia odpowiedzi zgodnie z kompetencjami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14412,7 +14459,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-30",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-903",
-"updated": "2026-12-20T08:49:56",
+"updated": "2027-01-02T10:02:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+903+Radni+Jaros%C5%82aw+Lewandowski%2C+Karol+Jankowski.pdf/9561232a-74d1-063b-aad9-a79c51c12d4b?t=1789735684449",
 "pdf_pismo_nazwa": "Interpelacja+903+Radni+Jarosław+Lewandowski,+Karol+Jankowski.pdf",
@@ -14427,16 +14474,38 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.76,
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\nTe Burmistrz Dzielnicy Wola Miasta Stołecznego Warszawy\r\n\r\nAleja „Solidarności\" 90, 01-003 Warszawa, tel. 22 443 56 06\r\nwola.sekretariatQum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 29 września 2026\r\n\r\n$Numer z rejestru pism wew\r\n\r\nPan\r\n\r\nJarosław Lewandowski\r\n\r\nRadny Dzielnicy Wola\r\n\r\nm. st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nZespół Obsługi Rady Dzielnicy\r\nI Inicjatyw Lokalnych wm.\r\n\r\nDotyczy: interpelacji nr 903 z dnia 17.09.2026 r. (UD-XVII-ZORIL.0003.38.2026) RPW/113897/2026\r\n\r\nSzanowny Panie,\r\n\r\nw związku z ww. interpelacją informuję, że w tej sprawie zwrócono się do Wydziału Spraw Społecznych\r\ni Zdrowia o przeanalizowanie przedstawionego zagadnienia i udzielenia odpowiedzi zgodnie z\r\nkompetencjami. Po uzyskaniu odpowiedzi zostanie ona Panu niezwłocznie przekazana.\r\n\r\nSprawę prowadzi: Dorota Glonkowska, dglonkowskaQum.warszawa.pl, telefon: 22-443-57-42,\r\nadres do korespondencji: Aleja „Solidarności” 90, 01-003 Warszawa,\r\nePUAP: / UMSTWarszawa / Urząd Dzielnicy Wola/ SkrytkaESP/ AE:PL-91593-27775-SARRD-35\r\n\r\nWojciech Lesiuk\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Saska",
+"numer": "73",
+"nazwa": "Progresja"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9ecfc4f76dbb",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Saska 73",
+"lat": 52.233034,
+"lon": 21.059757,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Praga-Południe"
+],
+"obszary": [
+"Praga-Południe"
+],
+"podsumowanie_pismo": "Radny wnioskuje o zwrócenie się do Samodzielnego Publicznego Zakładu Opieki Zdrowotnej Wola - Śródmieście o sporządzenie opinii lekarskiej dotyczącej wpływu hałasu z koncertów i prób klubu muzycznego \"Progresja\" na zdrowie mieszkańców, w tym dzieci, dorosłych i seniorów.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola przekazał sprawę do Wydziału Spraw Społecznych i Zdrowia w celu analizy i udzielenia odpowiedzi zgodnie z kompetencjami. Po uzyskaniu odpowiedzi zostanie ona niezwłocznie przekazana radnemu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

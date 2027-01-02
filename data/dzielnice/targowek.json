@@ -5367,7 +5367,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "dabrowski-andrzej-interpelacja-nr-783-1",
-"updated": "2026-12-20T08:48:05",
+"updated": "2027-01-02T10:01:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_783.pdf/df425df6-e8ba-d42c-ea33-1699bba5dfb9?t=1790597391460",
 "pdf_pismo_nazwa": "inter_nr_783.pdf",
@@ -5384,7 +5384,7 @@
 "numer": "4"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1924e6b166dd",
 "lokalizacje": [
 {
@@ -5392,7 +5392,7 @@
 "lat": 52.287591,
 "lon": 21.041126,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5404,7 +5404,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o brak dostępu dla osób niepełnosprawnych poruszających się na wózkach inwalidzkich do zakładów usługowych na piętrze pawilonu przy ul. Chodeckiej 4. Winda w budynku działa jedynie w godzinach funkcjonowania Spółdzielczego Domu Kultury, co uniemożliwia korzystanie z usług na wyższych kondygnacjach.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek informuje, że winda w pawilonie przy ul. Chodeckiej 4 została zaprojektowana jako element obsługi Spółdzielczego Domu Kultury i nie jest dostępna poza jego godzinami pracy. Problem został przekazany do właściciela budynku w celu rozważenia modernizacji lub dostosowania windy do potrzeb osób niepełnosprawnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

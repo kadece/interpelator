@@ -5776,7 +5776,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-13",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-1048",
-"updated": "2026-12-20T08:45:58",
+"updated": "2027-01-02T10:01:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1048.pdf/f4849f1e-96a2-e185-297b-a7b08457c132?t=1790071375187",
 "pdf_pismo_nazwa": "Interpelacja+1048.pdf",
@@ -5794,10 +5794,15 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Stacja metra Lazurowa"
+"ulica": "Górczewska",
+"nazwa": "stacja metra Lazurowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Górczewska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4be79301e040",
 "lokalizacje": [
 {
@@ -5805,7 +5810,14 @@
 "lat": 52.238541,
 "lon": 20.898284,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Górczewska",
+"lat": 52.240179,
+"lon": 20.933356,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5817,7 +5829,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o planowaną realizację drogi dla rowerów przy stacji metra Lazurowa, po południowej stronie ul. Górczewskiej, zgodnie z projektem z załącznika, oraz wnioskuje o udostępnienie aktualnego projektu zagospodarowania terenu wokół stacji.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że interpelacja została przekazana do Zarządu Dróg Miejskich oraz Metra Warszawskiego Sp. z o.o. w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5829,7 +5844,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-15",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-1047",
-"updated": "2026-12-20T08:46:14",
+"updated": "2027-01-02T10:01:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1047.pdf/aa061dd0-1097-045c-947d-21dd75d7e251?t=1790071180596",
 "pdf_pismo_nazwa": "Interpelacja+1047.pdf",
@@ -5847,10 +5862,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Powstańców Śląskich",
+"numer": "350",
 "nazwa": "Szkoła Podstawowa nr 350 im. Armii Krajowej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "441f496c6e72",
 "lokalizacje": [
 {
@@ -5858,7 +5875,7 @@
 "lat": 52.230939,
 "lon": 20.903349,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5870,7 +5887,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca się z interpelacją dotyczącą bezpieczeństwa granulatu stosowanego na boisku przy Szkole Podstawowej nr 350, w związku z doniesieniami o możliwym przekroczeniu norm substancji chemicznych. Pyta, czy przeprowadzono zapowiadane badania i czy na tym boisku stwierdzono przekroczenia norm, wnosząc o udostępnienie wyników badań.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że na boisku przy Szkole Podstawowej nr 350 użyto granulatu EPDM, który jest bezpieczny pod względem emisji substancji chemicznych. Dołączono atesty higieniczne i wyniki badań potwierdzające zgodność z normami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5882,7 +5902,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-1046",
-"updated": "2026-12-20T08:46:45",
+"updated": "2027-01-02T10:02:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1046.pdf/d10a4c59-79e3-9fb8-b773-4b557102796a?t=1790070753246",
 "pdf_pismo_nazwa": "Interpelacja+1046.pdf",
@@ -5899,52 +5919,19 @@
 "tresc_odpowiedzi": "+\r\n\r\nkaż)\r\n\r\n%0 Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl. bemowo.um.warszawa.pl\r\n\r\nWarszawa,\r\n\r\n2026 -10- 0 2\r\nWEW/10673/2026/UD-|-WAB-B\r\nOOOO OWO\r\nWYDZIAŁ OBSŁUGI RADY * ikotaj Ojrzanows\r\nDLA DZIELNICY BEMOWO iko N2Quo. Radny Dzielnicy Bemowo\r\n( PRZEWODNICZĄCY RADY m.st. Warszawy za\r\nWpłynęło | 2026 -10- 02 | -> DZIELNICY BEMOWO Mar. WARSZAWY _ pośrednictwem\r\nPrzewodniczącego Rady Dzielnicy\r\n\r\nBemowo m.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 1046026 -10- 1 2\r\n\r\nc JO\r\n\r\nW odpowiedzi na interpelację nr 1046 2721 września 2026 r., dotyczącą planó ścicielskich\r\nm.st. Warszawy odnośnie zagospodarowania terenu oznaczonego w miejscowym planie\r\nzagospodarowania przestrzennego Chrzanowa, symbolem C12.K-P, informuję, że:\r\n\r\nQ\r\n\r\nTeren oznaczony w miejscowym planie zagospodarowania przestrzennego Chrzanowa\" symbolem\r\nurbanistycznym C12.K-P stanowi część nieruchomości oznaczonej w ewidencji gruntów jako dziatka\r\newidencyjna o numerze 14/6 z obrębu 6-13-05.\r\n\r\nW Biurze Architektury i Planowania Przestrzennego Miasta Stołecznego Warszawy, po rozpatrzeniu\r\nwniosku Miejskiego Przedsiębiorstwa Wodociągów i Kanalizacji w m.st. Warszawie SA, została wydana\r\ndecyzja z 15 kwietnia 2021 r. decyzja nr 83/BEM/IL/2021 z up. Prezydenta m.st. Warszawy\r\n\r\no pozwoleniu na budowę inwestycji pn. „Budowa kanalizacji ogólnospławnej z odcinkami sieci do granic\r\nnieruchomości i pompownią ścieków w ulicach Nowoczłuchowska i Szeligowska, na terenie Dzielnicy\r\nBemowo na działkach ewidencyjnych o numerze 14/6 z obrębu 6-13-05'.\r\n\r\nZgodnie z decyzją nr IWT/223/U/2025 z 18 sierpnia 2025 r. Powiatowego Inspektora Nadzoru\r\nBudowlanego dla m.st. Warszawy inwestycja objęta pozwoleniem na budowę jw. została zrealizowana\r\noraz udzielono pozwolenia na użytkowanie tego obiektu budowlanego.\r\n\r\nUrząd Dzielnicy Bemowo nie posiada kompetencji do udzielenia informacji dotyczącej pespektywy\r\nczasowej zagospodarowania terenu oznaczonego symbolem C12.K-P i stanowiącego część działki\r\newid. nr 14/6 z obrębu 6-13-05 w zakresie realizacji nowych terenów zieleni publicznej w postaci placu\r\nmiejskiego zgodnie z zapisami mpzp. Właścicielem tej nieruchomości jest Miejskie Przedsiębiorstwo\r\nWodociągów i Kanalizacji w m.st. Warszawie.\r\n\r\nWydział Inwestycji dla Dzielnicy Bemowo aktualnie nie posiada planów inwestycyjnych odnośnie\r\nobszaru wskazanego w interpelacji.\r\n\r\n1 Zatwierdzony uchwałą nr XXXVII/1146/2020 Rady Miasta Stołecznego Warszawy z 24 września\r\n2020 r. opublikowaną w Dzienniku Urzędowym Województwa Mazowieckiego z 2020 r. poz. 10092.\r\n\n\nDo Wydziału Architektury i Budownictwa dla Dzielnicy Bemowo w ostatnim czasie nie wpłynęły\r\noraz obecnie nie są rozpatrywane wnioski o wydanie decyzji o pozwoleniu na budowę, ani zgłoszenia\r\nbudowlane, które dotyczyłyby nieruchomości oznaczonej jako działka ewidencyjna o numerze 14/6\r\nz obrębu 6-13-05. Zarówno w części działki położonej na terenie oznaczonym w planie symbolem\r\nC12.K-P., jak i w pozostałej części działki, usytuowanej na terenie oznaczonym C11.ZP-US.\r\n\r\nJednocześnie ze stanowiska Zastępcy Prezydenta m.st. Warszawy z 22 września 2026 r. stanowiącego\r\nodpowiedź na interpelację z nr 2089 Radnej m.st. Warszawy Magdaleny Gogol wynika, że Urząd\r\n\r\nm.st. Warszawy dąży do utworzenia możliwie jak największej powierzchni publicznych terenów zieleni\r\nna obszarze Osiedla Chrzanów.\r\n\r\nZgodnie z ustaleniami mpzp Chrzanowa na terenie oznaczonym symbolem C12 K-P podstawowe\r\nprzeznaczenie to teren placu miejskiego, zaś przeznaczenie dopuszczalne, to funkcje usługowe z zakresu\r\nhandlu (w tym handlu sezonowego), gastronomii, kultury i wystawiennictwa, niekolidujące z funkcją\r\nkomunikacji, w formie: małych obiektów usługowych, ogródków gastronomicznych, zieleni urządzonej.\r\n\r\nZgodnie z załącznikiem 3 do ww. uchwały? Inwestycje miejskie wynikające z ustaleń planu miejscowego\r\npowinny być uwzględnione w Wieloletniej Prognozie Finansowej m.st. Warszawy. Projekt planu\r\nzagospodarowania przestrzennego Chrzanowa należy postrzegać, jako realizację założeń Strategii +\r\nWarszawa 2030, w tym Celów strategicznych: 2 i 3. Źródłami finansowania zadań własnych m.st. Warszawy\r\n(w tym w szczególności budowa dróg i placów publicznych oraz dróg rowerowych), zapisanych w planie\r\nmiejscowym, zgodnie z przepisami o finansach publicznych mogą być: dochody własne Miasta, dotacje,\r\nfundusze strukturalne Unii Europejskiej i inne, kredyty, pożyczki preferencyjne, a także środki prywatne\r\n(partnerstwo publiczno-prywatne).\r\n\r\nOsoba do kontaktu w Wydziale Architektury i Budownictwa dla Dzielnicy Bemowo:\r\nAleksandra Talacha, atalachaQum.warszawa.pl, telefon: 22 443 76 99, adres do a\r\nkorespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nAE:PL-56681-77278-JBSGA-13\r\n\r\nDo wiadomości:\r\n1. Wydział Organizacyjny Urzędu i Funduszy Europejskich dla Dzielnicy Bemowo m.st.\r\nWarszawy.\r\n\r\n2 Tytuł załącznika: Sposób realizacji, zapisanych w miejscowym planie zagospodarowania\r\nprzestrzennego Chrzanowa inwestycji z zakresu infrastruktury technicznej, które należą do zadań\r\nwłasnych m.st. Warszawy oraz zasady ich finansowania, zgodnie z przepisami o finansach publicznych\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Miejska"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bemowo"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Plac Miejski"
+"rodzaj": "obszar",
+"nazwa": "Chrzanów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a208e90a9f19",
 "lokalizacje": [
 {
-"nazwa": "Miejska",
-"lat": 52.223512,
-"lon": 20.908354,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bemowo",
-"lat": 52.238728,
-"lon": 20.91406,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Plac Miejski",
-"lat": 52.16206,
-"lon": 21.081094,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Chrzanów",
+"lat": 52.224299,
+"lon": 20.885635,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5952,15 +5939,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
-"Śródmieście",
-"Wilanów"
+"Bemowo"
 ],
 "obszary": [
-"Bemowo",
-"Śródmieście",
-"Wilanów"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o istniejące koncepcje, plany lub zamierzenia dotyczące zagospodarowania terenu oznaczonego w miejscowym planie zagospodarowania przestrzennego Chrzanowa symbolem C12 K-P, którego podstawowym przeznaczeniem jest plac miejski.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Bemowo nie posiada kompetencji do udzielenia informacji dotyczącej perspektywy czasowej zagospodarowania terenu oznaczonego symbolem C12 K-P. Właścicielem nieruchomości jest Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji w m.st. Warszawie. Wydział Inwestycji dla Dzielnicy Bemowo aktualnie nie posiada planów inwestycyjnych dotyczących tego obszaru.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5972,7 +5958,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-27",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-1045",
-"updated": "2026-12-20T08:46:59",
+"updated": "2027-01-02T10:02:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1045.pdf/e9bab992-239d-f687-8616-025c580e334f?t=1790070513316",
 "pdf_pismo_nazwa": "Interpelacja+1045.pdf",
@@ -5989,19 +5975,20 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nże Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 026 -10- n 3\r\nWEW/11869/2026/UD-|-WID-C 0\r\n\r\nOOOO\r\n\r\nPan\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY „Mikołaj Ojrzanowski\r\n\r\nu\r\n\r\nWpłynęło\r\n\r\nm.st. Warszawy\r\nPRZEWODNICZĄCY RADY 79 pośrednictwem\r\n\r\nRZĄD DZIELNICY BEMOWO 3\r\nWYDZIAŁ OBSŁUGI RADY I Ojeawotaska \" Radny Dzielnicy Bemowo\r\n\r\n2026 -18- 00 | -2-\r\n\r\nZIELNICY BIEMOWO M.ST. WARSZAWY rzewodniczącego Rady\r\nDzielnicy Bemowo\r\n\r\nm.st. Warszawy\r\n\r\n2026 -10- 1 2,\r\nDotyczy: Interpelacji nr 1045\r\n\r\nCOaawzy, TEA\r\n\r\nw odpowiedzi na interpelację nr 1045 w sprawie organizacji ruchu na rondzie Radia Wolna Europa\r\ninformuję, że została ona przekazana do Zarządu Dróg Miejskich w celu uzyskania informacji\r\nw przedmiotowej sprawie. Po otrzymaniu niezbędnych danych niezwłocznie udzielę Panu szczegółowej\r\n\r\nodpowiedzi.\r\n\r\nOsoba do kontaktu: Karolina Kaczyńska, e-mail: kkaczynskaQ©um.warszawa.pl, telefon: 22 44 37 653,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13.\r\n\r\nDo wiadomości:\r\n\r\n1. Wydział Organizacyjny Urzędu i Funduszy Europejskich dla Dzielnicy Bemowo\r\nm.st. Warszawy.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Rondo Radia Wolna Europa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Lazurowa",
+"ulica2": "rondo Radia Wolna Europa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "134a90dcdae6",
 "lokalizacje": [
 {
-"nazwa": "Rondo Radia Wolna Europa",
-"lat": 52.239549,
-"lon": 20.896272,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Lazurowa / Rondo Radia Wolna Europa",
+"lat": 52.239485,
+"lon": 20.896276,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6013,7 +6000,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość dopuszczenia skrętu w lewo ze środkowego pasa ruchu na rondzie Radia Wolna Europa, wskazując na utrudnienia w ruchu spowodowane długimi korkami i obecnością pojazdów komunikacji miejskiej.",
+"podsumowanie_odpowiedz": "Została przekazana do Zarządu Dróg Miejskich w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6025,7 +6015,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-13",
 "slug": "sosnowski-andrzej-interpelacja-nr-1044",
-"updated": "2026-12-20T08:45:06",
+"updated": "2027-01-02T10:01:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1044.pdf/4f8f85a6-ef15-8393-4c9a-7efcdbd0a33a?t=1790070300494",
 "pdf_pismo_nazwa": "Interpelacja+1044.pdf",
@@ -6042,44 +6032,26 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 51,faks 223254001\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nżę Burmistrz Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa) października 2026 r.\r\nWEW/12671/2026/UD-I-WOU-A\r\n\r\nOOOO\r\n\r\nZUARSZAW! Pan Andrzej Sosnowski\r\n\r\nLNIEY BEMOWO m M\r\n0 * i | * Radny Dzielnicy Bemowo\r\nsd Ko m.st. Warszawy\r\n\r\nWWDZIAŁ OBSŁUGI RADY\r\nWpiynęjo | 2026 -10- 05 | -2\r\n\r\nURZĄD MIASTA STO.\r\nu\r\n\r\nDLA DZIELNICY BEMOWO\r\n\r\nza pośrednictwem\r\n\r\nPRZEWODNICZĄCY RADY Przewodniczącego Rady\r\nDZIELNICY BEMOWO M.ST. WARSZAWY AW\r\nzielnicy Bemowo\r\n\r\nm.st. Warszawy\r\nrosław Dąbfowski\r\n\r\nDotyczy: interpelacji nr 1044 -\r\n2026 -10-| 1 2\r\n\r\nSzanowny Panie Radny,\r\n\r\nponiżej przedstawiam odpowiedzi na Pana pytania zawarte w interpelacji nr 1044.\r\n\r\nAd 1.\r\n\r\nNa dzień sporządzenia odpowiedzi, na terenie Dzielnicy Bemowo nie ma obiektów, które zostały\r\nformalnie uznane za schrony w rozumieniu zapisów ustawy o ochronie ludności i obronie cywilnej.!\r\n(zwanej dalej: ustawą). Zgodnie z art. 83 ustawy schron to uznany za budowlę ochronną obiekt\r\nbudowlany albo część obiektu budowlanego o konstrukcji zamkniętej i hermetycznej, wyposażony\r\n\r\nw urządzenia filtrowentylacyjne lub pochłaniacze regeneracyjne.\r\n\r\nZgodnie z Zarządzeniem Prezydenta m.st. Warszawy nr 497/2026 z 18 marca 2026 r. dotyczącym\r\nwykazu obiektów budowlanych uznanych za budowle ochronne, uznano za budowlę ochronną obiekt\r\nznajdujący się w Urzędzie Dzielnicy Bemowo m.st. Warszawy, przy ul. Powstańców Śląskich 70.\r\nObiekt ten po odpowiedniej przebudowie lub dostosowaniu będzie mógł spełniać warunki techniczne\r\nużytkowania i warunki techniczne usytuowania dla zapewnienia funkcji obiektów zbiorowej ochrony.\r\nJednocześnie należy wskazać, że danym dotyczącym pojemności obiektów zbiorowej ochrony zgodnie\r\nz art. 113 ust, 2 ustawy o ochronie ludności i obronie cywilnej nadaje się klauzulę „zastrzeżone”\r\n\r\nw rozumieniu ustawy z 5 sierpnia 2010 r. o ochronie informacji niejawnych.\r\n\r\nWszelkie informacje dotyczące punktów schronienia znajdują się w aplikacji „Gdzie się ukryć” oraz\r\n\r\nna stronie internetowej https://gdziesieukryc.pl/, której administratorem jest Państwowa Straż\r\nPożarna.\r\n\r\nAd 2.\r\nProces identyfikacji, typowania i weryfikacji obiektów mogących pełnić funkcje schronów, ukryć\r\nlub miejsc doraźnego schronienia ma charakter ciągły i jest realizowany we współpracy z Powiatowym\r\n\r\n1 Ustawa z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (Dz. U. z 2024 r. poz. 1907,\r\nz późn. zm.)\r\n\n\nInspektorem Nadzoru Budowlanego (PINB) oraz Komendą Miejską Państwowej Straży Pożarnej\r\n\r\nm.st. Warszawy (KM PSP). Sprawdzenia obiektów dokonywane są od 2025 r. Kolejnym etapem będzie\r\nprzeprowadzenie analiz i ekspertyz technicznych, które określą możliwości dostosowania ich do\r\npełnienia roli obiektów zbiorowej ochrony.\r\n\r\nAd 3.\r\nNa dzień sporządzenia tej odpowiedzi wytypowano 8 takich obiektów, z czego jeden wymaga remontu,\r\na pozostałe przeprowadzenia dalszych ekspertyz technicznych.\r\n\r\nAd 4.\r\n\r\nWeryfikacja dostępności wejść i wyjść ewakuacyjnych była przedmiotem sprawdzeń wykonywanych\r\nprzez PINB i PSP. W odniesieniu do budowli ochronnych właściciel lub zarządca jest zobowiązany\r\n\r\nm.in. do współdziałania w przygotowaniu obiektu do użycia, a także do wyznaczenia osoby\r\nodpowiedzialnej za jego udostępnienie i przekazania właściwemu organowi ochrony ludności stosownej\r\ninformacji wraz z danymi kontaktowymi.\r\n\r\nAd 5.\r\n\r\nInformacje dotyczące punktów schronienia znajdują się w aplikacji „Gdzie się ukryć” oraz na stronie\r\ninternetowej https://gdziesieukryc.pl/, której administratorem jest Państwowa Straż Pożarna i która\r\nrównież odpowiada za aktualizację i identyfikację punktów schronienia.\r\n\r\nAd 6.\r\n\r\nZadania dotyczące koordynowania wyznaczania, zawierania porozumień i wydawania decyzji o uznaniu\r\nobiektu budowlanego za budowlę ochronną oraz organizowania miejsc doraźnego schronienia realizuje\r\nStołeczne Centrum Bezpieczeństwa współpracując z właścicielami oraz zarządcami nieruchomości\r\n\r\nw tym zakresie.\r\n\r\nAd7.\r\nNie odnotowaliśmy zgłoszeń dotyczących niedostępności, złego stanu oraz nieprawidłowego\r\noznakowania miejsc schronienia.\r\n\r\nAd8.\r\n\r\nZgodnie z obowiązującymi przepisami ustawy o ochronie ludności i obronie cywilnej oraz aktami\r\nwykonawczymi do niej, ustawodawca nie wprowadził odrębnej kategorii obiektów określanych jako\r\n„miejsca schronienia”. Obecnie prowadzone są prace weryfikujące stan techniczny pomieszczeń\r\npełniących rolę schronów lub ukryć i wybudowanych przed dniem wejścia w życie ustawy, które\r\nspełniają kryteria dla tego typu budowli wynikających z przepisów ustawy. Proces planowania\r\n\r\ni organizacji budowli ochronnych jest w trakcie identyfikacji i realizacji.\r\n\r\nAd9.\r\n\r\nZarząd Dzielnicy zaplanował i już realizuje działania mające na celu przygotowanie mieszkańców na\r\nsytuacje zagrożenia.\r\n\r\nOd października do grudnia 2026 roku wyłoniony wykonawca przeprowadzi cykl otwartych szkoleń\r\n\r\nz zakresu ochrony ludności i obrony cywilnej (zgodnie z wytycznymi Rozporządzenia MSWIA z 6 lutego\r\n2025 r. w sprawie programów szkoleń z zakresu ochrony ludności i obrony cywilnej oraz wymagań dla\r\npodmiotów prowadzących szkolenia, Dz.U. 2025 poz. 162).\r\n\r\n2/3\r\n\n\nTematyka spotkań szkoleniowych będzie obejmowała m.in. następujące zagadnienia:\r\n\r\ne środki ochrony indywidualnej oraz miejsca schronienia w sytuacjach realnego zagrożenia,\r\n\r\ne sygnały alarmowe, komunikaty ostrzegawcze oraz procedury ewakuacji ludzi i mienia,\r\n\r\ne - indywidualne przygotowanie do przetrwania w warunkach długotrwałego zagrożenia,\r\n\r\ne reagowanie na dezinformację, cyberbezpieczeństwo oraz budowanie odporności społecznej.\r\n\r\nAd 10.\r\n\r\nInformacje dotyczące punktów schronienia (nie funkcjonuje kategoria „miejsca schronienia”) znajdują\r\nsię na stronie internetowej https://gdziesieukryc.pl/ oraz w aplikacji „Gdzie się ukryć”, która jest\r\noficjalnym narzędziem przygotowanym przez Państwową Straż Pożarną. Aplikacja wskazuje\r\n\r\nm.in. najbliższe miejsca tymczasowego schronienia w razie nagłego zagrożenia i wyznacza do nich trasę,\r\ndziała również w trybie offline (po pobraniu na urządzeniu mobilnym).\r\n\r\nO zasadach postępowania w przypadku ogłoszenia sygnału alarmowego mieszkańcy mogą dowiedzieć\r\nsię z radia, telewizji lub internetu. Do informowania o zagrożeniu służy zintegrowany System\r\nOstrzegania i Alarmowania, który łączy metody tradycyjne z nowoczesnymi technologiami cyfrowymi.\r\nW Warszawie działa sieć nowoczesnych syren alarmowych, które emitują nie tylko sygnały dźwiękowe\r\n(np. modulowany sygnał trwający 3 minuty po ogłoszeniu alarmu), ale również komunikaty głosowe.\r\nDo informowania mieszkańców o zagrożeniu służą ponadto: ogólnopolski system powiadamiania\r\nSMS-owego Alert RCB oraz Regionalny System Ostrzegania (RSO).\r\n\r\nDo dyspozycji mieszkańców Warszawy pozostaje także narzędzie WSP - Warszawski System\r\nPowiadomień, wbudowany w aplikację i portal Warszawa 19115 (pozwala na wysyłanie alertów\r\n\r\ni informacji o zagrożeniach z podziałem na konkretne dzielnice, a w sytuacjach kryzysowych\r\nwykorzystywane są alerty „Warszawa chroni”). Dodatkowo, w sytuacjach lokalnych zagrożeń\r\n\r\n(np. nakaz ewakuacji) służby takie jak Policja, Straż Miejska czy Państwowa Straż Pożarna mogą\r\nogłaszać komunikaty bezpośrednio na miejscu za pomocą megafonów z radiowozów i wozów\r\nbojowych.\r\n\r\nOsoba do kontaktu:\r\n\r\nSylwia Skrzypińska, sskrzypinskaQum.warszawa.pl, tel. 22 443 75 67. Adres do korespondencji:\r\n\r\nul. Powstańców Śląskich 70, 01-381 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-\r\n56681-77278-JBSGA-13.\r\n\r\nZ wyrazami.szacunku\r\n\r\n3/3",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bemowo"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5452065cf51f",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Bemowo",
-"lat": 52.238728,
-"lon": 20.91406,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Bemowo",
-"Śródmieście"
+"dzielnice_tekst": [
+"Bemowo"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Bemowo",
-"Śródmieście"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca się z interpelacją dotyczącą weryfikacji stanu, oznakowania oraz rzeczywistej dostępności miejsc schronienia na terenie Dzielnicy. Pyta o liczbę schronów i miejsc doraźnego schronienia, terminy ostatnich kontroli technicznych, aktualny stan dostępności obiektów, współpracę z zarządcami nieruchomości oraz liczbę zgłoszeń dotyczących niedostępności miejsc schronienia.",
+"podsumowanie_odpowiedz": "Na terenie Dzielnicy Bemowo nie ma formalnie uznanych schronów w rozumieniu ustawy o ochronie ludności i obronie cywilnej. Zidentyfikowano jeden obiekt uznany za budowlę ochronną, który wymaga przebudowy. Wytypowano 8 obiektów mogących pełnić funkcje schronienia, z czego jeden wymaga remontu, a pozostałe dalszych ekspertyz. Weryfikacja dostępności wejść i wyjść ewakuacyjnych była prowadzona przez organy nadzoru budowlanego i straż pożarną. Nie odnotowano zgłoszeń dotyczących niedostępności miejsc schronienia. Informacje o punktach schronienia dostępne są w aplikacji „Gdzie się ukryć” oraz na stronie https://gdziesieukryc.pl/. Zarząd Dzielnicy planuje cykliczne szkolenia dla mieszkańców z zakresu ochrony ludności.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

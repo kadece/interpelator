@@ -7051,7 +7051,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-05",
 "slug": "walas-piotr-interpelacja-nr-305",
-"updated": "2026-12-20T08:42:09",
+"updated": "2027-01-02T10:00:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+305-2026.pdf/b98577b0-249f-f774-48a5-63a19448a13b?t=1790070253363",
 "pdf_pismo_nazwa": "interpelacja+305-2026.pdf",
@@ -7070,10 +7070,22 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Park Olszyna"
+"ulica": "Romaszewskiego",
+"numer": "8",
+"nazwa": "park Olszyna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Broniewskiego",
+"ulica2": "Armii Krajowej"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Olszyna",
+"nazwa": "kościół"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b453a183ee21",
 "lokalizacje": [
 {
@@ -7081,7 +7093,21 @@
 "lat": 52.269432,
 "lon": 20.959505,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Władysława Broniewskiego / Aleja Armii Krajowej",
+"lat": 52.267672,
+"lon": 20.958648,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Olszynowa",
+"lat": 52.282849,
+"lon": 20.899057,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7089,11 +7115,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany"
+"Bielany",
+"Żoliborz"
 ],
 "obszary": [
-"Bielany"
-]
+"Bielany",
+"Żoliborz"
+],
+"podsumowanie_pismo": "Radny pyta o poprawę jakości wody w ciekach wodnych i zwiększenie powierzchni oczka wodnego w parku Olszyna, usunięcie nierówności na ciągach pieszych, wymianę uszkodzonych latarni oraz wykonanie chodnika podwieszanego od budynku Romaszewskiego 8 w stronę studni oligoceńskiej. Prosi o informację o postępach modernizacji parku i możliwości konsultacji społecznych.",
+"podsumowanie_odpowiedz": "Urząd informuje o utworzeniu zadania inwestycyjnego „Rewitalizacja Parku Olszyna – prace przygotowawcze”, którego pierwszym etapem jest bilans wód opadowych dla zlewni parku. Konserwacja latarni należy do Zarządu Dróg Miejskich, a brak środków finansowych uniemożliwia pełną modernizację w bieżącym roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7105,7 +7136,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-24",
 "slug": "slaski-piotr-interpelacja-nr-304",
-"updated": "2026-12-20T08:42:51",
+"updated": "2027-01-02T10:00:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+304-2026.pdf/73d24c1f-8814-9e8d-d771-233aa65a701c?t=1790070167280",
 "pdf_pismo_nazwa": "interpelacja+304-2026.pdf",
@@ -7123,6 +7154,11 @@
 "tresc_odpowiedzi": "Warszawa, 5 października 2026 r.\nUD-III-WIR-DZ.1610.1.2026\nPan\nPiotr Ślaski\nRadny Dzielnicy Bielany\nm.st. Warszawy\nW sprawie: interpelacji nr UD-III-WOR.0003.304.2026.MKN\nodpowiadając na interpelację nr UD-III-WOR.0003.304.2026.MKN z 18 września 2026 r. w sprawie eko chodnika w miejscu przedeptu przy skrzyżowaniu ul. Kaliszówka z ul. Sokratesa, informuję, że została ona przekazana do Zarządu Dróg Miejskich, zgodnie z posiadanymi kompetencjami, w celu uzyskania informacji w tej sprawie.\nW związku z tym, odpowiedź na Pana wystąpienie zostanie udzielona niezwłocznie po otrzymaniu niezbędnych informacji od ww. podmiotu.\nZ poważaniem\nZastępca Burmistrza\nDzielnicy Bielany m.st. Warszawy\n/-/ Ilona Popławska",
 "lok_wzmianki": [
 {
+"rodzaj": "skrzyzowanie",
+"ulica": "Kaliszówka",
+"ulica2": "Sokratesa"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Kaliszówka"
 },
@@ -7131,22 +7167,29 @@
 "ulica": "Sokratesa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "18109d01af63",
 "lokalizacje": [
+{
+"nazwa": "Kaliszówka / Sokratesa",
+"lat": 52.287422,
+"lon": 20.93201,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Kaliszówka",
 "lat": 52.287713,
 "lon": 20.931421,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Sokratesa",
 "lat": 52.28469,
 "lon": 20.928575,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7158,7 +7201,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o wybudowanie ekochodnika w miejscu wydeptanego przedeptu przy ul. Kaliszówka, obok ronda z ul. Sokratesa, aby ułatwić mieszkańcom dojście do metra i sklepu Lidl oraz ograniczyć niszczenie trawnika i błoto podczas opadów.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zarządu Dróg Miejskich w celu uzyskania informacji i odpowiedzi na wniosek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

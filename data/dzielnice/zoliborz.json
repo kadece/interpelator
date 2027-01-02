@@ -2828,7 +2828,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-09",
 "slug": "porebski-lukasz-interpelacja-nr-483",
-"updated": "2026-12-20T08:48:35",
+"updated": "2027-01-02T10:02:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+483.2026.pdf/70f2d4ed-7664-c138-3356-f65a78a74e95?t=1790769637645",
 "pdf_pismo_nazwa": "interpelacja+nr+483.2026.pdf",
@@ -2849,11 +2849,26 @@
 "ulica": "Powązkowska"
 },
 {
+"rodzaj": "skrzyzowanie",
+"ulica": "Powązkowska",
+"ulica2": "Tatarska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Powązkowska",
+"ulica2": "Rydygiera"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Powązkowska",
+"ulica2": "Krasińskiego"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Aleja Jana Pawła II"
+"ulica": "Aleje Jana Pawła II"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "51bf3d67d8b6",
 "lokalizacje": [
 {
@@ -2861,14 +2876,35 @@
 "lat": 52.258202,
 "lon": 20.963821,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Powązkowska / Tatarska",
+"lat": 52.254847,
+"lon": 20.972411,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Powązkowska / Ludwika Rydygiera",
+"lat": 52.256768,
+"lon": 20.967461,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Powązkowska / Zygmunta Krasińskiego",
+"lat": 52.25903,
+"lon": 20.961375,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Aleja Jana Pawła II",
 "lat": 52.243508,
 "lon": 20.991964,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2876,15 +2912,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
 "Wola",
 "Żoliborz"
 ],
 "obszary": [
-"Śródmieście",
 "Wola",
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz pyta o możliwości instalacji urządzeń do pomiaru prędkości na wiadukcie w ciągu ul. Powązkowskiej oraz na wiadukcie w ciągu al. Jana Pawła II, wnioskując o montaż odcinkowego pomiaru prędkości lub fotoradarów na wskazanych odcinkach.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich przekazuje sprawę do rozpatrzenia, gdyż zarządza i utrzymuje przedmiotowe drogi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

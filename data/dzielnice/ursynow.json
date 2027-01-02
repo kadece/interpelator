@@ -2543,7 +2543,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "rojewski-mateusz-interpelacja-nr-624",
-"updated": "2026-12-20T08:45:28",
+"updated": "2027-01-02T10:00:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/624_Interpelacja0001.pdf/1266023a-8729-a444-df37-e27c30c53a85?t=1794931282434",
 "pdf_pismo_nazwa": "624_Interpelacja0001.pdf",
@@ -2560,31 +2560,21 @@
 "tresc_odpowiedzi": "Śd\r\n% Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\n\r\nAlgja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. ZZ 443 71 01, faks ZZ 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 21 października 2026r.\r\nZnak spawy: UD-XII-ZOR.0003.13.2026\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nu DZIELNICY URSYNÓW\r\nZESPÓŁ OBSŁUGI RADY P.\r\nDLA DZIELNICY URSYNÓW an\r\nwi Mateusz Rojewski\r\ndnia 2026 -10- 22  -12e- Radny Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nE; UB) zazna z dB p\r\nżał. .........) podpis zak\r\n\r\nDotyczy: Interpelacji nr 624\r\n\r\nSzanowny Panie Radny,\r\n\r\nW odpowiedzi na Pana Interpelację zarejestrowaną pod nr 624 uprzejmie informuję, że:\r\n\r\nAd 1. Na wniosek dyrektora szkoła została wyposażona w środki finansowe pozwalające\r\nna przeprowadzenie prac remontowych pozwalających na usunięcie wskazanych w protokole\r\nnieprawidłowości.\r\n\r\nAd 2,3. Kontrola przeprowadzona przez Sanepid, dotyczyła podmiotu prowadzącego usługę\r\nżywieniową- Urząd nie dysponuje protokołem tej kontroli.\r\n\r\nAd 4. Weryfikacja zgłoszeń rodziców co do jakości przygotowywanych posiłków świadczonych\r\n\r\nw ramach umowy z firmą INVESTO należała zawsze do Szkoły jako zamawiającego. Zarówno Urząd\r\nDzielnicy, jak i DBFO - Ursynów m.st. Warszawy nie posiadają żadnych narzędzi prawnych ani\r\norganizacyjnych w przedmiocie kontrolowania realizacji usługi na żywienie uczniów zawartej w wyniku\r\nprzeprowadzonego postępowania o udzielenie zamówienia publicznego. Szkoła działała w ramach\r\numowy na podstawie wskazanych w niej mechanizmów, pozostając przy tym w stałym kontakcie\r\n\r\nz radcą prawnym oraz pracownikami zamówień publicznych DBFO - Ursynów m.st. Warszawy\r\n\r\nAd 5,6,7. Z inicjatywy Burmistrza Dzielnicy Ursynów m.st. Warszawy w dniu 21 września 2026 r.\r\n\r\nw Urzędzie Dzielnicy odbyło się spotkanie z wykonawcą usługi z udziałem dyrektora szkoły oraz\r\ndyrektora DBFO - Ursynów m.st. Warszawy. Na spotkaniu szkoła i wykonawca podjęli decyzję\r\n\r\no rozwiązaniu umowy na żywienie uczniów za porozumieniem stron z dniem 2 października 2026 r.\r\nSzkoła działając we współpracy z DBFO - Ursynów ms.t. Warszawy była gotowa na wariant\r\nrozwiązania lub odstąpienia od umowy z dotychczasowym wykonawcą, tak by zapewnić ciągłość\r\nfunkcjonowania stołówki. W związku z rozwiązaniem dotychczasowej umowy na świadczenie usługi\r\nżywienia uczniów Szkoła udzieliła zamówienia wykonawcy zastępczemu w trybie zamówienia z wolnej\r\nręki, na podstawie art. 214 ust. 1 pkt 5 w związku z art. 305 pkt 1 oraz art. 359 pkt 2 ustawy z dnia 11\r\nwrześnia 2019 r. Prawo zamówień publicznych. Zamówienia udzielono na okres niezbędny\r\n\r\ndo przeanalizowania możliwości samodzielnego prowadzenia stołówki szkolnej oraz w przypadku\r\npodjęcia decyzji o wyborze takiego rozwiązania, jego wdrożenia, bądź do przygotowania\r\n\n\ni przeprowadzenia postępowania o udzielenie zamówienia publicznego w trybie konkurencyjnym oraz\r\nzawarcia umowy z wybranym wykonawcą.\r\n\r\nZ wyrazami szacunku\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Eugeniusza Lokajskiego",
-"numer": "3"
-},
-{
 "rodzaj": "obiekt",
+"ulica": "Lokajskiego",
+"numer": "3",
 "nazwa": "Szkoła Podstawowa nr 340 im. Profesora Bogusława Molskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0dca887791fb",
 "lokalizacje": [
-{
-"nazwa": "Eugeniusza Lokajskiego 3",
-"lat": 52.140028,
-"lon": 21.062325,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Szkoła Podstawowa nr 340 im. Profesora Bogusława Molskiego",
 "lat": 52.139737,
 "lon": 21.063004,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2596,7 +2586,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o działania podjęte w związku z wynikami kontroli sanitarnej przeprowadzonej 9 września 2026 r. w Szkole Podstawowej nr 340, zakres stwierdzonych nieprawidłowości, terminy ich usunięcia oraz planowaną kontrolę sprawdzającą. Pyta także o weryfikację zgłoszeń rodziców dotyczących jakości posiłków i organizacji ich wydawania oraz o podjęte działania w związku z wnioskiem Rady Rodziców o zakończenie współpracy z obecnym wykonawcą.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał środki finansowe na remonty w szkole w celu usunięcia nieprawidłowości. Kontrola dotyczyła wykonawcy usługi żywieniowej, a Urząd nie dysponuje jej protokołem. Weryfikacja jakości posiłków należy do szkoły jako zamawiającego. W dniu 21 września 2026 r. odbyło się spotkanie z udziałem wykonawcy, dyrektora szkoły i DBFO, podczas którego podjęto decyzję o rozwiązaniu umowy na żywienie uczniów za porozumieniem stron z dniem 2 października 2026 r. Szkoła udzieliła zamówienia wykonawcy zastępczemu w trybie zamówienia z wolnej ręki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

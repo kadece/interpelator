@@ -1722,7 +1722,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-24",
 "slug": "czarnecki-pawel-interpelacja-nr-420",
-"updated": "2026-12-20T08:48:19",
+"updated": "2027-01-02T10:00:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+420.pdf/847390d4-4f7b-678c-f5a9-4c0071cbe5ea?t=1790070758933",
 "pdf_pismo_nazwa": "Interpelacja+420.pdf",
@@ -1743,11 +1743,17 @@
 "ulica": "Oś Królewska"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Park Linearny"
+"rodzaj": "skrzyzowanie",
+"ulica": "Oś Królewska",
+"ulica2": "Aleja Rzeczypospolitej"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Oś Królewska",
+"ulica2": "Sarmacka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "19fe447bc2a7",
 "lokalizacje": [
 {
@@ -1755,14 +1761,21 @@
 "lat": 52.164646,
 "lon": 21.073144,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Park Linearny",
-"lat": 52.29156,
-"lon": 21.026585,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Oś Królewska / Aleja Rzeczypospolitej",
+"lat": 52.164731,
+"lon": 21.069677,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Oś Królewska / Sarmacka",
+"lat": 52.164653,
+"lon": 21.074563,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1770,11 +1783,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Targówek"
+"Wilanów"
 ],
 "obszary": [
-"Targówek"
-]
+"Wilanów"
+],
+"podsumowanie_pismo": "Radny wnioskuje o wyznaczenie strefy całkowitego zakazu wjazdu i parkowania hulajnóg elektrycznych na terenie parku linearnego przy ul. Oś Królewska, w związku z porzucaniem sprzętu, niszczeniem zieleni, niebezpiecznymi przejazdami oraz utrudnianiem ruchu pieszych, w tym osobom z niepełnosprawnościami.",
+"podsumowanie_odpowiedz": "Sprawa została skierowana do Zarządu Dróg Miejskich w celu włączenia wskazanego obszaru do strefy całkowitego zakazu poruszania się i parkowania hulajnóg elektrycznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
