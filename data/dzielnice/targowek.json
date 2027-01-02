@@ -7346,7 +7346,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-03",
 "slug": "zielinski-norbert-interpelacja-nr-751-1",
-"updated": "2026-12-20T12:14:30",
+"updated": "2027-01-02T11:11:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_751_wersja_dost%C4%99pna.pdf/33e5e384-9e61-8980-2919-2010680688de?t=1783418717793",
 "pdf_pismo_nazwa": "inter_nr_751_wersja_dostępna.pdf",
@@ -7364,69 +7364,57 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "6"
-},
-{
-"rodzaj": "adres",
 "ulica": "Tużycka",
 "numer": "35"
 },
 {
-"rodzaj": "adres",
+"rodzaj": "skrzyzowanie",
 "ulica": "Młodzieńcza",
-"numer": "03"
+"ulica2": "Lasek"
+},
+{
+"rodzaj": "adres",
+"ulica": "Zaciszańska",
+"numer": "2"
+},
+{
+"rodzaj": "adres",
+"ulica": "Blokowa"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Plac Trynopolski"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "abe27717b51d",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Tużycka 35",
 "lat": 52.280634,
 "lon": 21.082841,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Młodzieńcza 03",
-"lat": 52.287469,
-"lon": 21.07416,
-"precyzja": "adres_przyblizony",
-"zrodlo": "slownik"
+"nazwa": "Zaciszańska 2",
+"lat": 52.290353,
+"lon": 21.05757,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Blokowa",
+"lat": 52.286596,
+"lon": 21.063443,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Młodzieńcza / Lasek",
+"nieznany obiekt: Plac Trynopolski"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -7435,7 +7423,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek wnioskuje o montaż dodatkowych poidełek z wodą pitną w wybranych lokalizacjach, w tym na placach zabaw, przy Domu Kultury Zacisze, Parku Wiecha, skwerach oraz w okolicy wejścia do metra. Zwraca uwagę na konieczność zapewnienia dostępu do wody podczas upałów, w tym poidełek wielofunkcyjnych dla zwierząt.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek planuje montaż poidełka na ul. Blokowej naprzeciwko Domu Kultury Zacisze oraz wymianę poidełka w Parku Bródnowskim. W Parku Wiecha poidełko zostanie zamontowane. Pozostałe lokalizacje wymagają weryfikacji stanu prawnego nieruchomości, możliwości technicznych i finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7447,7 +7438,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "zielinski-norbert-interpelacja-nr-750",
-"updated": "2026-12-20T12:14:38",
+"updated": "2027-01-02T11:11:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_750_wersja_dost%C4%99pna.pdf/79f61055-04df-92c9-865a-045924e3b265?t=1783418722803",
 "pdf_pismo_nazwa": "inter_nr_750_wersja_dostępna.pdf",
@@ -7468,7 +7459,7 @@
 "ulica": "Krasiczyńska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "77b48ba3175f",
 "lokalizacje": [
 {
@@ -7476,7 +7467,7 @@
 "lat": 52.296687,
 "lon": 21.045807,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7488,7 +7479,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań w celu poprawy bezpieczeństwa pieszych i likwidacji nielegalnego parkowania przy przejściu dla pieszych w rejonie placówek oświatowych na ul. Krasiczyńskiej. Wnioskuje o przemalowanie przejścia, dodanie czerwonej linii przed nim oraz utworzenie czerwonego przejazdu dla rowerzystów.",
+"podsumowanie_odpowiedz": "Zlecono odnowienie znakowania pionowego na ul. Krasiczyńskiej, a przejścia dla pieszych w rejonie placówek oświatowych zostały pomalowane. Sprawę nielegalnego parkowania zgłoszono do Straży Miejskiej. Nie przewiduje się zmian lub wprowadzenia nowego oznakowania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7500,7 +7494,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-07-13",
 "slug": "zielinski-norbert-interpelacja-nr-749-1",
-"updated": "2026-12-20T12:14:44",
+"updated": "2027-01-02T11:11:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_749_wersja_dost%C4%99pna.pdf/2290492b-6574-afd4-09ff-ddec2281d825?t=1783418728883",
 "pdf_pismo_nazwa": "inter_nr_749_wersja_dostępna.pdf",
@@ -7513,21 +7507,34 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Władysława Łokietka",
-"ulica2": "Kolejowa"
+"ulica": "Jórskiego",
+"ulica2": "Łokietka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b936cab0edac",
-"lokalizacje": [],
-"lokalizacja_problemy": [
-"brak skrzyżowania Władysława Łokietka / Kolejowa"
+"lokalizacje": [
+{
+"nazwa": "Zygmunta Jórskiego / Władysława Łokietka",
+"lat": 52.27897,
+"lon": 21.060348,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
 ],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "nierozpoznane",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Targówek"
+],
+"obszary": [
+"Targówek"
+],
+"podsumowanie_pismo": "Radny pyta o możliwość wprowadzenia rozwiązań uspokojenia ruchu na skrzyżowaniu ulic Jórskiego i Łokietka po kolejnym groźnym wypadku drogowym. Prosi o sprawdzenie możliwości wykonania skrzyżowania wyniesionego lub wyniesionych przejść dla pieszych oraz instalacji sygnalizacji świetlnej.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7539,7 +7546,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "zielinski-norbert-interpelacja-nr-748",
-"updated": "2026-12-20T12:14:51",
+"updated": "2027-01-02T11:11:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_748_wersja_dost%C4%99pna.pdf/506659f0-fbf4-fc89-ddfe-15f9d7309a14?t=1783418733827",
 "pdf_pismo_nazwa": "inter_nr_748_wersja_dostępna.pdf",
@@ -7560,7 +7567,7 @@
 "ulica": "Remontowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c236c5cf8025",
 "lokalizacje": [
 {
@@ -7568,7 +7575,7 @@
 "lat": 52.281882,
 "lon": 21.066945,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7582,7 +7589,10 @@
 "obszary": [
 "Praga-Północ",
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zwiększenie liczby patroli policyjnych na ulicy Remontowej na Zaciszu, zwłaszcza w godzinach wieczornych i nocnych, ze względu na regularne spożywanie alkoholu, zakłócanie porządku i spokoju publicznego oraz niszczenie mienia.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał pismo do Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy, które prowadzi sprawę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7594,7 +7604,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-22",
 "slug": "zielinski-norbert-interpelacja-nr-747-1",
-"updated": "2026-12-20T12:15:00",
+"updated": "2027-01-02T11:11:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_747_wersja_dost%C4%99pna.pdf/e92fcc3f-3d1f-d240-f735-4c9427be3451?t=1783421327180",
 "pdf_pismo_nazwa": "inter_nr_747_wersja_dostępna.pdf",
@@ -7611,43 +7621,19 @@
 "tresc_odpowiedzi": "+\r\n\r\n(7\r\n+ Zastępczyni Burmistrza Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 22,22 4438727\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 20 lipca 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.159.2026.MSL\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 747.\r\nSzanowny Panie Radny,\r\n\r\nzałączam pismo Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek m.st. Warszawy\r\n\r\n— odpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nZastępca Burmistrza\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nDorota Kozielska",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "3"
+"rodzaj": "obiekt",
+"nazwa": "Zalew Bardowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "31b235c751ad",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Zalew Bardowskiego",
+"lat": 52.268985,
+"lon": 21.098906,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7659,7 +7645,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny masowego śnięcia ryb w Zalewie Bardowskiego oraz o działania podjęte przez służby ochrony środowiska, w tym pobranie próbek wody i ich wyniki.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Targówek poinformował, że sprawa została przekazana do właściwych służb ochrony środowiska. Wyniki badań wody nie zostały jeszcze udostępnione.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

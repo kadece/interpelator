@@ -11124,7 +11124,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "gola-agnieszka-interpelacja-nr-244-1",
-"updated": "2026-12-20T12:10:39",
+"updated": "2027-01-02T11:10:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+244-2026.pdf/bb01070f-c88e-8a32-457f-4acad1f8628b?t=1783510459841",
 "pdf_pismo_nazwa": "interpelacja+244-2026.pdf",
@@ -11146,15 +11146,15 @@
 "ulica": "Papirusów"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "ulica",
+"ulica": "Farysa"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Anin"
+"rodzaj": "obszar",
+"nazwa": "Młocin"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d60bab40185a",
 "lokalizacje": [
 {
@@ -11162,21 +11162,14 @@
 "lat": 52.310572,
 "lon": 20.931619,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Anin",
-"lat": 52.212993,
-"lon": 21.159941,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Farysa",
+"lat": 52.305684,
+"lon": 20.93939,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -11184,13 +11177,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
-"Wawer"
+"Bielany"
 ],
 "obszary": [
-"Śródmieście",
-"Wawer"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o szczegóły procedury ZRiD dotyczącej budowy drogi serwisowej na odcinku Papirusów-Farysa, w tym terminy rozpoczęcia procedury, uzyskane uzgodnienia, konieczność przeniesienia własności gruntów, opracowany operat szacunkowy oraz termin uzyskania zezwolenia. Wnioskuje o udostępnienie dokumentów.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu uzyskania informacji. Odpowiedź zostanie udzielona po otrzymaniu niezbędnych danych od tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11202,7 +11196,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "gola-agnieszka-interpelacja-nr-243-1",
-"updated": "2026-12-20T12:10:51",
+"updated": "2027-01-02T11:10:29+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+243-2026.pdf/81627bbe-415e-17de-14b6-dfbb482e743c?t=1783510304156",
 "pdf_pismo_nazwa": "interpelacja+243-2026.pdf",
@@ -11226,23 +11220,22 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Pułkowa"
+"ulica": "Papirusów"
 },
 {
-"rodzaj": "adres",
-"ulica": "Stefana Żeromskiego",
-"numer": "29"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"rodzaj": "obszar",
+"nazwa": "Młocin Wschodnie"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"nazwa": "Park Młociński"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Centrum Edukacji Ekologicznej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "95695b07e2c3",
 "lokalizacje": [
 {
@@ -11250,49 +11243,39 @@
 "lat": 52.307196,
 "lon": 20.930827,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Pułkowa",
-"lat": 52.311975,
-"lon": 20.923556,
+"nazwa": "Papirusów",
+"lat": 52.310572,
+"lon": 20.931619,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Stefana Żeromskiego 29",
-"lat": 52.276611,
-"lon": 20.94835,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
+"nazwa": "Park Młociński",
+"lat": 52.314729,
+"lon": 20.930734,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Młocin Wschodnie",
+"nieznany obiekt: Centrum Edukacji Ekologicznej"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Śródmieście"
+"Bielany"
 ],
 "obszary": [
-"Bielany",
-"Śródmieście"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o procedurę ZRiD dotyczącą budowy drogi serwisowej na odcinku Papirusów-Farysa. Interesuje ją, kto zainicjował procedurę, kto zdecydował o realizacji celu publicznego, jaki to cel oraz na jakim etapie i w której instytucji procedura jest obecnie prowadzona. Mieszkańcy wyrażają zaniepokojenie wpływem inwestycji na bezpieczeństwo ruchu pieszego i rowerowego w okolicy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu uzyskania informacji dotyczących procedury ZRiD. Odpowiedź zostanie udzielona po otrzymaniu niezbędnych informacji od tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11304,7 +11287,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "grupa-radnych-interpelacja-nr-242",
-"updated": "2026-12-20T12:10:31",
+"updated": "2027-01-02T11:10:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+242-2026.pdf/a967be69-7019-afac-889d-bd9734e93919?t=1783510142343",
 "pdf_pismo_nazwa": "interpelacja+242-2026.pdf",
@@ -11322,44 +11305,26 @@
 "tresc_odpowiedzi": "Warszawa, 14 lipca 2026 r.\nZnak sprawy: UD-III-WOR.0003.242.2026.BPI\nPani Iwona Walentynowicz\nPani Agnieszka Gola\nPan Krystian Lisiak\nRadni Dzielnicy Bielany\nm.st. Warszawy\nDotyczy: przebiegu trasy K-Z przez dzielnicę Bielany i sposobu włączenia jej w węzeł Janickiego trasy S-7\nW odpowiedzi na interpelację znak: UD-III-WOR.0003.242.2026.BPI z 7 lipca 2026 r. w sprawie przebiegu trasy K-Z przez dzielnicę Bielany i sposobu włączenia jej w węzeł Janickiego trasy S-7, informuję, że została ona przekazana do Generalnej Dyrekcji Dróg Krajowych i Autostrad, Biura Infrastruktury oraz Biura Ochrony Środowiska z prośbą o przekazanie informacji niezbędnych do przygotowania odpowiedzi.\nW związku z tym, odpowiedź na Państwa wystąpienie zostanie udzielona niezwłocznie po otrzymaniu materiałów od ww. podmiotów.\nOtrzymują:\nAdresat\nAa.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Włodzimierz Piątkowski",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "dzielnica",
+"nazwa": "Bielany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cc60e7dc6206",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Bielany",
-"Śródmieście"
+"dzielnice_tekst": [
+"Bielany"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Bielany",
-"Śródmieście"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radni dzielnicy zwracają się z interpelacją dotyczącą przebiegu trasy K-Z przez dzielnicę Bielany oraz sposobu jej włączenia w węzeł Janickiego trasy S-7. Pytają o aktualny i docelowy wariant trasy, ewentualne różnice względem wcześniejszych materiałów, wpływ na strefę Natura 2000 oraz obszary chronione, a także o załączniki graficzne z przebiegiem trasy.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał interpelację do Generalnej Dyrekcji Dróg Krajowych i Autostrad, Biura Infrastruktury oraz Biura Ochrony Środowiska w celu uzyskania niezbędnych informacji. Odpowiedź zostanie udzielona po otrzymaniu odpowiedzi od tych podmiotów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11707,7 +11672,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-14",
 "slug": "gola-agnieszka-interpelacja-nr-236",
-"updated": "2026-12-20T12:10:58",
+"updated": "2027-01-02T11:10:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+236-2026.pdf/edebc21e-3868-f31b-667e-88cca933db50?t=1783510325305",
 "pdf_pismo_nazwa": "interpelacja+236-2026.pdf",
@@ -11725,19 +11690,20 @@
 "tresc_odpowiedzi": "Warszawa, 14 lipca 2026 r.\nZnak sprawy: UD-III-WOR.0003.236.2026.KLA\nPani\nAgnieszka Gola\nRadna Dzielnicy Bielany\nm.st. Warszawy\nDotyczy: interpelacji w sprawie usunięcia pojemników na używaną odzież z ul. Żubrowej (część leśna), róg Wóycickiego\nw odpowiedzi na interpelację nr UD-III-WOR.0003.236.2026.KLA z 7 lipca 2026 r. uprzejmie informuję, że usunięcie kontenerów na odzież używaną, zlokalizowanych na gruncie oznaczonym jako działka ewidencyjna nr 9/4 z obrębu 7-13-06, zostało zlecone w dniu 4 marca 2026 r. Zakład Gospodarowania Nieruchomościami w Dzielnicy Bielany m.st. Warszawy poinformował, że termin wykonania zlecenia pozostaje uzależniony od bieżących możliwości organizacyjno-technicznych, związanych m.in. z koniecznością przygotowania miejsca do czasowego gromadzenia usuwanych pojemników oraz kolejności realizacji zgromadzonych zgłoszeń.\nJednocześnie informuję, że kontenery na odzież używaną ustawione bez tytułu prawnego na terenie Dzielnicy Bielany m.st. Warszawy są sukcesywnie usuwane – zarówno na podstawie zgłoszeń mieszkańców kierowanych za pośrednictwem systemu 19115, jak i wyników kontroli terenowych, zgodnie z komunikatem podanym do publicznej wiadomości w sprawie usuwania kontenerów usytuowanych bez zgody m.st. Warszawy (https://bielany.um.warszawa.pl/-/artykul-126). Działania w tym zakresie mają charakter systemowy i obejmują cały obszar Dzielnicy Bielany.\nPonadto informuję, że sytuacja w zakresie lokalizacji kontenerów na odzież używaną jest na bieżąco monitorowana, a zgłoszenia mieszkańców są każdorazowo weryfikowane. W przypadku potwierdzenia ustawienia pojemników bez tytułu prawnego podejmowane są stosowne działania zmierzające do ich usunięcia.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Włodzimierz Piątkowski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Żubrowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Żubrowa",
+"ulica2": "Wóycickiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "67ccca4986cf",
 "lokalizacje": [
 {
-"nazwa": "Żubrowa",
-"lat": 52.311485,
-"lon": 20.915398,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Żubrowa / Kazimierza Wóycickiego",
+"lat": 52.311687,
+"lon": 20.915024,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -11749,7 +11715,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o pilne usunięcie pięciu pojemników na odzież używaną ustawionych na ul. Żubrowej (część leśna) przy ul. Wóycickiego, wskazując na powstające wokół nich wysypisko śmieci, zagrożenie bezpieczeństwa oraz negatywny wpływ na otoczenie.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bielany informuje, że usunięcie pojemników z działki ewidencyjnej nr 9/4 zostało zlecone 4 marca 2026 r., a termin realizacji zależy od możliwości organizacyjno-technicznych. Dodatkowo pojemniki ustawione bez tytułu prawnego są sukcesywnie usuwane na podstawie zgłoszeń mieszkańców i kontroli terenowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11761,7 +11730,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "gola-agnieszka-interpelacja-nr-235",
-"updated": "2026-12-20T12:11:53",
+"updated": "2027-01-02T11:10:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+235-2026.pdf/e9f24589-626d-1f41-517b-46cdaba4f12e?t=1783510248023",
 "pdf_pismo_nazwa": "interpelacja+235-2026.pdf",
@@ -11778,31 +11747,24 @@
 "tresc_odpowiedzi": "ul. S. Żeromskiego 29, 01-882 Warszawa. tel. 22 443 47 85, faks 22 3254486\r\nbielany.sekretariatQum.warszawa.pl, um.warszawa.pl, bielany.um.warszawa.pl\r\n\r\nte Zastępca Burmistrza Dzielnicy Bielany Miasta Stołecznego Warszawy\r\n\r\nwarszawa isc 2026 r.\r\n\r\nZnak sprawy: UD-IEWOR:0003.235;2026,M6N7]\r\nURZĄD DZIELNICY BIELANY\r\n\r\nQ WYDZIAŁ OBSŁUGI RADY\r\nNi DLA DZIELNICY BIELANY Pani\r\n-1 2 1 -UŻ- 20 Agnieszka Gola\r\nc] 17 2026 Radna Rady Dzielnicy Bielany m.st.\r\nLt. Warszawy\r\nz ilość zał. .....\r\n\r\npodpis ..... +»\r\n\r\nDotyczy: interpelacji UD-IH-WOR.0003.235.2026.KLA z 7 lipca 2026 r.\r\n\r\nm\r\n\r\nW odpowiedzi na Pani interpelację UD-II-WOR.0003.235.2026.KLA z 7 lipca 2026 r., w sprawie\r\nwykupów prywatnej części Lasu Nowa Warszawa, informuję, że wskazany kompleks leśny — Las Nowa\r\n\r\nWarszawa — stanowi część obwodu leśnego Bielany - Młociny, zarządzanego przez Lasy Miejskie —\r\n\r\nWarszawa.\r\nNajskuteczniejszymi prawnymi instrumentami ochrony realnie blokującymi zabudowę są:\r\nI. Plan ogólny m.st. Warszawy\r\n\r\nObecnie procedowany jest Plan Ogólny m.st. Warszawy, którego projekt został udostępniony do\r\npublicznego wglądu na stronie internetowej Biura Architektury i Planowania Przestrzennego Urzędu\r\nm.st. Warszawy pod adresem: https://architektura.um.warszawa.pl/plan-ogolny. Las Nowa\r\nWarszawa w projekcie Planu Ogólnego m.st. Warszawy został oznaczony symbolem SO — strefa\r\notwarta. Zgodnie z uzasadnieniem do Planu, strefa ta przeznaczona jest dla terenów\r\nniezabudowanych i nieprzeznaczonych do zabudowy, w szczególności lasów, dolin rzecznych,\r\nterenów zieleni naturalnej, obszarów cennych przyrodniczo oraz objętych formami ochrony przyrody.\r\nProfil podstawowy strefy SO obejmuje m.in. tereny rolnictwa z zakazem zabudowy, lasy, tereny\r\nzieleni naturalnej i wód. Ustalono dla niej bardzo wysoki wskaźnik minimalnej powierzchni\r\nbiologicznie czynnej — od 60 do 100%, a w przypadku terenów o szczególnej wartości przyrodniczej\r\n(tzw. ostoi bioróżnorodności) nawet 80—90%.\r\n\r\nW praktyce oznacza to, że uchwalenie Planu Ogólnego w proponowanym kształcie zapewnia trwałą\r\nochronę Lasu Nowa Warszawa przed presją inwestycyjną, która mogłaby doprowadzić do\r\nfragmentacji jego struktury i utraty wartości przyrodniczych. Jednocześnie pozwala to zachować\r\nkluczowe funkcje ekologiczne tego obszaru, w tym rolę korytarza migracyjnego.\r\n\n\nLas Nowa Warszawa stanowi element większego systemu przyrodniczego miasta, który odpowiada za\r\nretencję wód, poprawę jakości powietrza, ograniczanie efektu miejskiej wyspy ciepła oraz zapewnia\r\nmieszkańcom przestrzeń rekreacji i kontaktu z przyrodą. Włączenie tego terenu do strefy SO w Planie\r\nOgólnym nadaje mu formalny status obszaru o priorytetowych funkcjach środowiskowych i\r\n\r\nkrajobrazowych, a tym samym tworzy planistyczną barierę przed zabudową.\r\n\r\nDlatego uchwalenie Planu Ogólnego z obecnym zapisem należy uznać za krok o fundamentalnym\r\nznaczeniu dla ochrony Lasu Nowa Warszawa, zachowania jego unikatowych walorów przyrodniczych i\r\n\r\nwzmocnienia powiązań ekologicznych w skali całej aglomeracji warszawskiej.\r\nI. Miejscowy plan zagospodarowania przestrzennego (MPZP)\r\n\r\nJednocześnie informuję, że zgodnie z pismem BAIPP z 25 września 2025 r., obszar lasu Nowa\r\nWarszawa nie jest objęty obowiązującym miejscowym planem zagospodarowania przestrzennego. W\r\nsytuacji braku planu miejscowego konieczne jest uzyskanie decyzji o warunkach zabudowy. Aby\r\nuzyskać decyzje o warunkach zabudowy, a następnie na jej podstawie otrzymać pozwolenie na\r\nbudowę, należy spełniać warunki, o których mowa w art. 61 ust. 1 ustawy o planowaniu i\r\nzagospodarowaniu przestrzennym”. Większość działek na terenie Lasu Nowa Warszawa nie spełnia\r\nwarunków zawartych w art. 61 ust. 1 ww. ustawy, wobec powyższego nie ma możliwości wydania\r\ntam decyzji o warunkach zabudowy, a w konsekwencji zabudowania tego terenu. W BAIPP nie zostały\r\n\r\nwydane żadne decyzje o warunkach zabudowy oraz pozwolenia na budowę obejmujące ww. teren.\r\n\r\nPonadto zgodnie z pismem Lasów Miejskich — Warszawa z 6 października 2025 r., działki leśne na\r\nobszarze Lasu Nowa Warszawa w większości objęte są Uproszczonym planem urządzenia lasu.\r\nPrzedmiotowy obszar nie jest objęty miejscowym planem zagospodarowania przestrzennego. Z\r\npunktu widzenia tut. jednostki teren ten powinien zostać zachowany jako leśny i nie powinien być\r\nprzeznaczony na cele nieleśne. Taką ochronę powinien stanowić ogólny i miejscowy plan\r\n\r\nzagospodarowania przestrzennego.\r\nIi. Ustanowienie rezerwatu przyrody / park krajobrazowy / powiększenie parków istniejących\r\n\r\nPismem z 25 września 2025 r. Biuro Ochrony Środowiska Urzędu m.st. Warszawy poinformowało, że\r\nnie znajduje podstawy prawnej do wystąpienia z wnioskiem o wyznaczenie przez Sejmik\r\nWojewództwa Mazowieckiego (w drodze uchwały stanowiącej akt prawa miejscowego) strefy\r\n\r\nochrony krajobrazu , z ustaleniem w tej strefie zakazu lokalizowania nowych obiektów budowlanych .\r\n\r\nJednocześnie będący przedmiotem interpelacji kompleks leśny Las Nowa Warszawa w audycie\r\nkrajobrazowym województwa Mazowieckiego został oznaczony jako krajobraz priorytetowy (kod\r\nkrajobrazu 14 318.73-174). W ramach audytu dla krajobrazu 14 318.73-174, sporządzono\r\n\r\n1 Ustawa z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz.U. z 2026r.\r\npoz. 538)\r\n2/9\r\n\n\nnastępujące rekomendacje i wnioski, dotyczące kierunków i zasad kształtowania zabudowy,\r\n\r\nzagospodarowania i użytkowania terenów:\r\n\r\n. ograniczanie zmiany przeznaczenia gruntów leśnych na cele nieleśne,\r\n\r\n. prowadzenie zrównoważonej gospodarki leśnej,\r\n\r\n. realizacja inwestycji celu publicznego wyłącznie z uwzględnieniem walorów przyrodniczo-\r\nkrajobrazowych,\r\n\r\n. ochrona i kształtowanie krajobrazu poprzez przeciwdziałanie dysharmonii, z uwzgłędnieniem\r\n\r\nobiektów i obszarów zabytkowych,\r\n\r\n. ochrona jakości krajobrazu w przypadku modernizacji istniejącej i realizacji nowej\r\n\r\ninfrastruktury technicznej,\r\n\r\n. wykorzystanie walorów krajobrazowych i kulturowych dla rozwoju turystyki i rekreacji z\r\n\r\nposzanowaniem jakości krajobrazu,\r\n\r\n. ochrona jakości krajobrazu poprzez przeciwdziałanie dysharmonii i fragmentacji z\r\nzachowaniem zwartego charakteru zabudowy nawiązującej do istniejących obiektów i otoczenia,\r\n\r\n. ochrona walorów krajobrazowych w planowaniu i zagospodarowaniu przestrzennym z\r\nzachowaniem zasad zrównoważonego rozwoju,\r\n\r\n. ochrona przestrzeni rolniczej oraz ograniczanie zmiany przeznaczenia gruntów rolnych na\r\n\r\ncele nierolnicze, w szczególności gleb klas I-III,\r\n\r\n\" współpraca samorządów i podejmowanie działań zwiększających wiedzę i świadomość\r\nmieszkańców oraz pracowników jednostek samorządu terytorialnego, w zakresie utrzymania i\r\n\r\nochrony zasobów dziedzictwa przyrodniczego i kulturowego.\r\n\r\nPrzytoczona lista, sporządzona w kontekście zabudowy i zagospodarowania terenu, pozwala\r\nzauważyć, że całkowity zakaz lokalizowania nowych obiektów budowlanych byłby niespójny z\r\nprzyjętymi przez Sejmik Województwa Mazowieckiego rekomendacjami. Tymczasem ustawa o\r\nochronie przyrody? nie wskazuje podmiotów innych, niż sejmik wojewódzki właściwych do\r\n\r\nzainicjowania procedury zmierzającej do ustanowienia strefy ochrony krajobrazu.\r\n\r\nNiezależnie od powyższego, BOŚ poinformowało, że nie widzi przeszkód, aby mógł zostać uchwalony\r\nakt ustanawiający strefę ochrony krajobrazu w Lesie Nowa Warszawa. Wskazując ponadto, że petycje\r\n\r\n+ Ustawa z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz.U. z 2026 r. poz. 13)\r\n3/9\r\n\n\ndo Sejmiku Województwa Mazowieckiego może w przedmiotowej sprawie składać dowolny podmiot\r\n(w tym także Klub Radnych Stowarzyszenia „Razem dla Bielan”).\r\n\r\nPrzed ewentualnym podjęciem działań w tym kierunku należy dokonać gruntownego uzasadnienia,\r\nbiorąc pod uwagę zarówno kwestie przyrodnicze oraz krajobrazowe, jak i społeczne (przy\r\nuwzględnieniu strony właścicielskiej gruntów stanowiących Las Nowa Warszawa).\r\n\r\nIV. Obszar Natura 2000 / plan zadań ochronnych\r\n\r\nJeśli obszar spełnia kryteria siedliskowe/ptasie, włączenie do sieci Natura 2000 nakłada obowiązek\r\noceny oddziaływania inwestycji i sporządzenia planu zadań ochronnych; to istotne ograniczenie dla\r\nnowych inwestycji i przydatny mechanizm ochrony. Procedury wdrażane są w oparciu o ww. ustawę\r\no ochronie przyrody i akty wykonawcze.\r\n\r\nTeren Lasu Nowa Warszawa znajduje się w otulinie Kampinoskiego Parku Narodowego. Na jej terenie\r\nznajdują się rezerwaty przyrody i niewielkie kompleksy leśne, które stanowią bufor dla parku, a\r\nlokalne plany zagospodarowania przestrzennego wymagają uzgodnienia z dyrekcją Parku. Inwestycje\r\nw otulinie podlegają uwadze organów parku i Regionalnej Dyrekcji Ochrony Środowiska. Otulina\r\nsama w sobie nie jest formą ochrony jak rezerwat, ale zwiększa zakres kontroli i wymogi przy\r\nplanowaniu.\r\n\r\nZaznaczyć należy, że w aktualnym stanie prawnym ochrona Kampinoskiego Parku Narodowego\r\nopiera się jedynie na tzw. zadaniach ochronnych, które stanowią dokumenty tymczasowe,\r\nobowiązujące maksymalnie przez 5 lat i nieposiadające mocy rozporządzenia. Tym samym ich\r\nskuteczność prawna i planistyczna jest ograniczona.\r\n\r\nZgodnie z przepisami, plan ochrony parku narodowego uchwalany jest w drodze rozporządzenia\r\nMinistra Klimatu i Środowiska. Dokument taki stanowi podstawowy akt prawny precyzyjnie\r\n\r\nokreślający zasady ochrony zasobów przyrodniczych.\r\n\r\nBrak uchwalonego planu ochrony oznacza brak sztywnych, wiążących zapisów chroniących\r\nintegralność przyrodniczą parku, w tym funkcjonowanie korytarzy ekologicznych. Taka sytuacja może\r\notwierać drogę do lokalizacji inwestycji potencjalnie kolidujących z interesem ochrony przyrody.\r\n\r\nDla Kampinoskiego Parku Narodowego opracowano projekt planu ochrony, który był przedmiotem\r\nuzgodnień i konsultacji. Niestety, projekt ten otrzymał negatywną opinię m.st. Warszawy:\r\n\r\n. Uchwała nr XIII/499/2024 Rady m. st. Warszawy z 12 grudnia 2024 r.\r\n\r\nDo chwili obecnej plan ochrony nie został formalnie uchwalony, co oznacza, że brakuje\r\nobowiązujących, sztywnych regulacji prawnych chroniących korytarze ekologiczne, którym również\r\njest Las Nowa Warszawa. Tym samym ich ochrona opiera się obecnie głównie na zapisach\r\ndokumentów planistycznych oraz działaniach instytucji samorządowych i ochrony przyrody.\r\n\r\n4/9\r\n\n\nPonadto, na konieczność zachowania odpowiednich połączeń ekologicznych w obrębie otuliny\r\nKampinoskiego Parku Narodowego na terenie Warszawy wskazano także w ww. opinii Urzędu Miasta\r\nStołecznego Warszawy do planu ochrony KPN. W załączniku do uchwały n XIII/499/2024 Rady Miasta\r\nStołecznego Warszawy z dnia 12.12.2024 r. w punkcie 5 wskazano na: „(...) prawidłowe\r\nfunkcjonowanie korytarzy ekologicznych wyznaczonych od wschodniej granicy KPN w kierunku doliny\r\nWisły (przez ul. Pułkową oraz planowaną trasę S7) oraz w kierunku lasów na terenie Bielan i Bemowa\r\noraz rezerwatów przyrody Łosiowe Błota i Kalinowa Łąka, gdzie na szlaku wędrówki zwierząt znajdują\r\nsię funkcjonujące i planujące rozbudowę zakłady przemysłowe. W tym celu konieczne jest\r\nzagwarantowanie niezmienności lasu Nowa Warszawa (ochrona przed zabudową), budowa przejść\r\ndla zwierząt (również dużych i średnich) przez ulice Pułkową i Wólczyńską oraz zabezpieczenie\r\ndostępności korytarza migracji między ulicami Arkuszową i Wólczyńską (przeciwdziałanie likwidacji\r\nterenów otwartych i zadrzewień śródpolnych, monitorowanie wpływu hałasu i zanieczyszczenia,\r\nrównież światłem, na wędrówki zwierząt i stosowanie działań minimalizujących ten wpływ). Tym\r\nsamym należy wzmocnić zapisy rozdziału 12 o ochronę otuliny KPN w zakresie szlaków migracji.”\r\n\r\nVv. Obszar Chronionego Krajobrazu\r\n\r\nTeren Lasu Nowa Warszawa znajduje się w obszarze chronionego krajobrazu podlegającego ochronie\r\nna mocy art. 6 ustawy o ochronie przyrody, tj. w granicach Warszawskiego Obszaru Chronionego\r\nKrajobrazu utworzonego rozporządzeniem Nr 3 Wojewody Mazowieckiego z dnia 13 lutego 2007 r. w\r\nsprawie Warszawskiego Obszaru Chronionego Krajobrazu (Dz. Urz. Woj. Maz z 2007 r. Nr 42, poz. 870\r\nz późn. zm.). Przedmiotowy las znajduje się w strefie zwykłej WOChk chronionej ze względu na\r\nwyróżniający się krajobraz o zróżnicowanych ekosystemach, a także na pełnioną funkcję korytarzy\r\n\r\nekologicznych.\r\n\r\nPonadto znajduje się w strefie ochrony urbanistycznej oznaczonej na fragmencie załącznika\r\nmapowego nr 2 - teren w osiedlu \"Młociny\" (zgodnie z Załącznikiem Nr 39 stanowiącego opis\r\nprzebiegu granicy Warszawskiego Obszaru Chronionego Krajobrazu dla m.st. Warszawy Dzielnicy\r\nBielany wg mapy sygnatura Warszawa - Bielany/WOChk/v z 15 grudnia 2000 r.). W wyżej\r\nwspomnianym załączniku wskazano, że granica tej strefy przebiega zgodnie z granicą rejonu\r\nurbanistycznego nr 7-10-01. Granica zaczyna się w punkcie skrzyżowania ul. K. Wóycickiego z ul.\r\nŻubrową, biegnie po północnowschodniej linii rozgraniczającej ul. żubrowej na długości 400.0m,\r\nnastępnie załamuje się pod kątem prostym, odchodząc na południowy zachód i biegnąc równolegle\r\ndo ul. K. Wóycickiego na długości 550.0m i załamuje się pod kątem prostym, zmierzając do ul. K.\r\nWóycickiego, towarzysząc jej do skrzyżowania z ul Żubrową.\r\n\r\nWarszawski Obszar Chronionego Krajobrazu (WOChK) nakłada dodatkowe ograniczenia\r\n(zakazy/zasady postępowania określone w uchwale powołującej obszar), które utrudniają ingerencję\r\nkrajobrazową i inwestycyjną. Art. 23—24 ww. ustawy o ochronie przyrody reguluje zasady i zakazy na\r\n\r\ntych obszarach.\r\n\r\n5/9\r\n\n\nzgodnie z pismem z 7 października 2025 r. Regionalny Dyrektor Ochrony Środowiska w Warszawie\r\nwyraził zdecydowane poparcie dla działań mających na celu ochronę cennych terenów\r\nprzyrodniczych przed wszelkimi formami zabudowy, degradacji oraz negatywnymi skutkami\r\ndziałalności antropogenicznej. Szczególne znaczenie ma zachowanie integralności korytarzy\r\nekologicznych, które pełnią kluczową rolę w utrzymaniu bioróżnorodności oraz stabilności\r\nekosystemów. W świetle wyzwań związanych z urbanizacją i zmianami klimatycznymi, konieczne jest,\r\naby ochrona tych obszarów była realizowana z najwyższą starannością i priorytetem w planowaniu\r\n\r\nprzestrzennym oraz działaniach administracyjnych.\r\n\r\nW kwestii ochrony Lasu Nowa Warszawa przed każdą formą zabudowy lub ograniczenia powierzchni\r\nlasu, wskazał, że jedną z najtrwalszych struktur zapewnienia odpowiedniego zagospodarowania\r\nprzestrzennego i zachowania określonych sposobów i kierunków wykorzystania gruntów jest\r\nplanowanie przestrzenne. Zgodnie przepisami ustawy z dnia 27 marca 2003 r. o planowaniu i\r\nzagospodarowaniu przestrzennym?, kształtowanie i prowadzenie polityki przestrzennej na terenie\r\ngminy, w tym uchwalanie gminnych aktów planowania przestrzennego, należy do zadań własnych\r\ngminy, przy wsparciu organu ochrony przyrody, którym zgodnie ww. ustawą o ochronie przyrody”,\r\n\r\njest również wójt, burmistrz albo prezydent miasta.\r\n\r\nWsparciem dla ww. działań z zakresu planistycznego, może być również wyznaczenie strefy ochrony\r\nkrajobrazu. Zgodnie z art. 23a ust. 2 ww. ustawy o ochronie przyrody, zarząd województwa jest\r\norganem właściwym do opracowania projektu uchwały dotyczącej wyznaczenia strefy ochrony\r\nkrajobrazu. W związku z tym, w przypadku płanów ochrony terenów takich jak Las Nowa Warszawa,\r\nwłaściwym działaniem byłoby skierowanie inicjatywy do zarządu województwa, jako organu\r\nkompetentnego do rozpoczęcia procedury formalnego ustanowienia strefy ochrony krajobrazu w\r\ngranicach Warszawskiego Obszaru Chronionego Krajobrazu. W tym kontekście pomocnym jest fakt,\r\nże zgodnie z $ 7 rozporządzenia Wojewody Mazowieckiego w sprawie Warszawskiego Obszaru\r\nChronionego Krajobrazu, nadzór nad obszarem sprawuje Marszałek Województwa Mazowieckiego.\r\n\r\nWzmocnienie ochrony walorów przyrodniczych obszaru może być realizowane również z\r\nwykorzystaniem przepisów ww. ustawy o ochronie przyrody. W przypadku udokumentowania\r\nwystępowania w omawianym miejscu pozostałości ekosystemów mających znaczenie dla zachowania\r\nróżnorodności biologicznej.\r\n\r\nPod rozwagę poddaje się również możliwość wyznaczenia w tym miejscu zespołu przyrodniczo-\r\nkrajobrazowego, obejmującego fragmenty krajobrazu naturalnego i kulturowego zasługujące na\r\nochronę ze względu na ich walory widokowe lub estetyczne. Ustanowienie wspomnianych form\r\nochrony przyrody następuje w drodze uchwały rady gminy.\r\n\r\n3 zart. 3 ust. 1 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz.\r\nU. z 2026r. poz. 538)\r\n* art. 91 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz.U. z 2026 r. poz. 13)\r\n\r\n6/9\r\n\n\nVI. Otulina parku narodowego\r\n\r\nOtulina Kampinoskiego Parku Narodowego to strefa ochronna o powierzchni ponad 37 756 ha, która\r\notacza Park, zabezpieczając jego przyrodę przed negatywnym wpływem urbanizacji, przemysłu i\r\nniewłaściwego zagospodarowania.\r\n\r\nJest to prawnie określony obszar otoczenia Parku, na którym mają obowiązywać takie zasady\r\nużytkowania ziemi i gospodarowania, które w maksymalnym zakresie ograniczają istniejące oraz\r\npotencjalne czynniki mogące wywoływać niekorzystne zmiany przebiegu procesów przyrodniczych,\r\noddziałujące bezpośrednio na przyrodę Parku, jak i te działające pośrednio, a mogące w konsekwencji\r\nprowadzić do zniszczenia chronionych w Parku zasobów przyrody”. Funkcją otuliny jest więc:\r\nizolowanie obszaru chronionego od niekorzystnych wpływów otoczenia, regulowanie procesów\r\nurbanizacyjnych, gospodarczych i inwestycyjnych w taki sposób, by nie następowało niszczenie\r\nsystemów ekologicznych Parku, zachowane były jego powiązania ekologiczne z szerokim otoczeniem\r\noraz krajobrazowo-widokowe.\r\n\r\nzgodnie z pismem Kampinoskiego Parku Narodowego z 25 września 2025 r. Kompleks Leśny Nowa\r\nWarszawa, zwany też Lasem Młocińskim leży w otulinie Kampinoskiego Parku Narodowego w\r\npółnocnej części miasta Warszawa. Jest on ważną częścią korytarza ekologicznego łączącego KPN z\r\nDoliną Środkowej Wisły, będącą obszarem Natura 2000 (PLB140004). Jednocześnie cały obszar Lasu\r\nNowa Warszawa objęty jest ochroną w ramach Warszawskiego Obszaru Chronionego Krajobrazu.\r\n\r\nJest to skrajnie wschodnia część południowego pasa wydmowego, w miejscu gdzie styka się on\r\nbezpośrednio (poprzez Las Młociński) z obecnym tarasem zalewowym Wisły. Stanowi zwarty\r\nkompleks leśny, tylko gdzieniegdzie znajdują się niewielkie płaty ekosystemów nieleśnych, oraz\r\nkorytarz ekologiczny łączący Puszczę Kampinoską z Doliną Wisły.\r\n\r\nFauna\r\n\r\nRaport z tropień wykonanych w wybranych korytarzach ekologicznych w otulinie Kampinoskiego\r\nParku Narodowego dla Uroczyska Nowa Warszawa wykazał, że z Uroczyska Nowa Warszawa\r\nkorzystają głównie dziki i sarny, ale stwierdzono tam także tropy łosi, jeleni, lisów, zajęcy, a nawet\r\nwiłka (Nasiadko et al. 2024). Także praca magisterska Adama Wachowiaka wskazuje jak wiele\r\nzwierząt korzysta z tego korytarza ekologicznego, a ulice oddzielające ten kompleks od KPN i Parku\r\nMłocińskiego przekraczane są praktycznie codziennie (Wachowiak 2014).\r\n\r\nKompleks Leśny Nowa Warszawa to nie tylko miejsce migracji zwierząt, ale także ważne miejsce ich\r\nwypoczynku i żerowania. Bardzo istotne jest, aby pozostał w swojej obecnej formie. Nie tylko jako\r\nmiejsce przebywania zwierząt, ale także jako miejsce wypoczynku i rekreacji dla mieszkańców\r\nWarszawy. Miejsce gdzie mogą oni zażywać kontaktu z przyrodą bez ograniczeń istniejących w parku\r\nnarodowym. Las Nowa Warszawa stanowi zatem niezbędny bufor między Warszawą a Kampinoskim\r\n\r\n5 art. 5 pkt 29 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz.U. z 2026 r. poz. 13)\r\n7/9\r\n\n\nParkiem Narodowym — przestrzeń, w której mieszkańcy mogą poruszać się poza szlakami\r\nturystycznymi czy spacerować z psami.\r\n\r\nVII. Ochrona lokalna (pomniki przyrody, ochrona konserwatorska)\r\n\r\nPojedyncze drzewa, skupiska lub elementy krajobrazu można chronić jako pomniki przyrody (uchwała\r\nrady gminy lub rozporządzenie wojewody); to szybki (często najprostszy) sposób lokalnej ochrony\r\ncennych elementów przyrodniczych. Rozporządzenia określają kryteria i sposób ustanawiania.\r\n\r\nInne uwarunkowania — Biuro Infrastruktury Urzędu m.st. Warszawy pismem z 26 września 2025 r.\r\npoinformowało, że w latach 2023-24 we współpracy pomiędzy m.st. Warszawą i Gminą Łomianki\r\nprzygotowana została wielowariantowa koncepcja utworzenia pasa ruchu dla autobusów (buspasa)\r\nw granicach Gminy Łomianki od ul. Brukowej do granicy z m.st. Warszawą oraz w m.st. Warszawie w\r\n\r\npasie drogowym ulicy Pułkowej do ul. Heroldów/Muzealnej.\r\nKoncepcja objęła analizą następujące warianty rozwiązania:\r\n\r\na) wyznaczenie pasa dla autobusów w kierunku Warszawy jako dobudowanego pasa ruchu\r\n(trzeci pas dla transportu publicznego) do obecnego przekroju 2x2,\r\n\r\nb) wyznaczenie pasa dla autobusów w kierunku Warszawy na istniejącym skrajnym pasie w\r\nramach obecnego przekroju 2x2, wraz z tzw. wariantem „O”, oznaczającym niepodejmowanie\r\n\r\nżadnych działań jako wariantem odniesienia.\r\n\r\nObecnie planowana jest kontynuacja prac projektowych uzupełniona o analizę wariantu pośredniego\r\npomiędzy wymienionymi powyżej i dotyczyć będzie modyfikacji rozwiązań komunikacyjnych\r\nzastosowanych obecnie na skrzyżowaniu ulic Pułkowej i Wóycickiego.\r\n\r\nOdnośnie ewentualnych wykupów poszczególnych nieruchomości znajdujących się na ww. obszarze\r\nwyjaśniam, że proces ten jest bardzo skomplikowany ze względu na ilość poszczególnych\r\nnieruchomości, ich stan prawny oraz potrzeby ich właścicieli. Własność prywatna oznacza\r\nkonieczność negocjacji, wykupów, w wyjątkowych sytuacjach — procedur wywłaszczeniowych (z\r\nodszkodowaniem), gdy celem jest trwałe przekazanie gruntu pod ochronę. Należy tu zaznaczyć, że\r\nustawa o lasach? i przepisy dotyczące gruntów leśnych ograniczają możliwość zmiany przeznaczenia\r\n\r\ngruntów leśnych na cele nieleśne.\r\n\r\nNiezaprzeczalnym jest fakt, iż skała i złożony charakter problemu niemożliwości dysponowania\r\ngruntem przez ich właścicieli, powoduje, że jego rozwiązanie wykracza poza kompetencje dzielnicy,\r\njak i samego samorządu terytorialnego. W związku z powyższym wymaga to podjęcia szeregu działań\r\no szerszym spektrum zaangażowania innych podmiotów, także z zakresu administracji rządowej.\r\n\r\n6 Ustawa z dnia 28 września 1991 r. o lasach (Dz.U. z 2026 r. poz. 663)\r\n8/9\r\n\n\nWszystkie powyższe tematy były przedmiotem spotkania, które odbyło się 22 września 2025 r.,\r\npomiędzy przedstawicielami UD Bielany a Stowarzyszenia „Osiedle-Ogród Młociny”, w którym Pani\r\ntakże brała udział.\r\n\r\nDodatkowo informuję, że w odpowiedzi na pismo Pani Karoliny Bober Dyrektor Koordynator ds.\r\nGospodarowania Nieruchomościami Urzędu m.st. Warszawy z 4 września 2025 r., dotyczące analizy\r\nprowadzonych spraw z zakresu nabywania nieruchomości i ewentualne wskazanie tych, których\r\npozyskanie na rzecz Miasta byłoby najbardziej potrzebne dla realizacji zadań własnych, udzieliłem\r\nodpowiedzi, wskazując, że omawiany teren należałoby zaliczyć do tego typu nieruchomości, a\r\nnabycie którego przekracza możliwości finansowe Dzielnicy.\r\n\r\nPonadto informuję, że w związku z Pani interpelacją UD-III-WOR.0003.235.2026.KLA z 7 lipca 2026 r.,\r\npismem z 16 lipca 2026 r. wystąpiłem do BAIPP, z prośbą o udzielenie informacji w przedmiotowej\r\nsprawie. W związku z powyższym dalsza część odpowiedzi na przedmiotową interpelację zostanie\r\n\r\nYA\r\n\r\nudzielona niezwłocznie po otrzymaniu ww. informacji.\r\n\r\nrd o\r\n_ ZASTĘPCA B fi HSTRZA\r\nZZŁIELNICY BIELANY MIST W (RSZAWY\r\n\r\n9/9",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"rodzaj": "obszar",
+"nazwa": "Nowa Warszawa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8a107fdcc88f",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Nowa Warszawa"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Bielany"
-],
-"obszary": [
-"Bielany"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radna pyta o działania zmierzające do zabezpieczenia funkcji przyrodniczych i społecznych Lasu Nowa Warszawa poprzez wykupy prywatnych działek oraz o inne inicjatywy dotyczące ochrony tego terenu.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy informuje, że ochrona Lasu Nowa Warszawa realizowana jest głównie poprzez Plan Ogólny m.st. Warszawy, który oznacza ten obszar jako strefę otwartą (SO) z zakazem zabudowy. Dodatkowo brak miejscowego planu zagospodarowania przestrzennego oraz brak wydanych decyzji o warunkach zabudowy uniemożliwiają inwestycje na tym terenie. Nie przewiduje się wykupów prywatnych działek, gdyż istniejące narzędzia planistyczne zapewniają trwałą ochronę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11814,7 +11776,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-22",
 "slug": "gola-agnieszka-interpelacja-nr-234",
-"updated": "2026-12-20T12:12:00",
+"updated": "2027-01-02T11:10:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+234-2026.pdf/94d96d1c-5def-d3f6-3fc8-b586b6e96121?t=1783510118069",
 "pdf_pismo_nazwa": "interpelacja+234-2026.pdf",
@@ -11833,54 +11795,75 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
+"ulica": "Papirusów"
+},
+{
+"rodzaj": "ulica",
 "ulica": "Farysa"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"rodzaj": "ulica",
+"ulica": "Pułkowa"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Armii Krajowej",
+"numer": "15",
+"nazwa": "Galeria Młociny"
+},
+{
+"rodzaj": "dzielnica",
+"nazwa": "Bielany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3c403e93282f",
 "lokalizacje": [
+{
+"nazwa": "Papirusów",
+"lat": 52.310572,
+"lon": 20.931619,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Farysa",
 "lat": 52.305684,
 "lon": 20.93939,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Pułkowa",
+"lat": 52.311975,
+"lon": 20.923556,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Aleja Armii Krajowej 15",
+"lat": 52.271802,
+"lon": 20.965918,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bielany"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Śródmieście"
+"Żoliborz"
 ],
 "obszary": [
 "Bielany",
-"Śródmieście"
-]
+"Żoliborz"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Bielany wnioskuje o udostępnienie dokumentów dotyczących uzgodnień uzyskiwanych w wydziałach Urzędu Dzielnicy Bielany w sprawie budowy drogi serwisowej na odcinku Papirusów – Farysa.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bielany informuje, że Dzielnica Bielany nie wydawała żadnych uzgodnień w zakresie zezwoleń na realizację inwestycji. Uzgodnienia w zakresie organizacji ruchu zostały wydane przez Biuro Zarządzania Ruchem Drogowym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

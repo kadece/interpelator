@@ -22265,7 +22265,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-25",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-793",
-"updated": "2026-12-20T12:17:06",
+"updated": "2027-01-02T11:11:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+793.pdf/107d62d5-1227-2846-88be-56e68b3c074e?t=1783422422474",
 "pdf_pismo_nazwa": "interpelacja+793.pdf",
@@ -22283,9 +22283,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Żelazna"
+},
+{
+"rodzaj": "adres",
+"ulica": "Nowolipie",
+"numer": "26B"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0a6b9b12a7cf",
 "lokalizacje": [
 {
@@ -22293,7 +22298,14 @@
 "lat": 52.233358,
 "lon": 20.991571,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Nowolipie 26B",
+"lat": 52.241895,
+"lon": 20.985925,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22305,7 +22317,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o rekultywację trawnika wzdłuż ulicy Żelaznej oraz naprawę betonowego ogrodzenia na tym odcinku i wzdłuż podjazdu do budynku przy ul. Nowolipie 26B. Proponuje ogrodzenie trawnika metalowym, niskim ogrodzeniem w celu zapobieżenia jego uszkodzeniom przez samochody.",
+"podsumowanie_odpowiedz": "Wydział Infrastruktury Drogowej informuje, że wskazany teren objęty jest programem z budżetu obywatelskiego nr 1855 „Park kieszonkowy” i jego realizacja przewidziana jest na 2026 rok. Teren poza pasem drogowym pozostaje w zarządzie Zakładu Gospodarki Nieruchomościami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22317,7 +22332,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-30",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-792",
-"updated": "2027-01-01T07:15:08",
+"updated": "2027-01-02T11:11:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+792.pdf/49f6f463-4553-42f8-27c3-bf4d21361280?t=1783422210036",
 "pdf_pismo_nazwa": "interpelacja+792.pdf",
@@ -22336,10 +22351,10 @@
 {
 "rodzaj": "adres",
 "ulica": "Nowolipie",
-"numer": "26a"
+"numer": "26A"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "686af7a5b934",
 "lokalizacje": [
 {
@@ -22347,14 +22362,14 @@
 "lat": 52.241599,
 "lon": 20.986752,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Nowolipie 26a",
+"nazwa": "Nowolipie 26A",
 "lat": 52.241642,
 "lon": 20.985994,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22368,7 +22383,10 @@
 "Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny wnioskuje o zapełnienie zielenią miejską pustej misy ziemnej znajdującej się pomiędzy miejscami parkingowymi, obok altanki śmietnikowej przy budynkach przy ulicach Nowolipie 26 i Nowolipie 26A.",
+"podsumowanie_odpowiedz": "Zgoda na realizację wniosku w ramach planowanych prac pielęgnacyjnych zieleni miejskiej w najbliższym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22380,7 +22398,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-791",
-"updated": "2027-01-01T07:15:09",
+"updated": "2027-01-02T11:11:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+791.pdf/b875269d-06af-f5a9-93b1-589617f738db?t=1783422096039",
 "pdf_pismo_nazwa": "interpelacja+791.pdf",
@@ -22394,30 +22412,30 @@
 {
 "rodzaj": "adres",
 "ulica": "Nowolipki",
-"numer": "25b"
+"numer": "25B"
 },
 {
 "rodzaj": "adres",
 "ulica": "Nowolipki",
-"numer": "27b"
+"numer": "27B"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b8919a12bf12",
 "lokalizacje": [
 {
-"nazwa": "Nowolipki 25b",
+"nazwa": "Nowolipki 25B",
 "lat": 52.242415,
 "lon": 20.986183,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Nowolipki 27b",
+"nazwa": "Nowolipki 27B",
 "lat": 52.242052,
 "lon": 20.985106,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22431,7 +22449,10 @@
 "Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny wnioskuje o wymianę dwóch odcinków wykruszonego krawężnika na łuku wewnętrznej uliczki dojazdowej pomiędzy budynkami przy ul. Nowolipki 25B i ul. Nowolipki 27B.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22461,7 +22482,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-03",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-789",
-"updated": "2027-01-01T07:15:11",
+"updated": "2027-01-02T11:11:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+789.pdf/f25bfdf2-e2c4-f8ba-7524-a1fe5e7e2f88?t=1783421516015",
 "pdf_pismo_nazwa": "interpelacja+789.pdf",
@@ -22471,18 +22492,30 @@
 "ocr_engine": "tesseract",
 "ocr_quality": 0.81,
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 06.07.2026 11:25\r\nAutor: Mateusz KULIŃSKI\r\n\r\nWarszawa, dnia 6 lipca 2026 roku\r\n\r\nInterpelacja 13/2026\r\n\r\nRadnego Rady Dzielnicy Wola m.st. Warszawy\r\n\r\nw sprawie: w sprawie kar umownych naliczonych wykonawcom odpowiedzialnym za zimowe utrzymanie\r\nchodników oraz rozliczenia usług zastępczych w sezonie zimowym 2025/2026\r\n\r\nDziałając na podstawie art. 24 ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz.U. 2025 poz.\r\n1153 z późn. zm.), w związku z ustawą z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy (Dz.U.\r\n2018 poz. 1817 z późn. zm.), a także Statutem m.st. Warszawy oraz Statutem Dzielnicy Wola m.st. Warszawy,\r\nskładam niniejszą interpelację.\r\n\r\nW okresie zimowym 2025/2026 dochodziło do licznych przypadków niewłaściwego wykonywania obowiązków\r\nprzez wykonawców odpowiedzialnych za zimowe utrzymanie chodników, w szczególności w zakresie\r\nodśnieżania. W związku z tymi zaniechaniami przedstawiciele Urzędu informowali, że wobec wykonawców\r\nzostaną naliczone kary umowne.\r\n\r\nW trakcie trwania sezonu zimowego przedstawienie pełnego wykazu naliczonych kar umownych nie było\r\njednak możliwe, gdyż ich wysokość uzależniona była od wartości faktur stanowiących podstawę ich naliczenia,\r\nktóre wówczas nie zostały jeszcze ostatecznie ustalone.\r\n\r\nMając na uwadze, że od zakończenia sezonu zimowego upłynęło już kilka miesięcy, zwracam się z uprzejmą\r\nprośbą o udzielenie odpowiedzi na następujące pytania:\r\n\r\n1)2 Proszę o przedstawienie wykazu wszystkich kar umownych naliczonych wykonawcom odpowiedzialnym za\r\nzimowe utrzymanie chodników za sezon zimowy 2025/2026, z podaniem:\r\n\r\n- wykonawcy, którego kara dotyczy,\r\n\r\n- wysokości naliczonej kary,\r\n\r\n- informacji, czy kara została wyegzekwowana, a jeżeli nie — z jakich przyczyn.\r\n\r\n2) W związku z przypadkami niewywiązywania się przez wykonawców z obowiązków, skutkującymi\r\nkoniecznością zlecenia wykonania usług zastępczych, proszę o udzielenie informacji:\r\n\r\n- w ilu przypadkach zlecono wykonanie usług zastępczych,\r\n\r\n- jaki był łączny koszt wykonania tych usług,\r\n\r\n- czy koszty wykonania usług zastępczych zostały przeniesione na wykonawców odpowiedzialnych za\r\nniewykonanie lub nienależyte wykonanie umowy,\r\n\r\n- jaka kwota została faktycznie pokryta przez wykonawców,\r\n\r\n- czy wystąpiły przypadki, w których koszty usług zastępczych zostały ostatecznie poniesione przez Dzielnicę.\r\nJeżeli tak, proszę o wskazanie ich wysokości oraz przyczyn ich nieodzyskania.\r\n\r\nZ poważaniem\r\n\r\nMateusz Kuliński\r\n\r\n07.07.2026 | Wygenerowano za pomocą app.esesja.pl",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "54224b12e4cb",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": [],
+"obszary": [
+"Wola"
+],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny pyta o przedstawienie wykazu wszystkich kar umownych naliczonych wykonawcom odpowiedzialnym za zimowe utrzymanie chodników za sezon 2025/2026, z podaniem wykonawcy, wysokości kary, stanu egzekucji oraz informacji o usługach zastępczych, łącznym koszcie ich realizacji, przeniesieniu kosztów na wykonawców i wysokości faktycznie odzyskanej kwoty.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje, że wykaz naliczonych kar umownych oraz informacje dotyczące usług zastępczych zostały przekazane do odpowiedniej jednostki m.st. Warszawy w celu przygotowania odpowiedzi. Termin odpowiedzi nie został jeszcze ustalony.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

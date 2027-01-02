@@ -4349,7 +4349,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-31",
 "slug": "hlebowicz-grzegorz-interpelacja-nr-461",
-"updated": "2026-12-20T12:17:54",
+"updated": "2027-01-02T11:10:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+461.2026.pdf/437b05b4-f55b-8594-dfaa-f154d4af3b72?t=1784018366204",
 "pdf_pismo_nazwa": "Interpelacja+nr+461.2026.pdf",
@@ -4367,14 +4367,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Słowackiego",
+"numer": "1a",
 "nazwa": "Żoliborski Dom Kultury"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Dom Kultur"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "be9bc977701f",
 "lokalizacje": [
 {
@@ -4382,14 +4380,7 @@
 "lat": 52.265456,
 "lon": 20.989866,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Dom Kultur",
-"lat": 52.252886,
-"lon": 21.041728,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4397,13 +4388,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
 "Żoliborz"
 ],
 "obszary": [
-"Praga-Północ",
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy stanowiska kierownicze, administracyjne i biurowe w Żoliborskim Domu Kultury są obsadzane w drodze otwartych, konkurencyjnych rekrutacji. Interesuje go także sposób obsadzenia stanowiska kierownika działu administracyjno-technicznego.",
+"podsumowanie_odpowiedz": "Dyrektor Żoliborskiego Domu Kultury informuje, że nabory na wszystkie stanowiska są prowadzone w sposób otwarty, z ogłoszeniami publikowanymi m.in. na portalach Pracuj.pl oraz Pracuj w Kulturze. Stanowisko kierownika działu administracyjno-technicznego obsadzono w wyniku rekrutacji z 31.03.2026, w której uczestniczyła obecna kierowniczka.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4415,7 +4407,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "hlebowicz-grzegorz-interpelacja-nr-459",
-"updated": "2026-12-20T12:18:07",
+"updated": "2027-01-02T11:10:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+459.2026.pdf/d713efee-755d-d2f5-7fb7-ce01093ec5b3?t=1783683401423",
 "pdf_pismo_nazwa": "Interpelacja+nr+459.2026.pdf",
@@ -4432,19 +4424,20 @@
 "tresc_odpowiedzi": "Kia)\r\nżę Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy\r\n\r\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\r\nzoliborz.sekretariatQum.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\r\n\r\nWarszawa, 6 lipca 2026 r.\r\nZnak sprawy: UD-XVIII-WOR.0003.90.2026.0WO\r\n\r\nURZĄB MIASTA Szot czuco Pi MKATUD-XVIII-WIR)\r\nWydział Obsługi Rady Dzielnicy\r\n' Pan Tamas Dombi\r\nB -07- Dyrektor\r\nŻ 2026 07 16 Biura Zarządzania Ruchem Drogowym\r\nR Urzędu m.st. Warszawy\r\nPÓJPIB uawwey yyy ASAAA 00-613 Warszawa\r\n\r\nDotyczy: interpelacji nr 459/2026\r\n\r\nt\r\nw załączeniu przesyłam interpelację Ńr 459/2026 Radnego Dzielnicy Żoliborz Pana Grzegorza\r\n\r\nHlebowicza z prośbą o zajęcie stanowiska w sprawie wnioskowanej organizacji ruchu na skrzyżowaniu\r\nulic Adama Mickiewicza i Gen. Zajączka.\r\n\r\nUprzejmie proszę o udzielenie odpowiedzi z powołaniem się na nr interpelacji.\r\n\r\nZałącznik:\r\nInterpelacja nr 459/2026\r\n\r\nTEPCA/BUF SKdtSTRzA\r\nzóc! se A Ikq MR JY Ąeszaw\r\n\r\nOF M\r\n\r\nDo wiadomości:\r\n1. Pan Grzegorz Hlebowicz\r\nRadny Dzielnicy Żoliborz\r\n2. Wydział Obsługi Rady Dzielnicy\r\n3. Wydział Organizacyjny dla Dzielnicy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Adama Mickiewicza"
+"rodzaj": "skrzyzowanie",
+"ulica": "Adama Mickiewicza",
+"ulica2": "gen. Zajączka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5884b59aa01b",
 "lokalizacje": [
 {
-"nazwa": "Adama Mickiewicza",
-"lat": 52.271758,
-"lon": 20.984133,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Adama Mickiewicza / Generała Józefa Zajączka",
+"lat": 52.261768,
+"lon": 20.993086,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4456,7 +4449,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz pyta o interpretację oznakowania pionowego i poziomego na skrzyżowaniu ulic Adama Mickiewicza i gen. Zajączka, w szczególności czy znak C-16/C-13 zezwala na jazdę rowerem po chodniku wschodniej strony ulicy Mickiewicza, pomimo malowania P23/P26.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Żoliborz przekazał interpelację do Biura Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy w celu zajęcia stanowiska w sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4468,7 +4464,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "hlebowicz-grzegorz-interpelacja-nr-458",
-"updated": "2026-12-20T12:18:52",
+"updated": "2027-01-02T11:10:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+458.2026.pdf/490fa84c-f74a-3db8-009a-65a2efb117fb?t=1783683113271",
 "pdf_pismo_nazwa": "Interpelacja+nr+458.2026.pdf",
@@ -4486,10 +4482,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Słowackiego",
+"numer": "1a",
 "nazwa": "OSiR Żoliborz"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8c87fa7d9731",
 "lokalizacje": [
 {
@@ -4497,7 +4495,7 @@
 "lat": 52.276912,
 "lon": 20.984952,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4509,7 +4507,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz pyta o plany modernizacji OSiR Żoliborz, w tym harmonogram postępowań przetargowych na 2026 i 2027 rok, stan realizacji inwestycji oraz poziom zaangażowania i wykonania środków na wydatki majątkowe.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Żoliborz przekazuje plan postępowań przetargowych na 2026 rok, informuje, że plan na 2027 nie został jeszcze sporządzony, a wszystkie ogłoszone postępowania w 2026 zostały rozstrzygnięte. Poziom zaangażowania środków na 2026 wynosi 85,34%, a wykonania 0,86%; na 2027 planowany poziom zaangażowania to 61,36%.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4521,7 +4522,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-10",
 "slug": "hlebowicz-grzegorz-interpelacja-nr-457",
-"updated": "2026-12-20T12:19:06",
+"updated": "2027-01-02T11:11:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+457.2026.pdf/f732d178-113c-4004-b37e-7284921455dd?t=1783682952676",
 "pdf_pismo_nazwa": "Interpelacja+nr+457.2026.pdf",
@@ -4539,10 +4540,24 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Adama Mickiewicza"
+"ulica": "Mickiewicza"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wilsona"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Mickiewicza",
+"nazwa": "Szklany Dom"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Mickiewicza",
+"ulica2": "Bohomolca"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ad361da05df3",
 "lokalizacje": [
 {
@@ -4550,10 +4565,19 @@
 "lat": 52.271758,
 "lon": 20.984133,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Adama Mickiewicza / Franciszka Bohomolca",
+"lat": 52.272338,
+"lon": 20.983662,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"ulica Thomasa Woodrowa Wilsona nie leży w Warszawie"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -4562,7 +4586,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz pyta, czy Policja i Straż Miejska powinny pouczać rowerzystów poruszających się po chodniku na wschodnim odcinku ulicy Mickiewicza o obowiązku korzystania z wyznaczonego pasa ruchu rowerowego.",
+"podsumowanie_odpowiedz": "Sprawa została przekazana do Zarządu Dróg Miejskich w celu zajęcia stanowiska.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

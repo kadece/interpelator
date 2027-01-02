@@ -2939,7 +2939,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-03",
 "slug": "grupa-radnych-interpelacja-nr-400",
-"updated": "2026-12-20T12:19:21",
+"updated": "2027-01-02T11:11:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+400.pdf/c3678ded-adc9-a989-35f3-60e1b5353dea?t=1783430520247",
 "pdf_pismo_nazwa": "Interpelacja+400.pdf",
@@ -2961,10 +2961,10 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Rosy"
+"ulica": "Rosa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a8c0ca9e77c3",
 "lokalizacje": [
 {
@@ -2972,17 +2972,12 @@
 "lat": 52.137987,
 "lon": 21.139756,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rosy",
-"lat": 52.142156,
-"lon": 21.131462,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Rosa"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -2991,7 +2986,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radni wnioskują o ujęcie w planie inwestycji na 2027 rok kompleksowej modernizacji ulic Prętowej i Rosy, zabezpieczenie środków finansowych oraz przystąpienie do prac przygotowawczych. Ulice charakteryzują się wąską jezdnią, zniszczoną nawierzchnią, brakiem chodników i niewystarczającym oświetleniem, co wpływa na bezpieczeństwo mieszkańców.",
+"podsumowanie_odpowiedz": "Zgodnie z informacją z MPWiK, w latach 2028-2031 planowana jest budowa kanalizacji ściekowej w ul. Rosy i przewodu wodociągowego w ul. Prętowej. Ze względu na konieczność wykonania prac podziemnych przed modernizacją dróg, kompleksowa inwestycja nie może być zrealizowana wcześniej. Dotychczas przeprowadzono remonty odcinków ul. Rosy, trwają prace nad dokumentacją budowy chodnika, a prywatny inwestor planuje nieodpłatne wykonanie chodnika na fragmencie ul. Rosy. Stan ulic jest monitorowany, a planowane są kolejne remonty odcinkowe w zależności od dostępnych środków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
