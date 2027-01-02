@@ -2570,7 +2570,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "gawrys-lukasz-interpelacja-nr-477",
-"updated": "2026-12-20T08:11:40",
+"updated": "2027-01-02T09:51:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+477.pdf/3607d644-fe6b-4c3a-3921-3a8824014bca?t=1791291984880",
 "pdf_pismo_nazwa": "Interpelacja+nr+477.pdf",
@@ -2587,44 +2587,24 @@
 "tresc_odpowiedzi": "Só\r\nje Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A, 02-021 Warszawa. tel. 22 443 96 01,faks 22 325 47 00\r\nochota.sekretariatQum.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nWarszawa,/Opaździernika 2026 r.\r\nZnak sprawy: UD-V-WOR.0003.20.2026\r\n\r\nPan\r\nŁukasz Gawryś\r\n2026 -10- 20 I | Radny Dzielnicy Ochota\r\nDĄ | m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 477\r\n\r\nodpowiadając na Pana interpelację w sprawie naprawy urządzeń i przeglądu placu zabaw na placu\r\nBaśniowym informuję, że Zakład Gospodarowania Nieruchomościami m.st. Warszawy w Dzielnicy\r\nOchota wyjaśnił, że naprawy uszkodzonych elementów realizowane są na bieżąco niezwłocznie\r\n\r\npo zgłoszeniu lub wykonanym przeglądzie przez pracowników ZGN Ochota. Plac zabaw zbudowany\r\nz elementów drewnianych funkcjonuje już kilka lat i coraz częściej uszkodzeniu ulegają zmurszałe\r\nod czynników pogodowych elementy. Sprawa uszkodzonej pompy wodnej dla dzieci znana jest\r\n\r\nod dłuższego czasu. Podjęte kilkukrotne próby znalezienia sprzedawcy takiej pomy oraz jej wymiany\r\nnie przyniosły rezultat, takiego modelu brakuje na rynku. ZGN Ochota będzie prowadził dalsze\r\ndziałania w znalezieniu podobnego modelu, który będzie można wymienić. Informuję również,\r\n\r\nże montaż brakującego hamaka zostanie zrealizowany do końca listopada. Zostanie również\r\nzwrócona uwaga na regularne sprzątanie placu zabaw.\r\n\r\nBI RZ\r\nDZIELNICY r ST)\r\n\r\nPiotr Krasnodębski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Baśniowa"
+"rodzaj": "obiekt",
+"nazwa": "Plac Baśniowy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "24f143b597ce",
-"lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Baśniowa",
-"lat": 52.21404,
-"lon": 20.977705,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Plac Baśniowy"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Ochota",
-"Wawer"
-],
-"obszary": [
-"Ochota",
-"Wawer"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań w sprawie naprawy urządzeń i przeglądu placu zabaw na placu Baśniowym, w tym naprawy pompy wodnej, montażu brakującego hamaka, przeglądu i naprawy drewnianych elementów oraz wprowadzenia regularnego sprzątania.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że naprawy uszkodzonych elementów realizowane są na bieżąco po zgłoszeniu lub przeglądzie. ZGN Ochota prowadzi dalsze działania w celu znalezienia modelu pompy do wymiany. Montaż brakującego hamaka zaplanowano do końca listopada, a zwrócono uwagę na regularne sprzątanie placu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

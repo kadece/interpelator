@@ -2465,7 +2465,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-25",
 "slug": "zaleski-mateusz-interpelacja-nr-473",
-"updated": "2026-12-20T08:08:31",
+"updated": "2027-01-02T09:50:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+473.pdf/451ebfa3-0e65-c185-b6c9-91b686cd828e?t=1791285983207",
 "pdf_pismo_nazwa": "BIP+473.pdf",
@@ -2484,9 +2484,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Rybnicka"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Rybnicka",
+"nazwa": "Stadion przy ul. Rybnickiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "abb33f1cc5db",
 "lokalizacje": [
 {
@@ -2494,7 +2499,7 @@
 "lat": 52.207801,
 "lon": 20.905861,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2506,7 +2511,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy wnioskuje o podjęcie działań w związku z nieprawidłowym parkowaniem pojazdów przy ulicy Rybnickiej, które powoduje zajmowanie części chodnika i utrudnia poruszanie się pieszym. Prosi o przeprowadzenie wizji lokalnej, ocenę organizacji miejsc postojowych oraz analizę możliwości montażu ograniczników parkowania.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Włochy informuje, że montaż ograniczników parkowania wymaga wykonania nowego projektu organizacji ruchu, który musi zostać zatwierdzony w Biurze Zarządzania Ruchem Drogowym. Obecnie miasto nie stosuje takich rozwiązań na drogach publicznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2518,7 +2526,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-02",
 "slug": "zaleski-mateusz-interpelacja-nr-472",
-"updated": "2026-12-20T08:08:41",
+"updated": "2027-01-02T09:51:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+472.pdf/6857eb4f-7e2b-19c5-7732-9c10bd4a4015?t=1791285897545",
 "pdf_pismo_nazwa": "BIP+472.pdf",
@@ -2539,7 +2547,7 @@
 "ulica": "Pola Karolińskie"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6d9dfebbfbf4",
 "lokalizacje": [
 {
@@ -2547,7 +2555,7 @@
 "lat": 52.208226,
 "lon": 20.891947,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2559,7 +2567,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań w sprawie uporządkowania i utrzymania terenu zieleni wzdłuż ul. Pola Karolińskie, obejmującego działki nr 11/4, 12/3 i 7/16, oraz o plany zagospodarowania zieleni w najbliższym czasie.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy poinformował, że wystosowano pismo do Zarządu Zieleni m.st. Warszawy, odpowiedzialnego za ten teren. Odpowiedź z tej jednostki zostanie przekazana radnemu odrębnym pismem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2571,7 +2582,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "zaleski-mateusz-interpelacja-nr-471",
-"updated": "2026-12-20T08:08:53",
+"updated": "2027-01-02T09:51:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+471.pdf/8c058dad-2462-eb14-18f6-3bc362998f9e?t=1791285807930",
 "pdf_pismo_nazwa": "BIP+471.pdf",
@@ -2590,10 +2601,10 @@
 {
 "rodzaj": "skrzyzowanie",
 "ulica": "Fasolowa",
-"ulica2": "Batalionu AK „Włochy”"
+"ulica2": "Batalionu AK \"Włochy\""
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a708caeacb1d",
 "lokalizacje": [
 {
@@ -2601,7 +2612,7 @@
 "lat": 52.199546,
 "lon": 20.907894,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2613,7 +2624,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań mających na celu poprawę bezpieczeństwa i ograniczenie nieprawidłowego parkowania na skrzyżowaniu ul. Fasolowej i ul. Batalionu AK „Włochy”. Wnioskuje o przeprowadzenie wizji lokalnej, ocenę skali problemu, analizę możliwości zastosowania fizycznych zabezpieczeń oraz sprawdzenie konieczności zmian w organizacji ruchu.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Włochy informuje, że z przyczyn formalno-prawnych nie ma możliwości podjęcia wnioskowanych działań do czasu prawomocnego zakończenia toczącego się postępowania sądowego dotyczącego stanu prawnego nieruchomości w rejonie skrzyżowania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2625,7 +2639,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "zaleski-mateusz-interpelacja-nr-470",
-"updated": "2026-12-20T08:09:08",
+"updated": "2027-01-02T09:51:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+470.pdf/5b065a73-8308-3c34-dede-d35e3a86dcd9?t=1791285702339",
 "pdf_pismo_nazwa": "BIP+470.pdf",
@@ -2644,9 +2658,19 @@
 {
 "rodzaj": "ulica",
 "ulica": "Rybnicka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Rybnicka",
+"ulica2": "Dekarska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Rybnicka",
+"ulica2": "Świerszcza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "59186753c3ec",
 "lokalizacje": [
 {
@@ -2654,7 +2678,21 @@
 "lat": 52.207801,
 "lon": 20.905861,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rybnicka / Dekarska",
+"lat": 52.205619,
+"lon": 20.904562,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rybnicka / Świerszcza",
+"lat": 52.202951,
+"lon": 20.904128,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2666,7 +2704,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o podjęcie działań w zakresie pielęgnacji drzew przy ulicy Rybnickiej, w szczególności na odcinku od ul. Dekarskiej do ul. Świerszcza. Wnioskuje o przegląd stanu drzew, usunięcie nadmiernych odrostów i gałęzi zagrażających chodnikom oraz informację o planowanych kompleksowych pracach pielęgnacyjnych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że drzewa przy ul. Rybnickiej objęte są umową na bieżącą pielęgnację. Prace pielęgnacyjne wykonywane są okresowo, a usunięcie odrostów z szyi korzeniowych lip planowane jest na przełomie 2026 i 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2678,7 +2719,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-05",
 "slug": "zaleski-mateusz-interpelacja-nr-469",
-"updated": "2026-12-20T08:09:22",
+"updated": "2027-01-02T09:51:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+469.pdf/f20ef10d-a5e1-0a3d-de6e-27149a4eea29?t=1791285612091",
 "pdf_pismo_nazwa": "BIP+469.pdf",
@@ -2695,19 +2736,20 @@
 "tresc_odpowiedzi": "Siek\r\n\r\n%a Zastępca Burmistrza Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257. 02-133 Warszawa, tel. 22 443 43 00, faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl. um.warszawa.pl. wlochy.um.warszawa.pl\r\n\r\nWarszawa, 9 października 2026\r\n\r\nUD-XVI-WIR-IU.1610.5.2026.MBE\r\n| Urząd Miasta Stołecznego Warszawy\r\nUrząd Dzielnicy Włochy\r\nWydział Obsługi Rady Dzielnicy Włochy Pan\r\n| mia a Łukasz Puchalski\r\n\r\n| data 26 -(0- y Dyrektor\r\n\r\n| wpływu 2025 -10- 12 | Zarządu Dróg Miejskich\r\n| NJ\r\n\r\n| 5\r\n\r\nSzanowny Panie,\r\n\r\nw załączeniu przekazuję interpelację z 2 października 2026 r., złożoną przez Pana Mateusza Załęskiego\r\nradnego Dzielnicy Włochy m.st. Warszawy w sprawie nieprawidłowych zachowań kierowców przy\r\nul. Świerszcza.\r\n\r\nZgodnie z $ 18 Zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.\r\n\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy\r\n\r\ni radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi (ze zm.) proszę\r\n\r\no przekazanie informacji niezbędnych do udzielenia odpowiedzi na interpelację radnego Dzielnicy\r\nWłochy m.st. Warszawy w wersji edytowalnej na adres e-mail: wlochy.sekretariatQum.warszawa.pl\r\noraz papierowej w terminie do 14 października 2026 r.\r\n\r\nOsoba do kontaktu: Marta Beczek, Wydział Infrastruktury i Inwestycji dla Dzielnicy Włochy m.st.\r\nWarszawy, Al. Krakowska 257, 02-133 Warszawa, mbeczekQum.warszawa.pl, 22 44 34 446, 22 44\r\n34 275, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nDominik Wymysłowski\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Włochy\r\n\r\n9 października 2026\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Mateusz Załęski\r\nRadny Dzielnicy Włochy\r\nm.st. Warszawy\r\n\r\n2. Pani Halina Berłowska\r\nPrzewodnicząca\r\nRady Dzielnicy Włochy\r\nm.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Świerszcza"
+"rodzaj": "skrzyżowanie",
+"ulica": "Świerszcza",
+"ulica2": "4 Czerwca 1989"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f8c227057094",
 "lokalizacje": [
 {
-"nazwa": "Świerszcza",
-"lat": 52.202995,
-"lon": 20.904269,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Świerszcza / Aleja 4 Czerwca 1989 r.",
+"lat": 52.204791,
+"lon": 20.892415,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2719,7 +2761,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań wobec nieprawidłowych zachowań kierowców na skrzyżowaniu ul. Świerszcza pod wiaduktem, którzy wykonują manewr zawracania jako skrót, co wpływa na bezpieczeństwo i płynność ruchu. Wnioskuje o analizę organizacji ruchu i fizyczne uniemożliwienie zawracania, np. poprzez wysepkę lub słupki.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu przeprowadzenia analizy i udzielenia odpowiedzi w terminie do 14 października 2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2731,7 +2776,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "zaleski-mateusz-interpelacja-nr-468",
-"updated": "2026-12-20T08:09:40",
+"updated": "2027-01-02T09:51:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+468.pdf/969d8d50-7218-cd41-4e42-842cd61babeb?t=1791285490661",
 "pdf_pismo_nazwa": "BIP+468.pdf",
@@ -2748,30 +2793,20 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00,faks 2244347203\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, ...1\r\nZnak sprawy: UD-XVI-WOR. .0003. 45.2026\r\nUrząd Miasta Stoiecznego Warszawy\r\nUrząd Dzielnicy Włochy |\r\nWydział \"sań REF Balony Włochy | Pan\r\n\r\ndata | 2006 -0- 19 |\r\n\r\nwpływu | i\r\n\r\nMateusz Załęski\r\nRadny Dzielnicy Włochy\r\nm. st. Warszawy\r\n\r\nziaja [e | ORO So\r\n\r\nW sprawie: UD-XVI-WOR.0003.45.2026. - BIP 468\r\n\r\nSzanowny Panie,\r\n\r\nodpowiadając na Pana interpelację z 2 października 2026 r. w sprawie modernizacji terenu\r\nrekreacyjnego na Placu Wolności przy ul. Dymnej uprzejmie informuję, że zieleniec objęty jest bieżącym\r\nutrzymaniem. W ramach obowiązującej umowy wykonywane są takie prace jak: koszenie, wiosenne\r\n\r\ni jesienne grabienie, sprzątanie, opróżnianie koszy, uzupełnianie istniejących nasadzeń, bieżąca\r\nkonserwacja urządzeń.\r\n\r\nBiorąc pod uwagę potrzeby mieszkańców oraz fakt, że ww. skwer został wykonany ponad dziesięć lat\r\ntemu, modernizacja skweru jest niezbędna ze względu na konieczność poprawy jakości\r\ni funkcjonalności przestrzeni publicznej.\r\n\r\nW związku z tym Urząd Dzielnicy Włochy zamierza w przyszłym roku zlecić wykonanie projektu\r\nmodernizacji skweru. Projekt będzie obejmował: renowację schodów, wymianę tawek i koszy na śmieci,\r\nnasadzenia krzewów, bylin oraz roślin cebulowych, stworzenie rabaty edukacyjnej, która będzie służyć\r\npopularyzacji wiedzy przyrodniczej i ekologicznej.\r\nRealizacja przedsięwzięcia przyczyni się do podniesienia atrakcyjności skweru.\r\nZ wyrazami szacunku\r\nJarosław Karcz\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Włochy\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n1 Datą podpisania pisma jest data opatrzenia pisma podpisem elektronicznym stosownie do art. 14 $1a\r\nKodeksu postępowania administracyjnego przez osobę upoważnioną do podpisania pisma\r\n\n\nOsoba do kontaktu: Ewa Budyta, 22 443 42 03, ebudytaQum.warszawa.pl, adres\r\ndo korespondencji: Wydział Ochrony Środowiska dla Dzielnicy Włochy m.st. Warszawy, Al. Krakowska\r\n257,02-133 Warszawa, ADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Halina Berłowska\r\nPrzewodnicząca Rady Dzielnicy Włochy m.st. Warszawy\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Wolności"
-},
-{
 "rodzaj": "obiekt",
+"ulica": "Włochy",
 "nazwa": "Plac Wolności"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c20a16d82b98",
 "lokalizacje": [
-{
-"nazwa": "Wolności",
-"lat": 52.203242,
-"lon": 20.871147,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Plac Wolności",
 "lat": 52.205275,
 "lon": 20.895816,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2783,7 +2818,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy wnioskuje o podjęcie kompleksowej rewitalizacji terenu rekreacyjnego na Placu Wolności, obejmującej modernizację infrastruktury, wymianę elementów małej architektury, poprawę nawierzchni, zwiększenie zieleni oraz dostosowanie przestrzeni do potrzeb różnych grup mieszkańców, w tym osób z ograniczoną mobilnością. Pyta, czy istnieją przygotowane lub planowane koncepcje zagospodarowania oraz czy przewidziano środki finansowe na realizację prac.",
+"podsumowanie_odpowiedz": "Urząd dzielnicy informuje, że w ramach bieżącego utrzymania wykonywane są prace pielęgnacyjne terenu. W przyszłym roku planuje zlecić projekt modernizacji skweru, obejmujący renowację schodów, wymianę ławek i koszy, nasadzenia roślin oraz stworzenie rabaty edukacyjnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

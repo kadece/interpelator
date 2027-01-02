@@ -4449,7 +4449,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "zielinski-norbert-interpelacja-nr-799-2",
-"updated": "2026-12-20T08:08:06",
+"updated": "2027-01-02T09:51:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_799_wersja_dost%C4%99pna.pdf/3fff1a23-537c-5d81-ae75-8e83e3c620cd?t=1791366839272",
 "pdf_pismo_nazwa": "inter_nr_799_wersja_dostępna.pdf",
@@ -4470,7 +4470,7 @@
 "ulica": "Błotna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "492a364f9088",
 "lokalizacje": [
 {
@@ -4478,7 +4478,7 @@
 "lat": 52.281872,
 "lon": 21.055784,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4490,7 +4490,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o naprawę znacznego zapadnięcia asfaltu na ul. Błotnej, powstałego po niedawnych pracach remontowych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że zapadnięcie na ul. Błotnej zostało naprawione.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4502,7 +4505,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-11",
 "slug": "borczynska-marta-interpelacja-nr-798",
-"updated": "2026-12-20T08:13:32",
+"updated": "2027-01-02T09:51:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_798_wersja_dost%C4%99pna.pdf/935af9d3-0029-5e94-edd0-1351c3f2cbb4?t=1790929149416",
 "pdf_pismo_nazwa": "inter_nr_798_wersja_dostępna.pdf",
@@ -4519,43 +4522,24 @@
 "tresc_odpowiedzi": "+\r\n\r\n(U\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 30 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.32.2026.MSL\r\nPani\r\n\r\nMarta Borczyńska\r\nRadna Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 798.\r\n\r\nSzanowna Pani,\r\nzałączam pismo spółki Tramwaje Warszawskie sp. z 0.0. — odpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n30 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
 "rodzaj": "ulica",
-"ulica": "Targowa"
+"ulica": "św. Wincentego"
 },
 {
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "30"
+"rodzaj": "obiekt",
+"ulica": "św. Wincentego",
+"nazwa": "osiedle Park Leśny"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "37f1372b7862",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
+"nazwa": "Świętego Wincentego",
+"lat": 52.284681,
+"lon": 21.047476,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4567,7 +4551,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o szczegóły planowanej budowy linii tramwajowej na Białołękę, która ma przebiegać przez ulicę św. Wincentego na terenie Targówka. Interesuje ją termin rozpoczęcia prac, przebieg trasy, lokalizacja przystanku przy osiedlu Park Leśny, utrzymanie wyjazdu z osiedla, ewentualne zmiany organizacji ruchu świetlnego, poziom hałasu dla mieszkańców oraz zastosowane rozwiązania ograniczające uciążliwości akustyczne.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazuje odpowiedź Tramwajów Warszawskich, która zawiera harmonogram inwestycji, przebieg trasy, lokalizację przystanku, organizację ruchu, wyniki analiz akustycznych oraz planowane technologie ograniczające hałas.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4579,7 +4566,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-13",
 "slug": "bittel-andrzej-interpelacja-nr-797",
-"updated": "2026-12-20T08:14:55",
+"updated": "2027-01-02T09:52:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_797_wersja_dost%C4%99pna.pdf/c857d1a5-beca-2cc8-6549-67e1a8ae7cb8?t=1791534916363",
 "pdf_pismo_nazwa": "inter_nr_797_wersja_dostępna.pdf",
@@ -4596,31 +4583,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 15 października 2026\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.40.2026.KKO\r\n\r\nPan\r\nAndrzej Bittel\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 797.\r\n\r\nSzanowny Panie,\r\nuszkodzone zabawki zostały zabezpieczone i nie stanowią zagrożenia dla użytkowników obiektu.\r\n\r\nAd. 1. Załączam skan zawartej umowy z 12 czerwca 2026 r. na naprawę i wymianę uszkodzonych\r\nurządzeń zabawowych.\r\n\r\nAd 2. Obecna umowa nie przewiduje wykonywania przeglądów placów zabaw. Ostatni przegląd placu\r\nzabaw został przeprowadzony w grudniu 2025 r.\r\n\r\nAd 3. Uszkodzenia zostaną naprawione do 16 października 2026 r.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n15 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałącznik:\r\n\r\n1. Umowa nr TAR-10/WIR/B/III/4/1/39/2026 z 12 czerwca 2026 r.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
 "rodzaj": "adres",
 "ulica": "Prałatowska",
 "numer": "6"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a086622cf4e5",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Prałatowska 6",
 "lat": 52.270672,
 "lon": 21.050763,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4632,7 +4608,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o natychmiastową interwencję na placu zabaw przy ul. Prałatowskiej 6, wskazując na uszkodzone elementy zagrażające bezpieczeństwu dzieci. Pyta o firmę odpowiedzialną za konserwację, daty ostatnich przeglądów oraz termin usunięcia uszkodzeń.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że uszkodzone zabawki zostały zabezpieczone. Załączono umowę na naprawę i wymianę urządzeń z 12 czerwca 2026 r. Ostatni przegląd placu przeprowadzono w grudniu 2025 r. Uszkodzenia zostaną naprawione do 16 października 2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4644,7 +4623,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "bittel-andrzej-interpelacja-nr-796",
-"updated": "2026-12-20T08:15:05",
+"updated": "2027-01-02T09:52:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_796_wersja_dost%C4%99pna.pdf/b6f1af3f-1656-cb40-ca78-3ce6b1b454c0?t=1791536161519",
 "pdf_pismo_nazwa": "inter_nr_796_wersja_dostępna.pdf",
@@ -4661,54 +4640,24 @@
 "tresc_odpowiedzi": "+\r\n\r\n(U\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 12 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.31.2026.Z2MA\r\n\r\nPan\r\nAndrzej Bittel\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 796.\r\n\r\nSzanowny Panie,\r\n\r\ndroga ekspresowa S8 jest drogą krajową — drogą najwyższej kategorii w Polsce. Ich zarządca —\r\nGeneralna Dyrekcja Dróg Krajowych i Autostrad — nie ma obowiązku konsultowania zmian organizacji\r\nruchu z Zarządem Dzielnicy Targówek m.st. Warszawy (dalej: Zarząd).\r\n\r\nZarząd nie jest organem właściwym do opiniowania organizacji ruchu na drogach tej kategorii.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 88 18.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n12 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
 "rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Rondo Legii Warszawa"
+"ulica": "S8"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "68053898b12c",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): S8"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Targówek"
-],
-"obszary": [
-"Targówek"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny pyta o stanowisko Zarządu Dzielnicy Targówek wobec nowej organizacji ruchu na drodze ekspresowej S8, w tym czy GDDKiA wnioskowała o opinię, czy Zarząd wydał opinię oraz czy sprawa została skierowana do Rady Dzielnicy.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że GDDKiA nie ma obowiązku konsultowania zmian organizacji ruchu na drogach krajowych z Zarządem Dzielnicy, gdyż Zarząd nie jest organem właściwym do opiniowania takich spraw.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

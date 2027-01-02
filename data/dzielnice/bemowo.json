@@ -5208,7 +5208,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "loboda-iwona-interpelacja-nr-1058",
-"updated": "2026-12-20T08:14:08",
+"updated": "2027-01-02T09:52:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1058.pdf/1779effd-5424-cabc-f1e2-42a2d2ff878b?t=1791878708096",
 "pdf_pismo_nazwa": "Interpelacja+1058.pdf",
@@ -5223,16 +5223,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.74,
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nfe Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\nWarszawa, 15-40: 19R6\r\nWEW/18189/2026/UD-|-WID-B\r\n\r\nOOOO WWW\r\n\r\nJwoua doboda. pani\r\n\r\nIwona Łoboda\r\n\r\nRadna Dzielnicy Bemowo m.st. Warszawa\r\nza pośrednictwem\r\n\r\n025 si(fs 3 7 Przewodniczącego Rady Dzielnicy Bemowo\r\n\r\nJ m.st. Warszawa\r\nDotyczy: interpelacji 1058\r\ni „ €\r\n© >< wu a Qu KOM 1\r\n\r\nW odpowiedzi na Pani interpelację nr 1058 dotyczącą potrzeb związanych z montażem\r\nsamoobsługowych stacji naprawy rowerów na terenie bemowskich szkół lub w ich otoczeniu informuje,\r\nże Dzielnicowe Biuro Finansów Oświaty Bemowo m.st. Warszawy przekaże fundusze placówkom\r\nszkolnym, które będą realizowały zakup i montaż ww. stacji we własnym zakresie. Realizacja zadania\r\npowinna zakończyć się w 2026 r.\r\n\r\nPRZEWODNICZĄCY RADY\r\nMOWO M.ST. WARSZAWY\r\n\r\nosław Dąbrowski\r\n\r\nSprawę prowadzi: Piotr Banaszewski, pbanaszewskiQum.warszawa.pl, telefon: 22 443 76 74,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13Z\r\n\r\nURZĄD MIASTA STOŁECZNE ZA Z\r\nURZĄD DZIELNICY EEG | 2V2272B\r\n\r\nZIAŁ OBSŁUGI RADY\r\nDLADZIELNICY BEMOWO\r\n\r\n„mm 2026 -10- 23 uj ZASTĘP.KA BYRNMISTRZA\r\nDZIELNICY BEMOJVQ/M. BT. WARSZAWY\r\ne\r\n\r\nMa jtowicz",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obszar",
+"nazwa": "Bemowo"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7b427c2bffda",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bemowo"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Bemowo"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Bemowo wnioskuje o analizę potrzeb związanych z montażem samoobsługowych stacji naprawy rowerów na terenie szkół lub w ich otoczeniu oraz o montaż takich urządzeń w wybranych miejscach.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że Dzielnicowe Biuro Finansów Oświaty przekaże fundusze placówkom szkolnym na zakup i montaż stacji we własnym zakresie, z terminem realizacji do końca 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

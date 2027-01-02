@@ -6850,7 +6850,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "slaski-piotr-interpelacja-nr-308",
-"updated": "2026-12-20T08:13:03",
+"updated": "2027-01-02T09:52:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+308-2026.pdf/7ba7b28d-e137-d537-267a-1cb546dec46f?t=1791444596737",
 "pdf_pismo_nazwa": "interpelacja+308-2026.pdf",
@@ -6869,52 +6869,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Stefana Żeromskiego",
-"numer": "29"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Druga Strefa"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Cele Bezpieki"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"ulica": "Żeromskiego",
+"numer": "66"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fcd4ff39f29f",
 "lokalizacje": [
 {
-"nazwa": "Stefana Żeromskiego 29",
-"lat": 52.276611,
-"lon": 20.94835,
+"nazwa": "Stefana Żeromskiego 66",
+"lat": 52.278429,
+"lon": 20.940876,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Druga Strefa",
-"lat": 52.186184,
-"lon": 21.005564,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Cele Bezpieki",
-"lat": 52.22062,
-"lon": 21.023959,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6922,15 +6889,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Mokotów",
-"Śródmieście"
+"Bielany"
 ],
 "obszary": [
-"Bielany",
-"Mokotów",
-"Śródmieście"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radny pyta o usunięcie „wraku” samochodu z trawnika przy budynku przy ulicy Żeromskiego 66, który blokuje miejsce parkingowe, niszczy zieleń, stanowi zagrożenie dla korzystających z siłowni plenerowej oraz może powodować wyciek płynów technicznych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że odpowiedź na interpelację wymaga konsultacji z innymi jednostkami (Straż Miejska, ZGN Bielany, Wydział Ochrony Środowiska) i zostanie udzielona po uzyskaniu niezbędnych opinii.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6942,7 +6908,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "malgorzata-szwed-interpelacja-nr-309",
-"updated": "2026-12-20T08:13:54",
+"updated": "2027-01-02T09:52:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+309-2026.pdf/d0e630f3-30c4-e138-a025-6137589822b4?t=1791444827370",
 "pdf_pismo_nazwa": "interpelacja+309-2026.pdf",
@@ -6960,30 +6926,19 @@
 "tresc_odpowiedzi": "Warszawa,      października 2026 r.\nUD-III-WOR.0003.16.2026\nPani\nMałgorzata Szwed\nRadna Dzielnicy Bielany\nm.st. Warszawy\nW sprawie: interpelacji nr UD-III-WOR.0003.309.2026 z 30 września 2026 r.\nodpowiadając na interpelację nr UD-III-WOR.0003.309.2026 z 30 września 2026 r. (data wpływu do Urzędu Dzielnicy Bielany m.st. Warszawy: 7 października br.) w sprawie lokalu edukacyjno-\n-społecznego przy ul. Literackiej, informuję, że umowa z 2 sierpnia 2022 r. w trybie art. 16 ustawy z dnia 21 marca 1985 r. o drogach publicznych, zawarta z Dom Development S.A., swoim zakresem obejmuje jedynie przebudowę ul. Literackiej i nie zawiera żadnych zapisów dotyczących przekazania lokalu w nowej inwestycji na Miejsce Aktywności Lokalnej.\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Ilona Popławska",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Miejsce Aktywności Lokalnej"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "adres",
+"ulica": "Literacka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5d3f13598d31",
 "lokalizacje": [
 {
-"nazwa": "Miejsce Aktywności Lokalnej",
-"lat": 52.275931,
-"lon": 20.978316,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Literacka",
+"lat": 52.264835,
+"lon": 20.951625,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6991,13 +6946,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
-"Żoliborz"
+"Bielany"
 ],
 "obszary": [
-"Śródmieście",
-"Żoliborz"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna pyta, czy ustalenia z deweloperem Dom Development dotyczące przekazania lokalu w nowej inwestycji przy ul. Literackiej na cele edukacyjno-społeczne pozostają aktualne, i wnioskuje o wykorzystanie go na Miejsce Aktywności Lokalnej (MAL).",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że umowa z 2 sierpnia 2022 r. z Dom Development S.A. dotyczy jedynie przebudowy ul. Literackiej i nie obejmuje przekazania lokalu na cele edukacyjno-społeczne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
