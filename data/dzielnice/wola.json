@@ -17233,7 +17233,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-17",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-869",
-"updated": "2026-12-20T09:56:46",
+"updated": "2027-01-02T10:21:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/zapytanie+869.pdf/fad9ea45-4406-d95e-7f38-e001e6f98061?t=1789374713144",
 "pdf_pismo_nazwa": "zapytanie+869.pdf",
@@ -17252,9 +17252,18 @@
 "rodzaj": "adres",
 "ulica": "Górczewska",
 "numer": "24"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Górczewska",
+"ulica2": "Syreny"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7e046a50bdbc",
 "lokalizacje": [
 {
@@ -17262,11 +17271,20 @@
 "lat": 52.237939,
 "lon": 20.96133,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Górczewska / Syreny",
+"lat": 52.237445,
+"lon": 20.96197,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -17274,7 +17292,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni wnioskują o zinwentaryzowanie i formalne rozpoznanie miejsca schronienia przy ul. Górczewskiej 24, włączenie go do listy obiektów do odtworzenia lub modernizacji ze środków na ochronę ludności oraz sprawdzenie możliwości przywrócenia dawnego wyjścia ze schronu. Zwracają się także o przeprowadzenie podobnego rozpoznania w innych budynkach na terenie Woli i uwzględnienie takich miejsc w planach inwestycyjnych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje odpowiedź Zakładu Gospodarowania Nieruchomościami w Dzielnicy Wola, która stanowi załącznik do pisma.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -17286,7 +17307,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-17",
 "slug": "jankowski-karol-zapytanie-nr-869",
-"updated": "2026-12-20T09:58:12",
+"updated": "2027-01-02T10:22:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/zapytanie+869.pdf/fad9ea45-4406-d95e-7f38-e001e6f98061?t=1789374713144",
 "pdf_pismo_nazwa": "zapytanie+869.pdf",
@@ -17306,9 +17327,18 @@
 "rodzaj": "adres",
 "ulica": "Górczewska",
 "numer": "24"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Górczewska",
+"ulica2": "Syreny"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7e046a50bdbc",
 "lokalizacje": [
 {
@@ -17316,11 +17346,20 @@
 "lat": 52.237939,
 "lon": 20.96133,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Górczewska / Syreny",
+"lat": 52.237445,
+"lon": 20.96197,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -17328,7 +17367,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o weryfikację i formalne zinwentaryzowanie miejsca schronienia przy ul. Górczewskiej 24, włączenie go do listy obiektów do odtworzenia lub modernizacji ze środków na ochronę ludności oraz sprawdzenie możliwości odtworzenia dawnego wyjścia ze schronu. Prosi także o przeprowadzenie podobnego rozpoznania w innych budynkach na terenie Woli i uwzględnienie takich obiektów w planach inwestycyjnych.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Zakładu Gospodarowania Nieruchomościami w Dzielnicy Wola, która zawiera szczegółowe stanowisko w sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -17340,7 +17382,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-11",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-868",
-"updated": "2026-12-20T09:57:09",
+"updated": "2027-01-02T10:22:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+868.EZD.pdf/1cc3c448-52a5-c5f3-c926-d1c5684b0249?t=1788264596319",
 "pdf_pismo_nazwa": "Interpelacja+868.EZD.pdf",
@@ -17356,44 +17398,26 @@
 "tresc_odpowiedzi": "Warszawa,  8  września 2026 r.\nZnak sprawy: UD-XVII-ZORIL.0003.3.2026 (EZD) KRE\nWpłynęło do ZORIL 08.09.2026\nPan\nMateusz Kuliński\nRadny Rady Dzielnicy Wola m.st.\nWarszawy za pośrednictwem\nWydziału Obsługi Rady Dzielnicy i Inicjatyw Lokalnych dla Dzielnicy\nWola\nW sprawie: wprowadzenia elektronicznego systemu bieżącego pomiaru satysfakcji mieszkańców z jakości obsługi\nW odpowiedzi na interpelację dotyczącą możliwości wprowadzenia elektronicznego systemu bieżącego pomiaru satysfakcji mieszkańców z jakości obsługi, w pierwszej kolejności dziękujemy za przedstawioną inicjatywę oraz zainteresowanie kwestią dalszego doskonalenia standardów obsługi mieszkańców w Urzędzie Dzielnicy Wola m.st. Warszawy. Pozyskiwanie informacji zwrotnej od mieszkańców jest istotnym elementem oceny funkcjonowania Urzędu. Jednocześnie przy wyborze narzędzi służących badaniu satysfakcji szczególnego znaczenia nabiera zapewnienie, aby uzyskiwane wyniki były możliwie miarodajne i pozwalały na rzeczywistą ocenę jakości obsługi, a nie wyłącznie stopnia zadowolenia mieszkańca z rozstrzygnięcia konkretnej sprawy.\nPytanie numer 1\nUrząd Dzielnicy Wola nie prowadzi obecnie stałego, elektronicznego pomiaru satysfakcji mieszkańców za pomocą stacjonarnych terminali dotykowych lub kiosków ankietowych. Propozycja zastosowania takiego rozwiązania może być rozpatrywana jako jedna z możliwych form pozyskiwania informacji zwrotnej od mieszkańców, przy czym jej ewentualne wdrożenie wymagałoby analizy zarówno pod względem organizacyjnym i finansowym, jak również miarodajności uzyskiwanych wyników.\nPytanie numer 2\nBadanie opinii mieszkańców dotyczącej jakości obsługi prowadzone jest cyklicznie przez Biuro Organizacji Urzędu m.st. Warszawy. Coroczne badania umożliwiają pozyskanie informacji dotyczących oceny obsługi mieszkańców oraz analizowanie wyników w sposób uporządkowany i porównywalny.\nPytanie numer 3\nW zakresie jednostek podległych Dzielnicy Wola obecnie nie funkcjonuje system ciągłego monitorowania satysfakcji mieszkańców, który umożliwiałby przygotowanie okresowych zestawień i raportów przedstawiających poziom satysfakcji mieszkańców.\nPytanie numer 4\nOd strony funkcjonalnej możliwe jest zastosowanie systemu umożliwiającego przeprowadzanie krótkich ankiet, w tym ankiet, w których kolejne pytania uzależnione są od wcześniej udzielonych odpowiedzi. Należy jednak podkreślić, że sama rozbudowa ankiety nie eliminuje problemu właściwej interpretacji uzyskanej oceny. W przypadku bezpośredniej obsługi mieszkańców negatywna ocena może bowiem wynikać nie z jakości pracy pracownika, lecz z rezultatu załatwianej sprawy. Może to dotyczyć w szczególności sytuacji, gdy sprawa nie może zostać rozstrzygnięta zgodnie z oczekiwaniem mieszkańca z uwagi na obowiązujące przepisy, brak wymaganych dokumentów, konieczność uzupełnienia wniosku czy też obowiązek poniesienia określonych lub dodatkowych opłat.\nPrzykładem mogą być również sytuacje, w których konieczność poniesienia dodatkowych kosztów jest następstwem braku reakcji na wcześniejszą korespondencję Urzędu dotyczącą opłat. Negatywna ocena wystawiona bezpośrednio po takiej wizycie może w większym stopniu odzwierciedlać niezadowolenie z konsekwencji dotyczących sprawy niż rzeczywistą ocenę sposobu obsługi przez pracownika.\nPytanie numer 5\nEwentualne pilotażowe uruchomienie systemu wymagałoby wcześniejszego określenia celu badania, metodologii, zakresu pytań i sposobu interpretacji wyników, a także przeanalizowania kosztów zakupu, wdrożenia i utrzymania rozwiązania. Przy dokonywaniu takiej analizy należy również uwzględnić specyfikę Wydziału Obsługi Mieszkańców Urzędu Dzielnicy Wola. Wydział obsługuje bardzo dużą liczbę interesantów, w tym znaczną liczbę osób spoza Dzielnicy Wola, korzystających z możliwości załatwiania tzw. spraw odmiejscowionych. Dogodna lokalizacja Urzędu oraz bardzo dobre połączenia komunikacyjne powodują, że Wydział jest chętnie wybierany także przez mieszkańców innych dzielnic Warszawy. Przekłada się to na znaczne obciążenie stanowisk bezpośredniej obsługi i dużą liczbę realizowanych spraw.\nPytanie numer 6\nW przypadku ewentualnego wdrożenia systemu technicznie możliwe byłoby\nprzygotowywanie okresowych zestawień i raportów obejmujących wyniki badań, najczęściej zgłaszane problemy oraz zmiany poziomu deklarowanej satysfakcji mieszkańców w czasie. Warunkiem ich rzeczywistej przydatności byłoby jednak przyjęcie odpowiedniej metodologii badania, pozwalającej m.in. na rozróżnienie oceny jakości obsługi od oceny sposobu rozstrzygnięcia sprawy.\nPytanie numer 7\nW przypadku wdrożenia rozwiązania i uzyskania odpowiednio reprezentatywnych oraz miarodajnych danych wyniki badań mogłyby stanowić dodatkowe źródło informacji przy ocenie funkcjonowania obsługi mieszkańców i planowaniu działań usprawniających. Zakres oraz sposób ewentualnego przekazywania wyników Radzie Dzielnicy wymagałby ustalenia po określeniu zasad funkcjonowania takiego systemu.\nPytanie numer 8\nPrzedstawiona propozycja stanowi interesujący głos w dyskusji dotyczącej dalszego rozwijania sposobów pozyskiwania opinii mieszkańców. Ewentualne przeprowadzenie pilotażu powinno być jednak poprzedzone analizą zasadności rozwiązania, metodologii badania, przewidywanych kosztów, możliwych lokalizacji urządzeń, zakresu ankiety oraz sposobu wykorzystania i interpretowania uzyskanych danych.\nNależy przy tym uwzględnić, że Urząd dysponuje już wynikami cyklicznych badań jakości obsługi prowadzonych przez Biuro Organizacji Urzędu. Zasadne jest zatem również rozważenie, czy wprowadzenie kolejnego narzędzia badawczego przyniosłoby wartość dodaną współmierną do kosztów jego wdrożenia i obsługi.\nDziękujemy Panu Radnemu za przedstawienie propozycji oraz zainteresowanie jakością obsługi mieszkańców. Inicjatywy ukierunkowane na pozyskiwanie informacji zwrotnej są cennym elementem dyskusji o dalszym podnoszeniu standardów funkcjonowania Urzędu. Jednocześnie ewentualne wprowadzenie dodatkowego systemu powinno zostać poprzedzone oceną jego zasadności, kosztów oraz przede wszystkim wiarygodności i użyteczności uzyskiwanych danych, tak aby wyniki badania rzeczywiście odzwierciedlały jakość obsługi mieszkańców. W przypadku pozytywnego wyniku przeprowadzonej analizy oraz po przeprowadzeniu remontu Sali Obsługi, Urząd Dzielnicy Wola  jest otwarty ma wdrożenie proponowanego systemu, jako dodatkowego narzędzia umożliwiającego pozyskanie opinii mieszkańców i wspierającego działania na rzecz podnoszenia jakości obsługi.\n\nBurmistrz\nDzielnicy Wola m.st. Warszawy\n\nKrzysztof Strzałkowski\n\nOsoba do kontaktu: Tomasz Mateuszuk, tmateuszuk@um.warszawa.pl, Wydział Obsługi\nMieszkańców dla Dzielnicy Wola, telefon: 22 443 59 31,",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa 31"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "18e515fe520d",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa 31",
-"lat": 52.129801,
-"lon": 21.059191,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Ursynów",
+"dzielnice_tekst": [
 "Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Ursynów",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy wnioskuje o wprowadzenie elektronicznego systemu bieżącego pomiaru satysfakcji mieszkańców z jakości obsługi, proponując wykorzystanie stacjonarnych terminali dotykowych w miejscach bezpośredniej obsługi. Pyta o dotychczasowe analizy takiego rozwiązania, obecne systemy monitorowania, możliwość prowadzenia dynamicznych ankiet oraz pilotażowe wdrożenie w Urzędzie Dzielnicy Wola.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola nie prowadzi obecnie stałego elektronicznego pomiaru satysfakcji mieszkańców za pomocą terminali dotykowych. Badanie jakości obsługi prowadzone jest cyklicznie przez Biuro Organizacji Urzędu m.st. Warszawy. Ewentualne pilotażowe wdrożenie systemu wymagałoby analizy kosztów, metodologii i wiarygodności danych, a Urząd jest otwarty na takie rozwiązanie po przeprowadzeniu remontu Sali Obsługi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -17405,7 +17429,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-867",
-"updated": "2026-12-20T09:57:21",
+"updated": "2027-01-02T10:22:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+867.EZD.pdf/7e536668-5113-6857-40d7-8e8b4f10364e?t=1788264481472",
 "pdf_pismo_nazwa": "Interpelacja+867.EZD.pdf",
@@ -17421,42 +17445,26 @@
 "tresc_odpowiedzi": "Warszawa, dnia 18.09.2026 r.\nZnak sprawy: UD-XVII-WID-RD.7021.16.2026.BKO\n(UD-XVII-ZORIL.0003.2.2026.(EZD)KRE)\nZORIL wpłynęło 18.09.2026 r.\nPan Mateusz Kuliński\nRadny Dzielnicy Wola\nza pośrednictwem\nZespołu Obsługi Rady\ni Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 867/2/2026 z dnia 1 września 2026 r. w sprawie monitoringu ruchu na terenie Dzielnicy Wola.\nOdpowiadając na interpelację dotyczącą prowadzenia badań, analiz oraz monitoringu organizacji ruchu drogowego na terenie Dzielnicy Wola, informuję, że głównym organem właściwym do zarządzania ruchem na drogach publicznych w m.st. Warszawie – w tym do zatwierdzania organizacji ruchu, prowadzenia badań, pomiarów i kompleksowych analiz sieci drogowej – jest Biuro Zarządzania Ruchem Drogowym (BZRD). W związku z tym, pytania o szczegółowy, aktualny wykaz punktów pomiarowych, harmonogramy i plany nowych badań po 9 czerwca 2026 r., jak również dokładne dane o zdarzeniach drogowych i prędkościach pojazdów na drogach wyższych kategorii (krajowych, wojewódzkich, powiatowych), zostały skierowane do BZRD celem przygotowania odpowiedzi.\nZ uwagi na konieczność przekazania ww. interpelacji do BZRD odpowiedź nie może zostać udzielona w ustawowym terminie.\nStanowisko Biura w przedmiotowej sprawie zostanie Panu przekazane niezwłocznie po uzyskaniu informacji z ww. jednostki.\nJednocześnie chciałbym zaznaczyć, że Urząd Dzielnicy Wola, za pośrednictwem Wydziału Infrastruktury Drogowej, wdraża projekty poprawiające bezpieczeństwo na drogach gminnych. Projekty te powstają często na wniosek mieszkańców, wspólnot mieszkaniowych lub w ramach Budżetu Obywatelskiego. Do najważniejszych działań gminnej inżynierii drogowej należą:\nWdrażanie Stref „Tempo 30”: Sukcesywnie obejmujemy ulice Woli strefami ruchu uspokojonego. Przykładem może być tu wcześniejsze, kompleksowe wdrożenie na Odolanach (gdzie połączono ograniczenie prędkości do 30 km/h z restrykcyjnym ograniczeniem tonażowym dla samochodów ciężarowych).\nMontaż urządzeń BRD: W miejscach wskazywanych przez mieszkańców jako niebezpieczne sukcesywnie montujemy progi zwalniające, projektujemy azyle dla pieszych oraz fizycznie zabezpieczamy strefę 10 metrów przed przejściami.\nInfrastruktura towarzysząca: Równolegle z korektami organizacji ruchu realizujemy punktowe remonty chodników, poprawiamy widoczność w rejonie przejść dla pieszych, a także modernizujemy oświetlenie uliczne.\nZapewniam, że bezpieczeństwo ruchu lokalnego oraz komfort poruszania się mieszkańców Woli stanowią ważne zadanie dla tutejszego Urzędu, a wszelkie sygnały dotyczące konieczności wprowadzenia zmian w organizacji ruchu na drogach gminnych są przez nas na bieżąco analizowane i wdrażane.\nZASTĘPCA BURMISTRZA\nDZIELNICY WOLA M.ST. WARSZAWY\n(-) Adam Hać\n\nSprawę prowadzi: Bogumiła Kołecka, bkolecka@um.warszawa.pl, tel. 22 44 35 635.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Świętej Teresy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa 31"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "43220c942d3e",
-"lokalizacje": [
-{
-"nazwa": "Świętej Teresy",
-"lat": 52.220737,
-"lon": 21.023387,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa 31",
-"lat": 52.129801,
-"lon": 21.059191,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Ursynów"
+"dzielnice_tekst": [
+"Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Ursynów"
-]
+"Wola"
+],
+"podsumowanie_pismo": "Radny pyta o prowadzone badania, pomiary i analizy dotyczące organizacji ruchu na terenie Dzielnicy Wola, w tym zakres gromadzonych danych (prędkości, zdarzenia drogowe, natężenie ruchu) oraz plany nowych działań od czerwca 2026 roku. Prosi o przekazanie wyników zakończonych badań od czerwca 2026 roku.",
+"podsumowanie_odpowiedz": "Zastępca burmistrza informuje, że kompetencje w zakresie monitoringu ruchu na drogach publicznych należą do Biura Zarządzania Ruchem Drogowym (BZRD), do którego skierowano zapytanie. Urząd Dzielnicy Wola realizuje natomiast projekty poprawiające bezpieczeństwo na drogach gminnych, w tym wdrażanie stref „Tempo 30”, montaż urządzeń BRD oraz modernizację infrastruktury towarzyszącej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

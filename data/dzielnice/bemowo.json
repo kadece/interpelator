@@ -7329,7 +7329,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "grupa-radnych-interpelacja-nr-1022",
-"updated": "2026-12-20T09:48:52",
+"updated": "2027-01-02T10:20:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1022.pdf/f9567ac7-8755-8a6b-a10f-663075b7470d?t=1788874927389",
 "pdf_pismo_nazwa": "Interpelacja+1022.pdf",
@@ -7346,30 +7346,20 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nfe Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa,\r\nWEW/5221/2026/UD-I-WID-C 2026 -09- 2 2\r\n\r\nODODOOODWW WWL\r\n\r\n+ BĘ dy, c L Pani\r\nHo ka POW Monika Ślusarczyk\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\n\r\nURZĄD DZIELNICY BEMOWO Pani\r\nOCE CY BEMÓOW (ou: m u Monika Zawitkowska\r\n\r\nWpłynęło\r\n\r\nDLA DZIELNICY BEMOWO\r\n\r\nPRZEWODNICZĄCY RADY Radne Dzielnicy Bemowo m.st. Warszawy\r\n\r\n2026 -09- 22 | -2-- DzieLNicY BEMOWO M.ST. WARSZAWY pośrednictwem\r\n\r\nPrzewodniczącego Rady Dzielnicy Bemowo\r\nm.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 1022\r\n\r\nCARE\"\r\nW odpowiedzi na interpelację nr 1022 w sprawie stanu nawierzchni w rejonie ul. Kartezjusza\r\n\r\ni ul. K. Ciołkowskiego informuję, że w maju br. wykonany został przegląd stanu technicznego dróg\r\nzarządzanych przez Burmistrza Dzielnicy Bemowo m.st. Warszawy, w tym również dróg\r\n\r\nna osiedlu WAT.\r\n\r\nPo wyłonieniu wykonawcy i podpisaniu umowy na utrzymanie i konserwację dróg zarządzanych przez\r\nBurmistrza Dzielnicy Bemowo m.st. Warszawy, zgłoszony ubytek zostanie niezwłocznie zlecony\r\n\r\ndo naprawy. Planowany termin wykonania prac — do 15 października br.\r\n\r\nOsoba do kontaktu: Andrzej Skrzypkowski, askrzypkowskiQum.warszawa.pl, telefon: 22 44 37 672,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13\r\n\r\nZAS\r\nDZIELNICY BEMO",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Kartezjusza"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Konstantego Ciołkowskiego"
+"rodzaj": "skrzyzowanie",
+"ulica": "Kartezjusza",
+"ulica2": "Ciołkowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8b5181f9fabc",
 "lokalizacje": [
 {
-"nazwa": "Kartezjusza",
-"lat": 52.254067,
-"lon": 20.893948,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Konstantego Ciołkowskiego",
-"lat": 52.254843,
-"lon": 20.891958,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Kartezjusza / Konstantego Ciołkowskiego",
+"lat": 52.255039,
+"lon": 20.893843,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7381,7 +7371,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radne Dzielnicy zwracają się z prośbą o podjęcie działań dotyczących złego stanu nawierzchni jezdni przy ul. Kartezjusza na wysokości ul. Ciołkowskiego, w tym przeglądu stanu technicznego, zabezpieczenia oraz naprawy ubytków asfaltu.",
+"podsumowanie_odpowiedz": "W maju br. przeprowadzono przegląd stanu technicznego dróg zarządzanych przez Burmistrza Dzielnicy. Zgłoszony ubytek zostanie zlecony do naprawy po podpisaniu umowy na utrzymanie dróg. Planowany termin wykonania prac to do 15 października br.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7393,7 +7386,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "bartosiak-maciej-interpelacja-nr-1021",
-"updated": "2026-12-20T09:54:16",
+"updated": "2027-01-02T10:21:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1021.pdf/b1d7480f-9376-3002-573d-941716752559?t=1788874522543",
 "pdf_pismo_nazwa": "Interpelacja+1021.pdf",
@@ -7410,22 +7403,40 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 51 „faks 223254001\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nżę Burmistrz Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\ndu. A sa ł 4\r\nWarszawa,\r\n\r\nWEW/3476/2026/UD-|-WID-C\r\n\r\nIDDOODOOOOOOOO\r\n\r\n2026 -09- 1 4\r\n\r\nPan\r\n\r\nZNEGO WARSZAWY\r\nURZĄD lay STOŁECZN WO\r\n\r\nD DZIELNICY BEMO - Maciej Bartosiak\r\ni. OBSŁUGI RADY a * PRE\r\nEK acej OM AK Radny Dzielnicy Bemowo\r\n\r\nm.st. Warszawy\r\n\r\nWpłnęwo| 2026 -09- 14 PIRZEWODNICZĄCY RADY za poślednictwem\r\n\r\nELKI Przewodniczącego Rady\r\nDZIELNICY BEMOWO M.ST. WARSZAWY Dzielnicy Bemowo\r\n\r\nm.st. Warszawy\r\n\r\nJafosław Dąbrbwski\r\nDotyczy: Interpelacji nr 1021 2026 -09- 21\r\n\r\nOKOMOWNW Tamit gadmy |\r\n\r\nw odpowiedzi na interpelację nr 1021 w sprawie pilnego przywrócenia oznakowanego przejścia\r\ndla pieszych na ul. L. Kossutha w rejonie budynku nr 12 i Punktu Informacyjnego Metro Bemowo\r\ninformuję, że zleciłem opracowanie projektu organizacji ruchu.\r\n\r\nPo jego zatwierdzeniu przez Biuro Zarządzania Ruchem Drogowym, wdrożę go w terenie. Planuję\r\nwdrożenie projektu do końca br.\r\n\r\nOsoba do kontaktu: Paweł Gochnio, pgochnioQum.warszawa.pl, telefon: 22 443 76 94\r\nWydział Inwestycji dla Dzielnicy Bemowo, bemowo.WIDQum.warszawa.pl\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13\r\n\r\n9 poważaniem |\r\n\r\nDZIELNICY 85\r\n\r\nG",
 "lok_wzmianki": [
 {
+"rodzaj": "adres",
+"ulica": "Kossutha",
+"numer": "12"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Punkt Informacyjny Metro Bemowo"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Lajosa Kossutha"
+"ulica": "Kossutha"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2c288bae724a",
 "lokalizacje": [
+{
+"nazwa": "Lajosa Kossutha 12",
+"lat": 52.238169,
+"lon": 20.905337,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Lajosa Kossutha",
 "lat": 52.23827,
 "lon": 20.909479,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Punkt Informacyjny Metro Bemowo"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -7434,7 +7445,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca się z interpelacją o pilne przywrócenie oznakowanego przejścia dla pieszych na ul. Kossutha w rejonie budynku nr 12 i Punktu Informacyjnego Metro Bemowo, które zostało usunięte mimo wcześniejszego zatwierdzenia wniosku o jego realizację z terminem półrocznym.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Bemowo informuje, że zlecono opracowanie projektu organizacji ruchu, a po jego zatwierdzeniu przez Biuro Zarządzania Ruchem Drogowym planuje wdrożenie go do końca roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7446,7 +7460,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "bartosiak-maciej-interpelacja-nr-1020",
-"updated": "2026-12-20T09:54:32",
+"updated": "2027-01-02T10:21:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1020.pdf/3a9b270d-de8a-e450-7057-c6fe7c3c62d2?t=1788874098534",
 "pdf_pismo_nazwa": "Interpelacja+1020.pdf",
@@ -7464,10 +7478,16 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Górskiego",
+"numer": "12",
 "nazwa": "Szkoła Podstawowa nr 350 im. Armii Krajowej"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5a0e94489f98",
 "lokalizacje": [
 {
@@ -7475,11 +7495,13 @@
 "lat": 52.230939,
 "lon": 20.903349,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bemowo"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -7487,7 +7509,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo wnioskuje o ustawienie na terenie dzielnicy dodatkowej figurki Bemisia symbolizującej drony, robotykę i technologie przyszłości, uzasadniając to rozwojem edukacji technologicznej w Szkole Podstawowej nr 350 i organizacją Turnieju Regionalnego Droniada Junior.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Bemowo informuje, że nie posiada obecnie zabezpieczonych środków finansowych na realizację tego typu przedsięwzięcia. Proponuje rozważenie zgłoszenia projektu w najbliższej edycji Budżetu Obywatelskiego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

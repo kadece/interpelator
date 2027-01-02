@@ -4139,7 +4139,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-10",
 "slug": "wojdalski-janusz-andrzej-interpelacja-nr-448",
-"updated": "2026-12-20T09:50:35",
+"updated": "2027-01-02T10:20:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+448.pdf/ece7e212-9480-eecd-39fd-97dfe619aac7?t=1788528005490",
 "pdf_pismo_nazwa": "BIP+448.pdf",
@@ -4158,9 +4158,29 @@
 {
 "rodzaj": "ulica",
 "ulica": "Wałowicka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wałowicka",
+"ulica2": "Ciszewska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wałowicka",
+"ulica2": "Nastrojowa"
+},
+{
+"rodzaj": "adres",
+"ulica": "Wałowicka",
+"numer": "5"
+},
+{
+"rodzaj": "adres",
+"ulica": "Wałowicka",
+"numer": "10"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5cd229e82afb",
 "lokalizacje": [
 {
@@ -4168,7 +4188,28 @@
 "lat": 52.210337,
 "lon": 20.916202,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wałowicka / Ciszewska",
+"lat": 52.20981,
+"lon": 20.914415,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wałowicka / Nastrojowa",
+"lat": 52.210261,
+"lon": 20.915753,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wałowicka 10",
+"lat": 52.210056,
+"lon": 20.915567,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4180,7 +4221,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy zwraca się z wnioskiem do Zarządu Dróg Miejskich o przeprowadzenie gruntownego remontu nawierzchni ulicy Wałowickiej, wskazując na liczne usterki i wady wykonawcze, w tym zagłębienia w jezdni, koleiny, rozlewiska oraz wadliwe wykonanie studzienek, które powodują problemy z odprowadzaniem wód i drganiami w okolicznych budynkach.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy przekazuje interpelację do Zarządu Dróg Miejskich i oczekuje na udzielenie odpowiedzi w terminie do 30 września 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4192,7 +4236,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-16",
 "slug": "wojdalski-janusz-andrzej-interpelacja-nr-447",
-"updated": "2026-12-20T09:50:50",
+"updated": "2027-01-02T10:20:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+447.pdf/4a2311c7-14a5-4a7a-af79-9a66cf13b439?t=1788527915192",
 "pdf_pismo_nazwa": "BIP+447.pdf",
@@ -4214,7 +4258,7 @@
 "numer": "28"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "09fe7bdd8ab9",
 "lokalizacje": [
 {
@@ -4222,7 +4266,7 @@
 "lat": 52.206632,
 "lon": 20.905364,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4234,7 +4278,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o przeprowadzenie remontu klatki schodowej budynku przy ul. Rybnickiej 28 oraz naprawy schodów wejściowych do nieruchomości.",
+"podsumowanie_odpowiedz": "Burmistrz przekazuje wyjaśnienia Zakładu Gospodarowania Nieruchomościami, który informuje o trwających formalnościach związanych z remontem schodów zewnętrznych (umowa w trakcie podpisywania) oraz planowanym na 2027 rok kompleksowym remoncie klatki schodowej, poprzedzonym opracowaniem dokumentacji projektowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4246,7 +4293,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "wojdalski-janusz-andrzej-interpelacja-nr-446",
-"updated": "2026-12-20T09:51:02",
+"updated": "2027-01-02T10:20:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+446.pdf/a24af667-485c-f593-0a2c-e002d3ebe18d?t=1788527773897",
 "pdf_pismo_nazwa": "BIP+446.pdf",
@@ -4261,16 +4308,26 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.78,
 "tresc_odpowiedzi": "Aleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl. um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nże Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 17 września 2026 r.\r\n\r\nZnak new UD-XVI-WOR.0003.1.2026\r\nUrząd Miasta Stoteczr 1ego W\r\nUrząd Dzieln Włoc ft Z\r\n\r\nWydział Obsługi Rad; D zielnicy włochy Pan\r\nyli Janusz Wojdalski\r\n2026 1-0 18 olei\r\nRadny Dzielnicy Włochy m.st. Warszawy\r\n\r\n|Podpls ,,\r\n\r\n1..00400049050000\r\n\r\nW sprawie: UD-XVI-WOR.0003.1.2026 - BIP 446\r\n\r\nSzanowny Panie,\r\n\r\nodpowiadając na Pana interpelację z 29 sierpnia 2026 r. w sprawie zagospodarowania Glinianek\r\nZałuskich informuję, że umowa na wykonanie dokumentacji koncepcyjno-projektowej\r\nzagospodarowania Glinianek Załuskich wraz z zielenią towarzyszącą została zaplanowana\r\n\r\ndo wykonania w czterech etapach. Terminy realizacji etapów II, III i IV uległy przedłużeniu\r\n\r\nna podstawie aneksów nr 1 i 2 do umowy. Powodem zmiany terminów był długotrwały czas\r\npostępowań administracyjnych, dotyczących otrzymania stosownych zezwoleń, w tym ustalenie\r\nbraku konieczności uzyskania decyzji o środowiskowych uwarunkowaniach zgody na realizację\r\nprzedsięwzięcia oraz pozwolenia wodnoprawnego na wykonanie prac i retencjonowanie wód\r\n\r\nw zbiornikach. Termin wykonania IV etapu dokumentacji, polegającego na opracowaniu Projektu\r\nbudowlano-wykonawczego wraz z uzyskaniem niezbędnych uzgodnień i decyzji pozwolenie\r\n\r\nna budowę został wydłużony do dnia 30.09.2026 r.\r\n\r\nPo otrzymaniu przedmiotowej dokumentacji Dzielnica Włochy przeanalizuje możliwość pozyskania\r\nśrodków finansowych na realizację wskazanego przedsięwzięcia.\r\n\r\nOsoba do kontaktu: Ewa Budyta, 22 443 42 03, ebudyta©Q©um.warszawa.pl, adres do korespondencji:\r\nWydział Ochrony Środowiska dla Dzielnicy Włochy m.st. Warszawy, Al. Krakowska 257, 02-133\r\nWarszawa, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\nDzielnicy Włochy m.st. Warszawy\r\nJarosław Karcz",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Glinianki Załuskie"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e27ada81c5b7",
 "lokalizacje": [],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Glinianki Załuskie"
+],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [],
+"podsumowanie_pismo": "Radny pyta o harmonogram prac, przewidziane środki finansowe oraz aktualny stan realizacji zagospodarowania Glinianek Załuskich, a także wnioskuje o zamieszczenie informacji o inwestycji w Biuletynie Informacyjnym Dzielnicy Włochy.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że umowa na dokumentację koncepcyjno-projektową została podzielona na cztery etapy, z których terminy realizacji etapów II, III i IV zostały przedłużone do 30.09.2026 r. z powodu długotrwałych postępowań administracyjnych. Po otrzymaniu dokumentacji Dzielnica przeanalizuje możliwość pozyskania środków finansowych na realizację inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

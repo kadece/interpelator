@@ -6179,7 +6179,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "zielinski-norbert-interpelacja-nr-769",
-"updated": "2026-12-20T09:54:44",
+"updated": "2027-01-02T10:22:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_769_wersja_dost%C4%99pna.pdf/a2d9dd65-5278-1a56-8e41-3e3acbba400f?t=1788352072116",
 "pdf_pismo_nazwa": "inter_nr_769_wersja_dostępna.pdf",
@@ -6197,11 +6197,15 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
+"ulica": "Kondratowicza",
 "numer": "4a"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kondratowicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0ac0d8062dd9",
 "lokalizacje": [
 {
@@ -6209,7 +6213,14 @@
 "lat": 52.292732,
 "lon": 21.032054,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ludwika Kondratowicza",
+"lat": 52.292239,
+"lon": 21.044268,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6221,7 +6232,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o legalność usytuowania budek handlowych (z pieczywem, warzywami i mięsem) przy ul. Kondratowicza 4a, dewastację zieleni oraz utrudnienia w ruchu pieszym i samochodowym. Interesuje go, na jakiej podstawie prawnej obiekty zostały postawione i czy właściciele posiadają wymagane zgody.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że punkt z pieczywem znajduje się na terenie należącym do Spółdzielni Mieszkaniowej „Bródno”, która potwierdziła legalność jego usytuowania. Punkty z warzywami i mięsem znajdują się na terenie prywatnym. Sprawa zajęcia pasa drogowego została przekazana do Zarządu Dróg Miejskich, odpowiedź zostanie przekazana niezwłocznie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

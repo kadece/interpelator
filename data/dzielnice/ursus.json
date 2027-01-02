@@ -7243,7 +7243,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-191",
-"updated": "2026-12-20T09:52:23",
+"updated": "2027-01-02T10:21:07+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-02_191.pdf/5eb9d0c2-b831-3d1b-b391-a0a67a07b891?t=1789115586664",
 "pdf_pismo_nazwa": "Z-2026-09-02_191.pdf",
@@ -7263,13 +7263,9 @@
 "rodzaj": "adres",
 "ulica": "Bohaterów Warszawy",
 "numer": "31"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa 31"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "11bd18fc38ec",
 "lokalizacje": [
 {
@@ -7277,14 +7273,7 @@
 "lat": 52.194662,
 "lon": 20.887568,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa 31",
-"lat": 52.129801,
-"lon": 21.059191,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7292,13 +7281,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ursus",
-"Ursynów"
+"Ursus"
 ],
 "obszary": [
-"Ursus",
-"Ursynów"
-]
+"Ursus"
+],
+"podsumowanie_pismo": "Radny pyta, czy Prezydent m.st. Warszawy planuje złożenie wniosku o komunalizację budynku przy ul. Bohaterów Warszawy 31, którego komunalizacja została uznana za niemożliwą przez władze dzielnicy, ale nie wykluczona przez konsultowanych prawników.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Ursus, działając w imieniu Prezydenta m.st. Warszawy, wystąpił o uzyskanie decyzji o nabycie prawa własności nieruchomości przy ul. Bohaterów Warszawy 31. Decyzja Wojewody Mazowieckiego z 9 lutego 2023 odmówiła stwierdzenia nabycia tej nieruchomości. Ponadto, na mocy decyzji Prezydenta m.st. Warszawy z 14 sierpnia 2026, nieruchomość została oddana w trwały zarząd Komendzie Stołecznej Policji, a obecnie trwa jej protokolarne przekazanie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -7310,7 +7300,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-190",
-"updated": "2026-12-20T09:52:34",
+"updated": "2027-01-02T10:21:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-02_190.pdf/19098aa7-c8e3-983c-2c20-0d8d4d653945?t=1789115586468",
 "pdf_pismo_nazwa": "Z-2026-09-02_190.pdf",
@@ -7328,10 +7318,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Ursus"
+"ulica": "Plac Czerwca 1976 r.",
+"numer": "1",
+"nazwa": "Urzęd Dzielnicy Ursus"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6cf0b3891e9f",
 "lokalizacje": [
 {
@@ -7339,7 +7331,7 @@
 "lat": 52.200787,
 "lon": 20.893542,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7351,7 +7343,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ursus pyta o aktualny etap realizacji wymiany wind na kładce przy Urzędzie Dzielnicy Ursus.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Ursus podjął uchwałę o wycofaniu zadania i skierowaniu środków na budowę ul. Wolności, gdyż stan prawny kładki uniemożliwia realizację inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -7363,7 +7358,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-189",
-"updated": "2026-12-20T09:52:41",
+"updated": "2027-01-02T10:21:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-02_189.pdf/4d8d8558-e5a3-9f99-880a-6d153a95343c?t=1789115586268",
 "pdf_pismo_nazwa": "Z-2026-09-02_189.pdf",
@@ -7385,7 +7380,7 @@
 "ulica2": "Silnikowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "142322a9207e",
 "lokalizacje": [
 {
@@ -7393,7 +7388,7 @@
 "lat": 52.200693,
 "lon": 20.886576,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7405,7 +7400,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ursus pyta o uprzątnięcie piachu zalegającego na rogu ul. Herbu Oksza i ul. Silnikowej, który nie został usunięty mimo wcześniejszych zgłoszeń.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Ursus informuje, że zlecono wykonawcy uprzątnięcie terenu przy skrzyżowaniu ul. Herbu Oksza i ul. Silnikowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -7417,7 +7415,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-188",
-"updated": "2026-12-20T09:52:49",
+"updated": "2027-01-02T10:21:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-02_188.pdf/93490ff2-d5af-613a-d51b-0c4ae12e9e38?t=1789128972784",
 "pdf_pismo_nazwa": "Z-2026-09-02_188.pdf",
@@ -7434,53 +7432,26 @@
 "tresc_odpowiedzi": "*\r\n\r\nZastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\nPlac Czerwca 1976 r. nr 1,02-495 Warszawa, tel. 22 443 60 60, faks 22 443 60 11\r\nursus.sekretariatQum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nWarszawa, 15 wrzesień 2026 r.\r\n\r\nZnak sprawy: UD-XI-WOR.0003.45.2026\r\n\r\nPan\r\n. Krzysztof Daukszewicz\r\n199 żółć Radny Dzielnicy Ursus\r\nSha, | L6 Rd miasta stołecznego Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nDariusza Pastora\r\nPrzewodniczącego Rady\r\n\r\nDzielnicy Ursus miasta stołecznego\r\nWarszawy\r\n\r\nW sprawie: Programu „ Działamy w Dzielnicach”\r\n\r\nSzanowny Panie Radny,\r\n\r\nw odpowiedzi na zapytanie nr 188 z dnia 9 września 2026 r. dotyczące programu „ Działamy w\r\nDzielnicach”, informuję, że na chwilę obecną nie wpłynęły do tut. Urzędu Dzielnicy żadne informacje\r\nani wytyczne dotyczące w/w programu. Wytypowanie ulic do programu będzie możliwe po zapoznaniu\r\nsię ze szczegółami dotyczącymi w/w programu, a w szczególności czy środki finansowe będą\r\nprzeznaczone na remont, przebudowę czy rozbudowę ulic.\r\n\r\nOsoba do kontaktu: Sławomir Cesarek, scesarekQum.warszawa.pl, telefon: 22 443 61 68, ePUAP:\r\n/UMSTWarszawa/SkrytkaESP, ADE Urzędu m. st. Warszawy: AE:PL-79408-50689-FDSVF-21\r\nadres do korespondencji: Plac Czerwca 1976 r. nr 1, 02-495 Warszawa\r\n\r\nARna Lefvanfiowska\r\n\r\nDo wiadomości:\r\n1. WOR",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Plac Czerwca 1976 roku"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Lokalna"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Ursus"
+"rodzaj": "dzielnica",
+"nazwa": "Ursus"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ec03581b9867",
-"lokalizacje": [
-{
-"nazwa": "Plac Czerwca 1976 roku",
-"lat": 52.201219,
-"lon": 20.893589,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Lokalna",
-"lat": 52.168641,
-"lon": 21.215183,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Ursus",
-"lat": 52.200787,
-"lon": 20.893542,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursus"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy istnieje wstępna lista ulic priorytetowych do remontu w ramach programu \"Działamy w Dzielnicach\" w Ursusie.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że nie wpłynęły jeszcze informacje ani wytyczne dotyczące programu. Wytypowanie ulic będzie możliwe po zapoznaniu się ze szczegółami programu, w tym przeznaczeniem środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -7492,7 +7463,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-187",
-"updated": "2026-12-20T09:53:00",
+"updated": "2027-01-02T10:21:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-02_187.pdf/99608fc9-e8ae-918f-363c-6a138fd9a6bb?t=1789115586050",
 "pdf_pismo_nazwa": "Z-2026-09-02_187.pdf",
@@ -7509,11 +7480,11 @@
 "tresc_odpowiedzi": "Plac Czerwca 1976r. nr 1, 02-495 Warszawa, tel. 22 443 60 60, faks 22 443 6011\r\nursus.sekretariatQum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\n[fe Burmistrz Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 2 października 2026 r.\r\n\r\nUD-XI-WOR.0003.44.2026\r\n\r\nPan\r\nKrzysztof Daukszewicz\r\n, | Radny Dzielnicy Ursus\r\nO3.40, ŁOŻG miasta stołecznego Warszawy\r\n\r\n24 (1.26, A.\r\njj Ź\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nDariusza Pastora\r\nPrzewodniczącego Rady\r\nDzielnicy Ursus\r\n\r\nmiasta stołecznego Warszawy\r\n\r\nW sprawie: windy przy ul. Wiosna Ludów.\r\n\r\nSzanowny Panie Radny,\r\n\r\nW załączeniu przekazuję odpowiedź PKP Polskie Linie Kolejowe S.A. w sprawie zapytania nr 187 z\r\ndnia 24 sierpnia 2026 dotyczącej windy przy ul. Wiosna Ludów.\r\n\r\nOsoba do kontaktu: Marcin Grzęda tel. 22 443-61-96, e-mail: ext.mgrzeda© um.warszawa.pl, ADE\r\nUrzędu m. st. Warszawy : AE:PL-79408-50689-FDSVF-21, adres do korespondencji w formie\r\npapierowej: Plac Czerwca 1976 roku 1, 02-495 Warszawa.\r\n\r\nZałączniki:\r\n1. Pismo [Z01IP.0292.1099.2026.2\r\n\r\nDo wiadomości: ę cą ,\r\n\r\ni \" zacho irzdjk (A\r\nUŻIELNICY URSUS M ua RSZAWY\r\n\r\njena\r\n\n\nPKP Polskie Linie Kolejowe S.A.\r\nZakład Linii Kolejowych w Warszawie\r\n\r\nul. Chodakowska 50, 03-816 Warszawa. PKP POLSKIE LINIE KOLEJOWE S.A.\r\ntel. 48 22 47 330 00\r\niz.warszawaQplk-sa.pl\r\n\r\n=\r\n\r\n12011P.0292.1099.2026.2 Warszawa 23.09.2026 r\r\nDot. Zgłoszenia UD-XI-WOR.0003.44.2026\r\n\r\nZastępca Burmistrza\r\nDzielnicy Ursus Miasta\r\nStołecznego Warszawy\r\n\r\nPKP Polskie Linie Kolejowe S.A. Zakład Linii Kolejowych w Warszawie, w odpowiedzi na\r\nzgłoszenie dotyczące awarii windy na przystanku osobowym Warszawa Ursus od ul. Wiosny\r\nLudów, informuje, że obecnie wszystkie urządzenia dźwigowe są sprawne i dostępne dla\r\npasażerów. Urządzenie zostało przywrócone do eksploatacji w dniu 10.09.2026 r.\r\n\r\nJednocześnie zwracamy uwagę, że zgłoszenia dotyczące awarii urządzeń należy kierować\r\nbezpośrednio do serwisu. Pozwala to na niezwłoczne podjęcie interwencji i przywrócenie\r\nurządzenia do eksploatacji w możliwie najkrótszym czasie. Numery kontaktowe do serwisu są\r\n\r\numieszczone na drzwiach oraz w kabinach dźwigów.\r\n\r\nPodpisane przez: Piotr Sawczuk\r\nZastępca Dyrektora\r\nData: 2026.09.23 12:32:30 CEST",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Wiosny Ludów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4a6542276bef",
 "lokalizacje": [
 {
@@ -7521,7 +7492,7 @@
 "lat": 52.19807,
 "lon": 20.890611,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7533,7 +7504,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ursus pyta o przyczynę awarii windy na stacji PKP przy ulicy Wiosny Ludów oraz termin jej usunięcia.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Ursus przekazuje odpowiedź PKP Polskie Linie Kolejowe S.A., która informuje, że urządzenie zostało przywrócone do eksploatacji 10 września 2026 roku. Zaleca się kierowanie zgłoszeń dotyczących awarii bezpośrednio do serwisu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -7545,7 +7519,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-186",
-"updated": "2026-12-20T09:53:22",
+"updated": "2027-01-02T10:21:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-02_186.pdf/08b3078f-6856-616b-6f29-950a37571c8b?t=1789115589917",
 "pdf_pismo_nazwa": "Z-2026-09-02_186.pdf",
@@ -7564,9 +7538,30 @@
 {
 "rodzaj": "ulica",
 "ulica": "Herbu Oksza"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Herbu Oksza",
+"ulica2": "Lubaszka"
+},
+{
+"rodzaj": "adres",
+"ulica": "Herbu Oksza",
+"numer": "8"
+},
+{
+"rodzaj": "adres",
+"ulica": "Herbu Oksza",
+"numer": "10"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Herbu Oksza",
+"numer": "10",
+"nazwa": "próg zwalniający"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9f5ed14fcd8c",
 "lokalizacje": [
 {
@@ -7574,10 +7569,26 @@
 "lat": 52.203729,
 "lon": 20.883983,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Herbu Oksza 8",
+"lat": 52.199883,
+"lon": 20.888049,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Herbu Oksza 10",
+"lat": 52.201287,
+"lon": 20.886564,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Herbu Oksza / Lubaszka"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -7586,7 +7597,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta o plany przebudowy progów zwalniających na ul. Herbu Oksza w związku z częstym omijaniem ich przez kierowców i zagrożeniem dla pieszych, w tym dzieci. Prosi o opinię dotyczącą ewentualnego wprowadzenia podniesionych wysepek lub dodatkowych progów.",
+"podsumowanie_odpowiedz": "Urząd informuje o zatwierdzeniu projektu stałej organizacji ruchu wprowadzającego strefę tempo 30 na osiedlu Szamoty, obejmującą m.in. ul. Herbu Oksza. Nie planuje się przebudowy istniejących progów zwalniających, gdyż nie są one uznawane za nieefektywne. Dodatkowo, planowane jest uruchomienie komunikacji autobusowej, co wyklucza budowę nowych progów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -7598,7 +7612,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-185",
-"updated": "2026-12-20T09:53:39",
+"updated": "2027-01-02T10:21:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-02_185.pdf/bce6e508-434c-4517-3acb-5269a8ce6f54?t=1789115589662",
 "pdf_pismo_nazwa": "Z-2026-09-02_185.pdf",
@@ -7615,19 +7629,20 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nPlac Czerwca 1976 r. nr 1. 02-495 Warszawa, tel. 22 443 60 60, faks 22 4436011\r\nursus.sekretariatQum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nWarszawa, 21 września 2026 r.\r\nUD-XI-WOR.0003.42.2026\r\n\r\nPan\r\n\r\nKrzysztof Daukszewicz\r\n\r\nRadny Dzielnicy Ursus\r\n\r\nmiasta stołecznego Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\nNU OŚ Ż A Dariusza Pastora\r\n== c) W JAG j (3) Przewodniczącego Rady Dzielnicy Ursus\r\nŻE: miasta stołecznego Warszawy\r\n\r\nDotyczy: Słupków na przejściu dla pieszych przez ul. Dyrekcyjną\r\nSzanowny Panie Radny,\r\n\r\nw odpowiedzi na zapytanie 185 z dnia 7.09.2026 r. uprzejmie informuję, że zgodnie z rozporządzeniem\r\nMinistra Infrastruktury z dnia 3 lipca 2003 r. odnośnie szczegółowych warunków technicznych dla\r\nznaków i sygnałów drogowych oraz urządzeń bezpieczeństwa ruchu drogowego i warunków ich\r\numieszczenia na drogach oznakowanie drogowe umieszczane jest wg konkretnych przepisów. Tak więc\r\nodległość tarczy znaku nie może być mniejsza niż 0,5 m od krawędzi jezdni i nie większa niż 2 m.\r\nNatomiast oznakowanie pionowe D-6 „przejście dla pieszych” musi być umieszczone w maksymalnej\r\nodległości 0,5 m od oznakowania poziomego P-10 zgodnie z w/w przepisami.\r\n\r\nW wyniku przeprowadzonej wizji w terenie ustalono, że pomiędzy wskazanym w zapytaniu znakiem D-\r\n6 oraz najbliższym słupkiem blokującym znajduje się przestrzeń 1,5 m, co wg przepisów nie utrudnia\r\nosobie poruszającej się na wózku inwalidzkim skorzystanie z przejścia dla pieszych. Nie ma więc\r\npotrzeby zmiany lokalizacji znaku.\r\n\r\nDodatkowo informuję, że zgodnie z informacjami uzyskanymi od Wydziału Ochrony Środowiska,\r\nznajdujący się przy przejściu dla pieszych krzew cisu zostanie przycięty.\r\n\r\nSprawę prowadzi: Łukasz Kozub, IkozubQum.warszawa.pl, telefon: 22 443 61 55, adres do\r\nkorespondencji: Pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, ADĘ: AE: PL- 46930-24837-AITDA-15,\r\nePUAP: /UMSTWarszawa/ SkrytkaE$P.\r\n\r\nZ wyrazami szacunku\r\n\r\nZASTĘPCA BUIMISTRZA\r\nDZIELNICY URSUS M.BT. WARSZAWY\r\n\r\nDo wiadomości:\r\nAN\r\n1. WOR",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Dyrekcyjna"
+"rodzaj": "skrzyżowanie",
+"ulica": "Dyrekcyjna",
+"ulica2": "Ogniowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6449e359369d",
 "lokalizacje": [
 {
-"nazwa": "Dyrekcyjna",
-"lat": 52.198429,
-"lon": 20.888652,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Dyrekcyjna / Ogniowa",
+"lat": 52.19748,
+"lon": 20.885815,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7639,7 +7654,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta o usunięcie blokujących przejście dla pieszych przez ul. Dyrekcyjną słupków oraz o korektę umiejscowienia znaku drogowego, który utrudnia przejście osobom na wózku inwalidzkim.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że zgodnie z przepisami odległość znaku od jezdni mieści się w obowiązujących normach, a przestrzeń 1,5 m między znakiem a słupkiem nie utrudnia korzystania z przejścia. Dodatkowo zapowiada przycięcie krzewu cisu przy przejściu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -7651,7 +7669,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-184",
-"updated": "2026-12-20T09:53:48",
+"updated": "2027-01-02T10:21:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-02_184.pdf/1edb0a66-b31d-c2ca-f18d-e9da8f7d4b80?t=1789129772887",
 "pdf_pismo_nazwa": "Z-2026-09-02_184.pdf",
@@ -7668,15 +7686,12 @@
 "tresc_odpowiedzi": "AD: GKfok A PLA, CZY, © beta\r\n\r\nSK an. wdye wia\r\n\r\nwf\r\nMU\r\n\r\npl. Czerwca 1976 r. nr 1, 02-495 Warszawa, tel. 22443 60 60, faks 22 443 60 11\r\nursus.sekretariatQOum.wdrszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\n© Zastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 21 września 2026 r.\r\n\r\nZnak sprawy: UD-XI-WOR.0003.41.2026\r\n\r\nPan\r\nKrzysztof Daukszewicz\r\nRadny Dzielnicy Ursus Miasta Stołecznego\r\n\r\nURZĄD MIASTA STOŁECZ! Warszawy\r\nSEKRETARI średni\r\nLA DZIEŁNICY URSUS za posrednictwem\r\n\r\nWpłynęło dnia ........1111 Pana Dariusza Pastora\r\nIKE Przewodniczącego Rady\r\nDzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nZABZI\r\nza w miejscu\r\n\r\nDotyczy: odpowiedzi na zapytanie nr 184 Radnego Dzielnicy Ursus m.st. Warszawy.\r\n\r\nInformuję, że w odpowiedzi na pytania skierowane do Dyrektora Zespołu Żłobków m.st.\r\nWarszawy otrzymaliśmy następującą odpowiedź:\r\n\r\n„W odpowiedzi na pytania dotyczące Żłobka nr 26 przy ul. Wapowskiego 1 informuję, że\r\nroboty budowlane zostały zakończone, a obecnie trwają czynności odbiorowe związane z\r\nprzygotowaniem placówki do uruchomienia.\r\n\r\nPlacówka jest na końcowym etapie przygotowania do rozpoczęcia działalności. Uruchomienie\r\nrekrutacji do Żłobka nr 26 planowane jest jeszcze w tym roku. Szczegółowe informacje\r\ndotyczące rozpoczęcia rekrutacji zostaną przekazane po zakończeniu niezbędnych czynności\r\norganizacyjnych.\r\n\r\nO kolejnych etapach oraz terminie uruchomienia placówki będziemy informować na bieżąco.\"\r\n\r\nMISTRZA\r\n1] WARSZAWY\r\n\r\nZASTĘPCA BUŁ\r\nDZIELNICY URSUS M\r\n\r\nAma Ley/andowska",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Bernarda Wapowskiego"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Żłobek nr 26"
+"rodzaj": "adres",
+"ulica": "Wapowskiego",
+"numer": "26"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cc114acf37b7",
 "lokalizacje": [
 {
@@ -7684,14 +7699,7 @@
 "lat": 52.191192,
 "lon": 20.892301,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Żłobek nr 26",
-"lat": 52.191023,
-"lon": 20.891389,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7703,7 +7711,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta o obecny status Żłobka nr 26 przy ul. Wapowskiego, termin zakończenia remontu, odbioru i uruchomienia placówki oraz plany dotyczące rekrutacji na lata 2026-27 lub 2027-28.",
+"podsumowanie_odpowiedz": "Urząd informuje, że roboty budowlane zostały zakończone, a trwają czynności odbiorowe. Uruchomienie rekrutacji planowane jest jeszcze w 2026 roku. Szczegółowe informacje o terminie zostaną przekazane po zakończeniu czynności organizacyjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

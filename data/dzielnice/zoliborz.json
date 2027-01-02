@@ -3349,7 +3349,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-28",
 "slug": "jedrzejczyk-barbara-interpelacja-nr-477",
-"updated": "2026-12-20T09:51:56",
+"updated": "2027-01-02T10:20:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+477.2026.pdf/53f8fba8-ad62-0bc3-afe3-15c90dab7d20?t=1788871660639",
 "pdf_pismo_nazwa": "interpelacja+nr+477.2026.pdf",
@@ -3367,10 +3367,14 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Rafała Krajewskiego"
+"ulica": "Krajewskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Dymińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9b52d1598b36",
 "lokalizacje": [
 {
@@ -3378,7 +3382,14 @@
 "lat": 52.259354,
 "lon": 21.0013,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Dymińska",
+"lat": 52.261261,
+"lon": 20.997857,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3390,7 +3401,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Żoliborz pyta o przyjęte rozwiązania dotyczące nawierzchni i zagospodarowania przestrzeni po remoncie ul. Krajewskiego, gdzie po jednej stronie zastosowano kostkę brukową, a po drugiej asfalt. Zwraca uwagę na różnice w użytkowaniu przestrzeni, w tym parkowanie samochodów na asfalcie, i wnioskuje o rozważenie jednolitej nawierzchni z kostki brukowej po obu stronach.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że decyzja o zastosowaniu różnych nawierzchni wynikała z uwarunkowań technicznych i funkcjonalnych, w tym konieczności zachowania ciągłości ruchu kołowego po stronie asfaltowej. Obecnie nie planuje się zmiany nawierzchni asfaltowej na kostkę brukową, gdyż spełnia ona wymagania ruchu drogowego. W celu ograniczenia parkowania przewidziano oznakowanie i monitoring.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
