@@ -18917,15 +18917,938 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "wlochy",
+      "id": "zaleski-mateusz-interpelacja-nr-459",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Wszemirowska",
+            "lat": 52.20527,
+            "lon": 20.89684,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Uśmiech",
+            "lat": 52.204806,
+            "lon": 20.906904,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Wszemirowska",
+            "lat": 52.20527,
+            "lon": 20.89684,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Uśmiech",
+            "lat": 52.204806,
+            "lon": 20.906904,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Wszemirowska / Obywatelska",
+            "lat": 52.206324,
+            "lon": 20.894602,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Wszemirowska / Latarnika",
+            "lat": 52.205589,
+            "lon": 20.896401,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Uśmiech / Świerszcza",
+            "lat": 52.204039,
+            "lon": 20.907566,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "tarka-hanna-interpelacja-nr-458",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Składowa",
+            "lat": 52.206464,
+            "lon": 20.918053,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Składowa",
+            "lat": 52.206464,
+            "lon": 20.918053,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Składowa / Śląska",
+            "lat": 52.206162,
+            "lon": 20.917868,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Składowa / Drukarzy",
+            "lat": 52.207093,
+            "lon": 20.918301,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "tarka-hanna-interpelacja-nr-457",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Drukarzy",
+            "lat": 52.208998,
+            "lon": 20.924486,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Owalna",
+            "lat": 52.207431,
+            "lon": 20.922603,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Drukarzy",
+            "lat": 52.208998,
+            "lon": 20.924486,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Owalna",
+            "lat": 52.207431,
+            "lon": 20.922603,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Drukarzy / Składowa",
+            "lat": 52.207093,
+            "lon": 20.918301,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Owalna / Drukarzy",
+            "lat": 52.207698,
+            "lon": 20.920591,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "hausman-michal-interpelacja-nr-461",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Szybka",
+            "lat": 52.202269,
+            "lon": 20.943934,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Szybka",
+            "lat": 52.202269,
+            "lon": 20.943934,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Szybka / Równoległa",
+            "lat": 52.200445,
+            "lon": 20.945068,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Łopuszańska",
+            "lat": 52.193413,
+            "lon": 20.941575,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wilanow",
+      "id": "kosc-daniel-zapytanie-nr-415",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Franciszka Klimczaka 4",
+            "lat": 52.164505,
+            "lon": 21.081641,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Aleja Wilanowska",
+            "lat": 52.174892,
+            "lon": 21.044947,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Radna",
+            "lat": 52.2409,
+            "lon": 21.023921,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Wilanów",
+            "lat": 52.164609,
+            "lon": 21.082653,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wilanow",
+      "id": "kosc-daniel-zapytanie-nr-414",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Franciszka Klimczaka 4",
+            "lat": 52.164505,
+            "lon": 21.081641,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Franciszka Klimczaka 2",
+            "lat": 52.164609,
+            "lon": 21.082653,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Aleja Wilanowska",
+            "lat": 52.174892,
+            "lon": 21.044947,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Radna",
+            "lat": 52.2409,
+            "lon": 21.023921,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wilanow",
+      "id": "kosc-daniel-interpelacja-nr-413",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Franciszka Klimczaka 4",
+            "lat": 52.164505,
+            "lon": 21.081641,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Aleja Wilanowska",
+            "lat": 52.174892,
+            "lon": 21.044947,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rondo Legii Warszawa",
+            "lat": 52.251758,
+            "lon": 20.937894,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Hektarowa",
+            "lat": 52.170796,
+            "lon": 21.107347,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Wilanów",
+            "lat": 52.164609,
+            "lon": 21.082653,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "nierozpoznane",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "wilanow",
+      "id": "kosc-daniel-interpelacja-nr-412",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Bruzdowa",
+            "lat": 52.161496,
+            "lon": 21.124858,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Bruzdowa / Calowa",
+            "lat": 52.142899,
+            "lon": 21.145145,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Bruzdowa / Gratyny",
+            "lat": 52.14738,
+            "lon": 21.136134,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wilanow",
+      "id": "kosc-daniel-interpelacja-nr-411",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Tuzinowa",
+            "lat": 52.185912,
+            "lon": 21.097086,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Tuzinowa",
+            "lat": 52.185912,
+            "lon": 21.097086,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "sowinska-karolina-interpelacja-nr-605",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Dom Kultur",
+            "lat": 52.252886,
+            "lon": 21.041728,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "sowinska-karolina-interpelacja-nr-604",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Królowej Bony",
+            "lat": 52.198905,
+            "lon": 20.859426,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Królowej Bony",
+            "lat": 52.198905,
+            "lon": 20.859426,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Królowej Bony / Orłów Piastowskich",
+            "lat": 52.199129,
+            "lon": 20.867076,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Królowej Bony / Przemysława II",
+            "lat": 52.198838,
+            "lon": 20.863626,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "daukszewicz-krzysztof-zapytanie-nr-195",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Giserska",
+            "lat": 52.202046,
+            "lon": 20.882741,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Herbu Oksza",
+            "lat": 52.203729,
+            "lon": 20.883983,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Tadeusza Hennela",
+            "lat": 52.200696,
+            "lon": 20.891698,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Giserska",
+            "lat": 52.202046,
+            "lon": 20.882741,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Giserska / Herbu Oksza",
+            "lat": 52.202407,
+            "lon": 20.885093,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "daukszewicz-krzysztof-zapytanie-nr-194",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa nr 409",
+            "lat": 52.202349,
+            "lon": 20.888791,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa nr 409",
+            "lat": 52.202349,
+            "lon": 20.888791,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "targowek",
+      "id": "zielinski-norbert-interpelacja-nr-774",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Remontowa",
+            "lat": 52.281882,
+            "lon": 21.066945,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Remontowa",
+            "lat": 52.281882,
+            "lon": 21.066945,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "targowek",
+      "id": "krasa-edyta-interpelacja-nr-775",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Ludwika Kondratowicza 20",
+            "lat": 52.291007,
+            "lon": 21.04922,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Targowa",
+            "lat": 52.251692,
+            "lon": 21.038682,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rondo Legii Warszawa",
+            "lat": 52.251758,
+            "lon": 20.937894,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Świętego Wincentego 87",
+            "lat": 52.288119,
+            "lon": 21.047283,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "targowek",
+      "id": "borczynska-marta-interpelacja-nr-776",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Aleksandra Kowalskiego",
+            "lat": 52.297272,
+            "lon": 21.050435,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Aleksandra Kowalskiego",
+            "lat": 52.297272,
+            "lon": 21.050435,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ochota",
+      "id": "gawrys-lukasz-interpelacja-nr-469",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Park Pięciu Sióstr",
+            "lat": 52.216794,
+            "lon": 20.966177,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Skatepark",
+            "lat": 52.210439,
+            "lon": 20.891067,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "niedzialek-adam-interpelacja-nr-1034",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Bemowo",
+            "lat": 52.238728,
+            "lon": 20.91406,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "niedzialek-adam-interpelacja-nr-1033",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "niedzialek-adam-interpelacja-nr-1032",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Górczewska / Powstańców Śląskich",
+            "lat": 52.238959,
+            "lon": 20.912944,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Górczewska / Powstańców Śląskich",
+            "lat": 52.238959,
+            "lon": 20.912944,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 679,
-      "prompt_tokens": 1179873,
-      "completion_tokens": 78325,
-      "cached_tokens": 122044
+      "chat_requests": 719,
+      "prompt_tokens": 1240325,
+      "completion_tokens": 82840,
+      "cached_tokens": 129736
     }
   }
 }

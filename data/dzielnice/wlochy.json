@@ -3200,7 +3200,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-20",
 "slug": "hausman-michal-interpelacja-nr-461",
-"updated": "2026-12-20T09:28:20",
+"updated": "2027-01-02T10:13:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+461.pdf/92b1db67-4d5f-c0ce-f59e-bcb8c10ead63?t=1789715810597",
 "pdf_pismo_nazwa": "BIP+461.pdf",
@@ -3219,9 +3219,23 @@
 {
 "rodzaj": "ulica",
 "ulica": "Szybka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Szybka",
+"ulica2": "Instalatorów"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Szybka",
+"ulica2": "Równoległa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Łopuszańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fd36b2842c39",
 "lokalizacje": [
 {
@@ -3229,10 +3243,26 @@
 "lat": 52.202269,
 "lon": 20.943934,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Szybka / Równoległa",
+"lat": 52.200445,
+"lon": 20.945068,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Łopuszańska",
+"lat": 52.193413,
+"lon": 20.941575,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Szybka / Instalatorów"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -3241,7 +3271,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o możliwość fizycznego zabezpieczenia nieutwardzonego fragmentu ul. Szybkiej w rejonie nowego ronda, aby uniemożliwić wjazd pojazdów, oraz o podjęcie działań porządkowych, interwencji Straży Miejskiej i Policji oraz uprzątnięcie zalegających odpadów.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że wskazany teren został wygrodzony w sposób uniemożliwiający wjazd pojazdów, z zachowaniem przejścia dla pieszych i przejazdu dla rowerów. Sprzątanie terenu zostało zlecone. Realizacja inwestycji drogowej planowana jest na wiosnę 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3309,7 +3342,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "zaleski-mateusz-interpelacja-nr-459",
-"updated": "2026-12-20T09:24:02",
+"updated": "2027-01-02T10:12:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+459.pdf/f738b418-49a0-9264-8d90-b75da080e186?t=1789377239777",
 "pdf_pismo_nazwa": "BIP+459.pdf",
@@ -3332,9 +3365,24 @@
 {
 "rodzaj": "ulica",
 "ulica": "Uśmiech"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wszemirowska",
+"ulica2": "Obywatelska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wszemirowska",
+"ulica2": "Latarnika"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Uśmiech",
+"ulica2": "Świerszcza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a90dd08ccc66",
 "lokalizacje": [
 {
@@ -3342,14 +3390,35 @@
 "lat": 52.20527,
 "lon": 20.89684,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Uśmiech",
 "lat": 52.204806,
 "lon": 20.906904,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wszemirowska / Obywatelska",
+"lat": 52.206324,
+"lon": 20.894602,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wszemirowska / Latarnika",
+"lat": 52.205589,
+"lon": 20.896401,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Uśmiech / Świerszcza",
+"lat": 52.204039,
+"lon": 20.907566,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3361,7 +3430,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o podjęcie działań dotyczących wymiany nawierzchni chodników przy ul. Wszemirowskiej oraz ul. Uśmiech na wskazanych odcinkach ze względu na zły stan techniczny, który obniża komfort i bezpieczeństwo pieszych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że po ocenie stanu technicznego uwzględniono w planach remontowych wymianę nawierzchni chodników na obu wskazanych odcinkach. Prace zaplanowano do końca 2026 roku, pod warunkiem posiadania odpowiednich środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3373,7 +3445,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "tarka-hanna-interpelacja-nr-458",
-"updated": "2026-12-20T09:24:08",
+"updated": "2027-01-02T10:12:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+458.pdf/5a33729b-6df1-3f54-6f10-b15ed97a8dc9?t=1789377109747",
 "pdf_pismo_nazwa": "BIP+458.pdf",
@@ -3387,9 +3459,19 @@
 {
 "rodzaj": "ulica",
 "ulica": "Składowa"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Składowa",
+"ulica2": "Śląska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Składowa",
+"ulica2": "Drukarzy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b7deec61686d",
 "lokalizacje": [
 {
@@ -3397,7 +3479,21 @@
 "lat": 52.206464,
 "lon": 20.918053,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Składowa / Śląska",
+"lat": 52.206162,
+"lon": 20.917868,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Składowa / Drukarzy",
+"lat": 52.207093,
+"lon": 20.918301,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3409,7 +3505,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Włochy pyta o możliwość zainstalowania lampy oświetleniowej na ulicy Składowej pomiędzy ulicami Śląską a Drukarzy, wskazując na brak oświetlenia na tym odcinku i związane z tym zagrożenie dla mieszkańców.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3421,7 +3520,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "tarka-hanna-interpelacja-nr-457",
-"updated": "2026-12-20T09:24:20",
+"updated": "2027-01-02T10:12:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+457.pdf/d9166083-3b06-5f2b-0901-d31fe3e20c86?t=1789377005970",
 "pdf_pismo_nazwa": "BIP+457.pdf",
@@ -3444,9 +3543,24 @@
 {
 "rodzaj": "ulica",
 "ulica": "Owalna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Drukarzy",
+"ulica2": "Składowa"
+},
+{
+"rodzaj": "adres",
+"ulica": "Drukarzy",
+"numer": "325"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Owalna",
+"ulica2": "Drukarzy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "97cceac55391",
 "lokalizacje": [
 {
@@ -3454,14 +3568,28 @@
 "lat": 52.208998,
 "lon": 20.924486,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Owalna",
 "lat": 52.207431,
 "lon": 20.922603,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Drukarzy / Składowa",
+"lat": 52.207093,
+"lon": 20.918301,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Owalna / Drukarzy",
+"lat": 52.207698,
+"lon": 20.920591,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3473,7 +3601,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Włochy pyta o termin wymiany nawierzchni chodników na ulicach Drukarzy (odcinek Składowa – Cegielniana, 325 m) i Owalnej (odcinek Drukarzy – Cz. Kłosia, 100 m), wskazując na zniszczone i nierówne płyty utrudniające mieszkańcom poruszanie się oraz tworzące kałuże podczas deszczu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy informuje, że prace remontowe wymiany nawierzchni chodników na wskazanych odcinkach zostały uwzględnione w planach remontowych i zostaną przeprowadzone do końca 2026 roku, pod warunkiem posiadania wystarczających środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

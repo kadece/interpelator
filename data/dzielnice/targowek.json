@@ -5764,7 +5764,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "borczynska-marta-interpelacja-nr-776",
-"updated": "2026-12-20T09:29:01",
+"updated": "2027-01-02T10:14:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_776_wersja_dost%C4%99pna.pdf/4cf815d8-780c-2d2b-b678-4c80de8383ec?t=1789021742377",
 "pdf_pismo_nazwa": "inter_nr_776_wersja_dostępna.pdf",
@@ -5782,10 +5782,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Aleksandra Kowalskiego"
+"ulica": "Kowalskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0d69a1f37662",
 "lokalizacje": [
 {
@@ -5793,7 +5793,7 @@
 "lat": 52.297272,
 "lon": 21.050435,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5805,7 +5805,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o podjęcie działań w celu oczyszczenia chodnika przy ul. Kowalskiego, który zarasta chwastami i krzakami. Do pisma dołączono zdjęcie dokumentujące stan.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek informuje, że uporządkowanie pasa drogowego ul. Kowalskiego zaplanowano na październik 2026 roku w ramach akcji jesiennego sprzątania ulic. Dodatkowo przypomina, że utrzymanie chodników bezpośrednio przylegających do posesji leży po stronie właścicieli lub władających posesjami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5817,7 +5820,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "krasa-edyta-interpelacja-nr-775",
-"updated": "2026-12-20T09:27:15",
+"updated": "2027-01-02T10:13:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_775_wersja_dost%C4%99pna.pdf/ee02a4be-f16d-80cd-0000-7d0a2e474dc5?t=1789021707721",
 "pdf_pismo_nazwa": "inter_nr_775_wersja_dostępna.pdf",
@@ -5835,42 +5838,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "09"
+"ulica": "św. Wincentego",
+"numer": "87"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "29a448ad48cc",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
+"nazwa": "Świętego Wincentego 87",
+"lat": 52.288119,
+"lon": 21.047283,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5882,7 +5862,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o uprzątnięcie zalegających odpadów przy ulicy św. Wincentego 87, które stanowią zagrożenie pożarowe i sanitarne.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5894,7 +5877,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "zielinski-norbert-interpelacja-nr-774",
-"updated": "2026-12-20T09:23:38",
+"updated": "2027-01-02T10:13:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_774_wersja_dost%C4%99pna.pdf/1f4d1836-6be0-c43b-9829-6aacc42b9ae5?t=1789021652671",
 "pdf_pismo_nazwa": "inter_nr_774_wersja_dostępna.pdf",
@@ -5915,7 +5898,7 @@
 "ulica": "Remontowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4c422fe95eda",
 "lokalizacje": [
 {
@@ -5923,7 +5906,7 @@
 "lat": 52.281882,
 "lon": 21.066945,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5937,7 +5920,10 @@
 "obszary": [
 "Praga-Północ",
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o uporządkowanie terenu ul. Remontowej na Zaciszu, gdzie regularnie gromadzą się zalegające śmieci. Wnioskuje o montaż monitoringu miejskiego oraz częstsze kontrole patrolowe Straży Miejskiej lub Policji.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że usunięcie zanieczyszczeń w pasie drogowym ul. Remontowej zostanie wykonane do końca września 2026 r. Wydział Infrastruktury zwróci się do Straży Miejskiej oraz Policji o objęcie rejonu szczególnym nadzorem prewencyjnym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

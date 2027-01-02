@@ -3025,7 +3025,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-28",
 "slug": "gawrys-lukasz-interpelacja-nr-469",
-"updated": "2026-12-20T09:28:30",
+"updated": "2027-01-02T10:14:05+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/650176/469+-+BIP.pdf/fdc8fdb7-fa44-c41f-eeee-60ff0a03be95?t=1788944155705",
 "pdf_pismo_nazwa": "469+-+BIP.pdf",
@@ -3043,18 +3043,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Park Pięciu Sióstr"
+"nazwa": "Skatepark w parku Pięciu Sióstr"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5ab78cbc64e5",
 "lokalizacje": [
 {
-"nazwa": "Park Pięciu Sióstr",
-"lat": 52.216794,
-"lon": 20.966177,
+"nazwa": "Skatepark",
+"lat": 52.210439,
+"lon": 20.891067,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3062,11 +3062,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota"
+"Włochy"
 ],
 "obszary": [
-"Ochota"
-]
+"Włochy"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ochota wnioskuje o podjęcie działań mających na celu naprawę oświetlenia skateparku w parku Pięciu Sióstr oraz zabezpieczenie naprawionej instalacji przed dewastacją, która uniemożliwia jej funkcjonowanie od wiosny.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Ochota informuje, że awarie oświetlenia wynikają z powtarzających się aktów wandalizmu. Podejmowana jest kolejna próba naprawy, a wraz z wykonawcami i projektantami branży elektrycznej poszukiwane są skuteczne metody zabezpieczenia oświetlenia przed dewastacją.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
