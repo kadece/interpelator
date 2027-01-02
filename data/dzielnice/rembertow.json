@@ -951,7 +951,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "skok-marta-interpelacja-nr-142",
-"updated": "2026-12-20T11:01:54",
+"updated": "2027-01-02T10:45:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/142.M.Skok+%28142-1%29_wcag.pdf/a41a2ccd-6403-0022-aceb-029d7b89639a?t=1787130875390",
 "pdf_pismo_nazwa": "142.M.Skok+(142-1)_wcag.pdf",
@@ -969,22 +969,56 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Rembertów"
+"ulica": "Aleja gen. Antoniego Chruściela \"Montera\"",
+"numer": "28",
+"nazwa": "Biblioteka Publiczna Dzielnicy Rembertów"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Aleja gen. Antoniego Chruściela \"Montera\"",
+"numer": "28",
+"nazwa": "Dom Kultury „Rembertów\""
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Aleja gen. Antoniego Chruściela \"Montera\"",
+"numer": "28",
+"nazwa": "Dom Kultury Wygoda"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1c969f336491",
 "lokalizacje": [
 {
-"nazwa": "Urząd Dzielnicy Rembertów",
-"lat": 52.2589,
-"lon": 21.16184,
+"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
+"lat": 52.259001,
+"lon": 21.161876,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Dom Kultury \"Rembertów\"",
+"lat": 52.254241,
+"lon": 21.163253,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Dom Kultury Wygoda",
+"lat": 52.24866,
+"lon": 21.127546,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Rembertów"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -992,7 +1026,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o zakres działalności kulturalno-imprezowej Biblioteki Publicznej Dzielnicy Rembertów, w tym o zgodność jej działań ze statutem, oraz o porównanie jej działalności z zadaniami Wydziału Kultury Urzędu Dzielnicy Rembertów. Interesuje ją zatrudnienie w obu jednostkach, liczba i koszty zorganizowanych wydarzeń oraz podział kompetencji między nimi.",
+"podsumowanie_odpowiedz": "W Wydziale Kultury i Promocji zatrudnionych jest 4 etaty (2 obsadzone, 1 nieobsadzony, 1 na stanowisku naczelnika). Biblioteka zatrudnia 14 osób na stanowiskach bibliotekarskich, które realizują także zadania kulturalno-imprezowe. Wydział Kultury zorganizował od stycznia do sierpnia 2026 r. 10 wydarzeń o łącznym koszcie 755 860 zł. Biblioteka zorganizowała 30 wydarzeń o łącznym koszcie 30 500 zł. Wydarzenia Wydziału Kultury dotyczyły głównie uroczystości historycznych, a Biblioteki — spotkań autorskich, warsztatów i koncertów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

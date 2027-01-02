@@ -5002,7 +5002,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-17",
 "slug": "bartosik-michal-interpelacja-nr-583",
-"updated": "2026-12-20T10:57:53",
+"updated": "2027-01-02T10:43:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/583.pdf/cb40367d-8657-80c8-4290-c2baf977bc0d?t=1788254437198",
 "pdf_pismo_nazwa": "583.pdf",
@@ -5021,18 +5021,19 @@
 {
 "rodzaj": "skrzyzowanie",
 "ulica": "Puławska",
-"ulica2": "Karmazynowa"
+"ulica2": "Karczunkowska",
+"nazwa": "Karmazynowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "12ebca2f42d9",
 "lokalizacje": [
 {
-"nazwa": "Puławska / Karmazynowa",
-"lat": 52.111287,
-"lon": 21.018598,
+"nazwa": "Puławska / Karczunkowska",
+"lat": 52.111281,
+"lon": 21.018366,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5044,7 +5045,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o sprawdzenie działania i poziomu głośności sygnalizacji akustycznej dla osób niewidomych i słabowidzących na skrzyżowaniu ul. Puławskiej, Karczunkowskiej i Karmazynowej, wskazując na uciążliwość dźwięku w godzinach nocnych. Pyta także, czy urządzenia posiadają funkcję automatycznego dostosowania natężenia dźwięku do pory dnia lub poziomu hałasu otoczenia.",
+"podsumowanie_odpowiedz": "Zespół Obsługi Rady Dzielnicy Ursynów przekazał pismo do Wydziału Organizacyjnego Dzielnicy Ursynów w celu zajęcia stanowiska i udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5056,7 +5060,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "bartosik-michal-interpelacja-nr-582",
-"updated": "2026-12-20T10:58:03",
+"updated": "2027-01-02T10:43:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/64622380/582.pdf/e2b665d8-b377-7d75-d4c2-e444ea24166e?t=1787035384860",
 "pdf_pismo_nazwa": "582.pdf",
@@ -5072,7 +5076,7 @@
 "ulica": "Karmazynowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3015f1057ee0",
 "lokalizacje": [
 {
@@ -5080,7 +5084,7 @@
 "lat": 52.111679,
 "lon": 21.021746,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5092,7 +5096,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny powstawania zastoisk wodnych na ul. Karmazynowej po opadach deszczu oraz o możliwość wykonania prac odwadniających. Interesuje go, czy problem wynika z ukształtowania terenu, niedrożności systemu odwodnienia czy braku infrastruktury, a także o ewentualne rozwiązania doraźne do czasu realizacji prac inwestycyjnych.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy Ursynów informuje, że problem z odwodnieniem ul. Karmazynowej został zdiagnozowany. Planowane są prace modernizacyjne systemu odwodnienia, których realizacja przewidziana jest w najbliższym okresie. Do czasu ich zakończenia prowadzone będą prace utrzymaniowe, w tym udrożnienie istniejących wpustów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5104,7 +5111,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "bartosik-michal-interpelacja-nr-581",
-"updated": "2026-12-20T10:58:13",
+"updated": "2027-01-02T10:43:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/64622380/581.pdf/4e436d79-28b6-1a03-986a-606c1564803f?t=1787035335203",
 "pdf_pismo_nazwa": "581.pdf",
@@ -5125,7 +5132,7 @@
 "ulica": "Głuszca"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "857994124dc5",
 "lokalizacje": [
 {
@@ -5133,7 +5140,7 @@
 "lat": 52.130882,
 "lon": 21.015365,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5145,7 +5152,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o możliwość ustawienia ławek lub innych elementów małej architektury przy ul. Głuszca, wskazując na brak miejsc do odpoczynku, szczególnie dla seniorów. Prosi o analizę lokalizacji i wskazanie, czy realizacja jest możliwa w ramach bieżących środków dzielnicy.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że planowane jest ustawienie 3 nowych ławek przy ul. Głuszca w IV kwartale 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5157,7 +5167,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "bartosik-michal-interpelacja-nr-580",
-"updated": "2026-12-20T10:58:25",
+"updated": "2027-01-02T10:43:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/64622380/580.pdf/13e2f577-2e59-8f87-1329-3caf7b72a01b?t=1787035331968",
 "pdf_pismo_nazwa": "580.pdf",
@@ -5178,15 +5188,17 @@
 "ulica": "Transportowców"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Ludwinowska"
+"rodzaj": "skrzyzowanie",
+"ulica": "Transportowców",
+"ulica2": "Ludwinowska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Głuszca"
+"rodzaj": "skrzyzowanie",
+"ulica": "Transportowców",
+"ulica2": "Głuszca"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "341284745c2b",
 "lokalizacje": [
 {
@@ -5194,21 +5206,21 @@
 "lat": 52.133583,
 "lon": 21.016161,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Ludwinowska",
-"lat": 52.13409,
-"lon": 21.011592,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Transportowców / Ludwinowska",
+"lat": 52.132798,
+"lon": 21.016186,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Głuszca",
-"lat": 52.130882,
-"lon": 21.015365,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Transportowców / Głuszca",
+"lat": 52.13062,
+"lon": 21.01586,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5220,7 +5232,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość uporządkowania parkowania przy ul. Transportowców na odcinku od ul. Ludwinowskiej do ul. Głuszca, wskazując na nieuporządkowany sposób parkowania i sugerując wyznaczenie miejsc postojowych lub określenie strony ulicy, po której parkowanie byłoby dozwolone.",
+"podsumowanie_odpowiedz": "Urząd informuje, że w odpowiedzi na wnioski mieszkańców opracowywany jest projekt stałej organizacji ruchu mający na celu uporządkowanie parkowania i uniemożliwienie postoju pojazdów na chodniku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5232,7 +5247,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-04",
 "slug": "bartosik-michal-interpelacja-nr-579",
-"updated": "2026-12-20T10:58:52",
+"updated": "2027-01-02T10:43:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/64622380/579.pdf/12d2656c-8f42-8e06-3eb5-40d717fd1c99?t=1787035307166",
 "pdf_pismo_nazwa": "579.pdf",
@@ -5249,66 +5264,64 @@
 "tresc_odpowiedzi": "URZĄD MIASTA STOŁECZNEGO WARSZAWY\r\n[7 DZIELNICY URSYNÓW\r\n\r\n, ZESPÓŁ OBSŁUGI RADY\r\n\r\nq i p DLA DZIELNICY URSYNÓW\r\n\r\n% > Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy?* 2026 -09- 04 -126-\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01. faks 22.444 UĄ\r\nursynow.sekretariatQOum.warszawa.pl, um.warszawo.pl. ursynow.um.warszawa.pl\r\n\r\n| Noc EO AGATA\r\n\r\nIE. ażacs podpis\r\nWarszawa, 4 września 2026\r\n\r\n$Numer z rejestru pism wew\r\n\r\nWOOOWDOCWW\r\n\r\nPan\r\nMichał Bartosik\r\nRadny Dzielnicy Ursynów\r\n\r\nSzanowny Panie Radny\r\n\r\nW załączeniu przekazuję odpowiedź Stołecznego Centrum Bezpieczeństwa na interpelację nr 579\r\ndotyczącą słyszalności syren w okolicy ul. Kłobuckiej.\r\n\r\nZ wyrazami szacunku\r\n\r\n\n\nkd Urząd Miasta Stołecznego Warszawy\r\n\r\n+ Stołeczne Centrum Bezpieczeństwa\r\n\r\nul. Młynarska 43/45, 01-170 Warszawa, tel. 22 443 11 20.faks 224431122\r\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\r\nSekretariat. CBQum.warszawa.pl, um.warszawa.pl\r\n\r\nWarszawa, 2 września 2026\r\n\r\nCB-WVIl.5520.4.2026.MRA\r\n\r\nPan\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nDotyczy: słyszalności syren w okolicy ul. Ktobuckiej\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nW odpowiedzi na interpelację nr 579 Pana Michata Bartosika Radnego Dzielnicy Ursynów z dnia\r\n22.07.2026 r. uprzejmie informuję, iż w Warszawie funkcjonuje miejski system alarmowania\r\n\r\ni ostrzegania oraz wojewódzki system alarmowania, który jest utrzymywany i uruchamiany przez\r\nMazowiecki Urząd Wojewódzki.\r\n\r\nNajbliżej ulicy Kłobuckiej znajdują się 2 syreny wojewódzkie (ul. Kłobucka 5 i ul. Łączyny 8). natomiast\r\nsyreny miejskie na ul. Cybisa 1 i ul. Tanecznej 54/58.\r\n\r\nSłyszalność sygnałów dźwiękowych jest uzależniona od wielu czynników, takich jak hałas z otoczenia,\r\nwarunki pogodowe oraz od miejsca odsłuchu i może się zdarzyć, że pomimo sprawności urządzeń\r\nemitujących, sygnał nie jest dobrze słyszalny. Ze względu na ograniczone możliwości dotarcia sygnałów\r\ndźwiękowych do obiektów i budynków (dźwiękoszczelne okna, intensywna zabudowa, wysokie\r\nbudynki itp.), system alarmowania i ostrzegania jest uzupełniony poprzez inne alternatywne sposoby\r\nkomunikacji z mieszkańcami. Urząd m.st. Warszawy korzysta w tym celu z Regionalnego Systemu\r\nOstrzegania RSO (https://www.gov.pl/web/mswia/regionalny-system-ostrzegania ) oraz\r\nWarszawskiego Systemu Powiadomień (https://powiadomienia.um.warszawa.pl/start ). Komunikaty\r\n\r\ni ostrzeżenia są przesyłane poprzez aplikacje dostępne bezpłatnie na telefony komórkowe i SMS-y. W\r\nprzypadku poważnych zagrożeń dla mieszkańców, komunikaty są również przesyłane w systemie Alert\r\nRCB za pomocą SMS-ów oraz publikowane w mediach (internet, radio i telewizja). Informacje mogą być\r\ntakże rozgłaszane lokalnie z użyciem przenośnych środków powiadamiania (radiowozy, megafony).\r\n\r\nSposoby komunikacji są ciągle rozwijane, aby zapewnić dotarcie komunikatów i ostrzeżeń dojak\r\nnajwiększej liczby mieszkańców. Planowane jest wprowadzenie na szczeblu krajowym dodatkowych\r\naplikacji i technologii, dzięki którym sygnały alarmowe oraz komunikaty o zagrożeniu będą\r\nautomatycznie wyświetlane na ekranach telefonów znajdujących się w zagrożonym obszarze.\r\nWprowadzenie nowych rozwiązań będzie podane do publicznej wiadomości w ramach działań\r\npromocyjnych.\r\n\r\nBadania słyszalności są przeprowadzane podczas ćwiczeń i treningów głośnego uruchamiania syren\r\nalarmowych, przynajmniej 2 razy w roku. Raporty ze słyszalności przesłane po zakończeniu alarmu oraz\r\nzgłoszenia mieszkańców poprzez centrum kontaktu Warszawa 19115 są brane pod uwagę przy\r\nwybieraniu lokalizacji kolejnych urządzeń.\r\n\n\nPodczas tegorocznych ćwiczeń, które odbyły się 21.07.2026 r. z dzielnicy Ursynów otrzymaliśmy\r\n9 zgłoszeń o braku słyszalności syren alarmowych.\r\n\r\nMiejski system alarmowania jest sukcesywnie rozbudowywany. W dzielnicy Ursynów jest obecnie\r\nzamontowanych 13 miejskich syren alarmowych, a 2 kolejne są w planach instalacji na (ul. Taborowa\r\ni ul. Zaruby).\r\n\r\nMapę lokalizacji miejskich syren alarmowych oraz informację o obszarach niewystarczającej\r\nsłyszalności sygnałów alarmowych można znaleźć na stronie Urzędu m.st. Warszawy pod adresem:\r\n\r\nmapa.um.warszawa.pl/mapaApp1/mapa?service=mapa\r\n\r\nZgłoszenie o sprawdzenie sprawności urządzeń przy ul. Kłobuckiej 5 i Łączyny 8 przekażemy do\r\nMazowieckiego Urzędu Wojewódzkiego.]\r\n\r\nOsoba do kontaktu: Małgorzata Radkowska-Stupnicka, mradkowskaQ©um.warszawa.pl.\r\n\r\ntel: 22-443-34-26, adres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-506897-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nPaweł Superczyński\r\nZastępca Dyrektora Biura\r\n\r\nStołeczne Centrum Bezpieczeństwa\r\n2 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "22"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Kłobucka"
 },
 {
 "rodzaj": "adres",
 "ulica": "Kłobucka",
-"numer": "23b"
+"numer": "23B"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Pieskowa Skała"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Gawota"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Poloneza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "357fe4a31604",
 "lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Kłobucka",
 "lat": 52.164298,
 "lon": 20.992257,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Kłobucka 23b",
+"nazwa": "Kłobucka 23B",
 "lat": 52.168174,
 "lon": 20.993315,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Pieskowa Skała",
+"lat": 52.162243,
+"lon": 20.996381,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Gawota",
+"lat": 52.137924,
+"lon": 21.012172,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Poloneza",
+"lat": 52.147677,
+"lon": 21.006883,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5320,7 +5333,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o skuteczność działania syren alarmowych na terenie Zielonego Ursynowa, w szczególności w rejonie ulic Kłobuckiej, Pieskowa Skała, Poloneza i Gawota. Interesuje go lokalizacja i zasięg syren, wyniki analizy słyszalności po ćwiczeniach z 21 lipca 2026 roku oraz plany modernizacji lub montażu dodatkowych urządzeń. Pyta także o uwzględnienie specyfiki nowej zabudowy przy ocenie zasięgu.",
+"podsumowanie_odpowiedz": "Stołeczne Centrum Bezpieczeństwa przekazuje, że w okolicy ul. Kłobuckiej znajdują się 2 syreny wojewódzkie i 2 miejskie. Słyszalność zależy od wielu czynników, dlatego system uzupełniany jest o alternatywne metody powiadamiania (aplikacje, SMS-y, Alert RCB). Podczas ćwiczeń z 21 lipca 2026 roku otrzymano 9 zgłoszeń o braku słyszalności. Obecnie w Ursynowie działa 13 miejskich syren, a 2 kolejne są planowane. Mapa lokalizacji i obszarów niewystarczającej słyszalności dostępna jest na stronie Urzędu m.st. Warszawy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5332,7 +5348,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "bartosik-michal-interpelacja-nr-578",
-"updated": "2026-12-20T10:59:11",
+"updated": "2027-01-02T10:44:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/64622380/578.pdf/e7fe9370-b565-3974-c04e-317f663c81c0?t=1787035302592",
 "pdf_pismo_nazwa": "578.pdf",
@@ -5351,9 +5367,28 @@
 {
 "rodzaj": "ulica",
 "ulica": "Cymbalistów"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Cymbalistów",
+"ulica2": "Puławska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Cymbalistów",
+"ulica2": "ks. Kazimierza Czarkowskiego"
+},
+{
+"rodzaj": "adres",
+"ulica": "Cymbalistów",
+"numer": "Lidl"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Katarynki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cc64c81ee2db",
 "lokalizacje": [
 {
@@ -5361,7 +5396,21 @@
 "lat": 52.10836,
 "lon": 21.0154,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Cymbalistów / Puławska",
+"lat": 52.108674,
+"lon": 21.018428,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Katarynki",
+"lat": 52.105413,
+"lon": 21.01356,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5373,7 +5422,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny status zobowiązań firmy AmRest dotyczących budowy chodnika wzdłuż ul. Cymbalistów, zakres i termin realizacji prac oraz przyczyny opóźnienia. Interesuje się także możliwością nałożenia zobowiązań na nowego inwestora po północnej stronie ulicy oraz przyczynami realizacji chodnika przy ul. Katarynki zamiast przy ul. Cymbalistów.",
+"podsumowanie_odpowiedz": "Umowa z inwestorem dotycząca przebudowy ul. Cymbalistów nie została zawarta, dlatego nie istnieją obecnie zobowiązania do realizacji chodnika. Postępowanie nadzoru budowlanego dotyczące nielegalnego zjazdu na nieruchomość inwestora ogranicza dalsze procedowanie. Chodnik przy ul. Katarynki powstał w ramach remontu istniejącej infrastruktury, a budowa nowego chodnika przy ul. Cymbalistów wymaga szerszego zakresu prac i analiz. Nowy inwestor po północnej stronie ulicy nie złożył jeszcze wniosku o umowę, co uniemożliwia nałożenie zobowiązań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5385,7 +5437,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "bartosik-michal-interpelacja-nr-576",
-"updated": "2026-12-20T10:59:50",
+"updated": "2027-01-02T10:44:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/62544777/576+Interpelacja+M+Bartosik0001.pdf/cb1d8947-1bb8-34a9-49b7-5aebd8a4313a?t=1790758324746",
 "pdf_pismo_nazwa": "576+Interpelacja+M+Bartosik0001.pdf",
@@ -5402,20 +5454,66 @@
 "tresc_odpowiedzi": "LoR_\r\n\r\nSó\r\n\r\n%e Zastępca Burmistrza Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa. tel. 22 443 71 15, faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl. ursynow.um.warszawa.pl\r\n\r\nZnak sprawy: UD-XII-ZOR.0003.117.2026.AKU Warszawa, dn.25sierpnia 2026 r.\r\na UD>M > Mi p. j\r\nGO WARSZAWY -\r\nTZS EDOW Pan Łukasz Puchalski\r\nLA ESEÓŁ ICY URSYNÓW Dyrektor Zarządu Dróg Miejskich\r\n|»)\r\n\r\n- -1I26- ul. Chmielna 120\r\n2026 -08- 25 00-801 Warszawa\r\n\r\nPe tel. (22) 5589 177\r\n\r\nzał. sęssaocó8i\r\nqzkU ze złożoną interpelacją Radnego Dzielnicy Ursynów Pana Michała Bartosika zarejestrowaną\r\n\r\npod nr 576, w sprawie usunięcia nieprawidłowości i uzupełnienia prac przed odbiorem inwestycji na\r\nodcinku ul. Kłobuckiej od nr 10A do nr 18, zwracam się z prośbą o zajęcie stanowiska w sprawie\r\n\r\ni przesłanie odpowiedzi do tutejszej jednostki.\r\n\r\nW odpowiedzi prosimy o podanie numeru interpelacji: 576\r\n\r\nZ poważaniem,\r\n\r\nASTEDCĄ RLIBX\r\nZASTĘ! CAB\r\n\r\nOtrzymują:\r\n1. Adresat\r\n2. — Wydział Organizacyjny Dzielnicy Ursynów m. st. Warszawy\r\n3. Zespół Obsługi Rady Dzielnicy Ursynów m. st. Warszawy\r\n4. afa",
 "lok_wzmianki": [
 {
+"rodzaj": "ulica",
+"ulica": "Kłobucka"
+},
+{
 "rodzaj": "adres",
 "ulica": "Kłobucka",
-"numer": "10a"
+"numer": "10A"
+},
+{
+"rodzaj": "adres",
+"ulica": "Kłobucka",
+"numer": "18"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Taborowa",
+"nazwa": "przystanek Taborowa 02"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Taborowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8f1d7e595ae2",
 "lokalizacje": [
 {
-"nazwa": "Kłobucka 10a",
+"nazwa": "Kłobucka",
+"lat": 52.164298,
+"lon": 20.992257,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kłobucka 10A",
 "lat": 52.165589,
 "lon": 20.992766,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kłobucka 18",
+"lat": 52.167352,
+"lon": 20.994019,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Taborowa 02",
+"lat": 52.166992,
+"lon": 20.993098,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Taborowa",
+"lat": 52.165419,
+"lon": 20.995586,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5427,7 +5525,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o postęp w usuwaniu nieprawidłowości na odcinku ul. Kłobuckiej przed odbiorem inwestycji, w tym m.in. o usunięcie skrzynki energetycznej z ciągu pieszego, korektę nawierzchni peronu przystankowego Taborowa 02, analizę bezpieczeństwa dojść do peronu, sprawdzenie geometrii krawężników, stan nawierzchni jezdni, uzupełnienie zieleni oraz kondycję nowo posadzonych drzew.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu zajęcia stanowiska i udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

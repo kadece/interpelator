@@ -7002,7 +7002,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "interpelacja-nr-662",
-"updated": "2026-12-20T10:54:21",
+"updated": "2027-01-02T10:44:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/662_KSuchecki.pdf/a9d218c8-3547-3fc0-7186-a548649e0a42?t=1786962694516",
 "pdf_pismo_nazwa": "662_KSuchecki.pdf",
@@ -7020,18 +7020,30 @@
 {
 "rodzaj": "adres",
 "ulica": "Polna",
-"numer": "18"
+"numer": "18/20"
+},
+{
+"rodzaj": "adres",
+"ulica": "Polna",
+"numer": "10/14"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "14484181c850",
 "lokalizacje": [
 {
-"nazwa": "Polna 18",
+"nazwa": "Polna 18/20",
 "lat": 52.215974,
 "lon": 21.018322,
 "precyzja": "adres_przyblizony",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Polna 10/14",
+"lat": 52.21521,
+"lon": 21.019433,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7043,7 +7055,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście pyta o postęp prac dotyczących organizacji ruchu i zapewnienia przejezdności na podwórku przy ul. Polnej 18/20 i 10/14, w tym o termin zakończenia analizy zmian w organizacji ruchu oraz możliwości wprowadzenia zakazu zatrzymywania się w newralgicznych miejscach.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Śródmieście informuje, że Zakład Gospodarowania Nieruchomościami oczekuje na stanowisko Wspólnoty Mieszkaniowej Polna 10/14 w sprawie przystąpienia do programu parkowania dla mieszkańców. W przypadku zgody, planowane jest wprowadzenie organizacji ruchu i zakazu zatrzymywania się przy określonych budynkach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

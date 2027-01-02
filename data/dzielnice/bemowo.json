@@ -8686,7 +8686,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-10",
 "slug": "ojrzanowski-mikolaj-zapytanie-nr-1000",
-"updated": "2026-12-20T10:52:40",
+"updated": "2027-01-02T10:44:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Zapytanie+1000.pdf/97a2c183-031b-4eab-54f9-77a6bd8897a5?t=1787555949610",
 "pdf_pismo_nazwa": "Zapytanie+1000.pdf",
@@ -8701,16 +8701,38 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.74,
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nżę Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa,\r\nUD-I-WOR.0003.241.2026.MPE 2026 -09- 0 4\r\n\r\nOOOO\r\n\r\nURZĄD AD STOŁECZNEGO WARSZAWY Pan\r\n\r\nD DZIELNICY BEMOWO\r\n\r\nWpłynęło\r\n\r\nUŃWDZIAŁ OBSŁUGI RADY Mikołaj Ojrzanowski\r\nDLA DZIELNICY BEMOWO tl Kola IROMOLINK, Radny Dzielnicy Bemowo\r\n2026 -09- 07 a ( m.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPRĘEWODNICZĄCY RADY \"przewodniczącego Rady\r\nDZIELNICY BEMOWO M.ST. WARSZAVYJzielnicy Bemowo\r\n\r\nm.st. Warszawy\r\n\r\nJałosław Dąbrowski\r\n\r\nDotyczy: Zapytania nr 1000 2026 -09- 0 7\r\n\r\nzapytanie nr 1000 w sprawie połączeń Szybkich Kolei Miejskich na planowanym przystanku kolejowym\r\nw Dzielnicy Bemowo przesłałem do Zarządu Transportu Miejskiego w celu uzyskania informacji\r\n\r\nw przedmiotowej sprawie. Po otrzymaniu niezbędnych danych niezwłocznie udzielę Panu szczegółowej\r\nodpowiedzi.\r\n\r\nOsoba do kontaktu: Patryk Ślusarczyk, pslusarczykQum.warszawa.pl, telefon: 22 44 37 662,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13\r\n\r\nWójtowicz",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Jelonki",
+"numer": "Ulrychów",
+"nazwa": "Warszawa Jelonki Ulrychów"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "27b834114e66",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Ulrychów",
+"lat": 52.240331,
+"lon": 20.929865,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o planowane połączenia Szybkiej Kolei Miejskiej przez nowy przystanek kolejowy Warszawa Jelonki Ulrychów na Bemowie.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bemowo przekazał zapytanie do Zarządu Transportu Miejskiego i zobowiązał się udzielić odpowiedzi po otrzymaniu niezbędnych danych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -8722,7 +8744,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-09",
 "slug": "ojrzanowski-mikolaj-zapytanie-nr-999",
-"updated": "2026-12-20T10:52:29",
+"updated": "2027-01-02T10:44:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Zapytanie+999.pdf/079a9ecd-da56-ac19-034e-191330c97f8a?t=1787555705292",
 "pdf_pismo_nazwa": "Zapytanie+999.pdf",
@@ -8739,19 +8761,20 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\ntę Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa,\r\nUD-I-WOR.0003.240.2026.MPE 2026 -09- 0 4\r\nOOOO\r\nS WARSZAWY Pan\r\nCY BEMOWO i O » tak. adny Dzielnicy Bemowo\r\nPARZE (kolej (77 YU m.st. Warszawy\r\nza pośrednictwem\r\n\r\nWpłynęło | 2026 -09- 07 | -2\r\n\r\nPrzewodniczącego Rady\r\n„pzielnicy Bemowo\r\nm.st. Warszawy\r\n\r\nJarosław Dąbrbwski\r\n\r\nDotyczy: Zapytania nr 999 2026 -09- 0 7\r\n\r\nw odpowiedzi na zapytanie nr 999 w sprawie naziemnego przejścia dla pieszych przy stacji metra\r\nLazurowa informuję, że zgodnie z projektem stałej organizacji ruchu na ul. W. Doroszewskiego\r\nzaprojektowane są dwa przejścia dla pieszych.\r\n\r\nOsoba do kontaktu: Patryk Ślusarczyk, pslusarczykQum.warszawa.pl, telefon: 22 44 37 662,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/ SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Stacja metra Lazurowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Lazurowa",
+"ulica2": "Doroszewskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fb96e13d0547",
 "lokalizacje": [
 {
-"nazwa": "Stacja metra Lazurowa",
-"lat": 52.238541,
-"lon": 20.898284,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Lazurowa / Witolda Doroszewskiego",
+"lat": 52.237971,
+"lon": 20.896688,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8763,7 +8786,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o informację, czy planowane jest wykonanie naziemnego przejścia dla pieszych na wysokości ul. Doroszewskiego, stanowiącego dojście do stacji metra Lazurowa.",
+"podsumowanie_odpowiedz": "Zgodnie z projektem stałej organizacji ruchu na ul. W. Doroszewskiego zaprojektowane są dwa przejścia dla pieszych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8775,7 +8801,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-998",
-"updated": "2026-12-20T10:52:56",
+"updated": "2027-01-02T10:44:39+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+998.pdf/91580ce7-f6f6-046e-6269-e5335ac88c14?t=1787555401380",
 "pdf_pismo_nazwa": "Interpelacja+998.pdf",
@@ -8792,19 +8818,21 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQ©um.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nfe Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa,\r\nUD-I-WOR.0003.239.2026.MPE 2026 -09- 0 4\r\n\r\nOOOO\r\n\r\nURZĄD MIAS\r\nOWWYDZIAŁ OBSŁUGI RADY\r\nDLA DZIELNICY BEMÓW!\r\n\r\nRadny Dzielnicy Bemowo\r\n\r\ndz - Pan\r\nSTO ECZNEGO WĄĘSZAWY H ( kola d (LG LOLNKI Mikołaj Ojrzanowski\r\n\r\nwpłynęło\r\n\r\nm.st. Warszawy\r\nza pośrednictwem\r\n\r\n-N0- -2-\r\n2026 03 0 PRZĄWODNICZĄCY RADY Przewodniczącego Rady\r\n\r\nDZIELNICY BEMOWO M.ST. WARSZAVDzielnicy Bemowo\r\nm.st. Warszawy\r\n\r\nJarosłkiw Dąbrowski\r\n\r\nDotyczy: Interpelacji nr 998 2026 -\r\n\r\ninterpelację nr 998 w sprawie drogi serwisowej przy trasie S8 przesłałem do Generalnej Dyrekcji Dróg\r\nKrajowych i Autostrad Oddział W Warszawie w celu uzyskania informacji w przedmiotowej sprawie.\r\nPo otrzymaniu niezbędnych danych niezwłocznie udzielę Panu szczegółowej odpowiedzi.\r\n\r\nOsoba do kontaktu: Paweł Gochnio, pgochnioQum.warszawa.pl, telefon: 22 443 76 94\r\nWydział Inwestycji dla Dzielnicy Bemowo, bemowo.WIDQum.warszawa.pl\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13\r\n\r\nBURMISTRZA\r\n\r\n(WO M. ST. WA *SZAWY\r\n\r\naj | Wójtowicz",
 "lok_wzmianki": [
 {
+"rodzaj": "skrzyzowanie",
+"ulica": "Szeligowska",
+"ulica2": "S8"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Szeligowska"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Druga Strefa"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Szeligowska",
+"nazwa": "wiadukt"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e1ae8ede816a",
 "lokalizacje": [
 {
@@ -8812,21 +8840,7 @@
 "lat": 52.227183,
 "lon": 20.888973,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Druga Strefa",
-"lat": 52.186184,
-"lon": 21.005564,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8834,13 +8848,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów",
-"Śródmieście"
+"Bemowo"
 ],
 "obszary": [
-"Mokotów",
-"Śródmieście"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o możliwość postawienia luster na wjeździe na drogę serwisową trasy S8 przy wiadukcie ul. Szeligowskiej oraz o planowane przycięcie zarośli wokół zbiornika retencyjnego, które ograniczają widoczność.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bemowo przekazał interpelację do Generalnej Dyrekcji Dróg Krajowych i Autostrad Oddział w Warszawie. Po uzyskaniu odpowiedzi udzieli szczegółowej informacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

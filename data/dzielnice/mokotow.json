@@ -4100,7 +4100,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-24",
 "slug": "cichosz-michal-zapytanie-nr-93",
-"updated": "2026-12-20T10:56:12",
+"updated": "2027-01-02T10:44:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84707975/Z+93+2026-08-17.pdf/b47cd16e-2642-7b13-1d8a-4919f76da473?t=1787038770379",
 "pdf_pismo_nazwa": "Z+93+2026-08-17.pdf",
@@ -4117,19 +4117,20 @@
 "tresc_odpowiedzi": "ul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 02.22 443 64 03\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatAum.warszowa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nfe Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, /l| sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-IV-WOR.0003.107.2026.MKW\r\n(2.RHA.UD-IV-WIR)\r\n\r\nPan\r\n\r\nMichał Cichosz\r\n\r\nRadny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: zapytania nr 93\r\n\r\nW odpowiedzi na zapytanie w sprawie przejścia dla pieszych na skrzyżowaniu ul. Narbutta\r\n\r\nz ul. Św. Szczepana informuję, że realizacja projektu stałej organizacji ruchu, obejmującego\r\n\r\nm.in. wyznaczenie przejścia dla pieszych przez ulicę L. Narbutta przy ulicy św. Szczepana, jest\r\nprzewidziana po zawarciu nowej umowy na realizację elementów organizacji ruchu. Obecnie została\r\nwszczęta procedura wyłonienia wykonawcy robót. W związku z powyższym określenie terminu\r\nwyznaczenia przedmiotowego przejścia dla pieszych na dzień dzisiejszy nie jest możliwe.\r\n\r\nBURMISTRZA\r\n\r\nPiotr Sławiński\r\nZastępca Burmistrza\r\nelnicy Mokotów m.st. Warszawy\r\n\r\nU rząd re. 3. Wa rszawy |\r\nURZĄD DZIELNICY MOKOTÓW\r\n\r\nWYDZIAŁ OBSŁUG! RADY GZIELNICY MOKOTÓW |\r\n=\r\n\r\n| | 228-024 | |\r\n\r\nmz\r\n\r\nWPŁYNĘŁO DNIA",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Ludwika Narbutta"
+"rodzaj": "skrzyzowanie",
+"ulica": "Narbutta",
+"ulica2": "Świętego Szczepana"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7e9813609536",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Narbutta",
-"lat": 52.205046,
-"lon": 21.011187,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Ludwika Narbutta / Świętego Szczepana",
+"lat": 52.206606,
+"lon": 21.01768,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4141,7 +4142,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o termin realizacji przejścia dla pieszych na skrzyżowaniu ul. Narbutta z ul. Św. Szczepana, uznanego za zasadne przez Biuro Zarządzania Ruchem Drogowym, z uwagi na bezpieczeństwo uczniów pobliskiej szkoły.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że realizacja przejścia jest przewidziana po zawarciu nowej umowy na organizację ruchu, a obecnie trwa procedura wyboru wykonawcy. Dokładny termin nie został jeszcze określony.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

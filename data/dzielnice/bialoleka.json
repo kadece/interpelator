@@ -20631,7 +20631,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-09",
 "slug": "olszewska-mariola-interpelacja-nr-1350",
-"updated": "2026-12-20T10:52:07",
+"updated": "2027-01-02T10:44:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1350-interpelacja-skan.pdf/63c0269f-fe07-8f0f-100b-b3946e925b7b?t=1787582647964",
 "pdf_pismo_nazwa": "1350-interpelacja-skan.pdf",
@@ -20650,13 +20650,9 @@
 "rodzaj": "adres",
 "ulica": "Bohaterów",
 "numer": "41"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 110 im. Kazimierza Jeżewskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2e3ada6572b1",
 "lokalizacje": [
 {
@@ -20664,14 +20660,7 @@
 "lat": 52.340215,
 "lon": 20.993627,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Szkoła Podstawowa nr 110 im. Kazimierza Jeżewskiego",
-"lat": 52.34045,
-"lon": 20.993427,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20683,7 +20672,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o ponowne przeanalizowanie możliwości wykonania zadaszenia części dziedzińca Szkoły Podstawowej nr 110, proponując lekkie i nieinwazyjne rozwiązania, takie jak montaż żagla przeciwsłonecznego, które nie naruszyłyby gwarancji na modernizację strefy sportowej.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy podziela troskę o komfort użytkowania dziedzińca, jednak montaż zadaszenia lub żagla przeciwsłonecznego wymagałby trwałych punktów mocowania, co wiązałoby się z ryzykiem naruszenia warunków gwarancji. Przeprowadzono wizję lokalną i konsultacje z dyrekcją szkoły, a analiza możliwych rozwiązań trwa. Decyzja zostanie podjęta po zakończeniu ustaleń.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20985,7 +20977,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "olszewska-mariola-interpelacja-nr-1344",
-"updated": "2026-12-20T11:04:13",
+"updated": "2027-01-02T10:45:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1344-interpelacja-skan.pdf/032e4b1f-ec41-8305-0fd2-e79bf2a3e673?t=1786713344338",
 "pdf_pismo_nazwa": "1344-interpelacja-skan.pdf",
@@ -21007,21 +20999,82 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Poprawna",
-"ulica2": "Rozwojowa"
+"ulica": "Płochocińska",
+"ulica2": "Kobiałka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Płochocińska",
+"ulica2": "Szamocin"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Płochocińska",
+"ulica2": "Wilkowiecka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Płochocińska",
+"ulica2": "Cieślewskich"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Płochocińska",
+"ulica2": "Nowiny"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "99a07b983f10",
-"lokalizacje": [],
-"lokalizacja_problemy": [
-"brak skrzyżowania Poprawna / Rozwojowa"
+"lokalizacje": [
+{
+"nazwa": "Płochocińska / Kobiałka",
+"lat": 52.355734,
+"lon": 21.02847,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płochocińska / Szamocin",
+"lat": 52.34924,
+"lon": 21.029064,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płochocińska / Wilkowiecka",
+"lat": 52.345697,
+"lon": 21.028535,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płochocińska / Cieślewskich",
+"lat": 52.32806,
+"lon": 21.029205,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płochocińska / Nowiny",
+"lat": 52.334606,
+"lon": 21.029632,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+}
 ],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "nierozpoznane",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Białołęka"
+],
+"obszary": [
+"Białołęka"
+],
+"podsumowanie_pismo": "Radna Dzielnicy wnioskuje o podjęcie działań w zakresie kompleksowej przebudowy skrzyżowań ul. Płochocińskiej z ulicami Kobiałka, Szamocin, Wilkowiecka, Cieślewskich, Nowiny, Kukuczki i Długorzeczną, w tym budowę rond na wybranych skrzyżowaniach oraz bezpiecznych przejść dla pieszych z azylami. Wnioskuje również o uwzględnienie w planach rozwoju infrastruktury rowerowej, w tym zabezpieczenie terenu pod przyszłą drogę rowerową i zapewnienie jej ciągłości.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że budowa rond na wskazanych skrzyżowaniach wymagałaby pozyskania dodatkowych gruntów, często prywatnych, co wiąże się z ograniczeniami terenowymi i brakiem finansowania. Nie dysponuje obecnie koncepcjami przebudowy tych skrzyżowań. Planowana jest jedynie doraźna poprawa bezpieczeństwa na skrzyżowaniu ul. Szamocin z ul. Płochocińską, a docelowo trwa etap projektowy przebudowy tego skrzyżowania. W ramach inwestycji niedrogowej ATAL S.A. realizowany jest fragment ul. Płochocińskiej z budową przejść dla pieszych z azylami, w tym przy ul. Nowiny. Docelowa budowa ciągłej drogi rowerowej wymaga ujęcia w wieloletnich planach inwestycyjnych miasta i pozyskania dodatkowego terenu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
