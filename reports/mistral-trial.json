@@ -47457,7 +47457,7 @@
       }
     }
   ],
-  "status": "in_progress",
+  "status": "finished",
   "api": {
     "mistral-small-latest": {
       "chat_requests": 1952,
@@ -47465,5 +47465,12 @@
       "completion_tokens": 232995,
       "cached_tokens": 344704
     }
-  }
+  },
+  "attempted": 1000,
+  "outcomes": {
+    "complete": 972,
+    "incomplete: ValueError": 8,
+    "incomplete: RuntimeError": 20
+  },
+  "finished_utc": "2027-01-02T11:20:37.971408+00:00"
 }
