@@ -60,7 +60,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "grzeszak-jacek-interpelacja-nr-503",
-"updated": "2027-01-01T07:01:01",
+"updated": "2027-01-02T09:43:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/503+2026-12-21.pdf/91a531e7-6f32-06e9-e2c8-79d23cc230de?t=1797857055842",
 "pdf_pismo_nazwa": "503+2026-12-21.pdf",
@@ -73,15 +73,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Jurija Gagarina",
+"ulica": "Gagarina",
 "numer": "27"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Punkt Informacyjno-Konsultacyjny"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7485729abfe3",
 "lokalizacje": [
 {
@@ -89,14 +85,7 @@
 "lat": 52.206493,
 "lon": 21.03571,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Punkt Informacyjno-Konsultacyjny",
-"lat": 52.273165,
-"lon": 20.974717,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -104,13 +93,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów",
-"Żoliborz"
+"Mokotów"
 ],
 "obszary": [
-"Mokotów",
-"Żoliborz"
-]
+"Mokotów"
+],
+"podsumowanie_pismo": "Radny pyta o plany remontu Punktu Informacyjno-Konsultacyjnego przy ul. Gagarina 27, w tym o ewentualne dostosowanie lokalu do potrzeb osób z niepełnosprawnościami oraz możliwość zmiany lokalizacji na bardziej dostępny.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że remont lokalu nie jest obecnie planowany. Zmiana lokalizacji nie była rozważana.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -122,7 +112,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "grzeszak-jacek-interpelacja-nr-502",
-"updated": "2027-01-01T07:01:08",
+"updated": "2027-01-02T09:43:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/502+2026-12-21.pdf/63a122e8-ad83-e11b-23a3-c8d89c8c43d8?t=1797856151885",
 "pdf_pismo_nazwa": "502+2026-12-21.pdf",
@@ -139,7 +129,7 @@
 "ulica2": "Czerska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5f9b84e4f761",
 "lokalizacje": [
 {
@@ -147,7 +137,7 @@
 "lat": 52.202338,
 "lon": 21.045947,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -159,7 +149,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o plany przebudowy skrzyżowania ul. Chełmskiej i Czerskiej w celu wydłużenia kontraruchu rowerowego w relacji północ-południe, w stronę ul. Bobrowieckiej.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -171,7 +164,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "grzeszak-jacek-interpelacja-nr-501",
-"updated": "2027-01-01T07:01:15",
+"updated": "2027-01-02T09:43:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/501+2026-12-21.pdf/91d9dbb8-fc73-064c-88f8-03b28951035a?t=1797855875032",
 "pdf_pismo_nazwa": "501+2026-12-21.pdf",
@@ -188,7 +181,7 @@
 "numer": "227"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4e12cc1f8e7f",
 "lokalizacje": [
 {
@@ -196,7 +189,7 @@
 "lat": 52.22958,
 "lon": 21.032051,
 "precyzja": "adres_przyblizony",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -208,7 +201,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy planowane są nasadzenia zastępcze w rejonie budynku przy ul. Czerniakowskiej 227 oraz czy możliwe będzie zasadzenie drzew w pasie przy kolektorze.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy poinformował, że nasadzenia zastępcze nie są planowane w bezpośrednim sąsiedztwie budynku przy ul. Czerniakowskiej 227. Możliwe jest natomiast rozważenie nasadzeń w pasie przy kolektorze, co zostanie poddane analizie technicznej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -220,7 +216,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "grzeszak-jacek-zapytanie-nr-103",
-"updated": "2027-01-01T07:00:39",
+"updated": "2027-01-02T09:43:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/Z+103+2026-12-21.pdf/e125b36f-d187-8e9d-4bd3-e140dc1080ed?t=1797859781388",
 "pdf_pismo_nazwa": "Z+103+2026-12-21.pdf",
@@ -233,62 +229,63 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "21"
+"ulica": "Grottgera",
+"numer": "12a"
 },
 {
 "rodzaj": "adres",
 "ulica": "Zajączkowska",
 "numer": "3"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Belwederska"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "skwer im. Ks. J. Ziei"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Belwederska",
+"ulica2": "Grottgera"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ce772a64c090",
 "lokalizacje": [
 {
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
+"nazwa": "Artura Grottgera 12a",
+"lat": 52.205891,
+"lon": 21.029821,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Zajączkowska 3",
 "lat": 52.206316,
 "lon": 21.029658,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Belwederska",
+"lat": 52.206289,
+"lon": 21.031517,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Belwederska / Artura Grottgera",
+"lat": 52.205612,
+"lon": 21.031773,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: skwer im. Ks. J. Ziei"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -297,7 +294,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczynę zakończenia drogi pożarowej przy klatce VIII budynku Grottgera 12a oraz o plany zagospodarowania terenu wokół budynku, w tym budowę chodnika od klatki IX do ul. Belwederskiej.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na pismo.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -309,7 +309,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "grzeszak-jacek-zapytanie-nr-102",
-"updated": "2027-01-01T07:00:46",
+"updated": "2027-01-02T09:43:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/Z+102+2026-12-21.pdf/df8db1a5-6a5f-b85d-a3c0-53089d9828b5?t=1797857530964",
 "pdf_pismo_nazwa": "Z+102+2026-12-21.pdf",
@@ -321,19 +321,32 @@
 "tresc": "ul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 28,faks 22 3254589\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.worQum.warszawa.pl, um.warszawa.pl, mokotow.um.worszawa.pl\r\n\r\nt Przewodniczący Rady Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, ........l 2 026.-122.2. | NE\r\nZnak sprawy: UD-IV-WOR* C. OPAD... LĄ... . PZG\r\nPan\r\nRafał Miastowski\r\n\r\nBurmistrz Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nWydział Organizacyjny\r\n\r\ndla Dzielnicy Mokotów\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nradnej/radnego „JAA... GGREDZNER ER ZA\r\n\r\nOdpowiedź na zgłoszoną interpelację/zapytanie powinna być udzielona radnej/radnemu, zgodnie z\r\n\r\nprzepisami” nie później niż w terminie 14 dni od dnia otrzymania interpelacji/zapytania, tj. do\r\n\r\nMsOLsti nn\r\n\r\n| m PRZEWODNICZĄCY\r\nA Rady Dzielnicy M m.st, Warszawy\r\n\r\nHrebenne „o. POGPIS (ry (A WWI\r\n\r\nMichał Myóka\r\n\r\n) Art. 24 ust. 6 ustawy o samorządzie gminnym z dnia 8 marca 1990 r. (t.j. Dz. U. z 2026 r. poz. 662).\r\n\n\nPODPIS ZAUFANY\r\n\r\nJACEK JULIAN\r\nGRZESZAK\r\n\r\n18.12.2026 18:15:02 GMT+1\r\n\r\nDokument podpisany elektronicznie\r\npodpisem zaulenym\r\n\r\nZapytanie\r\n\r\nRadnego Jacka Grzeszaka\r\n\r\nW sprawie: Odwodnienia ul. Górskiej po remoncie.\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nZ niepokojem zobaczyłem zdjęcia przedstawiające rozległe kałuże na skrzyżowaniach ul.\r\nGórskiej i Tatrzańskiej oraz ul. Górskiej i Zbierskiej w miejscu tzw. „przejść\r\nsugerowanych”. Jako, że niedawno zakończyła się całościowa modernizacja ul. Górskiej\r\nbudzi to obawy mieszkańców, co do jakości wykonanych prac.\r\n\r\nW związku z powyższym zwracam się do Pana z następującymi pytaniami:\r\n\r\ne  Czyremontul. Górskiej jest już zakończoną inwestycją?\r\ne Zczego mogą wynikać rozległe kałuże na ww. skrzyżowaniach?\r\ne Czynaul. Górskiej zostało wykonane odpowiednie odwodnienie?\r\n\r\nZ poważaniem,",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Górska"
+"rodzaj": "skrzyzowanie",
+"ulica": "Górska",
+"ulica2": "Tatrzańska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Górska",
+"ulica2": "Zbierska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c5c3bde29cf2",
 "lokalizacje": [
 {
-"nazwa": "Górska",
-"lat": 52.203563,
-"lon": 21.03671,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Górska / Tatrzańska",
+"lat": 52.205405,
+"lon": 21.036397,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Górska / Zbierska",
+"lat": 52.202629,
+"lon": 21.036894,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -345,7 +358,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczyny powstawania rozległych kałuży na skrzyżowaniach ul. Górskiej z ul. Tatrzańską oraz ul. Zbierskiej, które pojawiły się po zakończonym remoncie tej ulicy. Interesuje go, czy remont jest już w pełni zakończony oraz czy odpowiednie odwodnienie zostało wykonane.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -357,7 +373,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "grzeszak-jacek-zapytanie-nr-101",
-"updated": "2027-01-01T07:00:53",
+"updated": "2027-01-02T09:43:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/Z+101+2026-12-21.pdf/a883c104-252d-57af-2d2f-5f2c820fe781?t=1797857314952",
 "pdf_pismo_nazwa": "Z+101+2026-12-21.pdf",
@@ -373,7 +389,7 @@
 "nazwa": "Park Sielecki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9af5ee008cbf",
 "lokalizacje": [
 {
@@ -381,7 +397,7 @@
 "lat": 52.199035,
 "lon": 21.04068,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -393,7 +409,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Mokotów pyta o brak oświetlenia w Parku Sieleckim, które utrudnia mieszkańcom korzystanie z parku po godzinie 15.00. Interesuje go przyczyna braku oświetlenia, możliwość technicznego montażu, wcześniejsze podejścia do tematu oraz ewentualne działania radnych w tej sprawie.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

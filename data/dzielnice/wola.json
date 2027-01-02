@@ -660,7 +660,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "grzelak-aleksandra-marta-interpelacja-nr-1082",
-"updated": "2027-01-01T07:02:04",
+"updated": "2027-01-02T09:44:09+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Interpelacja+1082+Radna+Aleksandra+Grzelak.pdf/7c7aaafe-32b2-ec78-6f32-fc4243d3f7ca?t=1797595500298",
 "pdf_pismo_nazwa": "Interpelacja+1082+Radna+Aleksandra+Grzelak.pdf",
@@ -672,23 +672,52 @@
 "tresc": "Odpowiedź na Interpelacja\r\n\r\nInterpelacja z dnia: 18.12.2026 08:54\r\nOdpowiedź z dnia: 18.12.2026 08:55\r\nAutor odpowiedzi: Aleksandra GRZELAK\r\n\r\nZwracam się z prośbą o podjęcie działań mających na celu poprawę bezpieczeństwa pieszych, w\r\nszczególności dzieci i osób poruszających się ze zwierzętami, korzystających z chodnika biegnącego wzdłuż\r\nparku Powstańców Warszawy oraz torów tramwajowych — na odcinku pomiędzy przystankami Reduta Wolska\r\ni Sowińskiego.\r\n\r\nProszę o rozważenie możliwości przedłużenia barierki oddzielającej chodnik od torów tramwajowych, które w\r\ntym miejscu przebiegają bezpośrednio w jego sąsiedztwie. Obecnie tory od chodnika oddziela jedynie wąski\r\npas zieleni, co może stwarzać zagrożenie dla bezpieczeństwa pieszych.\r\n\r\nNa dalszym odcinku torów, w kierunku Bemowa, pomiędzy przystankami Sowińskiego i Fort Wola, podobna\r\nbarierka została już zamontowana. Rozwiązanie to skutecznie oddziela torowisko od ciągu pieszego i poprawia\r\n\r\nbezpieczeństwo osób korzystających z chodnika.\r\n\r\nW związku z powyższym zwracam się z prośbą o analizę możliwości przedłużenia istniejącej bariery również na\r\nwskazanym odcinku.\r\n\r\n18.12.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
+"rodzaj": "ulica",
+"ulica": "Aleja Prymasa Tysiąclecia"
+},
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Aleja Prymasa Tysiąclecia",
+"ulica2": "ulica Reduta Wolska"
+},
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Aleja Prymasa Tysiąclecia",
+"ulica2": "ulica Sowińskiego"
+},
+{
 "rodzaj": "obiekt",
 "nazwa": "Park Powstańców Warszawy"
+},
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ba2a637311a1",
 "lokalizacje": [
+{
+"nazwa": "Aleja Prymasa Tysiąclecia / Wolska",
+"lat": 52.231018,
+"lon": 20.956791,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Park Powstańców Warszawy",
 "lat": 52.226701,
 "lon": 20.937954,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Aleja Prymasa Tysiąclecia / ulica Sowińskiego"
+],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -696,7 +725,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy zwraca się z prośbą o podjęcie działań mających na celu poprawę bezpieczeństwa pieszych, w szczególności dzieci i osób poruszających się ze zwierzętami, korzystających z chodnika biegnącego wzdłuż parku Powstańców Warszawy oraz torów tramwajowych na odcinku pomiędzy przystankami Reduta Wolska i Sowińskiego. Prosi o rozważenie możliwości przedłużenia barierki oddzielającej chodnik od torów tramwajowych, gdyż obecnie tory od chodnika oddziela jedynie wąski pas zieleni.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -708,7 +740,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-23",
 "slug": "grzelak-aleksandra-marta-interpelacja-nr-1081",
-"updated": "2027-01-01T07:02:11",
+"updated": "2027-01-02T09:44:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Interpelacja+1081+Radna+Aleksandra+Grzelak.pdf/44ec442b-f45f-9cdb-65d0-a528e75edb1f?t=1797595316576",
 "pdf_pismo_nazwa": "Interpelacja+1081+Radna+Aleksandra+Grzelak.pdf",
@@ -729,7 +761,7 @@
 "nazwa": "Park Powstańców Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "772e3997fbde",
 "lokalizacje": [
 {
@@ -737,7 +769,7 @@
 "lat": 52.226701,
 "lon": 20.937954,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -749,7 +781,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o podjęcie działań mających na celu poprawę oświetlenia parku Powstańców Warszawy, wskazując na słabe działanie części lamp oraz konieczność zwiększenia bezpieczeństwa użytkowników parku, zwłaszcza w godzinach wieczornych.",
+"podsumowanie_odpowiedz": "Burmistrz dzielnicy przekazał interpelację do Zarządu Zieleni m.st. Warszawy w celu zajęcia stanowiska w sprawie i poinformuje radną o otrzymanej odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -761,7 +796,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-1080",
-"updated": "2027-01-01T07:01:55",
+"updated": "2027-01-02T09:43:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Zapytanie+1080+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/3ab1e9a6-2f20-33bd-4556-6f101b773e77?t=1797595007281",
 "pdf_pismo_nazwa": "Zapytanie+1080+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -774,10 +809,16 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Srebrna",
+"numer": "12",
 "nazwa": "Muzeum Woli"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Srebrna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2245cb6817ba",
 "lokalizacje": [
 {
@@ -785,7 +826,14 @@
 "lat": 52.227884,
 "lon": 20.989738,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Srebrna",
+"lat": 52.227407,
+"lon": 20.989532,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -797,7 +845,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o termin, rodzaj nowej nawierzchni, wymianę ławek, źródło finansowania oraz ewentualną przebudowę okolicznych obszarów i konserwację fasady Muzeum Woli w związku z planowaną zmianą nawierzchni placyku przed budynkiem.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy informuje, że modernizacja placyku planowana jest na drugą połowę 2027 roku. Nowa nawierzchnia będzie betonowa z elementami kostki brukowej. Wymiana ławek nie jest przewidziana w ramach tej inwestycji. Koszty pokryje budżet dzielnicy. Przebudowa nielegalnego parkingu oraz konserwacja fasady nie są objęte planami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -809,7 +860,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "jankowski-karol-zapytanie-nr-1080",
-"updated": "2027-01-01T07:02:00",
+"updated": "2027-01-02T09:44:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Zapytanie+1080+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/3ab1e9a6-2f20-33bd-4556-6f101b773e77?t=1797595007281",
 "pdf_pismo_nazwa": "Zapytanie+1080+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -822,10 +873,16 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Srebrna",
+"numer": "12",
 "nazwa": "Muzeum Woli"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Srebrna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2245cb6817ba",
 "lokalizacje": [
 {
@@ -833,7 +890,14 @@
 "lat": 52.227884,
 "lon": 20.989738,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Srebrna",
+"lat": 52.227407,
+"lon": 20.989532,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -845,7 +909,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni wnioskują o informacje dotyczące planowanej zmiany nawierzchni placyku przed Muzeum Woli. Pytają o termin realizacji, rodzaj nowej nawierzchni, ewentualną wymianę ławek, źródło finansowania oraz zakres prac obejmujący okolicę muzeum, w tym nielegalny parking. Interesuje ich także możliwość konserwacji fasady budynku.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -857,7 +924,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "pruszczynska-agata-zapytanie-nr-1080",
-"updated": "2027-01-01T07:01:51",
+"updated": "2027-01-02T09:43:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Zapytanie+1080+Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/3ab1e9a6-2f20-33bd-4556-6f101b773e77?t=1797595007281",
 "pdf_pismo_nazwa": "Zapytanie+1080+Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -870,10 +937,16 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Srebrna",
+"numer": "12",
 "nazwa": "Muzeum Woli"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Srebrna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2245cb6817ba",
 "lokalizacje": [
 {
@@ -881,7 +954,14 @@
 "lat": 52.227884,
 "lon": 20.989738,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Srebrna",
+"lat": 52.227407,
+"lon": 20.989532,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -893,7 +973,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni pytają o termin, rodzaj nawierzchni, wymianę ławek, finansowanie modernizacji placyku przed Muzeum Woli oraz ewentualną przebudowę okolicznych obszarów i konserwację fasady budynku.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazuje sprawę do Wydziału Gospodarki Komunalnej i Ochrony Środowiska, który przygotowuje odpowiedź.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -905,7 +988,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-31",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-1079",
-"updated": "2027-01-01T07:04:14",
+"updated": "2027-01-02T09:44:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Interpelacja+1079+Radny+Jaros%C5%82aw+Lewandowski.pdf/b29fcbdc-ad93-ed92-8436-22994754df6c?t=1797594354515",
 "pdf_pismo_nazwa": "Interpelacja+1079+Radny+Jarosław+Lewandowski.pdf",
@@ -927,10 +1010,19 @@
 },
 {
 "rodzaj": "ulica",
+"ulica": "Grzybowska"
+},
+{
+"rodzaj": "ulica",
 "ulica": "Chłodna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Grzybowska",
+"ulica2": "Aleje Jerozolimskie"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "51450a6942d1",
 "lokalizacje": [
 {
@@ -938,26 +1030,40 @@
 "lat": 52.236642,
 "lon": 20.995666,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Grzybowska",
+"lat": 52.235592,
+"lon": 20.995537,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Chłodna",
 "lat": 52.236975,
 "lon": 20.988239,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Grzybowska / Aleje Jerozolimskie"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
+"Śródmieście",
 "Wola"
 ],
 "obszary": [
+"Śródmieście",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o natychmiastowe posprzątanie błota z ulicy Ciepłej od ulicy Grzybowskiej w kierunku ulicy Chłodnej, które powstało w wyniku prac budowlanych na ulicy Grzybowskiej i wywożone jest przez pojazdy na sąsiednie ulice.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy przekazał sprawę do spółki STRABAG sp. z o.o., która jest odpowiedzialna za utrzymanie porządku na terenie robót budowlanych, z prośbą o regularne usuwanie błota z jezdni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -969,7 +1075,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-1078",
-"updated": "2027-01-01T07:04:06",
+"updated": "2027-01-02T09:44:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Zapytanie+1078+Radny+Jaros%C5%82aw+Lewandowski%2C+Karol+Jankowski.pdf/f4cce5bc-ee72-9798-a0d0-a142c1533b48?t=1797594134070",
 "pdf_pismo_nazwa": "Zapytanie+1078+Radny+Jarosław+Lewandowski,+Karol+Jankowski.pdf",
@@ -986,19 +1092,37 @@
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\n\r\n%e Burmistrz Dzielnicy Wola Miasta Stołecznego Warszawy\r\nAleja „Solidarności” 90, 01-003 Warszawa, tel. 22 443 56 06\r\nwola.sekretariatQum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 29 grudnia 2026 r.\r\nZnak sprawy: UD-XVII-ZORIL.0003.213.2026\r\n\r\nPan\r\n\r\nKarol Jankowski\r\n\r\nJarosław Lewandowski\r\n\r\nRadni Dzielnicy Wola\r\n\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nZespołu Obsługi Rady Dzielnicy\r\ni Inicjatyw Lokalnych\r\n\r\nw/m\r\n\r\nW sprawie: zapytania Radnych nr 1078/213/2026\r\n\r\nW nawiązaniu do zapytania w sprawie awarii centralnego ogrzewania w budynkach przy ul. Piaskowej\r\n7, ul. Piaskowej 9 i ul. Piaskowej 11, w załączeniu przekazuję odpowiedź na powyższe udzieloną przez\r\nZakład Gospodarowania Nieruchomościami w Dzielnicy Wola m. st. Warszawy.\r\n\r\nZ wyrazami szacunku\r\n\r\nWojciech Lesiuk\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n29 grudnia 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałączniki:\r\n\r\n1. ZA.053.565.2026.MC z 23.12.2026 r.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Piaskowa"
+"rodzaj": "adres",
+"ulica": "Piaskowa",
+"numer": "7"
+},
+{
+"rodzaj": "adres",
+"ulica": "Piaskowa",
+"numer": "9"
+},
+{
+"rodzaj": "adres",
+"ulica": "Piaskowa",
+"numer": "11"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2cc08bd08594",
 "lokalizacje": [
 {
-"nazwa": "Piaskowa",
-"lat": 52.255082,
-"lon": 20.976489,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Piaskowa 7",
+"lat": 52.256253,
+"lon": 20.976831,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Piaskowa 9",
+"lat": 52.256158,
+"lon": 20.975949,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1010,7 +1134,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy administracja ZGN Wola zareagowała na ponad dobową awarię centralnego ogrzewania w trzech blokach przy ulicy Piaskowej oraz czy zapewniono mieszkańcom możliwość ogrzania się w czasie przerwy w dostawie ciepła. Pyta także o procedury postępowania w takich sytuacjach i dostępność grzejników elektrycznych.",
+"podsumowanie_odpowiedz": "ZGN Wola poinformował, że awaria została zareagowana zgodnie z procedurami, a mieszkańcom zapewniono możliwość ogrzania się. Procedury przewidują działania w przypadku długotrwałych awarii, jednak nie przekazano informacji o udostępnianiu grzejników elektrycznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -1022,7 +1149,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "jankowski-karol-zapytanie-nr-1078",
-"updated": "2027-01-01T07:04:42",
+"updated": "2027-01-02T09:44:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/93888699/Zapytanie+1078+Radny+Jaros%C5%82aw+Lewandowski%2C+Karol+Jankowski.pdf/f4cce5bc-ee72-9798-a0d0-a142c1533b48?t=1797594134070",
 "pdf_pismo_nazwa": "Zapytanie+1078+Radny+Jarosław+Lewandowski,+Karol+Jankowski.pdf",
@@ -1039,19 +1166,37 @@
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\n\r\n%e Burmistrz Dzielnicy Wola Miasta Stołecznego Warszawy\r\nAleja „Solidarności” 90, 01-003 Warszawa, tel. 22 443 56 06\r\nwola.sekretariatQum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 29 grudnia 2026 r.\r\nZnak sprawy: UD-XVII-ZORIL.0003.213.2026\r\n\r\nPan\r\n\r\nKarol Jankowski\r\n\r\nJarosław Lewandowski\r\n\r\nRadni Dzielnicy Wola\r\n\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nZespołu Obsługi Rady Dzielnicy\r\ni Inicjatyw Lokalnych\r\n\r\nw/m\r\n\r\nW sprawie: zapytania Radnych nr 1078/213/2026\r\n\r\nW nawiązaniu do zapytania w sprawie awarii centralnego ogrzewania w budynkach przy ul. Piaskowej\r\n7, ul. Piaskowej 9 i ul. Piaskowej 11, w załączeniu przekazuję odpowiedź na powyższe udzieloną przez\r\nZakład Gospodarowania Nieruchomościami w Dzielnicy Wola m. st. Warszawy.\r\n\r\nZ wyrazami szacunku\r\n\r\nWojciech Lesiuk\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n29 grudnia 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałączniki:\r\n\r\n1. ZA.053.565.2026.MC z 23.12.2026 r.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Piaskowa"
+"rodzaj": "adres",
+"ulica": "Piaskowa",
+"numer": "7"
+},
+{
+"rodzaj": "adres",
+"ulica": "Piaskowa",
+"numer": "9"
+},
+{
+"rodzaj": "adres",
+"ulica": "Piaskowa",
+"numer": "11"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2cc08bd08594",
 "lokalizacje": [
 {
-"nazwa": "Piaskowa",
-"lat": 52.255082,
-"lon": 20.976489,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Piaskowa 7",
+"lat": 52.256253,
+"lon": 20.976831,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Piaskowa 9",
+"lat": 52.256158,
+"lon": 20.975949,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1063,7 +1208,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy administracja ZGN Wola zareagowała na ponad dobową awarię centralnego ogrzewania w trzech blokach przy ulicy Piaskowej oraz czy zapewniono mieszkańcom możliwość ogrzania się w tym czasie. Pyta także o procedury awaryjne i dostępność grzejników elektrycznych.",
+"podsumowanie_odpowiedz": "ZGN Wola poinformował, że awaria została zgłoszona i objęta procedurami awaryjnymi, a mieszkańcom udostępniono grzejniki elektryczne. Szczegóły przekazano w załączonym piśmie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

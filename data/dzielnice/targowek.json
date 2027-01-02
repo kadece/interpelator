@@ -402,7 +402,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-860-1",
-"updated": "2027-01-01T07:02:18",
+"updated": "2027-01-02T09:44:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_860_wersja_dost%C4%99pna.pdf/7ddd0e51-2e1d-73fd-c0e3-672ac9f7fc86?t=1797516553544",
 "pdf_pismo_nazwa": "inter_nr_860_wersja_dostępna.pdf",
@@ -414,65 +414,31 @@
 "tresc": "Gi\r\n\r\n3 R Radny Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 8538,22 4438539\r\ntargowek.worQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 16 grudnia 2026 r.\r\nNorbert Zieliński\r\n\r\nPan\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy Targówek m.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nMichała Jamińskiego\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Targówek m.st. Warszawy\r\n\r\nINTERPELACJA\r\nDotyczy: Przywrócenie progów zwalniających oraz poprawy oznakowania skrzyżowań na ul. Spójni\r\n\r\nW związku z interwencją mieszkanki ul. Spójni zwracam się z prośbą o pilną informację oraz podjęcie\r\ndziałań dotyczących przywrócenia progów zwalniających na tej ulicy po zakończeniu przebudowy\r\n\r\nskrzyżowania ulic Gilarskiej i Samarytanki.\r\n\r\nNa czas prowadzonych robót budowlanych i tymczasowej zmiany organizacji ruchu progi zwalniające\r\nz ul. Spójni zostały usunięte. Ul. Spójni przebiega przez gęstą zabudowę mieszkaniową i bez fizycznych\r\nelementów uspokojenia ruchu stwarza to realne zagrożenie dla pieszych, w tym dzieci i osób starszych.\r\nMieszkanka zgłaszała już ten problem do Urzędu Dzielnicy, jednak poza jednorazowym kontaktem\r\n\r\ntelefonicznym sprawa nie doczekała się konkretnych działań.\r\n\r\nDodatkowo zwraca uwagę na niewystarczające oznakowanie skrzyżowań ulic dochodzących do ul.\r\nSpójni, co przy braku jasnych zasad pierwszeństwa prowadzi do niebezpiecznych sytuacji — zwłaszcza\r\n\r\nwśród kierowców nieznających okolicy.\r\n\r\nW związku z powyższym zwracam się z prośbą o podjęcie działań w celu ponownego montażu progów\r\nzwalniających na ul. Spójni, w tym uwzględnienie w docelowej organizacji ruchu rozwiązań\r\nzapewniających utrzymanie dotychczasowego poziomu bezpieczeństwa. Wystąpienie do właściwych\r\njednostek z wnioskiem o przeanalizowanie i uzupełnienie oznakowania skrzyżowań ulic dochodzących\r\n\r\ndo ul. Spójni, w celu jednoznacznego określenia zasad pierwszeństwa i poprawy bezpieczeństwa ruchu.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Spójni"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Prosta"
+"rodzaj": "skrzyzowanie",
+"ulica": "Gilarska",
+"ulica2": "Samarytanka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7e4861a96b7b",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Spójni",
 "lat": 52.283244,
 "lon": 21.06386,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Prosta",
-"lat": 52.231286,
-"lon": 20.988439,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Gilarska / Samarytanka",
+"lat": 52.279578,
+"lon": 21.054958,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -484,7 +450,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek pyta o przywrócenie progów zwalniających na ulicy Spójni po zakończeniu przebudowy skrzyżowania ulic Gilarskiej i Samarytanki oraz o poprawę oznakowania skrzyżowań ulic dochodzących do ul. Spójni, wskazując na zagrożenie dla pieszych i brak jasnych zasad pierwszeństwa.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Targówek przekazuje sprawę do Wydziału Dróg i Transportu m.st. Warszawy w celu rozpatrzenia wniosku o przywrócenie progów zwalniających oraz analizy oznakowania skrzyżowań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -496,7 +465,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-859",
-"updated": "2027-01-01T07:02:28",
+"updated": "2027-01-02T09:44:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_859_wersja_dost%C4%99pna.pdf/73e2d6c2-0904-ea50-f0c7-28cc78cdae80?t=1797515840066",
 "pdf_pismo_nazwa": "inter_nr_859_wersja_dostępna.pdf",
@@ -513,35 +482,43 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 22 grudnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.100.2026.MHA\r\nIdentyfikator dokumentu: 7563e/6086f44c00a1afa417e962e720\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 859.\r\n\r\nSzanowny Panie,\r\n\r\ndyrektor Zespołu Szkół z Oddziałami Integracyjnymi nr 41 przy ul. Bartniczej 2 ocenił, że konieczny jest\r\nmontaż dodatkowej furtki oraz wybudowanie łącznika chodnikowego od strony ul. P. Wysockiego -\r\njako dodatkowego wyjścia ewakuacyjnego.\r\n\r\nW związku z powyższym dyrektor podejmie się realizacji tego zadania.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 86 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n22 grudnia 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Piotra Wysockiego"
-},
-{
 "rodzaj": "adres",
 "ulica": "Bartnicza",
 "numer": "2"
 },
 {
+"rodzaj": "ulica",
+"ulica": "Wysockiego"
+},
+{
 "rodzaj": "obiekt",
+"ulica": "Bartnicza",
+"numer": "2",
+"nazwa": "Zespół Szkół Specjalnych nr 98"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Bartnicza",
+"numer": "2",
 "nazwa": "Zespół Szkół z Oddziałami Integracyjnymi nr 41"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "261cf1cbea0c",
 "lokalizacje": [
-{
-"nazwa": "Piotra Wysockiego",
-"lat": 52.287904,
-"lon": 21.020576,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Bartnicza 2",
 "lat": 52.286095,
 "lon": 21.023757,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Piotra Wysockiego",
+"lat": 52.287904,
+"lon": 21.020576,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -553,7 +530,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek zwraca się z interpelacją dotyczącą wykonania furtki oraz łącznika chodnikowego od strony ul. Wysockiego jako dodatkowego wyjścia ewakuacyjnego dla Zespołu Szkół Specjalnych nr 98 oraz Zespołu Szkół z Oddziałami Integracyjnymi nr 41 przy ul. Bartniczej 2. Propozycja ma na celu poprawę bezpieczeństwa ewakuacji uczniów, w tym osób z niepełnosprawnościami, oraz odciążenie głównego wejścia szkoły.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek informuje, że dyrektor Zespołu Szkół z Oddziałami Integracyjnymi nr 41 podejmie się realizacji montażu furtki i budowy łącznika chodnikowego od strony ul. Wysockiego. Zadanie prowadzone będzie przez Wydział Organizacji i Kadr dla Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -565,7 +545,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-28",
 "slug": "zielinski-norbert-interpelacja-nr-858",
-"updated": "2027-01-01T07:02:33",
+"updated": "2027-01-02T09:44:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_858_+wersja_dost%C4%99pna.pdf/bd1927ec-4db8-d234-7232-9c2148ae2897?t=1797515374245",
 "pdf_pismo_nazwa": "inter_nr_858_+wersja_dostępna.pdf",
@@ -578,42 +558,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
+"ulica": "św. Hieronima",
+"numer": "9"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2128f753b361",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
+"nazwa": "Świętego Hieronima 9",
+"lat": 52.295227,
+"lon": 21.021374,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -625,7 +582,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość budowy oświetlenia ulicznego z latarniami LED przy chodnikach na ulicy św. Hieronima, wskazując na zagrożenie bezpieczeństwa pieszych z powodu braku oświetlenia, szczególnie w okresie jesienno-zimowym.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

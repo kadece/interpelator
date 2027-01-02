@@ -123,7 +123,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "kosc-daniel-interpelacja-nr-442",
-"updated": "2027-01-01T07:01:44",
+"updated": "2027-01-02T09:43:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+442.pdf/91f2baee-7252-55c4-aae7-03f37d30132a?t=1797838393564",
 "pdf_pismo_nazwa": "Interpelacja+442.pdf",
@@ -136,10 +136,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Okrzeszyńska"
+"ulica": "Okrzeszyńskiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "74db4cd3201a",
 "lokalizacje": [
 {
@@ -147,7 +147,7 @@
 "lat": 52.150712,
 "lon": 21.136164,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -159,7 +159,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o stan ulicy Okrzeszyńskiej, która od 2016 roku nie jest utrzymywana przez Dzielnicę. Mieszkańcy wskazują na zły stan nawierzchni, problemy z dojazdem i obawy o funkcjonowanie służb ratunkowych. Pyta o wyniki analizy z 2022 roku dotyczącej uregulowania statusu ulicy oraz o podjęte dotychczas działania Dzielnicy.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że analiza z 2022 roku nie została zakończona. Dzielnica nie podjęła działań w zakresie uregulowania statusu ulicy ze względu na brak środków i konieczność współpracy z innymi jednostkami. Stan własności działek w pasie ulicy nie został jeszcze w pełni ustalony.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -171,7 +174,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-30",
 "slug": "kosc-daniel-interpelacja-nr-441",
-"updated": "2027-01-01T07:04:30",
+"updated": "2027-01-02T09:44:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+441.pdf/c7b1786b-0bf6-80b9-2ce5-f46922332a60?t=1797580072822",
 "pdf_pismo_nazwa": "Interpelacja+441.pdf",
@@ -188,34 +191,40 @@
 "tresc_odpowiedzi": "sj\r\n\r\n% Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n\r\nul. Franciszka Klimczaka 2. 02-797 Warszawa. tel. 22 443 50 02,22 443 50 03, faks 22 443 5004\r\nwilanow.sekretariatQum.warszawa.pl. um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 30 grudnia 2026 r.\r\n\r\nZnak sprawy: UD-XV-WOR.0003.41.2026\r\n\r\nIdentyfikator dokumentu: cżeb7fddc5184f6785924da952fe283f\r\n\r\nPan Daniel Kość\r\nRadny Dzielnicy Wilanów m.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 441 dot. posadzenia żywopłotu od strony Kanału Wolickiego przy\r\nplacu zabaw w rejonie ul. Klimczaka 16.\r\n\r\nSzanowny Panie,\r\n\r\nw odpowiedzi na ww. interpelację z 17 grudnia 2026 r. uprzejmie informuję, że wskazany teren jest\r\nuwzględniony do obsadzenia w ramach planowanych przyszłorocznych wiosennych prac związanych\r\nz wprowadzaniem nasadzeń na terenach zieleni administrowanych przez Dzielnicę Wilanów m.st.\r\nWarszawy.\r\n\r\nJednocześnie informuję, że do czasu dokonania powyższych nasadzeń nie planuje się przeprowadzenia\r\nprac związanych ze skarpą. Wskazywana w interpelacji śliskość jej powierzchni występuje okresowo,\r\nprzede wszystkim w następstwie niesprzyjających warunków atmosferycznych. Zjawisko to jest\r\ncharakterystyczne dla podobnych skarp i nachyleń terenu podczas niekorzystnych czynników\r\npogodowych, po ustaniu których śliskość jest znikoma.\r\n\r\nZ wyrazami szacunku\r\n\r\nMarek Kwiatkowski\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wilanów\r\n\r\n30 grudnia 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\n3.0 -12z, 2026\r\n\r\nWPŁYNĘŁO\r\n\r\nL.dZ. eaniasaa nA NOOO!",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
+"rodzaj": "adres",
+"ulica": "Klimczaka",
+"numer": "16"
 },
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "16"
+"rodzaj": "ulica",
+"ulica": "Klimczaka"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Kanał Wolicki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d16dbff82a9d",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Franciszka Klimczaka 16",
 "lat": 52.161999,
 "lon": 21.074411,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Franciszka Klimczaka",
+"lat": 52.162178,
+"lon": 21.077407,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Kanał Wolicki"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -224,7 +233,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta, czy Dzielnica posadzi żywopłot od strony Kanału Wolickiego na odcinku sąsiadującym z placem zabaw przy ul. Klimczaka 16. Prosi o informację, czy nasadzenia mogłyby zostać wykonane wiosną 2027 r., oraz jak do tego czasu zabezpieczona zostanie śliska skarpa.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy informuje, że wskazany teren jest uwzględniony do obsadzenia wiosną 2027 r. w ramach planowanych nasadzeń na terenach zieleni administrowanych przez Dzielnicę. Do czasu wykonania nasadzeń nie planuje się prac na skarpie, gdyż jej śliskość występuje okresowo i zanika po ustąpieniu niekorzystnych warunków pogodowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
