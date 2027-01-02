@@ -2860,7 +2860,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "szymanski-pawel-interpelacja-nr-401",
-"updated": "2026-12-20T11:45:00",
+"updated": "2027-01-02T11:00:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+401.pdf/a9e039f5-cc88-6395-d5b9-0b5160211a90?t=1784625311415",
 "pdf_pismo_nazwa": "Interpelacja+401.pdf",
@@ -2877,52 +2877,42 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22 443 50 03, faks 22 443 50 04\r\nwiłanow.sekretariatQum.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 28 lipca 2026 r.\r\n\r\nZnak sprawy: UD-XV-WOR.0003.78.2026.ACZ\r\n\r\nPan Paweł Szymański\r\n\r\nRadny Dzielnicy Wilanów\r\n\r\nDotyczy: interpelacji nr 401 w sprawie obumarłych drzew przy al. Rzeczypospolitej, ul. Jana IIl\r\nSobieskiego, al. Wilanowskiej oraz ul. Pałacowej\r\n\r\nW związku z Pana interpelacją w powyższej sprawie uprzejmie informuję, że wystąpiono do Tramwajów\r\nWarszawskich sp. z 0.0., o udzielenie informacji w zakresie posiadanych kompetencji, dotyczących Pana\r\nwystąpienia. Niezwłocznie po ich otrzymaniu, informacja o ich treści, zostanie przekazana Pan\r\n\r\nodrębnym pismem.\r\n\r\nArtur Buczyński\r\n\r\nURZĄD MIASTA STOLECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndła DZIELNICY WILANÓW\r\n\r\n03 -08- 2026\r\n\r\nWPŁYNĘŁO\r\nL. dz.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Aleja Rzeczypospolitej"
+"rodzaj": "skrzyzowanie",
+"ulica": "Rzeczypospolitej",
+"ulica2": "Jana III Sobieskiego"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Jana III Sobieskiego"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Aleja Wilanowska"
+"ulica": "Wilanowska"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Pałacowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9b82124a151d",
 "lokalizacje": [
 {
-"nazwa": "Aleja Rzeczypospolitej",
-"lat": 52.160917,
-"lon": 21.071417,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Jana III Sobieskiego",
-"lat": 52.185811,
-"lon": 21.051334,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Aleja Rzeczypospolitej / Jana III Sobieskiego",
+"lat": 52.169739,
+"lon": 21.067863,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Aleja Wilanowska",
 "lat": 52.174892,
 "lon": 21.044947,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Pałacowa",
 "lat": 52.145691,
 "lon": 21.08904,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2930,13 +2920,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów",
-"Wilanów"
+"Mokotów"
 ],
 "obszary": [
-"Mokotów",
-"Wilanów"
-]
+"Mokotów"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Wilanów pyta o stan zdrowotny niedawno posadzonych drzew przy al. Rzeczypospolitej, ul. Jana III Sobieskiego, al. Wilanowskiej oraz ul. Pałacowej, wskazując na objawy obumierania i niewystarczającej pielęgnacji, w tym brak podlewania w okresie upałów.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Wilanów poinformował, że wystąpiono do Tramwajów Warszawskich sp. z o.o. o udzielenie informacji dotyczących kompetencji w sprawie, a odpowiedź zostanie przekazana odrębnym pismem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

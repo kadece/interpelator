@@ -21891,7 +21891,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "grzelak-anna-magdalena-zapytanie-nr-800",
-"updated": "2026-12-20T11:49:59",
+"updated": "2027-01-02T11:02:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/zapytanie+800.pdf/aae3252e-e45e-ed7b-4adc-945b9d9ad4b0?t=1784122697269",
 "pdf_pismo_nazwa": "zapytanie+800.pdf",
@@ -21905,16 +21905,37 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.77,
 "tresc_odpowiedzi": "Warszawa, 23 lipca 2026 r.\nZnak sprawy: UD-XVII-ZORIL.0003.340.2026.FDO\nWpłynęło do ZORIL 24.07.2026\nPani\nAnna Grzelak\nRadna Dzielnicy Wola\nm.st. Warszawy\nza pośrednictwem\nZespołu Obsługi Rady Dzielnicy i Inicjatyw Lokalnych\nw / m\nW sprawie: zapytania Radnej nr 800/340/2026.\n\nW nawiązaniu do zapytania dotyczącego przebiegu prac nad remontem kamienicy przy ul. Grzybowskiej 47A, w załączeniu przekazuję odpowiedź na powyższe udzieloną przez Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola m.st.  Warszawy.\n\nBurmistrz Dzielnicy Wola\nm.st. Warszawy\nKrzysztof Strzałkowski\n\nZałącznik:\nPismo ZGN Wola nr DB.54.36.2026.MD z dnia 22 lipca 2026 r.",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Grzybowska",
+"numer": "47A"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6a81b2cdf51c",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Grzybowska 47A",
+"lat": 52.234336,
+"lon": 20.989592,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radna pyta o przyczyny przerwania prac remontowych w kamienicy przy ul. Grzybowskiej 47A oraz o harmonogram ich wznowienia.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola przekazał informację o postępach prac w załączonym piśmie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -21926,7 +21947,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-07",
 "slug": "grzelak-anna-magdalena-zapytanie-nr-799",
-"updated": "2026-12-20T11:50:07",
+"updated": "2027-01-02T11:02:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/zapytanie+799.pdf/c6389a43-c947-ae34-4bd8-8e150daad77a?t=1784122644105",
 "pdf_pismo_nazwa": "zapytanie+799.pdf",
@@ -21945,16 +21966,38 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.81,
 "tresc_odpowiedzi": "Warszawa, dn. 24.07.2026\nZnak sprawy: UD-XVII-WID-RD.0003.    106      .2026.BKO\n(UD-XVII-ZORIL.0003.339.2026.FDO)\nWpłynęło do ZORIL 27.07.2026\nPani Anna Grzelak\nRadna Dzielnicy Wola\nza pośrednictwem\nZespół Obsługi Rady\ni Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 799/339/2026 z dnia 15 lipca 2026 r. w sprawie remontu ulicy Grzybowskiej.\n\nInformuję, iż z uwagi na konieczność przekazania ww. interpelacji zgodnie z kompetencjami do Stołecznego Zarządu Rozbudowy Miasta, jako jednostki właściwej do zajęcia stanowiska w przedmiotowej sprawie, odpowiedź nie może zostać udzielona w ustawowym terminie.\nWobec powyższego, odpowiedź na interpelację zostanie udzielona niezwłocznie po uzyskaniu informacji z ww. jednostki.\n\nZastępca Burmistrza\nDzielnicy Wola m.st. Warszawy\n\nAdam Hać\n\nSprawę prowadzi: Bogumiła Kołecka, bkolecka@um.warszawa.pl, tel. 22 44 35 720,\nAdres do korespondencji: Wydział Infrastruktury Drogowej, ul. Żelazna 99, 01-017 Warszawa\n\nWarszawa, dnia 20.08.2026 r.\nZnak sprawy: UD-XVII-WID-RD.0003.106.2026.BKO\n(UD-XVII-ZORIL.0003.339.2026.FDO)\nZORIL wpłynęło 20.08.2026 r.\nPani Anna Grzelak\nRadna Dzielnicy Wola\nza pośrednictwem\nZespół Obsługi Rady\ni Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 799/339/2026 z dnia 15 lipca 2026 r. w sprawie remontu ulicy Grzybowskiej.\n\nZarząd Dzielnicy Wola w załączeniu przekazuje pismo Stołecznego Zarządu Rozbudowy Miasta, znak: SZRM-DOR-K.053.33.2026.ITE, będące odpowiedzią na interpelację nr 799/339/2026 w sprawie remontu ulicy Grzybowskiej.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY WOLA M.ST. WARSZAWY\n(-) Adam Hać\n\nSprawę prowadzi: Bogumiła Kołecka, bkolecka@um.warszawa.pl, tel. 22 44 35 635.\n\nWarszawa, 6 sierpnia 2026 r.\nZnak sprawy: DOR-K.053.33.2026.ITE\n\n          Pan\n          Adam Hać\n          Zastępca Burmistrza Dzielnicy Wola\n          m.st. Warszawy\n          Al. „Solidarności” 90\n          01-003 Warszawa\n\nW sprawie: zapytania nr 799/339/2026.\n\nSzanowny Panie Burmistrzu,\n\nodpowiadając na zapytanie nr 799/339/2026 z 15 lipca 2026 r., Pani Anny Grzelak, Radnej Dzielnicy Wola m.st. Warszawy, znak sprawy: UD-XVII-WID-RD.0003.106.2026.BKO (UD-XVII-WORIL.0003.339.2026.FDO) informuję, że roboty budowlane związane z rozbudową ul. Grzybowskiej prowadzone są obecnie od ul. Siedmiogrodzkiej w kierunku wschodnim. Na postęp realizacji prac wpływają przede wszystkim uwarunkowania związane z przebudową istniejącej infrastruktury podziemnej i ich koordynacja z gestorami poszczególnych sieci. Kolejność wykonywanych prac jest dostosowywana do wyznaczanych terminów przełączeń oraz zakresu przebudowy i zabezpieczania istniejącego uzbrojenia terenu.\nDodatkowym czynnikiem wpływającym na kolejność i postęp robót są odkrywane w toku realizacji inwestycji nierozpoznane elementy infrastruktury podziemnej, które nie były wykazane na mapach do celów projektowych, zatem ich przebudowa, aczkolwiek konieczna, nie jest objęta dokumentacją projektową, a także występowanie licznych pozostałości historycznych, w tym m.in. murów, fundamentów i kanałów technologicznych. Odkrycie takich obiektów musi być zgłaszane Stołecznemu Konserwatorowi Zabytków celem wdrożenia wymaganych procedur konserwatorskich związanych z ich oceną, dokumentacją i zabezpieczeniem.\nJednocześnie informuję, że na dzień sporządzenia niniejszej odpowiedzi Wykonawca realizujący rozbudowę ul. Grzybowskiej nie wystąpił z wnioskiem o wydłużenie terminu realizacji kontraktu.\n\nOsoba do kontaktu: Iwona Telakowska, Wydział Organizacyjny, Zespół Kancelaryjny, itelakowska@szrm.pl, telefon:  22 569-14-03, adres do korespondencji: ul. Senatorska 29/31, 00-099 Warszawa, ePUAP: /SZRM/SkrytkaESP, ADE:AE:PL-36247-28386-FCSEJ-19.\n\nZ poważaniem\n\nDo wiadomości:\nWydział Infrastruktury Drogowej dla Dzielnicy Wola m.st. Warszawy,\nul. Żelazna 99, 01-017 Warszawa",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Grzybowska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "31da43b03683",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Grzybowska",
+"lat": 52.235592,
+"lon": 20.995537,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście",
+"Wola"
+],
+"obszary": [
+"Śródmieście",
+"Wola"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o bieżący harmonogram prac remontowych ul. Grzybowskiej oraz ewentualne opóźnienia w pierwotnym planie i podjęte kroki zapobiegawcze.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazuje odpowiedź Stołecznego Zarządu Rozbudowy Miasta, informując, że prace prowadzone są od ul. Siedmiogrodzkiej w kierunku wschodnim. Postęp robót uzależniony jest od przebudowy infrastruktury podziemnej, koordynacji z gestorami sieci oraz odkrywanych nierozpoznanych elementów infrastruktury i pozostałości historycznych, wymagających procedur konserwatorskich. Wykonawca nie wystąpił o wydłużenie terminu realizacji kontraktu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -21966,7 +22009,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-07",
 "slug": "jankowski-karol-zapytanie-nr-798",
-"updated": "2026-12-20T11:49:48",
+"updated": "2027-01-02T11:01:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/zapytanie+798.pdf/d47eecb5-bbfb-930e-644b-b1fd6c87037b?t=1784122498402",
 "pdf_pismo_nazwa": "zapytanie+798.pdf",
@@ -21986,11 +22029,11 @@
 "tresc_odpowiedzi": "Warszawa, dnia 20.08.2026 r.\nZnak sprawy: UD-XVII-WID-RD.0003.107.2026.RMA\n(UD-XVII-WORIL.0003.338.2026.FDO)\nZORIL wpłynęło 20.082026 r.\nPan Karol Jankowski\nPan Jarosław Lewandowski\nRadni Dzielnicy Wola\nza pośrednictwem\nZespołu Obsługi Rady\ni Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 798/338/2026 z dnia 15 lipca 2026 r. w sprawie zapadnięcia nawierzchni jezdni ul. Deotymy.\n\nZarząd Dzielnicy Wola w załączeniu przekazuje pismo Zarządu Dróg Miejskich, znak: SKS.053.690.2026.MKW, będące odpowiedzią na interpelację nr 798/338/2026 w sprawie zapadnięcia nawierzchni jedni ul. Deotymy.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY WOLA M.ST. WARSZAWY\n(-) Adam Hać\n\nSprawę prowadzi: Bogumiła Kołecka, bkolecka@um.warszawa.pl, tel. 22 44 35 635.\n\nWarszawa,  TIME \\@ \"d MMMM yyyy\" 25 sierpnia 2026 r.\nZnak sprawy: SKS.053.690.2026.MKW\n\nPan\nKrzysztof Strzałkowski\nBurmistrz Dzielnicy Wola\nAl. Solidarności 90\n01-003 Warszawa\n\nW odpowiedzi na interpelację radnych Karola Jankowskiego i Jarosława Lewandowskiego z 15 lipca br. (przekazaną pismem o numerze UD-XVII-WID-RD.0003.107.2026.RMA z 27 lipca br. – data wpływu do ZDM 31 lipca br.) w sprawie zapadniętej nawierzchni jezdni ul. Deotymy, Zarząd Dróg Miejskich przekazuje poniższe informacje.\nZapadlisko powstało przy studni na kanale ogólnospławnym. Kontrola techniczna wykazała, że trójnik kamionkowy na przepadzie zewnętrznym studni jest pęknięty, co powodowało przedostawanie się wody do podbudowy jezdni i jej stopniowe osiadanie. Usterka została naprawiona przez ZDM 17 lipca br. Wymieniono trójnik kamionkowy przepadu, uzupełniono oraz zagęszczono podbudowę jezdni oraz wykonano tymczasowe odtworzenie nawierzchni z kostki brukowej do czasu ustabilizowania się podbudowy. Po ustabilizowaniu się podbudowy przystąpimy do przywrócenia nawierzchni asfaltowej.\n\nPodpisano elektronicznie\nMikołaj Pieńkos\nZastępca Dyrektora\nZarząd Dróg Miejskich\n\nDo wiadomości:\nIRD ZDM",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Deotymy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c23f3a8791b1",
 "lokalizacje": [
 {
@@ -21998,7 +22041,7 @@
 "lat": 52.24225,
 "lon": 20.948468,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22010,7 +22053,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przyczynę zapadliska w jezdni przy ul. Deotymy, ocenę jego głębokości, ryzyko dalszych uszkodzeń, planowane badania oraz termin naprawy nawierzchni.",
+"podsumowanie_odpowiedz": "Zapadlisko powstało z powodu pękniętego trójnika kamionkowego na kanale ogólnospławnym, co spowodowało wypłukiwanie podbudowy. Usterka została naprawiona 17 lipca, a nawierzchnia tymczasowo odtworzona z kostki brukowej. Po ustabilizowaniu podbudowy planowane jest przywrócenie nawierzchni asfaltowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -22022,7 +22068,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-07",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-798",
-"updated": "2026-12-20T11:49:40",
+"updated": "2027-01-02T11:01:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/zapytanie+798.pdf/d47eecb5-bbfb-930e-644b-b1fd6c87037b?t=1784122498402",
 "pdf_pismo_nazwa": "zapytanie+798.pdf",
@@ -22042,11 +22088,11 @@
 "tresc_odpowiedzi": "Warszawa, dnia 20.08.2026 r.\nZnak sprawy: UD-XVII-WID-RD.0003.107.2026.RMA\n(UD-XVII-WORIL.0003.338.2026.FDO)\nZORIL wpłynęło 20.082026 r.\nPan Karol Jankowski\nPan Jarosław Lewandowski\nRadni Dzielnicy Wola\nza pośrednictwem\nZespołu Obsługi Rady\ni Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 798/338/2026 z dnia 15 lipca 2026 r. w sprawie zapadnięcia nawierzchni jezdni ul. Deotymy.\n\nZarząd Dzielnicy Wola w załączeniu przekazuje pismo Zarządu Dróg Miejskich, znak: SKS.053.690.2026.MKW, będące odpowiedzią na interpelację nr 798/338/2026 w sprawie zapadnięcia nawierzchni jedni ul. Deotymy.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY WOLA M.ST. WARSZAWY\n(-) Adam Hać\n\nSprawę prowadzi: Bogumiła Kołecka, bkolecka@um.warszawa.pl, tel. 22 44 35 635.\n\nWarszawa,  TIME \\@ \"d MMMM yyyy\" 25 sierpnia 2026 r.\nZnak sprawy: SKS.053.690.2026.MKW\n\nPan\nKrzysztof Strzałkowski\nBurmistrz Dzielnicy Wola\nAl. Solidarności 90\n01-003 Warszawa\n\nW odpowiedzi na interpelację radnych Karola Jankowskiego i Jarosława Lewandowskiego z 15 lipca br. (przekazaną pismem o numerze UD-XVII-WID-RD.0003.107.2026.RMA z 27 lipca br. – data wpływu do ZDM 31 lipca br.) w sprawie zapadniętej nawierzchni jezdni ul. Deotymy, Zarząd Dróg Miejskich przekazuje poniższe informacje.\nZapadlisko powstało przy studni na kanale ogólnospławnym. Kontrola techniczna wykazała, że trójnik kamionkowy na przepadzie zewnętrznym studni jest pęknięty, co powodowało przedostawanie się wody do podbudowy jezdni i jej stopniowe osiadanie. Usterka została naprawiona przez ZDM 17 lipca br. Wymieniono trójnik kamionkowy przepadu, uzupełniono oraz zagęszczono podbudowę jezdni oraz wykonano tymczasowe odtworzenie nawierzchni z kostki brukowej do czasu ustabilizowania się podbudowy. Po ustabilizowaniu się podbudowy przystąpimy do przywrócenia nawierzchni asfaltowej.\n\nPodpisano elektronicznie\nMikołaj Pieńkos\nZastępca Dyrektora\nZarząd Dróg Miejskich\n\nDo wiadomości:\nIRD ZDM",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Deotymy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c23f3a8791b1",
 "lokalizacje": [
 {
@@ -22054,7 +22100,7 @@
 "lat": 52.24225,
 "lon": 20.948468,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22066,7 +22112,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnioskują o informacje dotyczące zapadliska w jezdni przy ul. Deotymy, w tym ustalenie przyczyny, ocenę stanu podbudowy, ryzyko dalszych uszkodzeń oraz termin naprawy nawierzchni.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich poinformował, że zapadlisko powstało z powodu pękniętego trójnika kamionkowego na kanale ogólnospławnym, co spowodowało osiadanie podbudowy. Usterka została naprawiona 17 lipca, a tymczasowo odtworzono nawierzchnię z kostki brukowej. Po ustabilizowaniu podbudowy planowane jest przywrócenie nawierzchni asfaltowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22096,7 +22145,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-796",
-"updated": "2026-12-20T11:52:30",
+"updated": "2027-01-02T11:02:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+796.pdf/051edf12-1234-b559-a92c-24ccba920244?t=1784114175114",
 "pdf_pismo_nazwa": "interpelacja+796.pdf",
@@ -22115,9 +22164,19 @@
 "rodzaj": "adres",
 "ulica": "Krochmalna",
 "numer": "3"
+},
+{
+"rodzaj": "adres",
+"ulica": "Grzybowska",
+"numer": "32"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Grzybowska",
+"ulica2": "Krochmalna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "141b29397c6b",
 "lokalizacje": [
 {
@@ -22125,10 +22184,19 @@
 "lat": 52.236782,
 "lon": 20.993924,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Grzybowska 32",
+"lat": 52.235872,
+"lon": 20.995072,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Grzybowska / Krochmalna"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -22137,7 +22205,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o usunięcie tablicy informacyjnej o nieistniejącej aptece przy ul. Krochmalna 3, znajdującej się na terenie pawilonu usługowego przy ul. Grzybowskiej 32. Wskazuje na nieaktualność informacji oraz negatywny wpływ na estetykę otoczenia.",
+"podsumowanie_odpowiedz": "Spółdzielnia Budowlano-Mieszkaniowa „Wolska Żelazna Brama” informuje, że reklama została zlecona do demontażu w ramach działań porządkowych. Usunięcie nastąpi w ramach prowadzonych prac nad poprawą estetyki i zagospodarowania terenu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

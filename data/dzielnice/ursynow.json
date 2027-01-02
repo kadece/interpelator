@@ -6031,7 +6031,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "sieradz-tomasz-interpelacja-nr-569",
-"updated": "2026-12-20T11:46:37",
+"updated": "2027-01-02T11:00:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/51898131/569_Interpelacja0001.pdf/ce6f8038-609c-8da2-02ed-354490acea60?t=1784710944394",
 "pdf_pismo_nazwa": "569_Interpelacja0001.pdf",
@@ -6049,15 +6049,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Rotmistrza Witolda Pileckiego",
-"ulica2": "Filipiny Płaskowickiej"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Park Linearny"
+"ulica": "Pileckiego",
+"ulica2": "Płaskowickiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "929dc026cad8",
 "lokalizacje": [
 {
@@ -6065,14 +6061,7 @@
 "lat": 52.140707,
 "lon": 21.038698,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Park Linearny",
-"lat": 52.29156,
-"lon": 21.026585,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6080,13 +6069,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Targówek",
 "Ursynów"
 ],
 "obszary": [
-"Targówek",
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o udostępnienie projektu wykonawczego budowanego odcinka Parku Linearnego (część wschodnia w kierunku skrzyżowania ulic Pileckiego i Płaskowickiej) oraz o uwzględnienie postulatów mieszkańców dotyczących oświetlenia i ciągów komunikacyjnych dla pieszych.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza przekazał interpelację do Zarządu Zieleni m.st. Warszawy z prośbą o udzielenie odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6098,7 +6088,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-31",
 "slug": "grupa-radnych-interpelacja-nr-568",
-"updated": "2026-12-20T11:50:22",
+"updated": "2027-01-02T11:02:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/667276/568_Interpelacja0001.pdf/a0f9d0ea-21bd-c2c9-1a4a-1ee58660d4ad?t=1785488380131",
 "pdf_pismo_nazwa": "568_Interpelacja0001.pdf",
@@ -6115,55 +6105,26 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nal. Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01, faks 22443 7291\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 27.07.2026 r.\r\n\r\nZnak sprawy: UD-XII-ZOR.0003.110.2026.AKU\r\n(4 .MPO.UD-XII-WSR)\r\n\r\nUSA pd ZZ AE WARSZAWY\r\nURZĄD DZIELNICY YNÓW\r\n\r\nKASA Szanowne Panie s\r\nwpł Mariola Kietlińska\r\ndia 2026 -07- 3 0 -1I26- Halina Kupiecka\r\no Radne Dzielnicy Ursynów m.st. Warszawy\r\nNdz namscizA mA, wówazżakczske, \"A\r\nZał. .......... DOGPIS taaa /\r\n\r\nDotyczy: odpowiedzi na interpelację nr 568 w sprawie zakupu strojów sportowych (bluz) dla\r\nuczestników 8. Warszawskiej Olimpiady Seniorów reprezentujących Ursynów.\r\n\r\nPOSLEWZCZA\r\n\r\nW odpowiedzi na interpelację nr 568 z dnia 15 lipca 2026 r. w sprawie zakupu strojów (bluz) dla\r\nuczestników 8. Warszawskiej Olimpiady Seniorów reprezentujących Ursynów informuję, że Urząd\r\nDzielnicy Ursynów sfinansuje zakup 114 bluz sportowych dla ursynowskich seniorów biorących udział\r\n\r\nw zawodach.\r\n\r\nŻyczę reprezentacji Ursynowa powodzenia oraz wielu sukcesów podczas 8. Warszawskiej Olimpiady\r\n\r\nSeniorów.\r\n\r\nMuj\r\n\r\nOtrzymują:\r\n1. Zespół Obsługi Rady Dzielnicy Ursynów m.st. Warszawy\r\n2. Wydział Organizacyjny Dzielnicy Ursynów m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "15"
+"rodzaj": "obszar",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2bd9abe61dda",
-"lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radne dzielnicy wnioskują o wsparcie finansowe lub zakup 114 bluz sportowych dla uczestników 8. Warszawskiej Olimpiady Seniorów reprezentujących Ursynów, argumentując potrzebę budowania tożsamości, promocji lokalnej oraz zapewnienia komfortu i bezpieczeństwa seniorom podczas zawodów.",
+"podsumowanie_odpowiedz": "Urząd dzielnicy poinformował o sfinansowaniu zakupu 114 bluz sportowych dla ursynowskich seniorów biorących udział w zawodach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

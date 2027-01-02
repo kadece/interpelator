@@ -3988,7 +3988,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "grupa-radnych-interpelacja-nr-465",
-"updated": "2026-12-20T11:53:10",
+"updated": "2027-01-02T11:02:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+465.2026.pdf/e7287370-c328-1cb7-2c02-2fc1cfa3b0b6?t=1784290246432",
 "pdf_pismo_nazwa": "interpelacja+nr+465.2026.pdf",
@@ -4005,23 +4005,16 @@
 "tresc_odpowiedzi": "Sk\r\n\r\n2 Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy\r\n\r\nul. J. Słowackiego 6/8, 01-627 Warszawo, tel. 22 443 89 05, faks 22 443 90 03\r\nzoliborz.sekretariatQum.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\r\n\r\nWarszawa, A> lipca 2026 r.\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY Pani\r\nUrzad Dzielnicy Żoliborz .\r\nWydział Obsługi Rady Dzielnicy Joanna Cichecka\r\no Pan\r\na>\r\n£ - - .\r\nz 2026 -07- 2 4 Łukasz Ostrowski\r\n4 Radni Dzielnicy Żoliborz\r\nL.dz. m.st. Warszawy\r\nPÓOPiSeewnacnoiii coo znow nA\r\n\r\nW sprawie: interpelacji nr 465/2026 dotyczącej planowanych działań upamiętniających Andrzeja\r\nWajdę w drugiej połowie 2026 r.\r\n\r\nw odpowiedzi na interpelację nr 465/2026 z 14 lipca 2026 r. informuję, że w celu upamiętnienia Roku\r\nAndrzeja Wajdy na Żoliborzu została podjęta współpraca z Centrum Kultury Filmowej, którego jest\r\npatronem. Wynikiem tej współpracy jest ciągła obecność w przestrzeni publicznej wystawy\r\npoświęconej Mistrzowi oraz promocja na fb Urzędu Dzielnicy Żoliborz wydarzeń organizowanych\r\nprzez ww. Centrum (kino plenerowe z projekcją filmów w reżyserii Andrzeja Wajdy).\r\n\r\nWidomym i najlepszym pomnikiem poświęconym Mistrzowi jest Kino Tęcza, w którym już w\r\nlistopadzie rozpocznie działalność Centrum Kultury Filmowej. To właśnie ta instytucja kultury jest\r\nprzede wszystkim powołana do tworzenia wydarzeń, które upamiętnią postać tego wszechstronnego\r\nartysty. Urząd Dzielnicy Żoliborz m.st. Warszawy nadal zamierza wspierać działalność Centrum i nie\r\nplanuje odrębnych wydarzeń upamiętniających Andrzeja Wajdę.\r\n\r\nW okresie od grudnia do lipca br. podejmowane były rozmowy co do umieszczenia muralu na\r\nelewacji budynku Szkoły Podstawowej nr 396, jednak z uwagi na objęcie elewacji 10. letnią\r\ngwarancją, długotrwały proces pozyskania zgody od spadkobierców twórczości Andrzeja Wajdy na\r\nformę upamiętniania, a także wysokie szacunkowe koszty wykonania muralu w innych miejscach,\r\n\r\nobecnie prace nie są kontynuowane.\r\n\r\nInformuję, że spadkobierczyni Andrzeja Wajdy nie wyraża zgody na sposób upamiętnienia bez\r\nzapoznania się z gotowym projektem — wizualizacją formy upamiętnienia, co oznacza poniesienie\r\n\r\nkosztów przy jednoczesnym wysokim ryzyku niezrealizowania zamówienia.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Anny German"
+"rodzaj": "adres",
+"ulica": "Anna German",
+"numer": "396"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 396 im. Andrzeja Wajdy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Żoliborz"
+"rodzaj": "obszar",
+"nazwa": "Żoliborz"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fab6b774bcbb",
 "lokalizacje": [
 {
@@ -4029,42 +4022,24 @@
 "lat": 52.261575,
 "lon": 20.972615,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Szkoła Podstawowa nr 396 im. Andrzeja Wajdy",
-"lat": 52.2611,
-"lon": 20.971739,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Żoliborz",
-"lat": 52.270069,
-"lon": 20.9833,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Żoliborz"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
 "Żoliborz"
 ],
 "obszary": [
-"Śródmieście",
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy zwracają się z prośbą o przedstawienie planów upamiętnienia Roku Andrzeja Wajdy w drugiej połowie 2026 roku, w tym ewentualnych działań kulturalnych, edukacyjnych oraz możliwości realizacji muralu poświęconego reżyserowi, w tym na elewacji Szkoły Podstawowej nr 396.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy informuje o współpracy z Centrum Kultury Filmowej, które prowadzi wystawę poświęconą Andrzejowi Wajdzie oraz organizuje wydarzenia upamiętniające. Planowane jest wsparcie działalności Centrum, natomiast prace nad muralem zostały wstrzymane z uwagi na brak zgody spadkobierczyni na formę upamiętnienia oraz wysokie koszty.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4076,7 +4051,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-05",
 "slug": "ostrowski-lukasz-interpelacja-nr-464",
-"updated": "2026-12-20T11:52:06",
+"updated": "2027-01-02T11:02:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+464.2026.pdf/6b1ef4d3-2c81-ca2e-1d4d-d7cca8cbf89f?t=1784289971953",
 "pdf_pismo_nazwa": "interpelacja+nr+464.2026.pdf",
@@ -4094,11 +4069,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Zygmunta Krasińskiego",
+"ulica": "Krasińskiego",
 "numer": "24"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "310c0173aa2a",
 "lokalizacje": [
 {
@@ -4106,7 +4081,7 @@
 "lat": 52.26621,
 "lon": 20.975475,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4118,7 +4093,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz zwraca uwagę na zły stan techniczny parkingu i chodnika przy pawilonach handlowych przy ul. Krasińskiego 24, będący kontynuacją interpelacji z października 2025 roku. Pyta o obecny efekt rozmów Zarządu Dróg Miejskich z Zarządem Zieleni, planowany termin prac, zabezpieczenie finansowe oraz ewentualne działania doraźne.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich przekazał pismo do rozpatrzenia zgodnie z właściwością, gdyż przedmiotowa droga jest zarządzana i utrzymywana przez ten organ.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4130,7 +4108,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-31",
 "slug": "ostrowski-lukasz-interpelacja-nr-463",
-"updated": "2026-12-20T11:52:25",
+"updated": "2027-01-02T11:02:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+463.2026.pdf/aae96a33-ccd2-0b6a-6c0a-0a4a5965bd44?t=1784289785797",
 "pdf_pismo_nazwa": "interpelacja+nr+463.2026.pdf",
@@ -4147,12 +4125,32 @@
 "tresc_odpowiedzi": "Ab\r\n\r\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\r\n\r\nge Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy\r\n\r\nzoliborz.sekretariatQum.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\r\n\r\nZnak sprawy: UD-XVII|-WOR.0003.34.2026.WCZ\r\n( A.BZLUD-XVIII-WIR)\r\n© |\r\n\r\nURZĄD MIASTA STOLECZNEGO WARSZAWY\r\nUrząd Dzielnicy Żoliborz\r\nWydział Obsługi Rady Dzielnicy\r\n\r\n2026 -07- 29\r\n\r\nWpłyne\r\n\r\nDotyczy: interpelacji nr 463/2026\r\n\r\n(Jed,\r\nWarszawa, %, lipca 2026 r.\r\n\r\nPan Tamas Dombi\r\n\r\nDyrektor\r\n\r\nBiura Zarządzania Ruchem Drogowym\r\nUrzędu m.st. Warszawy\r\n\r\nul. T. Chałubińskiego 8\r\n\r\n00-613 Warszawa\r\n\r\nw załączeniu przesyłam interpelację Nr 463/2026 Radnego Dzielnicy Żoliborz Pana Łukasza\r\nOstrowskiego z prośbą o zajęcie stanowiska i wydanie rozstrzygnięcia w sprawie wnioskowanej\r\nzmiany organizacji ruchu na drodze gminnej ul. Rydygiera poprzez wyznaczenie przejść dla pieszych\r\nprzez drogę dla rowerów w rejonie ul. Anny German i budynków przy ul. Rydygiera 8\r\n\r\ni 8A w których funkcjonuje Zespół Przedszkolno - Żłobkowy.\r\n\r\nUprzejmie proszę o udzielenie odpowiedzi z powołaniem się na nr interpelacji.\r\n\r\nZałącznik:\r\nInterpelacja nr 463/2026\r\n\r\nDo wiadomości:\r\n1. Pan Łukasz Ostrowski\r\nRadny Dzielnicy Żoliborz\r\n2. Wydział Obsługi Rady Dzielnicy\r\n3. Wydział Organizacyjny dla Dzielnicy\r\n\r\nZAJPURMISTRZA\r\n\r\nĘ\r\nDZIELNICY Z ZL „ST. WARSZAWY\r\n/ masz Mielca",
 "lok_wzmianki": [
 {
+"rodzaj": "ulica",
+"ulica": "Rydygiera"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Rydygiera",
+"ulica2": "Anna German"
+},
+{
 "rodzaj": "adres",
-"ulica": "Ludwika Rydygiera",
-"numer": "325"
+"ulica": "Rydygiera",
+"numer": "8"
+},
+{
+"rodzaj": "adres",
+"ulica": "Rydygiera",
+"numer": "8A"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Rydygiera",
+"numer": "8/8A",
+"nazwa": "Zespół Przedszkolno-Żłobkowy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "07c898273f16",
 "lokalizacje": [
 {
@@ -4160,7 +4158,28 @@
 "lat": 52.260795,
 "lon": 20.978206,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ludwika Rydygiera / Anny German",
+"lat": 52.259619,
+"lon": 20.974433,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ludwika Rydygiera 8",
+"lat": 52.263354,
+"lon": 20.972742,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ludwika Rydygiera 8A",
+"lat": 52.261055,
+"lon": 20.977007,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4172,7 +4191,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o podjęcie działań mających na celu wyznaczenie dodatkowych przejść dla pieszych przez drogę rowerową wzdłuż ul. Rydygiera, zwłaszcza w rejonie ul. Anny German oraz budynków przy ul. Rydygiera 8 i 8A, ze względu na obecność placówki przedszkolno-żłobkowej i planowane zwiększenie ruchu pieszego.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Żoliborz przekazał interpelację do Biura Zarządzania Ruchem Drogowym w celu zajęcia stanowiska i wydania rozstrzygnięcia w sprawie wnioskowanej zmiany organizacji ruchu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -5525,7 +5525,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-30",
 "slug": "hausman-michal-interpelacja-nr-425",
-"updated": "2026-12-20T11:47:53",
+"updated": "2027-01-02T11:00:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+425.pdf/3edb5236-fd3b-bc8e-f56b-244a814e1f31?t=1784726780382",
 "pdf_pismo_nazwa": "BIP+425.pdf",
@@ -5544,9 +5544,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Borsucza"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Borsucza",
+"ulica2": "Aleje Krakowskie"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fc42e5ce08d1",
 "lokalizacje": [
 {
@@ -5554,10 +5559,12 @@
 "lat": 52.195535,
 "lon": 20.955712,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Borsucza / Aleje Krakowskie"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -5566,7 +5573,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań mających na celu ochronę terenu zieleni przy ul. Borsuczej od strony al. Krakowskiej, który jest codziennie rozjeżdżany przez parkujące samochody. Wnioskuje o zabezpieczenie terenu poprzez montaż barier lub nasadzenia oraz rekultywację rozjeżdżonego podłoża. Prosi także o objęcie rejonu okresową kontrolą Straży Miejskiej.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że trawnik zostanie zabezpieczony w sierpniu br. poprzez położenie kłód drzew. Planowana jest także rekultywacja rozjeżdżonego trawnika na jesieni 2026 r. Zostało wystosowane pismo do Straży Miejskiej z prośbą o częstsze patrolowanie terenu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

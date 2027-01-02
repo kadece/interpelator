@@ -9986,7 +9986,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "ciszkowski-maksymilian-interpelacja-nr-980",
-"updated": "2026-12-20T11:48:36",
+"updated": "2027-01-02T11:01:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+980.pdf/c35a2770-df0e-ddf7-dc42-8b6d9e9b0c24?t=1784798935585",
 "pdf_pismo_nazwa": "Interpelacja+980.pdf",
@@ -10003,11 +10003,16 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\nul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 55, faks 22 32540 01\r\nbemowo.sekretariatQ©um.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nWarszawa, 03.04. LotGu\r\n\r\nZnak sprawy: UD-|-WOR.0003.221.2026.MPE\r\n\r\nKakowmikiau GzczkocykiPan Maksymilian Ciszkowski\r\n\r\nPan Marek Lipiński\r\n\r\nHanek. Kipiowika Radni Dzielnicy Bemowo\r\n\r\nm.st. Warszawy\r\nPRZEWODNICZĄCY RADY\r\nDZIELNICY BEMOWO M.ST. WARSZAWY\r\n\r\nZa pośrednictwem\r\nPana Jarosława Dąbrowskiego\r\n\r\nski Przewodniczącego Rady Dzielnicy\r\n\r\nJarosław Dąbr\r\nBemowo m.st. Warszawy\r\n\r\nDotyczy: Interpelacja nr 980. 2026 -08- 11\r\n\r\nW odpowiedzi na interpelację nr 980 z dnia 23 lipca 2026 r. Radnych Dzielnicy Bemowo\r\nm.st. Warszawy, w sprawie targowiska zlokalizowanego przy ul. Powstańców Śląskich, przekazuję\r\nodpowiedzi na zawarte w interpelacji pytania:\r\n\r\nTARBEM Sp. z 0.0. korzysta z nieruchomości na podstawie umowy dzierżawy.\r\n\r\n2. Obecnie obowiązująca umowa dzierżawy jest zawarta na okres od 12.05.2026 r.\r\ndo 11.05.2029 r.\r\nLikwidacja pawilonów wynika z wewnętrznych decyzji spółki TARBEM.\r\nTeren targowiska obejmuje części działek ewidencyjnych nr 1/6, 1/7, 1/8 i 1/9 z obrębu\r\n6-08-06 położonych w rejonie ul. Powstańców Śląskich. Działki znajdują się na obszarze\r\nobjętym ustaleniami miejscowego planu zagospodarowania przestrzennego dotyczącego\r\nterenu ulicy Powstańców Śląskich pomiędzy ulicami: Piastów Śląskich — gen. Tadeusza\r\nPełczyńskiego, w gminie Warszawa- Bemowo, zatwierdzonego uchwałą nr VI/26/01 Rady\r\nGminy Warszawa Bemowo z dnia 12 kwietnia 2001 r. Działka ewidencyjna nr 1/9 z obrębu\r\n6-08-06 jest położona na obszarze oznaczonym symbolem planistycznym 17KDD,\r\ntj. przeznaczona pod funkcję drogi dojazdowej. Działki o nr ewid. 1/6, 1/7 oraz 1/8 z obrębu\r\n6-08-06 położone są na obszarze oznaczonym symbolem planistycznym C5.1U, C4.1U, C3.1U\r\ni przeznaczone są pod funkcję usługową.\r\n\r\n5. Urząd Dzielnicy Bemowo nie posiada na dzień dzisiejszy planów inwestycyjnych wobec\r\n\r\nterenu, na którym znajduje się obecnie targowisko.\r\n\r\nOsoba do kontaktu: Patrycja Jucewicz, pjucewiczQ© um.warszawa.pl, telefon 22 443-77-58, adres do\r\nkorespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa, ePUAP:/UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZASTĘPCA BURMISTRZA\r\nDZIELNICY BEMOWOJM.ST. WARSZAWY\r\n\r\nKerol Sbbociński",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Wrocławska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wrocławska",
+"ulica2": "Powstańców Śląskich"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8949a94e57c8",
 "lokalizacje": [
 {
@@ -10015,7 +10020,14 @@
 "lat": 52.251514,
 "lon": 20.923754,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wrocławska / Powstańców Śląskich",
+"lat": 52.257187,
+"lon": 20.919723,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10027,7 +10039,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnioskują o informacje dotyczące funkcjonowania bazarku przy ul. Wrocławskiej. Pytają o formę prawną użytkowania działki przez spółkę TARBEM, okres obowiązywania umowy dzierżawy, przyczyny likwidacji pawilonów oraz obowiązujący miejscowy plan zagospodarowania przestrzennego. Interesuje ich także ewentualne plany inwestycyjne urzędu wobec terenu targowiska.",
+"podsumowanie_odpowiedz": "TARBEM Sp. z o.o. korzysta z nieruchomości na podstawie umowy dzierżawy obowiązującej od 12.05.2026 r. do 11.05.2029 r. Likwidacja pawilonów wynika z decyzji spółki. Teren objęty jest miejscowym planem zagospodarowania przestrzennego, który przewiduje funkcje drogi dojazdowej oraz usługowe. Urząd nie posiada obecnie planów inwestycyjnych wobec tego terenu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10039,7 +10054,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-24",
 "slug": "grupa-radnych-interpelacja-nr-979",
-"updated": "2026-12-20T11:48:15",
+"updated": "2027-01-02T11:01:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+979.pdf/33ccd4d9-557a-4fa3-25f9-551b56e264f4?t=1784796922520",
 "pdf_pismo_nazwa": "Interpelacja+979.pdf",
@@ -10056,31 +10071,26 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53,faks 22 32540 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nżę Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 2026 -qg- 06\r\nZnak sprawy: UD-|-WOR.0003.220.2026.MPE\r\n\r\n(5.PSL)\r\nPan\r\nMaksymilian Ciszkowski\r\nPan\r\nURZĄD MIASTA SZENICYBEKOWO ARSZAWY Mikoła j Ojrzanowski\r\nZIAŁ OBSŁUGI RADY Radni Dzielnicy Bemowo\r\nDLA DZIELNICY. BEMÓWO\r\n| m.st. Warszawy\r\nWpłynęło | 2026 -08- 07 | -2- za pośrednictwem\r\nPrzewodniczącego Rady\r\nDzielnicy Bemoyló c | ra — Gion\r\n\r\nm.st. Warszawy cj\r\nKO\r\n\r\n9 NY GND Neta\r\n\r\nDotyczy: interpelacji nr 979 DZIELNICY|B — M.ST. WARSZAWY\r\n\r\n4 y\r\n> tna i W de\r\nXeno Jafosław Dąbrowski\r\n\r\nPanów interpelację nr 979 w sprawie hulajnóg elektrycznych na terenie Dzielnicy Bemowo 2026 -08- 1 1\r\nm.st. Warszawy przesłałem do Straży Miejskiej oraz Policji w celu uzyskania informacji\r\nw przedmiotowej sprawie. Po otrzymaniu niezbędnych danych niezwłocznie udzielę Panom\r\n\r\nszczegółowej odpowiedzi.\r\n\r\n- Osoba do kontaktu: Patryk Ślusarczyk, pslusarczykQum.warszawa.pl, telefon: 22 44 37 662,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nDo wiadomości:\r\n1. Wydział Organizacyjny Urzędu i Funduszy Europejskich dla Dzielnicy Bemowo\r\n\r\nm.st. Warszawy.",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bemowo"
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ba449981f300",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Bemowo",
-"lat": 52.238728,
-"lon": 20.91406,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Bemowo"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radni Koalicja Obywatelska pytają o działania profilaktyczne dla młodzieży dotyczące bezpiecznego użytkowania hulajnóg elektrycznych, regularność kontroli Policji, udział w wyznaczaniu miejsc postojowych dla operatorów komercyjnych oraz podejmowane kroki porządkowe w przestrzeni publicznej, w tym współpraca ze Strażą Miejską.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza przekazał interpelację do Straży Miejskiej oraz Policji w celu uzyskania informacji i zapowiada udzielenie szczegółowej odpowiedzi po otrzymaniu danych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10092,7 +10102,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-04",
 "slug": "stanko-adam-interpelacja-nr-978",
-"updated": "2026-12-20T11:45:15",
+"updated": "2027-01-02T11:01:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+978.pdf/80752d42-ddb2-f9b4-af4f-4866500dd792?t=1784796574265",
 "pdf_pismo_nazwa": "Interpelacja+978.pdf",
@@ -10109,31 +10119,51 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nżę Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 2026 -07- 30\r\nZnak sprawy: UD-I-WOR.0003.219.2026.MPE\r\n(2.PSL)\r\n\r\n| URZĄD\r\n\r\nPan\r\n\r\nuj fe s\r\n= = Adam Stańko\r\nnace _N7. 7 9. Radny Dzielnicy Bemowo\r\nWpłyr D -U/ so | 2\r\nWpły ne w | m.st. Warszawy\r\nza pośrednictwem 2026 -07- 3 1\r\n\r\nPrzewodniczącego Rady\r\n\r\nnon Dzielnicy Bemowp | a sfanko\r\n\r\nm.st. Warszawy \"PRZEWODNICZĄCY RADY\r\n\r\nDotyczy: interpelacji nr 978\r\nZA ow i Que\r\nw odpowiedzi na interpelację nr 978 w sprawie przygotowania studzienek oraz infrastruktury na\r\n\r\nwypadek ulewnych deszczy na osiedlach Groty, Boernerowo i WAT informuję, że w pierwszej\r\nkolejności zostały zlecone prace w zakresie czyszczenia wpustów ulicznych w lokalizacjach\r\n\r\nzgłaszanych przez mieszkańców za pośrednictwem systemu 19115. Powyższe prace rozpoczęły się\r\n27.07.2026 r. Równocześnie w ramach umowy na świadczenie usług letniego oczyszczania dróg\r\ngminnych i wewnętrznych zarządzanych przez Burmistrza Dzielnicy Bemowo m.st. Warszawy,\r\nzlecono mechaniczne i ręczne zamiatanie ulic i chodników. Ponadto informuję, że w okresie od\r\n21.07.2026 r. do 30.11.2026 r. zaplanowano pięć akcji letniego oczyszczania ulic.\r\n\r\nOsoba do kontaktu: Patryk Ślusarczyk, pslusarczykQ©um.warszawa.pl, telefon: 22 44 37 662,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nIJTRZA\r\n\r\nVARSZAWY\r\n\r\nZASTĘPCA\r\nDZIELNICY BEMgM",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "obszar",
+"nazwa": "Groty"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Boernerowo"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Osiedle Wat-Kartezjusza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "542eeaf25544",
 "lokalizacje": [
 {
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Groty",
+"lat": 52.248694,
+"lon": 20.881019,
+"precyzja": "obszar",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Boernerowo",
+"lat": 52.262482,
+"lon": 20.899876,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Osiedle Wat-Kartezjusza"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer"
+"Bemowo"
 ],
 "obszary": [
-"Wawer"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o plany kompleksowego czyszczenia wpustów i studzienek kanalizacji deszczowej na osiedlach Groty, Boernerowo oraz WAT-Kartezjusza, harmonogram tych prac, częstotliwość zamiatania ulic i chodników oraz możliwość zwiększenia tej częstotliwości po intensywnych opadach i w sezonie jesiennym. Pyta także o planowany przegląd stanu odwodnienia ulic i wskazanie miejsc wymagających pilnej interwencji.",
+"podsumowanie_odpowiedz": "Zlecono prace czyszczenia wpustów ulicznych w lokalizacjach zgłaszanych przez mieszkańców za pośrednictwem systemu 19115, rozpoczęte 27.07.2026 r. W ramach umowy na letnie oczyszczanie dróg zlecono mechaniczne i ręczne zamiatanie ulic i chodników. Planowanych jest pięć akcji letniego oczyszczania ulic w okresie od 21.07.2026 r. do 30.11.2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10145,7 +10175,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "stanko-adam-interpelacja-nr-977",
-"updated": "2026-12-20T11:45:42",
+"updated": "2027-01-02T11:01:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+977.pdf/2fdcd91c-f5f6-058e-c2bb-2599dc8dac68?t=1784796179033",
 "pdf_pismo_nazwa": "Interpelacja+977.pdf",
@@ -10163,18 +10193,20 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"ulica": "Powstańców Śląskich",
+"numer": "2",
+"nazwa": "Fort Bema"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fc7cfdee983d",
 "lokalizacje": [
 {
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Powstańców Śląskich 2",
+"lat": 52.222729,
+"lon": 20.918359,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10182,11 +10214,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer"
+"Bemowo"
 ],
 "obszary": [
-"Wawer"
-]
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo wnioskuje o podjęcie działań związanych z uporządkowaniem oraz remontem koryta fosy Fortu Bema. Prosi o oczyszczenie koryta z zanieczyszczeń, przegląd techniczny urządzeń hydrotechnicznych, remont uszkodzonych elementów umocnienia, ocenę stanu systemu przepływu wody oraz rozważenie objęcia fosy stałym programem corocznych przeglądów i prac konserwacyjnych.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy Bemowo informuje, że prace utrzymaniowe w fosie Bema prowadzone są cyklicznie: oczyszczanie z gałęzi, konarów i śmieci odbywa się raz w tygodniu od kwietnia do listopada oraz raz w miesiącu od grudnia do kwietnia. Osady denne usuwane są metodą bioremediacji w ramach projektu z Budżetu Obywatelskiego. Remont uszkodzonych płyt ażurowych i wymiana gruntu szacowana jest na około 1,7 mln złotych. Prace remontowe wymagają zgody Biura Stołecznego Konserwatora Zabytków oraz zabezpieczenia środków budżetowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10198,7 +10233,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-24",
 "slug": "stanko-adam-interpelacja-nr-976",
-"updated": "2026-12-20T11:46:01",
+"updated": "2027-01-02T11:01:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+976.pdf/61278cfe-2473-0209-3564-0070ecfd5726?t=1784795687519",
 "pdf_pismo_nazwa": "Interpelacja+976.pdf",
@@ -10213,16 +10248,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.76,
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 55, faks 22 32540 01\r\nbemowo.sekretariatQaum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nże Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa, JĄ sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-I-WOR.0003.217.2026.MPE\r\n\r\nPan\r\nMIA: A STOŁECZNEGO WARSZAWY 2\r\nURZĄD URZAD DZIELNICY BEMO\";O Adam Stańko\r\nWYDZIAŁ OBSŁUGI RAD? o.\r\nDLA DZIELNICY BEMOWO Radny Dzielnicy Bemowo\r\nm - m.st. Warszawy\r\nWołynęk | 2026 -08- 05 | -2- Wa\r\nza pośrednictwem\r\n\r\nPrzewodniczącego Rady\r\n\r\nDzielnicy Bemowo\r\n\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 976. Jóom OXONWO\r\n\r\nPRZEWODNICZĄCY RADY\r\n\r\nw odpowiedzi na Pana interpelację nr 976 znak: UD-|-WOR.0003/ 217.2026.MPE w sprawie podjęcia\r\ndziałań ograniczających występowanie dzików na terenie Dzielnicy Bemowo oraz zastosowania\r\nnowych metod ich odstraszania informuję, iż zgodnie z Zarządzeniem Nr 1792/2019 Prezydenta m.st.\r\nWarszawy z dnia 27 listopada 2019 roku w sprawie postępowania ze zwierzątami wolno żyjącymi\r\n(dzikimi) na terenie m.st. Warszawy jednostką realizującą zgłoszenia dotyczące dzikich zwierząt na\r\nterenie Mista Stołecznego Warszawy są Lasy Miejskie - Warszawa.\r\n\r\nW związku z powyższym wystąpiłem do Lasów Miejskich - Warszawa z prośbą o udzielenie informacji\r\no podjętych działaniach w przedmiotowej sprawie.\r\n\r\nPo otrzymaniu odpowiedzi, uzyskane informacje zostaną Panu przekazane.\r\n\r\nOsoba do kontaktu: Ewa Roszczyńska tel. 22 443-78-24, e-mail eroszczynskaQ© um.warszawa.pl, adres\r\n\r\ndo korespondencji: Urząd Dzielnicy Bemowo m. st. Warszawy, ul. Powstańców Śląskich 70,\r\n01-381 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21\r\n\r\n0 7\r\nZASTĘPCA BURMISTRZA\r\nDZIELNICY BEMOWO M.ST. WARSZAWY\r\n\r\n2 p\r\n\r\nKayol Sobociński",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cdce4fb835b4",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bemowo"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o postęp prac zespołu m.st. Warszawy zajmującego się ograniczaniem występowania dzików na terenach miejskich oraz o rekomendacje dotyczące nowych metod ich odstraszania. Prosi o analizę możliwości zastosowania preparatu BIO TEC DTR i rozważyć pilotażowe wdrożenie tego rozwiązania na terenie Dzielnicy Bemowo.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że zgodnie z zarządzeniem Prezydenta m.st. Warszawy jednostką realizującą działania dotyczące dzikich zwierząt są Lasy Miejskie – Warszawa. Wystąpił do nich o udzielenie informacji o podjętych działaniach, które następnie zostaną przekazane radnemu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

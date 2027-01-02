@@ -6852,7 +6852,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "suchocki-rafal-interpelacja-nr-758-1",
-"updated": "2026-12-20T11:49:14",
+"updated": "2027-01-02T11:01:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_758_wersja_dost%C4%99pna.pdf/685064b1-3994-1b5b-488b-110d774351eb?t=1784622062272",
 "pdf_pismo_nazwa": "inter_nr_758_wersja_dostępna.pdf",
@@ -6869,46 +6869,32 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 3 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.170.2026.MSL\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 758.\r\nSzanowny Panie Radny,\r\n\r\nUrząd Dzielnicy Targówek m.st. Warszawy oczekuje na wydanie decyzji przez Wojewodę\r\nMazowieckiego w sprawie pozyskania na rzecz m.st. Warszawy nieruchomości stanowiącej dz. ewid.\r\nnr 65 z obrębu 4-11-02.\r\n\r\nZałączam pismo Biura Architektury i Planowania Przestrzennego Urzędu m.st. Warszawy —\r\nodpowiedź na interpelację w sprawach planistycznych i strategicznych m.st. Warszawy dot. dz. ewid.\r\nnr 65 z obrębu 4-11-02.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski\r\n\r\nZałącznik:\r\n\r\n1. Pismo Biura Architektury i Planowania Przestrzennego Urzędu m.st. Warszawy z 28 lipca\r\n2026r.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
+"rodzaj": "obszar",
+"nazwa": "Elsnerów"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Osiedle Wilno"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
+"ulica": "Wierna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2d991000c5c7",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
+"nazwa": "Wierna",
+"lat": 52.274868,
+"lon": 21.083668,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Osiedle Wilno"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -6917,7 +6903,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny stan działań zmierzających do pozyskania gruntów Skarbu Państwa, w tym działki ewidencyjnej nr 65 w obrębie 4-11-02, na cele utworzenia Parku Centralnego dla Osiedla Wilno. Interesuje go postęp w procedurze komunalizacji, inne analizowane nieruchomości oraz harmonogram prac koncepcyjnych i zagospodarowania terenu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Targówek oczekuje na wydanie decyzji Wojewody Mazowieckiego w sprawie komunalizacji działki ewidencyjnej nr 65 z obrębu 4-11-02. Sprawa prowadzona jest przez Wydział Organizacji i Kadr dla Dzielnicy Targówek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

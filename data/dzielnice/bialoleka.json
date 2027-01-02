@@ -23622,7 +23622,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "zaleska-danuta-interpelacja-nr-1297",
-"updated": "2026-12-20T11:44:22",
+"updated": "2027-01-02T11:01:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1297-interpelacja-skan-DANE...pdf/543a802d-c226-c89a-a023-847ecf1183ab?t=1784721249877",
 "pdf_pismo_nazwa": "1297-interpelacja-skan-DANE...pdf",
@@ -23644,9 +23644,25 @@
 {
 "rodzaj": "ulica",
 "ulica": "Białołęcka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Ojca Aniceta"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wielkiego Dębu"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Echa Leśne"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Juranda ze Spychowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "896b7625f507",
 "lokalizacje": [
 {
@@ -23654,7 +23670,35 @@
 "lat": 52.327914,
 "lon": 21.031354,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ojca Aniceta",
+"lat": 52.305745,
+"lon": 21.038991,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wielkiego Dębu",
+"lat": 52.307563,
+"lon": 21.03506,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Echa Leśne",
+"lat": 52.312339,
+"lon": 21.038901,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Juranda ze Spychowa",
+"lat": 52.317967,
+"lon": 21.039176,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -23666,7 +23710,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Białołęka pyta o status realizacji budowy sieci kanalizacji sanitarnej w rejonie ul. Białołęckiej, w tym sieci w ulicach Ojca Aniceta, Wielkiego Dębu, Echa Leśne i Juranda ze Spychowa, przepompowni P8 przy ul. Śliwkowej oraz sieci w ul. Białołęckiej z przepompownią PB. Interpelacja dotyczy także stopnia zaawansowania dokumentacji projektowej, terminów uzyskania decyzji administracyjnych oraz planowanego rozpoczęcia robót budowlanych.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy Białołęka przekazuje, że dla I etapu inwestycji (ulice Ojca Aniceta, Wielkiego Dębu, Echa Leśne) opracowano dokumentację projektową, złożono wnioski o pozwolenie na budowę i trwają postępowania administracyjne. Dla II etapu (ulice Echa Leśne, Śliwkowej, Juranda ze Spychowa) podpisano umowę o udostępnienie gruntu i trwają prace projektowe. Realizacja robót budowlanych uzależniona jest od zakończenia inwestycji drogowej w ul. Białołęckiej, planowanej na czerwiec 2028 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

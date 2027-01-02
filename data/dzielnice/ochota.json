@@ -3810,7 +3810,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "gawrys-lukasz-interpelacja-nr-456",
-"updated": "2026-12-20T11:48:21",
+"updated": "2027-01-02T11:01:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/456.pdf/a5bfd599-b1c8-1f97-4399-fb9d321d738d?t=1784552007509",
 "pdf_pismo_nazwa": "456.pdf",
@@ -3828,42 +3828,25 @@
 "tresc_odpowiedzi": "Warszawa, 14 sierpnia 2026 r.\nZnak sprawy: UD-V-WOR.0003.69.2026.KWO (456)\nPan Łukasz Gawryś\nRadny Dzielnicy Ochota\nm.st. Warszawy\nDotyczy: interpelacji nr 456\nw załączeniu przesyłam odpowiedź na interpelację udzieloną przez Stołeczne Centrum Sportu Aktywna Warszawa w sprawie zapewnienia bezpieczeństwa w związku z przebudową ośrodka narciarskiego przy Górce Szczęśliwickiej.\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski\nDo wiadomości:\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
+"rodzaj": "obiekt",
+"ulica": "Górczewska",
+"numer": "124",
+"nazwa": "Górka Szczęśliwicka (Park Szczęśliwicki)"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Park Szczęśliwicki"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "ulica",
+"ulica": "Górczewska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e7699e02769f",
 "lokalizacje": [
-{
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Park Szczęśliwicki",
 "lat": 52.205306,
 "lon": 20.959382,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3871,13 +3854,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
-"Wawer"
+"Ochota"
 ],
 "obszary": [
-"Ochota",
-"Wawer"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o niezwłoczne działania w celu poprawy bezpieczeństwa w związku z poruszaniem się maszyn budowlanych po terenie parku Szczęśliwickiego poza placem budowy, co zagraża bezpieczeństwu pieszych.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź Stołecznego Centrum Sportu Aktywna Warszawa dotyczącą zapewnienia bezpieczeństwa w trakcie przebudowy ośrodka narciarskiego przy Górce Szczęśliwickiej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
