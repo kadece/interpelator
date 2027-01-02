@@ -2933,7 +2933,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-28",
 "slug": "hlebowicz-grzegorz-interpelacja-nr-480",
-"updated": "2026-12-20T09:41:25",
+"updated": "2027-01-02T10:17:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+480.2026..pdf/985d1af5-e1da-6738-b632-9b07dd64189a?t=1789990824766",
 "pdf_pismo_nazwa": "Interpelacja+nr+480.2026..pdf",
@@ -2951,14 +2951,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Słowackiego",
+"numer": "1a",
 "nazwa": "Żoliborski Dom Kultury"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Dom Kultur"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b19fa7f38ae8",
 "lokalizacje": [
 {
@@ -2966,14 +2964,7 @@
 "lat": 52.265456,
 "lon": 20.989866,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Dom Kultur",
-"lat": 52.252886,
-"lon": 21.041728,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2981,13 +2972,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
 "Żoliborz"
 ],
 "obszary": [
-"Praga-Północ",
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz pyta o powody braku ogłoszeń rekrutacyjnych w BIP Żoliborskiego Domu Kultury do 4 sierpnia 2026 roku oraz o łączny koszt publikacji ogłoszeń na płatnych portalach w 2026 roku.",
+"podsumowanie_odpowiedz": "Żoliborski Dom Kultury informuje, że brak ogłoszeń w BIP wynikał z błędu ludzkiego, a działania korygujące zostały już wprowadzone. Łączny koszt publikacji ogłoszeń na płatnych portalach w 2026 roku wyniósł 3 334,72 zł brutto.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3052,7 +3044,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-05",
 "slug": "hlebowicz-grzegorz-interpelacja-nr-478",
-"updated": "2026-12-20T09:42:24",
+"updated": "2027-01-02T10:17:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+478.2026..pdf/6740dc3c-126f-eed7-97bb-9d1ba09f15ee?t=1789981053785",
 "pdf_pismo_nazwa": "Interpelacja+nr+478.2026..pdf",
@@ -3067,16 +3059,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.78,
 "tresc_odpowiedzi": "Gdy\r\n| fo Burmistrz Dzielnicy Żoliborz Miasta Stołecznego Warszawy\r\n\r\nuł. J. Słowackiego 6/8, 01-627 Warszawa. tel. 22 443 89 02. faks 22 443 90 03\r\nzoliborz.sekretariatdQum.warszawa.pl. um.warszawa.pl. zoliborzum.warszawa.pl\r\n\r\nWarszawa, 28 września 2026\r\n\r\n2026 -09- 3 0 a,\r\n\r\nGrzegorz Hlebowicz\r\nRadny Dzielnicy Żoliborz m.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 47/78/2026\r\nSzanowny Panie Radny,\r\n\r\nodpowiadając na interpelację z 4 września 2026 r. w sprawie budynków należących do spółdzielni\r\nmieszkaniowych na terenie Dzielnicy Żoliborz m.st. Warszawa, znajdujących się na tzw.\r\n„nieuregulowanych gruntach” oraz na prawie użytkowania wieczystego i dzierżawy, uprzejmie\r\ninformuję, że na terenie naszej dzielnicy nie występują nieruchomości użytkowane przez spółdzielnie\r\nmieszkaniowe bez tytułu prawnego. Odnosząc się do szczegółów Pana interpretacji, wyjaśniam, że:\r\n\r\nAd.1) na terenie dzielnicy Żoliborz nie ma budynków należących do spółdzielni mieszkaniowych, które\r\nznajdowałyby się na gruntach miasta, a dana spółdzielnia mieszkaniowa korzystałaby z nich\r\nbezumownie, to jest bez tytułu prawnego.\r\n\r\nAd.2) na terenie dzielnicy Żoliborz pozostały grunty w użytkowaniu wieczystym spółdzielni\r\nmieszkaniowych = w tym zabudowane budynkami (są to grunty nie spełniające warunków\r\nprzekształcenia użytkowania wieczystego w prawo własności):\r\n\r\nAdres budynku Spółdzielnia Data ustanowienia\r\nużytkowania\r\nwieczystego\r\n\r\nKoźmiana 12 Warszawska Spółdzielnia Mieszkaniowa 1969\r\nŻoliborz Centralny\r\n\r\nKoźmiana 10 i 10A Warszawska Spółdzielnia Mieszkaniowa 1969\r\nŻoliborz Centralny\r\n\r\nKoźmiana 6 Warszawska Spółdzielnia Mieszkaniowa 1969\r\nŻoliborz Centralny\r\n\r\nKoźmiana 4 Warszawska Spółdzielnia Mieszkaniowa 1969\r\nŻoliborz Centralny\r\n\r\nSmoszewska 9 Spółdzielnia Mieszkaniowa Marymont- 1992\r\nPotok, Nauczycielska Spółdzielnia\r\nBudowlano-Mieszkaniowa, Spółdzielnia\r\nMieszkaniowa Mickiewicza-Potok,\r\n\r\n\n\nSpółdzielnia Mieszkaniowa Potok Górny,\r\nSpółdzielnia Mieszkaniowa Tylżycka-Potok\r\n\r\nMickiewicza 68 Spółdzielnia Mieszkaniowa Marymont- 1992\r\nPotok, Nauczycielska Spółdzielnia\r\nBudowlano-Mieszkaniowa, Spółdzielnia\r\nMieszkaniowa Mickiewicza-Potok,\r\nSpółdzielnia Mieszkaniowa Potok Górny,\r\nSpółdzielnia Mieszkaniowa Tylżycka-Potok\r\n\r\nSuzina 4 Warszawska Spółdzielnia Mieszkaniowa 1970\r\nŻoliborz Centralny\r\n\r\nSuzina 6 Warszawska Spółdzielnia Mieszkaniowa 1970\r\nŻoliborz Centralny\r\n\r\nSuzina 8 Warszawska Spółdzielnia Mieszkaniowa 1970\r\nŻoliborz Centralny\r\n\r\nPróchnika 6 Warszawska Spółdzielnia Mieszkaniowa 1970\r\nŻoliborz Centralny\r\n\r\nSłowackiego 19A Warszawska Spółdzielnia Mieszkaniowa 1972\r\n\r\nPopiełuszki 16 i 16A Warszawska Spółdzielnia Mieszkaniowa 1972\r\nŻoliborz Centralny\r\n\r\nSierpecka 9A Warszawska Spółdzielnia Mieszkaniowa 1972\r\nŻoliborz Centralny\r\n\r\nBraci Załuskich 7 Warszawska Spółdzielnia Mieszkaniowa 1965\r\n\r\nWłościańska 12 Warszawska Spółdzielnia Mieszkaniowa 1998\r\n\r\nElbląska 14 Warszawska Spółdzielnia Mieszkaniowa 1964\r\n\r\nDolnośląska 3 Warszawska Spółdzielnia Mieszkaniowa 1972\r\n\r\nPrzasnyska 8 Warszawska Spółdzielnia Mieszkaniowa 1964\r\n\r\nBroniewskiego 7, 7A, 7Bi7C Warszawska Spółdzielnia Mieszkaniowa 1964\r\n\r\nBroniewskiego 9 Warszawska Spółdzielnia Mieszkaniowa 1964\r\n\r\nBroniewskiego 12 Warszawska Spółdzielnia Mieszkaniowa 1964\r\n\r\nKrasińskiego 24 Warszawska Spółdzielnia Mieszkaniowa 1974\r\n\r\n2/3\r\n\n\nKrasińskiego 33A Warszawska Spółdzielnia Mieszkaniowa 1964\r\nKrasińskiego 35A Warszawska Spółdzielnia Mieszkaniowa 1964\r\nBoguckiego 1, 1A, 1Ci 1D Warszawska Spółdzielnia Mieszkaniowa 1964\r\nRydygiera 4 i 4A Warszawska Spółdzielnia Mieszkaniowa 1964\r\nGen. Zajączka 25 Warszawska Spółdzielnia Mieszkaniowa 1965\r\nDymińska 4 Warszawska Spółdzielnia Mieszkaniowa 1966\r\n\r\nPrawo użytkowania wieczystego dla ww. nieruchomości ustanawiane było w drodze regulacji praw do\r\ngruntów stanowiących duże obszary całych dzisiejszych osieli. WWw. nieruchomości w obecnym\r\nkształcie i granicach powstały w drodze wtórnych podziałów geodezyjnych. Pierwotne umowy oddania\r\ngruntu w użytkowanie wieczyste były niejednokrotnie zawierane w wyniku rozpatrzenia wniosków\r\nzwrotowych - tj. bez pierwszej opłaty. Z tych też powodów nie mamy możliwości wskazania dla\r\nwiększości przypadków ile wynosiła pierwsza opłata z tytułu użytkowania wieczystego.\r\n\r\nAd.3) na terenie dzielnicy Żoliborz - aktualnie - w przypadku jednego budynku stan prawny gruntu\r\nczasowo uregulowany jest w formie umowy dzierżawy. Przypadkiem tym jest budynek transportu\r\n(garaże) na podwórku nieruchomości przy pl. Inwalidów 4/6/8. Aktualnie obowiązująca umowa zawarta\r\nzostała 9 listopada 2023 r. na okres 3 lat. Grunt dzierżawi Spółdzielnia Budowlano-Mieszkaniowa\r\n„Żoliborz”. Umowa zostanie zawarta na kolejny 3 letni okres.\r\n\r\nOsoba do kontaktu: Krzysztof Dejnarowicz, kdejnarowiczQum.warszawa.pl, telefon: 22 443 89 10,\r\nadres do korespondencji: ul. J. Słowackiego 6/8, 01-627 Warszawa, ePUAP:\r\n/UMSTWarszawa/SkrytkaESP, ADE: AE:PL-49895-66319-BGVHD-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nRenata Kozłowska\r\nBurmistrz Dzielnicy\r\nUrząd Dzielnicy Żoliborz\r\n28 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nDo wiadomości:\r\n\r\nBURMISTRZ\r\n| ielni DZIELNICY ŻOTIBORZ (ST. WARSZAWY\r\n1. Wydział Obsługi Rady Dzielnicy pzZ Za\r\nMonata o. wska\r\n\r\n3/3",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Żoliborz"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ec4d0cd600e3",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Żoliborz"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Żoliborz"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz pyta, które budynki należące do spółdzielni mieszkaniowych na terenie dzielnicy znajdują się na gruntach miasta bez tytułu prawnego, na użytkowaniu wieczystym lub dzierżawie. Wnioskuje o przekazanie danych w formie tabeli z adresami budynków, nazwami spółdzielni oraz dodatkowymi informacjami dotyczącymi tytułów prawnych i opłat.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Żoliborz informuje, że na terenie dzielnicy nie występują budynki należące do spółdzielni mieszkaniowych użytkowane bez tytułu prawnego. Wymienia 31 budynków objętych użytkowaniem wieczystym, głównie należących do Warszawskiej Spółdzielni Mieszkaniowej, z datami ustanowienia użytkowania wieczystego od 1964 do 1998 roku. W przypadku jednego budynku przy pl. Inwalidów 4/6/8 grunt jest czasowo uregulowany umową dzierżawy zawartą 9 listopada 2023 roku na okres 3 lat, z możliwością przedłużenia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

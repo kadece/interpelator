@@ -16688,7 +16688,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "kozlowska-aleksandra-marta-interpelacja-nr-875",
-"updated": "2026-12-20T09:35:35",
+"updated": "2027-01-02T10:16:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+875+Radna+Aleksandra+Koz%C5%82owska+Wojtasik.pdf/4f31187b-a648-3925-5c92-e72b27224171?t=1789391899886",
 "pdf_pismo_nazwa": "Interpelacja+875+Radna+Aleksandra+Kozłowska+Wojtasik.pdf",
@@ -16710,14 +16710,14 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Marynin"
+"ulica": "Dywizjonu 303"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Dywizjonu 303"
+"rodzaj": "obszar",
+"nazwa": "ogrody działkowe"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2c4fe4dba504",
 "lokalizacje": [
 {
@@ -16725,21 +16725,21 @@
 "lat": 52.24297,
 "lon": 20.942338,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Marynin",
-"lat": 52.243654,
-"lon": 20.930858,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Dywizjonu 303",
 "lat": 52.247417,
 "lon": 20.919665,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Ogrody Zamkowe",
+"lat": 52.248368,
+"lon": 21.016206,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16747,13 +16747,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
-"Wola"
+"Śródmieście"
 ],
 "obszary": [
-"Bemowo",
-"Wola"
-]
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna dzielnicy zwraca uwagę na zaniedbanie terenu ul. Jana Brożka (dawnej ul. Marynin) prowadzącej od ul. Dywizjonu 303 wzdłuż ogrodów działkowych, w tym brak regularnego porządkowania, utrzymania zieleni oraz utrudniony dojazd samochodowy, w tym dla służb ratunkowych. Pyta o zarządcę terenu, częstotliwość sprzątania, możliwości dojazdu służb oraz plany remontu lub uporządkowania.",
+"podsumowanie_odpowiedz": "Za utrzymanie i pielęgnację zieleni na tym terenie odpowiada Wydział Ochrony Środowiska. Teren sprzątany jest 2 razy w tygodniu, a w sierpniu przeprowadzono prace pielęgnacyjne drzew. Wszczęte zostało postępowanie administracyjne dotyczące wycinki drzew zagrażających. Dojazd dla służb ratunkowych nie został bezpośrednio skomentowany.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16889,7 +16890,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-872",
-"updated": "2026-12-20T09:40:24",
+"updated": "2027-01-02T10:17:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+872+Radni+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski%2C+Agata+Pruszczy%C5%84ska.pdf/97b5cf5e-4542-0a7f-8605-f9edd81ae328?t=1789378621629",
 "pdf_pismo_nazwa": "Interpelacja+872+Radni+Karol+Jankowski,+Jarosław+Lewandowski,+Agata+Pruszczyńska.pdf",
@@ -16903,16 +16904,78 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.78,
 "tresc_odpowiedzi": "Warszawa, dn. 16.09.2026 r.\nZnak sprawy: UD-XVII-WID-RD.1610.1.2026 r.\n(UD-XVII-ZORIL.0003.7.2026)\nZORIL wpłynęło 16.09.2026 r.\nPani Agata Pruszczyńska\nPan Jarosław Lewandowski\nPan Karol Jankowski\nRadni Dzielnicy Wola\nza pośrednictwem\nZespołu Obsługi Rady i Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 872/7/2026 z dnia 4 września 2026 r. w sprawie montażu biletomatów w rejonie Młynowa i Koła.\n\nInformuję, że z uwagi na konieczność przekazania interpelacji do Zarządu Transportu Miejskiego (jako jednostki właściwej do zajęcia stanowiska), odpowiedź nie może zostać udzielona w ustawowym terminie.\nOdpowiedź na interpelację zostanie udzielona niezwłocznie po uzyskaniu informacji z ZTM.\n\t\t\t\t\t\t\t\tZASTĘPCA BURMISTRZA\nDZIELNICY WOLA M.ST. WARSZAWY\n(-) Adam Hać\n\nSprawę prowadzi: Bogumiła Kołecka, bkolecka@um.warszawa.pl, tel. 22 44 35 720,\nAdres do korespondencji: Wydział Infrastruktury Drogowej, ul. Żelazna 99, 01-017 Warszawa",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Młynów",
+"nazwa": "stacja Metro Młynów"
+},
+{
+"rodzaj": "adres",
+"ulica": "Płocka",
+"numer": "1"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Koło",
+"nazwa": "stacja PKP Koło"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Koło",
+"nazwa": "przystanek tramwajowy PKP Koło"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Wola",
+"nazwa": "Zajezdnia Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ac5dc2e4ef7f",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Młyńska",
+"lat": 52.330618,
+"lon": 21.017508,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płocka 1",
+"lat": 52.229528,
+"lon": 20.967007,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Krzywe Koło",
+"lat": 52.250536,
+"lon": 21.0118,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Fort Wola",
+"lat": 52.225428,
+"lon": 20.930858,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radni dzielnicy wnioskują o przekazanie do właściwej jednostki miejskiej wniosku dotyczącego montażu biletomatów w rejonie Młynowa i Koła. Proszą o sprawdzenie możliwości ich ustawienia przy przystankach autobusowych i tramwajowych oraz podania przyczyn ewentualnych przeszkód. Pytają także o plany zwiększenia liczby biletomatów w tym obszarze.",
+"podsumowanie_odpowiedz": "Zastępca burmistrza dzielnicy informuje, że interpelacja została przekazana do Zarządu Transportu Miejskiego w celu uzyskania stanowiska. Odpowiedź zostanie udzielona po otrzymaniu informacji z ZTM.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16924,7 +16987,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "pruszczynska-agata-interpelacja-nr-872",
-"updated": "2026-12-20T09:39:05",
+"updated": "2027-01-02T10:17:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+872+Radni+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski%2C+Agata+Pruszczy%C5%84ska.pdf/97b5cf5e-4542-0a7f-8605-f9edd81ae328?t=1789378621629",
 "pdf_pismo_nazwa": "Interpelacja+872+Radni+Karol+Jankowski,+Jarosław+Lewandowski,+Agata+Pruszczyńska.pdf",
@@ -16938,16 +17001,81 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.78,
 "tresc_odpowiedzi": "Warszawa, dn. 16.09.2026 r.\nZnak sprawy: UD-XVII-WID-RD.1610.1.2026 r.\n(UD-XVII-ZORIL.0003.7.2026)\nZORIL wpłynęło 16.09.2026 r.\nPani Agata Pruszczyńska\nPan Jarosław Lewandowski\nPan Karol Jankowski\nRadni Dzielnicy Wola\nza pośrednictwem\nZespołu Obsługi Rady i Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 872/7/2026 z dnia 4 września 2026 r. w sprawie montażu biletomatów w rejonie Młynowa i Koła.\n\nInformuję, że z uwagi na konieczność przekazania interpelacji do Zarządu Transportu Miejskiego (jako jednostki właściwej do zajęcia stanowiska), odpowiedź nie może zostać udzielona w ustawowym terminie.\nOdpowiedź na interpelację zostanie udzielona niezwłocznie po uzyskaniu informacji z ZTM.\n\t\t\t\t\t\t\t\tZASTĘPCA BURMISTRZA\nDZIELNICY WOLA M.ST. WARSZAWY\n(-) Adam Hać\n\nSprawę prowadzi: Bogumiła Kołecka, bkolecka@um.warszawa.pl, tel. 22 44 35 720,\nAdres do korespondencji: Wydział Infrastruktury Drogowej, ul. Żelazna 99, 01-017 Warszawa",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Młynów",
+"nazwa": "stacja Metro Młynów"
+},
+{
+"rodzaj": "adres",
+"ulica": "Płocka"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Koło",
+"nazwa": "stacja PKP Koło"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Koło",
+"nazwa": "przystanek tramwajowy PKP Koło"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Wola",
+"nazwa": "Zajezdnia Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ac5dc2e4ef7f",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Młyńska",
+"lat": 52.330618,
+"lon": 21.017508,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płocka",
+"lat": 52.236028,
+"lon": 20.965272,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Krzywe Koło",
+"lat": 52.250536,
+"lon": 21.0118,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Fort Wola",
+"lat": 52.225428,
+"lon": 20.930858,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Białołęka",
+"Śródmieście",
+"Wola"
+],
+"obszary": [
+"Białołęka",
+"Śródmieście",
+"Wola"
+],
+"podsumowanie_pismo": "Radni wnioskują o przekazanie do właściwej jednostki miejskiej wniosku dotyczącego montażu biletomatów w rejonie Młynowa i Koła, w szczególności przy przystankach autobusowych i tramwajowych przy stacji Metro Młynów, przystanku Płocka—Szpital, przystankach tramwajowych PKP Koło, rejonie stacji PKP Koło oraz przystankach Zajezdnia Wola. Proszą o informację, czy montaż jest możliwy w wymienionych lokalizacjach, jakie są ewentualne przeszkody oraz czy planuje się zwiększenie liczby biletomatów w tym rejonie.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wola informuje, że interpelacja została przekazana do Zarządu Transportu Miejskiego w celu uzyskania stanowiska. Odpowiedź zostanie udzielona po otrzymaniu informacji z ZTM.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -16959,7 +17087,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "jankowski-karol-interpelacja-nr-872",
-"updated": "2026-12-20T09:40:48",
+"updated": "2027-01-02T10:17:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+872+Radni+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski%2C+Agata+Pruszczy%C5%84ska.pdf/97b5cf5e-4542-0a7f-8605-f9edd81ae328?t=1789378621629",
 "pdf_pismo_nazwa": "Interpelacja+872+Radni+Karol+Jankowski,+Jarosław+Lewandowski,+Agata+Pruszczyńska.pdf",
@@ -16973,16 +17101,82 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.78,
 "tresc_odpowiedzi": "Warszawa, dn. 16.09.2026 r.\nZnak sprawy: UD-XVII-WID-RD.1610.1.2026 r.\n(UD-XVII-ZORIL.0003.7.2026)\nZORIL wpłynęło 16.09.2026 r.\nPani Agata Pruszczyńska\nPan Jarosław Lewandowski\nPan Karol Jankowski\nRadni Dzielnicy Wola\nza pośrednictwem\nZespołu Obsługi Rady i Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 872/7/2026 z dnia 4 września 2026 r. w sprawie montażu biletomatów w rejonie Młynowa i Koła.\n\nInformuję, że z uwagi na konieczność przekazania interpelacji do Zarządu Transportu Miejskiego (jako jednostki właściwej do zajęcia stanowiska), odpowiedź nie może zostać udzielona w ustawowym terminie.\nOdpowiedź na interpelację zostanie udzielona niezwłocznie po uzyskaniu informacji z ZTM.\n\t\t\t\t\t\t\t\tZASTĘPCA BURMISTRZA\nDZIELNICY WOLA M.ST. WARSZAWY\n(-) Adam Hać\n\nSprawę prowadzi: Bogumiła Kołecka, bkolecka@um.warszawa.pl, tel. 22 44 35 720,\nAdres do korespondencji: Wydział Infrastruktury Drogowej, ul. Żelazna 99, 01-017 Warszawa",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Młynów",
+"nazwa": "stacja Metro Młynów"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Płocka",
+"nazwa": "przystanek autobusowy Płocka—Szpital"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "PKP Koło",
+"nazwa": "przystanek tramwajowy PKP Koło"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "PKP Koło",
+"nazwa": "stacja PKP Koło"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Wola",
+"nazwa": "przystanek Zajezdnia Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ac5dc2e4ef7f",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Młyńska",
+"lat": 52.330618,
+"lon": 21.017508,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płocka",
+"lat": 52.236028,
+"lon": 20.965272,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Krzywe Koło",
+"lat": 52.250536,
+"lon": 21.0118,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Fort Wola",
+"lat": 52.225428,
+"lon": 20.930858,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Białołęka",
+"Śródmieście",
+"Wola"
+],
+"obszary": [
+"Białołęka",
+"Śródmieście",
+"Wola"
+],
+"podsumowanie_pismo": "Radny wnioskuje o przekazanie do właściwej jednostki miejskiej wniosku dotyczącego montażu biletomatów w rejonie Młynowa i Koła, w pobliżu przystanków autobusowych i tramwajowych, w tym przy stacji Metro Młynów, przystanku Płocka—Szpital, przystankach tramwajowych PKP Koło oraz rejonie stacji PKP Koło i Zajezdni Wola.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że interpelacja została przekazana do Zarządu Transportu Miejskiego jako jednostki właściwej, a odpowiedź zostanie udzielona po uzyskaniu stanowiska ZTM.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

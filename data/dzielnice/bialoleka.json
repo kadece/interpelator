@@ -17498,7 +17498,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "gut-sebastian-interpelacja-nr-1405",
-"updated": "2026-12-20T09:36:41",
+"updated": "2027-01-02T10:17:05+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1405-interpelacja-skan+%281%29.pdf/86c1b700-9107-ebc1-6e9b-88deb3a8d935?t=1788958606358",
 "pdf_pismo_nazwa": "1405-interpelacja-skan+(1).pdf",
@@ -17516,9 +17516,26 @@
 {
 "rodzaj": "ulica",
 "ulica": "Kartograficzna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Geometryczna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Sieczna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Geodezyjna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Kartograficzna",
+"ulica2": "Geometryczna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f3a1775bd962",
 "lokalizacje": [
 {
@@ -17526,7 +17543,28 @@
 "lat": 52.312546,
 "lon": 21.071859,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Geometryczna",
+"lat": 52.312786,
+"lon": 21.071815,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Sieczna",
+"lat": 52.315031,
+"lon": 21.070631,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Geodezyjna",
+"lat": 52.310358,
+"lon": 21.075814,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -17538,7 +17576,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przygotowanie układu komunikacyjnego rejonu ulic Kartograficznej, Geometrycznej, Siecznej i Geodezyjnej do planowanej budowy nowej szkoły oraz rozwoju zabudowy mieszkaniowej. Wnioskuje o analizę obsługi komunikacyjnej (ruch samochodowy, pieszy, rowerowy i komunikacja miejska), przebudowę skrzyżowania Kartograficznej i Geometrycznej, budowę dróg rowerowych oraz zapewnienie połączenia rejonu Siecznej z Geodezyjną.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy nie przeprowadził ani nie zlecił kompleksowej analizy obsługi komunikacyjnej. Planuje wprowadzić zmiany w organizacji ruchu na skrzyżowaniu Kartograficznej i Geometrycznej, w tym strefę zamieszkania. Budowa drogi Konik Polny jest planowana, jednak brak środków finansowych i rezerw terenu uniemożliwia realizację dróg rowerowych oraz przejęcie ul. Geodezyjnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -17550,7 +17591,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-28",
 "slug": "gut-sebastian-interpelacja-nr-1404",
-"updated": "2026-12-20T09:37:01",
+"updated": "2027-01-02T10:17:09+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/0/1404-interpelacja-skan.pdf/a050d1e3-9fa7-7d85-dfdb-04bec189674f?t=1788956990911",
 "pdf_pismo_nazwa": "1404-interpelacja-skan.pdf",
@@ -17570,11 +17611,15 @@
 "tresc_odpowiedzi": "Warszawa, 16 września 2026\nUD-II-WIR-IP.1610.1.2026.KKO\nPani\nRenata Tomusiak\nPrezes Zarządu\nMiejskiego Przedsiębiorstwa\nWodociągów i Kanalizacji\nw m.st. Warszawie S.A.\nPl. S. Starynkiewicza 5\n02-015 Warszawa\nW sprawie: przyspieszenia działań na rzecz skanalizowania os. Przedwiośnie przy ul. Długorzecznej. Szanowna Pani Prezes,\nw załączeniu przekazuję interpelację nr 1404 Pana Sebastiana Guta, Radnego Dzielnicy Białołęka, z prośbą o udzielenie odpowiedzi według posiadanych kompetencji w sprawie przyspieszenia działań na rzecz skanalizowania osiedla Przedwiośnie przy ul. Długorzecznej.\nOdpowiedź w powyższej sprawie proszę przesłać w wersji papierowej i edytowalnej na adres email:\nbialoleka.sekretariat.wir@um.warszawa.pl\nJednocześnie zwracam się z prośbą o udzielenie odpowiedzi do dnia 02.10.2026 r. zgodnie z § 18. p.1.\nZarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.\nOsoba do kontaktu: Krystyna Kochmańska-Borucka, bialoleka.sekretariat.wir@um.warszawa.pl, tel. 22 44 38 339, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, AE:PL-92714-87755-WRAEC-27.\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n16 września 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\nZałączniki:\n\t1.\tInterpelacja nr 1404 z dn. 09.09.2026 r.\nDo wiadomości:\n\t1.\tPan Sebastian Gut- Radny Dzielnicy Białołęka.\n\nWarszawa, 27 października 2026\nDane osobowe podlegające ochronie\nUD-II-WOR.0003.477.2026\nPan\nSebastian Gut\nRadny Dzielnicy Białołęka\nW sprawie: przyspieszenia działań na rzecz skanalizowania osiedla Przedwiośnie przy ul. Długorzecznej.\nSzanowny Panie,\nw załączeniu przekazuję odpowiedź na interpelację nr 1404, w sprawie przyspieszenia działań na rzecz skanalizowania osiedla Przedwiośnie przy ul. Długorzecznej w Dzielnicy Białołęka, przesłaną przez Zarząd Miejskiego Przedsiębiorstwa Wodociągów i Kanalizacji w m. st. Warszawie S.A.\nOsoba do kontaktu: Krystyna Kochmańska-Borucka, bialoleka.sekretariat.wir@um.warszawa.pl, tel. 22 44 38 339, adres do korespondencji: ul. Modlińska 197, 03-122 Warszawa, AE:PL-92714-87755-WRAEC-27.\nZ wyrazami szacunku\nPiotr Cieszkowski\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Białołęka\n27 października 2026\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\nZałączniki:\n\t1.\tPismo MPWiK z dnia 19.10.2026 r., znak sprawy: PRO.810.3175.24476.2026.PW\n\nWarszawa, 19 października 2026 r.\nZnak sprawy: PRO.810.3175.244766.2026.PW\nPani\nAnna Majchrzak\nBurmistrz\nDzielnicy Białołęka m.st. Warszawy\nul. Modlińska 197\n03-122 Warszawa\nDotyczy: przyspieszenia działań na rzecz skanalizowania osiedla Przedwiośnie przy\nul. Długorzecznej.\nw odpowiedzi na pismo znak: UD-II-WIR-IP. 1610.1.2026.KKO z 16.09.2026 r. i przekazaną interpelację nr 1404 z 6.09.2026 r. Pana Sebastiana Guta, Radnego Dzielnicy Białołęka, w sprawie przyspieszenia działań na rzecz skanalizowania osiedla Przedwiośnie przy ul. Długorzecznej, poniżej informujemy.\nW zakresie pkt 1.\nZe względu na priorytetowy charakter przedmiotowej sprawy, w sprawie możliwości skanalizowania osiedla Przedwiośnie w kontekście decyzji Prezesa Wód Polskich, 8.09.2026 r. odbyło się spotkanie przedstawicieli Spółki z Panią Anną Brzezińską, Członkiem Zarządu Województwa Mazowieckiego, Panią Anną Majchrzak, Burmistrzem Dzielnicy Białołęka oraz Panią Agnieszką Powałą, Wójtem Gminy Nieporęt. Na spotkaniu omówiono aktualną sytuację dotyczącą prowadzonych działań zmierzających do skanalizowania tego rejonu dzielnicy Białołęka, jak również określono ewentualne możliwe scenariusze awaryjne.\nW zakresie pkt 2.\nDo dzisiaj nie została uzgodniona dokumentacja techniczna przepompowni ścieków wraz z przewodami tłocznymi oraz kanałów grawitacyjnych, umożliwiających skanalizowanie osiedla Przedwiośnie. Termin ważności warunków technicznych oraz porozumienia zawartego z firmą Il WJA APARTAMENTY Sp. z o.o. Sp. k., do którego powinna zostać uzgodniona w Spółce dokumentacja techniczna, upływa 29.01.2027 r.\nW zakresie pkt 3.\n28.09.2026 r. odbyło się spotkanie przedstawicieli Spółki z przedstawicielami inwestora, tj. firmy Il WJA APARTAMENTY Sp. z o.o. Sp. k., na którym zostaliśmy poinformowani o działaniach prowadzonych w zakresie przygotowania dokumentacji oraz decyzji administracyjnych, zarówno w zakresie inwestycji mieszkaniowej, jak również sieci' kanalizacyjnej. Zgodnie z deklaracją inwestora, dokumentacja techniczna ma zostać uzgodniona w Spółce w terminie ważności warunków technicznych.\nW zakresie pkt 4.\nSpółka nie jest adresatem ani stroną postępowania administracyjnego prowadzonego w związku z decyzją Prezesa Państwowego Gospodarstwa Wodnego Wody Polskie i nie posiada informacji niezbędnych do udzielenia odpowiedzi na zadane pytanie.\nW zakresie pkt 5.\nSpółka monitoruje proces realizacji zobowiązań inwestora prywatnego, a rozbudowa sieci w tym rejonie Dzielnicy Białołęka jest priorytetowa.\nW zakresie pkt 6.\n69860161559052W chwili obecnej Spółka nie analizuje możliwości przejęcia inicjatywy, w zakresie przygotowania dokumentacji technicznej i w dalszej kolejności realizacji sieci kanalizacyjnej. Należy podkreślić, że podjęcie działań przez Spółkę wiązać by się musiało w pierwszej kolejności z pozyskaniem działki niezbędnej do posadowienia przepompowni ścieków, co w głównej mierze miało by wpływ na terminy realizacji zadania przez MPWiK.\nW zakresie pkt 7.\nPodjęcie działań zmierzających do przygotowania dokumentacji technicznej dla budowy sieci kanalizacji w ul. Długorzecznej oraz ul. Płochocińskiej będzie możliwe po wykonaniu sieci kanalizacyjnej wraz z przepompownią ścieków będących przedmiotem zawartego porozumienia z inwestorem prywatnym. Jest to związane z koniecznością nawiązania do konkretnych rozwiązań technicznych sieci, która będzie odbiornikiem ścieków dla nieruchomości położonych wzdłuż wyżej wymienionych ulic. Z uwagi na stan zaawansowania prac dotyczących realizacji porozumienia, nie jest możliwe określenie na dzień dzisiejszy szczegółowego harmonogramu związanego ze skanalizowaniem tych ulic.\nW zakresie pkt 8.\nOdpowiedź zawarta w pkt 5 i 6.\nW zakresie pkt 9.\nJak wskazaliśmy powyżej, realizacja sieci kanalizacyjnej w tym rejonie Dzielnicy Białołęka jest priorytetowa. Spółka będzie działała we współpracy z Urzędem Dzielnicy na rzecz jak najszybszego wykonania zobowiązań inwestora, wynikających z zawartego porozumienia I docelowego skanalizowania osiedla Przedwiośnie.\nPodkreślamy, że Spółka równolegle prowadzi działania zmierzające do oceny możliwości wykorzystania sieci kanalizacyjnej zlokalizowanej na terenie osiedla Grabina w Gminie Nieporęt, jako tymczasowego odbiornika ścieków z terenu osiedla Przedwiośnie. W tym celu przeprowadzone zostały pomiary dotyczące przepustowości sieci, które obecnie są analizowane i będą podstawą do kolejnych działań Spółki w przedmiotowym zakresie.\nZgodnie z procedurą obowiązującą w Urzędzie m.st. Warszawy, przesyłamy niniejszą informację w celu udzielenia odpowiedzi przez Panią Burmistrz Radnej Dzielnicy Białołęka.\nOsoba do kontaktu: [dane zanonimizowane]\nDo wiadomości:\nPani Anna Śledź - Zastępca Dyrektora Biura Infrastrukt00",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Długorzeczna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Płochocińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b17277b9a7d7",
 "lokalizacje": [
 {
@@ -17582,7 +17627,14 @@
 "lat": 52.360697,
 "lon": 21.029717,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płochocińska",
+"lat": 52.323337,
+"lon": 21.026717,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -17594,7 +17646,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka pyta o aktualny status działań dotyczących skanalizowania osiedla Przedwiośnie przy ulicy Długorzecznej, w tym o postęp prac prywatnego inwestora, terminy realizacji oraz skutki decyzji Prezesa Wód Polskich dotyczącej lokalnej oczyszczalni.",
+"podsumowanie_odpowiedz": "MPWiK informuje, że dokumentacja techniczna nie została jeszcze uzgodniona, a termin ważności porozumienia z inwestorem upływa 29 stycznia 2027 r. Spółka monitoruje postęp prac inwestora i prowadzi analizy dotyczące możliwości wykorzystania istniejącej sieci w Gminie Nieporęt jako tymczasowego odbiornika ścieków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

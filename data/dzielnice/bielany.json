@@ -7243,7 +7243,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "pasik-karolina-interpelacja-nr-302",
-"updated": "2026-12-20T09:32:02",
+"updated": "2027-01-02T10:16:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+302-2026.pdf/0b55bda4-9fe6-1ae1-b201-4b6235c1ca15?t=1788786880570",
 "pdf_pismo_nazwa": "interpelacja+302-2026.pdf",
@@ -7261,56 +7261,26 @@
 "tresc_odpowiedzi": "Warszawa, 15 września 2026 r.\nZnak sprawy: UD-III-WOR.0003.9.2026\nPani\nKarolina Pasik\nRadna Rady Dzielnicy Bielany\nm.st. Warszawy\nW sprawie: interpelacji UD-III-WOR.0003.9.2026 z 3 września 2026 r.\nodpowiadając na Pani interpelację UD-III-WOR.0003.9.2026 z 3 września 2026 r. w sprawie wykonania audytów bezpieczeństwa ruchu drogowego na przejściach dla pieszych zlokalizowanych przy szkołach i przedszkolach uprzejmie informuję, że w zarządzie Dzielnicy Bielany m.st. Warszawy znajdują się jedynie ulice zaliczone do kategorii dróg gminnych oraz wybrane drogi wewnętrze. Ulice zaliczone do kategorii dróg powiatowych, wojewódzkich i krajowych z wyłączeniem dróg ekspresowych oraz autostrad znajdują się natomiast w zarządzie Zarządu Dróg Miejskich.\nNa zlecenie Dzielnicy Bielany m.st. Warszawy w końcówce 2022 r. zostały wykonane audyty bezpieczeństwa ruchu drogowego na przejściach dla pieszych bez wybudowanej sygnalizacji świetlnej na ulicach zaliczonych do kategorii dróg gminnych. Zalecenia audytorów są realizowane w terenie sukcesywnie w miarę posiadanych środków finansowych.\nZwracam również uwagę, że na ulicach zaliczonych do kategorii dróg gminnych z uwagi na funkcję jaką one pełnią są już w większości wykonane progi zwalniające celem wymuszenia fizycznie jazdy pojazdów z małą prędkością oraz skrzyżowania ulic funkcjonują, jako skrzyżowania dróg równorzędnych. Zasada nienadawania pierwszeństwa na skrzyżowaniach stanowi naturalny element uspokojenia ruchu w obszarze zabudowanym.\nJednocześnie informuję, że w celu poprawy bezpieczeństwa pieszych korzystających z przejść dla pieszych Dzielnica Bielany m.st. Warszawy w bieżącym roku między innymi wybudowała w terenie azyle dla pieszych przy dwóch przejściach dla pieszych zlokalizowanych na wlocie ul. Wrzeciono do skrzyżowania z ul. S. B. Lindego oraz wybudowała wyniesioną tarczę skrzyżowania ul. L. Staffa z ul. K. Makuszyńskiego. Ponadto do końca bieżącego roku planowane jest również wykonanie dedykowanego oświetlenia na istniejących przejściach dla pieszych, aby zapewnić lepszą widoczność pieszych dla kierowców pojazdów.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Ilona Popławska",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Stefana Żeromskiego",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Przedszkole nr 2"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"rodzaj": "obszar",
+"nazwa": "Bielany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8d7d4786029f",
-"lokalizacje": [
-{
-"nazwa": "Stefana Żeromskiego 28",
-"lat": 52.277302,
-"lon": 20.948706,
-"precyzja": "adres_przyblizony",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Przedszkole nr 2",
-"lat": 52.242187,
-"lon": 20.997777,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Bielany",
-"Śródmieście"
+"dzielnice_tekst": [
+"Bielany"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Bielany",
-"Śródmieście"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o przeprowadzenie kompleksowego audytu bezpieczeństwa przejść dla pieszych w rejonie szkół i przedszkoli na terenie Dzielnicy Bielany, uwzględniającego m.in. widoczność, oświetlenie, organizację ruchu i możliwość zastosowania dodatkowych rozwiązań poprawiających bezpieczeństwo.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że w 2022 roku przeprowadzono audyty bezpieczeństwa ruchu drogowego na przejściach dla pieszych na drogach gminnych, a zalecenia są realizowane sukcesywnie. W bieżącym roku wykonano azyle dla pieszych przy dwóch przejściach oraz wyniesioną tarczę skrzyżowania, a do końca roku planowane jest oświetlenie dedykowane na istniejących przejściach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7322,7 +7292,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-18",
 "slug": "pasik-karolina-interpelacja-nr-301",
-"updated": "2026-12-20T09:32:14",
+"updated": "2027-01-02T10:16:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+301-2026.pdf/fb9cf9ab-0adb-a7b2-b4b5-3e7fb3420d8b?t=1788780067123",
 "pdf_pismo_nazwa": "interpelacja+301-2026.pdf",
@@ -7338,16 +7308,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.83,
 "tresc_odpowiedzi": "Warszawa, 18 września 2026 r.\nUD-III-WOR.0003.8.2026\nPani\nKarolina Pasik\nRadna Rady Dzielnicy Bielany\nm.st. Warszawy\nW sprawie: interpelacji UD-III-WOR.0003.8.2026 z 3 września 2026 r.\nodpowiadając na Pani interpelację UD-III-WOR.0003.8.2026 z 3 września 2026 r. w sprawie nielegalnych reklam na terenie Dzielnicy Bielany oraz skuteczności działań podejmowanych w celu ich usuwania, uprzejmie informuję, że nielegalne reklamy są usuwane na bieżąco po uzyskaniu zgłoszeń dotyczących reklam umieszczanych bez zezwoleń lub stwierdzeniu ich występowania w trakcie wykonywania obowiązków służbowych. Najczęstszymi przypadkami są zgłoszenia dotyczą tzw. „potykaczy” ustawianych na chodnikach.\nNie są planowane wspólne kontrole z ZDM lub innymi organami. Burmistrz Dzielnicy Bielany m.st. Warszawy zarządza drogami publicznymi gminnymi i wewnętrznymi na terenie dzielnicy, natomiast ulice zaliczone do kategorii dróg powiatowych, wojewódzkich i krajowych z wyłączeniem dróg ekspresowych oraz autostrad znajdują się w zarządzie Zarządu Dróg Miejskich. Każda z jednostek posiada odrębne kompetencje i prowadzi odrębne postępowania dotyczące nielegalnych reklam.\nJednocześnie informuję, że w Wydziale Infrastruktury nie prowadzi się rejestru nielegalnych reklam umieszczonych w pasie drogowym dróg publicznych gminnych.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Ilona Popławska",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Bielany"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "402dd4c11b53",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bielany"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Bielany"
+],
+"podsumowanie_pismo": "Radna pyta o skalę nielegalnych reklam na terenie Dzielnicy Bielany oraz liczbę zgłoszeń w latach 2024-2026. Interesuje ją, jakie działania podejmuje Dzielnica po otrzymaniu informacji o potencjalnie nielegalnych reklamach i czy planowany jest szerszy przegląd reklam we współpracy z ZDM i innymi organami.",
+"podsumowanie_odpowiedz": "Urzędnicy informują, że nielegalne reklamy usuwane są na bieżąco po zgłoszeniach lub stwierdzeniu ich występowania podczas rutynowych kontroli. Najczęściej dotyczą one tzw. „potykaczy” ustawianych na chodnikach. Nie są planowane wspólne kontrole z ZDM lub innymi organami. Burmistrz nie prowadzi rejestru nielegalnych reklam w pasie drogowym dróg gminnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7359,7 +7341,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-10",
 "slug": "pasik-karolina-interpelacja-nr-300",
-"updated": "2026-12-20T09:32:37",
+"updated": "2027-01-02T10:16:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+300-2026.pdf/8d0ddbc4-385f-9934-7210-794ea2a4e4de?t=1788776738936",
 "pdf_pismo_nazwa": "interpelacja+300-2026.pdf",
@@ -7377,19 +7359,32 @@
 "tresc_odpowiedzi": "Warszawa, 9 września 2026 r.\nZnak sprawy: UD-III-WOR.0003.300.2026.KLA\nPan\nKarolina Pasik\nRadna Dzielnicy Bielany m.st.  Warszawy\nDotyczy: interpelacji nr UD-III-WOR.0003.300.2026.KLA z 3 września 2026 r., w sprawie doposażenia placu zabaw przy Stawach Brustmana oraz zapewnienia toalety dla dzieci\nw związku z Pani interpelacją nr UD-III-WOR.0003.300.2026.KLA z 3 września 2026 r., w sprawie doposażenia placu zabaw przy Stawach Brustmana oraz zapewnienia toalety dla dzieci informuję, że administratorem placu zabaw przy Stawach Brustmana jest Warszawska Spółdzielnia Mieszkaniowa Administracja Osiedla Wawrzyszew, ul. Wolumen 8C, 01-912 Warszawa, do której bezpośrednio proszę skierować zapytanie w powyższej sprawie.\nw z. BURMISTRZA\n/-/ Włodzimierz Piątkowski\nZastępca Burmistrza\nDzielnicy Bielany m. st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
+"rodzaj": "obiekt",
+"ulica": "Kazimierza Deyny",
+"nazwa": "Stawy Brustmana"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Kazimierza Deyny",
+"nazwa": "plac zabaw przy Stawach Brustmana"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c6037675c3ee",
 "lokalizacje": [
 {
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
+"nazwa": "Stawy Brustmana",
+"lat": 52.2826,
+"lon": 20.933004,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kazimierza Deyny",
+"lat": 52.241558,
+"lon": 20.901343,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7397,11 +7392,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer"
+"Bielany"
 ],
 "obszary": [
-"Wawer"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o możliwość doposażenia placu zabaw przy Stawach Brustmana w dodatkowe urządzenia dla najmłodszych dzieci, w tym huśtawki z bezpiecznymi siedziskami, oraz o zapewnienie ogólnodostępnej toalety w bezpośrednim sąsiedztwie placu.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazuje zapytanie do Warszawskiej Spółdzielni Mieszkaniowej Administracja Osiedla Wawrzyszew, jako administratora placu zabaw.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7413,7 +7411,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-16",
 "slug": "pasik-karolina-interpelacja-nr-299",
-"updated": "2026-12-20T09:32:52",
+"updated": "2027-01-02T10:16:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+299-2026.pdf/20309f2f-6bd7-6375-b74c-590e974e9a80?t=1788776651392",
 "pdf_pismo_nazwa": "interpelacja+299-2026.pdf",
@@ -7431,80 +7429,26 @@
 "tresc_odpowiedzi": "Warszawa, 15 września 2026 r.\nZnak sprawy: UD-III-WOR.0003.299.2026.KLA\nPani\nKarolina Pasik\nRadna Dzielnicy Bielany m.st.  Warszawy\nDotyczy: interpelacji nr UD-III-WOR.0003.299.2026.KLA z 3 września 2026 r., w sprawie przestrzegania zakazu wprowadzania psów na place zabaw na terenie Dzielnicy Bielany\nw związku z Pani interpelacją nr UD-III-WOR.0003.299.2026.KLA z 3 września 2026 r., w sprawie przestrzegania zakazu wprowadzania psów na place zabaw na terenie Dzielnicy Bielany informuję, że Dzielnica Bielany korzysta z gotowych rozwiązań jakie proponują producenci placów zabaw.\nObecnie stosowane regulaminy placów zabaw i pozostałych stref rekreacyjnych pełnią funkcję spisu dobrych praktyk oraz zasad współżycia społecznego, dobrego obyczaju i kultury społecznej. Dla bezpieczeństwa i komfortu użytkowników ogólnodostępnych obiektów rekreacyjnych w tym placów zabaw liczę na respektowanie zachowania czystości i porządku oraz poszanowania zieleni, nawierzchni bezpiecznych i małej architektury.\nZ informacji pozyskanych od Policji i Straży Miejskiej wynika, że nie było do tej pory odnotowanych zgłoszeń dotyczących zakłócania lub naruszania ładu i porządku publicznego na placach zabaw administrowanych przez Dzielnicę.\nStosowanie zapisu w regulaminie placów zabaw „zakaz wprowadzania psów” stanowi prośbę na zasadach współżycia społecznego i dobrych praktyk.\nZa zaśmiecanie, w tym zanieczyszczenia przestrzeni publicznej w Polsce odpowiada art. 145 Kodeksu wykroczeń, który przewiduje karę grzywny nie niższą niż 500 złotych. Sąd lub organ może dodatkowo nakazać sprawcy posprzątanie miejsca i przywrócenie go do porządku.\nBURMISTRZ\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Grzegorz Pietruczuk",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "adres",
-"ulica": "Stefana Żeromskiego",
-"numer": "23"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Raków"
+"rodzaj": "dzielnica",
+"nazwa": "Bielany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "734a455b596c",
-"lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Stefana Żeromskiego 23",
-"lat": 52.276108,
-"lon": 20.95066,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Raków",
-"lat": 52.194481,
-"lon": 20.935848,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Bielany",
-"Śródmieście",
-"Włochy"
+"dzielnice_tekst": [
+"Bielany"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Bielany",
-"Śródmieście",
-"Włochy"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna pyta o możliwości skutecznego egzekwowania zakazu wprowadzania psów na place zabaw na terenie Dzielnicy Bielany, wskazując na brak podstaw prawnych do interwencji służb porządkowych w przypadku naruszenia tego zakazu. Pyta o podmiot odpowiedzialny za zatwierdzanie regulaminów placów zabaw oraz o ewentualne działania Zarządu Dzielnicy w celu wprowadzenia regulacji umożliwiających egzekwowanie zakazu.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że regulaminy placów zabaw pełnią rolę spisu dobrych praktyk i zasad współżycia społecznego, a ich naruszenie nie stanowi podstawy do interwencji służb porządkowych. Obecnie zakaz wprowadzania psów ma charakter prośby, a egzekwowanie dotyczy głównie zaśmiecenia przestrzeni publicznej na podstawie art. 145 Kodeksu wykroczeń.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
