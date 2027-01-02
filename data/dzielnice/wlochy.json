@@ -2938,7 +2938,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-30",
 "slug": "grupa-radnych-interpelacja-nr-467",
-"updated": "2026-12-20T08:35:24",
+"updated": "2027-01-02T09:56:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+467.pdf/1ab9516b-e4e0-09e7-21aa-21f3afc130e6?t=1790762115980",
 "pdf_pismo_nazwa": "BIP+467.pdf",
@@ -2955,53 +2955,34 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\n\r\nAleja Krakowska 257,02-133 Warszawa, tel. 22 443 42 00,faks 22 443 42 03\r\nwlochy.sekretariatQum.warszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, 2 „AO. LdGv\r\n\r\nzak sprawy: UD-XVI-WOR.0003.43.2026\r\n\r\nUrząd Miasta Stołecznego Warszawy\r\nUrząd Dzielnicy Włochy\r\n\r\nWydział Obsługi Rady Dzielnicy Włochy\r\n\r\ndac | a Olga Ignatowska,\r\nEARW 2026 -10- 06 Szymon Bulwan\r\npz Radni Dzielnicy Włochy m.st. Warszawy\r\nPodpis ..... PECO SEKWRTRKG GR GZWTEGGÓWE\r\nDotyczy: BIP 467\r\nKa Ć_ —————————\r\n\r\nw odpowiedzi na Państwa interpelację, dotyczącą pikników organizowanych w placówkach\r\noświatowych na terenie Dzielnicy Włochy w latach 2022-2026 oraz planowanych wydarzeń na rok\r\n2027 i procedur podejmowania decyzji o lokalizacji tych wydarzeń, złożoną 24 września 2026 r.,\r\nuprzejmie informuję, że przygotowanie kompleksowej odpowiedzi wymaga przeprowadzenia\r\ndodatkowych czynności związanych z pozyskaniem i weryfikacją danych.\r\n\r\nZ uwagi na konieczność zgromadzenia informacji z wielu jednostek oświatowych oraz komórek\r\norganizacyjnych Urzędu Dzielnicy, a następnie ich analizy i weryfikacji pod kątem kompletności oraz\r\nzgodności z posiadaną dokumentacją finansową i organizacyjną, przygotowanie rzetelnej odpowiedzi\r\nw ustawowym terminie nie jest możliwe.\r\n\r\nW związku z powyższym informuję, że odpowiedź na przedmiotową interpelację zostanie udzielona do\r\n\r\n30 października 2026 r. Pozwoli to na zebranie pełnych i zweryfikowanych danych oraz przygotowanie\r\nwyczerpującej odpowiedzi na wszystkie poruszone zagadnienia.\r\n\r\nDo wiadomości: Pani Halina Berłowska, Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
+"rodzaj": "obiekt",
 "ulica": "Cietrzewia",
-"numer": "22a"
+"numer": "22a",
+"nazwa": "Szkoła Podstawowa nr 84 im. Józefa Piłsudskiego"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Kanadyjska Szkoła Podstawowa nr 84"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 94 im. I Marszałka Polski Józefa Piłsudskiego"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Włochy"
+"ulica": "Cietrzewia",
+"numer": "22a",
+"nazwa": "Szkoła Podstawowa nr 94 im. Józefa Piłsudskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "76788939b09a",
 "lokalizacje": [
-{
-"nazwa": "Cietrzewia 22a",
-"lat": 52.20192,
-"lon": 20.924363,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Kanadyjska Szkoła Podstawowa nr 84",
 "lat": 52.191645,
 "lon": 20.998748,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Szkoła Podstawowa nr 94 im. I Marszałka Polski Józefa Piłsudskiego",
 "lat": 52.202157,
 "lon": 20.924392,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Włochy",
-"lat": 52.192292,
-"lon": 20.959289,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3015,7 +2996,10 @@
 "obszary": [
 "Mokotów",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnioskują o udostępnienie zestawienia informacji dotyczących pikników, festynów i wydarzeń ogólnodostępnych organizowanych w latach 2022–2026 na terenie włochowskich szkół publicznych, z podziałem na szkoły podstawowe i średnie, wraz z terminami, wysokością środków finansowych z budżetu m.st. Warszawy (Dzielnicy Włochy) oraz źródłem finansowania. Proszą także o informacje dotyczące planowanych wydarzeń na rok 2027 oraz procedur podejmowania decyzji o lokalizacji takich imprez.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy informuje, że przygotowanie kompleksowej odpowiedzi wymaga dodatkowych czynności związanych z pozyskaniem i weryfikacją danych z jednostek oświatowych oraz komórek organizacyjnych urzędu. Z uwagi na konieczność zebrania i analizy informacji, odpowiedź zostanie udzielona do 30 października 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

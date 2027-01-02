@@ -1418,7 +1418,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "kuszlejko-tomasz-interpelacja-nr-424",
-"updated": "2026-12-20T08:34:16",
+"updated": "2027-01-02T09:57:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+424.pdf/06e9ac43-6da4-69c0-c420-5ec58b408dd6?t=1790330245059",
 "pdf_pismo_nazwa": "Interpelacja+424.pdf",
@@ -1435,66 +1435,41 @@
 "tresc_odpowiedzi": "Ads\r\n\r\n;2 Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa. tel. 22 443 50 02,22 443 50 03, faks 22 443 50 04\r\nwilanow.sekretoriatQum.worszawa.pl, um.warszawa.pl, wiłanow.um.warszawa.pl\r\n\r\nWarszawa, 6 października 2026\r\nZnak sprawy: UD-XV-WOR.0003.24.2026.MPI\r\n\r\nPani\r\n\r\nAgnieszka Jakubowska\r\nDyrektor\r\n\r\nBiura Gospodarki Odpadami\r\n\r\nDotyczy: interpelacji nr 424\r\nSzanowna Pani Dyrektor,\r\n\r\nw związku z interpelacją Pana Tomasza Kuszłejko, radnego Dzielnicy Wilanów z 24 września 2026 r.\r\n(dokument w załączeniu do pisma), dotycząca organizacji odbioru odpadów komunalnych i konieczności\r\nwprowadzenia zmian w jego realizacji, zwracam się z prośbą o przekazanie informacji niezbędnych\r\n\r\ndo udzielenia odpowiedzi.\r\n\r\nOsoba do kontaktu: Magdalena Piwocka, Wydział Ochrony Środowiska dla Dzielnicy Wilanów,\r\ntel. 22 443-50-18 lub e-mail: wilanow.wosQum.warszawa.pl, adres do korespondencji:\r\nul. F. Klimczaka2, 02-797 Warszawa, AE:PL-77331-20283-VSWGE-27.\r\n\r\nZ wyrazami szacunku\r\n\r\nArtur Buczyński\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wilanów\r\n\r\n6 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\nZałączniki:\r\n1. Interpelacja z 24 września br. Pana Tomasza Kuszłejko\r\nDo wiadomości:\r\n\r\n1. Pan Tomasza Kuszłejko, radny Dzielnicy Wilanów\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\n06 -10- 2026\r\n\r\nWPŁYNĘŁO",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "4"
-},
-{
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "2"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Aleja Wilanowska"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Rzodkiewki"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Mango"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Arbużowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "896845515008",
 "lokalizacje": [
-{
-"nazwa": "Franciszka Klimczaka 4",
-"lat": 52.164505,
-"lon": 21.081641,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Franciszka Klimczaka 2",
-"lat": 52.164609,
-"lon": 21.082653,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Wilanowska",
-"lat": 52.174892,
-"lon": 21.044947,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Rzodkiewki",
 "lat": 52.160396,
 "lon": 21.058783,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Mango",
+"lat": 52.167724,
+"lon": 21.059733,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Arbuzowa",
+"lat": 52.169585,
+"lon": 21.055378,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1502,11 +1477,18 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
+"Mokotów",
+"Ursynów",
 "Wilanów"
 ],
 "obszary": [
+"Mokotów",
+"Ursynów",
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie interwencji w sprawie niskiej jakości worków na odpady komunalne (żółte worki), ich częstego rozrywania przez zwierzęta oraz zbyt rzadkiego wywozu (raz na cztery tygodnie), co powoduje problemy higieniczne i bałagan na ulicach.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza skierował zapytanie do Biura Gospodarki Odpadami w celu uzyskania informacji niezbędnych do udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1518,7 +1500,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "kuszlejko-tomasz-interpelacja-nr-423",
-"updated": "2026-12-20T08:34:33",
+"updated": "2027-01-02T09:57:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+423.pdf/43020f03-0cd1-2cc8-dd3a-7f9d5bb51369?t=1790330244582",
 "pdf_pismo_nazwa": "Interpelacja+423.pdf",
@@ -1537,9 +1519,22 @@
 {
 "rodzaj": "ulica",
 "ulica": "Rzodkiewki"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Hlonda"
+},
+{
+"rodzaj": "adres",
+"ulica": "Prymasa Augusta Hlonda",
+"numer": "1"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Wilanów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0c183bf44c35",
 "lokalizacje": [
 {
@@ -1547,11 +1542,27 @@
 "lat": 52.160396,
 "lon": 21.058783,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Prymasa Augusta Hlonda",
+"lat": 52.158055,
+"lon": 21.066499,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Prymasa Augusta Hlonda 1",
+"lat": 52.159552,
+"lon": 21.070928,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wilanów"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -1559,7 +1570,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o postęp realizacji drogi 19KDD / ul. Rzodkiewki na południe od Hlonda, w tym o możliwość kontynuacji drogi w korytarzu 19KDD po zakończeniu obecnego odcinka inwestycji prywatnego inwestora. Interesuje go, czy przyjęte rozwiązania projektowe nie uniemożliwią późniejszej realizacji dalszego odcinka oraz jak zostanie zachowany dostęp do drogi publicznej dla działek nr 27/1 i 27/2.",
+"podsumowanie_odpowiedz": "Urząd informuje, że umowa z inwestorem nie przewiduje bezpośredniej obsługi komunikacyjnej działek nr 27/1 i 27/2, jednak przyjęte rozwiązania nie zamykają możliwości ich późniejszego skomunikowania. Kontynuacja budowy wymagać będzie kolejnej umowy i zabezpieczenia środków finansowych. Właściciele działek zostali powiadomieni o możliwości rozpoczęcia uzgodnień w przyszłości.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1571,7 +1585,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-05",
 "slug": "muszynska-magdalena-interpelacja-nr-422",
-"updated": "2026-12-20T08:33:07",
+"updated": "2027-01-02T09:57:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+422.pdf/25453be8-c5b7-0c40-e3fb-6ba2315a0b6d?t=1790330244041",
 "pdf_pismo_nazwa": "Interpelacja+422.pdf",
@@ -1590,29 +1604,19 @@
 {
 "rodzaj": "adres",
 "ulica": "Uprawna",
-"numer": "9"
-},
-{
-"rodzaj": "obiekt",
+"numer": "9/17",
 "nazwa": "Szkoła Podstawowa nr 169 im. Orła Białego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "68f3078d7588",
 "lokalizacje": [
 {
-"nazwa": "Uprawna 9",
+"nazwa": "Uprawna 9/17",
 "lat": 52.156802,
 "lon": 21.091842,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Szkoła Podstawowa nr 169 im. Orła Białego",
-"lat": 52.157096,
-"lon": 21.091752,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1624,7 +1628,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o zabezpieczenie środków finansowych oraz podjęcie kroków formalno-technicznych, w tym ekspertyzę techniczną, niezbędnych do montażu klimatyzacji w budynku Szkoły Podstawowej nr 169 przy ul. Uprawnej 9/17, wynikających z trudnych warunków termicznych w okresie letnim.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy zleci wykonanie dokumentacji technicznej w ramach posiadanych środków. Jednocześnie wystąpił do Biura Infrastruktury Urzędu Miasta Stołecznego Warszawy o przyznanie dodatkowych środków na poprawę efektywności energetycznej w obiektach oświatowych, co umożliwi realizację montażu klimatyzacji po uzyskaniu finansowania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1636,7 +1643,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-24",
 "slug": "muszynska-magdalena-interpelacja-nr-421",
-"updated": "2026-12-20T08:33:22",
+"updated": "2027-01-02T09:57:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+421.pdf/4c70fab6-e798-cea2-b23d-4a3c582d8391?t=1790330243413",
 "pdf_pismo_nazwa": "Interpelacja+421.pdf",
@@ -1662,10 +1669,11 @@
 },
 {
 "rodzaj": "obiekt",
+"ulica": "Młocarni",
 "nazwa": "Szkoła Podstawowa nr 169 im. Orła Białego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6d7fd305d5b8",
 "lokalizacje": [
 {
@@ -1673,21 +1681,21 @@
 "lat": 52.157392,
 "lon": 21.090808,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Uprawna",
 "lat": 52.156576,
 "lon": 21.092402,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Szkoła Podstawowa nr 169 im. Orła Białego",
 "lat": 52.157096,
 "lon": 21.091752,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1699,7 +1707,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy wnioskuje o wprowadzenie strefy zakazu parkowania hulajnóg elektrycznych na ulicach Młocarni i Uprawnej w rejonie Szkoły Podstawowej nr 169, w tym utworzenie cyfrowej strefy wyłączenia w aplikacjach operatorów, natychmiastowe uprzątnięcie zalegających pojazdów oraz wzmożenie kontroli Straży Miejskiej.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że sprawa została skierowana do Zarządu Dróg Miejskich, a Urząd Dzielnicy wystąpi do Straży Miejskiej o zwiększenie kontroli na wskazanych ulicach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

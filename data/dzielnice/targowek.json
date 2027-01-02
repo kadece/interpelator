@@ -4789,7 +4789,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "zielinski-norbert-interpelacja-nr-793-1",
-"updated": "2026-12-20T08:29:41",
+"updated": "2027-01-02T09:57:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_793_wersja_dost%C4%99pna_dane_zanonimizowane.pdf/cc18a31b-4665-778a-3166-50e1473b64a0?t=1791564527601",
 "pdf_pismo_nazwa": "inter_nr_793_wersja_dostępna_dane_zanonimizowane.pdf",
@@ -4808,9 +4808,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Rusiecka"
+},
+{
+"rodzaj": "adres",
+"ulica": "Kolejarska",
+"numer": "38A"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "19995dae8026",
 "lokalizacje": [
 {
@@ -4818,7 +4823,14 @@
 "lat": 52.292325,
 "lon": 21.077244,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kolejarska 38A",
+"lat": 52.29275,
+"lon": 21.078197,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4830,7 +4842,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o stan nawierzchni ul. Rusieckiej, która ulega degradacji z powodu ruchu ciężkiego sprzętu budowlanego i dojazdów do magazynu. Wnioskuje o pilną naprawę dziur lub modernizację ulicy oraz o montaż oświetlenia na działce ewidencyjnej nr 9 z obrębu 4-09-08.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że montaż oświetlenia na wskazanej działce wymagałby przebudowy pasa drogowego, co nie jest możliwe technicznie i budżetowo. Dodatkowo działka ewidencyjna nr 9 z obrębu 4-09-08 pozostaje w nieuregulowanym statusie prawnym, pozostając we władaniu m.st. Warszawy, a właściciel nie został ustalony.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4842,7 +4857,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "zielinski-norbert-interpelacja-nr-792-1",
-"updated": "2026-12-20T08:29:49",
+"updated": "2027-01-02T09:58:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_792_wersja_dost%C4%99pna.pdf/e1d0435d-40cf-8ef0-6fc3-a3f448dfb485?t=1790328249383",
 "pdf_pismo_nazwa": "inter_nr_792_wersja_dostępna.pdf",
@@ -4860,18 +4875,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Targówek"
+"ulica": "Targówek",
+"nazwa": "Komisariat Policji Warszawa Targówek VI"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "53d26c49a346",
 "lokalizacje": [
 {
-"nazwa": "Warszawa Targówek",
-"lat": 52.264248,
-"lon": 21.05174,
+"nazwa": "Komisariat Policji Warszawa Targówek",
+"lat": 52.289124,
+"lon": 21.040082,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4883,7 +4899,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość dofinansowania zakupu oznakowanego pojazdu służbowego dla Komisariatu Policji Warszawa Targówek VI, wskazując na dotychczasowe wsparcie dla lokalnych służb mundurowych i potrzebę podnoszenia bezpieczeństwa dzielnicy.",
+"podsumowanie_odpowiedz": "Burmistrz podejmie starania o dofinansowanie zakupu radiowozu dla Komendy Rejonowej Policji Warszawa VI, jeśli zostaną wygospodarowane oszczędności w budżecie dzielnicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4895,7 +4914,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "zielinski-norbert-interpelacja-nr-791",
-"updated": "2026-12-20T08:29:57",
+"updated": "2027-01-02T09:58:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_791_wersja_dost%C4%99pna.pdf/fd5e017d-119f-3e08-3ef4-13be71b31365?t=1790329225040",
 "pdf_pismo_nazwa": "inter_nr_791_wersja_dostępna.pdf",
@@ -4912,55 +4931,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 1 października 2026\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.30.2026.PLA\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelacje nr 791.\r\n\r\nSzanowny Panie,\r\n\r\nUrząd Dzielnicy Targówek m.st. Warszawy współpracuje z Regionalnym Centrum Krwiodawstwa i\r\nKrwiolecznictwa w Warszawie w kwestii organizacji akcji ktwiodawstwa. Kolejna akcja została\r\nzaplanowana na 7 grudnia 2026 r. na parkingu przy Urzędzie.\r\n\r\nRegionalne Centrum Krwiodawstwa i Krwiolecznictwa w Warszawie nie jest zainteresowane\r\npołączeniem akcji krwiodawstwa z Dniem Dawcy Szpiku pod patronatem Fundacji DKMS.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n1 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "24"
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "518a4c6f285f",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o zorganizowanie kolejnej akcji krwiodawstwa na Targówku w grudniu oraz połączenie jej z Dniem Dawcy Szpiku pod patronatem Fundacji DKMS.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że kolejna akcja krwiodawstwa zaplanowana jest na 7 grudnia 2026 r. na parkingu przy Urzędzie. Regionalne Centrum Krwiodawstwa i Krwiolecznictwa nie wyraziło zgody na połączenie akcji z Dniem Dawcy Szpiku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4972,7 +4962,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "zielinski-norbert-interpelacja-nr-790-1",
-"updated": "2026-12-20T08:30:09",
+"updated": "2027-01-02T09:58:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_790_wersja_dost%C4%99pna.pdf/392c912b-5b2c-ea50-2909-8f580cbc5fd0?t=1790328241549",
 "pdf_pismo_nazwa": "inter_nr_790_wersja_dostępna.pdf",
@@ -4988,7 +4978,7 @@
 "ulica": "Radzymińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fcac6d164e36",
 "lokalizacje": [
 {
@@ -4996,7 +4986,7 @@
 "lat": 52.278171,
 "lon": 21.067818,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5008,7 +4998,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań w celu ograniczenia nielegalnych wyścigów samochodowych i przekraczania prędkości na ul. Radzymińskiej, które utrudniają mieszkańcom spokój i bezpieczeństwo.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że problem jest monitorowany, a działania podejmowane są w ramach współpracy z policją i strażą miejską. Wprowadzono dodatkowe kontrole prędkości i patrolowanie newralgicznych odcinków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5020,7 +5013,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-06",
 "slug": "zielinski-norbert-interpelacja-nr-789-1",
-"updated": "2026-12-20T08:30:24",
+"updated": "2027-01-02T09:58:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_789_wersja_dost%C4%99pna.pdf/1587d38d-5106-bab4-1d6b-0190027db39a?t=1790325057396",
 "pdf_pismo_nazwa": "inter_nr_789_wersja_dostępna.pdf",
@@ -5037,31 +5030,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n(U\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 12 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.25.2026.KSI\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 789.\r\n\r\nSzanowny Panie,\r\nUrząd Dzielnicy Targówek m.st. Warszawy przeanalizuje możliwość rozbudowy i doposażenia placu\r\nzabaw z budżetu na 2027 r.\r\n\r\nSprawę poprawy bezpieczeństwa przekazałem do Stołecznego Centrum Bezpieczeństwa Urzędu m.st.\r\nWarszawy. Odpowiedź przekażę niezwłocznie po otrzymaniu.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n12 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
 "rodzaj": "skrzyzowanie",
 "ulica": "Potulicka",
 "ulica2": "Tużycka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ac7e7a1f5236",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Potulicka / Tużycka",
 "lat": 52.280393,
 "lon": 21.083075,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5073,7 +5055,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o możliwość objęcia terenu placu zabaw na rogu ul. Potulickiej i ul. Tużyckiej miejskim monitoringiem wizyjnym oraz o intensyfikację patroli służb porządkowych, w tym Straży Miejskiej i Policji, ze szczególnym uwzględnieniem godzin wieczornych. Prosi również o informację dotyczącą szansy rozbudowy i doposażenia placu zabaw.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Targówek przeanalizuje możliwość rozbudowy i doposażenia placu zabaw z budżetu na 2027 rok. Sprawę poprawy bezpieczeństwa przekazano do Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy, odpowiedź zostanie przekazana po jej otrzymaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

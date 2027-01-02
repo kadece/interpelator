@@ -13546,7 +13546,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-17",
 "slug": "gosiewska-juliana-interpelacja-nr-918",
-"updated": "2026-12-20T08:36:14",
+"updated": "2027-01-02T09:56:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+918+Radni+Juliana+Gosiewska%3B+Jaros%C5%82aw+Lewandowski.pdf/28ead412-56eb-d0a0-91f2-94c49b160b87?t=1792147160099",
 "pdf_pismo_nazwa": "Interpelacja+918+Radni+Juliana+Gosiewska;+Jarosław+Lewandowski.pdf",
@@ -13565,29 +13565,18 @@
 {
 "rodzaj": "adres",
 "ulica": "Ogrodowa",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"numer": "28/30"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6c867afbb6e2",
 "lokalizacje": [
 {
-"nazwa": "Ogrodowa 28",
+"nazwa": "Ogrodowa 28/30",
 "lat": 52.239613,
 "lon": 20.989233,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13599,7 +13588,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o natychmiastowe zabezpieczenie instalacji elektrycznej w betonowej latarni ulicznej nr 16126, która nie posiada drzwiczek rewizyjnych, a jej instalacja osłonięta jest jedynie kawałkiem gumy. Interesuje ją, czy latarnia jest jeszcze w okresie gwarancyjnym i dlaczego nie przywrócono jej stanu pierwotnego.",
+"podsumowanie_odpowiedz": "Sprawa została przekazana do Zarządu Dróg Miejskich, który jest odpowiedzialny za oświetlenie uliczne w Warszawie. Odpowiedź zostanie udzielona po otrzymaniu informacji z tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13637,7 +13629,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "jankowski-karol-zapytanie-nr-914",
-"updated": "2026-12-20T08:34:55",
+"updated": "2027-01-02T09:56:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Zapytanie+914+Radny+Karol+Jankowski.pdf/74d76028-a2ac-2ab1-010a-0fbe46359b9b?t=1790343451309",
 "pdf_pismo_nazwa": "Zapytanie+914+Radny+Karol+Jankowski.pdf",
@@ -13654,42 +13646,30 @@
 "tresc_odpowiedzi": "ki\r\n\r\ne Burmistrz Dzielnicy Wola Miasta Stołecznego Warszawy\r\nAleja „Solidarności” 90, 01-003 Warszawa, tel. 22 443 56 06, faks 443 56 00\r\nwola.sekretariatQum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 2026-10-16\r\nZnak sprawy: UD-XVII-ZORIL.0003.49.2026.\r\n\r\nPan\r\n\r\nKarol Jankowski\r\n\r\nRadny Dzielnicy Wola\r\n\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nZespołu Obsługi Rady Dzielnicy\r\nFunduszy Zewnętrznych\r\n\r\ni Inicjatyw Lokalnych\r\n\r\ndla Dzielnicy Wola\r\n\r\nw miejscu\r\n\r\nDotyczy: Zapytania nr 914/49/2026 z dnia 24.09.2026 r. w sprawie utrzymania chodników,\r\nterenów zielonych oraz przygotowania Dzielnicy Wola do sezonu jesienno-zimowego.\r\n\r\nOdpowiadając na Pana zapytanie informuję, iż utrzymanie chodników, terenów zielonych leży w\r\nkompetencji: Wydziału Infrastruktury dla Dzielnicy Wola (WID), Wydziału Ochrony Środowiska dla Dzielnicy\r\nWola(WO$), Zakładu Gospodarowania Nieruchomościami dla Dzielnicy Wola (ZGN), Zarządu Dróg Miejskich\r\n(ZDM), oraz instytucji prywatnych. Wobec powyższego Pana interpelacja zostaje przekazana zgodnie z\r\nkompetencjami do WOŚ, ZGN, ZDM.\r\n\r\nOdpowiedź na Pana zapytanie, w zakresie działań m.st. Warszawy, zostanie udzielona niezwłocznie po\r\notrzymaniu informacji z wymienionych jednostek miejskich.\r\n\r\nZASTĘPCA BURMISTRZA\r\nDZIELNICY WOLA M.ST. WARSZAWY\r\nwz. Adam Hać (-)\r\n\r\nSprawę prowadzi: Jacek Woźniak, jacek.wozniakQum.warszawa.pl, telefon: (22) 44-35-730,\r\nadres do korespondencji: ul. Żelazna 99, 01-017 Warszawa, ePUAP:/UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nDo wiadomości:\r\n\r\n1. a/a.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja „Solidarności”",
-"numer": "90"
+"rodzaj": "obszar",
+"nazwa": "Młynów"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Fort Wola"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Rondo Legii Warszawa"
+"rodzaj": "obszar",
+"nazwa": "Koło"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d9f17de0b202",
 "lokalizacje": [
 {
-"nazwa": "Aleja „Solidarności” 90",
-"lat": 52.240269,
-"lon": 20.987841,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Młynów",
+"lat": 52.242365,
+"lon": 20.969056,
+"precyzja": "obszar",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Fort Wola",
-"lat": 52.225428,
-"lon": 20.930858,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Koło",
+"lat": 52.247139,
+"lon": 20.945229,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13701,7 +13681,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Wola pyta o działania podjęte wobec firm odpowiedzialnych za zimowe utrzymanie chodników i terenów publicznych po sezonie 2025/2026, w tym ewentualne kary umowne, zmiany wykonawców oraz wprowadzone rozwiązania na sezon jesienno-zimowy 2026/2027.",
+"podsumowanie_odpowiedz": "Przekazano do Wydziału Ochrony Środowiska, Zakładu Gospodarowania Nieruchomościami oraz Zarządu Dróg Miejskich w celu udzielenia odpowiedzi w zakresie ich kompetencji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13713,7 +13696,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-15",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-913",
-"updated": "2026-12-20T08:33:59",
+"updated": "2027-01-02T09:56:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+913+Radna+Juliana+Gosiewska%2C+Radny+Jaros%C5%82aw+Lewandowski.pdf/5513c44f-143b-d6c4-7322-1babe36f0a64?t=1790343292436",
 "pdf_pismo_nazwa": "Interpelacja+913+Radna+Juliana+Gosiewska,+Radny+Jarosław+Lewandowski.pdf",
@@ -13733,9 +13716,17 @@
 "rodzaj": "adres",
 "ulica": "Prosta",
 "numer": "70"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Hrubieszowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Przyokopowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d89d83c3fffd",
 "lokalizacje": [
 {
@@ -13743,7 +13734,21 @@
 "lat": 52.229835,
 "lon": 20.979668,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Hrubieszowska",
+"lat": 52.230065,
+"lon": 20.979384,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przyokopowa",
+"lat": 52.231065,
+"lon": 20.980593,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13755,7 +13760,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o rekultywację pustej misy ziemnej wokół drzewa przy budynku \"Crown Point\" przy ulicy Prostej 70, proponując zasianie trawy lub wypełnienie białymi kamykami, podobnie jak w innych miejscach wzdłuż ulicy Hrubieszowskiej.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że ściółka kamienna nie jest zalecana ze względu na nagrzewanie się latem, a zasianie trawy wiąże się z ryzykiem uszkodzenia pnia. Wydział Ochrony Środowiska zaplanuje posadzenie roślinności okrywowej do 30.05.2027 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13767,7 +13775,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-15",
 "slug": "gosiewska-juliana-interpelacja-nr-913",
-"updated": "2026-12-20T08:36:23",
+"updated": "2027-01-02T09:56:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+913+Radna+Juliana+Gosiewska%2C+Radny+Jaros%C5%82aw+Lewandowski.pdf/5513c44f-143b-d6c4-7322-1babe36f0a64?t=1790343292436",
 "pdf_pismo_nazwa": "Interpelacja+913+Radna+Juliana+Gosiewska,+Radny+Jarosław+Lewandowski.pdf",
@@ -13787,9 +13795,17 @@
 "rodzaj": "adres",
 "ulica": "Prosta",
 "numer": "70"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Hrubieszowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Przyokopowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d89d83c3fffd",
 "lokalizacje": [
 {
@@ -13797,7 +13813,21 @@
 "lat": 52.229835,
 "lon": 20.979668,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Hrubieszowska",
+"lat": 52.230065,
+"lon": 20.979384,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Przyokopowa",
+"lat": 52.231065,
+"lon": 20.980593,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13809,7 +13839,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna i radny wnioskują o rekultywację pustej misy ziemnej wokół drzewa przy budynku \"Crown Point\" przy ulicy Prostej 70, proponując zasianie trawy lub wypełnienie białymi kamykami, podobnie jak w innych miejscach wzdłuż ulicy Hrubieszowskiej.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że ściółka kamienna nie jest zalecana ze względu na nagrzewanie się latem, a sianie trawy grozi uszkodzeniem pnia drzewa. Wydział Ochrony Środowiska zaplanuje posadzenie roślinności okrywowej wiosną 2027 roku, z realizacją do 30 maja 2027.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -13821,7 +13854,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-912",
-"updated": "2026-12-20T08:33:29",
+"updated": "2027-01-02T09:56:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Zapytanie+912+Radny+Jaros%C5%82aw+Lewandowski.pdf/478ea8e9-06df-793c-0e3f-3c7dd323f112?t=1790343164033",
 "pdf_pismo_nazwa": "Zapytanie+912+Radny+Jarosław+Lewandowski.pdf",
@@ -13843,7 +13876,7 @@
 "numer": "9"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "63e6fb891126",
 "lokalizacje": [
 {
@@ -13851,7 +13884,7 @@
 "lat": 52.229839,
 "lon": 20.978926,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13863,7 +13896,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o dalsze losy przedwojennej kamienicy przy ulicy Hrubieszowskiej 9, w tym o jej obecnego właściciela, plany remontowe oraz przewidywaną funkcję w zagospodarowaniu terenu.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje odpowiedź Zakładu Gospodarowania Nieruchomościami w Dzielnicy Wola, która wskazuje, że kamienica pozostaje w gestii gminy i nie przewiduje się jej remontu ani zmiany funkcji w najbliższym czasie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

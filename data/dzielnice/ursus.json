@@ -5540,7 +5540,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-208",
-"updated": "2026-12-20T08:36:30",
+"updated": "2027-01-02T09:57:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/92064291/Z-2026-09-24_208.pdf/3b8b116a-b874-c1bd-5a5b-00abc6a1da4e?t=1792672397737",
 "pdf_pismo_nazwa": "Z-2026-09-24_208.pdf",
@@ -5558,10 +5558,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Karola Taylora"
+"ulica": "Taylora"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b3cda9952569",
 "lokalizacje": [
 {
@@ -5569,7 +5569,7 @@
 "lat": 52.200183,
 "lon": 20.879766,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5581,7 +5581,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy Urząd Dzielnicy planuje wykonanie ogrodzenia zieleni przy ulicy Taylora, ze względu na wjeżdżanie samochodów dostawczych na trawnik.",
+"podsumowanie_odpowiedz": "Urząd informuje, że środki finansowe na trwałe ogrodzenie zostały wyczerpane, ale zaplanowano doraźne zabezpieczenie drewnianymi kłodami w krytycznych miejscach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -5593,7 +5596,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-207",
-"updated": "2026-12-20T08:36:38",
+"updated": "2027-01-02T09:57:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/92064291/Z-2026-09-24_207.pdf/ce6336f9-4597-9196-d90d-59920f89896c?t=1792493632868",
 "pdf_pismo_nazwa": "Z-2026-09-24_207.pdf",
@@ -5614,7 +5617,7 @@
 "ulica": "Dyrekcyjna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9d9cfa7f4a0a",
 "lokalizacje": [
 {
@@ -5622,7 +5625,7 @@
 "lat": 52.198429,
 "lon": 20.888652,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5634,7 +5637,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta, kiedy deweloper UDI TAU rozpocznie przebudowę ulicy Dyrekcyjnej i jaki będzie harmonogram prac.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że inwestor uzyskał komplet dokumentacji i przygotowuje się do rozpoczęcia robót. Szczegółowy harmonogram nie jest dostępny, gdyż prace realizuje podmiot prywatny, jednak zakończenie robót musi nastąpić przed uzyskaniem pozwolenia na użytkowanie inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -5646,7 +5652,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-206",
-"updated": "2026-12-20T08:36:46",
+"updated": "2027-01-02T09:57:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/92064291/Z-2026-09-24_206.pdf/df4e50f3-f655-edf8-0ff0-436d67d55903?t=1792493632511",
 "pdf_pismo_nazwa": "Z-2026-09-24_206.pdf",
@@ -5663,30 +5669,20 @@
 "tresc_odpowiedzi": "p\r\nBurmistrz Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nPlac Czerwca 1976 r. nr 1, 02-495 Warszawa, tel. 22 443 60 60, faks 22 443 60 11\r\nursus.sekretariatQum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nWarszawa, 6 października 2026 r.\r\nUD-XI-WOR.0003.77.2026\r\n\r\nPan\r\n\r\nKrzysztof Daukszewicz\r\n\r\nRadny Dzielnicy Ursus\r\n\r\nmiasta stołecznego Warszawy\r\n\r\nza pośrednictwem\r\n\r\nDY dO ZOK Pana\r\nA13]0.....12) Dariusza Pastora\r\nZyl Przewodniczącego Rady Dzielnicy Ursus\r\n\r\nmiasta stołecznego Warszawy\r\n\r\nDotyczy: stojaków rowerowych na Placu Tysiąclecia\r\nSzanowny Panie Radny,\r\n\r\nw odpowiedzi na zapytanie 206 z dnia 24.09.2026 r. uprzejmie informuję, że zatwierdzony projekt\r\nstałej organizacji ruchu nr ZR-OR.7221.1.673.2026 zakłada montaż 5 szt. stojaków rowerowych.\r\nPrzedmiotowe stojaki zostały już wdrożone w terenie w związku z rozbetonowaniem powierzchni\r\nnieprzepuszczalnych w ramach projektu Budżetu Obywatelskiego pn. „Więcej zieleni, mniej betonu w\r\nUrsusie” w ul. Bohaterów Warszawy.\r\n\r\nSprawę prowadzi: Łukasz Kozub, IkozubQum.warszawa.pl, telefon: 22 443 61 55, adres do\r\nkorespondencji: Pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, ADE: AE: PL-79408-50689-FDSVF-21,\r\nePUAP: /UMSTWarszawa/ SkrytkaE$P.\r\n\r\nZ wyrazami szacunku\r\n\r\nBYRMTS'\r\nDZIELNICY URĘUŚ fanszawy\r\ni\r\n\r\nBogflan Olesiński\r\n\r\n/\r\n\r\n/\r\n\r\nDo wiadomości:\r\n\r\n1. WOR\r\n2. a/a",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Aleja Tysiąclecia"
-},
-{
 "rodzaj": "obiekt",
+"ulica": "Plac Tysiąclecia",
 "nazwa": "Plac Tysiąclecia"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2e0914e9aa14",
 "lokalizacje": [
-{
-"nazwa": "Aleja Tysiąclecia",
-"lat": 52.255243,
-"lon": 21.052672,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Plac Tysiąclecia",
 "lat": 52.193183,
 "lon": 20.892088,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5698,7 +5694,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta o ponowny montaż stojaków rowerowych, które zostały zdemontowane podczas prac nad projektem \"Więcej zieleni, mniej betonu w Ursusie\". Zwraca uwagę na brak stojaków wzdłuż zieleni przy placu, co utrudnia mieszkańcom korzystanie z nich podczas wizyt na poczcie.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że zatwierdzony projekt organizacji ruchu przewiduje montaż 5 stojaków rowerowych, które zostały już wdrożone w terenie przy ul. Bohaterów Warszawy w ramach realizacji projektu budżetu obywatelskiego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -5710,7 +5709,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-205",
-"updated": "2026-12-20T08:37:01",
+"updated": "2027-01-02T09:57:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/92064291/Z-2026-09-24_205.pdf/c5f76478-1727-d1de-12b9-bf972a050eef?t=1792493632116",
 "pdf_pismo_nazwa": "Z-2026-09-24_205.pdf",
@@ -5727,11 +5726,7 @@
 "tresc_odpowiedzi": "+\r\n\r\nPlac Czerwca 1976 r. nr1, 02-495 Warszawa, tel. 22 443 60 60, faks 22 443 6011\r\nursus.sekretariatQ©um.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\n© Zastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 07.10.2026 r.\r\n\r\nZnak sprawy: UD-XI-WOR.0003.76.2026\r\n\r\nPan Krzysztof Daukszewicz\r\nRadny Dzielnicy Ursus\r\nMiasta Stołecznego Warszawy\r\n\r\nAŻ\r\n5 za pośrednictwem\r\n\r\nPana Dariusza Pastora\r\nPrzewodniczącego Rady\r\nDzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nDotyczy: Nocnych hałasów z zajezdni Mobilis.\r\n\r\nŚlanoiyny bwe kalny,\r\n\r\nW odpowiedzi na zapytanie nr 205 z dnia 24.09.2026 r. w przedmiotowej sprawie przekazuję\r\nponiższe wyjaśnienia.\r\n\r\nZajezdnia Mobilis funkcjonuje na terenie Dzielnicy Ursus od ok. 2003 r., kiedy to tabor składowany\r\nbył na pozakładowych terenach. Z biegiem lat zaczęto budować osiedla mieszkaniowe, które zgodnie\r\nz prawem powinny zostać przystosowywane do warunków akustycznych panujących na danym\r\nterenie pod względem odległości i izolacyjności. Oznacza to, że inwestor zobowiązany jest\r\n\r\ndo dostosowania budynku zgodnie z art. 325 Rozporządzenia Ministra Infrastruktury\r\n\r\nz dn. 12.04.2002 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich\r\nusytuowanie, który brzmi:\r\n\r\n1. Budynki mieszkalne, budynki zamieszkania zbiorowego i budynki użyteczności publicznej należy\r\nsytuować w miejscach najmniej narażonych na występowanie hałasu i drgań, o jeżeli one występują\r\niich poziomy będą powodować w pomieszczeniach tych budynków przekroczenie dopuszczalnego\r\npoziomu hałasu i drgań, określonych w Polskich Normach dotyczących dopuszczalnych wartości\r\npoziomu dźwięku w pomieszczeniach oraz oceny wpływu drgań na budynki i na ludzi w budynkach,\r\nnależy stosować skuteczne zabezpieczenia.\r\n\r\n2. Budynki z pomieszczeniami wymagającymi ochrony przed zewnętrznym hałasem i drganiami należy\r\nchronić przed tymi uciąźliwościami poprzez zachowanie odpowiednich odległości od ich źródeł,\r\n\n\nusytuowanie i ukształtowanie budynku, stosowanie elementów amortyzujących drgania\r\n\r\noraz osłaniających i ekranujących przed hałasem, a także racjonalne rozmieszczenie pomieszczeń\r\n\r\nw budynku oraz zapewnienie izolacyjności akustycznej przegród zewnętrznych określonej w Polskiej\r\nNormie dotyczącej wymaganej izolacyjności akustycznej przegród w budynkach oraz izolacyjności\r\n\r\nakustycznej elementów budowlanych.\r\n\r\nJeśli jest to jednak typowe zakłócanie ciszy nocnej należy sprawę zgłosić na policję.\r\n\r\nK aj wze saa cala\r\n\r\nZASTĘPCA BUR\r\nDZIELNICY URSUS MIST. WARSZ\r\n\r\nKO daeła\r\nAneta Wachnicka",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Plac Czerwca 1976 roku"
-},
-{
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Posag 7 Panien"
 },
 {
@@ -5739,29 +5734,22 @@
 "ulica": "Herbu Oksza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a71d779f245f",
 "lokalizacje": [
-{
-"nazwa": "Plac Czerwca 1976 roku",
-"lat": 52.201219,
-"lon": 20.893589,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Posag 7 Panien",
 "lat": 52.204311,
 "lon": 20.88044,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Herbu Oksza",
 "lat": 52.203729,
 "lon": 20.883983,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5773,7 +5761,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ursus pyta o podjęcie działań w związku z narzekaniami mieszkańców na nocne hałasy z zajezdni Mobilis, w tym dźwięki cofania pojazdów i prac warsztatowych, oraz prosi o przeprowadzenie badań poziomu hałasu i rozmowy ze spółką w celu jego ograniczenia.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Ursus informuje, że zajezdnia funkcjonuje od 2003 roku, a obowiązek dostosowania budynków do warunków akustycznych spoczywa na inwestorach. W przypadku typowych zakłóceń ciszy nocnej zaleca się zgłoszenie sprawy na policję.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -5785,7 +5776,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-204",
-"updated": "2026-12-20T08:37:13",
+"updated": "2027-01-02T09:57:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/92064291/Z-2026-09-24_204.pdf/3b610200-db76-ce53-612f-6f24b205a863?t=1792493631714",
 "pdf_pismo_nazwa": "Z-2026-09-24_204.pdf",
@@ -5807,7 +5798,7 @@
 "numer": "25"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b122bc4f160f",
 "lokalizacje": [
 {
@@ -5815,7 +5806,7 @@
 "lat": 52.192698,
 "lon": 20.865517,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5827,7 +5818,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy prace budowlane przy ul. Zagłoby 25 są prowadzone na podstawie zgłoszenia, pozwolenia na budowę, oraz czy zmieniano zakres prac i skalę wycinki drzew.",
+"podsumowanie_odpowiedz": "Urzędnik informuje, że nie złożono wniosku o pozwolenie na budowę ani zgłoszenia budowy parkingu. Zaznacza, że budowa do 10 stanowisk postojowych nie wymaga decyzji administracyjnej, natomiast zjazd podlega zezwoleniu zarządcy drogi. Radny powinien skontaktować się z RSM Ursus w celu wyjaśnienia szczegółów inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
