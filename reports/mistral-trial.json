@@ -36649,15 +36649,899 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "bielany",
+      "id": "lisiak-krystian-interpelacja-nr-255",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Aspekt / Renesansowa",
+            "lat": 52.276541,
+            "lon": 20.930623,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Aspekt / Renesansowa",
+            "lat": 52.276541,
+            "lon": 20.930623,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "jezewski-jacek-interpelacja-nr-259",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Marymoncka 75",
+            "lat": 52.282835,
+            "lon": 20.956252,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Marymoncka 75",
+            "lat": 52.282835,
+            "lon": 20.956252,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Marymoncka",
+            "lat": 52.287826,
+            "lon": 20.951863,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "jezewski-jacek-interpelacja-nr-258",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Warszawa Dawidy",
+            "lat": 52.128561,
+            "lon": 20.991123,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "jezewski-jacek-interpelacja-nr-257",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Literacka",
+            "lat": 52.264835,
+            "lon": 20.951625,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "gola-agnieszka-interpelacja-nr-254",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Pułkowa",
+            "lat": 52.311975,
+            "lon": 20.923556,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Pułkowa",
+            "lat": 52.311975,
+            "lon": 20.923556,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Kazimierza Wóycickiego",
+            "lat": 52.304812,
+            "lon": 20.907385,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "gola-agnieszka-interpelacja-nr-253",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Stefana Żeromskiego 29",
+            "lat": 52.276611,
+            "lon": 20.94835,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Bielany",
+            "lat": 52.276265,
+            "lon": 20.948018,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Warszawa Anin",
+            "lat": 52.212993,
+            "lon": 21.159941,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Młociny",
+            "lat": 52.31414,
+            "lon": 20.918917,
+            "precyzja": "obszar",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "gola-agnieszka-interpelacja-nr-252",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Kazimierza Wóycickiego",
+            "lat": 52.304812,
+            "lon": 20.907385,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Kazimierza Wóycickiego",
+            "lat": 52.304812,
+            "lon": 20.907385,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Pułkowa",
+            "lat": 52.311975,
+            "lon": 20.923556,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "gola-agnieszka-interpelacja-nr-251",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa nr 77 im. Wandy Chotomskiej",
+            "lat": 52.310745,
+            "lon": 20.91996,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa nr 77 im. Wandy Chotomskiej",
+            "lat": 52.310745,
+            "lon": 20.91996,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "sosnowski-radoslaw-tadeusz-interpelacja-nr-428",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Park Kombatantów",
+            "lat": 52.207239,
+            "lon": 20.912717,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Park Kombatantów",
+            "lat": 52.207239,
+            "lon": 20.912717,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "bauer-magdalena-interpelacja-nr-433",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Astronautów",
+            "lat": 52.182844,
+            "lon": 20.974484,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Astronautów / Żwirki i Wigury",
+            "lat": 52.181996,
+            "lon": 20.978103,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "bauer-magdalena-interpelacja-nr-432",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Komitetu Obrony Robotników 44",
+            "lat": 52.182601,
+            "lon": 20.972484,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Komitetu Obrony Robotników 46",
+            "lat": 52.183039,
+            "lon": 20.972201,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Stefana Drzewieckiego 3",
+            "lat": 52.183243,
+            "lon": 20.973632,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Astronautów",
+            "lat": 52.182844,
+            "lon": 20.974484,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Warszawa Radość",
+            "lat": 52.181609,
+            "lon": 21.191223,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Komitetu Obrony Robotników",
+            "lat": 52.18284,
+            "lon": 20.970857,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Astronautów",
+            "lat": 52.182844,
+            "lon": 20.974484,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "bauer-magdalena-interpelacja-nr-431",
+      "status": "incomplete: ValueError",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Komitetu Obrony Robotników 46",
+            "lat": 52.183039,
+            "lon": 20.972201,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Warszawa Radość",
+            "lat": 52.181609,
+            "lon": 21.191223,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Komitetu Obrony Robotników 46",
+            "lat": 52.183039,
+            "lon": 20.972201,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Warszawa Radość",
+            "lat": 52.181609,
+            "lon": 21.191223,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "bauer-magdalena-interpelacja-nr-430",
+      "status": "incomplete: ValueError",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Komitetu Obrony Robotników 44",
+            "lat": 52.182601,
+            "lon": 20.972484,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Komitetu Obrony Robotników 46",
+            "lat": 52.183039,
+            "lon": 20.972201,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Komitetu Obrony Robotników 44",
+            "lat": 52.182601,
+            "lon": 20.972484,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Komitetu Obrony Robotników 46",
+            "lat": 52.183039,
+            "lon": 20.972201,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "bauer-magdalena-interpelacja-nr-429",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Astronautów",
+            "lat": 52.182844,
+            "lon": 20.974484,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Komitetu Obrony Robotników",
+            "lat": 52.18284,
+            "lon": 20.970857,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Astronautów",
+            "lat": 52.182844,
+            "lon": 20.974484,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "gozdek-piotr-interpelacja-nr-1313",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Park Henrykowski",
+            "lat": 52.331238,
+            "lon": 20.967788,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Park Henrykowski",
+            "lat": 52.331238,
+            "lon": 20.967788,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "sosnowski-andrzej-interpelacja-nr-987",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Wrocławska",
+            "lat": 52.251514,
+            "lon": 20.923754,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Marynin",
+            "lat": 52.243654,
+            "lon": 20.930858,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Wrocławska",
+            "lat": 52.251514,
+            "lon": 20.923754,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "ojrzanowski-mikolaj-interpelacja-nr-986",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rondo Legii Warszawa",
+            "lat": 52.251758,
+            "lon": 20.937894,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Lazurowa 4",
+            "lat": 52.221869,
+            "lon": 20.898581,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Lazurowa",
+            "lat": 52.232267,
+            "lon": 20.896693,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "ojrzanowski-mikolaj-interpelacja-nr-985",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Park Górczewska",
+            "lat": 52.233443,
+            "lon": 20.904176,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Park Górczewska",
+            "lat": 52.233443,
+            "lon": 20.904176,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "ojrzanowski-mikolaj-interpelacja-nr-984",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Dzieci Warszawy",
+            "lat": 52.193951,
+            "lon": 20.902495,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Aleja „Solidarności” 61",
+            "lat": 52.252829,
+            "lon": 21.031121,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Bemowo",
+            "lat": 52.238728,
+            "lon": 20.91406,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Warszawa Radość",
+            "lat": 52.181609,
+            "lon": 21.191223,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Marynin",
+            "lat": 52.243654,
+            "lon": 20.930858,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "ojrzanowski-mikolaj-interpelacja-nr-983",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Chrzanowska",
+            "lat": 52.218204,
+            "lon": 20.898029,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 1476,
-      "prompt_tokens": 2629380,
-      "completion_tokens": 176131,
-      "cached_tokens": 264984
+      "chat_requests": 1514,
+      "prompt_tokens": 2698861,
+      "completion_tokens": 180689,
+      "cached_tokens": 271308
     }
   }
 }

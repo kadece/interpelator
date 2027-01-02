@@ -22718,7 +22718,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "gozdek-piotr-interpelacja-nr-1313",
-"updated": "2026-12-20T11:33:11",
+"updated": "2027-01-02T10:55:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1313-intrpelacja-skan.pdf/9f42f3ca-cee9-fa73-88bd-a6334427767f?t=1785764482231",
 "pdf_pismo_nazwa": "1313-intrpelacja-skan.pdf",
@@ -22735,10 +22735,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Henrykowska",
 "nazwa": "Park Henrykowski"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2b558e0968fd",
 "lokalizacje": [
 {
@@ -22746,7 +22747,7 @@
 "lat": 52.331238,
 "lon": 20.967788,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22758,7 +22759,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka wnioskuje o zainstalowanie dodatkowych huśtawek w parku Henrykowskim, wskazując na zbyt małą liczbę istniejących urządzeń i długie kolejki.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Białołęka informuje, że instalacja nowych huśtawek wymaga dokumentacji projektowej i zgłoszenia budowy. Obecnie trwa rozbudowa placu zabaw w parku Henrykowskim, w ramach której zostanie zamontowana huśtawka wahadłowa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

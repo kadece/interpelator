@@ -5017,7 +5017,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "bauer-magdalena-interpelacja-nr-433",
-"updated": "2026-12-20T11:33:26",
+"updated": "2027-01-02T10:55:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+433.pdf/c7390c47-6f33-cf0d-84b6-428c06b77713?t=1785155613129",
 "pdf_pismo_nazwa": "int+BIP+433.pdf",
@@ -5034,19 +5034,20 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257, 02-133 Warszawa, tel. 22 443 42 00, faks 22 443 42 03\r\nwiochy.sekretariatQum.wa rszawa.pl, um.warszawa.pl, wlochy.um.warszawa.pl\r\n\r\nWarszawa, 20. A- 2026 r.\r\n\r\nZnak sprawy: UD-XVI-WOD-BS.0003.1.100.2026. SZ SSG 4\r\n| Urząd Miasta /\r\n|\r\n\r\nPani\r\nAgnieszka Jakubowska\r\n[ Dyrektor\r\nBiura Gospodarki Odpadami\r\n\r\n| |\r\n\r\nDotyczy: UD-XVI-WOR.0003.100.2026.ACY BIP 433\r\n\r\nw załączeniu przekazuję interpelację p. Magdaleny Bauer Radnej Dzielnicy Włochy m.st. Warszawy\r\nz 27 lipca 2026 r., w sprawie instalacji butelkomatów (automatów zwrotnych) w rejonie sklepów\r\nspożywczych w rejonie ulicy Astronautów.\r\n\r\nZgodnie z $ 18 zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.\r\n\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy\r\n\r\ni radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi (ze zm.) proszę o\r\nprzekazanie informacji niezbędnych do udzielenia odpowiedzi na interpelację Radnej Dzielnicy\r\nWłochy m.st. Warszawy (w wersji edytowalnej na adres e-mail: wlochy.sekretariat© um.warszawa.pl\r\noraz papierowej) w terminie do dnia 6 sierpnia 2026 r.\r\n\r\nDo wiadomości:\r\n\r\n1. Pani Magdalena Bauer - Radna Dzielnicy Włochy m.st. Warszawy\r\n2. Pani Halina Berłowska - Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Astronautów"
+"rodzaj": "skrzyzowanie",
+"ulica": "Astronautów",
+"ulica2": "Żwirki i Wigury"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c0302a2d83a8",
 "lokalizacje": [
 {
-"nazwa": "Astronautów",
-"lat": 52.182844,
-"lon": 20.974484,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Astronautów / Żwirki i Wigury",
+"lat": 52.181996,
+"lon": 20.978103,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5058,7 +5059,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o możliwość instalacji butelkomatów w rejonie sklepów spożywczych przy ul. Astronautów, wskazując na brak dostępu do automatów zwrotnych dla mieszkańców i konieczność podróżowania do odległych punktów.",
+"podsumowanie_odpowiedz": "Urząd Miasta przekazuje interpelację do Biura Gospodarki Odpadami w celu przygotowania odpowiedzi w terminie do 6 sierpnia 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5070,7 +5074,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-04",
 "slug": "bauer-magdalena-interpelacja-nr-432",
-"updated": "2026-12-20T11:33:36",
+"updated": "2027-01-02T10:55:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+432.pdf/f2eb87ed-6333-9e09-1e46-abd710b49920?t=1785155468724",
 "pdf_pismo_nazwa": "int+BIP+432.pdf",
@@ -5088,79 +5092,51 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Komitetu Obrony Robotników",
-"numer": "44"
-},
-{
-"rodzaj": "adres",
-"ulica": "Komitetu Obrony Robotników",
-"numer": "46"
-},
-{
-"rodzaj": "adres",
-"ulica": "Stefana Drzewieckiego",
+"ulica": "Drzewieckiego",
 "numer": "3"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Astronautów"
+"ulica": "Komitetu Obrony Robotników"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "ulica",
+"ulica": "Astronautów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "39113c89a099",
 "lokalizacje": [
 {
-"nazwa": "Komitetu Obrony Robotników 44",
-"lat": 52.182601,
-"lon": 20.972484,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Komitetu Obrony Robotników 46",
-"lat": 52.183039,
-"lon": 20.972201,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Stefana Drzewieckiego 3",
-"lat": 52.183243,
-"lon": 20.973632,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Komitetu Obrony Robotników",
+"lat": 52.18284,
+"lon": 20.970857,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Astronautów",
 "lat": 52.182844,
 "lon": 20.974484,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Drzewieckiego"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer",
 "Włochy"
 ],
 "obszary": [
-"Wawer",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Włochy wnioskuje o wprowadzenie zakazu postoju dla pojazdów osób niebędących mieszkańcami rejonu ul. Drzewieckiego 3, aby zwolnić utwardzony placyk z blokowania go przez samochody osób postronnych. Proponuje ustawienie znaku B-35 z tabliczką informującą, że zakaz nie dotyczy mieszkańców.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy informuje, że w rejonie planowane jest wprowadzenie Strefy Płatnego Parkowania Niestrzeżonego, co wiąże się z opracowaniem kompleksowego projektu nowej organizacji ruchu, obejmującego m.in. wyznaczenie miejsc postojowych i uporządkowanie przestrzeni drogowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5305,7 +5281,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "bauer-magdalena-interpelacja-nr-429",
-"updated": "2026-12-20T11:34:06",
+"updated": "2027-01-02T10:55:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+429.pdf/56da0b32-812f-e184-3e6e-59af74cd54e6?t=1785155151227",
 "pdf_pismo_nazwa": "int+BIP+429.pdf",
@@ -5323,18 +5299,29 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
+"ulica": "Komitetu Obrony Robotników"
+},
+{
+"rodzaj": "ulica",
 "ulica": "Astronautów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1af0e164c438",
 "lokalizacje": [
+{
+"nazwa": "Komitetu Obrony Robotników",
+"lat": 52.18284,
+"lon": 20.970857,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Astronautów",
 "lat": 52.182844,
 "lon": 20.974484,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5346,7 +5333,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o montaż co najmniej dwóch koszy na psie odchody wzdłuż ciągu pieszego między ulicą KOR a ulicą Astronautów, wskazując na problem zanieczyszczenia terenu i brak dedykowanych pojemników.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy informuje, że na wskazanym terenie zostaną ustawione dwa kosze na odpady komunalne, do których należy wyrzucać odchody psie zgodnie z obowiązującym regulaminem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5358,7 +5348,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "sosnowski-radoslaw-tadeusz-interpelacja-nr-428",
-"updated": "2026-12-20T11:30:35",
+"updated": "2027-01-02T10:55:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/62545305/int+BIP+428.pdf/49c907f4-1e21-59c6-e97e-6685e3fae80d?t=1785155032941",
 "pdf_pismo_nazwa": "int+BIP+428.pdf",
@@ -5376,10 +5366,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Włochy",
+"numer": "brak",
 "nazwa": "Park Kombatantów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0c41470a2b2b",
 "lokalizacje": [
 {
@@ -5387,7 +5379,7 @@
 "lat": 52.207239,
 "lon": 20.912717,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5399,7 +5391,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy pyta o działania Zarządu Dzielnicy Włochy w sprawie starego drzewostanu w Parku Kombatantów, który może stanowić zagrożenie dla mieszkańców, oraz o plany zabezpieczenia lub usunięcia drzew w złym stanie zdrowotnym.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że Park Kombatantów objęty jest szczególną kontrolą ze względu na cenny drzewostan. W przypadku drzew stwarzających zagrożenie dla bezpieczeństwa, Dzielnica występuje do Marszałka Województwa Mazowieckiego o zezwolenie na ich usunięcie, które następnie są niezwłocznie usuwane po uzyskaniu decyzji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
