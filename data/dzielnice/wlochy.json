@@ -2397,7 +2397,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-05",
 "slug": "zaleski-mateusz-interpelacja-nr-474",
-"updated": "2026-12-20T08:08:20",
+"updated": "2027-01-02T09:50:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+474.pdf/7d7e67e2-205d-9ebe-5223-3a00634dae77?t=1791286091900",
 "pdf_pismo_nazwa": "BIP+474.pdf",
@@ -2414,11 +2414,16 @@
 "tresc_odpowiedzi": "NY\r\n\r\n%a Zastępca Burmistrza Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257. 02-133 Warszawa, tel. 22 443 43 00, faks 22 443 42 03\r\nwlochy.sekretariat©um.warszawo.pl, um.warszawa.pl, włlochy.um.warszawa.pl\r\n\r\nWarszawa, 9 października 2026\r\n\r\nUD-XVI-WIR-IU.1610.4.2026.MBE\r\nUrząd Miasta Stołecznego Warszawy\r\nUrząd Dzielnicy Włochy\r\n| Aydziat Obslugi aa Dzielnicy Włochy Pan\r\n\r\n== Łukasz Puchalski\r\nkd 2026 -10- 12. Dyrektor\r\n| węywiu | Zarządu Dróg Miejskich\r\n\r\n0\r\n| m mem int\r\nSzanowny Panie,\r\n\r\nw załączeniu przekazuję interpelację z 2 października 2026 r., złożoną przez Pana Mateusza Załęskiego\r\nradnego Dzielnicy Włochy m.st. Warszawy w sprawie dewastacji zieleni i chodnika przy ul. Świerszcza.\r\n\r\nZgodnie z $ 18 Zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy\r\n\r\ni radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi (ze zm.) proszę\r\n\r\no przekazanie informacji niezbędnych do udzielenia odpowiedzi na interpelację radnego Dzielnicy\r\nWłochy m.st. Warszawy w wersji edytowalnej na adres e-mail: wlochy.sekretariatQum.warszawa.pl\r\noraz papierowej, w terminie 14 października 2026 r.\r\n\r\nOsoba do kontaktu: Marta Beczek, Wydział Infrastruktury i Inwestycji dla Dzielnicy Włochy m.st.\r\nWarszawy, Al. Krakowska 257, 02-133 Warszawa, mbeczekQum.warszawa.pl, 22 44 34 446, 22 44\r\n34 275, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nDominik Wymysłowski\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Włochy\r\n\r\n9 października 2026\r\n\r\nDo wiadomości:\r\n\r\n1. Pan Mateusz Załęski\r\nRadny Dzielnicy Włochy\r\nm.st. Warszawy\r\n\r\n2. Pani Halina Berłowska\r\nPrzewodnicząca\r\nRady Dzielnicy Włochy\r\nm.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Świerszcza"
+},
+{
+"rodzaj": "adres",
+"ulica": "Potażowa",
+"numer": "45"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e0cd989105ae",
 "lokalizacje": [
 {
@@ -2426,7 +2431,14 @@
 "lat": 52.202995,
 "lon": 20.904269,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Potażowa 45",
+"lat": 52.203142,
+"lon": 20.897842,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2438,7 +2450,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań w sprawie dewastacji zieleni i chodnika przy ul. Świerszcza spowodowanej nieuprawnionym wjazdem samochodów do sklepu „Hydraulik”. Wnioskuje o zabezpieczenie terenu, naprawę zniszczeń, sprawdzenie stanu chodnika oraz ustalenie, czy istnieje zgoda na korzystanie z tego terenu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu ustalenia stanu faktycznego i podjęcia działań naprawczych. Termin odpowiedzi upływa 14 października 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

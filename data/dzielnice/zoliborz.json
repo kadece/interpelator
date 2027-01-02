@@ -2772,7 +2772,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "hlebowicz-grzegorz-interpelacja-nr-484",
-"updated": "2026-12-20T08:11:20",
+"updated": "2027-01-02T09:50:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+484.2026.pdf/e17b257d-0d8a-c186-37a5-471b05c89c25?t=1791286475450",
 "pdf_pismo_nazwa": "interpelacja+nr+484.2026.pdf",
@@ -2789,15 +2789,11 @@
 "tresc_odpowiedzi": "ku\r\nja Zastępca Burmistrza Dzielnicy Żoliborz Miasta Stołecznego Warszawy\r\n\r\nul. J. Słowackiego 6/8, 01-627 Warszawa, tel. 22 443 89 05, faks 22 443 90 03\r\nzoliborz.sekretariatQOum.warszawa.pl, um.warszawa.pl, zoliborz.um.warszawa.pl\r\n\r\nWiza sóiasa 2026 r.\r\nZnak sprawy: UD-XVIII-WOR.0008.16.2026\r\n\r\nział (\r\n\r\na e Pan Grzegorz Hlebowicz\r\n| Ą 2026 -1U- 20 | Radny Dzielnicy Żoliborz\r\n\r\nDotyczy: interpelacji nr meatcz\r\n\r\n(mem Proc\r\n\r\nodpowiadając na Pana interpelację nr 484/2026 uprzejmie informuję, że, droga ul. Indrzejczyka\r\nzostała wybudowana ponad 10 lat temu. Ironizowanie w interpelacji, że Zarząd Dzielnicy chwali się\r\ndokonaniami na wielu niwach - a prostej wiaty nie potrafi usytuować w odpowiednim dla przystanku\r\nmiejscu jest nieuzasadnione. Zwracam uwagę, że po wybudowaniu ul. Indrzejczyka przez 4 lata pełnił\r\nPan funkcję Zastępcy Burmistrza i miał Pan wówczas wszelkie narzędzia prawne i finansowe, aby tę\r\nsprawę sfinalizować, czego jednak Pan nie uczynił.\r\n\r\nZarząd Dzielnicy Żoliborz dokłada wszelkich starań, aby przedmiotowa wiata została ustawiona na\r\n\r\nul. Indrzejczyka jeszcze przed końcem tego roku.\r\n\r\nDo wiadomości:\r\n\r\n1. Wydział Obsługi Rady Dzielnicy\r\n\r\n2. Wydział Organizacyjny dla Dzielnicy\r\n3.aa.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Księdza Romana Indrzejczyka"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Żoliborz"
+"rodzaj": "adres",
+"ulica": "ks. Indrzejczyka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2a1692b7d359",
 "lokalizacje": [
 {
@@ -2805,14 +2801,7 @@
 "lat": 52.259476,
 "lon": 20.993743,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Żoliborz",
-"lat": 52.270069,
-"lon": 20.9833,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2824,7 +2813,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz pyta o termin realizacji wiaty przystankowej na pętli autobusu 221 przy ulicy ks. Indrzejczyka, wskazując na brak postępów od 19 miesięcy oraz przypominając wcześniejsze uzasadnienia odmowy i obietnice Zarządu Dzielnicy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Żoliborz informuje, że wiata przystankowa na ulicy ks. Indrzejczyka zostanie ustawiona jeszcze przed końcem 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

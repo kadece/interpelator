@@ -1417,7 +1417,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-04",
 "slug": "grzeszak-jacek-interpelacja-nr-486",
-"updated": "2026-12-20T08:06:03",
+"updated": "2027-01-02T09:49:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/486+2026-10-05.pdf/403922bb-632e-5ed0-ddcb-6d004661797d?t=1791200865430",
 "pdf_pismo_nazwa": "486+2026-10-05.pdf",
@@ -1435,58 +1435,31 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
+"ulica": "Podchorążych",
+"numer": "27/29"
 },
 {
 "rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "5"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Podchorążych"
+"ulica": "Podchorążych",
+"numer": "31"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3f0b269bb6a2",
 "lokalizacje": [
 {
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
+"nazwa": "Podchorążych 27/29",
+"lat": 52.208368,
+"lon": 21.044605,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Podchorążych",
-"lat": 52.209734,
-"lon": 21.043115,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Podchorążych 31",
+"lat": 52.208739,
+"lon": 21.044462,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1498,7 +1471,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o obecny sposób dojazdu mieszkańców posesji Podchorążych 27/29 na podwórko oraz odbioru śmieci, o opinie Straży Pożarnej dotyczące zagrożenia dla mieszkańców w związku z odcięciem drogi dojazdowej, o świadomość Urzędu w zakresie zezwolenia inwestorowi na zabudowę drogi dojazdowej oraz o ewentualne kroki prawne podejmowane przez Zarząd Gospodarki Nieruchomościami Dzielnicy Mokotów w celu przywrócenia legalnego dojazdu.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że ze względu na konieczność uzyskania dodatkowych informacji odpowiedź na interpelację zostanie udzielona w późniejszym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1510,7 +1486,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "grzeszak-jacek-interpelacja-nr-485",
-"updated": "2026-12-20T08:06:21",
+"updated": "2027-01-02T09:49:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/485+2026-10-05.pdf/411c77fb-11f2-48af-0f2a-2c6056ed23a0?t=1791200406168",
 "pdf_pismo_nazwa": "485+2026-10-05.pdf",
@@ -1527,36 +1503,21 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\nul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 02, 22 443 64 03\r\n\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatQAum.warszawa.pl, um.warszawo.pl, mokotow.um.worszawa.pl\r\n\r\nWarszawa, 16 października 2026\r\n\r\nZnak sprawy: UD-IV-WOR-C.0003.40.2026\r\n\r\nPan\r\n\r\nJacek Grzeszak\r\n\r\nRadny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 485\r\n\r\nW nawiązaniu do Pana interpelacji z 5 października 2026 r. informuję:\r\n\r\nIl Ogród Jordanowski jest placówką oświatową. Teren rekreacyjny II Ogrodu Jordanowskiego\r\njest terenem otwartym dla wszystkich mieszkańców Warszawy i podlega bezpośrednio pod\r\nDyrektora placówki. Tak jak w innych placówkach oświatowych (np. szkotach, przedszkolach)\r\ndo Rady Rodziców powoływani są Rodzice dzieci uczęszczających na zajęcia, czyli zapisanych\r\ndo placówki. Rada Rodziców wybierana jest co roku podczas pierwszych spotkań\r\norganizacyjnych w poszczególnych grupach zajęciowych. Zgłoszenia Rodziców są dobrowolne.\r\n\r\nW pracach projektowych uczestniczyła Dyrektor placówki, jak i pracownicy Pracowni\r\nArchitektonicznej i Wydziału Inwestycji i Remontów dla Dzielnicy Mokotów, która na bieżąco\r\nprzekazywała swoje oczekiwania dotyczące placów zabaw i miejsc rekreacyjnych.\r\n\r\nDziałająca przy Il Ogrodzie Jordanowskim Rada Rodziców została poinformowana o\r\nplanowanej modernizacji placówki. Zostało to zaakceptowane i przyjęte z zadowoleniem co do\r\nzaplanowanych zmian, otrzymali również informację, że mogą przekazywać swoje oczekiwania\r\ndotyczące placów zabaw.\r\n\r\nSpotkania i konsultacje byty organizowane przez Dyrektora Il Ogrodu Jordanowskiego w\r\nsiedzibie Ogrodu przy ul. Odyńca 6. Przekazywane wnioski będące w zgodzie z obowiązującymi\r\nprzepisami mają odzwierciedlenie w projekcie będącym podstawą wykonywania robót\r\nbudowlanych. A było to, zachowanie stref zabaw dla dzieci młodszych i starszych oraz\r\nzapewnienie odpowiednich zabawek, które będą dostępne również dla dzieci ze Specjalnymi\r\nPotrzebami Edukacyjnymi i ich Rodziców. Na każdym etapie planowania odbywały się\r\nregularne konsultacje z pracownikami Pracowni Architektonicznej, którzy szczegółowo\r\nomawiali każdą z planowanych stref Ogrodu Jordanowskiego.\r\n\r\nWszystkie możliwe do zaakceptowania uwagi w ramach zgodności z miejsco%ym planem\r\nzagospodarowania przestrzennego zostały naniesione przez projektantów na projekt.\r\n\r\n5 /\r\nBURMISTRZ /\r\n\r\nDZIELNICY MOKOTÓW M.ST. WARSZAŃY\r\n\r\nRafat Miastowski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
+"rodzaj": "obiekt",
 "ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
+"numer": "25/27",
+"nazwa": "Ogród Jordanowski nr II"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0dd31aaa0738",
 "lokalizacje": [
 {
-"nazwa": "Rakowiecka 25",
+"nazwa": "Rakowiecka 25/27",
 "lat": 52.208556,
 "lon": 21.014586,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1568,7 +1529,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny Jacek Grzeszak pyta o przebieg konsultacji projektu zmian w Ogrodzie Jordanowskim nr II z dyrekcją placówki i radą rodziców, w tym o rodzaj zgłaszanych uwag, ich akceptację lub odrzucenie oraz sposób dokumentowania spotkań.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Mokotów informuje, że konsultacje prowadzono z dyrekcją placówki i radą rodziców, która reprezentuje rodziców dzieci uczęszczających na zajęcia. Wszystkie uwagi zgodne z miejscowym planem zagospodarowania przestrzennego zostały uwzględnione w projekcie. Spotkania odbywały się w siedzibie Ogrodu, a dokumentacja potwierdza ich przebieg.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1580,7 +1544,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-25",
 "slug": "grzeszak-jacek-interpelacja-nr-484",
-"updated": "2026-12-20T08:06:31",
+"updated": "2027-01-02T09:49:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/484+2026-10-05.pdf/e02cd7af-9551-a034-603a-bdb22d4e3941?t=1791200097362",
 "pdf_pismo_nazwa": "484+2026-10-05.pdf",
@@ -1597,47 +1561,23 @@
 "tresc_odpowiedzi": "ul. Rakowiecka 25/27, 02-517 Warszawa. tel. 22 443 64 02, 22 443 64 03\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatGum.warszawo.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\n[ Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 14 października 2026\r\n\r\nZnak sprawy: UD-IV-WOR-C.0003.39.2026\r\n\r\nPan\r\n\r\nJacek Grzeszak\r\n\r\nRadny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 484\r\n\r\nW nawiązaniu do Pana interpelacji w sprawie przejść dla pieszych przez drogę dla rowerów na\r\nul. J. Gagarina informuję, iż ze względu na konieczność uzyskania informacji od zewnętrznych\r\npodmiotów odpowiedź na ww. interpelację zostanie Panu udzielona w późniejszym terminie.\r\n\r\nRafał Miastowski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Mokotów\r\n14 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
 "rodzaj": "ulica",
-"ulica": "Mokotowska"
+"ulica": "Gagarina"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Jurija Gagarina"
+"rodzaj": "obszar",
+"nazwa": "Sielce"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bf8f729ce809",
 "lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Jurija Gagarina",
 "lat": 52.206729,
 "lon": 21.039924,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1649,7 +1589,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o brak przejść dla pieszych przez drogę dla rowerów na ul. Gagarina, zwłaszcza w miejscach przy istniejących przejściach przez jezdnię oraz przy przystankach autobusowych. Interesuje go, dlaczego nie zostały one wyznaczone oraz czy notowane są tam niebezpieczne sytuacje między pieszymi a rowerzystami.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że odpowiedź na interpelację zostanie udzielona w późniejszym terminie ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1661,7 +1604,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "grzeszak-jacek-interpelacja-nr-483",
-"updated": "2026-12-20T08:06:42",
+"updated": "2027-01-02T09:49:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/483+2026-10-05.pdf/313954a1-7964-cc2d-dc41-a6f7db499e12?t=1791199817852",
 "pdf_pismo_nazwa": "483+2026-10-05.pdf",
@@ -1679,11 +1622,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Aleja Generała Władysława Sikorskiego",
-"ulica2": "Jana III Sobieskiego"
+"ulica": "Sikorskiego",
+"ulica2": "Sobieskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8dad7c0d8d1a",
 "lokalizacje": [
 {
@@ -1691,7 +1634,7 @@
 "lat": 52.189908,
 "lon": 21.047038,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1703,7 +1646,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o zmianę organizacji ruchu na skrzyżowaniu al. Sikorskiego i ul. Sobieskiego, która uwzględniałaby częstsze skręty wprost zamiast w lewo, ze względu na obserwowaną zmianę nawyków kierowców po otwarciu tramwaju na Wilanów i wprowadzeniu buspasa.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że odpowiedź na interpelację zostanie udzielona w późniejszym terminie ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

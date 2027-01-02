@@ -11906,7 +11906,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-938",
-"updated": "2026-12-20T08:10:49",
+"updated": "2027-01-02T09:50:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/92335893/Interpelacja+938+Radny+Jaros%C5%82aw+Lewandowski.pdf/f0b7315f-4188-6b53-8366-ed39da7911e6?t=1791270905097",
 "pdf_pismo_nazwa": "Interpelacja+938+Radny+Jarosław+Lewandowski.pdf",
@@ -11923,42 +11923,31 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n%e Burmistrz Dzielnicy Wola Miasta Stołecznego Warszawy\r\nAleja „Solidarności” 90, 01-003 Warszawa, tel. 22 443 56 06\r\nwola.sekretariatQum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 8 października 2026\r\nUD-XVII-ZORIL.0003./73.2026\r\n\r\nPan Jarosław Lewandowski\r\nRadny Dzielnicy Wola\r\n\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nZespołu Obsługi Rady Dzielnicy\r\nI Inicjatyw Lokalnych wm.\r\n\r\nW sprawie: Interpelacji nr 938 z dnia 01 października 2026 r.\r\nSzanowny Panie,\r\n\r\nW związku z interpelacją w sprawie stanu drzewa rosnącego w pasie drogowym ul. Nowolipie 20,\r\ninformuję, że na terenach pasów drogowych administrowanych przez Wydział Ochrony Środowiska dla\r\nDzielnicy Wola (WOŚ) wykonywane są zgodnie ze Standardem przeglądów i analiz dendrologicznych\r\nm.st. Warszawy (Załącznik do zarządzenia nr 688/2025 Prezydenta m.st. Warszawy z 25 kwietnia 2025\r\nr.) regularne przeglądy drzew. Podczas ostatniego przeglądu, wykonanego przez pracowników WOŚ,\r\nktórzy posiadają odpowiednie wykształcenie, wiedzę oraz doświadczenie w zakresie inspekcji zieleni\r\nwysokiej przedmiotowe drzewo zostało wskazane do pielęgnacji polegającej na obniżeniu i odciążeniu\r\nkorony. Zabiegi pielęgnacyjne na terenach administrowanych przez WOŚ są wykonywane sukcesywnie,\r\npielęgnacja przedmiotowego drzewa zostanie wykonana do końca listopada 2026 r.\r\n\r\nSprawę prowadzi: Marta Gerung, mgerungQum.warszawa.pl, telefon: 22-443-58-69,\r\nadres do korespondencji: Aleja „Solidarności” 90, 01-003 Warszawa, ePUAP: /UMSTWarszawa/\r\nSkrytkaESP, ADE: AE:PL-91593-27775-SARRD-35.\r\n\r\nZ wyrazami szacunku\r\n\r\nWojciech Lesiuk\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n8 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Nowolipie"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Blokowa"
-},
-{
 "rodzaj": "adres",
 "ulica": "Nowolipie",
 "numer": "20"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Nowolipie"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f307bec10c6a",
 "lokalizacje": [
-{
-"nazwa": "Nowolipie",
-"lat": 52.242937,
-"lon": 20.991909,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Blokowa",
-"lat": 52.286596,
-"lon": 21.063443,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Nowolipie 20",
 "lat": 52.24263,
 "lon": 20.989879,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Nowolipie",
+"lat": 52.242937,
+"lon": 20.991909,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -11970,7 +11959,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o wykonanie badań dendrologicznych drzewa pochylonego nad chodnikiem i jezdnią ulicy Nowolipie, znajdującego się w trawniku-skarpie przy bloku ul. Nowolipie 20, ze względu na zagrożenie bezpieczeństwa przechodniów i pojazdów w przypadku jego wywrócenia się.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że drzewo zostało wskazane do pielęgnacji polegającej na obniżeniu i odciążeniu korony, która zostanie wykonana do końca listopada 2026 roku zgodnie z obowiązującym standardem przeglądów dendrologicznych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -11982,7 +11974,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-19",
 "slug": "jankowski-karol-zapytanie-nr-937",
-"updated": "2026-12-20T08:11:03",
+"updated": "2027-01-02T09:50:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/92335893/Zapytanie+937++Radni+Agata+Pruszczy%C5%84ska%2C+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/f77e48a7-d86d-d693-edac-32a1eab32a1d?t=1791271892810",
 "pdf_pismo_nazwa": "Zapytanie+937++Radni+Agata+Pruszczyńska,+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -12003,7 +11995,7 @@
 "ulica": "Żelazna"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7c724c418263",
 "lokalizacje": [
 {
@@ -12011,7 +12003,7 @@
 "lat": 52.233358,
 "lon": 20.991571,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12023,7 +12015,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy pas drogowy lub nawierzchnia ul. Żelaznej są wpisane do rejestru lub gminnej ewidencji zabytków. Zadaje także, jaka nawierzchnia zostanie odtworzona po remoncie oraz czy rozważana jest poprawa jakości nawierzchni ze względu na wzmożony ruch. Proponuje pozostawienie wąskiego pasa kostki kamiennej w środku jezdni przy wyrównaniu pasów ruchu.",
+"podsumowanie_odpowiedz": "Przekazano do Zarządu Dróg Miejskich. Odpowiedź zostanie udzielona po uzyskaniu stanowiska z ZDM.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -5127,7 +5127,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "daukszewicz-krzysztof-interpelacja-nr-620",
-"updated": "2026-12-20T08:07:45",
+"updated": "2027-01-02T09:49:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-10-05_620.pdf/737a86e7-aa68-6cf6-ca52-6f0bf4d120ca?t=1792493527284",
 "pdf_pismo_nazwa": "2026-10-05_620.pdf",
@@ -5139,19 +5139,37 @@
 "tresc": "tha k Spa UD -X- Wo 0008, 63, 20% Warszawa, dn. 05.10.2026 r.\r\n\r\nKrzysztof Daukszewicz\r\n\r\nRadny Dzielnicy Ursus\r\n\r\nMiasta Stołecznego Warszawy\r\n\r\npl. Czerwca 1976 r. nr1\r\n\r\n02-495 Warszawa UB U PŚ\r\n\r\nPan Bogdan Olesiński\r\n\r\npra pó pa Burmistrz Dzielnicy Ursus\r\na zob Ą M m.st. Warszawy\r\n10 e\r\nFę 0 za pośrednictwem\r\n© Pana Dariusza Pastora\r\nPrzewodniczącego\r\n| Rady Dzielnicy Ursus\r\n(OS.AG PO m.st Warszawy\r\n35/66. [0)\r\n\r\nPSE INTERPELACJA 6 40\r\n\r\nw sprawie: Możliwości budowy schronów na terenach spółdzielni mieszkaniowych\r\n\r\nSzanowni Państwo,\r\n\r\nw związku z napiętą sytuacją międzynarodową wciąż aktualny pozostaje problem budowy schronów\r\nna terenie Warszawy. Jednym z możliwych rozwiązań jest podjęcie współpracy z podmiotami, które\r\ndysponują dużymi terenami na terenie miasta, choć niekoniecznie idą za tym adekwatne środki\r\nfinansowe. Chodzi rzecz jasna o spółdzielnie mieszkaniowe.\r\n\r\nMieszkańcy zwracali uwagę na to, że chociażby SM Niedźwiadek dysponuje gruntami na których\r\nobecnie znajdują się wolnostojące garaże (1 Maja 1a i 1b) lub inne obiekty (1 Maja 4) które mogłyby\r\nbyć wykorzystane do budowy obiektów podwójnego przeznaczenia - czyli schronów wraz\r\n\r\nz parkingami, tak jak to często jest realizowane np. w Helsinkach.\r\n\r\nMoje pytanie brzmi - czy Miasto Stołeczne Warszawa w ogóle rozważa tego typu współpracę\r\n\r\nz podmiotami zewnętrznymi?\r\n\r\nZ wyrazami szacunku\r\nKrzysztof Daukszewicz\r\nKlub Radnych \"Bezpieczny i Zielony Ursus”",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Plac Czerwca 1976 roku"
+"rodzaj": "adres",
+"ulica": "1 Maja",
+"numer": "1a"
+},
+{
+"rodzaj": "adres",
+"ulica": "1 Maja",
+"numer": "1b"
+},
+{
+"rodzaj": "adres",
+"ulica": "1 Maja",
+"numer": "4"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b3f636d6fc55",
 "lokalizacje": [
 {
-"nazwa": "Plac Czerwca 1976 roku",
-"lat": 52.201219,
-"lon": 20.893589,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "1 Maja 1a",
+"lat": 52.195505,
+"lon": 20.894186,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "1 Maja 4",
+"lat": 52.195287,
+"lon": 20.892578,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5163,7 +5181,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy Miasto Stołeczne Warszawa rozważa współpracę z podmiotami zewnętrznymi, w tym spółdzielniami mieszkaniowymi, w celu budowy schronów na ich gruntach, np. na terenie SM Niedźwiadek, gdzie istniejące obiekty mogłyby być wykorzystane do realizacji schronów z parkingami.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5175,7 +5196,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-04",
 "slug": "daukszewicz-krzysztof-interpelacja-nr-619",
-"updated": "2026-12-20T08:08:00",
+"updated": "2027-01-02T09:49:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-10-05_619.pdf/44b7ac09-b178-81e1-b9f8-0efe1e53492b?t=1792493526872",
 "pdf_pismo_nazwa": "2026-10-05_619.pdf",
@@ -5192,31 +5213,26 @@
 "tresc_odpowiedzi": "Płac Czerwca 1976 r. nr 1, 02-495 Warszawa, tel. 22 443 60 60. faks 22 443 60 11\r\nursus.sekretariatQOum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\n(© Burmistrz Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\n14, 10. 2026\r\n\r\nWarszawa, ...........\r\nZnak sprawy: UD-XI-WOR.0003.82.2026\r\n\r\nPan\r\nKrzysztof Daukszewicz\r\n\r\nNi 0 jażć Radny Dzielnicy Ursus m.st. Warszawy\r\n\r\nJAA db (5)\r\n\r\n(pne | za pośrednictwem\r\nPana Dariusza Pastora\r\nPrzewodniczącego Rady Dzielnicy Ursus\r\nm.st. Warszawy\r\n\r\nDotyczy: Interpelacji nr 619\r\n\r\nW odpowiedzi na Interpelację nr 619 w sprawie możliwości budowy parkingów podziemnych pod\r\nplanowanymi inwestycjami na terenach dawnych ciepłowni w Ursusie, informuję, że terenami\r\npołożonymi przy ulicy Szancera 3, Nurzyńskiej 1, Rakietników 25A i Kolorowej 15 administruje Zarząd\r\nMienia m.st. Warszawy zgodnie z zarządzeniem Prezydenta Miasta Stołecznego Warszawy\r\n\r\nNr 1277/2025 z dnia 5 września 2025r. w sprawie powierzenia w zarząd i administrowanie Zarządowi\r\nMienia m.st. Warszawy zabudowanych nieruchomości oraz części nieruchomości położonych\r\n\r\nw Warszawie w dzielnicy Ursus.\r\n\r\nZ uwagi na powyższe, odpowiedź na przedmiotową interpelację będzie udzielona niezwłocznie po\r\nuzyskaniu informacji z Zarządu Mienia m.st. Warszawy.\r\n\r\nOsoba do kontaktu: Barbara Macholla, bmachollaQ© um.warsazawa.pl, telefon 22 443 60 93, adres\r\ndo korespondencji: Plac Czerwca 1976r. nr 1, 02-492 Warszawa, adres ADE Dzielnicy: AE:PL-46930-\r\n24837-AITDA-15.\r\n\r\n4 ZY\r\nBURMIĘTRZJ\r\nDZIELNICY wos\r\n\r\ne. ( lesiński\r\n/\r\n\r\n/\r\n\n\nPiac Czerwca 1976r. nr 1, 02-495 Warszawa. tel. 22 443 60 60.faks 22443 60 11\r\nursus.sekretariatQOum.warszawa.pl um.warszawa.pl. ursus.umm.warszawa.pl\r\n\r\nBurmistrz Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 12 października 2026\r\n\r\nUD-XI-WGN-RNR.6870.10.2026.BMA\r\n\r\nZarząd Mienia m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 619.\r\n\r\nW związku z zarządzeniem Prezydenta Miasta Stołecznego Warszawy Nr 1277/2025 z dnia 5 września\r\n2025r. w sprawie powierzenia w zarząd i administrowanie Zarządowi Mienia m.st. Warszawy zabudowanych\r\nnieruchomości oraz części nieruchomości położonych w Warszawie w dzielnicy Ursus, stanowiących tereny\r\npołożone przy ulicy Szancera 3, Nurzyńskiej 1, Rakietników 25A i Kolorowej 15, proszę o udzielnie\r\ninformacji umożliwiających przekazanie odpowiedzi na interpelację nr 619 Pana Krzysztofa\r\nDauakszewicza Radnego Dzielnicy Ursus m.st. Warszawy.\r\n\r\nProszę o odpowiedź w terminie 14 dni.\r\n\r\nW załączeniu kopia przedmiotowej interpelacji.\r\n\r\nOsoba do kontaktu: Barbara Macholla, bmachollaQum.warsazawa.pl, telefon 22 443 60 93, adres\r\ndo korespondencji: Plac Czerwca 1976r. nr 1, 02-492 Warszawa, adres ADE Dzielnicy: AE:PL-46930-\r\n\r\n24837-AITDA-15.\r\n\r\nBogdan Olesiński\r\nBurmistrz Dzielnicy\r\nUrząd Dzielnicy Ursus\r\n12 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\n\nRaport z weryfikacji podpisów (pieczęci):\r\n\r\nNazwa dokumentu\r\nSkrót dokumentu\r\n\r\nData weryfikacji\r\n\r\n(pieczęci)\r\nLiczba prawidłowych\r\npodpisów (pieczęci)\r\n\r\nNumer sygnatury\r\nWynik weryfikacji\r\nRodzaj podpisu\r\nFormat podpisu\r\nDane sygnatariusza\r\nZakres podpisu\r\nPosiadacz certyfikatu\r\n\r\nWydawca certyfikatu\r\n\r\npodpisu\r\n\r\n(Czas deklarowany złożenia podpisu\r\n\r\nWiarygodny czas zlozenia podpisu\r\n\r\nZapytanie do ZMM.pdf\r\n\r\nD-31D9DBFDBFDACAFD2587A533DB83Bt598984740E2290C10F0CA4741FC6F11F8D901010866136209A0B18D60E7D00555363EE4DB1FSF2EC8A941D4E 14F5B054831\r\n\r\n2026-10-12T14:58:08+02:00\r\nLiczba złożonych podpisów 1\r\n\r\n1\r\n\r\nStatus certyfikatu w dacie wykonania\r\n\r\n1\r\n\r\nWERYFIKACJA POZYTYWNA\r\n\r\nKWALIFIKOWANY PODPIS ELEKTRONICZNY\r\n\r\nPAdEŚ_BASELINE_B\r\nBogdan Marian Olesiński\r\nZapytanie do ZMM.pdf\r\n\r\nNazwa powszechna :\r\nIdentyfikator podmiotu :\r\nNazwa organizacji :\r\nKraj:\r\n\r\nNumer seryjny :\r\n\r\nWażny od - do :\r\n\r\nNazwa powszechna :\r\nNazwa organizacji :\r\nIdentryfikator\r\norganizacji :\r\n\r\nKraj :\r\n\r\nNumer seryjny :\r\nWażny od - do :\r\n\r\nytikat ważny\r\n\r\n2026.10.12 14:58\r\n2026.10.12 14:58\r\n\r\nDokument wydany przez NASK PIB - nie wymaga podpisu.\r\n\r\nData utworzenia raportu: 2026.10.13 09:12\r\nD-31D9DBFDBFDACAFD2587A533DB3B15989B4740E2290C 1L0FOCA4741FC6F 11F8D901010866136209A0B L8D6DE7D00555363EE4DB1FSF2EC8A941D4E14F5B054831\r\n\r\nWersja raportu: EZDRP 4.4.0\r\n\r\nBogdan Marian Olesiński\r\n\r\nPNOPL-62081407338\r\n\r\nMiasto Stołeczne Warszawa\r\n\r\nPL\r\n402932382330633398696146396623434923283594\r\n2026.03.04 08:30 - 2028.03.03 08:30\r\n\r\nGentrum Kwalifikowane EuroCert\r\nEuroCert Sp. z 0.0.\r\nVATPL-9512352379\r\n\r\nPL\r\n59211420164602856\r\n2025.05.08 09:48 - 2036.05.09 01:59",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Plac Czerwca 1976 roku"
+"rodzaj": "obszar",
+"nazwa": "Ursus"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e7391dd07d8e",
-"lokalizacje": [
-{
-"nazwa": "Plac Czerwca 1976 roku",
-"lat": 52.201219,
-"lon": 20.893589,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursus"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o rozważenie możliwości budowy parkingów podziemnych pod planowanymi inwestycjami na dawnych terenach Veolii w Ursusie, aby uwzględnić w projektach dodatkowe kondygnacje podziemne przeznaczone na komercyjne miejsca postojowe dla mieszkańców.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Ursus przekazuje zapytanie do Zarządu Mienia m.st. Warszawy, który administruje tymi terenami, i oczekuje na odpowiedź w terminie 14 dni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5228,7 +5244,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "grupa-radnych-interpelacja-nr-618",
-"updated": "2026-12-20T08:06:49",
+"updated": "2027-01-02T09:48:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-10-05_618.pdf/e4f51102-62aa-adb8-b48c-35970ebe3dbd?t=1792493526679",
 "pdf_pismo_nazwa": "2026-10-05_618.pdf",
@@ -5245,9 +5261,8 @@
 "tresc_odpowiedzi": "Gd\r\nBurmistrz Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nPlac Czerwca 1976 r. nr 1,02-495 Warszawa, tel. 22 443 60 60, faks 22 4436011\r\nursus.sekretariatQum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pi\r\n\r\nWarszawa, 4 6 października 2026 r.\r\n\r\nZnak sprawy: UD-XI-WOR.0003.81.2026\r\n\r\nPan\r\n\r\nKrzysztof Daukszewicz\r\n\r\nKarol Bąkowski\r\n\r\nKarolina Sowińska\r\n\r\nRadni Dzielnicy Ursus m.st. Warszawy\r\n\r\nście JAM oli za pośrednictwem\r\nANY Jołe (3) Pana Dariusza Pastora\r\nQ-< Przewodniczącego Rady Dzielnicy\r\nUrsus m.st. Warszawy\r\n\r\nDotyczy: Interpelacji nr 618\r\n\r\nW odpowiedzi na interpelację nr 618 w sprawie podjęcia działań w celu wykupu działek pod Park\r\nCentralny na Skoroszach, uprzejmie informuję, że Miejscowy Plan Zagospodarowania Przestrzennego\r\nrejonu ul. Dzieci Warszawy przewiduje powstanie parku na terenie Skoroszy, oznaczonego na rysunku\r\nplanu jako 1ZP. Jednocześnie wskazuję, że w załączniku budżetowym m.st. Warszawy dla Dzielnicy\r\nUrsus oraz w Wieloletniej Prognozie Finansowej na lata 2026-2055 nie zaplanowano środków\r\n\r\nna wykup tych gruntów. Tereny te będą nabywane sukcesywnie w ramach indywidualnych rozmów\r\n\r\nz właścicielami i w ramach posiadanych środków budżetowych na ten cel.\r\n\r\nOsoba do kontaktu: Dominika Brodowska-Kalbarczyk, d.brodowskaQum.warszawa.pl,\r\ntelefon: 22 443 61 92, adres do korespondencji: pl. Czerwca 1976 r. nr 1, 02-495 Warszawa\r\nAdres ADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nDZIELNIOK URAL gi i\r\nMLST. WARSZAWY\r\naja\r\n\r\nBogęan bissiiski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Plac Czerwca 1976 roku",
-"numer": "1"
+"rodzaj": "obszar",
+"nazwa": "Skorosze"
 },
 {
 "rodzaj": "ulica",
@@ -5255,10 +5270,10 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Aleja 4 Czerwca 1989 r."
+"ulica": "Aleje 4 Czerwca 1989 r."
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fc810848174c",
 "lokalizacje": [
 {
@@ -5266,19 +5281,17 @@
 "lat": 52.193951,
 "lon": 20.902495,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Aleja 4 Czerwca 1989 r.",
 "lat": 52.201501,
 "lon": 20.897928,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [
-"pominięty adres (nagłówek/urząd): Plac Czerwca 1976 roku 1"
-],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -5289,7 +5302,10 @@
 "obszary": [
 "Ursus",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radni wnioskują o podjęcie działań w celu wykupu działki pod Park Centralny na Skoroszach, aby zabezpieczyć dostęp mieszkańców do terenów zieleni urządzonej w związku z planowaną zabudową okolic ul. Dzieci Warszawy.",
+"podsumowanie_odpowiedz": "Urząd informuje, że Miejscowy Plan Zagospodarowania Przestrzennego przewiduje powstanie parku na terenie Skoroszy, jednak w załączniku budżetowym oraz Wieloletniej Prognozie Finansowej nie zaplanowano środków na wykup gruntów. Tereny będą nabywane sukcesywnie w ramach indywidualnych rozmów z właścicielami i posiadanych środków budżetowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -5301,7 +5317,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-211",
-"updated": "2026-12-20T08:07:34",
+"updated": "2027-01-02T09:49:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/92064291/Z-2026-10-05_211.pdf/e5957e24-3028-a8dc-fdf1-b31475588a4f?t=1792493633764",
 "pdf_pismo_nazwa": "Z-2026-10-05_211.pdf",
@@ -5318,15 +5334,12 @@
 "tresc_odpowiedzi": "*\r\n\r\nPłac Czerwca 1976 r. nr1, 02-495 Warszawa, tel. 22 443 60 60, faks 22 443 6011\r\nursus.sekretariatQ©um.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nte Zastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa, lepaździernika 2026 r.\r\n\r\nznak sprawy: UD-XI-WOR.0003.86.2026\r\nPan Krzysztof Daukszewicz\r\nRadny Dzielnicy Ursus\r\nURZĄD MIASTA STOŁECZNEGO WAREPAJ Miasta Stołecznego Warszawy\r\nSEKRETARIAT RADY\r\n\r\nA DZIELNICY URZUS za pośrednictwem\r\nWpiyięla dnia ... Pana Dariusza Pastora\r\nL.d .\r\n\r\nPrzewodniczącego Rady\r\n\r\nDzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nDotyczy: urządzenia placu miejskiego 53 KPP\r\n\r\nW odpowiedzi na zapytanie nr 211 dotyczące prośby o udostępnienie planów zagospodarowania terenu\r\nplacu miejskiego 53KPP wzdłuż ul. Silnikowej informuję, iż projekt zagospodarowania terenu w zakresie\r\nzieleni, z powodu dużego rozmiaru rysunków można obejrzeć osobiście w siedzibie Urzędu Dzielnicy\r\nUrsus m. st. Warszawy przy PI. Czerwca 1976 roku nr 1 w Wydziale Ochrony Środowiska w pok. 132.\r\n\r\nNa chwilę obecną nie posiadam wiedzy na temat przejęcia placu 53 KPP przez Miasto Stołeczne\r\nWarszawa.\r\n\r\nSprawę prowadzi: starszy inspektor Marcin Szatan, tel. 22 443 60 91, e-mail: mszatanQum.warszawa.pl,\r\nWydział Ochrony Środowiska dla Dzielnicy Ursus m.st. Warszawy, Pl. Czerwca 1976 r. nr 1, 02-495\r\nWarszawa, ADE Urzędu m. st. Warszawy: AE:PL-79408-50689-FDSVF-21\r\n\r\np\r\ne mjrazam: seacuntu\r\n\r\nZASTĘPCA BUŁ\r\nDZIELNICY URSUS [M.gT.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Miejska"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Plac Miejski"
+"ulica": "Silnikowa",
+"nazwa": "plac miejski 53KPP"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b075b2828992",
 "lokalizacje": [
 {
@@ -5334,7 +5347,7 @@
 "lat": 52.16206,
 "lon": 21.081094,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5346,7 +5359,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ursus pyta o udostępnienie planów zagospodarowania terenu placu miejskiego 53KPP wzdłuż ul. Silnikowej oraz o status własności placu po ukończeniu inwestycji przez dewelopera Ronson.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Ursus informuje, że plany zagospodarowania terenu w zakresie zieleni można obejrzeć osobiście w Wydziale Ochrony Środowiska. Na chwilę obecną nie posiada wiedzy dotyczącej przejęcia placu przez Miasto Stołeczne Warszawa.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -5358,7 +5374,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-210",
-"updated": "2026-12-20T08:07:36",
+"updated": "2027-01-02T09:49:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/92064291/Z-2026-10-05_210.pdf/f793687f-8b62-4352-81d5-096db73e2e60?t=1792493633574",
 "pdf_pismo_nazwa": "Z-2026-10-05_210.pdf",
@@ -5374,7 +5390,7 @@
 "ulica": "Giserska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "343e682e0c5b",
 "lokalizacje": [
 {
@@ -5382,7 +5398,7 @@
 "lat": 52.202046,
 "lon": 20.882741,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5394,7 +5410,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy miasto podłączyło licznik do istniejących przyłączy latarni miejskich na ulicy Giserskiej oraz kiedy planuje włączenie oświetlenia.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -5406,7 +5425,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-209",
-"updated": "2026-12-20T08:07:39",
+"updated": "2027-01-02T09:49:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/92064291/Z-2026-10-05_209.pdf/9774469f-3e0e-1693-dec1-f0fed5cec01e?t=1792493633402",
 "pdf_pismo_nazwa": "Z-2026-10-05_209.pdf",
@@ -5422,15 +5441,12 @@
 "ulica": "Giserska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Edwarda Habicha"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Herbu Oksza"
+"rodzaj": "skrzyzowanie",
+"ulica": "Habicha",
+"ulica2": "Herbu Oksza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "00a98532a486",
 "lokalizacje": [
 {
@@ -5438,24 +5454,12 @@
 "lat": 52.202046,
 "lon": 20.882741,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Edwarda Habicha",
-"lat": 52.203542,
-"lon": 20.881484,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Herbu Oksza",
-"lat": 52.203729,
-"lon": 20.883983,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Edwarda Habicha / Herbu Oksza"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -5464,7 +5468,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny etap budowy ulicy Giserskiej pomiędzy ulicami Habicha a Herbu Oksza oraz o termin jej odbiorów i oddania do ruchu.",
+"podsumowanie_odpowiedz": "Ulica Giserska została oddana do ruchu w dniu 15 października 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

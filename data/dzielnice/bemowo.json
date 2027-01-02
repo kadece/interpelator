@@ -5106,7 +5106,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-18",
 "slug": "grupa-radnych-interpelacja-nr-1059",
-"updated": "2026-12-20T08:07:03",
+"updated": "2027-01-02T09:50:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1059.pdf/9ad6fe2d-de72-8ede-8d3d-b4ebd1341574?t=1791879130230",
 "pdf_pismo_nazwa": "Interpelacja+1059.pdf",
@@ -5124,10 +5124,28 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Obrońców Tobruku",
+"numer": "9",
 "nazwa": "Żłobek nr 63"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Piastów Śląskich"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Żołnierzy Wyklętych"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wrocławska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Radiowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "97fab40fa866",
 "lokalizacje": [
 {
@@ -5135,7 +5153,35 @@
 "lat": 52.259847,
 "lon": 20.940971,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Piastów Śląskich",
+"lat": 52.263493,
+"lon": 20.928653,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Żołnierzy Wyklętych",
+"lat": 52.261527,
+"lon": 20.917599,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wrocławska",
+"lat": 52.251514,
+"lon": 20.923754,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Radiowa",
+"lat": 52.254826,
+"lon": 20.907503,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5147,7 +5193,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radni Koalicja Obywatelska wnioskują o podjęcie działań przez Zarząd dzielnicy w celu zapewnienia bezpośredniego połączenia autobusowego między Nowym Bemowem a Żłobkiem nr 63 przy ul. Obrońców Tobruku 9, wskazując na brak dogodnego dojazdu komunikacją miejską dla mieszkańców rejonu.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo przekazał interpelację do Zarządu Transportu Miejskiego w celu uzyskania informacji i podjęcia działań dotyczących połączenia. Szczegółowa odpowiedź zostanie udzielona po otrzymaniu niezbędnych danych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
