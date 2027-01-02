@@ -1916,7 +1916,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-01",
 "slug": "grzeszak-jacek-interpelacja-nr-477",
-"updated": "2026-12-20T09:04:42",
+"updated": "2027-01-02T10:07:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/477+2026-09-16.pdf/7e8efeeb-10fe-74e6-ce2f-453a1ba7fc1e?t=1789630004153",
 "pdf_pismo_nazwa": "477+2026-09-16.pdf",
@@ -1934,11 +1934,21 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Jurija Gagarina",
+"ulica": "Gagarina",
 "numer": "7"
+},
+{
+"rodzaj": "adres",
+"ulica": "Gagarina",
+"numer": "9"
+},
+{
+"rodzaj": "adres",
+"ulica": "Czerska",
+"numer": "17"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a655acb12192",
 "lokalizacje": [
 {
@@ -1946,7 +1956,21 @@
 "lat": 52.206412,
 "lon": 21.044725,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Jurija Gagarina 9",
+"lat": 52.206181,
+"lon": 21.043984,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Czerska 17",
+"lat": 52.206135,
+"lon": 21.045115,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1958,7 +1982,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o stan zaniedbanego podwórka między budynkami przy ul. Gagarina 7, Gagarina 9 i Czerskiej 17, w tym o zarząd terenu, przyczynę likwidacji placu zabaw, monitoring oraz plany rewitalizacji.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami zarządza częścią terenu (działka 4/55), natomiast działka 4/52 pozostaje w użytkowaniu wieczystym osób prywatnych. Plac zabaw zdemontowano z powodu zużycia technicznego i braku dokumentów potwierdzających odpowiedzialność za jego utrzymanie. Monitoring nie jest prowadzony, ale teren jest regularnie sprzątany. Nie planuje się rewitalizacji, a ławki z Budżetu Obywatelskiego będą poddane konsultacjom z mieszkańcami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1970,7 +1997,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "grzeszak-jacek-interpelacja-nr-476",
-"updated": "2026-12-20T09:04:53",
+"updated": "2027-01-02T10:07:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/476+2026-09-16.pdf/9cb902df-1354-09fe-5d4c-df6598957c08?t=1789629748059",
 "pdf_pismo_nazwa": "476+2026-09-16.pdf",
@@ -1987,65 +2014,63 @@
 "tresc_odpowiedzi": "adres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatQum.warszawa.pl, um.warszawa.pl. mokotow.um.warszawa.pl\r\n\r\nGg Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n2 eg ul. Rakowiecka 25/27, 02-517 Warszawa. tel. 22 443 64 02. 22 443 64 03\r\n\r\nWarszawa, 29 września 2026\r\nWEW/9710/2026/UD-!V-WIR-A\r\n\r\nWOODY\r\n\r\nPan\r\n\r\nJacek Grzeszak\r\n\r\nRadny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 476\r\n\r\nW nawiązaniu do Pana interpelacji w sprawie tramwaju łączącego dolny i górny Mokotów informuję, iż\r\nze względu na konieczność uzyskania informacji od zewnętrznych podmiotów odpowiedź na ww.\r\ninterpelację zostanie Panu udzielona w późniejszym terminie.\r\n\r\nOsoba do kontaktu: Monika Sułkowska, nr tel. 22 4436732, monika.sulkowskaQum.warszawa.pl\r\n\r\nRafał Miastowski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Mokotów\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
+"rodzaj": "ulica",
+"ulica": "Gagarina"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Mokotowska"
+"ulica": "Rakowiecka"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Jurija Gagarina"
+"ulica": "Wołoska"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Stefana Batorego"
+"ulica": "Marynarska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Batorego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "35ddbb2f2a8f",
 "lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Marynarska 19a",
-"lat": 52.179318,
-"lon": 20.99563,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Jurija Gagarina",
 "lat": 52.206729,
 "lon": 21.039924,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rakowiecka",
+"lat": 52.207902,
+"lon": 21.010334,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wołoska",
+"lat": 52.189865,
+"lon": 21.00212,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Marynarska",
+"lat": 52.179786,
+"lon": 20.994536,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Stefana Batorego",
 "lat": 52.211093,
 "lon": 21.010061,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2057,7 +2082,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca uwagę na brak stałego połączenia tramwajowego między dolnym a górnym Mokotowem, wskazując na niedogodności dla mieszkańców po zmianach w siatce połączeń. Pyta o popularność tymczasowej linii 67 oraz ewentualne plany zmian w podstawowej siatce tramwajowej.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że odpowiedź na interpelację zostanie udzielona w późniejszym terminie ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2069,7 +2097,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-01",
 "slug": "grzeszak-jacek-interpelacja-nr-475",
-"updated": "2026-12-20T09:05:06",
+"updated": "2027-01-02T10:07:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/475+2026-09-16.pdf/d66fcbd0-a8d4-7e88-1d5d-02a485ffe90c?t=1789629487378",
 "pdf_pismo_nazwa": "475+2026-09-16.pdf",
@@ -2087,50 +2115,59 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
+"ulica": "Iwicka",
+"numer": "19"
 },
 {
 "rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
+"ulica": "Iwicka",
+"numer": "21"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
+"rodzaj": "adres",
+"ulica": "Gagarina",
+"numer": "13"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Przewodowa"
+"rodzaj": "adres",
+"ulica": "Gagarina",
+"numer": "15"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Jurija Gagarina"
+"rodzaj": "obszar",
+"nazwa": "Sielce"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7cb2e666e930",
 "lokalizacje": [
 {
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
+"nazwa": "Iwicka 19",
+"lat": 52.205792,
+"lon": 21.041715,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Iwicka 21",
+"lat": 52.206086,
+"lon": 21.04213,
+"precyzja": "adres",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Jurija Gagarina",
-"lat": 52.206729,
-"lon": 21.039924,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Jurija Gagarina 13",
+"lat": 52.206358,
+"lon": 21.041688,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Jurija Gagarina 15",
+"lat": 52.206124,
+"lon": 21.040832,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2142,7 +2179,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny Jacek Grzeszak pyta o możliwość wprowadzenia strefy mieszkańca na podwórkach przy ul. Iwickiej 19, 21 oraz Gagarina 13, 15 w celu ograniczenia parkowania osób postronnych. Interesuje go, czy model ten jest uznawany za udany, czy wspólnoty zwracały się już z takimi prośbami oraz czy planowane są kolejne strefy mieszkańca w rejonie Sielec.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Mokotów informuje, że trwają uzgodnienia dotyczące rozszerzenia Strefy Mieszkańca na obszarze Sielec. Dotychczas uzyskano pozytywne opinie od administratorów nieruchomości przy ul. Gagarina 13, 15, 17, Iwickiej 19, 21 oraz Sieleckiej 26, 28. W przypadku pozytywnych stanowisk wszystkich stron sprawa zostanie przedstawiona Zarządowi Dzielnicy do podjęcia ostatecznej decyzji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2154,7 +2194,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-25",
 "slug": "grzeszak-jacek-interpelacja-nr-474",
-"updated": "2026-12-20T09:05:16",
+"updated": "2027-01-02T10:07:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84066830/474+2026-09-16.pdf/2ccbeb3c-6606-f366-918a-bc4ae79b8acf?t=1789629215247",
 "pdf_pismo_nazwa": "474+2026-09-16.pdf",
@@ -2175,7 +2215,7 @@
 "ulica": "Siekierkowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a80abd32ae29",
 "lokalizacje": [
 {
@@ -2183,7 +2223,7 @@
 "lat": 52.210194,
 "lon": 21.073816,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2195,7 +2235,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o plany generalnego remontu ulicy Siekierkowskiej, etap przygotowań do inwestycji, termin rozpoczęcia prac oraz ocenę wprowadzonych w 2025 roku zmian organizacji ruchu pod kątem bezpieczeństwa.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że odpowiedź na interpelację zostanie udzielona w późniejszym terminie ze względu na konieczność uzyskania informacji od zewnętrznego podmiotu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2207,7 +2250,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "czaplinska-izabella-interpelacja-nr-473",
-"updated": "2026-12-20T09:06:05",
+"updated": "2027-01-02T10:07:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/89857847/473+2026-09-16.pdf/17a08f8f-c435-42af-a219-d1feec0b8e6e?t=1789628682893",
 "pdf_pismo_nazwa": "473+2026-09-16.pdf",
@@ -2224,32 +2267,42 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n% ul. Rakowiecka 25/27,02-517 Warszawa, tel. 22 443 64 09\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariat2Qum.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa, ŻOwrześnia 2026 r.\r\nZnak sprawy: UD- IV-HOQ - C. 0003. da. AORĘ\r\n\r\nPani\r\nIzabella Monika Czaplińska\r\nRadna Dzielnicy Mokotów\r\n\r\nW sprawie: stanu i zagospodarowania terenu za budynkami przy ul. Puławskiej 83, 85 i 87/89\r\n\r\nSzanowna Pani,\r\n\r\nw nawiązaniu do interpelacji nr 473 w sprawie stanu i zagospodarowania terenu za budynkami przy\r\nul. Puławskiej 83, 85 i 87/89 w Warszawie informuję, że z uwagi na skomplikowany charakter sprawy,\r\n\r\nwymagający przeprowadzenia szczegółowej analizy zgromadzonej dokumentacji i dokonania\r\ndodatkowych ustaleń, zachodzi potrzeba wydłużenia terminu udzielenia odpowiedzi.\r\n\r\nZawiadamiam, że przewidywany termin załatwienia sprawy wyznacza się do 16 października 2026 r.\r\n\r\nZ wyrazami szacunku\r\n\r\nZASTĘPCA BURMISTRZA\r\nDZIELNICY Ó M.ST. WARSZAWY\r\n\r\nrzysztof dB",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Puławska",
-"numer": "83"
+"rodzaj": "ulica",
+"ulica": "Puławska"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Mokotów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "db7b0e006d2d",
 "lokalizacje": [
 {
-"nazwa": "Puławska 83",
-"lat": 52.200789,
-"lon": 21.02402,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Puławska",
+"lat": 52.162995,
+"lon": 21.017579,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Mokotów"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów"
+"Mokotów",
+"Ursynów"
 ],
 "obszary": [
-"Mokotów"
-]
+"Mokotów",
+"Ursynów"
+],
+"podsumowanie_pismo": "Radna dzielnicy zwraca się z interpelacją dotyczącą stanu i zagospodarowania terenu za budynkami przy ul. Puławskiej 83, 85 i 87/89, wskazując na zalegające odpady, zaniedbaną zieleń, nieutwardzone i potencjalnie niebezpieczne przejście oraz obawy mieszkańców dotyczące bezpieczeństwa po zmroku. Pyta o status własnościowy terenu, odpowiedzialność za jego utrzymanie, ostatnią kontrolę stanu technicznego, zgłoszenia dotyczące terenu w 2026 roku oraz plany jego uporządkowania i zagospodarowania, w tym zakres i termin realizacji projektu z budżetu obywatelskiego.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Mokotów informuje o konieczności wydłużenia terminu odpowiedzi ze względu na skomplikowany charakter sprawy, wymagający dodatkowej analizy dokumentacji i ustaleń. Przewidywany termin załatwienia sprawy wyznaczono na 16 października 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2468,7 +2521,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "jankowska-dominika-interpelacja-nr-469",
-"updated": "2026-12-20T09:03:47",
+"updated": "2027-01-02T10:06:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84063252/469+2026-09-16.pdf/88b129ab-f247-114e-acb5-a75665688124?t=1789562855661",
 "pdf_pismo_nazwa": "469+2026-09-16.pdf",
@@ -2486,11 +2539,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Rabindranatha Tagore",
+"ulica": "Tagore",
 "numer": "6"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "23928048d201",
 "lokalizacje": [
 {
@@ -2498,7 +2551,7 @@
 "lat": 52.194665,
 "lon": 21.007597,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2510,7 +2563,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o rozważenie zmiany oznakowania przy ul. Tagore 6 poprzez zastąpienie znaku „Droga wewnętrzna” odpowiednim oznakowaniem regulującym sposób korzystania z miejsc parkingowych, w szczególności znakiem B-35, ze względu na regularne zajmowanie miejsc przez samochody dostawcze i brak skutecznego uregulowania sposobu korzystania z terenu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że ze względu na konieczność uzyskania dodatkowych informacji odpowiedź na interpelację zostanie udzielona w późniejszym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2522,7 +2578,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "jankowska-dominika-interpelacja-nr-468",
-"updated": "2026-12-20T09:04:00",
+"updated": "2027-01-02T10:07:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84063252/468+2026-09-16.pdf/7a3a00ee-5c44-011e-dc56-4de02083d9c0?t=1789561369948",
 "pdf_pismo_nazwa": "468+2026-09-16.pdf",
@@ -2539,30 +2595,31 @@
 "tresc_odpowiedzi": "ul. Rakowiecka 25/27. 02-517 Warszawa. tel. 22 443 64 02. 22 443 64 03\r\nadres do korespondencji: ul. Marynarska 19A. 02-674 Warszawa\r\nmokotow.sekretariatQum.warszawa.pl, um.warszawo.pl. mokotow.um.warszawa.pl\r\n\r\ne Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 29 września 2026\r\n\r\nZnak sprawy: UD-IV-WOR-C.0003.17.2026.KAD\r\n\r\nPani\r\n\r\nDominika Jankowska\r\nRadna Dzielnicy Mokotów\r\nm.st Warszawy\r\n\r\nW sprawie: interpelacji 468\r\n\r\nW odpowiedzi na Pani interpelację w sprawie budowy hali sportowej na terenie Szkoły\r\n\r\nPodstawowej nr 205 w ramach inwestycji towarzyszącej Domaniewska 52 informuję:\r\n\r\nAd 1.\r\n\r\nMateriały dotyczące inwestycji mieszkaniowej polegającej na budowie budynku mieszkalnego\r\nwielorodzinnego z funkcjami usługowymi, garażem podziemnym, zagospodarowaniem terenu oraz\r\nniezbędną infrastrukturą techniczną położnej przy ul. Domaniewskiej 52 w tym związanej z nią\r\ninwestycji towarzyszącej polegającej na przebudowie i rozbudowie zaplecza istniejącej sali\r\ngimnastycznej o trzy gabinety specjalistyczne, pomieszczenia magazynowe i techniczne oraz nowe\r\nwęzły sanitarne, budowę nowej pełnowymiarowej hali sportowej, połączenia obiektów nowym\r\nłącznikiem przy Szkole Podstawowej nr 205 na działce ewidencyjnej nr 23 z obrębu 1-02-12\r\ndostępne są w opublikowanym w dniu 11 września 2026 r. w Biuletynie Informacji Publicznej pod\r\nadresem: https://architektura.um.warszawa.pl/-/wniosek-specustawa-domaniewska wniosku o\r\nustalenie lokalizacji inwestycji mieszkaniowej i inwestycji towarzyszących przy ul. Domaniewskiej\r\n\r\n52 w Dzielnicy Mokotów m.st Warszawy.\r\nAd 2.\r\n\r\nW przypadku realizacji inwestycji związanej z rozbudową Szkoły Podstawowej nr 205 o nową hale\r\nsportową likwidacji podlegać będzie plac zabaw wykonany w ramach Budżetu Partycypacyjnego\r\n2019 zlokalizowany w miejscu planowanej hali sportowej. Z uwagi, iż szczegółowe rozwiązania\r\ntechniczne i komunikacyjne będą ustalane na etapie uzyskiwania pozwalania na budowę może\r\nzachodzić konieczność częściowej likwidacji lub przeniesienia placu zabaw powstałego w ramach\r\nBudżetu Obywatelskiego 2022. W przypadku kolizji urządzeń z nowym zagospodarowaniem\r\nterenu Inwestor zostanie zobligowany do przedstawienia rozwiązań związanych z przeniesieniem\r\n\r\nurządzeń w inne miejsce w ramach działki przy ul. Spartańskiej 2.\r\n\n\nAd 3.\r\n\r\nW przypadku realizacji inwestycji związanej z rozbudową Szkoły Podstawowej nr 205 na działce\r\newidencyjnej nr 23 z obrębu 1-02-12 o nową hale sportową niezbędne będzie wycięcie drzew\r\n\r\nkolidujących z terenem zabudowy nowego budynku.\r\n\r\nZ wyrazami szacunku\r\n\r\nRafał Miastowski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Mokotów\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n+. WWsiSZaWY a\r\nLNICY MOKOTÓW |\r\nSZIELNICY MOKOTÓW |\r\n\r\n1\r\n\r\n|\r\nWPŁYNĘŁO DNIA |\r\n|\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 205 im. Żołnierzy Powstania Warszawskiego"
+"rodzaj": "adres",
+"ulica": "Domaniewska",
+"numer": "52"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Hala sportowa"
+"nazwa": "SP 205"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fdb0e8ada5c2",
 "lokalizacje": [
+{
+"nazwa": "Domaniewska 52",
+"lat": 52.183742,
+"lon": 20.990102,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Szkoła Podstawowa nr 205 im. Żołnierzy Powstania Warszawskiego",
 "lat": 52.191459,
 "lon": 20.996484,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Hala sportowa",
-"lat": 52.237083,
-"lon": 21.058528,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2570,13 +2627,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów",
-"Praga-Południe"
+"Mokotów"
 ],
 "obszary": [
-"Mokotów",
-"Praga-Południe"
-]
+"Mokotów"
+],
+"podsumowanie_pismo": "Radna pyta o informacje dotyczące planowanej budowy hali sportowej przy SP 205 w ramach inwestycji towarzyszącej przy ul. Domaniewskiej 52. Interesuje ją, czy dostępna jest wizualizacja projektu hali, losy istniejącego placu zabaw z Budżetu Obywatelskiego oraz ewentualne plany wycinki drzew na terenie szkoły.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że dokumentacja inwestycji, w tym wizualizacje, dostępna jest w BIP pod podanym adresem. Plac zabaw z Budżetu Obywatelskiego 2019 zostanie zlikwidowany, a w przypadku kolizji z nowym zagospodarowaniem terenu możliwe jest jego przeniesienie na działkę przy ul. Spartańskiej 2. Planowana jest wycinka drzew kolidujących z nową zabudową.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2588,7 +2646,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "jankowska-dominika-interpelacja-nr-467",
-"updated": "2026-12-20T09:04:10",
+"updated": "2027-01-02T10:07:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84063252/467+2026-09-16.pdf/ebdd2ea1-212f-58ca-524b-231ba7c2156b?t=1789561102595",
 "pdf_pismo_nazwa": "467+2026-09-16.pdf",
@@ -2605,47 +2663,42 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n, 4 ul. Rakowiecka 25/27, 02-517 Warszawa. tel. 22 443 64 02, 22 443 6403\r\n4 ej adres do korespondencji: ul. Marynarska 19A. 02-674 Warszawa\r\n%. _ mokotow.sekretariatQum.warszawa.pl. um.warszawa.pl. mokotow.um.warszawa.pl\r\n\r\nWarszawa, 29 września 2026\r\nWEW/9342/2026/UD-IV-WIR-A\r\n\r\nOOOPODOOO WWW\r\n\r\nPani Dominika Jankowska\r\nRadna Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 467 (nr pisma UD-IV-WOR-C.0003.16.2026)\r\n\r\nW odpowiedzi na interpelację w sprawie spraw Wyględowa c.d. informuję co następuje:\r\nAd. 1: Nie zaistniały nowe okoliczności względem informacji zawartych w interpelacji nr 428.\r\n\r\nAd. 2: Zostały zlecone stosowne projekty stałej organizacji ruchu. Po zatwierdzeniu przez organ\r\nzarządzający ruchem, którego funkcję dla ulic Miączyńskiej i Balonowej pełni obecnie Biuro Zarządzania\r\nRuchem Drogowym Urzędu m.st. Warszawy, projekty będą przewidziane do realizacji w terenie.\r\n\r\nAd. 3: Przeprowadzona obserwacja zajętości miejsc postojowych na ul. Płatowcowej w rejonie Kościoła\r\nwykazała zasadność wyznaczenia zastrzeżonego miejsca postoju dla pojazdów zaopatrzonych w kartę\r\nparkingową, o której mowa w art. 8. ustawy z dnia 20 czerwca 1997 r. - Prawo o ruchu drogowym (tzw.\r\nkoperta dla osób z niepełnosprawnościami). Ze względu na wyczerpanie środków na rok bieżący,\r\nzlecenie projektu stałej organizacji ruchu, obejmującego także zamianę zakazu zatrzymywania się\r\n\r\nna zakaz postoju, będzie możliwe w terminie późniejszym.\r\n\r\nRafał Miastowski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Mokotów\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nUrząd Fi. śa. włarszawy |\r\nURZĄD DZIELNICY MOKOTÓW |\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY MOKOTÓW |\r\n\r\n| | z; |\r\n|\r\n\r\n| 2026 -09- 39 |\r\nn....ożiiziwzizzzzzey)\r\n\r\nWPŁYNĘŁO DNIA\r\n[43 EEC PZEZENYNAIE",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Olimpijska"
+},
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Miączyńska",
+"ulica2": "Balonowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Płatowcowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "77c7c52e2fa9",
 "lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Olimpijska",
 "lat": 52.193198,
 "lon": 20.995767,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Miączyńska / Balonowa",
+"lat": 52.192913,
+"lon": 20.999505,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Płatowcowa",
+"lat": 52.195021,
+"lon": 20.993284,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2657,7 +2710,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o udzielenie informacji na temat postępów w trzech sprawach: remontu na ulicy Olimpijskiej, montażu słupków na ulicach Miączyńskiej i Balonowej oraz organizacji parkowania przy ulicy Płatowcowej. Mieszkańcy oczekują informacji o postępach prac i terminach realizacji.",
+"podsumowanie_odpowiedz": "W sprawie remontu na ulicy Olimpijskiej nie zaistniały nowe okoliczności względem poprzedniej odpowiedzi. Zlecono projekty stałej organizacji ruchu dla ulic Miączyńskiej i Balonowej, które po zatwierdzeniu będą realizowane. Dla ulicy Płatowcowej zaplanowano wyznaczenie zastrzeżonego miejsca postojowego dla osób z niepełnosprawnościami, jednak realizacja projektu przesunięta jest na kolejny rok ze względu na brak środków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2788,7 +2844,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "interpelacja-nr-464",
-"updated": "2026-12-20T09:04:27",
+"updated": "2027-01-02T10:07:16+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84056882/464+2026-09-16.pdf/6951d142-7e47-64f7-5672-80607a249fc6?t=1789559628235",
 "pdf_pismo_nazwa": "464+2026-09-16.pdf",
@@ -2805,48 +2861,25 @@
 "tresc_odpowiedzi": "ul. Rakowiecka 25/27, 02-517 Warszawa. tel. 22 443 64 05\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariat5Q©um.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\n5 Zastępca Burmistrza Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 29 września 2026\r\n\r\nUD-IV-WOR-C-0003.12.2026\r\nWEW/7783/2026/UD-IV-WOŚ-B\r\n\r\nOOOOOOOWLOWOYWII\r\n\r\nPan\r\n\r\nGrzegorz Owsianko\r\nRadny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: Interpelacji 464\r\nSzanowny Panie,\r\n\r\nW związku z tym, że nie otrzymaliśmy jeszcze wszystkich informacji od Dyrektora Biura Edukacji\r\nm.st. Warszawy, odpowiedź na interpelację w sprawie planowanych działań Miasta Stołecznego\r\nWarszawy dotyczących funkcjonowania punktów gastronomicznych na terenie targowiska przy\r\nul. Bytnara po wygaśnięciu obowiązującej umowy dzierżawy zostanie udzielona w późniejszym\r\nterminie.\r\n\r\nZ wyrazami szacunku\r\n\r\nPiotr Sławiński\r\n\r\nŻastępca Burmistrza\r\nUrząd Dzielnicy Mokotów\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
+"rodzaj": "obiekt",
+"ulica": "Bytnara",
+"nazwa": "Targowisko przy ul. Bytnara"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f3ebe5f6af03",
-"lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Targowisko przy ul. Bytnara"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Mokotów"
-],
-"obszary": [
-"Mokotów"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny pyta o plany Miasta Stołecznego Warszawy dotyczące funkcjonowania punktów gastronomicznych na terenie targowiska przy ul. Bytnara po wygaśnięciu umowy dzierżawy 31 grudnia 2026 roku. Interesuje go, czy umowa zostanie przedłużona, kiedy zapadnie decyzja w tej sprawie oraz czy przewiduje się wyłączenie działalności gastronomicznej powodującej uciążliwe immisje zapachowe. Pyta także o postępowania prowadzone przez Państwową Inspekcję Sanitarną i Powiatowy Inspektorat Nadzoru Budowlanego.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że odpowiedź na interpelację zostanie udzielona w późniejszym terminie, gdyż nie otrzymano jeszcze wszystkich informacji od Dyrektora Biura Edukacji m.st. Warszawy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

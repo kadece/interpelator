@@ -16116,7 +16116,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-01",
 "slug": "rogos-ewa-zapytanie-nr-1431",
-"updated": "2026-12-20T09:00:30",
+"updated": "2027-01-02T10:07:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1431-zapytanie-skan_DANE.pdf/367b446d-b909-06ae-e316-72b20aed6ff4?t=1790065540650",
 "pdf_pismo_nazwa": "1431-zapytanie-skan_DANE.pdf",
@@ -16133,10 +16133,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Józefa Mehoffera"
+"ulica": "Mehoffera"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3431e4d6b9d7",
 "lokalizacje": [
 {
@@ -16144,7 +16144,7 @@
 "lat": 52.338077,
 "lon": 20.966023,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -16156,7 +16156,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna pyta o możliwość pokrycia asfaltem odcinka ulicy Mehoffera przylegającego do określonych posesji, wskazując na nierówną nawierzchnię, tworzące się kałuże oraz utrudniony ruch kołowy i pieszy, w tym dla rodziców z dziećmi z pobliskiego przedszkola.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że planowane jest doraźne wyrównanie nawierzchni drogi wewnętrznej bez nazwy odchodzącej od ulicy Mehoffera. Opracowanie dokumentacji niezbędnej do wykonania tymczasowej nawierzchni asfaltowej możliwe będzie nie wcześniej niż w 2027 roku, a realizacja zadania uzależniona jest od przyznania środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

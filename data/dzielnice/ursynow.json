@@ -2601,7 +2601,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "rojewski-mateusz-interpelacja-nr-623",
-"updated": "2026-12-20T09:06:34",
+"updated": "2027-01-02T10:08:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/623_Interpelacja0001.pdf/74e073f9-98ac-b311-e483-bba5aac297d5?t=1794931306454",
 "pdf_pismo_nazwa": "623_Interpelacja0001.pdf",
@@ -2618,55 +2618,26 @@
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\n\r\n%e Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01,faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 22 października 2026\r\n\r\nZnak sprawy: UD-XII-ZOR.0003.12.2026.EBA\r\n\r\nPan\r\nMateusz Rojewski\r\nRadny Dzielnicy Ursynów m.st. Warszawy\r\n\r\nDotyczy: wystąpienia zarejestrowanego jako interpelacja nr 623\r\nSzanowny Panie Radny,\r\n\r\nw odpowiedzi na Pana wystąpienie zatytułowane jako interpelacja, w sprawie budynków\r\nnależących do spółdzielni mieszkaniowych na terenie Dzielnicy Ursynów m.st. Warszawy, które\r\nznajdują się na tzw. „nieuregulowanych gruntach” oraz na prawie użytkowania wieczystego\r\n\r\ni dzierżawy informuję, że powyższe pismo mimo, że zostało określone mianem „interpelacji\",\r\n\r\nnie może być za takie uznane. W tym miejscu należy bowiem podkreślić, że o charakterze\r\nokreślonego pisma nie decyduje jego nazwa (tytuł), a zawartość merytoryczna (jego przedmiot).\r\nPrzedmiotowe wystąpienie -— z uwagi na jego treść — nie spełnia zaś kryteriów pozwalających uznać\r\nje za interpelację.\r\n\r\nInformuję, że zgodnie z $ 34 Statutu m.st. Warszawy radni mają prawo składać interpelacje\r\n\r\ni zapytania na zasadach określonych w ustawie o samorządzie gminnym. Art. 24 ust. 3 ustawy\r\n\r\nz dnia 8 marca 1990 r. o samorządzie gminnym (Dz.U. z 2026 r. poz. 662 z późn. zm.) stanowi zaś,\r\nże w sprawach dotyczących gminy radni mogą kierować interpelacje i zapytania do wójta, przy\r\nczym - zgodnie z art. 24 ust. 4 ustawy o samorządzie gminnym - interpelacja dotyczy spraw\r\n\r\no istotnym znaczeniu dla gminy.\r\n\r\nInterpelacja radnego powinna zatem dotyczyć spraw zasadniczych, kluczowych mających\r\n\r\nz punktu widzenia interesów wspólnoty samorządowej znaczenie fundamentalne. Należy\r\n\r\nprzy tym zauważyć, że interpelacja — ze swojej istoty — jest indywidualnym środkiem kontrolnym,\r\ninterwencyjnym radnego w stosunku do działań podejmowanych przez organ wykonawczy.\r\nPrzedmiot Pana pisma nie spełnia zaś ww. kryteriów.\r\n\r\nW orzecznictwie sądów wskazuje się, że organ procedujący pismo zatytułowane jako\r\n„zapytanie/interpelacja” radnego gminy nie jest władny samodzielnie przekwalifikować go\r\nna wniosek o udostępnienie informacji publicznej i jest związany żądaniem wnioskującego.\r\n\r\nW związku z tym, jeśli podtrzymuje Pan swój wniosek o udostępnienie informacji publicznej,\r\nproszę o złożenie go w wymaganej przez prawo formie.\r\n\r\nZ wyrazami szacunku\r\n\r\nRobert Kempa\r\nBurmistrz Dzielnicy\r\n\n\nUrząd Dzielnicy Ursynów\r\n22 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\nOtrzymuje:\r\n\r\n1. Zespół Obsługi Rady Dzielnicy Ursynów\r\n2. Wydział Organizacyjny dla Dzielnicy Ursynów\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Komisji Edukacji Narodowej",
-"numer": "61"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Pętla CH Ursynów"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "14"
+"rodzaj": "dzielnica",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0166e18cf440",
-"lokalizacje": [
-{
-"nazwa": "Aleja Komisji Edukacji Narodowej 61",
-"lat": 52.148832,
-"lon": 21.046224,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Pętla CH Ursynów",
-"lat": 52.14254,
-"lon": 21.021935,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Ursynów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o listę budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Ursynów znajdujących się na gruntach miasta bez tytułu prawnego, z użytkowaniem wieczystym oraz z dzierżawą, wraz z danymi dotyczącymi opłat i umów.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że pismo nie spełnia kryteriów interpelacji i nie jest uznawane za takowe. Radny może złożyć wniosek o udostępnienie informacji publicznej w wymaganej formie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2678,7 +2649,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "pawel-lenarczyk-interpelacja-nr-622",
-"updated": "2026-12-20T09:07:11",
+"updated": "2027-01-02T10:08:07+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/622_Interpelacja0001.pdf/bbb3c4a0-32e2-15ef-62cc-9098e4768a91?t=1794931306754",
 "pdf_pismo_nazwa": "622_Interpelacja0001.pdf",
@@ -2695,41 +2666,19 @@
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\n\r\n%e Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01,faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 22 października 2026\r\n\r\nZnak sprawy: UD-XII-ZOR.0003.11.2026\r\n\r\nPan\r\n\r\nPaweł Lenarczyk\r\n\r\nRadny Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 622\r\nSzanowny Panie Radny,\r\n\r\nw odpowiedzi na interpelację zarejestrowaną pod nr 622, w sprawie uregulowania stanu prawnego\r\ngruntów m.st. Warszawy na rzecz Spółdzielni Budowlano-Mieszkaniowej „Stokłosy” informuję,\r\n\r\nże w związku ze zmianą regulaminu organizacyjnego Urzędu m.st. Warszawy! aktualnie zadania\r\nzwiązane z regulacją praw do nieruchomości m.st. Warszawy na rzecz spółdzielni mieszkaniowych\r\n\r\noraz ich związków na podstawie przepisów ustawy o gospodarce nieruchomościami i przepisów ustawy\r\no spółdzielniach mieszkaniowych są realizowane przez Biuro Mienia Miasta i Skarbu Państwa Urzędu\r\nm.st. Warszawy.\r\n\r\nUrząd Dzielnicy Ursynów przekazał do BMMiSP dokumenty dotyczące regulacji stanu prawnego\r\ngruntów na rzecz SBM „Stokłosy”. Zgodnie z informacją przekazaną przez Pana Marcina Kozłowskiego\r\n- Zastępcę Dyrektora BMMiSP w piśmie z 22.10.2026 r. obecnie w Biurze trwa analiza regulacyjnych\r\nakt nieruchomości przekazanych do rozpatrzenia w związku ze zmianą regulaminu organizacyjnego\r\nUrzędu ms.t Warszawy. Możliwość zakończenia poszczególnych postępowań będzie uzależniona\r\n\r\nod wyników przeprowadzonej analizy, kompletności dokumentacji oraz spełnienia przesłanek\r\nprawnych warunkujących regulację nieruchomości.\r\n\r\nPan Dyrektor wyjaśnił, że sprawy dotyczące poszczególnych nieruchomości są rozpatrywane\r\nindywidualnie, z uwzględnieniem ich stanu faktycznego i prawnego. Proces ten wymaga weryfikacji\r\nspełnienia przesłanek ustawowych, a przebieg prowadzonych działań uzależniony jest m.in.\r\n\r\nod konieczności dokonania podziałów geodezyjnych i zakończenia postępowań z wniosków dawnych\r\nwłaścicieli\r\n\r\nNa chwilę obecną nie jest możliwe wskazanie przez Biuro Mienia Miasta i Skarbu Państwa konkretnego\r\nterminu zakończenia postępowań.\r\n\r\nZ wyrazami szacunku\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy\r\nUrząd Dzielnicy Ursynów\r\n22 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Otwarta"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Ursynów"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Ursus"
+"rodzaj": "obszar",
+"nazwa": "Stokłosy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2cb48cd2470a",
 "lokalizacje": [
 {
-"nazwa": "Otwarta",
-"lat": 52.237438,
-"lon": 21.148061,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Ursynów",
-"lat": 52.14894,
-"lon": 21.045699,
+"nazwa": "Stokłosy",
+"lat": 52.156076,
+"lon": 21.034723,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Ursus",
-"lat": 52.200787,
-"lon": 20.893542,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2737,13 +2686,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ursus",
 "Ursynów"
 ],
 "obszary": [
-"Ursus",
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o grunty na osiedlu Stokłosy, które w 2026 roku mają zostać przekształcone w wieczyste użytkowanie oraz o harmonogram i postęp prac dotyczących pozostałych gruntów Spółdzielni Budowlano-Mieszkaniowej „Stokłosy\". Wnioskuje także o podjęcie działań zmierzających do wprowadzenia zmian prawnych umożliwiających uzyskanie przez mieszkańców pełnego prawa własności gruntów.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał dokumenty dotyczące regulacji stanu prawnego gruntów na rzecz spółdzielni do Biura Mienia Miasta i Skarbu Państwa. Obecnie trwa analiza akt nieruchomości, a zakończenie postępowań zależy od wyników tej analizy, kompletności dokumentacji oraz spełnienia przesłanek prawnych. Konkretny termin zakończenia prac nie został określony.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2755,7 +2705,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-17",
 "slug": "bartosik-michal-interpelacja-nr-621",
-"updated": "2026-12-20T09:09:27",
+"updated": "2027-01-02T10:08:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/62544777/621+Interpelacja0001.pdf/189da157-cdf4-e33d-e987-d6d599ef0e36?t=1790758325448",
 "pdf_pismo_nazwa": "621+Interpelacja0001.pdf",
@@ -2767,11 +2717,11 @@
 "tresc": "— Radny Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nal. Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 18, faks 22 443 72 91\r\n\r\nursynow.zorQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 15 września 2026 r.\r\nMichał Bartosik\r\nRadny Dzielnicy Ursynów m.st. Warszawy\r\n\r\nSzanowny Pan\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nINTERPELACJA\r\n0 w Sprawie pielęgnacji róż Ba ul. Ludwinowskiej w pobliżu apteki.\r\n\r\nw związku z prośbami| mieszkańców zwracam się o podjęcie działań związanych z\r\npielęgnacją róż rosnących przy ul. Ludwinowskiej, w pobliżu apteki. Mieszkańcom zależy na\r\n\r\nzadbaniu o istniejące nasadzenia, tak aby nadal zdobiły tę część naszej okolicy.\r\n\r\nProszę o sprawdzenie stanu krzewów oraz wykonanie niezbędnych prac pielęgnacyjnych,\r\nw tym uporządkowanie rabaty, usunięcie chwastów i przeprowadzenie zabiegów\r\nodpowiednich do kondycji roślin oraz pory roku. Jeżeli oględziny wykażą ubytki w\r\n\r\nnasadzeniach, proszę również o rozważenie ich uzupełnienia.\r\n\r\nDESNIENNYM\r\nNG Rb:\r\n\r\nMichał Bartosik\r\nRadny Dzielnicy Ursynów\r\nm. st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Ludwinowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bae2e7730020",
 "lokalizacje": [
 {
@@ -2779,7 +2729,7 @@
 "lat": 52.13409,
 "lon": 21.011592,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2791,7 +2741,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań związanych z pielęgnacją róż rosnących przy ul. Ludwinowskiej w pobliżu apteki. Wnioskuje o sprawdzenie stanu krzewów, wykonanie prac pielęgnacyjnych, uporządkowanie rabaty, usunięcie chwastów oraz ewentualne uzupełnienie nasadzeń.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy poinformował, że prace pielęgnacyjne przy różach przy ul. Ludwinowskiej zostały zaplanowane na najbliższy okres. Termin realizacji ustalono na październik 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2803,7 +2756,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-11-05",
 "slug": "bartosik-michal-interpelacja-nr-620",
-"updated": "2026-12-20T09:09:34",
+"updated": "2027-01-02T10:08:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/62544777/620+Interpelacja0001.pdf/d5df4d29-cad2-e092-fb09-b2d51df24e9a?t=1790758325595",
 "pdf_pismo_nazwa": "620+Interpelacja0001.pdf",
@@ -2815,19 +2768,23 @@
 "tresc": "Radny Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\n\r\nal. Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 18, faks 22 443 7291\r\nursynow.zorQ© um.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 15 września 2026 r.\r\nMichał Bartosik\r\nRadny Dzielnicy Ursynów m.st. Warszawy\r\n\r\nSzanowny Pan\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nINTERPELACJA\r\nw sprawie możliwości budowy ogólnodostępnego\r\nplacu zabaw w zachodniej części Grabowa.\r\n\r\nzwracam się z prośbą o rozważenie budowy ogólnodostępnego placu zabaw na\r\nKrasnowoli, w obszarze położonym na zachód od pętli autobusowej, w zachodniej części\r\n\r\nGrabowa.\r\n\r\nMieszkańcy zgłaszają, że w ich najbliższej okolicy brakuje dostępnego placu zabaw,\r\ndo którego mogliby przyjść z dziećmi. Zwracają uwagę na potrzebę stworzenia takiego miejsca\r\nblisko domów, aby najmłodsi mogli spędzać czas na świeżym powietrzu i bawić się\r\nz rówieśnikami. Byłaby to również przestrzeń spotkań i integracji sąsiedzkiej, której potrzebują\r\n\r\nrodziny mieszkające w tej części Zielonego Ursynowa.\r\n\r\nW związku z powyższym proszę o informację, czy miasto dysponuje w tym obszarze\r\nterenem, który mógłby zostać przeznaczony na ogólnodostępny plac zabaw. Proszę o\r\nprzeanalizowanie możliwych lokalizacji, z uwzględnieniem bezpiecznego i wygodnego dojścia\r\n\r\ndla mieszkańców.\r\n\r\n\n\nRadny Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nal. Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 20, faks 22 443 72 91\r\n\r\nursynow.zorQ©um.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nProszę również o informację, czy możliwe byłoby uwzględnienie takiej inwestycji w\r\nprzyszłych planach dzielnicy oraz jakie działania należałoby podjąć, aby przygotować ją do\r\nrealizacji. Jeżeli w tym rejonie nie ma odpowiedniej działki miejskiej, proszę o wskazanie, czy\r\n\r\nistnieje możliwość pozyskania terenu na ten cel.\r\n\r\nD KODY GALII\r\nMa Rb:\r\n\r\nMichał Bartosik\r\nRadny Dzielnicy Ursynów\r\nm. st. Warszawy",
 "lok_wzmianki": [
 {
+"rodzaj": "obszar",
+"nazwa": "Grabów"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Zabawna"
+"ulica": "Krasnowola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f8ed4ff29467",
 "lokalizacje": [
 {
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
+"nazwa": "Krasnowolska",
+"lat": 52.14255,
+"lon": 21.006191,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2835,11 +2792,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer"
+"Ursynów"
 ],
 "obszary": [
-"Wawer"
-]
+"Ursynów"
+],
+"podsumowanie_pismo": "Radny pyta o możliwość budowy ogólnodostępnego placu zabaw w zachodniej części Grabowa, w rejonie Krasnowoli na zachód od pętli autobusowej. Interesuje go, czy miasto dysponuje odpowiednim terenem, jakie lokalizacje są rozważane oraz czy inwestycja może zostać uwzględniona w planach dzielnicy. Pyta także o możliwość pozyskania terenu, jeśli nie ma działki miejskiej.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że wstępna analiza nie wskazuje na dostępny teren miejski w tym rejonie. Możliwe jest rozważenie współpracy z inwestorem prywatnym lub pozyskanie terenu poprzez zmianę miejscowego planu zagospodarowania przestrzennego. Dalsze kroki będą uzależnione od wyników konsultacji z mieszkańcami i analizy technicznej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2851,7 +2811,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-17",
 "slug": "bartosik-michal-interpelacja-nr-619",
-"updated": "2026-12-20T09:09:40",
+"updated": "2027-01-02T10:08:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/62544777/619+Interpelacja0001.pdf/a3ae787a-6a54-050d-3a93-3fa292acc041?t=1790758325746",
 "pdf_pismo_nazwa": "619+Interpelacja0001.pdf",
@@ -2871,7 +2831,7 @@
 "ulica": "Pieskowa Skała"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "25f35142cebe",
 "lokalizacje": [
 {
@@ -2879,14 +2839,14 @@
 "lat": 52.134929,
 "lon": 21.014648,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Pieskowa Skała",
 "lat": 52.162243,
 "lon": 20.996381,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2898,7 +2858,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o stan zieleni przy ul. Dźwiękowej i ul. Pieskowa Skała oraz o przeprowadzenie prac porządkowych i pielęgnacyjnych, w tym przycięcie roślin utrudniających poruszanie się pieszym lub ograniczających widoczność. Interesuje go także, kto odpowiada za utrzymanie zieleni na tych ulicach, czy tereny są objęte bieżącymi pracami oraz kiedy można spodziewać się ich realizacji.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje informację, że utrzymanie zieleni przy ul. Dźwiękowej i ul. Pieskowa Skała należy do kompetencji Zarządu Zieleni m.st. Warszawy. Prace pielęgnacyjne i porządkowe są planowane zgodnie z harmonogramem, a ich realizacja zależy od dostępności środków i warunków pogodowych. Dokładne terminy zostaną przekazane po uzgodnieniach z odpowiednią jednostką.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2910,7 +2873,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-04",
 "slug": "bartosik-michal-interpelacja-nr-618",
-"updated": "2026-12-20T09:09:55",
+"updated": "2027-01-02T10:08:39+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/62544777/618+Interpelacja0001.pdf/fc41eaea-ccad-b4aa-e2c0-b790060ddeb2?t=1790758325890",
 "pdf_pismo_nazwa": "618+Interpelacja0001.pdf",
@@ -2931,7 +2894,7 @@
 "ulica": "Kłobucka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4fee820a17aa",
 "lokalizacje": [
 {
@@ -2939,7 +2902,7 @@
 "lat": 52.164298,
 "lon": 20.992257,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2951,7 +2914,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o problemy z doręczaniem mieszkańcom ul. Kłobuckiej przesyłek poleconych, w tym o jakość i czytelność awiz oraz o przyczyny trudności w obsłudze tego rejonu. Wnioskuje o sprawdzenie realizacji doręczeń przez Pocztę Polską, weryfikację liczby doręczycieli i podjęcie działań naprawczych.",
+"podsumowanie_odpowiedz": "Burmistrz odpowiedział, że z uwagi na niezależność Poczty Polskiej nie może bezpośrednio interweniować, ale wystąpił do Dyrektora Regionu Sieci Poczty Polskiej w Warszawie z prośbą o weryfikację zgłoszonych nieprawidłowości. Wyjaśnienia od operatora zostaną przekazane radnemu po ich otrzymaniu. Mieszkańcy powinni zgłaszać problemy bezpośrednio do Poczty Polskiej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2963,7 +2929,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "bartosik-michal-interpelacja-nr-617",
-"updated": "2026-12-20T09:10:08",
+"updated": "2027-01-02T10:08:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/62544777/617+Interpelacja0001.pdf/09def712-c17f-4889-0f89-e839e1cd91bf?t=1790758326045",
 "pdf_pismo_nazwa": "617+Interpelacja0001.pdf",
@@ -2980,19 +2946,20 @@
 "tresc_odpowiedzi": "+\r\n\r\nGP\r\n\r\n%e Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01,faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nWarszawa, 14 października 2026\r\n\r\nUD-XII-WOŚ-W.1610.3.2026.MSZ\r\n\r\nPan\r\n\r\nMichał Bartosik\r\n\r\nRadny Dzielnicy Ursynów\r\nm.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 617 sprawie zagospodarowania Stawu Krosno\r\n\r\nSzanowny Panie,\r\n\r\nW odpowiedzi na interpelację nr 617 dotyczącą planów zagospodarowania Stawu Krosno oraz\r\nmożliwości jego udostępnienia mieszkańcom i zagospodarowania terenów przyległych informuję, że\r\nobecnie działania opisane w interpelacji nie są planowane do realizacji. Dzielnica Ursynów nie posiada\r\nrównież koncepcji zagospodarowania, planu sytuacyjnego ani wizualizacji obejmujących urządzenie\r\nogólnodostępnej przestrzeni rekreacyjnej wokół stawu.\r\n\r\nJedynymi planowanymi robotami w rejonie Stawu Krosno są prace związane z realizacją inwestycji pn.\r\n„Rozbudowa drogi gminnej ul. Gawota w Dzielnicy Ursynów”, obejmujące budowę ogrodzenia po\r\nwschodniej stronie stawu w granicy projektowanych działek nr 16/23 i 16/25 z obrębu 1-09-23 oraz\r\nwzmocnienie północnego brzegu stawu gabionami w rejonie istniejącego wpustu rowu melioracyjnego.\r\n\r\nObecnie, w związku z uzyskaniem decyzji o zezwoleniu na realizację inwestycji drogowej\r\n\r\nnr 208/URN/ZRID/2025 z 31 grudnia 2025 roku, teren ten został zajęty i zabezpieczony poprzez\r\nwykonanie ogrodzenia. Planowany termin wykonania wszystkich robót związanych z rozbudową\r\nul. Gawota upływa 30 listopada 2027 roku.\r\n\r\nZ uwagi na wniesione odwołania decyzja ZRID nie jest ostateczna.\r\n\r\nZ wyrazami szacunku\r\n\r\nRobert Kempa\r\n\r\nBurmistrz Dzielnicy\r\nUrząd Dzielnicy Ursynów\r\n14 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Gawota"
+"rodzaj": "obiekt",
+"ulica": "Gawota",
+"nazwa": "Staw Krosno"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4b6ed15f6601",
 "lokalizacje": [
 {
-"nazwa": "Gawota",
-"lat": 52.137924,
-"lon": 21.012172,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Staw Krosno",
+"lat": 52.137298,
+"lon": 21.012522,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3004,7 +2971,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o plany zagospodarowania otoczenia Stawu Krosno przy ul. Gawota, w tym możliwości stworzenia ogólnodostępnej przestrzeni spacerowej z bulwarami, ławkami i dojściem od ul. Gawota, dostępnej dla seniorów, osób z niepełnosprawnościami oraz rodziców z wózkami. Prosi o informację, czy miasto prowadzi lub przygotowuje inwestycję dotyczącą stawu, zakres jej przygotowań, harmonogram oraz udostępnienie brzegów mieszkańcom. Żąda także przedstawienia koncepcji zagospodarowania, planu sytuacyjnego, wizualizacji oraz aktualnej sytuacji własnościowej terenu i możliwości realizacji przestrzeni rekreacyjnej.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że obecnie nie są planowane działania dotyczące zagospodarowania Stawu Krosno i jego otoczenia jako ogólnodostępnej przestrzeni rekreacyjnej. Jedynymi planowanymi robotami są prace związane z rozbudową ul. Gawota, obejmujące budowę ogrodzenia po wschodniej stronie stawu oraz wzmocnienie północnego brzegu gabionami. Termin zakończenia robót upływa 30 listopada 2027 roku, jednak decyzja o inwestycji nie jest ostateczna ze względu na wniesione odwołania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3016,7 +2986,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-24",
 "slug": "bartosik-michal-interpelacja-nr-616",
-"updated": "2026-12-20T09:10:29",
+"updated": "2027-01-02T10:08:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/62544777/616+Interpelacja0001.pdf/0a302678-f95f-2196-881c-1f387fdfb2ec?t=1790758326219",
 "pdf_pismo_nazwa": "616+Interpelacja0001.pdf",
@@ -3035,9 +3005,19 @@
 {
 "rodzaj": "ulica",
 "ulica": "Wyczółki"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wyczółki",
+"ulica2": "Chodzonego"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wyczółki",
+"ulica2": "Ktobuckiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0a14bc31672a",
 "lokalizacje": [
 {
@@ -3045,7 +3025,21 @@
 "lat": 52.157482,
 "lon": 21.004499,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wyczółki / Chodzonego",
+"lat": 52.156774,
+"lon": 21.001674,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wyczółki / Kłobucka",
+"lat": 52.15757,
+"lon": 20.991392,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3057,7 +3051,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o trasę dojazdu pojazdów obsługujących budowę Quattro Ursynów, dopuszczenie ich przejazdu ul. Wyczółki od strony ul. Ktobuckiej oraz o zgody na pojazdy przekraczające obowiązujące ograniczenia tonażowe. Wnioskuje o sprawdzenie zgłoszeń mieszkańców dotyczących uszkodzeń ul. Wyczółki, udokumentowanie stanu drogi przed rozpoczęciem budowy oraz o określenie odpowiedzialności i terminów naprawy nawierzchni po zakończeniu inwestycji.",
+"podsumowanie_odpowiedz": "W decyzji o warunkach zabudowy określono dopuszczalne trasy dojazdu od ul. Poleczki, ul. Chodzonego i ul. Wyczółki. Inwestor nie uzyskał odrębnej zgody na trasę ani odstępstwo od ograniczeń tonażowych. Stan ul. Wyczółki podlega kontroli, a w przypadku stwierdzenia uszkodzeń związanych z inwestycją, inwestor zostanie wezwany do ich naprawy. Koszty naprawy poniesie podmiot odpowiedzialny.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3069,7 +3066,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-19",
 "slug": "bartosik-michal-interpelacja-nr-615",
-"updated": "2026-12-20T09:10:53",
+"updated": "2027-01-02T10:08:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/62544777/Interpelacja+nr+6150001.pdf/56fd4256-cb21-1ee5-7786-503ba1c17445?t=1790758326376",
 "pdf_pismo_nazwa": "Interpelacja+nr+6150001.pdf",
@@ -3090,7 +3087,7 @@
 "ulica": "Taborowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "44b7bee70230",
 "lokalizacje": [
 {
@@ -3098,7 +3095,7 @@
 "lat": 52.165419,
 "lon": 20.995586,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3110,7 +3107,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o stan dzikich wysypisk śmieci przy ul. Taborowej oraz o ustawioną barierę z napisem „Dojazd do garażu”. Interesuje się, czy przeprowadzono kontrolę terenu, jakie podjęto działania porządkowe, kto odpowiada za utrzymanie terenu oraz kiedy zostaną usunięte zalegające odpady. Pyta także o sposób nadzorowania miejsca i ewentualne działania wobec właścicieli działek prywatnych. Dodatkowo prosi o sprawdzenie legalności bariery i jej wpływu na dostęp do terenu.",
+"podsumowanie_odpowiedz": "Wiosną 2026 r. przeprowadzono kontrolę terenu, a zanieczyszczenia usunięto w maju 2026 r. Kosze uliczne opróżniane są zgodnie z harmonogramem, a wymiana zniszczonych zaplanowana jest na listopad 2026 r. Obszar objęty jest monitoringiem. Bariera ustawiona została bez wymaganej zgody na działce zarządzanej przez Urząd Dzielnicy Ursynów, co wymaga uregulowania sposobu korzystania z terenu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

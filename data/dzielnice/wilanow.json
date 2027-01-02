@@ -1908,7 +1908,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "puchalska-ewa-interpelacja-nr-417",
-"updated": "2026-12-20T09:06:42",
+"updated": "2027-01-02T10:07:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+417.pdf/16d0a7a6-f145-1465-dab1-7001f153bf72?t=1789568526380",
 "pdf_pismo_nazwa": "Interpelacja+417.pdf",
@@ -1925,30 +1925,20 @@
 "tresc_odpowiedzi": "% Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22443 50 03, faks 22 443 50 04\r\nwilanow.sekretariatGum.warszawa.pl, um.warszowa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 6 października 2026 r.\r\nZnak sprawy: UD-XV-WOR.0003.17.2026.GGR\r\n\r\nPani\r\nEwa Puchalska\r\nRadna Dzielnicy Wilanów m.st. Warszawa\r\n\r\nDotyczy: interpelacji nr 417 w sprawie zagospodarowania terenu zieleni u zbiegu ulic Jana Ill\r\nSobieskiego i Nałęczowskiej.\r\n\r\nSzanowny Pani Radna,\r\n\r\nw odpowiedzi na ww. interpelację uprzejmie informuję, że Urząd Dzielnicy Wilanów wyłanit\r\nwykonawcę opracowania koncepcji zagospodarowania zieleńca przy ul. Nałęczowskiej. Koncepcja ma\r\nzakładać utworzenie przestrzeni wyposażonej w małą architekturę i zieleń korespondującą\r\n\r\nz otoczeniem, zgodnie z treścią interpelacji Pani Radnej.\r\n\r\nZ wyrazami szacujiku\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄO DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\n\r\ndła DZIELNICY WILANÓW\r\n\r\n07 -10- 2026\r\n\r\nWPŁYNĘŁO",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Jana III Sobieskiego"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Nałęczowska"
+"rodzaj": "skrzyzowanie",
+"ulica": "Jana III Sobieskiego",
+"ulica2": "Nałęczowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2745b64e9d1d",
 "lokalizacje": [
 {
-"nazwa": "Jana III Sobieskiego",
-"lat": 52.185811,
-"lon": 21.051334,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Nałęczowska",
-"lat": 52.177825,
-"lon": 21.067675,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Jana III Sobieskiego / Nałęczowska",
+"lat": 52.175438,
+"lon": 21.062682,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1960,7 +1950,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy wnioskuje o przygotowanie koncepcji uporządkowania i zagospodarowania terenu zielonego u zbiegu ulic Jana III Sobieskiego i Nałęczowskiej, uwzględniając potrzeby mieszkańców oraz charakter istniejącej zieleni. Deklaruje gotowość do współpracy przy opracowaniu koncepcji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy poinformował o wyłonieniu wykonawcy opracowania koncepcji zagospodarowania zieleńca przy ulicy Nałęczowskiej. Koncepcja ma zakładać utworzenie przestrzeni z małą architekturą i zielenią korespondującą z otoczeniem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
