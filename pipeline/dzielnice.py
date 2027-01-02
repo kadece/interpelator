@@ -370,6 +370,13 @@ def _deferred(doc):
     return (doc.get("ocr_retry_after") or "") > dt.date.today().isoformat()
 
 
+def reviewable_pdf(doc, kind):
+    from .parse import is_supplement
+    url = doc.get("pdf_" + kind + "_url")
+    name = doc.get("pdf_" + kind + "_nazwa") or (url or "").split("?")[0]
+    return url if not is_supplement(name) else None
+
+
 def _pending(doc, mode):
     if mode == "local" and _deferred(doc):
         return False
@@ -384,6 +391,8 @@ def _pending(doc, mode):
         if doc.get(field):
             continue
         if kind == "odpowiedz" and doc.get("status") != "udzielono":
+            continue
+        if mode == "review" and not reviewable_pdf(doc, kind):
             continue
         if bool(doc.get(prefix + "_review")) == (mode == "review"):
             return True
@@ -416,7 +425,7 @@ def _read_attachments(doc, mode):
         if not (pdf or docx) or doc.get(field) or (kind == "odpowiedz" and doc.get("status") != "udzielono"):
             continue
         if mode == "review":
-            if not pdf or not doc.get(flag):
+            if not reviewable_pdf(doc, kind) or not doc.get(flag):
                 continue
             text = ocr._ocr_mistral(pdf)
             if not text.strip():
@@ -525,7 +534,7 @@ def cmd_process(args) -> None:
             except Exception as error:
                 if mode != "local":
                     raise
-                if isinstance(error, MissingAttachment) or str(error).startswith("HTTP 404 "):
+                if isinstance(error, MissingAttachment) or str(error).startswith(("HTTP 404 ", "BIP HTTP 404")):
                     document["ocr_retry_after"] = (dt.date.today() + dt.timedelta(days=1)).isoformat()
                 document["ocr_retries"] = document.get("ocr_retries", 0) + 1
                 print("  ! %s: %s" % (doc_id, str(error)[:200]), flush=True)

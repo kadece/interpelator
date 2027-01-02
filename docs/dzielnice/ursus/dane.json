@@ -141,7 +141,13 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/smereczynski-pawel-zapytanie-nr-269",
-"pts": []
+"pyt": "Radny pyta o przyczynę zamknięcia pasa ul. Ryżowej i możliwość uruchomienia połączenia ul. Prystora z Alejami Jerozolimskimi.",
+"pts": [
+[
+52.192957,
+20.908747
+]
+]
 },
 {
 "id": "dilis-pawel-zapytanie-nr-268",
@@ -155,6 +161,7 @@
 "klub": "Stowarzyszenie Obywatelskie w Ursusie",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/dilis-pawel-zapytanie-nr-268",
+"pyt": "Radny zgłasza problemy w nocnej i świątecznej opiece lekarskiej w Ursusie, w tym braki w obsadzie dyżurów, awarie systemu i błędy w receptach.",
 "pts": []
 },
 {
@@ -169,7 +176,14 @@
 "klub": "Stowarzyszenie Obywatelskie w Ursusie",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/krasniewicz-dariusz-zapytanie-nr-267",
-"pts": []
+"pyt": "Radny pyta, kto zdecydował o wyznaczeniu Szkoły Podstawowej nr 11 jako punktu schronienia. Wskazuje na brak oznakowania i informacji w szkole.",
+"odp": "Burmistrz wyjaśnia, że decyzję o wpisaniu szkoły podjęła Państwowa Straż Pożarna bez udziału władz dzielnicy.",
+"pts": [
+[
+52.196622,
+20.868327
+]
+]
 },
 {
 "id": "kurzynska-magdalena-zapytanie-nr-266",
@@ -183,7 +197,17 @@
 "klub": "Koalicja Obywatelska",
 "status": "nie udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/kurzynska-magdalena-zapytanie-nr-266",
-"pts": []
+"pyt": "Radna pyta, kiedy zakończy się montaż dodatkowego oświetlenia przejść dla pieszych na rondach Jana Cierlińskiego i Tadeusza Kifera „Kruszynki”.",
+"pts": [
+[
+52.197582,
+20.87996
+],
+[
+52.194531,
+20.884791
+]
+]
 },
 {
 "id": "kurzynska-magdalena-zapytanie-nr-265",
@@ -197,7 +221,18 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/kurzynska-magdalena-zapytanie-nr-265",
-"pts": []
+"pyt": "Radna pyta, kiedy zostanie wymieniona nawierzchnia ul. Kadłubka między Zielonej Gęsi a Konotopską. Wskazuje, że minął zapowiadany termin remontu.",
+"odp": "Burmistrz zapowiedział rozpoczęcie remontu nawierzchni ul. Kadłubka na 14 grudnia 2026 r.",
+"pts": [
+[
+52.208015,
+20.864719
+],
+[
+52.207281,
+20.86501
+]
+]
 },
 {
 "id": "sowinska-karolina-interpelacja-nr-649",
@@ -628,6 +663,10 @@
 [
 52.207048,
 20.858855
+],
+[
+52.20806,
+20.8625
 ]
 ]
 },
@@ -1441,16 +1480,8 @@
 "odp": "Urząd przekazał pismo do PKP Polskich Linii Kolejowych S.A., które poinformowało, że nie dysponuje obecnie środkami finansowymi na realizację inwestycji. Spółka prowadzi analizy wariantów przebudowy przystanku, a ewentualna realizacja zależy od pozyskania odpowiedniego finansowania.",
 "pts": [
 [
-52.203924,
-20.866113
-],
-[
-52.210097,
-21.00648
-],
-[
-52.171965,
-21.073991
+52.20806,
+20.8625
 ]
 ]
 },
@@ -2046,8 +2077,8 @@
 "odp": "Urząd Dzielnicy Ursus informuje, że plany zagospodarowania terenu w zakresie zieleni można obejrzeć osobiście w Wydziale Ochrony Środowiska. Na chwilę obecną nie posiada wiedzy dotyczącej przejęcia placu przez Miasto Stołeczne Warszawa.",
 "pts": [
 [
-52.16206,
-21.081094
+52.201053,
+20.887676
 ]
 ]
 },
@@ -2261,14 +2292,6 @@
 [
 52.197998,
 20.856736
-],
-[
-52.193525,
-20.859346
-],
-[
-52.158451,
-20.943883
 ]
 ]
 },
@@ -2288,12 +2311,8 @@
 "odp": "Zarząd Transportu Miejskiego informuje, że kontrole stanu technicznego wiaty oraz jej naprawy są wykonywane na bieżąco. ZTM przeanalizuje możliwość wymiany, jednak nie może zadeklarować realizacji ani wskazać konkretnego terminu.",
 "pts": [
 [
-52.19926,
-20.866383
-],
-[
-52.200841,
-20.86897
+52.200492,
+20.867797
 ]
 ]
 },
@@ -2311,7 +2330,12 @@
 "url": "https://bip.warszawa.pl/web/ursus/-/kurzynska-magdalena-interpelacja-nr-613",
 "pyt": "Radna Dzielnicy pyta o aktualne plany przebudowy przystanku kolejowego Warszawa Gołąbki, w tym harmonogram działań, możliwość ogłoszenia nowego postępowania przetargowego, zakres inwestycji oraz priorytetowe elementy modernizacji.",
 "odp": "Urząd przekazuje odpowiedź PKP Polskie Linie Kolejowe S.A., która informuje, że unieważnione postępowanie nie będzie realizowane w dotychczasowym kształcie. Spółka nie posiada zabezpieczonych środków finansowych na inwestycję, dlatego nie określono nowego harmonogramu ani terminu. Analizowane są scenariusze modernizacji, w tym ewentualna modernizacja kładki z windami.",
-"pts": []
+"pts": [
+[
+52.20806,
+20.8625
+]
+]
 },
 {
 "id": "kurzynska-magdalena-interpelacja-nr-612",
@@ -2380,8 +2404,8 @@
 "odp": "Urząd dzielnicy informuje, że podpisano umowę na remont infrastruktury sportowej w Centrum Lokalnym Niedźwiadek, obejmujący również naprawę boiska. Prace mają zakończyć się do 30.10.2026 r.",
 "pts": [
 [
-52.18245,
-20.982624
+52.194579,
+20.875819
 ]
 ]
 },
@@ -2423,6 +2447,8 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/smereczynski-pawel-interpelacja-nr-608",
+"pyt": "Radny prosi o zapewnienie dojazdu do cmentarza parafii Gołąbki na Wszystkich Świętych, wskazując na trudności osób starszych i osób z niepełnosprawnościami.",
+"odp": "ZTM wyjaśnia, że dojazd autobusem do cmentarza w Jawczycach uniemożliwiają wąska droga i tunel pod S8, drzewa przy jezdni oraz brak miejsca do zawracania.",
 "pts": []
 },
 {
@@ -2483,7 +2509,18 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/puchalski-grzegorz-zapytanie-nr-203",
-"pts": []
+"pyt": "Radny pyta o cel usunięcia płyt chodnikowych i podsypki przy ul. Keniga 7 i 17, przerwę w pracach i zabezpieczenie terenu.",
+"odp": "Dzielnica wyjaśnia, że po audycie przejść dla pieszych zaplanowała zieleńce w miejscach nielegalnego postoju. Teren tymczasowo zabezpieczono, a nasadzenia zlecono do końca września 2026 r.",
+"pts": [
+[
+52.194724,
+20.867151
+],
+[
+52.195539,
+20.866937
+]
+]
 },
 {
 "id": "puchalski-grzegorz-zapytanie-nr-202",
@@ -2497,7 +2534,14 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/puchalski-grzegorz-zapytanie-nr-202",
-"pts": []
+"pyt": "Radny pyta, kiedy zakończy się remont żłobka nr 27 przy ul. Keniga 9 i kiedy dzieci będą mogły wrócić do placówki.",
+"odp": "Zespół Żłobków informuje, że roboty zakończono i trwają odbiory. Rozpoczęcie rekrutacji zaplanowano jeszcze w 2026 r.",
+"pts": [
+[
+52.194663,
+20.866289
+]
+]
 },
 {
 "id": "puchalski-grzegorz-zapytanie-nr-201",
@@ -2511,7 +2555,14 @@
 "klub": "Prawo i Sprawiedliwość",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/puchalski-grzegorz-zapytanie-nr-201",
-"pts": []
+"pyt": "Radny pyta o przyczynę wyłączenia tężni przy ul. Zagłoby 6 i prosi o informację dla mieszkańców na miejscu.",
+"odp": "Dzielnica informuje, że powodem była awaria pompy. Tężnię uruchomiono ponownie 16 września 2026 r.",
+"pts": [
+[
+52.194892,
+20.865846
+]
+]
 },
 {
 "id": "markowski-kazimierz-zapytanie-nr-200",
@@ -2525,7 +2576,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/markowski-kazimierz-zapytanie-nr-200",
-"pts": []
+"pyt": "Radny zwraca uwagę na zakaz skrętu w lewo z osiedla przy ul. Prystora 4 i położenie wysepki w związku z budową połączenia z Alejami Jerozolimskimi.",
+"odp": "Dzielnica zapowiada dopuszczenie skrętu po otwarciu łącznika. W razie potrzeby dostosuje wysepkę w projekcie organizacji ruchu.",
+"pts": [
+[
+52.188273,
+20.907993
+]
+]
 },
 {
 "id": "kurzynska-magdalena-zapytanie-nr-199",
@@ -2651,7 +2709,14 @@
 "klub": "Koalicja Obywatelska",
 "status": "udzielono",
 "url": "https://bip.warszawa.pl/web/ursus/-/kurzynska-magdalena-zapytanie-nr-196",
-"pts": []
+"pyt": "Radna pyta, kiedy przy przystanku Keniga 01 pojawią się nasadzenia i jak zostaną wykorzystane miejsca po usuniętej kostce.",
+"odp": "Dzielnica zapowiada usunięcie odkrytej warstwy betonu i założenie rabaty różanej na przełomie września i października 2026 r.",
+"pts": [
+[
+52.194753,
+20.867462
+]
+]
 },
 {
 "id": "daukszewicz-krzysztof-zapytanie-nr-195",
@@ -3144,8 +3209,8 @@
 "odp": "Mazowiecki Oddział Wojewódzki NFZ informuje, że umowa na nocną i świąteczną opiekę zdrowotną w Ursusie obowiązująca od grudnia 2025 roku nie gwarantuje obecności lekarza pediatry na dyżurach. Fundusz zadeklarował gotowość zwiększenia finansowania w przypadku zapewnienia przez świadczeniodawcę lekarza pediatry, jednak realizator (CM WUM) nie przedstawił odpowiedniego potencjału kadrowego. Urząd Dzielnicy Ursus dwukrotnie zwracał się do NFZ w tej sprawie.",
 "pts": [
 [
-52.231475,
-21.06039
+52.201591,
+20.892873
 ]
 ]
 },
@@ -3431,8 +3496,8 @@
 20.862817
 ],
 [
-52.210097,
-21.00648
+52.207723,
+20.861638
 ]
 ]
 },

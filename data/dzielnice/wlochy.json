@@ -2971,10 +2971,10 @@
 "lok_hash": "76788939b09a",
 "lokalizacje": [
 {
-"nazwa": "Kanadyjska Szkoła Podstawowa nr 84",
-"lat": 52.191645,
-"lon": 20.998748,
-"precyzja": "obiekt",
+"nazwa": "Cietrzewia 22a",
+"lat": 52.20192,
+"lon": 20.924363,
+"precyzja": "adres",
 "zrodlo": "llm"
 },
 {
@@ -2990,11 +2990,9 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów",
 "Włochy"
 ],
 "obszary": [
-"Mokotów",
 "Włochy"
 ],
 "podsumowanie_pismo": "Radni dzielnicy wnioskują o udostępnienie zestawienia informacji dotyczących pikników, festynów i wydarzeń ogólnodostępnych organizowanych w latach 2022–2026 na terenie włochowskich szkół publicznych, z podziałem na szkoły podstawowe i średnie, wraz z terminami, wysokością środków finansowych z budżetu m.st. Warszawy (Dzielnicy Włochy) oraz źródłem finansowania. Proszą także o informacje dotyczące planowanych wydarzeń na rok 2027 oraz procedur podejmowania decyzji o lokalizacji takich imprez.",
@@ -3074,16 +3072,69 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.72,
 "tresc_odpowiedzi": "hak\r\n\r\n%a Zastępca Burmistrza Dzielnicy Włochy Miasta Stołecznego Warszawy\r\nAleja Krakowska 257. 02-133 Warszawa, tel. 22443 43 00, faks 22 443 42 03\r\nwlochy.sekretariat©um.warszawa.pl. um.warszawa.pl. wlochy.um.warszawa.pl\r\n\r\nWarszawa, 5 października 2026\r\n\r\nup-x(-WIEE1D1610,3,2026 MME\r\n| Wydział Obsługi Rady Dzielnicy Włochy\r\n\r\n| asia ag 20 Pani Katarzyna Strzegowska\r\n\r\n| a 2026 -10- 06 Dyrektor Zarządu Transportu Miejskiego\r\n| | SEN RSZEWE w Warszawie\r\n\r\n|\r\n\r\ndaja WZYWA TW AOC CHCE\r\n\r\nDotyczy UD-XVI-WOR.0003.39.2026 - BIP 464.\r\n\r\nSzanowna Pani,\r\n\r\nw załączeniu przekazuję interpelację z dnia 23.09.2026 r. złożoną przez Pana Szymona Bulwana,\r\nRadnego Dzielnicy Włochy m.st. Warszawy, dotyczącą montażu zadaszonych wiat przystankowych\r\nna przystankach: „Szuberta 02”, „sympatyczna 01”, „sympatyczna 02\", i „Techników”.\r\n\r\nZgodnie z $ 18 Zarządzenia Nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia 2017 r.,\r\n\r\nw sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy i radnych\r\ndzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi (ze zm.), proszę o przekazanie informacji\r\nniezbędnych do udzielenia odpowiedzi na interpelację radnego Dzielnicy Włochy m.st. Warszawy, w\r\n\r\nwersji edytowalnej na adres e-mail: wlochy.sekretariatQum.warszawa.pl oraz papierowej w terminie\r\ndo dnia 06.10.2026 r.\r\n\r\nZ wyrazami szacunku\r\n\r\nDominik Wymysłowski\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Włochy\r\n\r\n5 października 2026\r\n\r\nZałączniki:\r\n1. Interpelacja Pana Szymona Bulwana - Radnego Dzielnicy Włochy m.st. Warszawy.\r\nDo wiadomości:\r\n\r\n1. Pan Szymon Bulwan - Radny Dzielnicy Włochy m.st. Warszawy.\r\n2. Pani Halina Bertowska - Przewodnicząca Rady Dzielnicy Włochy m.st. Warszawy.",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Szuberta 02"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Techników 02"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Sympatyczna 01"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Sympatyczna 02"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "6b2e2b5d5402",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Szuberta 02",
+"lat": 52.208395,
+"lon": 20.900024,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+},
+{
+"nazwa": "Techników 02",
+"lat": 52.204633,
+"lon": 20.923675,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+},
+{
+"nazwa": "Sympatyczna 01",
+"lat": 52.209591,
+"lon": 20.920305,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+},
+{
+"nazwa": "Sympatyczna 02",
+"lat": 52.209767,
+"lon": 20.920095,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Włochy"
+],
+"obszary": [
+"Włochy"
+],
+"podsumowanie_pismo": "Radny wnioskuje o montaż wiat na przystankach Szuberta 02, Techników 02 oraz Sympatyczna 01 i 02. Pyta o możliwe terminy prac.",
+"podsumowanie_odpowiedz": "Dzielnica zwróciła się do Zarządu Transportu Miejskiego o informacje potrzebne do udzielenia odpowiedzi do 6 października 2026 r.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -3969,13 +4020,9 @@
 {
 "rodzaj": "ulica",
 "ulica": "Instalatorów"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Dawna pętla autobusowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "dab9f5e5b738",
 "lokalizacje": [
 {
@@ -3983,28 +4030,22 @@
 "lat": 52.198818,
 "lon": 20.955762,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Dawna pętla autobusowa",
-"lat": 52.319952,
-"lon": 20.940476,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 }
 ],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
 "Włochy"
 ],
 "obszary": [
-"Białołęka",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny prosi o pilną naprawę lamp przy ul. Instalatorów i pętli autobusowej oraz o harmonogram realizacji projektu oświetlenia z budżetu obywatelskiego.",
+"podsumowanie_odpowiedz": "Dzielnica poprosiła Zarząd Dróg Miejskich o informacje do 23 września 2026 r. W piśmie nie podano terminu naprawy.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -5168,13 +5209,9 @@
 "rodzaj": "adres",
 "ulica": "Komitetu Obrony Robotników",
 "numer": "46"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "650dd3f8b59e",
 "lokalizacje": [
 {
@@ -5182,28 +5219,22 @@
 "lat": 52.183039,
 "lon": 20.972201,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 }
 ],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer",
 "Włochy"
 ],
 "obszary": [
-"Wawer",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna wnioskuje o dodatkowe stojaki rowerowe przy ul. Komitetu Obrony Robotników 46. Proponuje miejsce za altaną śmietnikową.",
+"podsumowanie_odpowiedz": "Dzielnica poprosiła Zakład Gospodarowania Nieruchomościami we Włochach o informacje do 10 sierpnia 2026 r.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -5242,7 +5273,7 @@
 "numer": "46"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "efb87c5ce8e0",
 "lokalizacje": [
 {
@@ -5250,26 +5281,29 @@
 "lat": 52.182601,
 "lon": 20.972484,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 },
 {
 "nazwa": "Komitetu Obrony Robotników 46",
 "lat": 52.183039,
 "lon": 20.972201,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 }
 ],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Włochy"
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radna prosi o naprawę i poszerzenie dojazdu do altany śmietnikowej przy ul. Komitetu Obrony Robotników 44 i 46 oraz o harmonogram prac.",
+"podsumowanie_odpowiedz": "Dzielnica przekazała sprawę Zakładowi Gospodarowania Nieruchomościami we Włochach, prosząc o informacje do 10 sierpnia 2026 r.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -6162,7 +6196,7 @@
 "ulica2": "Bakalarska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "6beba68eb209",
 "lokalizacje": [
 {
@@ -6170,19 +6204,22 @@
 "lat": 52.193131,
 "lon": 20.960746,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 }
 ],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Włochy"
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny prosi o sprawdzenie ustawień i pomiar głośności sygnalizacji dźwiękowej na skrzyżowaniu al. Krakowskiej z Lechicką i Bakalarską.",
+"podsumowanie_odpowiedz": "Dzielnica wystąpiła do Zarządu Dróg Miejskich o informacje do 13 lipca 2026 r. W piśmie nie ma wyników pomiarów.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",

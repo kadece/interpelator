@@ -7226,11 +7226,42 @@
 "radni": [
 "Ślaski Piotr"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.76,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.87,
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.75,
+"podsumowanie_pismo": "Radny prosi o pilne przywrócenie oświetlenia na tyłach kompleksu CRS Bielany w kierunku budynku Wrzeciono 4a. Proponuje lampy fotowoltaiczne z czujnikami zmierzchu.",
+"podsumowanie_odpowiedz": "Dzielnica informuje, że oświetlenie na tym odcinku zostało przywrócone.",
+"podsumowanie_auto": false,
+"tresc": "Przywrócenia oświetlenia na ulicy przy adresie Wrzeciono 4 a Zwracam się z prośbą o pilne podjęcie działań w kierunku doświetlenia ulicy biegnącej na tyłach kompleksu CRS Bielany w stronę budynku pod adresem Wrzeciono 4a. Ulica ta jest mocno wykorzystywana przez uczniów kompleksu szkolnego jak i korzystających z kompleksu sportowego, służy też mieszkańcom idącym od stacji metra w głąb osiedla. Mieszkańcy zgłosili, iż dotychczasowe oświetlenie tej ulicy zostało zlikwidowane ze względu na zły stan techniczny latarni i została tylko jedna przy samym jej końcu, postawiona przez wspólnotę mieszkaniową. Ulica jest całkowicie nieoświetlona, co powoduje szereg niebezpiecznych sytuacji a mieszkańcy obawiają się z niej korzystać po zmroku. W związku z opisaną sytuacją i zbliżającą się porę zimową, proszę o pilne rozpatrzenie możliwości zainstalowania nowego oświetlenia na tej ulicy. Oczywiście, najlepiej jakby było to oświetlenie fotowoltaiczne z czujnikami zmierzchu. Wiem, że chodniki przy tej ulicy są dosyć wąskie, ale przyszłe latarnie można by również zainstalować po stronie kompleksu szkolnego z oświetleniem równocześnie dwóch stron. Z jednej strony terenu chodnika i ulicy a z drugiej terenu sportowego przy szkole i CRS Bielany. Jeszcze raz proszę o potraktowanie tej sprawy, jako pilnej ze względu na bezpieczeństwo mieszkańców osiedla.",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Wrzeciono",
+"numer": "4a"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "0005c3089e70",
+"lokalizacje": [
+{
+"nazwa": "Wrzeciono 4a",
+"lat": 52.289351,
+"lon": 20.942758,
+"precyzja": "adres",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Bielany"
+],
+"obszary": [
+"Bielany"
+],
 "tresc_odpowiedzi": "Warszawa, 1 października 2026\nZnak sprawy: UD-III-WOR.0003.10.2026\nPan\nPiotr Ślaski\nRadny Dzielnicy Bielany\nm.st. Warszawy\nDotyczy: interpelacji nr UD-III-WOR.0003.303.2026.MKN w sprawie przywrócenia oświetlenia na ulicy przy adresie Wrzeciono 4A.\nw odpowiedzi na Pana interpelację znak: UD-III-WOR.0003.303.2026.MKN z 18 września 2026 r., która wpłynęła do tutejszego Urzędu 22 września 2026 r., w sprawie jw., informuję, że oświetlenie na tym odcinku ulicy zostało przywrócone.\nZ poważaniem\nZastępca Burmistrza\nDzielnicy Bielany m.st. Warszawy\n/-/ Sylwia Lacek"
 },
 {
@@ -8712,13 +8743,6 @@
 "zrodlo": "llm"
 },
 {
-"nazwa": "Liceum Ogólnokształcące",
-"lat": 52.247982,
-"lon": 21.009636,
-"precyzja": "obiekt",
-"zrodlo": "llm"
-},
-{
 "nazwa": "Bielański Ośrodek Kultury",
 "lat": 52.284718,
 "lon": 20.935601,
@@ -8731,12 +8755,10 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Śródmieście"
+"Bielany"
 ],
 "obszary": [
-"Bielany",
-"Śródmieście"
+"Bielany"
 ],
 "podsumowanie_pismo": "Radna pyta o sfinansowanie zajęć ruchowych (tańca latino solo) dla osób w wieku 40+, proponując ich przeprowadzenie raz w tygodniu w Liceum Ogólnokształcącym im. Joachima Lelewela w okresie od 1 października do 15 grudnia.",
 "podsumowanie_odpowiedz": "Zastępca burmistrza informuje, że zajęcia tańca latino solo zostały przewidziane do sfinansowania przez Bielański Ośrodek Kultury w proponowanym terminie i zakresie.",

@@ -391,9 +391,38 @@
 "radni": [
 "Oborski Jarosław"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.54,
-"ocr_review": true
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.86,
+"podsumowanie_pismo": "Radny pyta spółdzielnię Rozłogi, czy planuje remont betonowego boiska do koszykówki przy tzw. Górkach na ul. Rozłogi i jego otoczenia oraz kiedy mogłyby ruszyć prace.",
+"podsumowanie_auto": false,
+"tresc": "W związku z prośbami Mieszkańców za pośrednictwem Burmistrza Dzielnicy Bemowo zwracam się do Zarządu SM Rozłogi z prośbą o informację w sprawie przyszłości betonowego boiska przy tzw. Górkach przy ul. Rozłogi. Czy w planach jest remont wyżej wspomnianego boiska, jak i jego przyległości. Czy znane są ewentualne terminy realizacji?",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Rozłogi"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "1fb93d0f6c59",
+"lokalizacje": [
+{
+"nazwa": "Rozłogi",
+"lat": 52.222857,
+"lon": 20.900663,
+"precyzja": "ulica",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Bemowo"
+],
+"obszary": [
+"Bemowo"
+]
 },
 {
 "typ": "interpelacja",
@@ -6579,9 +6608,9 @@
 "lok_hash": "4e4da005cfaf",
 "lokalizacje": [
 {
-"nazwa": "Amfiteatr",
-"lat": 52.231713,
-"lon": 20.94778,
+"nazwa": "Amfiteatr Bemowo",
+"lat": 52.2336,
+"lon": 20.905686,
 "precyzja": "obiekt",
 "zrodlo": "llm"
 }
@@ -6593,11 +6622,10 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wola"
+"Bemowo"
 ],
 "obszary": [
-"Bemowo",
-"Wola"
+"Bemowo"
 ],
 "podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o zasady doboru wykonawców i agencji artystycznych przy organizacji wydarzeń kulturalnych finansowanych ze środków publicznych, w tym o procedury weryfikacji repertuaru i wizerunku artysty przed podpisaniem umowy. Pyta również o nazwy agencji, kwoty wynagrodzeń oraz szczegóły dotyczące weryfikacji wykonawcy występującego podczas wydarzenia „Back to School”.",
 "podsumowanie_odpowiedz": "Radny Dzielnicy Bemowo otrzymuje informację, że dobór artystów odbywa się na podstawie ofert agencji, które są analizowane pod kątem repertuaru, popularności i kontekstu wydarzenia. W umowach zawarte są zapisy dotyczące zakazu używania wulgaryzmów i treści nieodpowiednich, z możliwością nałożenia kar umownych. W przypadku „Back to School” wybór wykonawcy został poddany weryfikacji, a artysta został zobowiązany do nieużywania wulgaryzmów. Z powodu ich użycia nałożono kary umowne. Tabela z zestawieniem agencji, wydarzeń i kwot wynagrodzeń została przekazana radnemu.",
@@ -6834,11 +6862,42 @@
 "radni": [
 "Niedziałek Adam"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.56,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.87,
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.83,
+"podsumowanie_pismo": "Radny prosi o naprawę zapadniętego chodnika przy ul. Lazurowej 18. Pyta, czy zgłoszenie przekazano właściwej jednostce i kiedy odbędą się prace.",
+"podsumowanie_odpowiedz": "Dzielnica zwróciła się o informacje do Zarządu Dróg Miejskich. Szczegółową odpowiedź zapowiada po ich otrzymaniu.",
+"podsumowanie_auto": false,
+"tresc": "Zwracam się z prośbą o podjęcie działań w sprawie zapadniętego fragmentu chodnika przy ul. Lazurowej, na wysokości budynku nr 18.\nProszę o informację, czy wskazane miejsce zostało zgłoszone do właściwej jednostki oraz czy planowana jest naprawa tego fragmentu chodnika.\nProszę również o wskazanie przewidywanego terminu wykonania prac.",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Lazurowa",
+"numer": "18"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "1498dac235ed",
+"lokalizacje": [
+{
+"nazwa": "Lazurowa 18",
+"lat": 52.228795,
+"lon": 20.897649,
+"precyzja": "adres",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Bemowo"
+],
+"obszary": [
+"Bemowo"
+],
 "tresc_odpowiedzi": "Warszawa, 29.09.2026 r.\nWEW/10433/2026/UD-I-WID-C\nÌ1UYJHA7XU99YXJYP2Î\nPan\nAdam Niedziałek\nRadny Dzielnicy Bemowo\nm.st. Warszawy\nza pośrednictwem\nPrzewodniczącego Rady\nDzielnicy Bemowo\nm.st. Warszawy\nDotyczy: interpelacji nr 1031\n\nw odpowiedzi na interpelację nr 1031 w sprawie naprawy zapadniętego chodnika przy ul. Lazurowej 18 informuję, że została ona przekazana do Zarządu Dróg Miejskich w celu uzyskania informacji\nw przedmiotowej sprawie. Po otrzymaniu niezbędnych danych niezwłocznie udzielę Panu szczegółowej odpowiedzi.\nOsoba do kontaktu: Karolina Kaczyńska, e-mail: kkaczynska@um.warszawa.pl,\ntelefon: 22 44 37 653, adres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY BEMOWO M.ST. WARSZAWY\n\n/-/ Maciej Wójtowicz\nDo wiadomości:\nWydział Organizacyjny Urzędu i Funduszy Europejskich dla Dzielnicy Bemowo\nm.st. Warszawy."
 },
 {

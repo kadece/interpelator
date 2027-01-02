@@ -16,6 +16,8 @@ PROMPT = (
     "1) pole \"pismo\" - czego dotyczy pismo i o co radny pyta / wnioskuje,\n"
     "2) pole \"odpowiedz\" - co odpowiada Prezydent m.st. Warszawy lub urzad (konkret: zgoda, odmowa, termin, "
     "przekazanie do innej jednostki); jesli tresc odpowiedzi jest pusta, zostaw puste pole.\n"
+    "Jeśli urząd tylko przekazuje sprawę, podaj komu i w jakim celu. Nie dopisuj decyzji. "
+    "Jeśli załącznik jedynie powtarza pytania, zaznacz to w polu odpowiedz.\n"
     'Zwroc TYLKO JSON: {"pismo": "...", "odpowiedz": "..."}\n\n'
 )
 
@@ -65,12 +67,18 @@ def summarize(document: dict) -> None:
 
 
 def summary_prompt(document: dict) -> str:
+    missing = []
+    if not document.get("podsumowanie_pismo"):
+        missing.append("pismo")
+    if document.get("tresc_odpowiedzi") and not document.get("podsumowanie_odpowiedz"):
+        missing.append("odpowiedz")
     return (
         PROMPT
+        + "Uzupełnij wyłącznie pola: " + ", ".join(missing) + ". Pozostałe pozostaw puste.\n"
         + "AUTORZY (BIP): " + (", ".join(document.get("radni") or []) or "nieznani") + "\n"
         + "TEMAT: " + (document.get("temat") or "") + "\n\n"
-        + "PISMO (OCR):\n" + (document.get("tresc") or "")[:8000] + "\n\n"
-        + "ODPOWIEDZ (OCR):\n" + (document.get("tresc_odpowiedzi") or "")[:8000]
+        + "PISMO (OCR):\n" + ((document.get("tresc") or "")[:8000] if "pismo" in missing else "") + "\n\n"
+        + "ODPOWIEDZ (OCR):\n" + (document["tresc_odpowiedzi"][:8000] if "odpowiedz" in missing else "")
     )
 
 
@@ -79,5 +87,6 @@ def apply_summary(document: dict, parsed: dict) -> None:
     if not document.get("podsumowanie_pismo"):
         document["podsumowanie_pismo"] = clean_summary(_as_text(parsed.get("pismo"))) or None
     if not document.get("podsumowanie_odpowiedz"):
-        document["podsumowanie_odpowiedz"] = clean_summary(_as_text(parsed.get("odpowiedz")))
+        answer = parsed.get("odpowiedz") or parsed.get("odpowiedź")
+        document["podsumowanie_odpowiedz"] = clean_summary(_as_text(answer))
     document["podsumowanie_auto"] = True

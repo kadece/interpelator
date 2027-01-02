@@ -63,7 +63,13 @@ def parse_detail(html: str, url: str, *, district=False) -> dict:
     extensions = [f for f in answers if _is_extension(f[2])]
     real_answers = [f for f in answers if f not in extensions]
     odpowiedz = real_answers[0] if real_answers else None
-    pismo = next((f for f in pdfs if f not in answers and "odpowiedz" not in _normalize(f[0])), None)
+    pisma = [f for f in pdfs if f not in answers and "odpowiedz" not in _normalize(f[0])]
+    if district:
+        # Na Woli zdjęcia w PDF bywają przed tekstem interpelacji.
+        # Jeśli BIP opisał wszystkie pliki jako załączniki, zachowujemy link,
+        # ale nie wysyłamy go automatycznie do płatnego OCR.
+        pisma.sort(key=lambda f: is_supplement(f[2]))
+    pismo = pisma[0] if pisma else None
 
     status_raw = fields.get("Odpowiedź", "")
     if "udzielono" in status_raw.lower() and status_raw.strip().lower() != "nie udzielono":
@@ -113,6 +119,11 @@ def parse_detail(html: str, url: str, *, district=False) -> dict:
                 if any(href == group[0] and _stem(name) == stem for _, href, name in docxs):
                     result["docx_" + kind + "_url"] = group[0]
     return result
+
+
+def is_supplement(filename: str) -> bool:
+    name = _normalize(unquote(filename or ""))
+    return bool(re.search(r"(?:^|[^a-z0-9])(?:zalacznik(?:i)?|zdjecie|zdjecia|fotografia)(?:[^a-z]|$)", name))
 
 
 def _is_extension(filename: str) -> bool:

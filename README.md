@@ -72,6 +72,21 @@ i lokalizacji, bez ponownego OCR. Obie komendy wymagają jawnego limitu
 pism. Jedno pismo może mieć dwa wielostronicowe PDF-y i wymagać dwóch
 zapytań do modelu. Po zmianach ponów `build`. Tryb Rady Warszawy bez zmian.
 
+### Sprawdzenie skanów przed próbą
+
+`python -m pipeline.mistral_trial --prepare-scans` sprawdza PDF-y ze słabym
+odczytem w aktualnym planie. Można podać `--limit` i `--review-limit`.
+Polecenie nie wczytuje klucza, nie kontaktuje się z Mistralem i nie zmienia
+raportu. Pliki trafiają wyłącznie do ignorowanego przez Git katalogu
+`pipeline/cache/review`. Kopie są dostępne tylko tam, gdzie pobrano pliki.
+Po wymianie skanu w BIP pod tym samym URL usuń jego lokalną kopię.
+
+Próba sprawdza początek i koniec plików przed pierwszym płatnym żądaniem.
+Identyczne pliki współautorów wysyła do OCR raz w obrębie próby. PDF-y nazwane
+zdjęciem lub załącznikiem wymagają sprawdzenia, jeśli nie ma pisma głównego.
+Błąd pobrania przerywa przygotowanie. Samo sprawdzenie pliku nie potwierdza
+czytelności rękopisu.
+
 Strony dzielnic przebudowuje też
 zwykły `python -m pipeline.run --build-only` (build miasta wywołuje build dzielnic).
 

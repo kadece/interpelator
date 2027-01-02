@@ -8,6 +8,33 @@
 #     lat: 52.0000
 #     lon: 20.0000
 miejsca:
+  # Plac zabaw z lokalnego słownika OSM. „Hasanki” w pismach to także
+  # dopełniacz nazwy placu, nie ulica Sasanki.
+  - nazwa: Hasanka
+    aliasy: ["Hasanki", "Hasance", "Hasankę"]
+    lat: 52.194579
+    lon: 20.875819
+  # Punkt orientacyjny na terenie Cytadeli, nie konkretne wejście.
+  - nazwa: Cytadela Warszawska
+    aliasy: ["Cytadeli Warszawskiej", "Cytadelę Warszawską"]
+    lat: 52.264364
+    lon: 21.000665
+  # Adres z lokalnego słownika OSM: Zabraniecka 2
+  - nazwa: Warszawska Wytwórnia Energii
+    aliasy: ["Warszawskiej Wytwórni Energii"]
+    lat: 52.260546
+    lon: 21.102695
+  - nazwa: Warszawa Gołąbki
+    aliasy: ["PKP Gołąbki", "stacji Warszawa Gołąbki"]
+    lat: 52.20806
+    lon: 20.86250
+    # Tory na granicy miasta, 18 m od obrysu OSM.
+    tolerancja_granicy_m: 25
+  - nazwa: Amfiteatr Bemowo
+    aliasy: ["Amfiteatr w Parku Górczewska"]
+    lat: 52.233600
+    lon: 20.905686
+
   # --- dworce i stacje (obiekt OSM pod inna nazwa) ---
   - nazwa: Dworzec Centralny
     aliasy: ["Dworca Centralnego", "Dworcu Centralnym"]

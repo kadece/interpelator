@@ -277,7 +277,38 @@
 ],
 "ocr_engine": "tesseract",
 "ocr_quality": 0.77,
-"ocr_review": true
+"ocr_review": true,
+"podsumowanie_pismo": "Radny pyta o przyczynę zamknięcia pasa ul. Ryżowej i możliwość uruchomienia połączenia ul. Prystora z Alejami Jerozolimskimi.",
+"podsumowanie_auto": false,
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Ryżowa"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "0d7b04a323c9",
+"lokalizacje": [
+{
+"nazwa": "Ryżowa",
+"lat": 52.192957,
+"lon": 20.908747,
+"precyzja": "ulica",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus",
+"Włochy"
+],
+"obszary": [
+"Ursus",
+"Włochy"
+]
 },
 {
 "typ": "zapytanie",
@@ -298,7 +329,19 @@
 ],
 "ocr_engine": "tesseract",
 "ocr_quality": 0.73,
-"ocr_review": true
+"ocr_review": true,
+"podsumowanie_pismo": "Radny zgłasza problemy w nocnej i świątecznej opiece lekarskiej w Ursusie, w tym braki w obsadzie dyżurów, awarie systemu i błędy w receptach.",
+"podsumowanie_auto": false,
+"lok_wzmianki": [],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "fad73f4cb02e",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": []
 },
 {
 "typ": "zapytanie",
@@ -319,11 +362,41 @@
 "radni": [
 "Kraśniewicz Dariusz"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.7,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.9,
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.79,
+"podsumowanie_pismo": "Radny pyta, kto zdecydował o wyznaczeniu Szkoły Podstawowej nr 11 jako punktu schronienia. Wskazuje na brak oznakowania i informacji w szkole.",
+"podsumowanie_odpowiedz": "Burmistrz wyjaśnia, że decyzję o wpisaniu szkoły podjęła Państwowa Straż Pożarna bez udziału władz dzielnicy.",
+"podsumowanie_auto": false,
+"tresc": "Kto podejmuje decyzję, że SP 11 jest punktem schronienia dla ludzi w razie zagrożenia. Szkoła, dyrekcja, nauczyciele nic o tym nie wiedzieli. Brak też oznakowań na szkole, że jest takim punktem.",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Szkoła Podstawowa nr 11"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "34e1db90abb5",
+"lokalizacje": [
+{
+"nazwa": "Szkoła Podstawowa nr 11 im. Żołnierzy I Dywizji Kościuszkowskiej",
+"lat": 52.196622,
+"lon": 20.868327,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+],
 "tresc_odpowiedzi": "Sa\r\n% Burmistrz Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\npl. Czerwca 1976 r. nr 1,02-495 Warszawa, tel. 22 443 60 60, faks 22 443 60 11\r\nursus.sekretariatQum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nWarszawa,17 grudnia 2026 r.\r\nZnak sprawy: UD-XI-WOR.0003.172.2026\r\n\r\nPan\r\nDariusz Kraśniewicz\r\nURZĄD MIASTA STOŁECZNEGO WARSZAGJY Radny Dzielnicy Ursus\r\nSEKRETARIAT RADY Miasta Stołecznego Warszawy\r\nDLA DZIELNICY URSU5\r\nWpłynęło dnia ...... bór dl ZOT6W.. za pośrednictwem\r\n\r\n| A 5\r\nPOdpiS 2. KŚ aaa oaaaaaaaaannwnwe Pana\r\nĘ Dariusza Pastora\r\nPrzewodniczącego Rady Dzielnicy Ursus\r\nMiasta Stotecznego Warszawy\r\n\r\nW sprawie: zapytania nr 267 - wyznaczenia SP 11 jako punkt schronienia.\r\n\r\nSzanowny Panie,\r\n\r\nUprzejmie informuję, iż decyzja o wyznaczeniu punktów schronienia na terenie Miasta Stołecznego\r\nWarszawy, Dziełnicy Ursus została podjęta przez Państwową Straż Pożarną. W związku z tym SP 11 jak\r\ni inne placówki szkolne zostały wpisane na w/w listę punktów schronienia na podstawie decyzji\r\nPaństwowej Straży Pożarnej, bez angażowania w proces decyzji władz Dzielnicy Ursus. Lista punktów\r\nschronienia, jak i MDS- Miejsc Doraźnego Schronienia znajduje się na stronie: https://gdziesieukryc.pl/\r\n\r\nOsoba do kontaktu: Jacek Bachulski, jbachulskiQum.warszawa.pl, telefon: 22-443-60-95, adres do\r\nkorespondencji: Pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, ePUAP: /U MSTWarszawa/ SkrytkaESP,\r\nADE: AE:PL-46930-24837-AITDA-15.\r\n\r\nZ wyrazami szacunku\r\n\r\nBU STR\r\nDZIELNIĆ SUS | WARSZAWY\r\nt\r\n\r\nBqgazn Olesiński"
 },
 {
@@ -343,9 +416,49 @@
 "radni": [
 "Kurzyńska Magdalena"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.73,
-"ocr_review": true
+"ocr_engine": "transkrypcja",
+"ocr_quality": 1.0,
+"podsumowanie_pismo": "Radna pyta, kiedy zakończy się montaż dodatkowego oświetlenia przejść dla pieszych na rondach Jana Cierlińskiego i Tadeusza Kifera „Kruszynki”.",
+"podsumowanie_auto": false,
+"tresc": "Od kilku miesięcy trwają prace na wyżej wspomnianych rondach przy montażu dodatkowego oświetlenia przy przejściach dla pieszych. Kiedy zostanie ukończone?",
+"lok_wzmianki": [
+{
+"rodzaj": "ulica",
+"ulica": "Rondo Jana Cierlińskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Rondo Tadeusza Kifera „Kruszynki”"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "d6e7aa4f933b",
+"lokalizacje": [
+{
+"nazwa": "Rondo Jana Cierlińskiego",
+"lat": 52.197582,
+"lon": 20.87996,
+"precyzja": "ulica",
+"zrodlo": "reczna"
+},
+{
+"nazwa": "Rondo Tadeusza Kifera „Kruszynki”",
+"lat": 52.194531,
+"lon": 20.884791,
+"precyzja": "ulica",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+]
 },
 {
 "typ": "zapytanie",
@@ -366,11 +479,54 @@
 "radni": [
 "Kurzyńska Magdalena"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.76,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.92,
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.67,
+"podsumowanie_pismo": "Radna pyta, kiedy zostanie wymieniona nawierzchnia ul. Kadłubka między Zielonej Gęsi a Konotopską. Wskazuje, że minął zapowiadany termin remontu.",
+"podsumowanie_odpowiedz": "Burmistrz zapowiedział rozpoczęcie remontu nawierzchni ul. Kadłubka na 14 grudnia 2026 r.",
+"podsumowanie_auto": false,
+"tresc": "Remont tej ulicy był zaplanowany do końca listopada (wspólnie z B. Śmiałego). Obecnie mamy już grudzień. Kiedy jest planowana wymiana nawierzchni jezdni na tym odcinku?",
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wincentego Kadłubka",
+"ulica2": "Zielonej Gęsi"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Wincentego Kadłubka",
+"ulica2": "Konotopska"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "61e61ac0dd13",
+"lokalizacje": [
+{
+"nazwa": "Wincentego Kadłubka / Zielonej Gęsi",
+"lat": 52.208015,
+"lon": 20.864719,
+"precyzja": "skrzyzowanie",
+"zrodlo": "reczna"
+},
+{
+"nazwa": "Wincentego Kadłubka / Konotopska",
+"lat": 52.207281,
+"lon": 20.86501,
+"precyzja": "skrzyzowanie",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+],
 "tresc_odpowiedzi": "Plac Czerwca 1976 r. nr 1, 02-495 Warszawa, tel. 22 443 60 60, faks 22 443 6011\r\nursus.sekretariatQ©um.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nBurmistrz Dzielnicy Ursus Miasta Stołecznego Warszawy\r\nU\r\n\r\nWarszawa, 9 grudnia 2026 r.\r\n\r\nZnak sprawy: UD-XI-WOR.0003.170.2026\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\n\r\nSEKR ETARIAT BA DY Pani Magdalena Kurzyńska\r\nDLA D n ELNICY URSUS Radna Dzielnicy Ursus m.st. Warszawy\r\nw ło dnia . , ,\r\no 366 za pośrednictwem\r\n\r\nPodpis ..... Qi a Pana Dariusza Pastora\r\nPrzewodniczącego Rady\r\nDzielnicy Ursus m.st. Warszawy\r\n\r\nW nawiązaniu do zapytania nr 265 z dnia 03.12.2026 r., informuję, że remont nawierzchni\r\n\r\nul. W. Kadłubka rozpocznie się 14.12.2026 r. Zawiadomienie a wprowadzeniu zatwierdzonej przez\r\nBiuro Zarządzania Ruchem Drogowym czasowej organizacji ruchu z dnia 30.11.2026 r. wpłynęło do tut.\r\nurzędu 03.12.2026 r.\r\n\r\nOsoba do kontaktu: Urszula Mazur, umazurQum.warszawa.pl, telefon: 22 443 61 34,\r\n\r\nADE Urzędu m. st. Warszawy: AE:PL-79408-50689-FDSVF-21\r\nadres do korespondencji: Plac Czerwca 1976 r. nr 1, 02-495 Warszawa.\r\n\r\nBURMISTRZ .\r\nDZIELNICY URSI T. WAĘSZAWY\r\n\r\nBogdanyt ński"
 },
 {
@@ -1488,11 +1644,16 @@
 "lon": 20.858855,
 "precyzja": "skrzyzowanie",
 "zrodlo": "llm"
+},
+{
+"nazwa": "Warszawa Gołąbki",
+"lat": 52.20806,
+"lon": 20.8625,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [
-"nieznany obiekt: stacja PKP Gołąbki"
-],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -3694,24 +3855,10 @@
 "lok_hash": "d7d011727336",
 "lokalizacje": [
 {
-"nazwa": "Wincentego Kadłubka",
-"lat": 52.203924,
-"lon": 20.866113,
-"precyzja": "ulica",
-"zrodlo": "llm"
-},
-{
-"nazwa": "Zielona Gęś",
-"lat": 52.210097,
-"lon": 21.00648,
+"nazwa": "Warszawa Gołąbki",
+"lat": 52.20806,
+"lon": 20.8625,
 "precyzja": "obiekt",
-"zrodlo": "llm"
-},
-{
-"nazwa": "Królowej Marysieńki",
-"lat": 52.171965,
-"lon": 21.073991,
-"precyzja": "ulica",
 "zrodlo": "llm"
 }
 ],
@@ -3720,10 +3867,10 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów"
+"Ursus"
 ],
 "obszary": [
-"Mokotów"
+"Ursus"
 ]
 },
 {
@@ -5343,10 +5490,10 @@
 "lok_hash": "b075b2828992",
 "lokalizacje": [
 {
-"nazwa": "Plac Miejski",
-"lat": 52.16206,
-"lon": 21.081094,
-"precyzja": "obiekt",
+"nazwa": "Silnikowa",
+"lat": 52.201053,
+"lon": 20.887676,
+"precyzja": "ulica",
 "zrodlo": "llm"
 }
 ],
@@ -5355,10 +5502,10 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wilanów"
+"Ursus"
 ],
 "obszary": [
-"Wilanów"
+"Ursus"
 ],
 "podsumowanie_pismo": "Radny Dzielnicy Ursus pyta o udostępnienie planów zagospodarowania terenu placu miejskiego 53KPP wzdłuż ul. Silnikowej oraz o status własności placu po ukończeniu inwestycji przez dewelopera Ronson.",
 "podsumowanie_odpowiedz": "Urząd Dzielnicy Ursus informuje, że plany zagospodarowania terenu w zakresie zieleni można obejrzeć osobiście w Wydziale Ochrony Środowiska. Na chwilę obecną nie posiada wiedzy dotyczącej przejęcia placu przez Miasto Stołeczne Warszawa.",
@@ -5935,20 +6082,6 @@
 "lon": 20.856736,
 "precyzja": "adres",
 "zrodlo": "llm"
-},
-{
-"nazwa": "Henryka I Brodatego / Warszawska",
-"lat": 52.193525,
-"lon": 20.859346,
-"precyzja": "skrzyzowanie",
-"zrodlo": "llm"
-},
-{
-"nazwa": "Na Skraju",
-"lat": 52.158451,
-"lon": 20.943883,
-"precyzja": "ulica",
-"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6010,15 +6143,8 @@
 "lokalizacje": [
 {
 "nazwa": "Królowej Bony 02",
-"lat": 52.19926,
-"lon": 20.866383,
-"precyzja": "adres_przyblizony",
-"zrodlo": "llm"
-},
-{
-"nazwa": "Szkoła Podstawowa z Oddziałami Integracyjnymi nr 2 im. Jana Pawła II",
-"lat": 52.200841,
-"lon": 20.86897,
+"lat": 52.200492,
+"lon": 20.867797,
 "precyzja": "obiekt",
 "zrodlo": "llm"
 }
@@ -6071,15 +6197,25 @@
 ],
 "lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ef73e9c859ff",
-"lokalizacje": [],
-"lokalizacja_problemy": [
-"nieznany obiekt: Warszawa Gołąbki"
+"lokalizacje": [
+{
+"nazwa": "Warszawa Gołąbki",
+"lat": 52.20806,
+"lon": 20.8625,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
 ],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "nierozpoznane",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": [],
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+],
 "podsumowanie_pismo": "Radna Dzielnicy pyta o aktualne plany przebudowy przystanku kolejowego Warszawa Gołąbki, w tym harmonogram działań, możliwość ogłoszenia nowego postępowania przetargowego, zakres inwestycji oraz priorytetowe elementy modernizacji.",
 "podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź PKP Polskie Linie Kolejowe S.A., która informuje, że unieważnione postępowanie nie będzie realizowane w dotychczasowym kształcie. Spółka nie posiada zabezpieczonych środków finansowych na inwestycję, dlatego nie określono nowego harmonogramu ani terminu. Analizowane są scenariusze modernizacji, w tym ewentualna modernizacja kładki z windami.",
 "podsumowanie_auto": true
@@ -6268,10 +6404,10 @@
 "lok_hash": "9ea496f1581e",
 "lokalizacje": [
 {
-"nazwa": "Sasanki",
-"lat": 52.18245,
-"lon": 20.982624,
-"precyzja": "ulica",
+"nazwa": "Hasanka",
+"lat": 52.194579,
+"lon": 20.875819,
+"precyzja": "obiekt",
 "zrodlo": "llm"
 }
 ],
@@ -6280,10 +6416,10 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Włochy"
+"Ursus"
 ],
 "obszary": [
-"Włochy"
+"Ursus"
 ],
 "podsumowanie_pismo": "Radni dzielnicy wnoszą o przeprowadzenie naprawy licznych ubytków nawierzchni boiska piłkarskiego przy placu zabaw Hasanka, w tym odklejających się i wypadających linii boiska, co zagraża bezpieczeństwu użytkowników.",
 "podsumowanie_odpowiedz": "Urząd dzielnicy informuje, że podpisano umowę na remont infrastruktury sportowej w Centrum Lokalnym Niedźwiadek, obejmujący również naprawę boiska. Prace mają zakończyć się do 30.10.2026 r.",
@@ -6380,6 +6516,19 @@
 "ocr_review": true,
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.82,
+"podsumowanie_pismo": "Radny prosi o zapewnienie dojazdu do cmentarza parafii Gołąbki na Wszystkich Świętych, wskazując na trudności osób starszych i osób z niepełnosprawnościami.",
+"podsumowanie_odpowiedz": "ZTM wyjaśnia, że dojazd autobusem do cmentarza w Jawczycach uniemożliwiają wąska droga i tunel pod S8, drzewa przy jezdni oraz brak miejsca do zawracania.",
+"podsumowanie_auto": false,
+"lok_wzmianki": [],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "436c9eefab42",
+"lokalizacje": [],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
+"obszary": [],
 "tresc_odpowiedzi": "Plac Czerwca 1976 r. nr 1, 02-495 Warszawa, tel. 22 443 60 60,faks 22 443 6011\r\nursus.sekretariatQum.warszawa.pl. um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nBurmistrz Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 16 października 2026 r.\r\n\r\nUD-XI-WOR.0003.58.2026\r\n\r\nPan\r\n\r\nPaweł Smereczyński\r\n\r\nRadny Dzielnicy Ursus\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY miasta stołecznego Warszawy\r\nSEKRETARIAT GADY\r\n\r\npiymęto dnia Cl: Alma. Oka. za pośrednictwem\r\n\r\nDariusza Pastora\r\n\r\nPrzewodniczącego Rady\r\n\r\nDzielnicy Ursus\r\n\r\nmiasta stołecznego Warszawy\r\n\r\nre\r\n2\r\n\r\nW sprawie: dostępności do cmentarza parafii Gołąbki w dniu Wszystkich Świętych.\r\n\r\nSzanowny Panie Radny,\r\n\r\nW załączeniu przekazuję odpowiedź Za rządu Transportu Miejskiego w sprawie treści interpelacji 608\r\n\r\nz dnia 10 września 2026 roku dotyczącej dostępności do cmentarza parafii Gołąbki w dniu Wszystkich\r\nŚwiętych.\r\n\r\nOsoba do kontaktu: Marcin Grzęda tel. 22 443-61-96, e-mail: ext.mgrzedaQ© um .warszawa.pl, ADE\r\nUrzędu m. st. Warszawy : AE:PL-79408-50689-FDSVF-21, adres do korespondencji w formie\r\npapierowej: Plac Czerwca 1976 roku 1, 02-495 Warszawa.\r\n\r\nZałączniki:\r\n1. Pismo ODP.054.172.2026.JKL\r\n, m z BURMISTRZ\r\n\r\nDo wiadomości: (pzieLnOrygatsj p] JMARSZAWY\r\n1. afa \" ) :\r\n\r\nOlesiński\r\n\n\nZarząd Transportu Miejskiego\r\nDział Kontaktu z Pasażerem\r\n\r\nul. Grochawska 316/320, 03-839 Worszowa\r\n\r\ntel. 22278 4901,22278 4903\r\n\r\nztmQztmwaw.pl, www.ztm.waw.pl\r\n\r\nWarszawa, 2026-10-09\r\nOKP.054.172.2026.JKL\r\n\r\nPani\r\n\r\nAnna Lewandowska\r\n\r\nZastępca Burmistrza Dzielnicy Ursus\r\nPlac Czerwca 1976 r. 1\r\n\r\n02-495 Warszawa\r\n\r\nDotyczy: interpelacji nr 608 (UD-XI-WOR.0003.58.2026)\r\nSzanowna Pani Burmistrz,\r\n\r\ndziękujemy za przekazane uwagi dotyczące połączenia Dzielnicy Ursus z cmentarzem\r\n\r\nw Jawczycach. Rozumiemy, że możliwość wygodnego dojazdu do cmentarza jest ważna dla\r\nmieszkańców, szczególnie dla osób starszych oraz tych, które nie dysponują własnym\r\nśrodkiem transportu.\r\n\r\nPrzeanalizowaliśmy możliwość uruchomienia linii autobusowej w tym rejonie. informujemy, że\r\njedyną drogą dojazdową do cmentarza jest ul. Wspólna Droga, znajdująca się w zarządzie\r\nGminy Ożarów Mazowiecki. Niestety, obecnie ulica ta nie spełnia warunków technicznych\r\nniezbędnych do prowadzenia regularnej komunikacji autobusowej.\r\n\r\nJezdnia ma szerokość około 5 metrów, a trasa prowadzi przez wąski tunel pod drogą\r\nekspresową $8. Dodatkowo na części odcinków w skrajni drogi znajdują się drzewa, co\r\nogranicza możliwość bezpiecznego przejazdu autobusów. W bezpośrednim sąsiedztwie\r\ncmentarza brakuje również miejsca umożliwiającego zawracanie autobusów.\r\n\r\nMając na uwadze powyższe ograniczenia infrastrukturalne, obecnie nie ma możliwości\r\nuruchomienia linii autobusowej zapewniającej dojazd do cmentarza w Jawczycach.\r\n\r\nDziękujemy za zwrócenie uwagi na tę kwestię i podzielenie się swoją opinią. Rozumiemy\r\npotrzebę poprawy dostępności komunikacyjnej tego miejsca dla mieszkańców Ursusa, jednak\r\nprzy obecnych warunkach drogowych realizacja takiego połączenia nie jest możliwa.\r\n\r\nZ poważaniem\r\nRenata WIŚNIEWSKA\r\nDyrektor Pionu Administracyjno-\r\nOrganizacyjnego\r\n2026-10-09\r\nDo wiadomości:\r\nZTM: PPO"
 },
 {
@@ -6532,11 +6681,54 @@
 "radni": [
 "Puchalski Grzegorz"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.73,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.83,
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.79,
+"podsumowanie_pismo": "Radny pyta o cel usunięcia płyt chodnikowych i podsypki przy ul. Keniga 7 i 17, przerwę w pracach i zabezpieczenie terenu.",
+"podsumowanie_odpowiedz": "Dzielnica wyjaśnia, że po audycie przejść dla pieszych zaplanowała zieleńce w miejscach nielegalnego postoju. Teren tymczasowo zabezpieczono, a nasadzenia zlecono do końca września 2026 r.",
+"podsumowanie_auto": false,
+"tresc": "1. Proszę o udzielenie odpowiedzi, na czyj wniosek te prace są wykonywane? W efekcie rozpoczętych prac zlikwidowano kolejne miejsca, na których mieszkańcy parkowali samochody.\n2. Proszę o udzielenie odpowiedzi z jakiego powodu ponad miesiąc czasu po likwidacji płytek chodnikowych i wybraniu podsypki przerwano prace i nic się nie dzieje, a teren nie jest prawidłowo wygrodzony i stanowi zagrożenie wypadkowe.",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Mariana Keniga",
+"numer": "7"
+},
+{
+"rodzaj": "adres",
+"ulica": "Mariana Keniga",
+"numer": "17"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "08f187458ca1",
+"lokalizacje": [
+{
+"nazwa": "Mariana Keniga 7",
+"lat": 52.194724,
+"lon": 20.867151,
+"precyzja": "adres",
+"zrodlo": "reczna"
+},
+{
+"nazwa": "Mariana Keniga 17",
+"lat": 52.195539,
+"lon": 20.866937,
+"precyzja": "adres",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+],
 "tresc_odpowiedzi": "Plac Czerwca 1976 r. nr 1,02-495 Warszawa, tel. 22 443 60 60, faks 22 443 60 11\r\nursus.sekretariatQum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nfo Zastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa,21 wrzesień 2026 r.\r\n\r\nZnak sprawy: UD-XI-WOR.0008.72.2026\r\n\r\nPan\r\nGrzegorz Puchalski\r\ni Radny Dzielnicy Ursus\r\n24:09. 2 026 Z miasta stołecznego Warszawy\r\n\r\nA68J6Ć.......(0)\r\n\r\nza pośrednictwem\r\n| Pana\r\n\r\nDariusza Pastora\r\nPrzewodniczącego Rady\r\n\r\nDzielnicy Ursus miasta stołecznego\r\nWarszawy\r\n\r\nW sprawie: zapytanie 203 likwidacja płytek chodnikowych przy ul. M. Keniga 7 i 17\r\n\r\nSzanowny Panie Radny,\r\n\r\nw odpowiedzi na zapytanie nr 203 z 10 września 2026 r., dotyczące robót przy ul. Mariana Keniga 7 i\r\n17, informuję, że zmiany zostały wprowadzone w związku z przeprowadzonym audytem przejść dla\r\npieszych w rejonie ulic Mariana Keniga i Stanisława Wojciechowskiego w celu poprawy\r\nbezpieczeństwa ruchu pieszego w rejonie przystanku autobusowego i przejść dla pieszych. Roboty\r\nrealizowano na podstawie zatwierdzonego przez Biuro Zarządzania Ruchem Drogowym m.st.\r\nWarszawy projektu stałej organizacji ruchu.\r\n\r\nProjekt przewiduje rozbiórkę części chodników przy zatoce autobusowej i zjeździe na drogę osiedlową\r\noraz urządzenie w ich miejscu zieleńców. Powierzchnie chodnika objęte rozbiórką były\r\nwykorzystywane do nielegalnego postoju pojazdów. Projekt obejmuje również ustawienie słupków\r\nblokujących U-12c wzdłuż peronu przystankowego.\r\n\r\nRoboty brukarskie zostały zlecone przez Wydział Infrastruktury m.st. Warszawy w lipcu 2026 r.,a ze\r\nwzględu na letnie warunki atmosferyczne przesunięto wykonanie prac związanych z urządzeniem\r\nzieleni na dni wczesnej jesieni. Dowóz ziemi i nasadzenia roślin zostaną zostały zlecone do wykonania\r\nprzez Wydział Ochrony Środowiska m.st. Warszawy z datą realizacji do końca września 2026 r.\r\nOdnosząc się do kwestii zabezpieczenia terenu, informuję, że po wykonaniu robót brukarskich\r\nzastosowano tymczasowe zabezpieczenie urządzeniami U-21b oraz taśmą ostrzegawczą (biało-\r\nczerwoną).\r\n\r\nOsoba do kontaktu: Sławomir Cesarek, scesarekQ©um.warszawa.pl, telefon: 22 443 61 68, ePUAP:\r\n/UMSTWarszawa/SkrytkaESP, ADE Urzędu m. st. Warszawy: AE:PL-79408-50689-FDSVF-21\r\nadres do korespondencji: Plac Czerwca 1976 r. nr 1, 02-495 Warszawa\r\n\r\nSTRZA\r\n\r\nDo wiadomości: TEECGA BUMN\r\nZAS URSUS M/STJWARSZAWY\r\n\r\n1. WOÓR DZIELNICY URSUS MST."
 },
 {
@@ -6558,11 +6750,42 @@
 "radni": [
 "Puchalski Grzegorz"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.75,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.86,
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.83,
+"podsumowanie_pismo": "Radny pyta, kiedy zakończy się remont żłobka nr 27 przy ul. Keniga 9 i kiedy dzieci będą mogły wrócić do placówki.",
+"podsumowanie_odpowiedz": "Zespół Żłobków informuje, że roboty zakończono i trwają odbiory. Rozpoczęcie rekrutacji zaplanowano jeszcze w 2026 r.",
+"podsumowanie_auto": false,
+"tresc": "Proszę o udzielenie odpowiedzi kiedy planowane jest zakończenie remontu ww. żłobka i kiedy zostanie wznowione działanie – dzieci wrócą do żłobka.",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Mariana Keniga",
+"numer": "9"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "5609c6bb9572",
+"lokalizacje": [
+{
+"nazwa": "Mariana Keniga 9",
+"lat": 52.194663,
+"lon": 20.866289,
+"precyzja": "adres",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+],
 "tresc_odpowiedzi": "pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, tel. 22 443 60 60, faks 22 44360 11\r\nursus.sekretariatQum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\n(e Zastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 24 września 2026 r.\r\n\r\nZnak sprawy: UD-XI-WOR.0003.71.2026\r\n\r\nPan\r\n\r\nEA 24; : Grzegorz Puchalski\r\nRadny Dzielnicy Ursus Miasta Stołecznego\r\nWarszawy\r\n\r\nza pośrednictwem\r\n\r\nPana Dariusza Pastora\r\n\r\nPrzewodniczącego Rady\r\n\r\nDzielnicy Ursus Miasta Stołecznego Warszawy\r\nw miejscu\r\n\r\nDotyczy: odpowiedzi na zapytanie nr 202 Radnego Dzielnicy Ursus m.st. Warszawy.\r\n\r\nInformuję, że w odpowiedzi na pytania skierowane do Dyrektora Zespołu Żłobków m.st.\r\nWarszawy otrzymaliśmy następującą odpowiedź:\r\n\r\n„W odpowiedzi na pytania dotyczące Żłobka nr 27 przy ul. Mariana Keniga 9 informuję, że\r\nroboty budowlane zostaty zakończone, a obecnie trwają czynności odbiorowe związane z\r\nprzygotowaniem placówki do uruchomienia.\r\n\r\nPlacówka jest na końcowym etapie przygotowania do rozpoczęcia działalności. Uruchomienie\r\nrekrutacji do Żłobka nr 27 planowane jest jeszcze w tym roku. Szczegółowe informacje\r\ndotyczące rozpoczęcia rekrutacji zostaną przekazane po zakończeniu niezbędnych czynności\r\norganizacyjnych.\r\n\r\nO kolejnych etapach oraz terminie uruchomienia placówki będziemy informować na bieżąco.”\r\n\n\nMigdal Izabela = —\r\n\r\nOd: Bonda Joanna\r\n\r\nWysłano: środa, 23 września 2026 10:12\r\n\r\nDo: ursus.wSZ\r\n\r\nDW: Trólka Renata\r\n\r\nTemat: Odpowiedź na zapytanie dotyczące żłobka 27 ul. Keniga 9\r\n\r\nSzanowni Państwo;\r\n\r\nw odpowiedzi na pytania dotyczące Żłobka nr 27 przy ul. Mariana Keniga 9 informuję, że roboty\r\nbudowlane zostały zakończone, a obecnie trwają czynności odbiorowe związane z przygotowaniem\r\nplacówki do uruchomienia.\r\n\r\nPlacówka jest na końcowym etapie przygotowania do rozpoczęcia działalności. Uruchomienie\r\nrekrutacji do Żłobka nr 27 planowane jest jeszcze w tym roku. Szczegółowe informacje dotyczące\r\nrozpoczęcia rekrutacji zostaną przekazane po zakończeniu niezbędnych czynności organizacyjnych.\r\n\r\nO kolejnych etapach oraz terminie uruchomienia placówki będziemy informować na bieżąco.\r\nZ poważaniem\r\n\r\nJoanna Bonda\r\n\r\nJoanna Bonda\r\n\r\nGłówny specjalista\r\n\r\nZESPÓŁ ŻŁOBKÓW M.ST. WARSZAWY\r\n\r\nDział Inwestycji i Administracji\r\n\r\nul. Belgijska 4, pokój 11- 3 piętro, 02-511 Warszawa\r\ntel. +48222775216\r\n\r\nJbondaQ©um.warszawa.pl\r\n\r\nzlobki.waw.pl\r\n\r\nWarszawa\r\n\r\nWiadomość ta jest przeznaczona tylko dla określonych adresatów | może zawierać informacje prawnie chronione.\r\n\r\nZakazane jest rozpowszechnianie i przesyłanie informacji do osób nieuprawnionych do ich otrzymania.\r\n\r\nZabronione jest także wykorzystywanie tych informacji w celu innym niż zostały przestane.\r\n\r\nZgodnie z art. 13 ust. 1 i ust. 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z\r\nprzetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE informuję, iż:\r\n\r\n1. Administratorem Pani/Pana danych osobowych jest Zespół żłobków m.st. Warszawy w Warszawie ul. Belgijska 4, 02-511 Warszawa. 2. Pani/Pana dane osobowe\r\nprzetwarzane są w celu reałizacji zgłaszanej przez Panią/Pana sprawy lub przekierowania jej do realizacji oraz w zakresie w jakim jest to niezbędne do wykonania zadania\r\nrealizowanego w interesie publicznym albo w ramach sprawowania władzy publicznej pówierzonej Administratorowi. 3. Pani/Pana dane osobowe będą przechowywane\r\nprzez czas wymagany przepisami prawa, czyli przez czas niezbędny do realizacji zgłaszanej przez Panią/Pana sprawy. Potem, zgodnie z przepisami, dokumenty trafią do\r\narchiwum zakładowego. 4. Ma Pani/Pan prawo dostępu do swoich danych osobowych, ich sprostowania, usunięcia lub ograniczenia przetwarzania, prawo do przenoszenia\r\ncanych, prawo wniesienia sprzeciwu ( dotyczy sytuacji, gdy dane przetwarzane są przez administratora w celu wykonania zadania realizowanego w interesie publicznym\r\nlub w ramach sprawowania władzy publicznej powierzonej administratorowi, albo w celu realizacji przez administratora jego prawnie uzasadnionych interesów) oraz\r\nprawo wniesienia skargi do organu nadzorczego. 3. W sprawach dotyczących przetwarzania danych osobowych prosimy o kontakt z inspektorem ochrony danych: tel. (22)\r\n277 52 21, email: zzl.iodQQum.warszawa.pl, adres do korespondencji: Zespół Żłobków m.st. Warszawy ul. Belgijska 4, 02-511 Warszawa."
 },
 {
@@ -6584,11 +6807,41 @@
 "radni": [
 "Puchalski Grzegorz"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.79,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.82,
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.73,
+"podsumowanie_pismo": "Radny pyta o przyczynę wyłączenia tężni przy ul. Zagłoby 6 i prosi o informację dla mieszkańców na miejscu.",
+"podsumowanie_odpowiedz": "Dzielnica informuje, że powodem była awaria pompy. Tężnię uruchomiono ponownie 16 września 2026 r.",
+"podsumowanie_auto": false,
+"tresc": "Proszę o informację dlaczego nie działa tężnia przy ul. Zagłoby 6. Proszę o przygotowanie ogłoszenia w tej sprawie dla mieszkańców przy tężni.",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Tężnia solankowa"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "5366b6ae4ee2",
+"lokalizacje": [
+{
+"nazwa": "Tężnia solankowa",
+"lat": 52.194892,
+"lon": 20.865846,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+],
 "tresc_odpowiedzi": "*\r\n\r\nZastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\nPłac Czerwca 1976 r.nr 1, 02-495 Warszawa, tel. 22 443 60 60, faks 22 443 6011\r\nursus.sekretariatQ©um.warszawa.pl, um.warszawa.pł, ursus.um.warszawa.pl\r\n\r\nWarszawa, 21.09.2026 r.\r\n\r\nZnak sprawy: UD-XI-WOR.0003.70.2026\r\n\r\nPan\r\nai. SIĘ Grzegorz Puchalski\r\nLu, R. 202 61. Radny Dzielnicy Ursus\r\nabo | lb 13) Miasta Stołecznego Warszawy\r\n\r\nza pośrednictwem\r\n\r\nPana\r\n\r\nDariusza Pastora\r\nPrzewodniczącego Rady\r\n\r\nDzielnicy Ursus Miasta Stołecznego\r\nWarszawy\r\n\r\nDotyczy: Tężni solankowej przy ul. Zagłoby.\r\n\r\nSzanowny Tanie Eudny\r\n\r\nW odpowiedzi na zapytanie nr 201 z dnia 10.09.2026 r. w przedmiotowej sprawie informuję,\r\nże tężnia solankowa została uruchomiona 16.09.2026r. Powodem czasowego wyłączenia była awaria\r\npompy.\r\n\r\nZ pyrażarni i CY44/4 unk: U\r\n\r\nZASTĘPCA BURMISTRZA\r\nDZIELNICY URSUS M.SY. WARSZAWY"
 },
 {
@@ -6610,11 +6863,42 @@
 "radni": [
 "Markowski Kazimierz"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.7,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.83,
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.74,
+"podsumowanie_pismo": "Radny zwraca uwagę na zakaz skrętu w lewo z osiedla przy ul. Prystora 4 i położenie wysepki w związku z budową połączenia z Alejami Jerozolimskimi.",
+"podsumowanie_odpowiedz": "Dzielnica zapowiada dopuszczenie skrętu po otwarciu łącznika. W razie potrzeby dostosuje wysepkę w projekcie organizacji ruchu.",
+"podsumowanie_auto": false,
+"tresc": "Obecnie obowiązuje zakaz skrętu z osiedla A. Prystora 4 w lewo. Obecnie ma to sens, ale po wykonaniu połączenia mieszkańcy będą chcieli skorzystać z połączenia do Alej Jerozolimskich i zapewne będą skręcali w lewo, ale wysepka na środku ulicy utrudni bezpieczny skręt w lewo. Na odwrocie szkic.",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Aleksandra Prystora",
+"numer": "4"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "c7c4f92439c8",
+"lokalizacje": [
+{
+"nazwa": "Aleksandra Prystora 4",
+"lat": 52.188273,
+"lon": 20.907993,
+"precyzja": "adres",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+],
 "tresc_odpowiedzi": "Plac Czerwca 1976 r. nr 1, 02-495 Warszawa, tel. 22 443 60 60, faks 22 443 60 11\r\nursus.sekretariatQum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\n(fe) Zastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 25 września 2026 r.\r\nUD-XI-WOR.0003.69.2026\r\n\r\nPan\r\nKazimierz Markowski\r\n| Radny Dzielnicy Ursus\r\ni iasta stołecznego Warsza\r\n|Ab----...13) m 8 MY\r\n\r\nz i za pośrednictwem\r\nPana\r\nDariusza Pastora\r\nPrzewodniczącego Rady Dzielnicy Ursus\r\nmiasta stołecznego Warszawy\r\n\r\nDotyczy: połączenia ul. Aleksandra Prystora z Alejami Jerozolimskimi\r\n\r\nSzanowny Panie Radny,\r\n\r\nw odpowiedzi na zapytanie 200 z dnia 10.09.2026 r. uprzejmie informuję, że tut. Urząd odniósł się do\r\nzmiany organizacji ruchu w piśmie UD-XI-WiR-RD.7226.198.2025.LKO z dnia 26 maja 2025 r.\r\nskierowanym do Wspólnoty Mieszkaniowej Prystora 4-4D. Powołując się na opinię Biura Zarządzania\r\nRuchem Drogowym w przedmiotowej sprawie zaznaczam, że dopiero po oddaniu nowo budowanego\r\nłącznika ul. Prystora do Al. Jerozolimskich wprowadzona zostanie zmiana w stałej organizacji ruchu\r\numożliwiając wykonywanie lewoskrętu. W przypadku, gdy znajdujący się w ul. Prystora azyl będzie\r\nwymagał korekty, zostanie dostosowany do przepisów w nowym projekcie stałej organizacji ruchu.\r\n\r\nSprawę prowadzi: Łukasz Kozub, Ikozub©um.warszawa.pl, telefon : 22 443 61 55, adres do\r\nkorespondencji: Pl. Czerwca 1976 r. nr 1, 02-495 Warszawa, ADE: AE: PL- 46930-24837-AITDA-15,\r\nePUAP: /UMSTWarszawa/SkrytkaESP.\r\n\r\nZ wyrazami szacunku\r\n\r\nZASTĘPCA BURMISTRZA\r\nDZIELNICY URSUS MST. WARSZAWY\r\n\r\nAnną Lewdndo\r\n\r\nDo wiadomości:\r\n\r\n1. WOR\r\n2. a/a"
 },
 {
@@ -6943,11 +7227,41 @@
 "radni": [
 "Kurzyńska Magdalena"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.72,
-"ocr_review": true,
+"ocr_engine": "transkrypcja",
+"ocr_quality": 0.88,
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.81,
+"podsumowanie_pismo": "Radna pyta, kiedy przy przystanku Keniga 01 pojawią się nasadzenia i jak zostaną wykorzystane miejsca po usuniętej kostce.",
+"podsumowanie_odpowiedz": "Dzielnica zapowiada usunięcie odkrytej warstwy betonu i założenie rabaty różanej na przełomie września i października 2026 r.",
+"podsumowanie_auto": false,
+"tresc": "Kilkanaście tygodni temu na przystanku autobusowym przy ulicy Keniga (Keniga 01) zostały odbetonowane fragmenty chodnika. Kiedy można spodziewać się nasadzeń w tym miejscu? A może te fragmenty będą wykorzystane w inny sposób?",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"nazwa": "Keniga 01"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "b54f09168cac",
+"lokalizacje": [
+{
+"nazwa": "Keniga 01",
+"lat": 52.194753,
+"lon": 20.867462,
+"precyzja": "obiekt",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+],
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\nPlac Czerwca 1976 r. nr1, 02-495 Warszawa, tel. 22 443 60 60,faks 22 443 60 11\r\nursus.sekretariatQ©um.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nWarszawa, 17 września 2026 r.\r\n$Numer z rejestru pism wew\r\n\r\nOOOO\r\n\r\nLs\r\n\r\nLE)\r\n\r\nPani\r\n\r\nMagdalena Kurzyńska\r\n\r\nRadna Dzielnicy Ursus\r\n\r\nMiasta Stołecznego Warszawy\r\n\r\nza pośrednictwem\r\n\r\nCASSYZA Pana\r\n© oł 46 (2) Dariusza Pastora\r\n\r\nPre Przewodniczącego Rady\r\nDzielnicy Ursus Miasta Stołecznego\r\nWarszawy\r\n\r\nDotyczy: uzupełnienia nasadzeń przy przystanku na ulicy Keniga\r\n\r\nSzanowna Pani,\r\n\r\nW nawiązaniu do zapytania nr 196 zgłoszonego w dniu 09.09.2026 r. w sprawie uzupełnienia nasadzeń\r\nprzy przystanku autobusowym na ul. Keniga (Keniga 01), uprzejmie informuję, że prace związane\r\n\r\nz odbetonowaniem wspomnianego przez Panią chodnika nie zostały wykonane w pełni. W najbliższym\r\nczasie Wykonawca przystąpi do prac związanych ze skuciem betonu ujawnionego pod powierzchnią,\r\n\r\nz której została usunięta kostka brukowa. Po wykonaniu wszystkich zaplanowanych prac możliwe\r\nbędzie założenie tam rabaty różanej. Planowany termin wykonania nasadzeń to przełom września\r\n\r\ni października 2026 r.\r\n\r\nOsoba do kontaktu: Hanna Delesiewicz, hdelesiewiczQum.warszawa.pl, telefon: 22-443-61-83.\r\n\r\nZASTĘPCA BURMISTRZA\r\nDZIELNICY URSUS M.Sf. WARSZAWY\r\nJ\r\n\r\nAnnę Lewghndowska"
 },
 {
@@ -8344,9 +8658,9 @@
 "lok_hash": "7abc520689ac",
 "lokalizacje": [
 {
-"nazwa": "Przychodnia",
-"lat": 52.231475,
-"lon": 21.06039,
+"nazwa": "Hipokrates",
+"lat": 52.201591,
+"lon": 20.892873,
 "precyzja": "obiekt",
 "zrodlo": "llm"
 }
@@ -8356,10 +8670,10 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Południe"
+"Ursus"
 ],
 "obszary": [
-"Praga-Południe"
+"Ursus"
 ],
 "podsumowanie_pismo": "Radna Dzielnicy Ursus pyta o przywrócenie nocnej i świątecznej opieki zdrowotnej z udziałem lekarza pediatry w Ursusie, która miała być dostępna od lutego 2025 roku w przychodni przy Placu Czerwca 1976 r. 1. Interpelacja dotyczy przyczyn zaprzestania świadczenia, działań podjętych przez Zarząd Dzielnicy w celu utrzymania lub przywrócenia usługi oraz możliwości ponownego uruchomienia dyżurów pediatrycznych.",
 "podsumowanie_odpowiedz": "Mazowiecki Oddział Wojewódzki NFZ informuje, że umowa na nocną i świąteczną opiekę zdrowotną w Ursusie obowiązująca od grudnia 2025 roku nie gwarantuje obecności lekarza pediatry na dyżurach. Fundusz zadeklarował gotowość zwiększenia finansowania w przypadku zapewnienia przez świadczeniodawcę lekarza pediatry, jednak realizator (CM WUM) nie przedstawił odpowiedniego potencjału kadrowego. Urząd Dzielnicy Ursus dwukrotnie zwracał się do NFZ w tej sprawie.",
@@ -9151,10 +9465,10 @@
 "zrodlo": "llm"
 },
 {
-"nazwa": "Zielona Gęś",
-"lat": 52.210097,
-"lon": 21.00648,
-"precyzja": "obiekt",
+"nazwa": "Zielonej Gęsi",
+"lat": 52.207723,
+"lon": 20.861638,
+"precyzja": "ulica",
 "zrodlo": "llm"
 }
 ],
@@ -9163,10 +9477,10 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów"
+"Ursus"
 ],
 "obszary": [
-"Mokotów"
+"Ursus"
 ],
 "podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o podjęcie działań dotyczących remontu nawierzchni ul. Przejazdowej oraz ul. Bolesława Krzywoustego na odcinku od ul. Kazimierza Jagiellończyka do Zielonej Gęsi, wskazując na zły stan jezdni i wpływ na bezpieczeństwo ruchu oraz komunikację miejską.",
 "podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że z uwagi na ograniczone środki finansowe nie planuje kompleksowej przebudowy wskazanych ulic. W latach 2026-2027 planowana jest wymiana sieci wodociągowej w ul. Przejazdowej, co uniemożliwia przeprowadzenie remontu przed zakończeniem tych prac. We wrześniu 2026 r. zaplanowano natomiast naprawy punktowe miejsc zagrażających bezpieczeństwu ruchu.",

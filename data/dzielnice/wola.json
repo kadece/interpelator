@@ -209,13 +209,6 @@
 "lon": 20.966349,
 "precyzja": "adres",
 "zrodlo": "llm"
-},
-{
-"nazwa": "Dwujęzyczna Prywatna Szkoła Podstawowa nr 63 im. Wisławy Szymborskiej",
-"lat": 52.161235,
-"lon": 21.165792,
-"precyzja": "obiekt",
-"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -223,11 +216,9 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer",
 "Wola"
 ],
 "obszary": [
-"Wawer",
 "Wola"
 ],
 "podsumowanie_pismo": "Radny pyta o możliwość doświetlenia przejść dla pieszych na skrzyżowaniu ulic Żytniej i Płockiej w pobliżu szkoły podstawowej, wskazując na konieczność poprawy bezpieczeństwa dzieci w okresie jesienno-zimowym.",
@@ -288,13 +279,6 @@
 "lon": 20.966349,
 "precyzja": "adres",
 "zrodlo": "llm"
-},
-{
-"nazwa": "Dwujęzyczna Prywatna Szkoła Podstawowa nr 63 im. Wisławy Szymborskiej",
-"lat": 52.161235,
-"lon": 21.165792,
-"precyzja": "obiekt",
-"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -302,11 +286,9 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer",
 "Wola"
 ],
 "obszary": [
-"Wawer",
 "Wola"
 ],
 "podsumowanie_pismo": "Radni wnioskują o doświetlenie przejść dla pieszych na skrzyżowaniu ulic Żytniej i Płockiej w pobliżu Szkoły Podstawowej nr 63. Wskazują na konieczność poprawy widoczności i bezpieczeństwa dzieci w okresie jesienno-zimowym, proponując różne rozwiązania techniczne.",
@@ -13167,17 +13149,48 @@
 "slug": "gosiewska-juliana-interpelacja-nr-920",
 "updated": "2026-12-20T08:27:08",
 "kadencja": "2024-2029",
-"pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+920+Radni+Juliana+Gosiewska%2C+Jaros%C5%82aw+Lewandowski+za%C5%82%C4%85cznik.pdf/0db318ad-fd9e-5cf6-5529-ae417a25ddd9?t=1790941036306",
-"pdf_pismo_nazwa": "Interpelacja+920+Radni+Juliana+Gosiewska,+Jarosław+Lewandowski+załącznik.pdf",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+920+Radni+Juliana+Gosiewska%3B+Jaros%C5%82aw+Lewandowski.pdf/4a3f6770-65fe-6cef-75e8-075643250644?t=1790941059825",
+"pdf_pismo_nazwa": "Interpelacja+920+Radni+Juliana+Gosiewska;+Jarosław+Lewandowski.pdf",
 "docx_odpowiedz_url": "https://bip.warszawa.pl/documents/50269/83051367/odpowied%C5%BA+920.docx/afc1c612-7d33-b44b-435c-960098960240?t=1793283521282",
 "radni": [
 "Gosiewska Juliana"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.0,
-"ocr_review": true,
+"ocr_engine": "pdftotext",
+"ocr_quality": 0.91,
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.88,
+"podsumowanie_pismo": "Radni wnioskują o usunięcie tymczasowego bruku i położenie asfaltu na skrzyżowaniu Srebrnej i Miedzianej przed zimą.",
+"podsumowanie_odpowiedz": "Dzielnica wyjaśnia, że Veolia musi uzgodnić czasową organizację ruchu i skoordynować prace z innymi inwestycjami w okolicy. Nie podaje terminu odtworzenia nawierzchni.",
+"podsumowanie_auto": false,
+"tresc": "Uprzejmie prosimy o likwidację tymczasowych zabruków i wykonanie docelowej nawierzchni jezdni ulicy\nSrebrnej na skrzyżowaniu z ulicą Miedzianą.\nNa ww. skrzyżowaniu, czyli miejscu z definicji kolizyjnym dla kierowców od dłuższego czasu występuje parę\nrodzajów tymczasowych zabruków, które poprzez swoje nierówności i zmianę nawierzchni stanowią zagrożenie\ndla jeżdżących tamtędy pojazdów.\nProsimy o wykonanie docelowej asfaltowej nawierzchni jeszcze przed okresem zimowym, tak żeby jesienno zimowe opady deszczu i śniegu nie przyczyniły się po dalszej degradacji nawierzchni na tym ruchliwym\nskrzyżowaniu. Ten fakt mógłby pogorszyć w tym miejscu bezpieczeństwo uczestników ruchu drogowego.",
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Srebrna",
+"ulica2": "Miedziana"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "69b1bc2f8768",
+"lokalizacje": [
+{
+"nazwa": "Srebrna / Miedziana",
+"lat": 52.227742,
+"lon": 20.991265,
+"precyzja": "skrzyzowanie",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
 "tresc_odpowiedzi": "Warszawa, dnia 21.10.2026\nZnak sprawy: UD-XVII-WID-RD.7021.19.2026.ACH\nWpłynęło do ZORIL 27.10.2026\nPan Jarosław Lewandowski\nPani Juliana Gosiewska\nRadni Dzielnicy Wola\nza pośrednictwem\nZespołu Obsługi Rady i Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 920/55/2026 z dnia 25 września 2026 r. w sprawie usunięcia tymczasowego zabruku jezdni na skrzyżowaniu ulic Srebrnej oraz Miedzianej\n\nOdpowiadając na interpelację jw., informuję, iż tymczasowy zabruk na skrzyżowaniu ulic Srebrnej oraz Miedzianej, powstał w związku z usuwaniem awarii ciepłowniczej przez firmę Veolia Energia Warszawa S.A.\nTymczasowy zabruk stanowi rozwiązanie przejściowe, stosowane po wykonaniu robót związanych\nz naprawą infrastruktury podziemnej, do czasu wykonania docelowego odtworzenia nawierzchni bitumicznej. Rozwiązanie to umożliwia stabilizację wykopu, zapewnia bezpieczne użytkowanie drogi oraz pozwala na ponowny dostęp do infrastruktury w przypadku konieczności wykonania dodatkowych prac.\nJednocześnie wyjaśniam, że obowiązek wykonania docelowego odtworzenia nawierzchni oraz pokrycia kosztów związanych z usunięciem awarii i przywróceniem pasa drogowego do stanu pierwotnego spoczywa na gestorze sieci lub działającym na jego zlecenie wykonawcy. Zarządca drogi nie finansuje tych prac, a jego rola ogranicza się do nadzoru nad prawidłowym odtworzeniem nawierzchni oraz odbioru robót po ich zakończeniu.\nDzielnica dostrzega niedogodności wynikające z obecnego stanu nawierzchni i podziela oczekiwania mieszkańców dotyczące przywrócenia nawierzchni skrzyżowania do stanu pierwotnego. Jednocześnie wykonanie docelowego odtworzenia nawierzchni asfaltowej w chwili obecnej nie jest możliwe i nie byłoby rozwiązaniem racjonalnym z uwagi na prowadzone oraz planowane roboty infrastrukturalne\nw rejonie ulicy Srebrnej.\nW obszarze obejmującym ulicę Srebrną i przyległe ulice realizowanych jest równolegle wiele inwestycji oraz robót związanych z infrastrukturą techniczną. W związku z narastającymi utrudnieniami komunikacyjnymi oraz koniecznością zapewnienia właściwej koordynacji prowadzonych prac Dzielnica Wola wystąpiła do Biura Infrastruktury, Biura Zarządzania Ruchem Drogowym oraz Zarządu Dróg Miejskich z wnioskiem o podjęcie działań koordynacyjnych z udziałem wszystkich inwestorów i gestorów sieci realizujących roboty w rejonie kwartału ulic Towarowa – Prosta – Żelazna – Al. Jerozolimskie.\nNależy również wskazać, że wykonanie docelowego odtworzenia nawierzchni w przedmiotowej lokalizacji wymaga wcześniejszego przygotowania przez firmę Veolia Energia Warszawa S.A. projektu czasowej organizacji ruchu na czas prowadzenia robót oraz uzyskania wymaganych uzgodnień i zatwierdzeń właściwych jednostek miejskich, w tym Biura Zarządzania Ruchem Drogowym. Dopiero po zakończeniu tych procedur oraz ustaleniu harmonogramu prac możliwe będzie przeprowadzenie robót odtworzeniowych w sposób skoordynowany z pozostałymi inwestycjami realizowanymi w tym rejonie.\nWykonanie prac odtworzeniowych wiąże się z koniecznością czasowego ograniczenia ruchu na skrzyżowaniu ulic Srebrnej oraz Miedzianej. W obecnej sytuacji, przy licznych równolegle prowadzonych inwestycjach i obowiązujących ograniczeniach w ruchu, mogłoby to spowodować znaczne utrudnienia komunikacyjne, w tym ograniczyć dostępność komunikacyjną okolicznych nieruchomości oraz możliwość wyjazdu mieszkańców z przyległych ulic, a także doprowadzić do paraliżu ruchu na lokalnym układzie drogowym. Z tego względu prace te wymagają wcześniejszego przygotowania i uzgodnienia przez firmę Veolia Energia Warszawa S.A. projektu czasowej organizacji ruchu oraz skoordynowania ich\nz pozostałymi inwestycjami realizowanymi w tym rejonie.\nDzielnica monitoruje sprawę i pozostaje w kontakcie z podmiotami odpowiedzialnymi za realizację robót, dążąc do jak najszybszego wykonania docelowego odtworzenia nawierzchni po zakończeniu niezbędnych prac oraz ich właściwym skoordynowaniu.\nSprawę prowadzi: Agata Kołodziejczyk, a.kolodziejczyk@um.warszawa.pl, tel. 22 44 35 714.\n\nAdam Hać\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Wola"
 },
 {
@@ -13192,17 +13205,48 @@
 "slug": "lewandowski-jaroslaw-interpelacja-nr-920",
 "updated": "2026-12-20T08:22:05",
 "kadencja": "2024-2029",
-"pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+920+Radni+Juliana+Gosiewska%2C+Jaros%C5%82aw+Lewandowski+za%C5%82%C4%85cznik.pdf/0db318ad-fd9e-5cf6-5529-ae417a25ddd9?t=1790941036306",
-"pdf_pismo_nazwa": "Interpelacja+920+Radni+Juliana+Gosiewska,+Jarosław+Lewandowski+załącznik.pdf",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+920+Radni+Juliana+Gosiewska%3B+Jaros%C5%82aw+Lewandowski.pdf/4a3f6770-65fe-6cef-75e8-075643250644?t=1790941059825",
+"pdf_pismo_nazwa": "Interpelacja+920+Radni+Juliana+Gosiewska;+Jarosław+Lewandowski.pdf",
 "docx_odpowiedz_url": "https://bip.warszawa.pl/documents/50269/83051367/odpowied%C5%BA+920.docx/afc1c612-7d33-b44b-435c-960098960240?t=1793283521282",
 "radni": [
 "Lewandowski Jarosław"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.0,
-"ocr_review": true,
+"ocr_engine": "pdftotext",
+"ocr_quality": 0.91,
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.88,
+"podsumowanie_pismo": "Radni wnioskują o usunięcie tymczasowego bruku i położenie asfaltu na skrzyżowaniu Srebrnej i Miedzianej przed zimą.",
+"podsumowanie_odpowiedz": "Dzielnica wyjaśnia, że Veolia musi uzgodnić czasową organizację ruchu i skoordynować prace z innymi inwestycjami w okolicy. Nie podaje terminu odtworzenia nawierzchni.",
+"podsumowanie_auto": false,
+"tresc": "Uprzejmie prosimy o likwidację tymczasowych zabruków i wykonanie docelowej nawierzchni jezdni ulicy\nSrebrnej na skrzyżowaniu z ulicą Miedzianą.\nNa ww. skrzyżowaniu, czyli miejscu z definicji kolizyjnym dla kierowców od dłuższego czasu występuje parę\nrodzajów tymczasowych zabruków, które poprzez swoje nierówności i zmianę nawierzchni stanowią zagrożenie\ndla jeżdżących tamtędy pojazdów.\nProsimy o wykonanie docelowej asfaltowej nawierzchni jeszcze przed okresem zimowym, tak żeby jesienno zimowe opady deszczu i śniegu nie przyczyniły się po dalszej degradacji nawierzchni na tym ruchliwym\nskrzyżowaniu. Ten fakt mógłby pogorszyć w tym miejscu bezpieczeństwo uczestników ruchu drogowego.",
+"lok_wzmianki": [
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Srebrna",
+"ulica2": "Miedziana"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "69b1bc2f8768",
+"lokalizacje": [
+{
+"nazwa": "Srebrna / Miedziana",
+"lat": 52.227742,
+"lon": 20.991265,
+"precyzja": "skrzyzowanie",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
 "tresc_odpowiedzi": "Warszawa, dnia 21.10.2026\nZnak sprawy: UD-XVII-WID-RD.7021.19.2026.ACH\nWpłynęło do ZORIL 27.10.2026\nPan Jarosław Lewandowski\nPani Juliana Gosiewska\nRadni Dzielnicy Wola\nza pośrednictwem\nZespołu Obsługi Rady i Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacji nr 920/55/2026 z dnia 25 września 2026 r. w sprawie usunięcia tymczasowego zabruku jezdni na skrzyżowaniu ulic Srebrnej oraz Miedzianej\n\nOdpowiadając na interpelację jw., informuję, iż tymczasowy zabruk na skrzyżowaniu ulic Srebrnej oraz Miedzianej, powstał w związku z usuwaniem awarii ciepłowniczej przez firmę Veolia Energia Warszawa S.A.\nTymczasowy zabruk stanowi rozwiązanie przejściowe, stosowane po wykonaniu robót związanych\nz naprawą infrastruktury podziemnej, do czasu wykonania docelowego odtworzenia nawierzchni bitumicznej. Rozwiązanie to umożliwia stabilizację wykopu, zapewnia bezpieczne użytkowanie drogi oraz pozwala na ponowny dostęp do infrastruktury w przypadku konieczności wykonania dodatkowych prac.\nJednocześnie wyjaśniam, że obowiązek wykonania docelowego odtworzenia nawierzchni oraz pokrycia kosztów związanych z usunięciem awarii i przywróceniem pasa drogowego do stanu pierwotnego spoczywa na gestorze sieci lub działającym na jego zlecenie wykonawcy. Zarządca drogi nie finansuje tych prac, a jego rola ogranicza się do nadzoru nad prawidłowym odtworzeniem nawierzchni oraz odbioru robót po ich zakończeniu.\nDzielnica dostrzega niedogodności wynikające z obecnego stanu nawierzchni i podziela oczekiwania mieszkańców dotyczące przywrócenia nawierzchni skrzyżowania do stanu pierwotnego. Jednocześnie wykonanie docelowego odtworzenia nawierzchni asfaltowej w chwili obecnej nie jest możliwe i nie byłoby rozwiązaniem racjonalnym z uwagi na prowadzone oraz planowane roboty infrastrukturalne\nw rejonie ulicy Srebrnej.\nW obszarze obejmującym ulicę Srebrną i przyległe ulice realizowanych jest równolegle wiele inwestycji oraz robót związanych z infrastrukturą techniczną. W związku z narastającymi utrudnieniami komunikacyjnymi oraz koniecznością zapewnienia właściwej koordynacji prowadzonych prac Dzielnica Wola wystąpiła do Biura Infrastruktury, Biura Zarządzania Ruchem Drogowym oraz Zarządu Dróg Miejskich z wnioskiem o podjęcie działań koordynacyjnych z udziałem wszystkich inwestorów i gestorów sieci realizujących roboty w rejonie kwartału ulic Towarowa – Prosta – Żelazna – Al. Jerozolimskie.\nNależy również wskazać, że wykonanie docelowego odtworzenia nawierzchni w przedmiotowej lokalizacji wymaga wcześniejszego przygotowania przez firmę Veolia Energia Warszawa S.A. projektu czasowej organizacji ruchu na czas prowadzenia robót oraz uzyskania wymaganych uzgodnień i zatwierdzeń właściwych jednostek miejskich, w tym Biura Zarządzania Ruchem Drogowym. Dopiero po zakończeniu tych procedur oraz ustaleniu harmonogramu prac możliwe będzie przeprowadzenie robót odtworzeniowych w sposób skoordynowany z pozostałymi inwestycjami realizowanymi w tym rejonie.\nWykonanie prac odtworzeniowych wiąże się z koniecznością czasowego ograniczenia ruchu na skrzyżowaniu ulic Srebrnej oraz Miedzianej. W obecnej sytuacji, przy licznych równolegle prowadzonych inwestycjach i obowiązujących ograniczeniach w ruchu, mogłoby to spowodować znaczne utrudnienia komunikacyjne, w tym ograniczyć dostępność komunikacyjną okolicznych nieruchomości oraz możliwość wyjazdu mieszkańców z przyległych ulic, a także doprowadzić do paraliżu ruchu na lokalnym układzie drogowym. Z tego względu prace te wymagają wcześniejszego przygotowania i uzgodnienia przez firmę Veolia Energia Warszawa S.A. projektu czasowej organizacji ruchu oraz skoordynowania ich\nz pozostałymi inwestycjami realizowanymi w tym rejonie.\nDzielnica monitoruje sprawę i pozostaje w kontakcie z podmiotami odpowiedzialnymi za realizację robót, dążąc do jak najszybszego wykonania docelowego odtworzenia nawierzchni po zakończeniu niezbędnych prac oraz ich właściwym skoordynowaniu.\nSprawę prowadzi: Agata Kołodziejczyk, a.kolodziejczyk@um.warszawa.pl, tel. 22 44 35 714.\n\nAdam Hać\nZastępca Burmistrza Dzielnicy\nUrząd Dzielnicy Wola"
 },
 {
@@ -13605,18 +13649,49 @@
 "slug": "lewandowski-jaroslaw-interpelacja-nr-918",
 "updated": "2026-12-20T08:33:49",
 "kadencja": "2024-2029",
-"pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+918+Radni+Juliana+Gosiewska%3B+Jaros%C5%82aw+Lewandowski+za%C5%82%C4%85cznik.pdf/6360e212-0f73-a044-2fe1-7d023989699f?t=1790940687517",
-"pdf_pismo_nazwa": "Interpelacja+918+Radni+Juliana+Gosiewska;+Jarosław+Lewandowski+załącznik.pdf",
+"pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+918+Radni+Juliana+Gosiewska%3B+Jaros%C5%82aw+Lewandowski.pdf/28ead412-56eb-d0a0-91f2-94c49b160b87?t=1792147160099",
+"pdf_pismo_nazwa": "Interpelacja+918+Radni+Juliana+Gosiewska;+Jarosław+Lewandowski.pdf",
 "pdf_odpowiedz_url": "https://bip.warszawa.pl/documents/50269/92335893/informacja+918+53+2026.pdf/4cab438e-2f9d-214e-aeaf-94ea07aa906a?t=1792147006160",
 "pdf_odpowiedz_nazwa": "informacja+918+53+2026.pdf",
 "radni": [
 "Lewandowski Jarosław"
 ],
-"ocr_engine": "tesseract",
-"ocr_quality": 0.0,
-"ocr_review": true,
+"ocr_engine": "tekst-wspolnego-pisma",
+"ocr_quality": 0.91,
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.79,
+"podsumowanie_pismo": "Radni proszą o zabezpieczenie instalacji elektrycznej latarni nr 16126 przy ul. Ogrodowej 28/30. Pytają o przyczyny uszkodzeń drzwiczek i naprawy gwarancyjne.",
+"podsumowanie_odpowiedz": "Dzielnica przekazała sprawę Zarządowi Dróg Miejskich, który odpowiada za oświetlenie uliczne. Zapowiedziała odpowiedź po uzyskaniu informacji od ZDM.",
+"podsumowanie_auto": false,
+"tresc": "Uprzejmie prosimy o natychmiastowe, skuteczne i trwałe zabezpieczenie instalacji elektrycznej w betonowej\r\nlatarni ulicznej Nr 16126 znajdującej się w chodniku przy ulicy Ogrodowej, przed budynkiem o adresie ul.\r\nOgrodowa 28/30.\r\n\r\nBetonowa latarnia, już nowego typu nie posiada w ogóle drzwiczek rewizyjnych. Instalacja elektryczna o\r\nnapięciu 230 V jest niechlujnie osłonięta kawałkiem sztywnej gumy przymocowanej do latarni tylko jedną\r\nmetalową obejmą.\r\n\r\nGumowe zabezpieczenie (nie mogło być inaczej) już wsunęło się w trzeciej części swojej wysokości odsłaniając\r\nniezabezpieczoną instalację elektryczną.\r\n\r\nW tej sytuacji nasuwają się dwa podstawowe pytania :\r\n\r\nDlaczego w niedawno zamontowanych latarniach już bezpowrotnie odpadają drzwiczki rewizyjne?\r\n\r\nDlaczego są one zastępowane kawałkiem nie pasującej do niczego gumy, na odczepnego przymocowanej tylko\r\njedną obejmą?\r\n\r\nChcielibyśmy wiedzieć, czy ta i inne popsute latarnie są jeszcze w okresie gwarancyjnym? Jeżeli tak, to\r\ndlaczego wykonawca nie doprowadza ich do stanu pierwotnego, czyli ponownie nie montuje fabrycznych\r\ndrzwiczek? A może raz urwanych drzwiczek ponownie zamontować już nie można?\r\n\r\nJeżeli tak się dzieje, to dlaczego Urząd Dzielnicy Wola zgadza się na montowanie na jego terenie bardzo\r\nawaryjnych latarni, których po awarii nie można doprowadzić do stanu pierwotnego?\r\n\r\nCzy naprawdę musi wydarzyć się nieszczęście w postaci porażenia prądem jakiegoś przechodnia, żeby miasto\r\nstołeczne Warszawa zmieniło politykę swoich zakupów nowych, felernych latarni?",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Ogrodowa",
+"numer": "28/30"
+}
+],
+"lok_wzmianki_zrodlo": "reczna",
+"lok_hash": "06ea281923ac",
+"lokalizacje": [
+{
+"nazwa": "Ogrodowa 28/30",
+"lat": 52.239613,
+"lon": 20.989233,
+"precyzja": "adres",
+"zrodlo": "reczna"
+}
+],
+"lokalizacja_problemy": [],
+"dzielnice_tekst": [],
+"lokalizacja_status": "reczna",
+"lok_gazetteer": "2026-12-02",
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Wola Miasta Stołecznego Warszawy\r\nAleja „Solidarności” 90, 01-003 Warszawa, tel. 22 443 56 06\r\nwola.sekretariatAQum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 2026-10-06\r\nZnak sprawy: UD-XVII-ZORIL.0003.53.2026\r\n\r\nPan\r\n\r\nJarosław Lewandowski\r\n\r\nRadny Dzielnicy Wola\r\n\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nZespołu Obsługi Rady i Inicjatyw Lokalnych\r\ndla Dzielnicy Wola\r\n\r\nw miejscu\r\n\r\nDotyczy: interpelacji nr 918/53/2026 z dnia 25.09.2026 r., w sprawie zabezpieczenia instalacji\r\nelektrycznej w betonowej latarni ulicznej nr 16126, znajdującej się w chodniku przy ulicy\r\nOgrodowej, przed budynkiem o adresie Ogrodowa 28/30.\r\n\r\nodpowiadając na Pana interpelację informuję, iż jednostką organizacyjną miasta odpowiedzialną za\r\noświetlenie uliczne w m.st. Warszawa jest Zarząd Dróg Miejskich w Warszawie.\r\n\r\nWobec powyższego, Pana interpelacja zostaje przekazana zgodnie z kompetencjami do Zarządu\r\nDróg Miejskich.\r\n\r\nOdpowiedź na Pana interpelację zostanie udzielona niezwłocznie po otrzymaniu informacji z\r\nZarządu Dróg Miejskich w Warszawie.\r\n\r\nZASTĘPCA BURMISTRZA\r\nDZIELNICY WOLA M.ST. WARSZAWY\r\nwz. Wojciech Lesiuk (-)\r\n\r\nSprawę prowadzi: Jacek Woźniak, jacek.wozniakQum.warszawa.pl, telefon: (22) 44-35-730,\r\nadres do korespondencji: ul. Żelazna 99, 01-017 Warszawa, ePUAP:/UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nDo wiadomości:\r\n\r\n1. a/a."
 },
 {

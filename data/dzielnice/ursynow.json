@@ -3216,9 +3216,9 @@
 "lok_hash": "2f6e4f4007aa",
 "lokalizacje": [
 {
-"nazwa": "Tężnia solankowa",
-"lat": 52.218925,
-"lon": 21.163425,
+"nazwa": "Lasek Brzozowy",
+"lat": 52.141701,
+"lon": 21.058092,
 "precyzja": "obiekt",
 "zrodlo": "llm"
 }
@@ -3228,10 +3228,10 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer"
+"Ursynów"
 ],
 "obszary": [
-"Wawer"
+"Ursynów"
 ],
 "podsumowanie_pismo": "Radny pyta o przewidywany termin przywrócenia pełnej funkcjonalności tężni solankowej w Lasku Brzozowym na Natolinie.",
 "podsumowanie_odpowiedz": "Burmistrz informuje, że Wydział Infrastruktury podjął działania w celu ustalenia przyczyn awarii i zakresu napraw. Tężnia zostanie uruchomiona po usunięciu przyczyn awarii.",
@@ -3888,14 +3888,24 @@
 ],
 "lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a6ad84a8d307",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Dolina Służewiecka",
+"lat": 52.16711,
+"lon": 21.033771,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [
 "Ursynów"
 ],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
+"msi": [
+"Ursynów"
+],
 "obszary": [
 "Ursynów"
 ],

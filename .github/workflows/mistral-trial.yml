@@ -65,6 +65,8 @@ jobs:
             echo "Gałąź próby już istnieje albo nie można sprawdzić zdalnego repozytorium."
             exit 1
           fi
+          # Brak dostępu do BIP nie może zużyć rezerwacji jednorazowej próby.
+          python -m pipeline.mistral_trial --limit "$TRIAL_LIMIT" --review-limit "$REVIEW_LIMIT" --prepare-scans
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$TRIAL_BRANCH"

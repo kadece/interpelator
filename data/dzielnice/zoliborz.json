@@ -134,10 +134,10 @@
 "lok_hash": "2769764229ed",
 "lokalizacje": [
 {
-"nazwa": "Przejście",
-"lat": 52.218753,
-"lon": 21.02441,
-"precyzja": "obiekt",
+"nazwa": "Juliusza Słowackiego",
+"lat": 52.272083,
+"lon": 20.97155,
+"precyzja": "ulica",
 "zrodlo": "llm"
 }
 ],
@@ -146,10 +146,10 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście"
+"Żoliborz"
 ],
 "obszary": [
-"Śródmieście"
+"Żoliborz"
 ],
 "podsumowanie_pismo": "Radna Dzielnicy Żoliborz pyta o stan techniczny i zagrożenia w przejściu podziemnym łączącym ul. Słowackiego z Parkiem Kaskada przy stacji metra Marymont, w tym o odpowiedzialność za utrzymanie obiektu, ostatnie przeglądy techniczne, planowane działania zabezpieczające oraz środki na remont w 2027 roku.",
 "podsumowanie_odpowiedz": "Zarząd Dzielnicy Żoliborz przekazał pismo do Zarządu Dróg Miejskich w celu podjęcia działań. ZDM potwierdził konieczność natychmiastowego zabezpieczenia stropu i przeprowadzenia przeglądu technicznego. Prace zabezpieczające rozpoczęto w trybie awaryjnym, a środki na remont w 2027 roku zostały uwzględnione w planach inwestycyjnych.",
@@ -3012,7 +3012,7 @@
 "ulica": "Adama Mickiewicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "reczna",
 "lok_hash": "1404623d27c2",
 "lokalizacje": [
 {
@@ -3020,19 +3020,22 @@
 "lat": 52.271758,
 "lon": 20.984133,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "reczna"
 }
 ],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "reczna",
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Żoliborz"
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy policja i straż miejska mogą pouczać rowerzystów jeżdżących chodnikiem przy ul. Mickiewicza w okolicy Szklanego Domu, mimo wyznaczonego pasa dla rowerów.",
+"podsumowanie_odpowiedz": "Burmistrz przekazała sprawę do Stołecznego Centrum Bezpieczeństwa z prośbą o podjęcie dalszych działań.",
+"podsumowanie_auto": false
 },
 {
 "typ": "interpelacja",
@@ -4626,9 +4629,9 @@
 "lok_hash": "9e304456b156",
 "lokalizacje": [
 {
-"nazwa": "Warszawska",
-"lat": 52.235696,
-"lon": 21.011916,
+"nazwa": "Cytadela Warszawska",
+"lat": 52.264364,
+"lon": 21.000665,
 "precyzja": "obiekt",
 "zrodlo": "llm"
 }
@@ -4638,10 +4641,10 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście"
+"Żoliborz"
 ],
 "obszary": [
-"Śródmieście"
+"Żoliborz"
 ],
 "podsumowanie_pismo": "Radna pyta o obowiązujące zasady wstępu i poruszania się po terenie Cytadeli Warszawskiej oraz placówek muzealnych dla osób z niepełnosprawnościami, w tym dostęp do parkingu podziemnego, oznakowanie, procedury wjazdu pojazdów oraz podejmowane działania na rzecz poprawy dostępności.",
 "podsumowanie_odpowiedz": "Burmistrz Dzielnicy Żoliborz przekazał pismo do czterech muzeów na terenie Cytadeli z prośbą o udzielenie odpowiedzi na postawione pytania. Odpowiedź zostanie przekazana radnej po otrzymaniu informacji od placówek.",
