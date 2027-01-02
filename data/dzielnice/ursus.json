@@ -85,7 +85,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-31",
 "slug": "faliszewski-robert-interpelacja-nr-651",
-"updated": "2027-01-01T07:11:16",
+"updated": "2027-01-02T09:47:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/94617736/2026-12-09_651.pdf/73039623-226e-da50-17c1-8d64799dadfc?t=1798716459788",
 "pdf_pismo_nazwa": "2026-12-09_651.pdf",
@@ -98,21 +98,34 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Plac Czerwca 1976 roku",
-"numer": "1"
+"ulica": "Gen. Kazimierza Sosnkowskiego",
+"numer": "8"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a525e2d22ee8",
-"lokalizacje": [],
-"lokalizacja_problemy": [
-"pominięty adres (nagłówek/urząd): Plac Czerwca 1976 roku 1"
+"lokalizacje": [
+{
+"nazwa": "Generała Kazimierza Sosnkowskiego 8",
+"lat": 52.189854,
+"lon": 20.889309,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
+}
 ],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "nierozpoznane",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Ursus"
+],
+"obszary": [
+"Ursus"
+],
+"podsumowanie_pismo": "Radny wnioskuje o przeprowadzenie wizji lokalnej oraz analizy możliwości zniesienia zakazu parkowania przy ul. gen. Kazimierza Sosnkowskiego 8 i wyznaczenia tam legalnych miejsc postojowych. Prosi o wskazanie przesłanek wprowadzenia obowiązującego zakazu, ocenę ich aktualności, sprawdzenie możliwości zmiany organizacji ruchu oraz przedstawienie wyniku analizy, zakresu niezbędnych działań i możliwego terminu realizacji.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na interpelację.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -124,7 +137,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-31",
 "slug": "bakowski-karol-zapytanie-nr-270",
-"updated": "2027-01-01T07:12:29",
+"updated": "2027-01-02T09:48:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/93736619/Z-2026-12-04_270.pdf/c7a38272-1110-974e-0950-4abc893e8de3?t=1796742393323",
 "pdf_pismo_nazwa": "Z-2026-12-04_270.pdf",
@@ -145,7 +158,7 @@
 "ulica": "Żywiecka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "62c23d49abba",
 "lokalizacje": [
 {
@@ -153,7 +166,7 @@
 "lat": 52.185028,
 "lon": 20.907462,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -165,7 +178,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta o stan własności fragmentów drogi na ulicy Żywieckiej w kontekście planowanej budowy kanalizacji sanitarnej. Interesuje go, które odcinki zostały przejęte przez miasto, powody ewentualnych braków oraz harmonogram realizacji inwestycji.",
+"podsumowanie_odpowiedz": "Urząd informuje, że stan własności nieruchomości przy ulicy Żywieckiej obrazuje załącznik graficzny. Część gruntów została przejęta decyzją z 2011 roku oraz na podstawie przepisów z 1998 roku. Obecnie brakuje środków na rozbudowę drogi do 2030 roku. MPWiK planuje budowę kanalizacji na odcinku od ulicy Ryżowej do posesji nr 25A, jednak prace drogowe mogą rozpocząć się dopiero po zakończeniu inwestycji sieciowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -559,7 +575,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-31",
 "slug": "daukszewicz-krzysztof-zapytanie-nr-264",
-"updated": "2027-01-01T07:13:12",
+"updated": "2027-01-02T09:48:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/93736619/Z-2026-12-02_264.pdf/5775452a-9757-214e-1b05-e9116550224b?t=1796742398632",
 "pdf_pismo_nazwa": "Z-2026-12-02_264.pdf",
@@ -577,11 +593,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Edwarda Habicha",
+"ulica": "Habicha",
 "numer": "18"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0457bcf77e87",
 "lokalizacje": [
 {
@@ -589,7 +605,7 @@
 "lat": 52.205231,
 "lon": 20.880577,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -601,7 +617,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy możliwe jest uzupełnienie pustych miejsc drobnym żwirkiem oraz nasadzenie brakujących roślin w pasie zieleni przy ul. Habicha 18, który jest nieuporządkowany i narażony na dewastację.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że roślinność została zdewastowana przez nieprawidłowe parkowanie przed montażem ogrodzeń. Prace uzupełniające zostaną zlecone po rozpoczęciu nowego sezonu wegetacyjnego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

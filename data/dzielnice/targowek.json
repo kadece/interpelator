@@ -2827,7 +2827,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-21",
 "slug": "suchocki-rafal-interpelacja-nr-824-1",
-"updated": "2027-01-01T07:13:46",
+"updated": "2027-01-02T09:48:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/92456759/inter_nr_824_wersja_dost%C4%99pna.pdf/c6853039-f7dd-d447-7026-fea531ef5490?t=1794587351495",
 "pdf_pismo_nazwa": "inter_nr_824_wersja_dostępna.pdf",
@@ -2849,7 +2849,7 @@
 "numer": "2"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f0142feeb0b6",
 "lokalizacje": [
 {
@@ -2857,7 +2857,7 @@
 "lat": 52.273486,
 "lon": 21.077844,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2869,7 +2869,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o los brakujących rzeźb z fontanny przy ul. Zamkowej 2, w tym rzeźby dziecka, dziewczynki z książką i ślimaka. Interesuje go, kto jest właścicielem i zarządcą fontanny oraz rzeźb, czy istnieje ich ewidencja, co stało się z brakującymi elementami i czy podejrzewa się kradzież lub dewastację. Pyta również o plany przywrócenia rzeźb i zastosowanie dodatkowych zabezpieczeń.",
+"podsumowanie_odpowiedz": "Właścicielem fontanny i rzeźb jest m.st. Warszawa. Za zarządzanie i utrzymanie odpowiada Wydział Infrastruktury dla Dzielnicy Targówek. Rzeźba dziewczynki z książką została skradziona w październiku 2026 r. i zgłoszona na policję, pozostałe dwie rzeźby uszkodzono w 2024 r. i zdemontowano – znajdują się w pomieszczeniu technicznym. Planowany remont fontanny przewidziano na 2027 r., a rzeźby zostaną odtworzone i zamontowane po naprawie. Rozważane jest wprowadzenie dodatkowych zabezpieczeń.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

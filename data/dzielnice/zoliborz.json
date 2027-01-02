@@ -218,7 +218,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "smoczny-konrad-interpelacja-nr-524",
-"updated": "2027-01-01T07:09:44",
+"updated": "2027-01-02T09:47:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+524.2026.pdf/26c07c01-c18c-ef63-39ac-a9e67d8cde52?t=1797516251938",
 "pdf_pismo_nazwa": "interpelacja+nr+524.2026.pdf",
@@ -231,19 +231,31 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Juliusza Słowackiego",
-"numer": "27"
+"ulica": "Słowackiego",
+"numer": "27/33"
+},
+{
+"rodzaj": "skrzyżowanie",
+"ulica": "Słowackiego",
+"ulica2": "Hanki Czaki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "230c741c13ae",
 "lokalizacje": [
 {
-"nazwa": "Juliusza Słowackiego 27",
+"nazwa": "Juliusza Słowackiego 27/33",
 "lat": 52.270484,
 "lon": 20.976913,
 "precyzja": "adres_przyblizony",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Juliusza Słowackiego / Hanki Czaki",
+"lat": 52.271109,
+"lon": 20.975813,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -255,7 +267,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny pyta o postęp w sprawie billboardu na budynku przy ul. Słowackiego 27/33, przekazanej do Powiatowego Inspektora Nadzoru Budowlanego. Interesuje go, czy PINB nadał sprawie numer, przeprowadził kontrolę lub wydał rozstrzygnięcie, a także o przekazanie kopii ewentualnej odpowiedzi lub informacji o aktualnym etapie postępowania.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Żoliborz nie otrzymał dotychczas odpowiedzi z Powiatowego Inspektora Nadzoru Budowlanego w sprawie billboardu przy ul. Słowackiego 27/33. Zostanie podjęta ponowna interwencja w tej sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -356,7 +371,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-31",
 "slug": "smoczny-konrad-interpelacja-nr-521",
-"updated": "2027-01-01T07:09:55",
+"updated": "2027-01-02T09:47:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+521.2026.pdf/5b212724-a38a-13de-d8ab-b28903cc921e?t=1798639089766",
 "pdf_pismo_nazwa": "Interpelacja+nr+521.2026.pdf",
@@ -370,9 +385,27 @@
 {
 "rodzaj": "ulica",
 "ulica": "Juliusza Słowackiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Cieszkowskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Urzędnicza"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Juliusza Słowackiego",
+"nazwa": "Akademia Pożarnicza"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Juliusza Słowackiego",
+"nazwa": "skwer Igora Newerlego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "decebcbd17bd",
 "lokalizacje": [
 {
@@ -380,7 +413,35 @@
 "lat": 52.272083,
 "lon": 20.97155,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Augusta Cieszkowskiego",
+"lat": 52.270929,
+"lon": 20.981496,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Urzędnicza",
+"lat": 52.271998,
+"lon": 20.976435,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Akademia Pożarnicza",
+"lat": 52.272215,
+"lon": 20.977247,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Skwer Igora Newerlego",
+"lat": 52.271166,
+"lon": 20.980031,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -392,7 +453,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Żoliborz pyta o możliwość kontynuacji nasadzeń drzew wzdłuż ul. Juliusza Słowackiego na dwóch odcinkach: od skweru Igora Newerlego do ul. Cieszkowskiego oraz od ul. Urzędniczej wzdłuż Akademii Pożarniczej w kierunku placu Jacka Kuronia. Prosi o analizę możliwości technicznych, oszacowanie liczby drzew oraz rozważenie realizacji w 2027 roku.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1144,7 +1208,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-31",
 "slug": "smoczny-konrad-interpelacja-nr-509",
-"updated": "2027-01-01T07:13:29",
+"updated": "2027-01-02T09:48:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+509.2026.pdf/5483e4ac-7b45-169c-1384-4e2f0418dff8?t=1797944657727",
 "pdf_pismo_nazwa": "Interpelacja+nr+509.2026.pdf",
@@ -1162,10 +1226,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Kazimierza Deyny",
 "nazwa": "Park Żołnierzy \"Żywiciela\""
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c363efaf6504",
 "lokalizacje": [
 {
@@ -1173,7 +1238,7 @@
 "lat": 52.268744,
 "lon": 20.97745,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1185,7 +1250,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny pyta o termin powrotu rzeźby „Macierzyństwo” do Parku Żołnierzy „Żywiciela” po jej uszkodzeniu w maju 2025 roku. Interesuje go, czy Muzeum Sztuki Nowoczesnej zakończyło ocenę stanu rzeźby oraz kiedy planowany jest jej powrót na miejsce.",
+"podsumowanie_odpowiedz": "Sprawa została przekazana do Muzeum Sztuki Nowoczesnej w celu udzielenia odpowiedzi na pytania dotyczące prac konserwatorskich i terminu powrotu rzeźby.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

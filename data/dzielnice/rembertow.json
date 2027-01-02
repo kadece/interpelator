@@ -140,7 +140,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "grupa-radnych-interpelacja-nr-156-chmielewska-marta-trzaskacz-barbara",
-"updated": "2027-01-01T07:08:43",
+"updated": "2027-01-02T09:47:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/156.Grupa+radnych+%28156-1%29_wcag.pdf/b8570ee7-a058-af7e-1375-a21eab386040?t=1797586199311",
 "pdf_pismo_nazwa": "156.Grupa+radnych+(156-1)_wcag.pdf",
@@ -153,18 +153,20 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Ogólnokształcąca Szkoła Muzyczna I stopnia im. Ignacego Jana Paderewskiego"
+"ulica": "Niepołomicka",
+"numer": "26",
+"nazwa": "Ogólnokształcąca Szkoła Muzyczna I stopnia im. Ignacego Jana Paderewskiego w Zespole Szkół nr 74"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1433fe1dfc7b",
 "lokalizacje": [
 {
-"nazwa": "Ogólnokształcąca Szkoła Muzyczna I stopnia im. Ignacego Jana Paderewskiego",
-"lat": 52.246836,
-"lon": 21.135611,
+"nazwa": "Szkoła Podstawowa Niepubliczna nr 74",
+"lat": 52.279861,
+"lon": 20.962944,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -172,11 +174,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Rembertów"
+"Bielany"
 ],
 "obszary": [
-"Rembertów"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radne dzielnicy pytają o możliwości sfinansowania zakupu sztandaru dla Ogólnokształcącej Szkoły Muzycznej I stopnia w Zespole Szkół nr 74, wskazując na jego znaczenie symboliczne i integracyjne dla społeczności szkolnej oraz proponując rozważenie finansowania ze środków publicznych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Rembertów przekazał zapytanie do Wydziału Edukacji m.st. Warszawy w celu uzyskania stanowiska dotyczącego możliwości finansowania zakupu sztandaru ze środków budżetu m.st. Warszawy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

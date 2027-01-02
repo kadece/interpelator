@@ -747,7 +747,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-18",
 "slug": "grupa-radnych-interpelacja-nr-400",
-"updated": "2027-01-01T07:07:54",
+"updated": "2027-01-02T09:47:07+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+400-2026.pdf/e654097d-ed8e-8e3a-140f-2708e2e0b881?t=1797329941994",
 "pdf_pismo_nazwa": "interpelacja+400-2026.pdf",
@@ -766,18 +766,26 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Jana Kasprowicza"
+"ulica": "Kasprowicza"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Bielany"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Młociny"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"nazwa": "węzeł komunikacyjny Młociny"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"nazwa": "węzeł Janickiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "feb2d0a984cd",
 "lokalizacje": [
 {
@@ -785,35 +793,27 @@
 "lat": 52.283585,
 "lon": 20.945066,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: węzeł komunikacyjny Młociny",
+"nieznany obiekt: węzeł Janickiego"
+],
+"dzielnice_tekst": [
+"Bielany"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Śródmieście"
+"Bielany"
 ],
 "obszary": [
-"Bielany",
-"Śródmieście"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radni dzielnicy zwracają się z prośbą o informację dotyczącą aktualnego statusu realizacji budowy trasy mostu Marii Skłodowskiej-Curie na odcinku od węzła Młociny do projektowanego węzła Janickiego. Pytanie dotyczy zaawansowania prac projektowych oraz uzyskiwania decyzji i uzgodnień prawnych. Radni proszą także o przedstawienie stanowiska w zakresie koordynacji procesu projektowego i realizacyjnego z budową węzła Janickiego.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał interpelację do Stołecznego Zarządu Rozbudowy Miasta w celu uzyskania odpowiedzi. Odpowiedź zostanie udzielona po otrzymaniu informacji od wskazanego podmiotu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
