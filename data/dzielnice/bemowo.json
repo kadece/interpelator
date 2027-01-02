@@ -6156,7 +6156,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-23",
 "slug": "slusarczyk-monika-interpelacja-nr-1043",
-"updated": "2026-12-20T09:06:22",
+"updated": "2027-01-02T10:09:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1043.pdf/05b8c7af-033e-0b52-1cec-dc98782eb152?t=1790069953783",
 "pdf_pismo_nazwa": "Interpelacja+1043.pdf",
@@ -6173,42 +6173,26 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\n[5 Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 2026 -0- 02\r\nWEW/11850/2026/UD-I-WID-A\r\n\r\nOOOO OOO WWI\r\nPani\r\nRZĄD MIASTAŚ O WARSZAWY Monika Ślusarczyk\r\n» U RZA O DZIELNICY BEMOWO ( LL\r\nWYDZIAŁ OBSŁUGI RADY - Radna Dzielnicy Bemowo\r\nDLA DZIELNICY BEMOWO auwuka S DOW: \"\r\nm.st Warszawy\r\n\r\nSN=\"N2 =Ż- » z\r\nWpłynęło 2026 -10- 02 2  kwennmawy RADY za pośrednictwem\r\nDZIELNICY BEMOWO M.ST-NARSZAWY Przewodniczącego Rady\r\n\r\nDzielnicy Bemowo m.st.\r\n\r\nJarosław Dąbrowski Warszawy\r\n\r\n! - 2026 -10- 2 2\r\nDotyczy: interpelacji nr 1043\r\nCH ZCuUADOJUC_ Aun Zadane\r\n\r\nPani interpelację nr 1043 w sprawie organizacji cyklicznych działań na rzecz bezpieczeństwa\r\npieszych w związku z ruchem hulajnóg elektrycznych na terenie Dzielnicy Bemowo m.st.\r\nWarszawy przesłałem do Wydziału Ruchu Drogowego Komendy Stołecznej Policji w celu\r\nuzyskania informacji w przedmiotowej sprawie.\r\n\r\nPo otrzymaniu niezbędnych danych udzielę Pani szczegółowej odpowiedzi.\r\n\r\nOsoba do kontaktu: Wojciech Olesiejuk, wolesiejukQum.warszawa.pl, telefon: 22-443-76-69,\r\nWydział Inwestycji dla Dzielnicy Bemowo, bemowo.WIDQum.warszawa.pl,\r\n\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Dywizjonu 303"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Generała Tadeusza Pełczyńskiego"
+"rodzaj": "dzielnica",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3a6f138f2efa",
-"lokalizacje": [
-{
-"nazwa": "Dywizjonu 303",
-"lat": 52.247417,
-"lon": 20.919665,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Generała Tadeusza Pełczyńskiego",
-"lat": 52.241913,
-"lon": 20.905384,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Bemowo"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o rozważenie organizacji cyklicznych działań na rzecz bezpieczeństwa pieszych w związku z ruchem hulajnóg elektrycznych na terenie Dzielnicy Bemowo, w tym współpracy z Policją i innymi jednostkami oraz prowadzenia akcji w miejscach o dużym natężeniu ruchu.",
+"podsumowanie_odpowiedz": "Została przekazana do Wydziału Ruchu Drogowego Komendy Stołecznej Policji w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa odpowiedź.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6220,7 +6204,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-1042",
-"updated": "2026-12-20T09:07:26",
+"updated": "2027-01-02T10:09:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1042.pdf/305be7d8-22cc-e575-3a83-26d288e89b2c?t=1790069689150",
 "pdf_pismo_nazwa": "Interpelacja+1042.pdf",
@@ -6241,7 +6225,7 @@
 "ulica": "Lazurowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "263a156fdc2b",
 "lokalizacje": [
 {
@@ -6249,7 +6233,7 @@
 "lat": 52.232267,
 "lon": 20.896693,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6261,7 +6245,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny pyta o stan pomiarów hałasu wzdłuż ul. Lazurowej oraz możliwość montażu znaku B-33 na tej ulicy, podobnie jak na ul. Powstańców Śląskich. Oczekuje udostępnienia wyników pomiarów i dokumentacji.",
+"podsumowanie_odpowiedz": "Została przekazana do Stołecznego Zarządu Rozbudowy Miasta oraz Biura Zarządzania Ruchem Drogowym. Po uzyskaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6273,7 +6260,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "grupa-radnych-interpelacja-nr-1041",
-"updated": "2026-12-20T09:14:29",
+"updated": "2027-01-02T10:10:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1041.pdf/595359f2-9b8e-61a0-ad86-21f9c9cbbf9c?t=1790069462313",
 "pdf_pismo_nazwa": "Interpelacja+1041.pdf",
@@ -6291,10 +6278,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa z Oddziałami Integracyjnymi nr 82 im. Jana Pawła II"
+"ulica": "Konarskiego",
+"numer": "20",
+"nazwa": "Szkoła Podstawowa nr 82 im. Jana Pawła II"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6df7d4e7f99a",
 "lokalizacje": [
 {
@@ -6302,7 +6291,7 @@
 "lat": 52.240555,
 "lon": 20.918806,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6314,7 +6303,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radni Koalicji Obywatelskiej Dzielnicy Bemowo wnioskują o zaplanowanie dodatkowego finansowania w wysokości 5 mln złotych w latach 2027-2028 na remont kuchni stołówki, adaptację przestrzeni przy łączniku oraz przearanżowanie przestrzeni przy ul. Konarskiego 20, niezbędnych do pełnego wykorzystania nowej hali sportowej w Szkole Podstawowej nr 82.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że łącznik pomiędzy szkołą a halą sportową jest objęty umową podstawową. Wniosek o wprowadzenie do Wieloletniej Prognozy Finansowej nowego zadania inwestycyjnego pn. „Adaptacja skrzydła budynku Szkoły Podstawowej nr 82 przy ul. Konarskiego 20 wraz z przebudową kuchni i stołówki” przewiduje nakłady 5 mln zł (300 tys. zł w 2027 r. na dokumentację, 4,7 mln zł w 2028 r. na prace budowlane).",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6326,7 +6318,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "niedzialek-adam-interpelacja-nr-1040",
-"updated": "2026-12-20T09:13:38",
+"updated": "2027-01-02T10:10:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1040.pdf/dd9dbc05-78fa-6be4-003d-75455b9606df?t=1790069147556",
 "pdf_pismo_nazwa": "Interpelacja+1040.pdf",
@@ -6345,10 +6337,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Górczewska",
 "nazwa": "Park Górczewska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "94398c9a7252",
 "lokalizacje": [
 {
@@ -6356,7 +6349,7 @@
 "lat": 52.233443,
 "lon": 20.904176,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6368,7 +6361,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o rozważenie zainstalowania w Parku Górczewska specjalnych domków dla jeży w celu zapewnienia im bezpiecznych warunków do przezimowania.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że zgodnie z wytycznymi Biura Ochrony Środowiska Urzędu m.st. Warszawy najlepszą formą ochrony jeży jest stworzenie im naturalnych schronień poprzez pozostawianie stosów liści, gałęzi i niewygrabionych terenów, a nie instalowanie sztucznych budek.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6380,7 +6376,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-13",
 "slug": "niedzialek-adam-interpelacja-nr-1039",
-"updated": "2026-12-20T09:14:04",
+"updated": "2027-01-02T10:10:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1039.pdf/fc751ce9-8858-c186-b625-1a416905f384?t=1790068858968",
 "pdf_pismo_nazwa": "Interpelacja+1039.pdf",
@@ -6398,10 +6394,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Górczewska",
 "nazwa": "Park Górczewska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "80c8a3fdcc93",
 "lokalizacje": [
 {
@@ -6409,7 +6406,7 @@
 "lat": 52.233443,
 "lon": 20.904176,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6421,7 +6418,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca się z prośbą o naprawę uszkodzonej ławki w Parku Górczewska i pyta, czy naprawa zostanie przeprowadzona oraz w jakim terminie.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo informuje, że ławka zostanie usunięta, gdyż jej elementy konstrukcyjne są nie do naprawienia. W jej miejsce planowane jest ustawienie nowej ławki w terminie od listopada do grudnia 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6433,7 +6433,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-1038",
-"updated": "2026-12-20T09:12:56",
+"updated": "2027-01-02T10:09:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1038.pdf/bebf69e1-b109-3508-5368-b0108a516b13?t=1790068602934",
 "pdf_pismo_nazwa": "Interpelacja+1038.pdf",
@@ -6450,19 +6450,20 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, faks 22325 40 01\r\nbemowo.sekretariatQ©um.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.| pl\r\n\r\nżę Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 206 -10- 0 3\r\nWEW/11862/2026/UD-I-WID-C\r\n\r\nDOOM\r\n\r\nPan\r\n\r\nURZĄD MI\r\n\r\nASTA STOŁECZNEGO WARS? ZAWY\r\n\r\nMikołaj Ojrzanowski\r\n\r\nWpłynęło\r\n\r\nza pośrednictwem\r\n\r\nU RZĄD DZIELNICY BEM: wy w | „Radny Dzielnicy Bemowo\r\nDLA DZIELNICY BEMÓW: (52 m.st. Warszawy\r\n\r\n2026 -10- 05 | 2 PRZEWODNICZĄCY RADY __ Przewodniczącego Rady\r\n\r\nDZIELNICY BEMOWO M.ST, WARSZAWBzielnicy Bemowo\r\n\r\nm.st. Warszawy\r\n\r\nJarosław Dąbrowski\r\n\r\nDotyczy: Interpelacji nr 1038 2026 -10- a ek pł,\r\n(© Xauete 2\r\n\r\nw odpowiedzi na interpelację nr 1038 w wie naziemnego przejścia dla pieszych przy stacji metra\r\nLazurowa informuję, że została ona przekazana do Biura Zarządzania Ruchem Drogowym w celu\r\nuzyskania informacji w przedmiotowej sprawie. Po otrzymaniu niezbędnych danych niezwłocznie\r\nudzielę Panu szczegółowej odpowiedzi.\r\n\r\nOsoba do kontaktu: Karolina Kaczyńska, e-mail: kkaczynskaQum.warszawa.pl, telefon: 22 44 37 653,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13.\r\n\r\nDo wiadomości:\r\n\r\n1. Wydział Organizacyjny Urzędu i Funduszy Europejskich dla Dzielnicy Bemowo\r\nm.st. Warszawy.",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Stacja metra Lazurowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Lazurowa",
+"ulica2": "Władysława Doroszewskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2be617d6b3a5",
 "lokalizacje": [
 {
-"nazwa": "Stacja metra Lazurowa",
-"lat": 52.238541,
-"lon": 20.898284,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Lazurowa / Witolda Doroszewskiego",
+"lat": 52.237971,
+"lon": 20.896688,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6474,7 +6475,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy na wysokości ul. W. Doroszewskiego planowane jest wykonanie naziemnego przejścia dla pieszych przez ul. Lazurową, umożliwiającego dojście do stacji metra Lazurowa, oraz prosi o wskazanie dokładnej lokalizacji takiego przejścia.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bemowo przekazał interpelację do Biura Zarządzania Ruchem Drogowym w celu uzyskania informacji i zapowiada udzielenie szczegółowej odpowiedzi po otrzymaniu danych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6486,7 +6490,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-1037",
-"updated": "2026-12-20T09:13:13",
+"updated": "2027-01-02T10:10:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1037.pdf/99586cf7-8643-a577-a98d-aa4633db95dc?t=1790068364996",
 "pdf_pismo_nazwa": "Interpelacja+1037.pdf",
@@ -6503,11 +6507,12 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53, fuks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nże Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 026 -10- 0 5\r\nWEW/11849/2026/UD-|-WID-C\r\n\r\nODOODOODOOO\r\n\r\nPan\r\n\r\nU MIASTASTOŁŁ\r\nkać D DZIE\r\nWYDzi\r\nDLADZIELNICY BEMOWO\r\n\r\nu\r\n\r\nOESŁUG\r\n\r\nm.st. Warszawy\r\n\r\nGO WARSZAWY | 4 . „Mikołaj Ojrzanowski\r\nag jj 7 Ojanowka Radny Dzielnicy Bemowo\r\n\r\nPRZEWODNICZĄCY RADY za pośrednictwem\r\n\r\nWpłynęło | 2026 -10- 05 | -2-- |pzyguicy BEmowO M.ST. WARSZAW Przewodniczącego Rady\r\n\r\nDzielnicy Bemowo\r\n\r\nm.st. Warszawy\r\n\r\narosław Dąbrowski\r\n\r\n2026 -10\r\n\r\n12\r\nDotyczy: Interpelacji nr 1037 bać\r\n\r\nw odpowiedzi na interpelację nr 1037 w sprawie przebiegu drogi rowerowej i chodnika przy stacji\r\nkolejowej Jelonki Ulrychów na wiadukcie w ciągu ul Górczewskiej informuję, że została ona przekazana\r\ndo Biura Zarządzania Ruchem Drogowym w celu uzyskania informacji w przedmiotowej sprawie.\r\n\r\nPo otrzymaniu niezbędnych danych niezwłocznie udzielę Panu szczegółowej odpowiedzi.\r\n\r\nOsoba do kontaktu: Karolina Kaczyńska, e-mail: kkaczynskaQ©um.warszawa.pl, telefon: 22 44 37 653,\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-56681-77278-JBSGA-13.\r\n\r\nDo wiadomości:\r\n\r\n1. Wydział Organizacyjny Urzędu i Funduszy Europejskich dla Dzielnicy Bemowo\r\nm.st. Warszawy.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Górczewska"
+"rodzaj": "obiekt",
+"ulica": "Górczewska",
+"nazwa": "wiadukt przy stacji Jelonki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2ed27f5e94a3",
 "lokalizacje": [
 {
@@ -6515,7 +6520,7 @@
 "lat": 52.240179,
 "lon": 20.933356,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6529,7 +6534,10 @@
 "obszary": [
 "Bemowo",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca się z prośbą o analizę projektowanego przebiegu drogi dla rowerów i chodnika na wiadukcie przy stacji kolejowej Jelonki Ulrychów w ciągu ul. Górczewskiej. Zwraca uwagę na potencjalne punkty konfliktowe między pieszymi a rowerzystami oraz proponuje korektę przebiegu trasy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bemowo przekazał interpelację do Biura Zarządzania Ruchem Drogowym w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

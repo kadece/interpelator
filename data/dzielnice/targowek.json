@@ -5419,7 +5419,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "grupa-radnych-interpelacja-nr-782",
-"updated": "2026-12-20T09:07:43",
+"updated": "2027-01-02T10:09:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_782_wersja_dost%C4%99pna.pdf/44a2644c-9a65-0718-affd-74772382099c?t=1789459524533",
 "pdf_pismo_nazwa": "inter_nr_782_wersja_dostępna.pdf",
@@ -5436,55 +5436,26 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n%e Zastępczyni Burmistrza Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 22, 224438727\r\ntargowek.sekretariatQ©um.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 2 października 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.20.2026.PLA\r\n\r\nPaństwo\r\n\r\nMarta Borczyńska\r\n\r\nAndrzej Bittel\r\n\r\nRadni Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 782.\r\n\r\nSzanowni Państwo,\r\nzałączam pismo Ośrodka Pomocy Społecznej Dzielnicy Targówek m.st Warszawy — odpowiedź na\r\ninterpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntelefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nDorota Kozielska\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Targówek\r\n\r\n2 października 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "14"
+"rodzaj": "dzielnica",
+"nazwa": "Targówek"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f3291dcc9515",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Targówek"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radni Dzielnicy Targówek zwracają się z prośbą o przedstawienie statystyk dotyczących procedury Niebieskiej Karty w placówkach oświatowych na terenie dzielnicy. Interesuje ich liczba prowadzonych procedur, liczba objętych nimi uczniów i rodziców/opiekunów oraz zestawienie procedur wszczętych w latach 2023–2026 z podziałem na inicjatora, typ placówki i podmiot objęty procedurą.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Targówek przekazuje odpowiedź na interpelację do Ośrodka Pomocy Społecznej Dzielnicy Targówek, który prowadzi sprawę. Kontakt do Wydziału Organizacji i Kadr Dzielnicy Targówek udostępniono w odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5496,7 +5467,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "grupa-radnych-interpelacja-nr-781",
-"updated": "2026-12-20T09:07:52",
+"updated": "2027-01-02T10:09:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_781_wersja_dost%C4%99pna.pdf/56b4b694-92ea-c16d-be4d-823cf32a2a01?t=1789459524811",
 "pdf_pismo_nazwa": "inter_nr_781_wersja_dostępna.pdf",
@@ -5518,7 +5489,7 @@
 "numer": "3"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d8ec29d59d3d",
 "lokalizacje": [
 {
@@ -5526,7 +5497,7 @@
 "lat": 52.268673,
 "lon": 21.048258,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5538,7 +5509,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radni Dzielnicy zwracają się z prośbą o podjęcie działań w celu utrzymania zieleni przy ul. Węgrowskiej 3, w tym o wyjaśnienie, dlaczego od stycznia 2026 roku nie rozpisano przetargu na prace pielęgnacyjne. Zwracają uwagę na brak opinii dendrologicznej i ornitologicznej dotyczącej krzewów przy placu zabaw oraz konieczność przeprowadzenia kontroli bezpieczeństwa.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazał odpowiedź Zakładu Gospodarowania Nieruchomościami, który prowadzi sprawę. Kontakt do prowadzącego: Wydział Organizacji i Kadr dla Dzielnicy Targówek, telefon 22 443 87 42.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5550,7 +5524,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "grupa-radnych-interpelacja-nr-780",
-"updated": "2026-12-20T09:08:00",
+"updated": "2027-01-02T10:09:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_780_wersja_dost%C4%99pna.pdf/29abf29e-0915-3799-2d45-752368cf8db0?t=1789459525110",
 "pdf_pismo_nazwa": "inter_nr_780_wersja_dostępna.pdf",
@@ -5570,9 +5544,14 @@
 "rodzaj": "adres",
 "ulica": "Węgrowska",
 "numer": "3"
+},
+{
+"rodzaj": "adres",
+"ulica": "Węgrowska",
+"numer": "5"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "970f341e3ae2",
 "lokalizacje": [
 {
@@ -5580,7 +5559,14 @@
 "lat": 52.268673,
 "lon": 21.048258,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Węgrowska 5",
+"lat": 52.268993,
+"lon": 21.047524,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5592,7 +5578,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radna i radny dzielnicy zwracają się z prośbą o przeprowadzenie pilnej kontroli stanu technicznego placów zabaw przy ul. Węgrowskiej 3 i 5 oraz podjęcie działań doraźnych ze względu na zniszczone urządzenia, uszkodzone ogrodzenie, zaniedbany teren i zalegające śmieci, które stwarzają zagrożenie dla bezpieczeństwa dzieci.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie w tej sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5604,7 +5593,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "zielinski-norbert-interpelacja-nr-779",
-"updated": "2026-12-20T09:11:21",
+"updated": "2027-01-02T10:09:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_779_wersja_dost%C4%99pna.pdf/3e77e822-bee8-2349-72d9-ad67231dd0ec?t=1789392160605",
 "pdf_pismo_nazwa": "inter_nr_779_wersja_dostępna.pdf",
@@ -5621,19 +5610,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n(U\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\n\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 29 września 2026\r\nZnak sprawy: UD-X-WOK-OR.0003.17.2026.MSL\r\n\r\nPan\r\nNorbert Zieliński\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 779.\r\n\r\nSzanowny Panie,\r\nzlecono uporządkowanie zaśmieconego terenu przy ul. Tużyckiej.\r\n\r\nZałączam pismo Stołecznego Centrum Bezpieczeństwa Urzędu m.st. Warszawy — odpowiedź na\r\ninterpelację w zakresie zwiększenia patroli Straży Miejskiej lub Policji na ul. Tużyckiej.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nZałącznik:\r\n\r\n1. Pismo SCB z 21 września 2026 r. (znak sprawy: WEW/7814/2026/CB-WII-D1).",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Tużycka"
+"rodzaj": "skrzyzowanie",
+"ulica": "Tużycka",
+"ulica2": "Agatowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "06ddad12e95e",
 "lokalizacje": [
 {
-"nazwa": "Tużycka",
-"lat": 52.281527,
-"lon": 21.077563,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Tużycka / Agatowa",
+"lat": 52.281335,
+"lon": 21.077385,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5645,7 +5635,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o interwencję w sprawie zalegających śmieci na ul. Tużyckiej, w rejonie łącznika z ul. Agatową, oraz o zwiększenie patroli Straży Miejskiej lub Policji w piątki i soboty wieczorami.",
+"podsumowanie_odpowiedz": "Zlecono uporządkowanie zaśmieconego terenu. Do sprawy dołączono odpowiedź Stołecznego Centrum Bezpieczeństwa dotyczącą patroli.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5657,7 +5650,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-12",
 "slug": "szajkowski-bartosz-interpelacja-nr-778",
-"updated": "2026-12-20T09:11:38",
+"updated": "2027-01-02T10:09:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_778.pdf/f6225604-1c1f-4a20-2c21-f33373baa20c?t=1790594911786",
 "pdf_pismo_nazwa": "inter_nr_778.pdf",
@@ -5674,30 +5667,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 26 września 2026\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.15.2026.MSL\r\n\r\nPan\r\nBartosz Szajkowski\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 778.\r\n\r\nSzanowny Panie,\r\nzałączam pismo Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek m.st. Warszawy —\r\nodpowiedź na interpelację.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek, targowek.wokQum.warszawa.pl,\r\ntel.: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Miszewski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Targówek\r\n26 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Targówek"
+"rodzaj": "adres",
+"ulica": "św. Wincentego",
+"numer": "46"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b57b6a6aad43",
 "lokalizacje": [
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Targówek",
-"lat": 52.291178,
-"lon": 21.049301,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Świętego Wincentego 46",
+"lat": 52.272683,
+"lon": 21.043025,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5705,13 +5688,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
 "Targówek"
 ],
 "obszary": [
-"Śródmieście",
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Targówek zwraca się z prośbą o podjęcie działań w związku z pogarszającym się bezpieczeństwem przy ul. św. Wincentego 46. Mieszkańcy zgłaszają liczne akty wandalizmu, napaści oraz słabe oświetlenie terenu. Wnioskuje o sprawdzenie znajomości sytuacji przez administrację i Policję, objęcie terenu monitoringiem, przeprowadzenie wizji lokalnej, poprawę oświetlenia oraz konsultacje z organami porządkowymi.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Targówek przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie w tej sprawie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5723,7 +5707,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-29",
 "slug": "golec-grzegorz-interpelacja-nr-777",
-"updated": "2026-12-20T09:14:39",
+"updated": "2027-01-02T10:09:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_777_wersja_dost%C4%99pna.pdf/884efdaa-6bf6-7b59-9890-b826d8b9d7ac?t=1789380279663",
 "pdf_pismo_nazwa": "inter_nr_777_wersja_dostępna.pdf",
@@ -5741,30 +5725,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
+"ulica": "Rembielińska",
+"numer": "15"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8d4139d9efef",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
+"nazwa": "Rembielińska 15",
+"lat": 52.291005,
+"lon": 21.0277,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5776,7 +5749,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualny etap procedowania wniosku złożonego w grudniu 2025 roku przez Wspólnotę Mieszkaniową Rembielińska 15 dotyczącego dzierżawy terenu pod altanę na odpady segregowane oraz gabarytowe, a także o przyczyny opóźnienia i termin wydania decyzji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazuje sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie. Sprawę prowadzi Wydział Organizacji i Kadr dla Dzielnicy Targówek, kontakt: targowek.wok@um.warszawa.pl, tel. 22 443 87 42.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -14888,7 +14888,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-898",
-"updated": "2026-12-20T09:14:11",
+"updated": "2027-01-02T10:09:36+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+898+Radny+Jaros%C5%82aw+Lewandowski.pdf/71eb6d15-2fb8-9d49-9fa2-ce53497247f6?t=1789471462814",
 "pdf_pismo_nazwa": "Interpelacja+898+Radny+Jarosław+Lewandowski.pdf",
@@ -14905,41 +14905,20 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n%e Burmistrz Dzielnicy Wola Miasta Stołecznego Warszawy\r\nAleja „Solidarności” 90, 01-003 Warszawa, tel. 22 443 56 06\r\nwola.sekretariatQum.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 22 września 2026\r\n$Numer z rejestru pism wew\r\n\r\nPan Jarosław Lewandowski\r\nRadny Dzielnicy Wola\r\n\r\nm.st. Warszawy\r\n\r\nza pośrednictwem\r\n\r\nZespołu Obsługi Rady Dzielnicy\r\ni Inicjatyw Lokalnych wm.\r\n\r\nDotyczy: Interpelacji nr 898 z dnia 14.09.2026 r. (UD-XVII-ZORIL.0003.33.2026)\r\n\r\nw związku z ww. interpelacją informuję, że w tej sprawie zwrócono się o udzielenie odpowiedzi\r\ndo zarządcy terenu tj. Zarządu Zieleni m.st. Warszawy. Po uzyskaniu odpowiedzi zostanie Panu\r\nniezwłocznie przekazana.\r\n\r\nSprawę prowadzi: Aleksandra Nalepa-Łossan, analepaQum.warszawa.pl, telefon: 22 443 57 47,\r\nadres do korespondencji: Aleja „Solidarności” 90, 01-003 Warszawa,\r\nePUAP: UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nWojciech Lesiuk\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n22 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Obszarowa"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Siłownia Plenerowa"
+"ulica": "Skwer generała J. \"Jura\" Gorzechowskiego",
+"nazwa": "skwer generała J. \"Jura\" Gorzechowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3fdc3f0ff125",
 "lokalizacje": [
 {
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Obszarowa",
-"lat": 52.159453,
-"lon": 21.207625,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Siłownia Plenerowa",
-"lat": 52.276999,
-"lon": 20.917165,
+"nazwa": "Skwer gen. Jana Jura-Gorzechowskiego",
+"lat": 52.245491,
+"lon": 20.988019,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14947,11 +14926,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany"
+"Wola"
 ],
 "obszary": [
-"Bielany"
-]
+"Wola"
+],
+"podsumowanie_pismo": "Radny wnioskuje o ustawienie przenośnej publicznej toalety na skwerze generała J. \"Jura\" Gorzechowskiego, w okolicach placu zabaw i siłowni plenerowej, powołując się na wcześniejsze funkcjonowanie toalety w tej lokalizacji i zgłaszane przez użytkowników potrzeby.",
+"podsumowanie_odpowiedz": "Urząd odpowiedział, że sprawa została przekazana do Zarządu Zieleni m.st. Warszawy, a odpowiedź zostanie niezwłocznie przekazana radnemu po jej uzyskaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14963,7 +14945,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-15",
 "slug": "pruszczynska-agata-interpelacja-nr-897",
-"updated": "2026-12-20T09:11:45",
+"updated": "2027-01-02T10:09:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+897+Radna+Agata+Pruszczy%C5%84ska.pdf/ab778cf5-176e-1f2b-62de-7a71a1a3d5f3?t=1789471372095",
 "pdf_pismo_nazwa": "Interpelacja+897+Radna+Agata+Pruszczyńska.pdf",
@@ -14983,9 +14965,14 @@
 "rodzaj": "adres",
 "ulica": "Żytnia",
 "numer": "15"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Żytnia",
+"ulica2": "Okopowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6ede6cc3f805",
 "lokalizacje": [
 {
@@ -14993,7 +14980,14 @@
 "lat": 52.239736,
 "lon": 20.980808,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Żytnia / Okopowa",
+"lat": 52.239565,
+"lon": 20.977556,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15005,7 +14999,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o usunięcie złamanej gałęzi drzewa rosnącego przy ul. Żytniej 15, sugerując przeprowadzenie badań dendrologicznych ze względu na zagrożenie dla przechodniów.",
+"podsumowanie_odpowiedz": "Zastępca burmistrza poinformował, że sprawa została przekazana do Zarządu Zieleni m.st. Warszawy, a odpowiedź zostanie niezwłocznie przekazana radnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -15017,7 +15014,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-896",
-"updated": "2026-12-20T09:15:53",
+"updated": "2027-01-02T10:10:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Zapytanie+896+Radni+Karol+Jankowski%2C+Jaros%C5%82aw+Lewandowski.pdf/da9d8056-a765-5267-891c-89dda165b0e7?t=1789470863018",
 "pdf_pismo_nazwa": "Zapytanie+896+Radni+Karol+Jankowski,+Jarosław+Lewandowski.pdf",
@@ -15034,19 +15031,19 @@
 "tresc_odpowiedzi": "+\r\n\r\nGŁ\r\n\r\n%e Zastępca Burmistrza Dzielnicy Wola Miasta Stołecznego Warszawy\r\n\r\nAleja „Solidarności\" 90, 01-003 Warszawa, tel. 22 443 56 09\r\nwola.sekretariat3Q©um.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 28 września 2026\r\nUD-XVII-ZORIL.0003.31.2026\r\n\r\nPan\r\n\r\nKarol Jankowski\r\n\r\nRadny Dzielnicy Wola m.st. Warszawy\r\nPan\r\n\r\nJarosław Lewandowski\r\n\r\nRadny Dzielnicy Wola m.st. Warszawy\r\nza pośrednictwem\r\n\r\nZespołu Obsługi Rady Dzielnicy, Funduszy\r\nZewnętrznych i Inicjatyw Lokalnych\r\ndla Dzielnicy Wola\r\n\r\nw miejscu\r\n\r\nDotyczy: zapytania z 11 września 2026 r.\r\n\r\nW odpowiedzi na zapytanie z 11 września 2026 r. w sprawie możliwości wykupu przez najemców lokali\r\nmieszkalnych nr 17 i 26 w budynku przy ul. Batalionu AK „Parasol” 12 wyjaśniam, co następuje:\r\n\r\nW dniu 17 września 2026 r. uchwałą\"! Rada Miasta Stołecznego Warszawy przyjęła program\r\nmieszkaniowy na lata 2026-2032, który zakłada utrzymanie dotychczasowej polityki mieszkaniowej\r\nw zakresie sprzedaży miejskich lokali poprzez zachowanie odpowiedniej wielkości mieszkaniowego\r\nzasobu. Sprzedaż lokali prowadzona będzie w drodze przetargu, a przedmiotem zbycia pozostaną\r\nprzede wszystkim lokale niezamieszkałe.\r\n\r\nZ uwagi na ograniczony zasób mieszkaniowy oraz konieczność realizowania ustawowych zadań gminy,\r\nsprzedaż lokali na rzecz najemców nie jest prowadzona. Powyższe, bez wyjątku, dotyczy całego zasobu\r\nkomunalnego m.st. Warszawy, niezależnie od wcześniej prowadzonej sprzedaży oraz liczby lokali\r\nwykupionych w danym budynku. Zgodnie z ww. przepisami niski udział Miasta w nieruchomości nie\r\nmoże być uzasadnieniem sprzedaży.\r\n\r\nW związku z wyrokiem? Wojewódzkiego Sądu Administracyjnego w Warszawie oraz wyrokiem?\r\nNaczelnego Sądu Administracyjnego w Warszawie, w których stwierdzona została nieważność części\r\nprzepisów uchwały? regulujących m.in. zasady oraz wysokość bonifikaty udzielanej od ceny rynkowej\r\n\r\n1 Uchwała nr XLIII/1712/2026 Rady Miasta Stołecznego Warszawy z 17 września 2026 r. w sprawie\r\nWieloletniego Programu Gospodarowania Mieszkaniowym Zasobem m.st. Warszawy na lata 2026-\r\n2032, w tym Programu Mieszkaniowego m.st. Warszawy (Dz. Urz. Woj. Maz. z 2026 r., poz. 9224).\r\n\r\n2 Wyrok Wojewódzkiego Sądu Administracyjnego w Warszawie z dnia 18 września 2013 r., sygn. akt\r\n\r\nI Sa/Wa/60/13,\r\n\r\n3 Wyrok Naczelnego Sądu Administracyjnego w Warszawie z dnia 1/7 czerwca 2014 r., sygn. akt I OSK\r\n298/14, uzupełniony wyrokiem z dnia 20 stycznia 2015 r.,\r\n\r\n4 Uchwała nr XXIX/615/2011 Rady Miasta Stołecznego Warszawy z dnia 15 grudnia 2011 r. w sprawie\r\nzasad obrotu lokalami mieszkalnymi m.st. Warszawy.\r\n\n\nlokalu mieszkalnego w aktualnie obowiązujących przepisach brak jest uregulowań dotyczących\r\nbonifikaty.\r\n\r\nObecnie na terenie Dzielnicy Wola sprzedaż lokali mieszkalnych na rzecz najemców, w trybie\r\nbezprzetargowym nie jest prowadzona. Brak możliwości wykupu lokalu w żadnej mierze nie ogranicza\r\nprawa najemcy do zamieszkiwania w wynajmowanym lokalu.\r\n\r\nSprawę prowadzi: Natalia Górska, ngorskaQum.warszawa.pl, telefon: 22 443 59 60, adres do\r\nkorespondencji: Aleja „Solidarności” 90, 01-003 Warszawa, ADE: AE:PL-91593-27775-SARRD-35.\r\n\r\nZ wyrazami szacunku\r\n\r\nAdam Hać\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n28 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "adres",
+"ulica": "Batalionu Parasol"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a2e46ed768bb",
 "lokalizacje": [
 {
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Batalionu AK „Parasol”",
+"lat": 52.237602,
+"lon": 20.945574,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15058,7 +15055,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radni zwracają się z prośbą o przedstawienie informacji dotyczących możliwości wykupu przez najemców dwóch lokali mieszkalnych w budynku przy ul. Batalionu AK „Parasol” 12. Pytają o obecny status spraw, możliwość sprzedaży lokali na rzecz najemców, zastosowanie bonifikaty oraz kroki, jakie powinni podjąć mieszkańcy.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza wyjaśnia, że sprzedaż lokali na rzecz najemców nie jest prowadzona z uwagi na ograniczenia zasobu mieszkaniowego i konieczność realizacji ustawowych zadań gminy. Sprzedaż odbywa się wyłącznie w trybie przetargowym, a lokale niezamieszkałe stanowią priorytet. Obecnie brak jest uregulowań dotyczących bonifikaty. Brak możliwości wykupu nie ogranicza prawa do zamieszkiwania w lokalu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -15123,7 +15123,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-895",
-"updated": "2026-12-20T09:16:02",
+"updated": "2027-01-02T10:10:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+895+Radny+Jaros%C5%82aw+Lewandowski.pdf/1e117d22-3370-c7f8-146e-142a19538940?t=1789470743343",
 "pdf_pismo_nazwa": "Interpelacja+895+Radny+Jarosław+Lewandowski.pdf",
@@ -15143,9 +15143,13 @@
 "rodzaj": "adres",
 "ulica": "Leszno",
 "numer": "8"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Leszno"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "26ffaa536e59",
 "lokalizacje": [
 {
@@ -15153,7 +15157,14 @@
 "lat": 52.238863,
 "lon": 20.982915,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Leszno",
+"lat": 52.23786,
+"lon": 20.976898,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15165,7 +15176,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o wypielenie chwastów rosnących wzdłuż budynku przy ulicy Leszno 8/10, które szpecą otoczenie, zwłaszcza w kontekście niedawno przeprowadzonego remontu ulicy.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy przekazal sprawę do Zarządu Dróg Miejskich w Warszawie i zobowiazal sie do przekazania odpowiedzi radnemu po jej uzyskaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -15177,7 +15191,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-15",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-894",
-"updated": "2026-12-20T09:16:13",
+"updated": "2027-01-02T10:10:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/91493136/Interpelacja+894+Radny+Jaros%C5%82aw+Lewandowski.pdf/fd1cc9fc-993b-ef18-432a-af64136a7318?t=1789470437580",
 "pdf_pismo_nazwa": "Interpelacja+894+Radny+Jarosław+Lewandowski.pdf",
@@ -15197,9 +15211,14 @@
 "rodzaj": "skrzyzowanie",
 "ulica": "Okopowa",
 "ulica2": "Żytnia"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Żytnia",
+"nazwa": "przystanek tramwajowy Żytnia 02"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e88d81141447",
 "lokalizacje": [
 {
@@ -15207,7 +15226,14 @@
 "lat": 52.239872,
 "lon": 20.979381,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Żytnia 02",
+"lat": 52.239395,
+"lon": 20.977811,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15219,7 +15245,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o rekultywację trawnika przy skrzyżowaniu ulic Okopowej i Żytniej oraz jego ogrodzenie w celu ochrony przed zadeptywaniem.",
+"podsumowanie_odpowiedz": "Została przekazana do Zakładu Gospodarowania Nieruchomościami Wola do zajęcia stanowiska. Odpowiedź zostanie niezwłocznie przekazana autorowi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

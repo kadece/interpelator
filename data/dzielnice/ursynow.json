@@ -3122,7 +3122,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "bartosik-michal-interpelacja-nr-614",
-"updated": "2026-12-20T09:11:09",
+"updated": "2027-01-02T10:09:05+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/62544777/Interpelacja+nr+6140001.pdf/9caa920b-f43b-d8c0-e0ca-d6e9ed17e47a?t=1790758326569",
 "pdf_pismo_nazwa": "Interpelacja+nr+6140001.pdf",
@@ -3140,10 +3140,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Hilarego Koprowskiego"
+"ulica": "Koprowskiego"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Potok Służewiecki"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Ursynów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1d646e78ce94",
 "lokalizacje": [
 {
@@ -3151,11 +3159,15 @@
 "lat": 52.159172,
 "lon": 20.994424,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Potok Służewiecki"
+],
+"dzielnice_tekst": [
+"Ursynów"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -3163,7 +3175,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o pilne usunięcie uszkodzonego konaru przy Potoku Służewieckim w rejonie ul. Koprowskiego, który stanowi zagrożenie dla bezpieczeństwa. Prosi o wskazanie jednostki odpowiedzialnej za utrzymanie drzewa, termin usunięcia konaru oraz sposób zabezpieczenia terenu do czasu wykonania prac.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że teren nie jest własnością ani w zarządzie m.st. Warszawy, a do organu nie wpłynęło zgłoszenie dotyczące uszkodzenia. Pracownicy Wydziału Ochrony Środowiska zweryfikowali sprawę w terenie i stwierdzili, że usunięcie konaru wymaga zezwolenia wydanego na wniosek posiadacza nieruchomości oraz zgody właściciela. Brak podstaw formalno-prawnych do zajęcia się sprawą administracyjnie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
