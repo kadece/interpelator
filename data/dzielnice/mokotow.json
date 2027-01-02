@@ -3177,7 +3177,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-05",
 "slug": "mendelewska-sylwia-interpelacja-nr-461",
-"updated": "2026-12-20T10:13:39",
+"updated": "2027-01-02T10:29:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83918244/461+2026-08-26.pdf/3c483ba6-f13d-1c99-3a5c-466b1347aca0?t=1787745012975",
 "pdf_pismo_nazwa": "461+2026-08-26.pdf",
@@ -3194,58 +3194,34 @@
 "tresc_odpowiedzi": "sd\r\n\r\nZastępca Burmistrza Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n+ ul. Rakowiecka 25/27,02-517 Warszawa, tel. 22 443 64 05\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariat5Qum.worszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa, 8 września 2026\r\nWEW/2123/2026/UD-IV-WOŚ-B\r\n\r\nODOODYDOWOEWW\r\n\r\nPani\r\n\r\nSylwia Mendelewska\r\nRadna Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nDotyczy: interpelacji nr 461\r\nSzanowna Pani,\r\n\r\nodpowiedź na interpelację w sprawie dzików na terenie Osiedla Siekierki wymaga uzyskania\r\ndodatkowych informacji od podmiotu zewnętrznego.\r\n\r\nPo uzyskaniu informacji niezwłocznie przygotuję odpowiedź dotyczącą wskazanego\r\nw interpelacji zagadnienia.\r\n\r\nUrzad m. s. Warszawy\r\n\r\nRZĄD DZIELNICY MOKOTÓW\r\n\r\nZ wyrazami szacunku\r\n\r\nPiotr Sławiński\r\nZastępca Burmistrza\r\n\r\nao Urząd Dzielnicy Mokotów\r\nM/PŁYNĘŁO DNIA 8 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
+"rodzaj": "obszar",
+"nazwa": "Siekierki"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Bartycka"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Druga Strefa"
+"rodzaj": "ulica",
+"ulica": "Trasa Siekierkowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5c7a56051001",
 "lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Bartycka",
 "lat": 52.212784,
 "lon": 21.059342,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Druga Strefa",
-"lat": 52.186184,
-"lon": 21.005564,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Siekierkowska",
+"lat": 52.210194,
+"lon": 21.073816,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3257,7 +3233,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o plany Miasta dotyczące kompleksowej strategii postępowania z dzikami na terenach zurbanizowanych, w tym na Osiedlu Siekierki, uwzględniającej ochronę przyrody i bezpieczeństwo mieszkańców. Interesuje ją, jakie działania prewencyjne i techniczne będą podejmowane, aby ograniczyć pojawianie się dzików w bezpośrednim sąsiedztwie zabudowy i dróg.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że odpowiedź wymaga uzyskania dodatkowych informacji od podmiotu zewnętrznego i zostanie przekazana niezwłocznie po ich otrzymaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3269,7 +3248,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "mendelewska-sylwia-interpelacja-nr-460",
-"updated": "2026-12-20T10:14:01",
+"updated": "2027-01-02T10:29:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83918244/460+2026-08-26.pdf/72723f9b-c7ef-a2ce-0c11-9ebc8b7bd2a1?t=1787744459425",
 "pdf_pismo_nazwa": "460+2026-08-26.pdf",
@@ -3286,36 +3265,19 @@
 "tresc_odpowiedzi": "Ge\r\nBurmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 02. 22443 64 03\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatdum.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa, 11 września 2026\r\nWEW/3931/2026/UD-IV-WID-A\r\n\r\nKLIALBIETKKKENINNNAMWINAM |\r\nUr iw. vwyaiSZAWY\r\nURZĄD DZIELNICY MOKOTÓW\r\nWYDZIAŁ OBS: US! PADY DZIELNICY MOKOTÓW ,\r\np” 5 | Pani\r\nROB | Sylwia Mendelewska\r\n(, 2026 -03- 14 | Radna Dzielnicy Mokotów\r\n| m.st. Warszawy\r\n\r\nWPŁYNĘŁO DNIA\r\nLLAZ. ooo RONA l\r\nW sprawie: Interpelacja nr 460\r\n\r\nW odpowiedzi na Pani interpelację w sprawie budowy nowej szkoły na terenie Osiedla Siekierki\r\ninformuję:\r\n\r\nAd 1.\r\n\r\nDla nieruchomości oznaczonej jako:\r\n\r\n- działka ewid. nr 49/4 w obrębie 1-07-06, o powierzchni 1337 m”,\r\n- działka ewid. nr 51/6, w obrębie 1-07-06, o powierzchni 2141 mż,\r\n- dziatka ewid. nr 50/5, w obrębie 1-07-06, o powierzchni 1486 m2,\r\nprowadzone jest postępowanie o wywłaszczenie.\r\n\r\n02.02.2026 r. została wydana decyzja Nr 83/GM/2026 Starosty Warszawskiego Zachodniego\r\norzekająca o wywłaszczeniu na rzecz m.st. Warszawy ww. nieruchomości, ustaleniu odszkodowania za\r\nwywłaszczenie prawa własności nieruchomości. Od tej decyzji m.st. Warszawa złożyło odwołanie do\r\nWojewody Mazowieckiego.\r\n\r\n12.06.2026 r. została wydana decyzja Nr 2148/2026 Wojewody Mazowieckiego uchylająca zaskarżoną\r\ndecyzję Nr 83/GM/2026 Starosty Warszawskiego Zachodniego z 02.02.2026 r. i przekazująca sprawę\r\ndo ponownego rozpatrzenia organowi I instancji.\r\n\r\nDla potrzeb postępowania wywłaszczeniowego, 22.07.2026 r. Starosta Warszawski Zachodni wydał\r\npostanowienie nr 532/GM/2026, w którym zlecił wykonanie trzech operatów szacunkowych\r\n\r\nw terminie do 15.10.2026 r. Po sprawdzeniu i przyjęciu operatów zostaną one przekazane stronom\r\npostępowania.\r\n\r\nAd 2.\r\n\r\nW skład terenu przeznaczonego pod inwestycję wchodzą nieruchomości oznaczone jako działki\r\newidencyjne nr 49/4, 50/5, 51/6, część dziatek o nr 52, 53/5, 54 z obrębu 1-07-06. Miasto podjęło\r\nczynności by pozyskać prawa do dziatek 49/4, 50/5, 51/6, 53/5.\r\n\r\nDziałka ewidencyjna nr 53/5 z obrębu 1-07-06 została nabyta od osób fizycznych 23.09.2024 r.\r\n\r\nW odniesieniu do działek 49/4, 50/5, 51/6 toczy się postępowanie wywłaszczeniowe.\r\n\n\nW odniesieniu do działki nr 52 toczyło się postępowanie o zasiedzenie z wniosku osób fizycznych.\r\nPostanowieniem z 4.03.2026 r. sygn. akt XXVII Ca 3409/24 Sąd Okręgowego w Warszawie w sprawie\r\no zasiedzenie m.in. dziatki nr 52 z obrębu 1-07-06 oddalił apelację.\r\n\r\nAd3.\r\n\r\nM.st. Warszawa będzie mogło dysponować nieruchomościami stanowiącymi działki 49/4, 50/5, 51/6\r\nod dnia, w którym decyzja o ich wywłaszczeniu i ustaleniu odszkodowania stanie się prawomocna. Na\r\ndzień udzielania niniejszej odpowiedzi nie ma możliwości podania szczegółowych harmonogramów\r\ndalszych prac.\r\n\r\nAd4.\r\nNa dzień udzielenia odpowiedzi nie przeprowadzano analiz wpływu kolejnych inwestycji\r\nmieszkaniowych na terenie Siekierek na zapotrzebowanie na miejsca w szkołach podstawowych.\r\n\r\nAd 5.\r\nNa dzień udzielania niniejszej odpowiedzi, w związku z wyżej wymienionymi faktami, nie ma możliwości\r\npodania szczegółowego harmonogramu realizacji budowy nowej szkoły podstawowej na Siekierkach.\r\n\r\nRafał Miastowski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Mokotów\r\n11 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
+"rodzaj": "obszar",
+"nazwa": "Siekierki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d8cd938b1875",
 "lokalizacje": [
 {
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Siekierki",
+"lat": 52.210996,
+"lon": 21.077119,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3327,7 +3289,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o przedstawienie aktualnego stanu przygotowań do budowy nowej szkoły podstawowej na terenie Osiedla Siekierki, w związku z rosnącym zapotrzebowaniem na miejsca w placówkach oświatowych. Pyta o status postępowania odwoławczego dotyczącego decyzji o wywłaszczeniu nieruchomości, stan pozyskania gruntów oraz możliwość określenia harmonogramu dalszych prac.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że decyzja o wywłaszczeniu nieruchomości nr 83/GM/2026 z 2 lutego 2026 została uchylona przez Wojewodę Mazowieckiego 12 czerwca 2026 i przekazana do ponownego rozpatrzenia. Postępowanie wywłaszczeniowe dotyczy działek 49/4, 50/5 i 51/6, a działka 53/5 została nabyta. Nie określono harmonogramu realizacji inwestycji ze względu na brak prawomocności decyzji wywłaszczeniowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3339,7 +3304,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "mendelewska-sylwia-interpelacja-nr-459",
-"updated": "2026-12-20T10:14:25",
+"updated": "2027-01-02T10:29:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83918244/459+2026-08-26.pdf/503132eb-5da9-a945-1cd1-d74ec15c2544?t=1787743992281",
 "pdf_pismo_nazwa": "459+2026-08-26.pdf",
@@ -3358,9 +3323,24 @@
 {
 "rodzaj": "ulica",
 "ulica": "Antoniewska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Antoniewska",
+"ulica2": "Augustówka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Antoniewska",
+"ulica2": "Kaloryczna"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Antoniewska",
+"ulica2": "Wolicka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9e9919306c8b",
 "lokalizacje": [
 {
@@ -3368,7 +3348,21 @@
 "lat": 52.198779,
 "lon": 21.081148,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Antoniewska / Augustówka",
+"lat": 52.19463,
+"lon": 21.088241,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Antoniewska / Wolicka",
+"lat": 52.203277,
+"lon": 21.074724,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3380,7 +3374,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o powody zastosowania nowej nawierzchni asfaltowej jedynie na odcinku ul. Antoniewskiej od ul. Augustówka do ul. Kalorycznej, podczas gdy na odcinku od ul. Kalorycznej do ul. Wolickiej planowane jest jedynie odtworzenie istniejącej nawierzchni z trylinki. Zadaje pytania dotyczące analizy możliwości wykonania nowej nawierzchni na całej długości objętej inwestycjami oraz uwzględnienia przewidywanego wzrostu ruchu związanego z nowymi osiedlami.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów odpowiedź na interpelację zostanie udzielona w późniejszym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3392,7 +3389,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-11",
 "slug": "krzyzak-pitura-agnieszka-interpelacja-nr-458",
-"updated": "2026-12-20T10:14:56",
+"updated": "2027-01-02T10:29:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/89087902/458+2026-08-26.pdf/265bcdf4-46f7-2b91-e533-63b4663fafb5?t=1787743185588",
 "pdf_pismo_nazwa": "458+2026-08-26.pdf",
@@ -3409,66 +3406,63 @@
 "tresc_odpowiedzi": "sza\r\n\r\nBurmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n2 ul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 02. 22 443 64 03\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatQaum.worszawa.pl, um.warszawa.pl. mokotow.um.warszawa.pl\r\n\r\nWarszawa, 8 września 2026\r\nWEW/2287/2026/UD-IV-WOD-A\r\n\r\nDOO\r\n\r\nPani\r\n\r\nAgnieszka Krzyżak-Pitura\r\nRadna Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 458\r\n\r\nW odpowiedzi na interpelację z 26 sierpnia 2026 r. w sprawie uruchomienia autobusowej komunikacji\r\nzastępczej na odcinku metro Wilanowska-Wyścigi w związku z remontem torowiska tramwajowego,\r\ninformuję, że wystąpienie Pani Radnej zostało przesłane do Zarządu Transportu Miejskiego (dalej ZTM).\r\n\r\nZTM poinformował, że wyłączenie ruchu tramwajów pomiędzy stacją metra Wilanowska a pętlą\r\nWyścigi może być odczuwalne dla osób, które na co dzień korzystały z tramwajów na tym odcinku.\r\nKonieczność zmiany przyzwyczajeń komunikacyjnych, wydłużony czas oczekiwania na przesiadki czy\r\nwiększe obciążenie autobusów mogą powodować dyskomfort w codziennych podróżach. Dlatego,\r\nprzygotowując organizację komunikacji na czas remontu, ZTM starał się zapewnić możliwie najlepszą\r\nobsługę pasażerów przy jednoczesnym uwzględnieniu ograniczeń związanych z prowadzonymi pracami.\r\n\r\nZTM wyjaśnia, że funkcję komunikacji zastępczej za tramwaje linii 4 i 10 na omawianym odcinku pełnią\r\nautobusy kursujące ulicą Puławską w ramach podstawowego układu komunikacyjnego. Są to kursujące\r\nprzez cały tydzień linie 709, 727 i 739 oraz linie okresowe: 331 (w dni powszednie w godzinach\r\nszczytu) i 300 (w dniach, w których organizowane są wydarzenia na terenie Toru Służewiec).\r\n\r\nW godzinach szczytu autobusy na odcinku Metro Wilanowska-Wyścigi wykonują łącznie około\r\n20 kursów na godzinę w każdym kierunku. Oznacza to, że odjazdy odbywają się średnio co około\r\n3 minuty.\r\n\r\nDodatkowo, aby poprawić dostępność komunikacji autobusowej w czasie remontu, ZTM uruchomił\r\nprzystanki Niedźwiedzia 51 i 52. Dzięki temu, mimo wyłączenia ruchu tramwajowego, odległość\r\ndo najbliższych przystanków komunikacji miejskiej nie uległa istotnemu zwiększeniu.\r\n\r\nZTM zapewnia, że otrzymywane sygnały są dla nas ważnym źródłem informacji o funkcjonowaniu\r\nkomunikacji w okresie prowadzonych prac, dlatego na bieżąco obserwuje sytuację na ulicy Puławskiej\r\ni analizuje funkcjonowanie kursujących tam linii autobusowych.\r\n\r\nMając na uwadze przedstawione okoliczności, ZTM informuje, że obecny układ komunikacyjny\r\nzapewnia odpowiednią obsługę pasażerów w tym rejonie. Jednocześnie, jeśli prowadzone obserwacje\r\nwykażą potrzebę wprowadzenia zmian, ZTM podejmie odpowiednie działania w ramach posiadanych\r\nmożliwości organizacyjnych.\r\n\n\nZ wyrazami szacunku\r\n\r\nRafał Miastowski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Mokotów\r\n8 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Puławska"
 },
 {
-"rodzaj": "adres",
-"ulica": "Puławska",
-"numer": "257"
+"rodzaj": "ulica",
+"ulica": "Smyczkowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Niedźwiedzia"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Bacha"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Wołodyjowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7f2a925fdec7",
 "lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Marynarska 19a",
-"lat": 52.179318,
-"lon": 20.99563,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Puławska",
 "lat": 52.162995,
 "lon": 21.017579,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Puławska 257",
-"lat": 52.169288,
-"lon": 21.019244,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Smyczkowa",
+"lat": 52.171273,
+"lon": 21.015065,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Niedźwiedzia",
+"lat": 52.175978,
+"lon": 21.027771,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Jana Sebastiana Bacha",
+"lat": 52.168557,
+"lon": 21.026252,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wołodyjowskiego",
+"lat": 52.176836,
+"lon": 21.022919,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3476,11 +3470,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów"
+"Mokotów",
+"Ursynów"
 ],
 "obszary": [
-"Mokotów"
-]
+"Mokotów",
+"Ursynów"
+],
+"podsumowanie_pismo": "Radna wnioskuje o natychmiastowe uruchomienie niskopodłogowej linii autobusowej zastępczej na trasie Metro Wilanowska – Wyścigi w związku z remontem torowiska tramwajowego, z częstotliwością co 7 minut oraz wyznaczeniem czterech kluczowych przystanków tymczasowych. Prosi także o informację, czy Zarząd Dzielnicy został poinformowany o planowanym remoncie i harmonogramie oraz jakie kroki podjął w celu minimalizacji uciążliwości dla mieszkańców.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że interpelacja została przekazana do Zarządu Transportu Miejskiego (ZTM). ZTM wyjaśnia, że funkcję komunikacji zastępczej pełnią istniejące linie autobusowe 709, 727, 739 oraz okresowe 331 i 300, realizujące około 20 kursów na godzinę w każdym kierunku w godzinach szczytu. Dodatkowo uruchomiono przystanki Niedźwiedzia 51 i 52, a ZTM monitoruje sytuację i gotów jest wprowadzić zmiany w razie potrzeby.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -3492,7 +3491,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-09",
 "slug": "jaworowska-zofia-interpelacja-nr-457",
-"updated": "2026-12-20T10:15:44",
+"updated": "2027-01-02T10:29:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83796939/457+2026-08-26.pdf/09afff31-836d-af80-03a6-289a73db504d?t=1787741366256",
 "pdf_pismo_nazwa": "457+2026-08-26.pdf",
@@ -3510,18 +3509,20 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Skwer Ormiański"
+"ulica": "Rakowiecka",
+"numer": "25/27",
+"nazwa": "Punkt Biblioteczny na Skwerze Ormiańskim"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "af993fc7f604",
 "lokalizacje": [
 {
-"nazwa": "Skwer Ormiański",
-"lat": 52.183275,
-"lon": 21.065294,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Rakowiecka 25/27",
+"lat": 52.208556,
+"lon": 21.014586,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3533,7 +3534,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o możliwość montażu dodatkowych stojaków rowerowych przy Punkcie Bibliotecznym na Skwerze Ormiańskim, gdyż obecna liczba jest niewystarczająca, zwłaszcza podczas większych wydarzeń.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza poinformował, że wystąpiono do Zarządu Zieleni m.st. Warszawy z prośbą o udzielenie odpowiedzi na zadane pytanie, wskazując sprawę jako pilną. Odpowiedź zostanie udzielona po uzyskaniu informacji zwrotnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -3545,7 +3549,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "sosnowski-radoslaw-artur-zapytanie-nr-98",
-"updated": "2026-12-20T10:12:07",
+"updated": "2027-01-02T10:28:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/91254563/Z+98+2026-08-26.pdf/61e7f232-cbb6-1064-8d53-ccd46cd7fded?t=1787740504865",
 "pdf_pismo_nazwa": "Z+98+2026-08-26.pdf",
@@ -3560,61 +3564,19 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.77,
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n%e ul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 05\r\n\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\n\r\nmokotow.sekretariat5(QQum.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa, 8 września 2026\r\nWEW/2110/2026/UD-IV-WOŚ-B\r\n\r\nPan\r\n\r\nRadosław Sosnowski\r\nRadny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nDotyczy: Zapytania nr 98 dotyczącej zarośniętych zbiorników retencyjnych.\r\nSzanowny Panie,\r\n\r\ninformuję, że z uwagi na konieczność uzyskania dodatkowych informacji, wystąpiłem do Zarządu Dróg\r\nMiejskich m.st. Warszawy o udzielenie informacji w zakresie pytań zawartych w interpelacji.\r\n\r\nOdpowiedzi udzielę niezwłocznie po uzyskaniu informacji od Zarządu Dróg Miejskich m.st. Warszawy.\r\n\r\nOsoba do kontaktu: Kajetan Baran, k.baranQum.warszawa.pl, telefon: 22 443 63 68, adres do\r\nkorespondencji: ul. Marynarska 19A, 02-674 Warszawa, ePUAP: /UMSTWarszawa, SkrytkaESP, ADE:\r\nAE:PL-79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nPiotr Sławiński\r\n\r\nZastępca Burmistrza\r\nUrząd Dzielnicy Mokotów\r\n8 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nURZĄD DZIELNICY MOKOTÓW |\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY MOKOTÓW\r\n\r\n2026 -09- 08 | |",
-"lok_wzmianki": [
-{
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Rondo Legii Warszawa"
-}
-],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c174cd3ec034",
-"lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Mokotów"
-],
-"obszary": [
-"Mokotów"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny pyta o stan zarośniętych zbiorników retencyjnych na terenie dzielnicy i oczekuje informacji na ten temat.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że w celu udzielenia odpowiedzi wystąpiono do Zarządu Dróg Miejskich o niezbędne informacje i odpowiedź zostanie przekazana niezwłocznie po ich otrzymaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

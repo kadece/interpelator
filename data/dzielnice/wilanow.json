@@ -2342,7 +2342,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "grupa-radnych-interpelacja-nr-408",
-"updated": "2026-12-20T10:15:55",
+"updated": "2027-01-02T10:28:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+408.pdf/56c0f084-04c9-783c-62ae-c5dfef12374c?t=1787820506229",
 "pdf_pismo_nazwa": "Interpelacja+408.pdf",
@@ -2364,10 +2364,25 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Rosy"
+"ulica": "Rosa"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Prętowa",
+"ulica2": "Rosy"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Prętowa",
+"ulica2": "Bruzdowa"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Prętowa",
+"ulica2": "Calowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "187958dbf771",
 "lokalizacje": [
 {
@@ -2375,17 +2390,26 @@
 "lat": 52.137987,
 "lon": 21.139756,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Rosy",
-"lat": 52.142156,
-"lon": 21.131462,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Prętowa / Rosy",
+"lat": 52.137229,
+"lon": 21.137338,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Prętowa / Bruzdowa",
+"lat": 52.142895,
+"lon": 21.145059,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Rosa"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -2394,7 +2418,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radni wnioskują o ujęcie modernizacji ulic Prętowej i Rosy w Wieloletniej Prognozie Finansowej oraz na liście inwestycji priorytetowych. Proponują kompleksowe prace obejmujące nową nawierzchnię, chodniki, oświetlenie i infrastrukturę towarzyszącą, motywując to intensywnym rozwojem obszaru i wzrostem ruchu.",
+"podsumowanie_odpowiedz": "Sprawa skierowana do Zarządu Dróg Miejskich. Odpowiedź zostanie udzielona po uzyskaniu stanowiska tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

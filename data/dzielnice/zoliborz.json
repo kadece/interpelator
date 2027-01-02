@@ -3619,7 +3619,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "cichecka-joanna-interpelacja-nr-471",
-"updated": "2026-12-20T10:16:43",
+"updated": "2027-01-02T10:28:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+471.2026.pdf/8bee4b49-db97-d316-5916-11e03af87ca3?t=1788510337288",
 "pdf_pismo_nazwa": "interpelacja+nr+471.2026.pdf",
@@ -3637,7 +3637,7 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Aleksandry z Lubomirskich Potockiej"
+"ulica": "Potocka"
 },
 {
 "rodzaj": "skrzyzowanie",
@@ -3645,15 +3645,15 @@
 "ulica2": "Mścisławska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1a8641685ad6",
 "lokalizacje": [
 {
-"nazwa": "Aleksandry z Lubomirskich Potockiej",
-"lat": 52.153237,
-"lon": 21.071765,
+"nazwa": "Potocka",
+"lat": 52.274707,
+"lon": 20.980786,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [
@@ -3663,11 +3663,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wilanów"
+"Żoliborz"
 ],
 "obszary": [
-"Wilanów"
-]
+"Żoliborz"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Żoliborz zwraca się z prośbą o interwencję w sprawie spowolnienia ruchu na ul. Potockiej, na odcinku od ronda Gwiaździsta do skrzyżowania z ul. Mścisławską. Wnioskuje o określenie przybliżonego terminu realizacji progów zwalniających, które miały zostać wykonane rok temu.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich otrzymał interpelację do rozpatrzenia. Termin realizacji nie został określony.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

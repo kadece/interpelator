@@ -7831,7 +7831,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "grupa-radnych-interpelacja-nr-292",
-"updated": "2026-12-20T10:16:04",
+"updated": "2027-01-02T10:30:00+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+292-2026+%281%29.pdf/68a42fd0-2dbe-5df0-b6a0-fbfb4d50b46a?t=1787752115662",
 "pdf_pismo_nazwa": "interpelacja+292-2026+(1).pdf",
@@ -7851,9 +7851,15 @@
 {
 "rodzaj": "ulica",
 "ulica": "Arkuszowa"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Arkuszowa",
+"numer": "brak",
+"nazwa": "budowany Lidl"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2ff636f92e40",
 "lokalizacje": [
 {
@@ -7861,7 +7867,7 @@
 "lat": 52.284721,
 "lon": 20.895219,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7873,7 +7879,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnioskują o informacje dotyczące planowanych rozwiązań komunikacyjnych na ulicy Arkuszowej w związku z budową sklepu wielkopowierzchniowego Lidl.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał interpelację do Biura Zarządzania Ruchem Drogowym w celu uzyskania informacji i udzieli odpowiedzi po otrzymaniu niezbędnych danych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -17767,7 +17767,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-11",
 "slug": "pruszczynska-agata-interpelacja-nr-861",
-"updated": "2026-12-20T10:18:37",
+"updated": "2027-01-02T10:30:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/Zapytanie_861.pdf/da544c24-ef0c-ce02-25cb-7126ebcba6ee?t=1787646099328",
 "pdf_pismo_nazwa": "Zapytanie_861.pdf",
@@ -17782,16 +17782,28 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.85,
 "tresc_odpowiedzi": "+\r\n\r\nGŁ\r\n\r\n%e Zastępca Burmistrza Dzielnicy Wola Miasta Stołecznego Warszawy\r\n\r\nAleja „Solidarności\" 90, 01-003 Warszawa, tel. 22 443 56 09\r\nwola.sekretariat3Q©um.warszawa.pl, um.warszawa.pl, wola.um.warszawa.pl\r\n\r\nWarszawa, 9 września 2026\r\nWEW/1394/2026/UD-XVII-WRS-R\r\n\r\nPani Agata Pruszczyńska\r\n\r\nRadna Dzielnicy Wola m.st. Warszawy\r\n\r\nza pośrednictwem:\r\n\r\nZespołu Obsługi Rady i Inicjatyw Lokalnych\r\ndla Dzielnicy Wola\r\n\r\nW sprawie: zapytania Radnej Dzielnicy Wola w sprawie budynków Spółdzielni\r\nMieszkaniowych.\r\n\r\nSzanowna Pani,\r\n\r\nOdpowiadając na zapytanie z 24 sierpnia 2026 r., zarejestrowane pod nr 861/401/2026, w załączeniu\r\nprzekazuję zestawienie budynków należących do spółdzielni mieszkaniowych znajdujących się na\r\ngruntach, na których ustanowione jest prawo użytkowania wieczystego. Jeśli kolumna „Pierwsza\r\nopłata” jest pusta oznacza to, że w ramach danej umowy nie ustalono pierwszej opłaty z tytułu oddania\r\ngruntu w użytkownie wieczyste. Dodatkowo informuję, że Zakład Gospodarowania Nieruchomościami\r\nw Dzielnicy Wola m.st. Warszawy nie posiada zawartych umów dzierżaw na grunty stanowiące m.st.\r\nWarszawy pod budynkami spółdzielni mieszkaniowych, lecz obciąża ww. podmioty z tytułu\r\nbezumownego korzystania z ww. gruntów. W załączeniu przekazuję zestawienie nieruchomości\r\ngruntowych zabudowanych budynkiem lub fragmentem budynku, których dotyczą ww. naliczenia za\r\nbezumowne korzystanie.\r\n\r\nOsoba do kontaktu: Łukasz Rychłowski, IrychlowskiQum.warszawa.pl, telefon: 22-325-66-20, adres\r\ndo korespondencji: Al. „Solidarności” 90, 01-003 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP,\r\n\r\nADE: AE:PL-79408-50689-FDSVF-21.\r\nZ wyrazami szacunku\r\n\r\nAdam Hać\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Wola\r\n\r\n9 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\n\nZałączniki:\r\n\r\n1. Zestawienie budynków należących do spółdzielni mieszkaniowych znajdujących się na\r\ngruntach, na których ustanowione jest prawo użytkowania wieczystego.\r\n\r\n2. Zestawienie nieruchomości gruntowych zabudowanych budynkiem lub fragmentem budynku,\r\nktórych dotyczą naliczenia za bezumowne korzystanie.\r\n\r\n2/2",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e7a7e39ed663",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radna pyta o listę budynków należących do spółdzielni mieszkaniowych na Woli, które znajdują się na gruntach miasta, z podziałem na trzy kategorie: grunty nieuregulowane, użytkowanie wieczyste i dzierżawa. Prosi o przygotowanie tabel z adresami budynków, nazwami spółdzielni oraz dodatkowymi informacjami dotyczącymi opłat i umów.",
+"podsumowanie_odpowiedz": "Urząd przekazał zestawienie budynków na gruntach z użytkowaniem wieczystym oraz zestawienie nieruchomości z naliczeniami za bezumowne korzystanie. Informuje, że nie ma zawartych umów dzierżawy pod budynkami spółdzielni mieszkaniowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
