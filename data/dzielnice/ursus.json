@@ -11239,7 +11239,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "chmielewski-adam-interpelacja-nr-586",
-"updated": "2026-12-20T11:43:31",
+"updated": "2027-01-02T10:59:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/87014530/2026-07-21_586.pdf/8ff3924e-2752-2a81-a4e8-b956696f55ec?t=1785750917550",
 "pdf_pismo_nazwa": "2026-07-21_586.pdf",
@@ -11261,7 +11261,7 @@
 "ulica": "Warszawska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "70ef60258e5a",
 "lokalizacje": [
 {
@@ -11269,7 +11269,7 @@
 "lat": 52.19661,
 "lon": 20.866366,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -11281,7 +11281,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny pyta o zakres i wykonawcę przebudowy chodnika na ulicy Warszawskiej, na odcinku od ulicy Keniga w kierunku ulicy Orląt Lwowskich, oraz o powody wprowadzenia pasa zieleni uniemożliwiającego parkowanie, w kontekście wcześniejszych informacji o braku planów likwidacji miejsc postojowych w starych osiedlach Ursusa.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że prace prowadzi inwestor prywatny (spółka Atal SA) na podstawie umowy z art. 16 ustawy o drogach publicznych. Przebudowa, zgodna z zatwierdzonym projektem, obejmuje zagospodarowanie pasa zieleni w celu uporządkowania parkowania na chodniku. ZDM zaznacza, że ciągi piesze nie służą do parkowania samochodów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

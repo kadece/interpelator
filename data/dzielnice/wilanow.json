@@ -2805,7 +2805,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-27",
 "slug": "wlodarska-sek-urszula-interpelacja-nr-402",
-"updated": "2026-12-20T11:42:17",
+"updated": "2027-01-02T10:59:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+nr+402.pdf/f1b407f7-7a1f-cfbe-aa49-6ed82ab3b558?t=1784642592854",
 "pdf_pismo_nazwa": "Interpelacja+nr+402.pdf",
@@ -2822,71 +2822,33 @@
 "tresc_odpowiedzi": "Sde\r\n\r\n%e Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22 443 50 03, faks 22 443 50 04\r\nwilanow.sekretariatQum.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 34 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-XV-WOR.0003.79.2026.RGO\r\n(3.MMA.UD-XV-WIR)\r\n\r\nPani\r\nUrszuła Włodarska-Sęk\r\nRadna Dzielnicy Wilanów m.st Warszawy\r\n\r\nDotyczy: Interpelacji nr 402\r\n\r\nw załączeniu przekazuję odpowiedź Zarządu Transportu Miejskiego na interpelację nr 402 przekazaną\r\ndo Urzędu Dzielnicy Wilanów w dniu 21 lipca 2026 r.\r\n\r\nk\r\npoz PONAŻECOHML 2\r\nEPCA guRMISTRZA\r\n\r\ns 0 edi ÓW\r\nDZIE 1\r\n\r\nM.STA\r\n\r\nMarek KwiatkóW ski\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndta DZIELNICY WILANÓW\r\n\r\n2 7 -08- 2026\r\n\r\nWPŁYNĘŁO\r\n| R -ZPE\r\n\r\nZałącznik:\r\nPismo Zarządu Transportu Miejskiego znak: OKP.054.142.2026.IKR z 18 sierpnia 2026 r.\r\n\n\nWĄ\r\n\r\nZarząd Transportu Miejskiego\r\n\r\nDział Kontaktu z Pasdżerem\r\n\r\nul Grochowska 316/320,03-839 Warszawa\r\n\r\n25 ZA\r\ntel.22 278 4% 01,22 2784903\r\n\r\ne GW, Urzad m.st. Waroz8W\r\ni ooo WYDZIAŁ ©SSEUGI MIESZKANGÓW\r\ndia Dzielnicy Wilanów\r\n\r\nw 18 -08- 2026 6) Warszawa, 2026-08-18\r\nOKP.054.142.2026.IKR 4 KANCELARIA\r\n\r\nPan\r\n\r\nArtur Buczyński\r\nZastępca Burmistrza\r\nDzielnicy Wilanów\r\nuł. F. Klimczaka 2\r\n02-797 Warszawa\r\n\r\nDotyczy: interpelacjj nr 402 radnej Urszuli Włodarskiej-Sęk, przekazanej pismem\r\nUD-XV-WOR.0003.79.2026.RGO\r\n\r\nSzanowny Panie Burmistrzu,\r\n\r\nw odpowiedzi na interpelację bardzo dziękujemy Pani Radnej za zainteresowanie oraz troskę\r\no komfort pasażerów. Zdajemy sobie sprawę z tego jak istotne jest zapewnienie go nie tylko\r\nw trakcie podróży ale również podczas oczekiwania na przystankach Warszawskiego\r\nTransportu Publicznego. Dlatego wniosek przekazany w interpełacji uważamy za zasadny.\r\nMontaż ławek na przystankach Gąsek 01 i 02 zaplanowaliśmy na wtorek 18.08 br.\r\n\r\nZ poważaniem\r\n\r\nRenata WIŚNIEWSKA\r\n\r\nDyrektor Pionu Administracyjno-\r\nOrganizacyjnego\r\n\r\n2026-08-18\r\n\r\nDo wiadomości:\r\n- ZTM: PPI\r\n\r\nLINII\r\n\r\n92/1869/0A-WOM-AX-GN\r\n\r\nN\r\n=\r\nN\r\nij\r\na)\r\n©\r\n1\r\na\r\n0\r\nŚ\r\nw\r\nZ\r\nO:\r\nź\r\n8\r\n3\r\njed\r\no\r\npa",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "4"
-},
-{
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "2"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Aleja Wilanowska"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "21"
+"rodzaj": "obiekt",
+"ulica": "Gąski",
+"numer": "01",
+"nazwa": "przystanek autobusowy Gąski 01"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wilanów"
+"ulica": "Gąski",
+"numer": "02",
+"nazwa": "przystanek autobusowy Gąski 02"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "626c5ad81da9",
-"lokalizacje": [
-{
-"nazwa": "Franciszka Klimczaka 4",
-"lat": 52.164505,
-"lon": 21.081641,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Franciszka Klimczaka 2",
-"lat": 52.164609,
-"lon": 21.082653,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Wilanowska",
-"lat": 52.174892,
-"lon": 21.044947,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: przystanek autobusowy Gąski 01",
+"nieznany obiekt: przystanek autobusowy Gąski 02"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Wilanów"
-],
-"obszary": [
-"Wilanów"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o zamontowanie ławek dla podróżnych na przystankach autobusowych Gąsek01 i Gąsek02, wskazując na brak miejsc siedzących i utrudnienia dla osób o ograniczonej mobilności.",
+"podsumowanie_odpowiedz": "Zarząd Transportu Miejskiego poinformował o zaplanowaniu montażu ławek na obu przystankach na 18 sierpnia 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

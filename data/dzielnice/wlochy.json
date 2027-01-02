@@ -5468,7 +5468,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-29",
 "slug": "hausman-michal-interpelacja-nr-426",
-"updated": "2026-12-20T11:47:34",
+"updated": "2027-01-02T11:00:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+426.pdf/27068859-bb2f-d118-0951-eec889e47a77?t=1784726896035",
 "pdf_pismo_nazwa": "BIP+426.pdf",
@@ -5486,14 +5486,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Raków"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Rakowiec"
+"ulica": "Raków",
+"nazwa": "przystanek kolejowy Warszawa Raków"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d399d2f6625b",
 "lokalizacje": [
 {
@@ -5501,14 +5498,7 @@
 "lat": 52.194481,
 "lon": 20.935848,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Rakowiec",
-"lat": 52.196785,
-"lon": 20.966182,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5516,13 +5506,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
 "Włochy"
 ],
 "obszary": [
-"Ochota",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przyczyny ogłoszenia nowego przetargu na dokumentację projektowo-kosztorysową dla inwestycji \"Zwiększenie bezpieczeństwa i dostępności przystanku kolejowego Warszawa Raków\", status zabezpieczenia środków finansowych oraz orientacyjny termin rozpoczęcia i zakończenia prac budowlanych.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi w przekazanej dokumentacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

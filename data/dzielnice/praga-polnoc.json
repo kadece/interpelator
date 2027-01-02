@@ -14339,7 +14339,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-04",
 "slug": "ciepienko-kamil-interpelacja-nr-200",
-"updated": "2026-12-20T11:39:40",
+"updated": "2027-01-02T10:58:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2817%29.pdf/8cc761c2-2084-30b5-d632-083b551b855e?t=1784807284799",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(17).pdf",
@@ -14357,56 +14357,26 @@
 "tresc_odpowiedzi": "w związku z Pana interpelacją w sprawie danych dotyczących pomocy mieszkaniowej i remontu lokali mieszkalnych w latach 2006-2026 w Dzielnicy Praga-Północ, uprzejmie informuję, że Pani Bożena Salich - Dyrektor Zakładu Gospodarowania Nieruchomościami w Dzielnicy Praga-Północ m.st. Warszawy przekazała informację, że w ostatnich 10 latach (2016 - 2025) wyremontowano i oddano do użytku 3009 lokali.\nIlość wyremontowanych lokali w poszczególnych latach przedstawia poniższe zestawienie tabelaryczne.\nRok\nIlość wyremontowanych lokali\n2016\n305\n2017\n319\n2018\n530\n2019\n334\n2020\n238\n2021\n152\n2022\n294\n2023\n282\n2024\n282\n2025\n273\nJednocześnie, z informacji otrzymanych z Zakładu Gospodarowania Nieruchomościami w Dzielnicy Praga-Północ wynika, że w 2026 roku zostało wyremontowanych oraz znajduje się w trakcie remontu łącznie 201 lokali.\nPonadto informuję, że Wydziału Zasobów Lokalowych przekazał, że obecnie w Rejestrze gospodarstw domowych oczekujących na pomoc mieszkaniową umieszczono 118 gospodarstw domowych, w tym 21 to gospodarstwa pięcio i więcej osobowe.\nOdnośnie danych dotyczących liczby zasiedlonych mieszkań dla rodzin pięciu i więcej osób w latach 2006 -2026 uprzejmie informuję, że Wydział Zasobów Lokalowych tut. Urzędu dysponuje danymi liczby spraw zakwalifikowanych i zrealizowanych (wydano skierowania, a nie zasiedlono) w latach 2021-2025, które przedstawiają się następująco:\n2021\tr. - zrealizowano 20 spraw gospodarstw pięcio i wieloosobowych,\n2022\tr. - zrealizowano 14 spraw gospodarstw pięcio i wieloosobowych,\n2023\tr. - zrealizowano 8 spraw gospodarstw pięcio i wieloosobowych,\n2024\tr. - zrealizowano 22 spraw3 gospodarstw pięcio i wieloosobowych,\n2025\tr. - zrealizowano 13 spraw gospodarstw pięcio i wieloosobowych\nna dzień 30.06.2026 r. - zrealizowano 3 sprawy gospodarstw pięcio i wieloosobowych.\nZ uwagi na zmianę systemu elektronicznego obsługującego sprawy mieszkaniowe obecnie nie ma możliwości pozyskania ww. danych za poprzednie lata.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Praga"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e57ab2f6d631",
-"lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Praga",
-"lat": 52.255154,
-"lon": 21.034191,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Praga-Północ",
-"Wawer"
+"dzielnice_tekst": [
+"Praga-Północ"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o liczbę mieszkań wyremontowanych, oddanych do użytku i zasiedlonych dla rodzin co najmniej pięcioosobowych w ostatnich 10 latach (2006–2026) wraz z metrażem oraz o liczbę rodzin oczekujących na takie lokale na Pradze-Północ.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Praga-Północ przekazał, że w latach 2016–2025 wyremontowano i oddano do użytku 3009 lokali. W 2026 roku trwa remont 201 lokali. Obecnie w Rejestrze gospodarstw domowych oczekujących na pomoc mieszkaniową umieszczono 118 gospodarstw, w tym 21 pięcio- i wieloosobowych. Dane dotyczące zasiedlonych mieszkań dla rodzin pięcio- i wieloosobowych dostępne są jedynie za lata 2021–2026, zrealizowano odpowiednio: 20, 14, 8, 22, 13 i 3 sprawy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14418,7 +14388,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-30",
 "slug": "ciepienko-kamil-interpelacja-nr-199",
-"updated": "2026-12-20T11:39:49",
+"updated": "2027-01-02T10:58:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2818%29.pdf/50a1f4f4-ec39-ef99-dbc0-21ddd4380ab3?t=1784807525119",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(18).pdf",
@@ -14439,9 +14409,13 @@
 "rodzaj": "adres",
 "ulica": "Ratuszowa",
 "numer": "11"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Groszkowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1c54bb230b26",
 "lokalizacje": [
 {
@@ -14449,7 +14423,14 @@
 "lat": 52.257952,
 "lon": 21.031634,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Janusza Groszkowskiego",
+"lat": 52.258837,
+"lon": 21.032346,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14461,7 +14442,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny pyta o informacje dotyczące powstania obiektu przy ul. Ratuszowej 11, nie będącego zabytkowym budynkiem Instytutu Tele- i Radiotechnicznego, a 7-piętrowym biurowcem zlokalizowanym przy ul. Groszkowskiego.",
+"podsumowanie_odpowiedz": "Urząd informuje, że budynek to 10-kondygnacyjny obiekt (9 piętrowy) zaprojektowany przez Biuro Projektów Budownictwa Przemysłu Chemicznego „PROCHEM”. Znajduje się przy ul. Groszkowskiego, w sąsiedztwie parterowego budynku warsztatowego. Pozwolenie na budowę wydano 23 sierpnia 1966 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14687,7 +14671,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-30",
 "slug": "borowski-mariusz-interpelacja-nr-195",
-"updated": "2026-12-20T11:39:57",
+"updated": "2027-01-02T10:58:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2812%29.pdf/c8020809-94ae-12e1-23ac-89bf6b9c8253?t=1784806795562",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(12).pdf",
@@ -14705,22 +14689,51 @@
 "tresc_odpowiedzi": "W odpowiedzi na interpelację dotyczącą zapewnienia dostępności boiska Dzielnicowego Ośrodka Sportu i Rekreacji Dzielnicy Praga-Północ m.st. Warszawy przy ul. Kawęczyńskiej 44 dla uczniów Szkoły Podstawowej z Oddziałami Integracyjnymi nr 354 oraz Zespołu Szkół nr 40 im. Stefana Starzyńskiego informuję, że do Urzędu Dzielnicy Praga-Północ ani do Dzielnicowego Ośrodka Sportu i Rekreacji Dzielnicy Praga-Północ m.st. Warszawy nie wpłynęły dotychczas żadne wnioski ani zgłoszenia ze strony wskazanych placówek oświatowych dotyczące chęci korzystania z boiska w godzinach zajęć szkolnych.\nJednocześnie informuję, że Dzielnicowy Ośrodek Sportu i Rekreacji Dzielnicy Praga-Północ m.st. Warszawy jest otwarty na współpracę z placówkami oświatowymi. W przypadku zgłoszenia przez szkoły potrzeby korzystania z boiska istnieje możliwość jego wynajęcia na potrzeby prowadzenia zajęć sportowych, po wcześniejszym uzgodnieniu terminów oraz zgodnie z obowiązującymi zasadami rezerwacji obiektów sportowych. Warto również podkreślić, że Uchwałą Zarządu Dzielnicy placówkom oświatowym z terenu Dzielnicy Praga-Północ m.st. Warszawy przysługuje 50% zniżka w opłatach za wynajem obiektów DOSiR.",
 "lok_wzmianki": [
 {
+"rodzaj": "adres",
+"ulica": "Kawęczyńska",
+"numer": "44"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Dzielnicowy Ośrodek Sportu i Rekreacji"
+},
+{
 "rodzaj": "obiekt",
 "nazwa": "Szkoła Podstawowa z Oddziałami Integracyjnymi nr 354"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Zespół Szkół nr 40 im. Stefana Starzyńskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f4faa5c212e0",
 "lokalizacje": [
+{
+"nazwa": "Kawęczyńska 44",
+"lat": 52.258624,
+"lon": 21.061556,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Szkoła Podstawowa z Oddziałami Integracyjnymi nr 354",
 "lat": 52.259353,
 "lon": 21.057392,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Zespół Szkół nr 40",
+"lat": 52.257874,
+"lon": 21.06076,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Dzielnicowy Ośrodek Sportu i Rekreacji"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -14729,7 +14742,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ wnioskuje o zapewnienie dostępności boiska Dzielnicowego Ośrodka Sportu i Rekreacji przy ulicy Kawęczyńskiej 44 dla uczniów Szkoły Podstawowej z Oddziałami Integracyjnymi nr 354 oraz Zespołu Szkół nr 40, wskazując na brak wykorzystania obiektu w godzinach zajęć szkolnych i bliskie położenie placówek.",
+"podsumowanie_odpowiedz": "Urzęd Dzielnicy Praga-Północ informuje, że nie wpłynęły wnioski z placówek oświatowych o korzystanie z boiska w godzinach szkolnych. Obiekt jest dostępny do wynajęcia na zajęcia sportowe po wcześniejszym uzgodnieniu terminów i z 50% zniżką dla szkół z terenu dzielnicy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14741,7 +14757,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "borowski-mariusz-interpelacja-nr-194",
-"updated": "2026-12-20T11:40:08",
+"updated": "2027-01-02T10:58:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2811%29.pdf/b6587c28-525e-ee31-2c65-4acd70c5a989?t=1784806609707",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(11).pdf",
@@ -14759,11 +14775,6 @@
 "tresc_odpowiedzi": "W odpowiedzi na Pana interpelację dotyczącą utworzenia chodników w miejscu dotychczasowych wydeptanych ścieżek na działkach ewidencyjnych nr:\n-\t2/2 z obrębu 4-14-04 - fragment od strony ulicy Białostockiej prowadzący w kierunku ulicy Radzymińskiej (przedstawiony na zdjęciu nr 1),\n-\t31/1 z obrębu 4-14-04 - odcinek od strony ulicy Siedleckiej prowadzący w kierunku ulicy Łochowskiej (przedstawiony na zdjęciu nr 2),\nuprzejmie informujemy, że w bieżącym budżecie nie zabezpieczono środków finansowych na realizację wyżej wymienionych zadań.\nOdnośnie ścieżki przedstawionej na zdjęciu nr 1 należy wskazać, że wykonanie ciągu pieszego łączącego ulicę Białostocką z ulicą Radzymińską nie jest możliwe do zrealizowania wyłącznie na działce nr 2/2. Część wydeptanego przejścia przebiega bowiem przez działkę nr 3 z obrębu 4-14-04. Teren ten stanowi grunt oznaczony symbolem B (teren mieszkaniowy), który znajduje się w zarządzie Zakładu Gospodarowania Nieruchomościami w Dzielnicy Praga-Północ m.st. Warszawy.\nW kwestii modernizacji dotychczasowego chodnika zlokalizowanego na działce nr 33 z obrębu 4-14- 04 również informujemy o braku dostępnych środków w budżecie. Niemniej jednak, mając na uwadze poprawę bezpieczeństwa pieszych oraz mieszkańców, zlecimy likwidację bariery architektonicznej w postaci wysokiego progu przedstawionego na zdjęciu nr 3.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
 "rodzaj": "ulica",
 "ulica": "Białostocka"
 },
@@ -14777,51 +14788,55 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Jana Lechonia"
+"ulica": "Łochowska"
+},
+{
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "aae320ddfb21",
 "lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Białostocka",
 "lat": 52.25581,
 "lon": 21.042077,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Radzymińska",
 "lat": 52.278171,
 "lon": 21.067818,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Siedlecka",
 "lat": 52.258517,
 "lon": 21.056861,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Praga-Północ"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ"
+"Praga-Północ",
+"Targówek"
 ],
 "obszary": [
-"Praga-Północ"
-]
+"Praga-Północ",
+"Targówek"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ wnioskuje o utworzenie chodników w miejscach wydeptanych ścieżek na trzech działkach: nr 2/2 (od ul. Białostockiej w kierunku ul. Radzymińskiej), nr 31/1 (od ul. Siedleckiej w kierunku ul. Łochowskiej) oraz modernizację chodnika na działce nr 33 (likwidacja bariery architektonicznej w postaci wysokiego progu).",
+"podsumowanie_odpowiedz": "Urząd informuje o braku środków finansowych w bieżącym budżecie na realizację wnioskowanych zadań. Dodatkowo wskazano, że część ścieżki na działce nr 2/2 przebiega przez grunt w zarządzie ZGN Praga-Północ, co uniemożliwia samodzielną realizację. Zlecono natomiast likwidację bariery architektonicznej na działce nr 33.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14833,7 +14848,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "borowski-mariusz-interpelacja-nr-193",
-"updated": "2026-12-20T11:40:15",
+"updated": "2027-01-02T10:58:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2810%29.pdf/a5939ab9-e58b-2279-2d47-3358ca788c86?t=1784806508854",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(10).pdf",
@@ -14845,31 +14860,25 @@
 "tresc": "Radny Dzielnicy Praga-Północ\r\n\r\nDOO WELLE co Wpłynęło do Wydziału Obsługi\r\nRady dla Dzielnicy Praga-Północ\r\nMariusz Borowski 2 m.st. Warszawy\r\n23 -uł- 23753\r\nRada Dzielnicy Praga-Północ w dniu ae LEE, r.\r\n\r\nul. Kłopotowskiego 15\r\n\r\nWarszawa\r\nPraga-Północ\r\n\r\nW ramach wykonywania mandatu radnego przekładam INTERPELACJĘ w następującej sprawie:\r\n\r\nInterpelację kieruję do Burmistrza Dzielnicy Praga-Północ m.st. Warszawy:\r\n\r\nw imieniu mieszkanek oraz mieszkańców Pragi-Północ proszę o wprowadzenie zmiany w stałej\r\norganizacji ruchu drogowego polegającej na wprowadzeniu wyniesionego przejścia dla pieszych na ulicy\r\nGrodzieńskiej przed skrzyżowaniem z ulicą Kosmowskiej. Wyniesione przejście dla pieszych poprawi\r\nbezpieczeństwo uczestników ruchu drogowego w pobliżu zielonego skweru.\r\n\r\nZ góry dziękuję za udzieloną odpowiedź.\r\n\r\n2026-07-23 Praga Północ Górka\r\n\r\n(OLA JUJI\r\n\r\nUD-VII-WOR.0003.193.2026.RGO\r\n\r\nElektronicznie podpisany przez\r\n\r\nWarszawa, dnia 15.07.2026 r. Mariusz Borowski Mariusz Borowski\r\n\r\nData: 2026.07.15 19:38:21 +02'09'\r\n\r\nPo wypełnieniu interpelacji, należy ją przekazać do Wydziału Obsługi Rady dla Dzielnicy Praga-\r\nPółnoc m. st. Warszawy.\r\n\r\nZarejestrowano pod nr..........uooeeo eee oe ana noowe wzwodu aaa aaa wana awans\r\n\r\nPrzewodniczący Rady Dzielnicy Praga-PółnatanestOMACSZĄWYRADY\r\nDZIELNICY PRAGA-PÓŁNÓC M.ST. WARSZAWY\r\n\r\ndnia ....2.3.0-.2. saa. -\r\nPodpis Deca l.\r\naczia Dąbrowski\r\n\r\nOdpowiedź (w 2 egzemplarzach) na zgłoszoną interpelację powinna być udzielona\r\npisemnie nie później niż w terminie 14 dni od daty otrzymania*.\r\n\r\n* Art. 24 ust. 6 ustawy z dnia 8 marca 1990r. o samorządzie gminnym (Dz.U.2019.506 j.t.)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Pasaż Stefanii Grodzieńskiej"
+"rodzaj": "skrzyzowanie",
+"ulica": "Grodzieńska",
+"ulica2": "Kosmowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7ebf3f204072",
-"lokalizacje": [
-{
-"nazwa": "Pasaż Stefanii Grodzieńskiej",
-"lat": 52.209763,
-"lon": 21.022357,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Grodzieńska / Kosmowska"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Mokotów"
-],
-"obszary": [
-"Mokotów"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ wnioskuje o wprowadzenie wyniesionego przejścia dla pieszych na ulicy Grodzieńskiej przed skrzyżowaniem z ulicą Kosmowską w celu poprawy bezpieczeństwa uczestników ruchu drogowego.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -14881,7 +14890,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-07",
 "slug": "borowski-mariusz-interpelacja-nr-192",
-"updated": "2026-12-20T11:40:22",
+"updated": "2027-01-02T10:58:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%289%29.pdf/e568dc65-b96f-dcab-fcf8-20e973d609da?t=1784806382968",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(9).pdf",
@@ -14901,9 +14910,23 @@
 {
 "rodzaj": "ulica",
 "ulica": "Kijowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Podlaska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Korsaka",
+"ulica2": "Aleje Tysiąclecia"
+},
+{
+"rodzaj": "adres",
+"ulica": "Kijowska",
+"numer": "11"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0e2e41e81089",
 "lokalizacje": [
 {
@@ -14911,10 +14934,20 @@
 "lat": 52.254792,
 "lon": 21.056103,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kijowska 11",
+"lat": 52.253445,
+"lon": 21.049503,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznana ulica (spoza Warszawy?): Podlaska",
+"brak skrzyżowania Tadeusza Korsaka / Aleje Tysiąclecia"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -14923,7 +14956,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ wnioskuje o zainstalowanie gumowych i nakręcanych progów zwalniających na łączniku pomiędzy ulicami Korsaka i Aleją Tysiąclecia (ulica Podlaska), podobnie jak na ulicy Kijowskiej, w celu poprawy bezpieczeństwa uczestników ruchu drogowego bez utraty miejsc parkingowych.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Praga-Północ informuje, że Urząd wystąpi o opinię do Biura Zarządzania Ruchem Drogowym w celu potwierdzenia zasadności wprowadzenia proponowanej zmiany w organizacji ruchu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

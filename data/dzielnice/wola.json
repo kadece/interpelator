@@ -21497,7 +21497,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "makowiecka-dorota-agata-interpelacja-nr-807",
-"updated": "2026-12-20T11:42:49",
+"updated": "2027-01-02T10:58:56+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+807.pdf/1d99bc7b-aaff-8a30-6d67-9fdaf5b70e3e?t=1784638520674",
 "pdf_pismo_nazwa": "interpelacja+807.pdf",
@@ -21521,7 +21521,7 @@
 "ulica": "Towarowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b71b12d48c21",
 "lokalizacje": [
 {
@@ -21529,14 +21529,14 @@
 "lat": 52.24519,
 "lon": 20.97729,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Towarowa",
 "lat": 52.230038,
 "lon": 20.985133,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21548,7 +21548,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna pyta o przyczyny braku finansowania i działań mających na celu przywrócenie zdemontowanych ławek przy ul. Okopowej i ul. Towarowej, wskazując na brak koordynacji między jednostkami miejskimi oraz opóźnienia w realizacji zadania.",
+"podsumowanie_odpowiedz": "Zarząd Zieleni informuje, że nie uczestniczył w demontażu ławek ani nie podejmował decyzji o ich usunięciu. Po zgłoszeniu potrzeby przez Zarząd Dróg Miejskich, lokalizacje uwzględniono w planach umowy ramowej na montaż nowych ławek, jednak nie określono jeszcze terminu realizacji. ZZW nie przewiduje rozwiązań tymczasowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21560,7 +21563,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-806",
-"updated": "2026-12-20T11:43:04",
+"updated": "2027-01-02T10:59:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+806.pdf/f4433039-722a-2431-de77-b01df85ff201?t=1784638358581",
 "pdf_pismo_nazwa": "interpelacja+806.pdf",
@@ -21577,19 +21580,36 @@
 "tresc_odpowiedzi": "ul. Hoża 13a, 00-528 Warszawa\r\ntel. 22 277 42 00, mail: kontaktQzzw.waw.pl\r\nwww.zzw.waw.pl\r\n\r\n* Zarząd Zieleni m.st. Warszawy\r\n\r\nWarszawa, 2026-08-05\r\nZnak sprawy: DOW.054.79.2026\r\n\r\nBurmistrz Dzielnicy Wola m.st.\r\nWarszawy.\r\n\r\nDotyczy: odpowiedzi na interpelację Pana Jarosława Lewandowskiego.\r\nSzanowny Panie,\r\n\r\nobecnie trwa drugie pielenie rabat z krzewami, bylinami i mis drzew w dzielnicy Wola.\r\nWskazane miejsca zostaną opielone w ciągu najbliższych dni. Zgodnie z obowiązującą\r\numową dotyczącą utrzymania zieleni w pasach drogowych przewidziano wykonanie trzech\r\nzabiegów pielenia w sezonie wegetacyjnym (od marca do października). Przyjęty zakres\r\nprac wynika z wysokości środków finansowych przyznawanych naszej jednostce przez\r\nRadę Miasta Stołecznego Warszawy, a także z rozległości terenów pozostających w\r\nnaszym utrzymaniu.\r\n\r\nOsoba do kontaktu: Dominika Gayer-Bartosik, telefon: 22 277 42 90, adres do\r\nkorespondencji: ul. Hoża 13a, 00-528 Warszawa.\r\n\r\nz poważaniem\r\n\r\nMonika Gołębiewska-Kozakiewicz\r\nDyrektor Zarządu Zieleni m.st. Warszawy\r\n2026-08-05\r\n\r\n/podpisano elektronicznie/",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Żytnia"
+"rodzaj": "skrzyzowanie",
+"ulica": "Żytnia",
+"ulica2": "Młynarska"
+},
+{
+"rodzaj": "adres",
+"ulica": "Młynarska",
+"numer": "31"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Cmentarz Ewangelicko-Reformowany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8d1fbda706b0",
 "lokalizacje": [
 {
-"nazwa": "Żytnia",
-"lat": 52.239152,
-"lon": 20.97282,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Żytnia / Młynarska",
+"lat": 52.239099,
+"lon": 20.971235,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Cmentarz Ewangelicko-Reformowany",
+"lat": 52.240183,
+"lon": 20.972311,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21601,7 +21621,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o wycięcie chwastów przy skrzyżowaniu ulic Żytniej i Młynarskiej, w tym na chodnikach przed budynkiem przy ul. Młynarskiej 31 oraz pomiędzy murem cmentarza Ewangelicko-Reformowanego a jezdnią ul. Żytniej, ze względu na zarastanie chodnika, blokowanie stojaków rowerowych oraz potencjalne zagrożenie zdrowotne.",
+"podsumowanie_odpowiedz": "Zarząd Zieleni m.st. Warszawy informuje, że wskazane miejsca zostaną opielone w ciągu najbliższych dni w ramach drugiego pielenia rabat z krzewami, bylinami i mis drzew w dzielnicy Wola. Przewidziano trzy zabiegi pielenia w sezonie wegetacyjnym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21613,7 +21636,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "makowiecka-dorota-agata-interpelacja-nr-805",
-"updated": "2026-12-20T11:42:56",
+"updated": "2027-01-02T10:59:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+805.pdf/d4beac22-b965-fc4e-0dcb-1bcea87388e4?t=1784637807316",
 "pdf_pismo_nazwa": "interpelacja+805.pdf",
@@ -21629,30 +21652,20 @@
 "tresc_odpowiedzi": "Warszawa, 2026-08-07\nZnak sprawy: DOW.054.82.2026\nBurmistrz Dzielnicy Wola m.st. Warszawy\nDotyczy: interpelacji - ZORIL.0003.345.2026.FDO z dnia 21.07.2026 r. w kwestii zacienienia placu zabaw w Parku Powstańców Warszawy.\n Szanowny Panie,\nw odpowiedzi na Pani interpelację dotyczącą zapewnienia cienia na placu zabaw w Parku Powstańców Warszawy, uprzejmie przedstawiam szczegółowe wyjaśnienia Zarządu Zieleni m.st. Warszawy. W pełni podzielamy Pani zdanie i dostrzegamy opisywany problem. Zgadzamy się, że brak osłony generuje ryzyko termiczne dla zdrowia dzieci. Potrzebę tę widzą również mieszkańcy, czego dowodem jest wybór projektu w ramach Budżetu Obywatelskiego na rok 2025 pn. „Więcej cienia na placach zabaw” (nr C/OM/III/P4/193). Odnosząc się szczegółowo do pytań zawartych w interpelacji, przedstawiam poniższe odpowiedzi:\nOcena aktualnego stanu infrastruktury pod kątem bezpieczeństwa termicznego.\nPotwierdzamy, że w dni upalne urządzenia oraz piaskownica na placu zabaw w Parku Powstańców Warszawy ulegają nadmiernemu nasłonecznieniu. Plac zabaw wymaga doposażenia w elementy redukujące temperaturę podłoża i urządzeń.\nDotychczasowe analizy, konsultacje i działania urzędu.\nW celu realizacji projektu z Budżetu Obywatelskiego podjęto już wcześniej próbę montażu zacieniacza nad piaskownicą. Działania te zostały jednak wstrzymane Decyzją nr 14/WOL/Z/2025/S o sprzeciwie Wydziału Architektury i Budownictwa dla Dzielnicy Wola.\nMożliwe rozwiązania do wdrożenia (perspektywa krótko- i średnioterminowa).\nJedynym skutecznym i szybkim rozwiązaniem chroniącym dzieci jest montaż zacieniacza bezpośrednio nad istniejącą piaskownicą. Nie zmienia on przeznaczenia terenu ani funkcji placu zabaw.\nHarmonogram i koszty potencjalnych działań.\nŚrodki na ten cel są zabezpieczone w ramach wspomnianego Budżetu Obywatelskiego. Zarząd Zieleni m.st. Warszawy złożył do Wydziału Architektury i mBudownictwa ponowne zgłoszenie (formularz PB-2). Organ ma 21 dni na wydanie ewentualnego sprzeciwu. W przypadku jego braku, montaż zacieniacza nastąpi niezwłocznie po dopełnieniu procedur formalnych.\nGotowość do podjęcia działań.\nJesteśmy w pełni gotowi do natychmiastowego montażu zacieniacza. W nowym zgłoszeniu do WAiB powołaliśmy się na art. 35 ustawy o planowaniu i zagospodarowaniu przestrzennym oraz § 14 pkt 1 lokalnego planu miejscowego. Naszym zdaniem, przepisy te pozwalają na doposażanie obiektów w okresie przejściowym.\nOsoba do kontaktu: Elżbieta Czyżycka, eczyzycka@zzw.waw.pl, adres do korespondencji: ul. Hoża 13a, 00-528 Warszawa.\nz poważaniem\nMonika Gołębiewska-Kozakiewicz\nDyrektor Zarządu Zieleni m.st. Warszawy\n2026-08-07\n/podpisano elektronicznie/\n 2 / 2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
 "rodzaj": "obiekt",
+"ulica": "Powstańców Warszawy",
 "nazwa": "Park Powstańców Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "71e6cdf1d0d7",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Park Powstańców Warszawy",
 "lat": 52.226701,
 "lon": 20.937954,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21664,7 +21677,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o przedstawienie oceny stanu infrastruktury placu zabaw w Parku Powstańców Warszawy pod kątem bezpieczeństwa termicznego, informację o wcześniejszych analizach i konsultacjach dotyczących zacienienia oraz wskazanie możliwych rozwiązań, harmonogramu i kosztów działań.",
+"podsumowanie_odpowiedz": "Zarząd Zieleni m.st. Warszawy potwierdza problem nadmiernego nagrzewania placu zabaw i informuje, że środki na montaż zacieniacza nad piaskownicą są zabezpieczone w ramach Budżetu Obywatelskiego. Zgłoszenie do Wydziału Architektury i Budownictwa czeka na decyzję w terminie 21 dni, a w przypadku braku sprzeciwu montaż nastąpi niezwłocznie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21676,7 +21692,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-12",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-804",
-"updated": "2027-01-01T07:15:02",
+"updated": "2027-01-02T10:59:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+804.pdf/5e4d6c07-611d-84c8-c8a2-8f8783307860?t=1784637681110",
 "pdf_pismo_nazwa": "interpelacja+804.pdf",
@@ -21688,19 +21704,20 @@
 "tresc": "Interpelacja\r\n\r\nInterpelacja z dnia: 20.07.2026 20:40\r\nAutor: Jarosław LEWANDOWSKI\r\n\r\nW wyniku działalności związanej z wykonywaniem mandatu radnego przedkładam interpelację w następującej\r\nsprawie :\r\n\r\nUprzejmie proszę o wyznaczenie miejsc parkingowych i tym samym prawne uznanie nielegalnego parkingu\r\nznajdującego się na trawniku przy skrzyżowaniu ulic Żytniej i Młynarskiej.\r\n\r\nW tym miejscu od lat parkują całą dobę samochody mieszkańców oraz osób udających się na znajdujący się\r\ntuż obok cmentarz. Ze względu na ogólny deficyt w najbliższej okolicy miejsc do parkowania pojazdów proszę o\r\nrozważenie zrobienia tam większej niż obecnie i zalegalizowanej powierzchni parkingowej.\r\n\r\nZ poważaniem\r\n\r\n21.07.2026 | Wygenerowano za pomocą app.esesja.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Żytnia"
+"rodzaj": "skrzyzowanie",
+"ulica": "Żytnia",
+"ulica2": "Młynarska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "dd567d471aec",
 "lokalizacje": [
 {
-"nazwa": "Żytnia",
-"lat": 52.239152,
-"lon": 20.97282,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Żytnia / Młynarska",
+"lat": 52.239099,
+"lon": 20.971235,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21714,7 +21731,10 @@
 "Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny wnioskuje o wyznaczenie miejsc parkingowych i uznanie nielegalnego parkingu na trawniku przy skrzyżowaniu ulic Żytniej i Młynarskiej, proponując zwiększenie powierzchni parkingowej ze względu na deficyt miejsc w okolicy.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21726,7 +21746,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-12",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-803",
-"updated": "2026-12-20T11:47:09",
+"updated": "2027-01-02T10:59:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+803.pdf/63600a2c-e39a-c594-801a-a2b3aaddff60?t=1784637629073",
 "pdf_pismo_nazwa": "interpelacja+803.pdf",
@@ -21740,16 +21760,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.77,
 "tresc_odpowiedzi": "Warszawa,  3  sierpnia 2026 r.\nZnak sprawy: UD-XVI-ZORIL.0003.343.2026.FDO\nWpłynęło do ZORIL 06.08.2026\nPan\nKrzysztof Strzałkowski\nBurmistrz Dzielnicy Wola\nm.st. Warszawy\nal. Solidarności 90\n01-003 Warszawa\nDotyczy: odpowiedzi na interpelację 15/2026 z dnia 18 lipca 2026 r. Radnego Dzielnicy Wola m.st. Warszawy Pana Mateusza Kulińskiego.\nw nawiązaniu do interpelacji nr 15/2026 z dnia 18 lipca 2026 r. autorstwa Radnego Dzielnicy Wola m.st. Warszawy Pana Mateusza Kulińskiego, przekazanej pismem do Stołecznego Centrum Bezpieczeństwa dnia 23 lipca 2026 r. informuję, że obiekty zbiorowej ochrony będą oznaczone zgodnie z art. 105 ustawy z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (dalej jako ustawa) w momencie kiedy będą spełniać warunki techniczne określone w ustawie oraz zostaną uznane przez Prezydenta m.st. Warszawy za budowlę ochronną.\nPonadto informuję, że budowle ochronne udostępniane są ludności cywilnej na polecenie organu ochrony ludności w przypadku przewidywanego wystąpienia klęski żywiołowej, wprowadzenia stanu nadzwyczajnego oraz w czasie wojny.\nOznaczenie miejsc doraźnego schronienia w związku z treścią art. 106 ustawy, będzie następować po wprowadzeniu stanu nadzwyczajnego lub w czasie wojny.\nOdpowiedzi na pozostałe pytania zostały zawarte w piśmie dotyczącym interpelacji nr 14/2026.\nOsoby do kontaktu: Mateusz Krawczyk, mateusz.krawczyk@um.warszawa.pl, telefon: 22 443 11 15, oraz Bartłomiej Wancerz, bwancerz@um.warszawa.pl, telefon: 22 443 11 82, adres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZastępca Dyrektora\nStołecznego Centrum Bezpieczeństwa\n\nRafał Zaniewski",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a86770888cb9",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Wola pyta o aktualny wykaz obiektów zbiorowej ochrony na terenie dzielnicy, ich oznakowanie zgodnie z obowiązującymi przepisami oraz terminy realizacji wymogów prawnych dotyczących oznakowania.",
+"podsumowanie_odpowiedz": "Oznakowanie obiektów zbiorowej ochrony nastąpi po uznaniu ich przez Prezydenta m.st. Warszawy za budowle ochronne i spełnieniu warunków technicznych. Miejsca doraźnego schronienia będą oznakowane po wprowadzeniu stanu nadzwyczajnego lub w czasie wojny. Szczegóły zawarte są w odpowiedzi na interpelację nr 14/2026.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21761,7 +21793,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-12",
 "slug": "kulinski-mateusz-wojciech-interpelacja-nr-802",
-"updated": "2026-12-20T11:47:22",
+"updated": "2027-01-02T10:59:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+802.pdf/20d1f11d-a2e4-9984-f8d0-e44fa0636d22?t=1784637471382",
 "pdf_pismo_nazwa": "interpelacja+802.pdf",
@@ -21775,16 +21807,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.83,
 "tresc_odpowiedzi": "Warszawa,  3  sierpnia 2026 r.\nZnak sprawy: UD-XVI-ZORIL.0003.342.2026.FDO\nWpłynęło do ZORIL 06.08.2026\nPan\nKrzysztof Strzałkowski\nBurmistrz Dzielnicy Wola\nm.st. Warszawy\nal. Solidarności 90\n01-003 Warszawa\nDotyczy: odpowiedzi na interpelację 14/2026 z dnia 18 lipca 2026 r. Radnego Dzielnicy Wola m.st. Warszawy Pana Mateusza Kulińskiego.\n\nw nawiązaniu do interpelacji nr 14/2026 z dnia 18 lipca 2026 r. autorstwa Radnego Dzielnicy Wola m.st. Warszawy Pana Mateusza Kulińskiego, przekazanej pismem do Stołecznego Centrum Bezpieczeństwa dnia 23 lipca 2026 r. informuję, że:\nAd. 1. Obecnie trwa proces identyfikacji obiektów na terenie m.st. Warszawy, które w przeszłości pełniły funkcję budowli ochronnych i znajdują się m.in. pod przedszkolami i szkołami. Priorytetem jest odtworzenie tych obiektów, wykorzystanie obiektów metra, a także budowa ukryć w nowo powstających obiektach użyteczności publicznej. Jest to proces długotrwały wymagający zaangażowania nie tylko m.st. Warszawy ale również Państwowej Straży Pożarnej oraz Powiatowego Inspektoratu Nadzoru Budowlanego.\nDotychczas na terenie dzielnicy Wola dwa obiekty zostały uznane za budowle ochronne, które po przebudowie będą pełniły funkcję budowli ochronnej. Jest to Szkoła Podstawowa nr 388 zlokalizowana przy ul. Deotymy 25/33 oraz Zespół Szkół Stenotypii i Języków Obcych umiejscowiony pod adresem Ogrodowa 16.\nPonadto, na mocy art. 91 ust. 3 i 4 ustawy z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej zlecono sprawdzenie 21 obiektów budowlanych zlokalizowanych na terenie Woli, które mogą spełniać warunki dla obiektów zbiorowej ochrony. Sprawdzenia obiektów budowlanych są realizowane przez PSP i PINB. Celem tych działań jest ustalenie, które z obiektów mogą pełnić funkcję schronów, ukryć i miejsc doraźnego schronienia w rozumieniu przepisów Ustawy i aktów wykonawczych.\nKolejnym etapem jest przeprowadzenie ekspertyz technicznych. Celem ich opracowania jest określenie możliwości dostosowania danego obiektu, wskazanie wytycznych umożliwiających podjęcie prac oraz oszacowanie kosztów adaptacji obiektów.\nPowyższe czynności są realizowane w procesie ciągłym. Ich wykonanie umożliwi sporządzenie dokumentacji budowlanej, realizację remontów i napraw budowli ochronnych. Przedmiotowe działania są finansowane ze środków Programu Ochrony Ludności i Obrony Cywilnej na lata 2025-2026.\nAd. 2 Zgodnie z art. 90 ustawy z dnia 5 grudnia o ochronie ludności i obronie cywilnej, wskaźnik liczby ludności, przyjęty na potrzeby obliczania pojemności obiektów zbiorowej ochrony odnosi się do liczby osób przebywających na terenie całego miasta, a nie poszczególnych dzielnic. Przewidywaną liczbę ludności na terenie m.st. Warszawy ustalono na podstawie danych Głównego Urzędu Statystycznego.\n Ad. 3 i 6. Zgodnie z odpowiedzią udzieloną w pkt 2, wskaźniki dotyczą całego miasta, a nie poszczególnych dzielnic.\nAd. 4 i 5. Obecnie na terenie m.st. Warszawy nie ma schronów i ukryć, które spełniają kryteria dla tego typu budowli ochronnych wynikających z przepisów ustawy o ochronie ludności i obronie cywilnej. Proces planowania i organizacji budowli ochronnych w m.st. Warszawie, w tym dzielnicy Wole jest w trakcie realizacji zawartymi w pkt 1.\nAd. 7. Ustawodawca nie określił terminu realizacji zadań opisanych w art. 90 ustawy. Ze względu na stopień skomplikowania zadania brak jest możliwości określenia daty zakończenia procesu planowania niezbędnej liczby obiektów zbiorowej ochrony. Ponadto, zadania dotyczące obiektów zbiorowej ochrony są zadaniami zleconymi z zakresu administracji rządowej, dlatego efektywność procesu będzie także uwarunkowana środkami finansowymi, jakie będą przyznawane\nm.st. Warszawie.\nOsoby do kontaktu: Mateusz Krawczyk, mateusz.krawczyk@um.warszawa.pl, telefon: 22 443 11 15, oraz Bartłomiej Wancerz, bwancerz@um.warszawa.pl, telefon: 22 443 11 82, adres do korespondencji: Al. Jerozolimskie 44, 00-024 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZastępca Dyrektora\nStołecznego Centrum Bezpieczeństwa\n\nRafał Zaniewski",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e59f19f1360a",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Wola pyta o aktualny wykaz obiektów zbiorowej ochrony na terenie dzielnicy (schrony, ukrycia, miejsca doraźnego schronienia) wraz z ich lokalizacją, pojemnością i gotowością do użytku, a także o przewidywaną liczbę ludności przyjętą do obliczeń wskaźników ustawowych oraz stopień realizacji wskaźników 50% (dla wszystkich obiektów) i 25% (dla schronów i ukryć). Pyta ponadto o termin osiągnięcia tych wskaźników i działania podejmowane w celu uzupełnienia brakujących miejsc.",
+"podsumowanie_odpowiedz": "Urząd informuje, że trwa identyfikacja i adaptacja obiektów ochronnych, w tym dwóch budowli na Woli (Szkoła Podstawowa nr 388 i Zespół Szkół Stenotypii i Języków Obcych). Sprawdzono 21 obiektów pod kątem możliwości pełnienia funkcji ochronnych, a ekspertyzy techniczne określają zakres prac i koszty. Aktualnie nie ma schronów i ukryć spełniających kryteria ustawowe. Wskaźniki dotyczą całego miasta, a terminy realizacji nie zostały określone ze względu na złożoność procesu i zależność od środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21796,7 +21840,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-30",
 "slug": "makowiecka-dorota-agata-interpelacja-nr-801",
-"updated": "2026-12-20T11:47:01",
+"updated": "2027-01-02T10:59:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+801.pdf/016f50d3-0918-d0d6-642e-32a8d4c9be7d?t=1784637375799",
 "pdf_pismo_nazwa": "interpelacja+801.pdf",
@@ -21814,16 +21858,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.82,
 "tresc_odpowiedzi": "Warszawa, dnia 30.07.2026\nZnak sprawy: (UD-XVII-ZORIL.0003.341.2026.FDO)\n\nWpłynęło do ZORIL 30.07.2026\nPani Dorota Makowiecka\nRadna Dzielnicy Wola\nza pośrednictwem\nZespołu Obsługi Rady i Inicjatyw Lokalnych\nw/m\n\nDotyczy: interpelacja nr 801/341/2026 z dnia 20 lipca 2026 r.\n\nprzekazuję odpowiedź Zespołu Obsługi Rady Dzielnicy i Inicjatyw Lokalnych dla Dzielnicy Wola w sprawie etapu realizacji projektów XII edycji Budżetu Obywatelskiego na 2026 rok - Dzielnica Wola.\n\nBurmistrz\nDzielnicy Wola m.st. Warszawy\n\nKrzysztof Strzałkowski\n\nSprawę prowadzi: Katarzyna Stanikowska kstanikowska@um.warszawa.pl; tel. 224435794\n\nWarszawa, dnia 30.07.2026\nZnak sprawy: (UD-XVII-ZORIL.0003.341.2026.FDO)\n\nPan Krzysztof Strzałkowski\nBurmistrz Dzielnicy Wola\nw/m\n\nDotyczy: interpelacja nr 801/341/2026 z dnia 20 lipca 2026 r.\n\nw odpowiedzi na interpelację nr 801/341/2026 w sprawie etapu realizacji projektów z budżetu obywatelskiego na Woli wybranych w ubiegłym roku do realizacji w roku bieżącym wyjaśniamy, że:\nw projektach realizowanych przez Urząd Dzielnicy Wola i jednostki dzielnicowe wszystkie informacje udostępnione na miejskiej stronie Budżetu Obywatelskiego zostały zaktualizowane,\nuaktualniono harmonogramy realizacji projektów BO oraz zamieszczono informację\no ostatnich dokonanych postępach oraz przewidywanych terminach zakończenia poszczególnych zadań,\nnie stwierdzono opóźnień w realizowaniu projektów wykonywanych przez Dzielnicę Wola,\nnie ma projektu, którego na dzień 30 lipca br. realizacja byłaby zagrożona i nie istnieje ryzyko nieukończenia projektów w przewidzianym terminie,\nwysłano prośbę do biur i jednostek miejskich o aktualizację stanu realizacji projektów z BO na 2026 rok.\n\nGłówny Specjalista\nw Zespole Obsługi Rady Dzielnicy\ni Inicjatyw Lokalnych\ndla Dzielnicy Wola\n\nKatarzyna Stanikowska\n\nSprawę prowadzi: Katarzyna Stanikowska kstanikowska@um.warszawa.pl; tel. 224435794",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2d8db716a411",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Wola"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o aktualny stan realizacji projektów budżetu obywatelskiego na Woli wybranych do realizacji w roku bieżącym, w tym o harmonogramy, postępy, przyczyny ewentualnych opóźnień oraz ryzyko nieukończenia projektów w terminie.",
+"podsumowanie_odpowiedz": "Urząd dzielnicy informuje, że wszystkie informacje na miejskiej stronie budżetu obywatelskiego zostały zaktualizowane, w tym harmonogramy i przewidywane terminy zakończenia. Nie stwierdzono opóźnień ani zagrożenia nieukończenia projektów w terminie. Wysłano prośbę do jednostek miejskich o aktualizację stanu realizacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

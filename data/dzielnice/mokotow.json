@@ -4343,7 +4343,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-11",
 "slug": "jaworowska-zofia-zapytanie-nr-92",
-"updated": "2026-12-20T11:41:49",
+"updated": "2027-01-02T10:58:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83796939/Z+92+2026-07-22.pdf/24a66081-c5b1-b3e1-58cc-e0fa892eb74f?t=1784716042938",
 "pdf_pismo_nazwa": "Z+92+2026-07-22.pdf",
@@ -4360,36 +4360,19 @@
 "tresc_odpowiedzi": "ul. Rakowiecka 25/27,02-517 Warszawa, tel. 22 443 64 05\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariat5Qum.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\n$ Zastępca Burmistrza Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, ) sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-[V-WOR.0003.103.2026.MKW\r\n(3 .KPQ.UD-IV-WOŚ)\r\n\r\nwarszawy\r\nU MOKOTÓW -\r\n| WYDZIAŁ O DZIELNICY MOKOTÓW Pani\r\n| m Zofia Jlaworowska\r\n| 2026 -06- 04 Radna Dzielnicy Mokotów\r\n\r\n| z ZZA. m.st. Warszawy\r\n\r\nWPŁYNĘŁO DNIA\r\n\r\nPOOR 00 adnoy\r\n\r\nodpowiedź na zapytanie w sprawie zapowiedzi Urzędu m.st. Warszawy przeprowadzenia analiz\r\ndotyczących Jeziorka Czerniakowskiego wymaga uzyskania dodatkowych informacji od podmiotu\r\nzewnętrznego.\r\n\r\nPo uzyskaniu informacji niezwłocznie przygotuję odpowiedź dotyczącą wskazanego\r\n\r\nw zapytaniu zagadnienia.\r\n\r\n\"3\r\n\r\n/\r\n\r\nn2. |\r\nZASTĘPCA BURMISTZZA a\r\nDZIELNICY MOKOJÓW __\r\nM.ST. WARSZA\r\nKatarźynąPotapowicz\r\n\r\n/\r\n\r\n2 Qoożoniem\r\n\r\n/\r\n\r\n/",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
+"rodzaj": "obiekt",
+"nazwa": "Jeziorko Czerniakowskie"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "827b56eb073a",
 "lokalizacje": [
 {
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Jeziorko Czerniakowskie",
+"lat": 52.192786,
+"lon": 21.0718,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4401,7 +4384,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o szczegóły zapowiedzianych przez Urząd m.st. Warszawy analiz dotyczących dodatkowych źródeł zasilania Jeziorka Czerniakowskiego. Interesuje ją skład zespołu prowadzącego analizy, termin rozpoczęcia i zakończenia prac oraz zakres rozpatrywanych wariantów zasilania.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że odpowiedź wymaga uzyskania dodatkowych informacji od podmiotu zewnętrznego i zostanie przygotowana niezwłocznie po ich otrzymaniu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -4413,7 +4399,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "jaworowska-zofia-interpelacja-nr-449",
-"updated": "2026-12-20T11:43:25",
+"updated": "2027-01-02T10:59:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83796939/449+2026-07-21.pdf/549a330a-6f34-6aa4-3737-8f12e8bdc1bc?t=1784631475210",
 "pdf_pismo_nazwa": "449+2026-07-21.pdf",
@@ -4430,19 +4416,20 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\nul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 02. 22 443 64 03\r\n\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatAum.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa, )| lipca 2026 r.\r\n\r\nZnak sprawy: UD-IV-WOR.0003.102.2026.MKW\r\n(2.RHA.UD-IV-WIR)\r\n\r\n| Pani\r\n| | Zofia Jaworowska\r\nRadna Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 449\r\n\r\nInformuję, że interpelacja w sprawie montażu słupków na przejściu dla pieszych przy\r\n\r\nul. Limanowskiego została przesłana do Biura Zarządzania Ruchem Drogowym Urzędu\r\n\r\nm.st. Warszawy z prośbą o udzielenie informacji w zakresie posiadanych kompetencji. Odpowiedź\r\nbędzie przekazana Pani Radnej niezwłocznie po otrzymaniu informacji.\r\n\r\nKo\r\n\r\nBUĄAMISTRZ\r\nDZIELNICY MOKOĄ\r\n\r\n/ Rafał Miastowski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Bolesława Limanowskiego"
+"rodzaj": "adres",
+"ulica": "Limanowskiego",
+"numer": "32"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "dfdac0e17d7b",
 "lokalizacje": [
 {
-"nazwa": "Bolesława Limanowskiego",
-"lat": 52.189492,
-"lon": 21.056686,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Bolesława Limanowskiego 32",
+"lat": 52.19018,
+"lon": 21.05384,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4454,7 +4441,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o możliwość zamontowania słupków na przejściu dla pieszych przy ul. Limanowskiego w celu uniemożliwienia parkowania samochodów na przejściu i zwiększenia bezpieczeństwa pieszych, w tym dzieci z pobliskiej szkoły.",
+"podsumowanie_odpowiedz": "Urząd przekazał interpelację do Biura Zarządzania Ruchem Drogowym Urzędu m.st. Warszawy w celu uzyskania informacji w zakresie posiadanych kompetencji. Odpowiedź zostanie przekazana radnej po otrzymaniu informacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
