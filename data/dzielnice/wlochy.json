@@ -5588,7 +5588,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-28",
 "slug": "sosnowski-radoslaw-tadeusz-interpelacja-nr-424",
-"updated": "2026-12-20T12:20:53",
+"updated": "2027-01-02T11:12:46+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+424.pdf/b2242080-9fc3-5035-6a56-d7ded8414ae2?t=1783668999517",
 "pdf_pismo_nazwa": "BIP+424.pdf",
@@ -5610,7 +5610,7 @@
 "ulica2": "Łamana"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "760b84489602",
 "lokalizacje": [
 {
@@ -5618,7 +5618,7 @@
 "lat": 52.204939,
 "lon": 20.912367,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5630,7 +5630,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny pyta o informacje dotyczące 10 nowo posadzonych drzew przy ul. Tynkarskiej w okolicach skrzyżowania z ul. Łamaną, które uschły. Interesuje go data posadzenia, źródło finansowania, koszt, gatunek drzew, sposób monitorowania i pielęgnacji oraz przyczyna obumarcia drzew. Pyta także o plany urzędu w tej sprawie.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy poinformował, że drzewa znajdują się na terenie PKP Polskie Linie Kolejowe S.A. i skierował pismo do tej instytucji. Uzyskaną odpowiedź przekaże radnemu odrębnym pismem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5642,7 +5645,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-07",
 "slug": "siddique-olesiejuk-mahbub-interpelacja-nr-423",
-"updated": "2026-12-20T12:21:06",
+"updated": "2027-01-02T11:12:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+423.pdf/bf7e8481-f535-f324-dff4-72e8ee7c624e?t=1783503550666",
 "pdf_pismo_nazwa": "BIP+423.pdf",
@@ -5666,22 +5669,15 @@
 {
 "rodzaj": "adres",
 "ulica": "1 Sierpnia",
-"numer": "40a"
+"numer": "40A"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Włochy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"ulica": "Jadwisin",
+"nazwa": "skatepark"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b74b440cf482",
 "lokalizacje": [
 {
@@ -5689,35 +5685,21 @@
 "lat": 52.19499,
 "lon": 20.967483,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "1 Sierpnia 40a",
+"nazwa": "1 Sierpnia 40A",
 "lat": 52.19542,
 "lon": 20.965593,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Dzielnicy Włochy",
-"lat": 52.192292,
-"lon": 20.959289,
+"nazwa": "Skatepark",
+"lat": 52.210439,
+"lon": 20.891067,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5725,15 +5707,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
-"Wawer",
 "Włochy"
 ],
 "obszary": [
-"Śródmieście",
-"Wawer",
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy wnioskuje o rozpatrzenie możliwości montażu dodatkowych ławek na osiedlu Jadwisin w trzech lokalizacjach: przy skateparku, przy budynku ul. 1 Sierpnia 38 oraz przy budynku ul. 1 Sierpnia 40A. Wnioskuje o analizę możliwości realizacji i poinformowanie o planowanym terminie montażu.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Włochy informuje, że w sprawie wystosowano pisma do Ośrodka Sportu i Rekreacji oraz Zakładu Gospodarowania Nieruchomościami w Dzielnicy Włochy. Odpowiedzi z tych instytucji zostaną przekazane radnemu odrębnym pismem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

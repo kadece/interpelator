@@ -1930,7 +1930,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-19",
 "slug": "staruch-kamil-interpelacja-nr-124",
-"updated": "2026-12-20T12:16:15",
+"updated": "2027-01-02T11:12:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/124.K.Staruch+%28124-1%29_wcag.pdf/db131ec2-92f8-76d1-979d-5c542131c597?t=1783584322376",
 "pdf_pismo_nazwa": "124.K.Staruch+(124-1)_wcag.pdf",
@@ -1947,50 +1947,25 @@
 "tresc_odpowiedzi": "€\r\n\r\n% Burmistrz Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera' 28. 04-401 Warszawa. tel. 22 443 38 00, faks 22 443 37 77\r\nrembertow sekretariatQ©um.warszawa pl, um.warszawa.pl. rembertow.um.warszawa.pl\r\n\r\nWarszawa, 24 lipca 2026r.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.34.2026.NDR\r\n\r\n(4.ELE.UD-VIII-WBK)\r\n\r\nZESPÓŁ Pan\r\nKamil Staruch\r\n\r\nWiceprzewodniczący Rady Dzielnicy Rembertów\r\n\r\nm.st. Warszawy\r\n\r\nw miejscu\r\n\r\nUD-VII-WÓR.\r\n\r\nDotyczy: interpelacja RIZ — 124/2026- interpelacja problemów z odbiorem odpadów komunalnych\r\nz nieruchomości przy ul. gen. A. Chruściela 29 w Warszawie\r\n\r\nsza da brwscky\r\n\r\nzgodnie zZapisem $ 18 ust.1 Zarządzenia nr 1431/2017 Prezydenta m.st. Warszawy z dnia 18 sierpnia\r\n2017 r. w sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy\r\ni radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi, Pana interpelacja z dnia\r\n\r\nz dnia 6 lipca 2026r. została przekazana zgodnie z zakresem kompetencji do Biura Gospodarki\r\nOdpadami w m.st. Warszawa z prośbą o udzielenie odpowiedzi w terminie 10 dni od daty otrzymania\r\n\r\nrzeczonego pytania.\r\n\r\nZe względu na zakres sprawy, odpowiedź zostanie Panu przesłana niezwłocznie po otrzymaniu\r\nniezbędnych informacji z Biura Gospodarki Odpadami m.st. Warszawy.\r\n\r\nOsoba do kontaktu: Elżbieta Lewandowska, elewandowskaQ©um.warszawa.pl, telefon: 22-44-33-831\r\n\r\nBURMIS (RZ.\r\n\r\n+ vA M.ST. WARSZAWY\r\nDo wiadomości: e 4.\r\n\r\nciej Iwanicki\r\n\r\n1. Pan Stanisław Kowalczuk - Przewodniczący Rady Dzielnicy Re iw m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Rembertowska"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "adres",
+"ulica": "gen. A. Chruściela",
+"numer": "29"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "77036a14ab64",
-"lokalizacje": [
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [
-"ulica Rembertowska nie leży w Warszawie"
+"nieznana ulica (spoza Warszawy?): gen. A. Chruściela"
 ],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Śródmieście",
-"Wawer"
-],
-"obszary": [
-"Śródmieście",
-"Wawer"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radny Dzielnicy Rembertów zwraca się z prośbą o podjęcie działań w sprawie problemów z odbiorem odpadów komunalnych z nieruchomości przy ul. gen. A. Chruściela 29. Sygnalizuje brak regularnego odbioru, przepełnienie altany śmietnikowej i konieczność organizowania dodatkowego kontenera przez administrację budynku.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Rembertów przekazał interpelację do Biura Gospodarki Odpadami m.st. Warszawy w celu udzielenia odpowiedzi w terminie 10 dni od daty otrzymania pytania. Odpowiedź zostanie przesłana po uzyskaniu niezbędnych informacji z Biura Gospodarki Odpadami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

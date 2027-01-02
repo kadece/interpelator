@@ -22527,7 +22527,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-21",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-788",
-"updated": "2026-12-20T12:22:21",
+"updated": "2027-01-02T11:12:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+788.pdf/7442396e-97e2-534c-4e83-1a92b41b1eb8?t=1783331800841",
 "pdf_pismo_nazwa": "interpelacja+788.pdf",
@@ -22546,9 +22546,14 @@
 "rodzaj": "adres",
 "ulica": "Smocza",
 "numer": "1"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Smocza",
+"nazwa": "skwer Józefa Rotblata"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7a7842afc941",
 "lokalizacje": [
 {
@@ -22556,7 +22561,14 @@
 "lat": 52.242326,
 "lon": 20.987247,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Skwer Józefa Rotblata",
+"lat": 52.242965,
+"lon": 20.987104,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22568,7 +22580,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o pilną naprawę muru i elewacji budynku przy ul. Smoczej 1, wskazując na zagrożenie katastrofą budowlaną ze względu na odpadającą elewację i wypadające cegły.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Wola, który udzielił odpowiedzi w załączonym piśmie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22580,7 +22595,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-21",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-787",
-"updated": "2026-12-20T12:22:27",
+"updated": "2027-01-02T11:12:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+787.pdf/d993a138-492d-f333-2466-eb0d29132cee?t=1783331671164",
 "pdf_pismo_nazwa": "interpelacja+787.pdf",
@@ -22598,34 +22613,30 @@
 {
 "rodzaj": "adres",
 "ulica": "Smocza",
-"numer": "1a"
+"numer": "1A"
 },
 {
 "rodzaj": "adres",
 "ulica": "Smocza",
 "numer": "1"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Żłobek nr 18"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "353c40ce7250",
 "lokalizacje": [
 {
-"nazwa": "Smocza 1a",
+"nazwa": "Smocza 1A",
 "lat": 52.241972,
 "lon": 20.986625,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Smocza 1",
 "lat": 52.242326,
 "lon": 20.987247,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22637,7 +22648,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o natychmiastowe, skuteczne i trwałe zabezpieczenie instalacji elektrycznej w betonowej latarni ulicznej znajdującej się w trawniku przy żłobku nr 18 przy ul. Smoczej 1a, która pozbawiona jest drzwiczek rewizyjnych.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami w Dzielnicy Wola przekazał informację, że sprawa została skierowana do odpowiednich służb w celu podjęcia działań naprawczych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -22649,7 +22663,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-12",
 "slug": "lewandowski-jaroslaw-interpelacja-nr-786",
-"updated": "2026-12-20T12:22:35",
+"updated": "2027-01-02T11:12:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/89566980/interpelacja+786.pdf/c3211dc8-f3ee-8496-5875-1648a7b520e3?t=1783331162736",
 "pdf_pismo_nazwa": "interpelacja+786.pdf",
@@ -22669,20 +22683,16 @@
 "tresc_odpowiedzi": "Warszawa,   20    lipca 2026 r.\nZnak sprawy: UD-XVII-ZORIL.0003.326.2026.KRE\n(   3  .MPO.UD-XVII-WOŚ)\n\nWpłynęło do ZORIL 22.07.2026\n\nPan Jarosław Lewandowski\n\nRadny Dzielnicy Wola m.st. Warszawy\nza pośrednictwem\nZespołu Obsługi Rady Dzielnicy\ni Inicjatyw Lokalnych\nw miejscu\n\nDotyczy: Interpelacji w sprawie zazielenienia pustej misy przy budynku Urzędu Dzielnicy Wola\nod strony ul. Żelaznej w Warszawie  - ZORIL.0003.326.2026.KRE z dnia 06.07.2026r.\n\nW związku z Pana interpelacją, dotyczącą zazielenienia pustej misy przy budynku Urzędu Dzielnicy Wola od strony ul. Żelaznej informuję,  że wystosowane zostało pismo do Zarządu Zieleni\nm.st. Warszawy z prośbą o udzielenie odpowiedzi w ww. sprawie. Po uzyskaniu informacji zostanie ona Panu niezwłocznie przekazana.\n\nSprawę prowadzi: Magdalena Poterek, mpoterek@um.warszawa.pl, telefon: 22-443-56-27, adres do korespondencji: Aleja. „Solidarności” 90, 01-003 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZastępca Burmistrza\nDzielnicy Wola m.st. Warszawy\n\nAdam Hać\n\nWarszawa, 2026-07-29\nZnak sprawy: DOW.054.74.2026\nBurmistrz Dzielnicy Wola m.st.\nWarszawy\nDotyczy: odpowiedzi na interpelację. Szanowny Panie,\nze względu na zbyt małą odległość od sąsiedniej misy z rosnącym już drzewem, posadzenie nowego drzewa w tym miejscu jest niemożliwe. Dodatkową przeszkodą jest występowanie licznej infrastruktury podziemnej. W celu poprawy warunków wzrostu drzewa i zwiększenia powierzchni biologicznie czynnej podejmiemy starania aby rozbrukować nawierzchnię między misami i powstały zieleniec obsadzić krzewami.\nOsoba do kontaktu: Katarzyna Jóźwiak, telefon: 22 277 48 99, adres do korespondencji: ul. Hoża 13a, 00-528 Warszawa.\nz poważaniem\nOlga Rosłoń-Skalińska w zastępstwie za Monika Gołębiewska-\nKozakiewicz\nZastępca Dyrektora ds. Inwestycji i Rozwoju\n2026-07-29\n/podpisano elektronicznie/",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Żelazna"
-},
-{
-"rodzaj": "skrzyzowanie",
+"rodzaj": "adres",
 "ulica": "Żelazna",
-"ulica2": "Aleja „Solidarności”"
+"numer": "3/5"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "ulica",
+"ulica": "Aleje Solidarności"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1c576239d5c2",
 "lokalizacje": [
 {
@@ -22690,21 +22700,14 @@
 "lat": 52.233358,
 "lon": 20.991571,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Żelazna / Aleja „Solidarności”",
-"lat": 52.239693,
-"lon": 20.987197,
-"precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Aleja „Solidarności”",
+"lat": 52.246736,
+"lon": 21.01443,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -22712,11 +22715,18 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
+"Praga-Północ",
+"Śródmieście",
 "Wola"
 ],
 "obszary": [
+"Praga-Północ",
+"Śródmieście",
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Wola pyta o zapełnienie miejską zielenią pustej misy ziemnej znajdującej się przy murze budynku Urzędu Dzielnicy Wola od strony ulicy Żelaznej, tuż obok wejścia na salę Sesji.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Wola informuje, że ze względu na zbyt małą odległość od sąsiedniej misy z rosnącym drzewem oraz występowanie licznej infrastruktury podziemnej, posadzenie nowego drzewa w tym miejscu jest niemożliwe. Zostaną podjęte starania, aby rozbrukować nawierzchnię między misami i obsadzić powstały zieleniec krzewami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

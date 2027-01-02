@@ -15148,7 +15148,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-20",
 "slug": "lisiecki-tadeusz-zapytanie-nr-188",
-"updated": "2026-12-20T12:22:07",
+"updated": "2027-01-02T11:13:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie....+%2832%29.pdf/4b96442e-ee1a-b559-5a1e-ed2f60171b60?t=1783340415448",
 "pdf_pismo_nazwa": "zapytanie....+(32).pdf",
@@ -15167,41 +15167,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Praga"
+"ulica": "Żąbkowska",
+"numer": "50"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "947fe9f03fd4",
 "lokalizacje": [
 {
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
+"nazwa": "Ząbkowska 50",
+"lat": 52.254813,
+"lon": 21.047827,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Praga",
-"lat": 52.277511,
-"lon": 21.022353,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15209,13 +15187,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
-"Wawer"
+"Praga-Północ"
 ],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny pyta o ilość zużytej wody podczas budowy windy w budynku przy ulicy Ząbkowskiej 50, skąd była pobierana, kto pokrył koszty oraz czy w kosztach budowy uwzględniono zużycie wody i czy istniał oddzielny licznik.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami wskazał wykonawcy miejsce poboru wody w piwnicy budynku. Wykonawca został obciążony ryczałtową stawką za zużycie wody zgodnie z umową.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -15227,7 +15206,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-20",
 "slug": "lisiecki-tadeusz-zapytanie-nr-187",
-"updated": "2026-12-20T12:22:16",
+"updated": "2027-01-02T11:13:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie....+%2831%29.pdf/789e37b2-0345-f42b-a28b-2e4980e7f6c5?t=1783340221803",
 "pdf_pismo_nazwa": "zapytanie....+(31).pdf",
@@ -15246,19 +15225,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
+"ulica": "Ząbkowska",
+"numer": "50"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f09cbe1e5599",
 "lokalizacje": [
 {
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
+"nazwa": "Ząbkowska 50",
+"lat": 52.254813,
+"lon": 21.047827,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -15270,7 +15249,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny pyta o koszt dostarczenia 1 GJ ciepła oraz zużycie wody w budynku Ząbkowska 50 w latach 2023, 2024 i 2025.",
+"podsumowanie_odpowiedz": "Urzad przedstawił zestawienie tabelaryczne: w 2023 koszt 1 GJ ciepła wynosił 88,67 zł przy zużyciu wody 2681 m³, w 2024 koszt 111,31 zł przy 2281 m³, a w 2025 koszt 144,53 zł przy 2903 m³.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

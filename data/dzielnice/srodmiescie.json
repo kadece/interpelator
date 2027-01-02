@@ -7286,7 +7286,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "piotrowska-zofia-interpelacja-nr-657",
-"updated": "2026-12-20T12:16:21",
+"updated": "2027-01-02T11:12:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/657_ZPiotrowska.pdf/614b9293-0ad2-77bb-a256-d238dc3cb235?t=1783411643492",
 "pdf_pismo_nazwa": "657_ZPiotrowska.pdf",
@@ -7303,10 +7303,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Krasińskiego",
 "nazwa": "Ogród Krasińskich"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a8c1941d39d0",
 "lokalizacje": [
 {
@@ -7314,7 +7315,7 @@
 "lat": 52.248157,
 "lon": 21.002156,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7326,7 +7327,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o obowiązywanie zakazu wprowadzania psów do Ogrodu Krasińskich oraz zasadność jego utrzymywania, powołując się na powszechne nieprzestrzeganie zakazu i stanowisko Rzecznika Praw Obywatelskich dotyczące braku podstaw prawnych do ustanawiania generalnych zakazów.",
+"podsumowanie_odpowiedz": "Urząd informuje, że zakaz wprowadzania psów do Ogrodu Krasińskich nadal obowiązuje na podstawie regulaminu z 2014 roku. Ewentualna zmiana wymagałaby nowej uchwały Rady m.st. Warszawy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7338,7 +7342,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "piotrowska-zofia-interpelacja-nr-656",
-"updated": "2026-12-20T12:16:28",
+"updated": "2027-01-02T11:12:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/656_ZPiotrowska.pdf/878c0838-ba61-5239-360b-f34644f08dd9?t=1783411638857",
 "pdf_pismo_nazwa": "656_ZPiotrowska.pdf",
@@ -7352,16 +7356,37 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.84,
 "tresc_odpowiedzi": "Warszawa, 30 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.130.2026.IDA\nPani\nZofia Piotrowska\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 656\nodpowiadając na Pani interpelację w sprawie użytkowania piętra w budynku przy Pasażu Wiecha 4 (Pawilon Zodiak) przedstawiam poniższe wyjaśnienia, przekazane przez Panią Monika Beuth, Zastępcę Dyrektora Biura Marketingu Miasta Urzędu m.st. Warszawy.\nW 2025 r. w sali na 1. piętrze odbyły się łącznie 43 spotkania, w tym 12 konferencji prasowych,\n10 śniadań prasowych, 20 spotkań/warsztatów. Z różną częstotliwością odbywały się tam spotkania robocze - co najmniej jedno w tygodniu. W sali były także realizowane nagrania foto-video na potrzeby mediów społecznościowych Miasta oraz odbyło się kilkadziesiąt spotkań organizacyjnych np. z Zarządem Miasta, spotkania z Wydziałami Biura Marketingu Miasta oraz z Biurami Urzędu m.st. Warszawy.\nW 2026 r. odbyły się łącznie 24 spotkania, w tym: 7 śniadań prasowych, 4 konferencje prasowe,\n13 spotkań/warsztatów. Poza tym także około 10 miesięcznie spotkań roboczych i organizacyjnych np. z Zarządem Miasta, spotkania z Wydziałami Biura Marketingu Miasta oraz z Biurami Urzędu m.st. Warszawy.\nSpośród wyszczególnionych wydarzeń większość to konferencje i śniadania prasowe, które dostępne są przede wszystkim dla dziennikarzy. Na niektóre z nich obowiązują zaproszenia. Wynika to przede wszystkim z ograniczeń technicznych sali. Przed i po spotkaniach musi być przygotowana i doprowadzona do stanu początkowego (ustawienie stołów, sprzętu, itd.).\nSala jest dostępna dla innych biur i podmiotów w miarę możliwości kalendarzowych i po wyrażeniu zgody na przestrzeganie regulaminu przez organizatora spotkania/wydarzenia. Sala pełni rolę profesjonalnej przestrzeni medialnej. Jest wyposażona w specjalistyczny sprzęt do pokazów multimedialnych o znacznej wartości (ściana-monitor LED, specjalne nagłośnienie). Jej powierzchnia ogranicza liczbę osób podczas spotkania do kilkudziesięciu, dlatego nie mogą się tam odbywać duże spotkania publiczne. Sala służy przede wszystkim do organizacji spotkań z dziennikarzami, delegacjami międzynarodowymi, spotkań zespołów działających w ramach Urzędu m.st. Warszawy. Nie ma możliwości najmu komercyjnego.\nNa sali na stałe znajduje się stanowisko pracy dla pracownika zatrudnionego w Wydziale Prasowym Biura Marketingu Miasta. To osoba, która koordynuje kalendarz, dba o bieżącą organizację wydarzeń, ale także realizuje inne zadania, które wynikają z zakresu obowiązków.\nUrząd m.st. Warszawy realizuje swoje zadania w różnych budynkach na terenie Warszawy, a Pawilon Zodiak jest jednym z nich.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "adres",
+"ulica": "Pasaż Wiecha",
+"numer": "4"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "eb15af590e3b",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Pasaż Stefana Wiecheckiego „Wiecha” 4",
+"lat": 52.231479,
+"lon": 21.012286,
+"precyzja": "adres",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Śródmieście"
+],
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o użytkowanie piętra w budynku przy pasażu Wiecha 4 (Pawilon Zodiak), w tym o zarządcę przestrzeni, wydarzenia w latach 2025–2026, ich dostępność publiczną oraz możliwości użytkowania przez inne podmioty.",
+"podsumowanie_odpowiedz": "Urząd informuje, że w 2025 roku na piętrze odbyło się 43 spotkania (w tym konferencje prasowe, śniadania prasowe i warsztaty), a w 2026 roku – 24 spotkania. Większość wydarzeń była skierowana do dziennikarzy i odbywała się na zaproszenie. Sala jest dostępna dla innych biur miejskich w miarę wolnych terminów i po spełnieniu regulaminu, jednak nie jest przeznaczona do komercyjnego najmu ani dużych spotkań publicznych. Zarządza nią Wydział Prasowy Biura Marketingu Miasta.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

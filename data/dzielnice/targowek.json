@@ -7660,7 +7660,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-22",
 "slug": "golec-grzegorz-interpelacja-nr-746",
-"updated": "2026-12-20T12:19:29",
+"updated": "2027-01-02T11:12:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_746.pdf/a3da30e4-361f-61b3-684f-271b303b3dcf?t=1783418254525",
 "pdf_pismo_nazwa": "inter_nr_746.pdf",
@@ -7678,20 +7678,6 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "06"
-},
-{
-"rodzaj": "adres",
 "ulica": "Suwalska",
 "numer": "31"
 },
@@ -7701,43 +7687,22 @@
 "numer": "16"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bdab06d00d14",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Suwalska 31",
 "lat": 52.295342,
 "lon": 21.039365,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Łojewska 16",
 "lat": 52.295821,
 "lon": 21.039242,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7749,7 +7714,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o podjęcie działań dotyczących utrzymania zieleni przy ul. Suwalskiej 31 i Łojewskiej 16, w tym koszenia trawy, usuwania chwastów i przycinania żywopłotu. Interesuje go także, która firma odpowiada za te prace, kiedy podpisano umowę oraz do kogo można kierować uwagi dotyczące bieżącego utrzymania terenów zielonych.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi postępowanie w tej sprawie. Kontakt do Wydziału Organizacji i Kadr dla Dzielnicy Targówek: targowek.wok@um.warszawa.pl, telefon 22 443 87 42.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7761,7 +7729,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-22",
 "slug": "golec-grzegorz-interpelacja-nr-745-1",
-"updated": "2026-12-20T12:19:36",
+"updated": "2027-01-02T11:12:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_745_wersja_dost%C4%99pna_dane_zanonimizowane.pdf/3dc1f760-1578-c298-0134-cbd57f448887?t=1783420803792",
 "pdf_pismo_nazwa": "inter_nr_745_wersja_dostępna_dane_zanonimizowane.pdf",
@@ -7779,42 +7747,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Targowa"
-},
-{
-"rodzaj": "adres",
 "ulica": "Suwalska",
 "numer": "31"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "92be9fe06c24",
 "lokalizacje": [
-{
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Suwalska 31",
 "lat": 52.295342,
 "lon": 21.039365,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7826,7 +7771,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań wsparcia mieszkańców Wspólnoty Mieszkaniowej przy ul. Suwalskiej 31 w związku z uciążliwym sąsiadem oraz o aktualny etap postępowania sądowego dotyczącego eksmisji.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał pismo do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Targówek, który prowadzi sprawę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7838,7 +7786,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "suchocki-rafal-interpelacja-nr-744",
-"updated": "2026-12-20T12:19:53",
+"updated": "2027-01-02T11:13:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_744.pdf/c1a2bf3b-5a20-cc91-bf07-9029b775128e?t=1783417675716",
 "pdf_pismo_nazwa": "inter_nr_744.pdf",
@@ -7855,19 +7803,30 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n+ Zastępczyni Burmistrza Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 22,22 4438727\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 20 lipca 2026 r.\r\nZnak sprawy: UD-X-WOK-OR.0003.156.2026.MSL\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 744.\r\nSzanowny Panie Radny,\r\n\r\nad 1, str. 2 — rozpoczęto procedurę podziału i pozyskania gruntów zgodnie z liniami rozgraniczającymi\r\nul. Bardowskiego i Swojskiej w obowiązującym miejscowym planie zagospodarowania przestrzennego\r\nobszaru Targówka Przemysłowego — część II (uchwała nr LIV/5988/02 Rady Gminy Warszawa\r\nTargówek z 29 sierpnia 2002 r.).\r\n\r\nAd 2, str. 2 — do teraz nie pozyskano ww. gruntów. Realizacja zadania będzie możliwa po pozyskaniu\r\n\r\ngruntów oraz zapewnieniu niezbędnych środków finansowych.\r\n\r\nAd 3, str. 2 — brak środków nie pozwolił na zrealizowanie zadania. W budżecie m.st. Warszawy nie\r\nprzewidziano środków na realizację zadania inwestycyjnego. Powierzchnia działek do wykupu pod ul.\r\nBardowskiego to 18 180 m?, przy czym średnia cena dla tych terenów to maksymalnie 1000 zł/m”.\r\nŁączna kwota wykupu gruntów pod pas drogowy — ok. 18.180.000,00 zł. W 2025 r. dokonano\r\n\r\nbieżących napraw nawierzchni drogi.\r\n\r\nW pozostałym zakresie załączam pismo z Zakładu Gospodarowania Nieruchomościami w Dzielnicy\r\n\r\nTargówek m.st. Warszawy.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wokQum.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nZastępca Burmistrza\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nDorota Kozielska",
 "lok_wzmianki": [
 {
+"rodzaj": "obiekt",
+"nazwa": "Zalew Bardowski"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Piotra Bardowskiego"
+"ulica": "Bardowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f1d9d2cdb6fb",
 "lokalizacje": [
+{
+"nazwa": "Zalew Bardowskiego",
+"lat": 52.268985,
+"lon": 21.098906,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Piotra Bardowskiego",
 "lat": 52.271225,
 "lon": 21.093703,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7879,7 +7838,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o warunki nowej umowy dzierżawy Zalewu Bardowskiego, w tym dostęp do wieży widokowej, możliwość realizacji projektów mieszkańców, uruchamianie atrakcji wodnych, przeciwdziałanie przydusze zbiornika oraz częstotliwość badań jakości wody. Prosi o udostępnienie wyników badań i harmonogramu wydarzeń wakacyjnych na terenie zalewu. Pyta także o liczbę wniosków o dzierżawę nieruchomości w postępowaniach z 2020, 2023 i 2026 oraz sposób przeprowadzenia przetargu. Ponadto wnioskuje o informacje dotyczące postępu prac związanych z rozbudową ul. Bardowskiego, w tym pozyskanie gruntów i harmonogram inwestycji.",
+"podsumowanie_odpowiedz": "Zastępczyni Burmistrza informuje, że rozpoczęto procedurę podziału i pozyskania gruntów niezbędnych do rozbudowy ul. Bardowskiego zgodnie z miejscowym planem zagospodarowania przestrzennego. Dotychczas nie pozyskano gruntów, a realizacja inwestycji uzależniona jest od pozyskania środków finansowych. W 2025 roku dokonano naprawy nawierzchni drogi. W pozostałym zakresie przekazano pismo z Zakładu Gospodarowania Nieruchomościami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7891,7 +7853,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "suchocki-rafal-interpelacja-nr-743-1",
-"updated": "2026-12-20T12:20:12",
+"updated": "2027-01-02T11:13:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_743.pdf/895e598b-2f1c-3ea6-67cf-20b9c1e01592?t=1783417509433",
 "pdf_pismo_nazwa": "inter_nr_743.pdf",
@@ -7908,15 +7870,24 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n+ Zastępczyni Burmistrza Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 22,22 4438727\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\nWarszawa, 17 lipca 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.155.2026.MSL\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 743.\r\nSzanowny Panie Radny,\r\n\r\nad 1. Inwestorem zadania pn. „Modernizacja zabytkowych budynków drewnianych na potrzeby\r\nCentrum Kultury i Aktywności Lokalnej w Dzielnicy Targówek m.st Warszawy”, realizowanego w\r\nrejonie ul. Siarczanej, jest m.st. Warszawa — Dzielnica Targówek. Nadzór nad realizacją inwestycji\r\n\r\nsprawuje Wydział Inwestycji dla Dzielnicy Targówek.\r\n\r\nAd 2. Dla inwestycji wykonano inwentaryzację zieleni. Ochronę istniejącej roślinności uwzględniono\r\n\r\nw projekcie zagospodarowania terenu.\r\n\r\nAd 3. Dokumentację projektową opracowano w latach 2019-2021, przed zarządzeniem Prezydenta\r\nm.st. Warszawy nr 1911/2022 z 30 grudnia 2022 r. W związku z powyższym nie przewiduje się\r\n\r\nwyznaczenia Stref Ochrony Zieleni.\r\n\r\nAd 4. Dla inwestycji nie jest prowadzony nadzór przyrodniczy. Sprawowany jest nadzór inwestorski\r\n\r\nterenów zielonych.\r\nAd 5. Realizacja inwestycji, w tym sposób zabezpieczenia zieleni, podlega kontroli.\r\n\r\nAd 6-7. W trakcie realizacji robót stwierdzono naruszenia ochrony istniejącej zieleni. Wykonawca był\r\n\r\nupominany i ostatecznie zrealizował zalecenia.\r\n\r\nAd 8. Wykonawca zobowiązany jest do prowadzenia pielęgnacji zieleni na terenie inwestycji przez rok\r\n\r\nod zakończenia robót.\r\nAd 9. W ramach inwestycji przewidziano wykonanie 38 nasadzeń drzew gatunku lipa.\r\n\r\nRealizacja inwestycji jest monitorowana w ramach sprawowanego nadzoru, a kwestie dotyczące\r\n\r\nochrony zieleni są na bieżąco analizowane.\r\n\n\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wokQum.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nZastępca Burmistrza\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nDorota Kozielska\r\n\r\n2/2",
 "lok_wzmianki": [
 {
+"rodzaj": "obszar",
+"nazwa": "Targówek"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Rybieńska"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Siarczana"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Rybieńska",
+"nazwa": "Centrum Kultury i Aktywności"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "938145dcdc3b",
 "lokalizacje": [
 {
@@ -7924,18 +7895,27 @@
 "lat": 52.263091,
 "lon": 21.064337,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Siarczana",
 "lat": 52.263042,
 "lon": 21.065223,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Centrum Kultury i Aktywności",
+"lat": 52.262566,
+"lon": 21.064586,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -7943,7 +7923,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o sposób przestrzegania standardów ochrony zieleni podczas inwestycji realizowanej pomiędzy CKiA a ul. Rybieńską i ul. Siarczaną, w tym o zabezpieczenie drzew, stref korzeniowych, prowadzenie robót i nadzór nad realizacją.",
+"podsumowanie_odpowiedz": "Inwestorem jest m.st. Warszawa – Dzielnica Targówek, a nadzór sprawuje Wydział Inwestycji dla Dzielnicy Targówek. Wykonano inwentaryzację zieleni i uwzględniono ochronę roślinności w projekcie zagospodarowania terenu. Dokumentacja projektowa powstała przed wprowadzeniem standardów z 2022 roku, dlatego nie przewiduje się wyznaczenia Stref Ochrony Zieleni. Stwierdzono naruszenia ochrony zieleni, które zostały skorygowane przez wykonawcę. Przewidziano 38 nasadzeń lip jako kompensację.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7955,7 +7938,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "suchocki-rafal-interpelacja-nr-742-1",
-"updated": "2026-12-20T12:20:28",
+"updated": "2027-01-02T11:13:33+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_742_wersja_dost%C4%99pna_dane_zanonimizowane.pdf/216d71db-a38e-b318-e09a-8b7ae6056fe8?t=1788263855443",
 "pdf_pismo_nazwa": "inter_nr_742_wersja_dostępna_dane_zanonimizowane.pdf",
@@ -7976,15 +7959,17 @@
 "ulica": "Radzymińska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Promienna"
+"rodzaj": "skrzyzowanie",
+"ulica": "Radzymińska",
+"ulica2": "Promienna"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Rzewińska"
+"rodzaj": "skrzyzowanie",
+"ulica": "Radzymińska",
+"ulica2": "Rzewińska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "313acf2019ca",
 "lokalizacje": [
 {
@@ -7992,21 +7977,21 @@
 "lat": 52.278171,
 "lon": 21.067818,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Promienna",
-"lat": 52.276177,
-"lon": 21.069173,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Radzymińska / Promienna",
+"lat": 52.277302,
+"lon": 21.067766,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Rzewińska",
-"lat": 52.277957,
-"lon": 21.070134,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Radzymińska / Rzewińska",
+"lat": 52.278467,
+"lon": 21.068736,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8018,7 +8003,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o podjęcie działań w sprawie budowy brakującego odcinka chodnika wzdłuż ul. Radzymińskiej pomiędzy ul. Promienną a ul. Rzewińską, wskazując na zagrożenie bezpieczeństwa pieszych i konieczność realizacji inwestycji w związku z trwającą inwestycją przy ul. Promiennej.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy wraz z Zarządem Dróg Miejskich prowadził rozmowy z inwestorem, stwierdzając brak możliwości wykonania chodnika przez niego. Trwają analizy dotyczące możliwości realizacji zadania. Jednostką odpowiedzialną jest ZDM. Sprawę warunkowego pozwolenia na użytkowanie obiektu z obowiązkiem budowy chodnika przekazano do Powiatowego Inspektoratu Nadzoru Budowlanego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
