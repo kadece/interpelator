@@ -3143,7 +3143,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "jarosz-lukasz-interpelacja-nr-462",
-"updated": "2026-12-20T08:52:16",
+"updated": "2027-01-02T10:02:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+462.pdf/713c625d-00a5-8344-36eb-1d71c67cd4b1?t=1789733456367",
 "pdf_pismo_nazwa": "BIP+462.pdf",
@@ -3165,7 +3165,7 @@
 "numer": "28"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6d53c6411bb7",
 "lokalizacje": [
 {
@@ -3173,7 +3173,7 @@
 "lat": 52.206632,
 "lon": 20.905364,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3185,7 +3185,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny pyta o łączne kwoty wydatkowane przez Zakład Gospodarowania Nieruchomościami na remonty, naprawy i konserwację budynku przy ul. Rybnickiej 28, podział środków z czynszów na utrzymanie techniczne oraz planowany zakres i finansowanie remontów, w tym klatki schodowej, drzwi wejściowych i schodów.",
+"podsumowanie_odpowiedz": "Zakład Gospodarowania Nieruchomościami przekazuje informacje niezbędne do udzielenia odpowiedzi w terminie do 28 września 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

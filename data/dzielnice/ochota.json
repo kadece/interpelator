@@ -2731,7 +2731,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-08",
 "slug": "kallaur-urszula-interpelacja-nr-474",
-"updated": "2026-12-20T08:50:08",
+"updated": "2027-01-02T10:03:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+474.pdf/3ba3fffa-2d8c-3f88-ccd6-7867d34da6c9?t=1790158353112",
 "pdf_pismo_nazwa": "Interpelacja+nr+474.pdf",
@@ -2749,67 +2749,25 @@
 "tresc_odpowiedzi": "Warszawa, 7 października 2026 r.\nZnak sprawy: UD-V-WOR.0003.17.2026 (474)\nPani\nUrszula Kałłaur\nRadna Dzielnicy Ochota\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelacje nr 474\nodpowiadając na Pani interpelacje w sprawie dostosowania skweru pomiędzy ulicami Pasteura i Grójecką do potrzeb osób z ograniczeniami w poruszaniu się informuję, co następuje. Modernizacja podwórka została zrealizowana na podstawie zleconego projektu obejmującego modernizację chodników, dróg dojazdowych i przebudowę muru oporowego wykonanego przez Biuro Projektowe Studio Budowlane ‘UNITY” S.C. mgr inż. Leszek Tischner. Zrealizowany projekt zapewnia dojście i dojazd dla osób z ograniczeniami w poruszaniu się od strony ul. Pasteura 6. Ze względów technicznych dokumentacja projektowa nie przewidywała pochylni od strony ul. Grójeckiej. Maksymalne nachylenie pochylni dla osób niepełnosprawnych zależy od różnicy wysokości, a ta przekracza 50 cm. W takim przypadku dopuszczalne nachylenie (spadek) na terenie zewnętrznym wynosi 6 %. Nachylenie 6 % oznacza, że rampa obniża się o 6 cm na każdym metrze długości. Biorąc pod uwagę ukształtowanie terenu, wąski odcinek pieszo jezdny nie pozwoliło to projektantowi zaprojektować ramp od strony ul. Grójeckiej. Jednocześnie informuję, że do końca października 2026 r. ZGN w Dzielnicy Ochota m.st. Warszawy dokona przy udziale wykonawcy przeglądu nawierzchni kostki pod względem sprawdzenia zgłaszanych nierówności.\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Pasteura",
-"numer": "6a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Ludwika Pasteura"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Grójecka"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "skrzyzowanie",
+"ulica": "Pasteura",
+"ulica2": "Grójecka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "23b675870501",
-"lokalizacje": [
-{
-"nazwa": "Ludwika Pasteura 6a",
-"lat": 52.214729,
-"lon": 20.981161,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Ludwika Pasteura",
-"lat": 52.213208,
-"lon": 20.982153,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Grójecka",
-"lat": 52.210561,
-"lon": 20.975856,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Ludwika Pasteura / Grójecka"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Ochota",
-"Śródmieście"
-],
-"obszary": [
-"Ochota",
-"Śródmieście"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca uwagę na pogorszenie dostępności architektonicznej skweru pomiędzy ulicami Pasteura i Grójecką dla osób z ograniczeniami w poruszaniu się po remoncie. Wskazuje na brak podjazdów dla wózków oraz nierówności terenu stwarzające ryzyko potknięcia się.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że dojście i dojazd dla osób z ograniczeniami w poruszaniu się zapewniono od strony ul. Pasteura 6. Dokumentacja projektowa nie przewidywała pochylni od strony ul. Grójeckiej ze względu na ukształtowanie terenu. Do końca października 2026 r. ZGN dokona przeglądu nawierzchni kostki pod względem nierówności.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2821,7 +2779,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "kallaur-urszula-interpelacja-nr-473",
-"updated": "2026-12-20T08:50:27",
+"updated": "2027-01-02T10:03:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+473.pdf/faeee461-25a4-61fd-66ae-92c17b89c7fa?t=1790158148210",
 "pdf_pismo_nazwa": "Interpelacja+nr+473.pdf",
@@ -2839,43 +2797,57 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Wiślicka",
+"numer": "7",
+"nazwa": "Siłownia DZiK"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Silva Sport"
+"nazwa": "Park im. Zasława Malickiego"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Stary Rakowiec"
+},
+{
+"rodzaj": "ulica",
+"nazwa": "Skry"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "664c76371fb9",
 "lokalizacje": [
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Wiślicka 7",
+"lat": 52.203819,
+"lon": 20.976049,
+"precyzja": "adres",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Silva Sport",
-"lat": 52.125423,
-"lon": 21.021086,
+"nazwa": "Park Zasława Malickiego",
+"lat": 52.203564,
+"lon": 20.979057,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Stary Rakowiec",
+"wzmianka bez miejsca"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
-"Ursynów"
+"Ochota"
 ],
 "obszary": [
-"Śródmieście",
-"Ursynów"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o możliwość przeniesienia siłowni DZiK z parku im. Zasława Malickiego ze względu na uciążliwy hałas generowany przez obiekt, który sąsiaduje z budynkami mieszkalnymi. Interesuje ją, czy Aktywna Warszawa wyraziła zgodę na przeniesienie siłowni na teren Skry, jakie są alternatywne lokalizacje, kiedy siłownia przestanie funkcjonować w obecnym miejscu oraz czy inwestycja została zrealizowana na podstawie pozwolenia na budowę i czy uzgodniono ją z konserwatorem zabytków.",
+"podsumowanie_odpowiedz": "Aktywna Warszawa nie wyraziła zgody na przeniesienie siłowni na teren Skry. Rozważane są inne lokalizacje na terenie dzielnicy. Na chwilę obecną brak jest informacji dotyczących terminu zaprzestania funkcjonowania siłowni w obecnej lokalizacji. Siłownia została wybudowana na podstawie zgłoszenia robót budowlanych, a inwestycja nie wymagała uzgodnień z konserwatorem zabytków.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2887,7 +2859,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-28",
 "slug": "domeradzka-magdalena-interpelacja-nr-472",
-"updated": "2026-12-20T08:57:44",
+"updated": "2027-01-02T10:04:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+472.pdf/20dac1ce-d5cc-ab18-f10f-1b1ea4570365?t=1790158045578",
 "pdf_pismo_nazwa": "Interpelacja+nr+472.pdf",
@@ -2904,31 +2876,20 @@
 "tresc_odpowiedzi": "Sa\r\ne Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nul. Grójecka 17A.02-021 Warszawa. tel. 22 443 96 01.faks 22 3254700\r\nochota.sekretoriatQum.warszowa.pl. um.warszawa.pl. ochota.um.warszawa.pl\r\n\r\nWarszawa, 2.5 września 2026 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.15.2026 (472)\r\n\r\nPani\r\nMagdalena Domeradzka\r\nRadna Dzielnicy\r\n\r\nOchota m.st. Warszawy\r\n\r\nDotyczy: odpowiedzi na interpelację nr 472\r\nSL ANGANNND =\r\n\r\nodpowiadając na Pani interpelację w sprawie poprawy stanu infrastruktury oraz pielęgnacji zieleni\r\n\r\nw Parku Malickiego uprzejmie informuję o tym co następuje:\r\n\r\nAd. 1 Stan infrastruktury jest na bieżąco sprawdzany, uszkodzone elementy są zgłaszane wykonawcy\r\n\r\ndo naprawy\r\n\r\nAd. 2 Uzupełnienie oraz wymiana uszkodzonych elementów infrastruktury będzie wykonana po ich\r\n\r\nzakupie\r\n\r\nAd. 3 Oczyszczanie i malowanie tawek w parku Malickiego było przeprowadzone w ubiegłym roku.\r\nWidoczne graffiti są wynikiem aktu wandalizmu. Wydział Ochrony Środowiska zwracał\r\nsię niejednokrotnie do Straży Miejskiej z prośbą o większą ilość kontroli. Ponowne oczyszczanie\r\n\r\ni odmalowanie ławek zostanie wykonane\r\nAd. 4 Zostaną przeprowadzone prace pielęgnacyjne na rabatach i krzewach na terenie parku\r\n\r\nAd. 5 Teren jest na bieżąco monitorowany przez Wydział Ochrony Środowiska oraz wykonawców\r\nzy SMUONODUNC——\r\nDZIELNICY OCHOTA M.S\r\nFior Krasnodzh\r\n\r\nDo wiadomości:\r\n\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Grójecka",
-"numer": "17a"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Malicka",
+"nazwa": "Park Malicki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b0d76583c0f4",
 "lokalizacje": [
 {
-"nazwa": "Grójecka 17a",
-"lat": 52.221539,
-"lon": 20.986881,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Aleja Maliny",
+"lat": 52.27626,
+"lon": 21.161338,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2936,13 +2897,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
-"Śródmieście"
+"Rembertów"
 ],
 "obszary": [
-"Ochota",
-"Śródmieście"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o plany poprawy stanu infrastruktury i pielęgnacji zieleni w Parku Malickiego, w tym uzupełnienie brakujących koszy na śmieci, naprawę lub wymianę uszkodzonych ławek, usunięcie graffiti oraz pielęgnację rabat z krzewami ozdobnymi.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że stan infrastruktury jest monitorowany, uszkodzone elementy są zgłaszane do naprawy, a uzupełnienie wyposażenia nastąpi po zakupie. Oczyszczenie i odmalowanie ławek planowane jest po kolejnych aktach wandalizmu, a prace pielęgnacyjne na rabatach zostaną przeprowadzone. Teren jest objęty regularnym monitoringiem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

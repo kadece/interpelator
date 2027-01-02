@@ -770,7 +770,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "skok-marta-interpelacja-nr-145",
-"updated": "2026-12-20T08:49:23",
+"updated": "2027-01-02T10:03:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/145.M.Skok+%28145-1%29_wcag.pdf/8be6f086-c458-795f-66b1-2c308a2232fb?t=1790673045780",
 "pdf_pismo_nazwa": "145.M.Skok+(145-1)_wcag.pdf",
@@ -790,13 +790,9 @@
 "rodzaj": "adres",
 "ulica": "Cyrulików",
 "numer": "97"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Miejsce Aktywności Lokalnej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "464f3cf60bab",
 "lokalizacje": [
 {
@@ -804,14 +800,7 @@
 "lat": 52.257241,
 "lon": 21.168435,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Miejsce Aktywności Lokalnej",
-"lat": 52.275931,
-"lon": 20.978316,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -819,13 +808,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Rembertów",
-"Żoliborz"
+"Rembertów"
 ],
 "obszary": [
-"Rembertów",
-"Żoliborz"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o zasady funkcjonowania Miejsc Aktywności Lokalnej „Spinacz”, w tym o zatwierdzenie regulaminu, definicję zakazu spotkań politycznych oraz standardy ochrony małoletnich. Interesuje ją, kto opracował regulamin, czy został on uzgodniony z Urzędem Dzielnicy, oraz jakie procedury obowiązują w zakresie bezpieczeństwa dzieci.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy informuje, że odpowiedź na interpelację zostanie udzielona w późniejszym terminie ze względu na konieczność uzyskania dodatkowych informacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -837,7 +827,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "skorupa-kamil-interpelacja-nr-144",
-"updated": "2026-12-20T08:53:42",
+"updated": "2027-01-02T10:04:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/144.K.Skorupa+%28144-1%29_wcag.pdf/815bf8e2-fb8d-45e7-b00e-d606d38755ca?t=1790672827776",
 "pdf_pismo_nazwa": "144.K.Skorupa+(144-1)_wcag.pdf",
@@ -858,11 +848,12 @@
 "ulica": "Chełmżyńska"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Rondo Kazimierza Granzowa"
+"rodzaj": "skrzyzowanie",
+"ulica": "Chełmżyńska",
+"ulica2": "rondo Granzowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3ac89fdff72b",
 "lokalizacje": [
 {
@@ -870,14 +861,14 @@
 "lat": 52.258828,
 "lon": 21.125015,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Rondo Kazimierza Granzowa",
-"lat": 52.259126,
-"lon": 21.126815,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Chełmżyńska / Rondo Kazimierza Granzowa",
+"lat": 52.259386,
+"lon": 21.127033,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -889,7 +880,10 @@
 ],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Rembertów zwraca się do Zarządu Dróg Miejskich w Warszawie z prośbą o podjęcie działań w celu budowy ciągłej infrastruktury pieszej i rowerowej w ciągu ulicy Chełmżyńskiej na odcinku od ronda Granzowa do granicy administracyjnej m.st. Warszawy, w szczególności uwzględniając potrzeby rozwijającego się osiedla Leśny Park Rembertów.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Rembertów przekazał interpelację do Zarządu Dróg Miejskich z prośbą o udzielenie odpowiedzi w terminie do 10 dni od daty otrzymania zapytania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

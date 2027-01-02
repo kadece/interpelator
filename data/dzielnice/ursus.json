@@ -5833,7 +5833,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "laczykowska-magdalena-interpelacja-nr-616",
-"updated": "2026-12-20T08:55:49",
+"updated": "2027-01-02T10:04:32+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-09-17_616.pdf/b6022c48-d918-ba5d-bf10-76f852d8686b?t=1790251988374",
 "pdf_pismo_nazwa": "2026-09-17_616.pdf",
@@ -5847,18 +5847,24 @@
 {
 "rodzaj": "adres",
 "ulica": "Ryżowa",
-"numer": "33"
+"numer": "33B"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Ryżowa",
+"numer": "33B",
+"nazwa": "Szkoła Human to Human"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f77bdf2a1cfe",
 "lokalizacje": [
 {
-"nazwa": "Ryżowa 33",
-"lat": 52.192661,
-"lon": 20.908846,
+"nazwa": "Ryżowa 33B",
+"lat": 52.193249,
+"lon": 20.909548,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5870,7 +5876,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radna pyta o podjęcie działań mających na celu uporządkowanie organizacji ruchu i poprawę bezpieczeństwa w rejonie Szkoły Human to Human przy ul. Ryżowej 33B. Wnioskuje o analizę obecnego sposobu korzystania z terenu działki nr 1/8 z obrębu 2-11-16 oraz rozważenie utworzenia strefy Kiss & Ride lub wprowadzenia zakazu postoju z możliwością krótkotrwałego zatrzymania.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Ursus przekazał sprawę do Wydziału Dróg i Transportu m.st. Warszawy celem przeprowadzenia analizy i opracowania rozwiązań organizacyjnych w rejonie szkoły. Termin odpowiedzi nie został określony.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -5882,7 +5891,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "laczykowska-magdalena-interpelacja-nr-615",
-"updated": "2026-12-20T08:55:58",
+"updated": "2027-01-02T10:04:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-09-17_615.pdf/a8590ca7-d429-11ef-519e-6df9ee92b3b9?t=1790251988821",
 "pdf_pismo_nazwa": "2026-09-17_615.pdf",
@@ -5900,11 +5909,24 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Henryka I Brodatego",
+"ulica": "Henryka Brodatego",
 "numer": "51"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Henryka Brodatego",
+"ulica2": "Warszawska"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Na Skraju"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Ursus"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "180961cdb431",
 "lokalizacje": [
 {
@@ -5912,11 +5934,27 @@
 "lat": 52.197998,
 "lon": 20.856736,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Henryka I Brodatego / Warszawska",
+"lat": 52.193525,
+"lon": 20.859346,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Na Skraju",
+"lat": 52.158451,
+"lon": 20.943883,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Ursus"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -5924,7 +5962,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy zwraca uwagę na zagrożenia dla bezpieczeństwa ruchu drogowego na nowo wybudowanej drodze przy ul. Henryka Brodatego 51, w szczególności w rejonie dawnego mostku nad rzeką Żbikówką. Prosi o wprowadzenie progów zwalniających, oznakowania pionowego i poziomego oraz bezpiecznych przejść dla pieszych, a także o informację o etapie przejęcia drogi przez gminę i możliwościach podjęcia działań organizacyjnych.",
+"podsumowanie_odpowiedz": "Urząd zlecił przygotowanie projektu stałej organizacji ruchu z wyspowymi progami zwalniającymi w wnioskowanej lokalizacji. Projekt zostanie wdrożony po zatwierdzeniu w Biurze Zarządzania Ruchem Drogowym, planowo w 2027 roku. Dodatkowo ul. Henryka Brodatego objęta jest projektem stałej organizacji ruchu „tempo 30”, którego wdrożenie planowane jest do 24 listopada 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

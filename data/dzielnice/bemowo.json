@@ -6063,7 +6063,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "oborski-jaroslaw-interpelacja-nr-1049",
-"updated": "2026-12-20T08:49:47",
+"updated": "2027-01-02T10:03:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1049.pdf/08ccf982-1953-e4c6-fddc-774cd8750186?t=1790071577881",
 "pdf_pismo_nazwa": "Interpelacja+1049.pdf",
@@ -6081,29 +6081,51 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Lazurowa"
+"ulica": "Jelonki"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "ulica",
+"ulica": "Chrzanów"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Łazurowa"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Jana Kazimierza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bfe1a432abf1",
 "lokalizacje": [
+{
+"nazwa": "Jelonka",
+"lat": 52.344281,
+"lon": 21.018267,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Chrzanowska",
+"lat": 52.218204,
+"lon": 20.898029,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Lazurowa",
 "lat": 52.232267,
 "lon": 20.896693,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Jana Kazimierza",
+"lat": 52.223557,
+"lon": 20.942075,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6111,11 +6133,18 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście"
+"Bemowo",
+"Białołęka",
+"Wola"
 ],
 "obszary": [
-"Śródmieście"
-]
+"Bemowo",
+"Białołęka",
+"Wola"
+],
+"podsumowanie_pismo": "Radny zwraca się do Zarządu Transportu Miejskiego z prośbą o niewprowadzanie zmian w siatce połączeń autobusowych na Jelonkach i Chrzanowie, argumentując, że dotychczasowe ograniczenia utrudniły mieszkańcom podróżowanie.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazuje, że harmonogram konsultacji społecznych dotyczących zmian w układzie komunikacyjnym, związanych z wydłużeniem linii metra M2 do stacji Karolin, zostanie opublikowany na portalu konsultacje.um.warszawa.pl. Konsultacje obejmą spotkania stacjonarne, dyżury online oraz możliwość zgłaszania uwag przez portal. Zgłoszone uwagi zostaną uwzględnione w ostatecznej wersji projektu, a ZTM opublikuje raport podsumowujący w terminie do 60 dni od zakończenia konsultacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -12993,7 +12993,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "szyszko-karol-interpelacja-nr-11",
-"updated": "2026-12-20T08:53:17",
+"updated": "2027-01-02T10:04:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2838%29.pdf/87891e45-3ebf-3014-a540-8a0ca4bdcb57?t=1789636241871",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(38).pdf",
@@ -13011,54 +13011,63 @@
 "tresc_odpowiedzi": "W odpowiedzi na interpelację radnego Karola Szyszko z 10 września br. (przekazaną pismem o numerze UD-VII-WOR.0003.11.2026 z 21 września br. ~ data wpływu do ZDM 21 września br.) w sprawie funkcjonowania usługi carsharingu Bolt Drive oraz parkowania należących do ww. firmy pojazdów na ogólnodostępnych miejscach postojowych w Strefie Płatnego Parkowania Niestrzeżonego, Zarząd Dróg Miejskich stanowczo dementuje tezę przedstawioną w interpelacji.\nNie istnieje żadne porozumienie/abonament dla firm wynajmujących samochody. Podmioty carsharingowe obowiązują takie same zasady, jak każdego użytkownika drogi publicznej w strefie płatnego parkowania w Warszawie.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
-"rodzaj": "adres",
-"ulica": "Ratuszowa",
-"numer": "11"
+"rodzaj": "ulica",
+"ulica": "Ratuszowa"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Karola Darwina"
+"ulica": "11 Listopada"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Namysłowska"
+"ulica": "Starzyńskiego"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Jagiellońska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Darwina"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "dcf7904c2b2f",
 "lokalizacje": [
 {
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Ratuszowa",
+"lat": 52.25712,
+"lon": 21.030454,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Ratuszowa 11",
-"lat": 52.257952,
-"lon": 21.031634,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "11 Listopada",
+"lat": 52.262436,
+"lon": 21.037938,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Stefana Starzyńskiego",
+"lat": 52.265596,
+"lon": 21.026036,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Jagiellońska",
+"lat": 52.269612,
+"lon": 21.018178,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
 "nazwa": "Karola Darwina",
 "lat": 52.264199,
 "lon": 21.026528,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Namysłowska",
-"lat": 52.26402,
-"lon": 21.03309,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13070,7 +13079,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o podstawy prawne parkowania samochodów firmy Bolt Drive w Strefie Płatnego Parkowania Niestrzeżonego bez opłat oraz o ewentualne umowy lub abonamenty operatora z m.st. Warszawa. Interpelacja dotyczy także monitorowania koncentracji pojazdów carsharingowych, skarg mieszkańców i możliwości wprowadzenia ograniczeń w miejscach o deficycie miejsc parkingowych.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że nie istnieją żadne porozumienia ani abonamenty dla operatorów carsharingowych. Pojazdy firmy Bolt Drive podlegają takim samym zasadom parkowania jak inni użytkownicy dróg publicznych w Strefie Płatnego Parkowania Niestrzeżonego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

@@ -1802,7 +1802,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "grupa-radnych-interpelacja-nr-419",
-"updated": "2026-12-20T08:52:33",
+"updated": "2027-01-02T10:02:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+419.pdf/b632db1b-ddb1-1f3d-18d0-538ca7c6698d?t=1789734163217",
 "pdf_pismo_nazwa": "Interpelacja+419.pdf",
@@ -1819,71 +1819,26 @@
 "tresc_odpowiedzi": "Gi\r\nTe Burmistrz Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\n\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22 443 50 03, faks 22 443 50 04\r\nwilanow.sekretariatQaum.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa, 1 października 2026r.\r\n\r\nZnak sprawy: UD-XV-WOR.0003.19.2026\r\n\r\nPani Urszula Włodarska-Sęk\r\nRadna Dzielnicy Wilanów m.st.\r\nWarszawy\r\n\r\nPani Danuta Zygańska\r\n\r\nRadna Dzielnicy Wilanów m.st.\r\nWarszawy\r\n\r\nDotyczy: Interpelacji 419\r\n\r\nO a Mu Rade,\r\n\r\nw odpowiedzi na interpelację w sprawie organizacji szkoleń z zakresu ochrony ludności i obrony\r\ncywilnej uprzejmie informuję, że Urząd Dzielnicy płanuje przeprowadzenia tego rodzaju szkoleń dla\r\nmieszkańców na jesieni b.r. Szczegółowy harmonogram zostanie przekazany po zakończeniu procesu\r\nwyboru wykonawcy szkoleń.\r\n\r\nBURMISTKZ _\r\nDZIĘGNICYWILANOÓW\r\n\r\nEJ A PBZAWY\r\n\r\nLudwik Rakowski\r\n\r\nSprawę prowadzi: Beata Księżopolska, bksiezopolskaQum.warszawa.pl, telefon: 22 443 5035, adres\r\ndo korespondencji: ul. Klimczaka 2, 02-797 Warszawa.\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WIŁANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\nU 2 -10- 2026\r\n\r\nWPŁYNĘŁO\r\nEE\r\n| NRA",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "4"
-},
-{
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "2"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Aleja Wilanowska"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wilanów"
+"rodzaj": "dzielnica",
+"nazwa": "Wilanów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "f8d44f8a88a3",
-"lokalizacje": [
-{
-"nazwa": "Franciszka Klimczaka 4",
-"lat": 52.164505,
-"lon": 21.081641,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Franciszka Klimczaka 2",
-"lat": 52.164609,
-"lon": 21.082653,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Wilanowska",
-"lat": 52.174892,
-"lon": 21.044947,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Wilanów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radne dzielnicy wnioskują o informację dotyczącą statusu realizacji wniosku o dofinansowanie i przeprowadzenie szkoleń z zakresu ochrony ludności i obrony cywilnej (OLiOC) dla mieszkańców Dzielnicy Wilanów oraz planowanego terminu ich przeprowadzenia.",
+"podsumowanie_odpowiedz": "Urząd dzielnicy informuje, że planuje przeprowadzenie szkoleń dla mieszkańców na jesień danego roku. Szczegółowy harmonogram zostanie przekazany po zakończeniu procesu wyboru wykonawcy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1895,7 +1850,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-26",
 "slug": "wlodarska-sek-urszula-interpelacja-nr-418",
-"updated": "2026-12-20T08:48:46",
+"updated": "2027-01-02T10:02:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50025/672986/Interpelacja+418.pdf/bd4c3a54-b219-6721-6b1b-a4bec5bd5dde?t=1789734162555",
 "pdf_pismo_nazwa": "Interpelacja+418.pdf",
@@ -1912,30 +1867,13 @@
 "tresc_odpowiedzi": "SZ\r\n\r\na Zastępca Burmistrza Dzielnicy Wilanów Miasta Stołecznego Warszawy\r\nul. Franciszka Klimczaka 2, 02-797 Warszawa, tel. 22 443 50 02, 22 443 50 03, faks 22 443 50 04\r\nwilanow.sekretariatQum.warszawa.pl, um.warszawa.pl, wilanow.um.warszawa.pl\r\n\r\nWarszawa...c/10,..2026 r.\r\n\r\nZnak sprawy: UD-XV-WOR.0003.18.2026\r\n\r\nPani Urszula Włodarska-Sęk\r\nRadna Dzielnicy Wilanów\r\nm.st. Warszawy\r\n\r\nDotyczy: Interpelacji nr 418.\r\n\r\n/\r\n\r\n„Bak D 6 noe sz pa al lan ,\r\nW odpowiedzi na interpelację nr 418 z dnia 18 września 2026 roku dotyczącej, remontu obiektu\r\nuznanego za budowlę ochronną wymienioną w załączniku do Zarządzenia nr 497/2026 z dnia 18\r\nmarca 2026 roku uprzejmie informuję, że za remont tego obiektu w zakresie odtworzenia budowli\r\nochronnej odpowiedzialny jest Stołeczny Zarząd Rozbudowy Miasta (SZRM). W związku z powyższym\r\nzwracamy się z prośbą o informację odnośnie zakresu przebudowy co umożliwi udzielnie Pani\r\n\r\nodpowiedzi.\r\n\r\n<— J TAE * EL\r\n\r\nS75TĘPCA BURMISTRZA\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nURZĄD DZIELNICY WILANÓW\r\nWYDZIAŁ OBSŁUGI RADY DZIELNICY\r\ndla DZIELNICY WILANÓW\r\n\r\n09 -10- 2026\r\n\r\nWPŁYNĘŁO",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "4"
-},
-{
-"rodzaj": "adres",
-"ulica": "Franciszka Klimczaka",
-"numer": "2"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Aleja Wilanowska"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "16"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wilanów"
+"ulica": "Klimczaka",
+"numer": "4",
+"nazwa": "szkoła (budowla ochronna)"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "abb76389f512",
 "lokalizacje": [
 {
@@ -1943,28 +1881,7 @@
 "lat": 52.164505,
 "lon": 21.081641,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Franciszka Klimczaka 2",
-"lat": 52.164609,
-"lon": 21.082653,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Wilanowska",
-"lat": 52.174892,
-"lon": 21.044947,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1976,7 +1893,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o podjęcie działań modernizacyjnych oraz wdrożenie dodatkowych systemów zabezpieczeń w obiekcie oświatowym wyznaczonym jako budowla ochronna na terenie Dzielnicy Wilanów. Interesuje ją analiza koniecznej modernizacji techniczno-budowlanej, termin jej zakończenia oraz możliwość ubiegania się o dofinansowanie. Proponuje także wdrożenie programu ochrony przed odłamkami szkła poprzez oklejenie okien folią bezpieczną.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że za remont obiektu w zakresie odtworzenia budowli ochronnej odpowiedzialny jest Stołeczny Zarząd Rozbudowy Miasta. W związku z tym zwraca się z prośbą o informację dotyczącą zakresu przebudowy, aby udzielić odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
