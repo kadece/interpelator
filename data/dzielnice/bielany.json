@@ -7460,7 +7460,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "radziejewska-joanna-interpelacja-nr-298",
-"updated": "2026-12-20T09:56:30",
+"updated": "2027-01-02T10:23:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+298-2026+%281%29.pdf/a235fb9b-fbde-4d27-40a8-9df48d7ead74?t=1788348800382",
 "pdf_pismo_nazwa": "interpelacja+298-2026+(1).pdf",
@@ -7479,10 +7479,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Aleja Władysława Reymonta"
+"ulica": "W. Reymonta"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Bazar Wolumen"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Przystanek autobusowy Wawrzyszew"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "de4405df3627",
 "lokalizacje": [
 {
@@ -7490,10 +7498,19 @@
 "lat": 52.275768,
 "lon": 20.938343,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Wawrzyszew",
+"lat": 52.286347,
+"lon": 20.939515,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Bazar Wolumen"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -7502,7 +7519,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna pyta o usunięcie bałaganu na zapleczu pawilonów handlowych na bazarze Wolumen od strony ulicy W. Reymonta oraz o poprawienie uszkodzonych osłon ogrodzenia.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje o planowanych pracach rekultywacyjnych zdegradowanej zieleni w wskazanym miejscu. Osłony ogrodzenia zostały zdemontowane.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7514,7 +7534,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-16",
 "slug": "joanna-radziejewska-interpelacja-nr-297",
-"updated": "2026-12-20T09:57:28",
+"updated": "2027-01-02T10:23:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+297-2026+%281%29.pdf/5aa473e7-c2f8-b9ad-08a1-789a358c840f?t=1788348764809",
 "pdf_pismo_nazwa": "interpelacja+297-2026+(1).pdf",
@@ -7533,11 +7553,16 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Aleja Władysława Reymonta",
+"ulica": "Reymonta",
 "numer": "28"
+},
+{
+"rodzaj": "adres",
+"ulica": "Reymonta",
+"numer": "30"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2690fc95fe8c",
 "lokalizacje": [
 {
@@ -7545,7 +7570,14 @@
 "lat": 52.279105,
 "lon": 20.939942,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleja Władysława Reymonta 30",
+"lat": 52.2799,
+"lon": 20.940174,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7557,7 +7589,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o podcięcie krzewów wzdłuż ulicy Reymonta 28 i 30, które utrudniają poruszanie się po drodze pieszo-rowerowej.",
+"podsumowanie_odpowiedz": "Została przekazana do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Bielany celem rozpatrzenia i podjęcia działań, gdyż krzewy znajdują się poza pasem drogowym ulicy Reymonta, na terenie zarządzanym przez ZGN.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7569,7 +7604,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-15",
 "slug": "joanna-radziejewska-interpelacja-nr-296",
-"updated": "2026-12-20T09:57:38",
+"updated": "2027-01-02T10:23:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+296-2026+%281%29.pdf/c46fa1c4-c3ec-c4a8-e478-78f99dbf815e?t=1788348735364",
 "pdf_pismo_nazwa": "interpelacja+296-2026+(1).pdf",
@@ -7588,19 +7623,24 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Stefana Żeromskiego",
-"numer": "66"
+"ulica": "Żeromskiego",
+"numer": "66/72"
+},
+{
+"rodzaj": "adres",
+"ulica": "Żeromskiego",
+"numer": "66/72a"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7204fd584243",
 "lokalizacje": [
 {
-"nazwa": "Stefana Żeromskiego 66",
+"nazwa": "Stefana Żeromskiego 66/72",
 "lat": 52.278429,
 "lon": 20.940876,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7612,7 +7652,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy zwraca uwagę na obecność wraków samochodu i motoru na podwórku między blokami przy ul. Żeromskiego 66/72 i Żeromskiego 66/72a, stanowiące zagrożenie dla użytkowników siłowni plenerowej i placu zabaw. Wnioskuje o ich usunięcie, podkreślając, że pojazdy nie posiadają tablic rejestracyjnych i są niezdatne do użytku.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Bielany wystąpił do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Bielany z wnioskiem o podjęcie działań w celu usunięcia wraków. Z uwagi na położenie terenu poza pasem drogowym, zaproponowano zmianę organizacji ruchu poprzez wyznaczenie strefy ruchu, co umożliwi zastosowanie przepisów prawa o ruchu drogowym. Zakład zobowiązany jest poinformować Urząd o podjętych działaniach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7624,7 +7667,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "joanna-radziejewska-interpelacja-nr-295",
-"updated": "2026-12-20T09:57:46",
+"updated": "2027-01-02T10:23:39+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+295-2026+%281%29.pdf/61ba8906-0886-aa70-7e01-2a6c47548e22?t=1788348709751",
 "pdf_pismo_nazwa": "interpelacja+295-2026+(1).pdf",
@@ -7646,7 +7689,7 @@
 "ulica": "Estrady"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d42f7c6177f9",
 "lokalizacje": [
 {
@@ -7654,7 +7697,7 @@
 "lat": 52.297175,
 "lon": 20.880156,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7666,7 +7709,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o przeprowadzenie badań natężenia ruchu i pomiaru hałasu na ulicy Estrady z powodu skarg mieszkańców na wzmożony ruch i zagrożenie bezpieczeństwa.",
+"podsumowanie_odpowiedz": "Zarząd dzielnicy przekazał interpelację do Zarządu Dróg Miejskich w celu uzyskania informacji i udzielenia odpowiedzi po otrzymaniu niezbędnych danych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7678,7 +7724,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-05",
 "slug": "jezewski-jacek-interpelacja-nr-294",
-"updated": "2026-12-20T09:57:56",
+"updated": "2027-01-02T10:23:44+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+294-2026+%281%29.pdf/be90d257-881a-54c0-a57b-0859d9148b93?t=1788348679560",
 "pdf_pismo_nazwa": "interpelacja+294-2026+(1).pdf",
@@ -7696,31 +7742,26 @@
 "tresc_odpowiedzi": "Warszawa, 11 września 2026 r.\nZnak sprawy: UD-III-WOR.0003.1.2026.KBO\nPan Jacek Jeżewski\nRadny Dzielnicy Bielany m. st. Warszawy\nDotyczy: interpelacji w sprawie budynków należących do spółdzielni mieszkaniowych\nW odpowiedzi na interpelację z 28 sierpnia 2026r. znak UD-III-WOR.0003.1.2026.KBO, w sprawie budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Bielany m.st. Warszawy, które znajdują się na tzw. „nieuregulowanych gruntach” oraz na prawie użytkowania wieczystego i dzierżawy pragnę poinformować, że z uwagi na duży zakres zawartych pytań odpowiedź na interpelację zostanie udzielona w późniejszym terminie.\nOsoba do kontaktu: Tomasz Knop, tknop@um.warszawa.pl, telefon 22 443-47-17,\nadres do korespondencji: S. Żeromskiego 29, 01-882 Warszawa,\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-88694-55248-DDWHG-26.\n\nZASTĘPCA BURMISTRZA\nDZIELNICY BIELANY M. ST. WARSZAWY\n/-/ Włodzimierz Piątkowski",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"rodzaj": "dzielnica",
+"nazwa": "Bielany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fea7471c73ff",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Bielany"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny pyta o dane dotyczące budynków należących do spółdzielni mieszkaniowych na terenie Dzielnicy Bielany, które znajdują się na gruntach nieuregulowanych, użytkowania wieczystego lub dzierżawy. Żąda podania adresów budynków, nazw spółdzielni oraz informacji o opłatach, terminach ustanowienia praw i wysokości opłat.",
+"podsumowanie_odpowiedz": "Zarzad Dzielnicy Bielany informuje, że ze względu na zakres pytań odpowiedź na interpelację zostanie udzielona w późniejszym terminie. Kontakt: Tomasz Knop, tknop@um.warszawa.pl, tel. 22 443-47-17.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

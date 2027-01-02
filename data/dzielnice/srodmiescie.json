@@ -5492,7 +5492,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "salach-piotr-interpelacja-nr-685",
-"updated": "2026-12-20T10:00:38",
+"updated": "2027-01-02T10:24:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/685_PSalach.pdf/6993ecee-45f2-7d08-99b4-2af3ce712ec2?t=1788175361668",
 "pdf_pismo_nazwa": "685_PSalach.pdf",
@@ -5512,52 +5512,63 @@
 "tresc_odpowiedzi": "Warszawa, 17 września 2026 r.\nWEW/6357/2026/UD-IX-WOD-ZD\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 685\nSzanowny Panie Wiceprzewodniczący,\nodpowiadając na Pana interpelację w sprawie upamiętnienia Wandy Traczyk-Stawskiej „Pączek” poprzez nadanie jej imienia jednej z przestrzeni publicznych w Śródmieściu informuję, że Pan Paweł Piechna, Zastępca Dyrektora Biura Geodezji i Katastru Urzędu m.st. Warszawy przekazał, że zgodnie z Uchwałą Nazewniczą sprawa nadania nazwy zostanie przekazana do opinii Zespołu Nazewnictwa Miejskiego oraz Komisji ds. Nazewnictwa Miejskiego Rady m.st. Warszawy.\nKolejne informacje w przedmiotowej sprawie otrzyma Pan niezwłocznie po zakończeniu posiedzeń ww. gremiów.\nBurmistrz Dzielnicy\nAleksander Ferens\n\nWarszawa, 23 września 2026 r.\nWEW/9120/2026/UD-IX-WOD-ZD\nPan\nPiotr Salach\nWiceprzewodniczący\nRady Dzielnicy Śródmieście m.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 685\nSzanowny Panie Wiceprzewodniczący,\nnawiązując do mojej odpowiedzi z 17 września br. na Pana interpelację w sprawie upamiętnienia Wandy Traczyk-Stawskiej „Pączek\" poprzez nadanie jej imienia jednej z przestrzeni publicznych w Śródmieściu informuję, że Pan Paweł Piechna, Zastępca Dyrektora Biura Geodezji i Katastru Urzędu m.st. Warszawy przekazał, że zgodnie z Uchwałą Nazewniczą sprawa ta została przekazana do Zespołu Nazewnictwa Miejskiego oraz Komisji ds. Nazewnictwa Miejskiego Rady m.st. Warszawy. Ww. gremia na posiedzeniach w dniach 09.09.2026 r. i 16.09.2026 r., zajęły się sprawą upamiętnienia Wandy Traczyk-Stawskiej „Pączek\" jednak nie zajęły ostatecznego stanowiska, z uwagi na fakt, iż dwóch innych dzielnic wpłynęły podobne zgłoszenia.\nPan Paweł Piechna poinformował, że przedmiotowa sprawa wymaga dalszych uzgodnień oraz analizy przedstawionych propozycji. Dodał również, iż Prezydent m.st. Warszawy rozważa odstąpienie od 5 letniej karencji dla nadania nazwy pamiątkowej obiektowi miejskiemu, wynikającej z § 9 Uchwały Nazewniczej.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Aleje Jerozolimskie"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Trakt Napoleoński"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Powiśle"
+"nazwa": "Plac Pięciu Rogów"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Nówka Funkiel"
+"rodzaj": "ulica",
+"ulica": "Nowy Świat"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Chmielna"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Bracka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Marszałkowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a4f156a2c0f7",
 "lokalizacje": [
 {
-"nazwa": "Aleje Jerozolimskie",
-"lat": 52.208129,
-"lon": 20.946597,
+"nazwa": "Plac Pięciu Rogów",
+"lat": 52.23272,
+"lon": 21.015344,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Trakt Napoleoński",
-"lat": 52.193428,
-"lon": 21.19651,
+"nazwa": "Nowy Świat",
+"lat": 52.23307,
+"lon": 21.019576,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Warszawa Powiśle",
-"lat": 52.234078,
-"lon": 21.029892,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Chmielna",
+"lat": 52.229081,
+"lon": 20.999814,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Nówka Funkiel",
-"lat": 52.247231,
-"lon": 21.083389,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Bracka",
+"lat": 52.230942,
+"lon": 21.018913,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Marszałkowska",
+"lat": 52.230908,
+"lon": 21.010933,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -5565,13 +5576,16 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Południe",
-"Śródmieście"
+"Śródmieście",
+"Wola"
 ],
 "obszary": [
-"Praga-Południe",
-"Śródmieście"
-]
+"Śródmieście",
+"Wola"
+],
+"podsumowanie_pismo": "Radny wnioskuje o rozważenie upamiętnienia Wandy Traczyk-Stawskiej poprzez nadanie jej imienia jednej z przestrzeni publicznych w Śródmieściu, w szczególności Placu Pięciu Rogów lub innej zrewitalizowanej przestrzeni w bezpośrednim sąsiedztwie. Zwraca uwagę na jej wyjątkowe zasługi dla Warszawy, status Honorowej Obywatelki oraz związek z obszarem Śródmieścia, a także możliwość odstąpienia od pięcioletniej karencji w nazewnictwie.",
+"podsumowanie_odpowiedz": "Urząd przekazał sprawę do opinii Zespołu Nazewnictwa Miejskiego oraz Komisji ds. Nazewnictwa Miejskiego Rady m.st. Warszawy. Gremia nie zajęły ostatecznego stanowiska z uwagi na zbieżne wnioski z innych dzielnic. Prezydent rozważa odstąpienie od pięcioletniej karencji w nazewnictwie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

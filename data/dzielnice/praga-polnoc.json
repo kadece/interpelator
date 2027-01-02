@@ -13451,7 +13451,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-09",
 "slug": "szyszko-karol-interpelacja-nr-8",
-"updated": "2026-12-20T09:55:11",
+"updated": "2027-01-02T10:22:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2830%29.pdf/0074a8a1-461a-0757-eaf1-ae775f90a89a?t=1788766500582",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(30).pdf",
@@ -13469,11 +13469,12 @@
 "tresc_odpowiedzi": "Odpowiadając na interpelację radnego Karola Szyszko z 26 sierpnia br. (przekazaną pismem o numerze UD-VII-WOR.0003.8.2026 z 11 września br. ~ data wpływu do ZDM 14 września br.) w sprawie przebudowy Placu Hallera, Zarząd Dróg Miejskich informuje, że wskazana inwestycja znajduje się obecnie na etapie opracowywania dokumentacji projektowej.\nW związku z rozbieżnymi stanowiskami jednostek miejskich konieczne było rozstrzygnięcie kierunkowe dotyczące zakresu przebudowy. Dotychczasowy harmonogram prac projektowych wymaga aktualizacji.\nZespół koordynacyjny analizujący założenia projektowe podjął decyzję o pozostawieniu pętli autobusowej w jej obecnej lokalizacji. Tym samym nie będą procedowane rozwiązania zakładające jej przeniesienie w rejon Ronda Starzyńskiego.\nNa wykonanie dokumentacji projektowej zabezpieczono środki finansowe w wysokości 2 207 715 zł.\nJednocześnie informujemy, że w przypadku podjęcia decyzji o organizacji spotkań z mieszkańcami oraz przedstawicielami Rady Dzielnicy, informacja zostanie przekazana zainteresowanym stronom w odpowiednim terminie.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Plac generała Józefa Hallera"
+"rodzaj": "obiekt",
+"ulica": "Hallera",
+"nazwa": "Plac Hallera"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b0e9d41033df",
 "lokalizacje": [
 {
@@ -13481,7 +13482,7 @@
 "lat": 52.259944,
 "lon": 21.02849,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13493,7 +13494,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o aktualny etap realizacji dokumentacji projektowej przebudowy placu Hallera, harmonogram inwestycji, zabezpieczenie budżetu oraz termin spotkania z mieszkańcami. Wnioskuje również o rezygnację z przeniesienia pętli autobusowej z placu Hallera w rejon ronda Starzyńskiego.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że inwestycja znajduje się na etapie opracowywania dokumentacji projektowej, wymagającej aktualizacji harmonogramu z powodu rozbieżnych stanowisk jednostek miejskich. Zespół koordynacyjny podjął decyzję o pozostawieniu pętli autobusowej w obecnej lokalizacji. Środki finansowe w wysokości 2 207 715 zł zostały zabezpieczone na dokumentację projektową. Informacja o spotkaniach z mieszkańcami i przedstawicielami Rady Dzielnicy zostanie przekazana w odpowiednim terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13505,7 +13509,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "szyszko-karol-interpelacja-nr-7",
-"updated": "2026-12-20T09:55:21",
+"updated": "2027-01-02T10:22:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2829%29.pdf/474b3492-ac96-80ae-f1df-68c6eaeeabc5?t=1788766411322",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(29).pdf",
@@ -13523,53 +13527,19 @@
 "tresc_odpowiedzi": "w nawiązaniu do pisma nr UD-VII-WOR.0003.7.2026 dotyczącego interpelacji Radnego Dzielnicy Praga-Północ m.st. Warszawy Pana Karola Szyszko w sprawie zapewnienia tłumacza języka migowego podczas kolejnych spotkań poświęconych kwestiom bezpieczeństwa uprzejmie informuję, że Delegatura Stołecznego Centrum Bezpieczeństwa dostrzega potrzebę zapewnienia dostępności organizowanych wydarzeń dla wszystkich mieszkańców.\nW związku z powyższym, w miarę posiadanych możliwości organizacyjnych i technicznych, Delegatura będzie podejmować działania zmierzające do zapewnienia połączenia z tłumaczem polskiego języka migowego podczas organizowanych spotkań z mieszkańcami.\nJednocześnie wskazuję, że spotkania te mają charakter otwarty i nie wymagają wcześniejszej rejestracji uczestników, co uniemożliwia każdorazowe wcześniejsze rozpoznanie potrzeb w zakresie zapewnienia dostępności. Niemniej jednak Delegatura Stołecznego Centrum Bezpieczeństwa będzie na bieżąco monitorować potrzeby zgłaszane przez mieszkańców, dążąc do zapewnienia możliwie najszerszej dostępności organizowanych wydarzeń, w tym dla osób z niepełnosprawnością słuchu, zgodnie z zasadą równego dostępu do informacji oraz udziału w życiu publicznym.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Plac generała Józefa Hallera"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Praga"
+"ulica": "Plac Hallera"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9b36f730a2f7",
 "lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Plac generała Józefa Hallera",
 "lat": 52.259944,
 "lon": 21.02849,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Praga",
-"lat": 52.277511,
-"lon": 21.022353,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13577,13 +13547,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
-"Wawer"
+"Praga-Północ"
 ],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ zwraca się z interpelacją dotyczącą zapewnienia tłumacza języka migowego podczas kolejnych spotkań poświęconych kwestiom bezpieczeństwa, aby umożliwić udział osobom głuchym.",
+"podsumowanie_odpowiedz": "Delegatura Stołecznego Centrum Bezpieczeństwa deklaruje podejmowanie działań zmierzających do zapewnienia tłumacza polskiego języka migowego podczas spotkań, monitorując na bieżąco zgłaszane potrzeby mieszkańców.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13595,7 +13566,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "szyszko-karol-interpelacja-nr-6",
-"updated": "2026-12-20T09:55:36",
+"updated": "2027-01-02T10:22:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2834%29.pdf/950d9e15-3207-c36c-fda9-b0aac470385d?t=1788766786327",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(34).pdf",
@@ -13613,11 +13584,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Józefa Szanajcy",
+"ulica": "Szanajcy",
 "numer": "5"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "b1895605c7a8",
 "lokalizacje": [
 {
@@ -13625,7 +13596,7 @@
 "lat": 52.262036,
 "lon": 21.02631,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13637,7 +13608,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o postęp prac przygotowawczych (projektowanie, pozyskiwanie zgód) oraz harmonogram budowy zaplecza szatniowo-sanitarnego na terenie Orlika przy ul. Szanajcy 5. Interesuje go także, czy Zarząd Dzielnicy planuje inwestycje na terenie Orlika i przyległym terenie otwartym.",
+"podsumowanie_odpowiedz": "Zarząd Rozbudowy Miasta informuje, że prace przygotowawcze (w tym projekt budowlany z pozwoleniem na budowę) są w toku, a harmonogram realizacji nie został jeszcze opracowany ze względu na trwające uzgodnienia z gestorami sieci.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13649,7 +13623,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-23",
 "slug": "szyszko-karol-interpelacja-nr-5",
-"updated": "2026-12-20T09:55:43",
+"updated": "2027-01-02T10:22:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2832%29.pdf/2ff93647-beb1-255e-2d36-844f0363843f?t=1788766740198",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(32).pdf",
@@ -13667,42 +13641,19 @@
 "tresc_odpowiedzi": "Biblioteka nie prowadziła dotychczas konkretnych rozmów z Zarządem Dzielnicy w sprawie przeniesienia filii przy ul. Ząbkowskiej, ponieważ obecnie trwa realizacja placówki przy ul. Wileńskiej, będącej efektem połączenia dwóch dotychczasowych placówek w jedną lokalizację.\nZasadne byłoby jednak rozważenie przeniesienia filii przy ul. Ząbkowskiej do innej siedziby, zlokalizowanej w rejonie Starej Pragi, najlepiej w pobliżu Urzędu Dzielnicy.\nObecna siedziba przy ul. Ząbkowskiej nie daje możliwości odpowiedniego dostosowania placówki do potrzeb osób z niepełnosprawnościami. Szczególnie problematyczny jest oddział dziecięcy, do którego prowadzą strome schody. W lokalu brakuje również miejsca na swobodne przechowywanie wózków, a ze względu na warunki lokalowe nie ma możliwości zainstalowania windy.\nDocelowo filia powinna mieścić się na parterze, posiadać bezpośrednio dostępne wejście z poziomu ulicy oraz zapewniać możliwość korzystania z niej wszystkim mieszkańcom, w tym osobom z niepełnosprawnościami, rodzicom z wózkami dziecięcymi i osobom mającym trudności z poruszaniem się.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Praga"
+"rodzaj": "obszar",
+"nazwa": "Stara Praga"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d082e7b3b743",
 "lokalizacje": [
 {
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Praga",
-"lat": 52.277511,
-"lon": 21.022353,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Stara Praga",
+"lat": 52.247558,
+"lon": 21.034374,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13710,13 +13661,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
-"Wawer"
+"Praga-Północ"
 ],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o podjęte działania Zarządu Dzielnicy w sprawie utworzenia filii biblioteki w rejonie Starej Pragi oraz o przewidywany termin jej otwarcia.",
+"podsumowanie_odpowiedz": "Biblioteka nie prowadziła rozmów z Zarządem Dzielnicy w sprawie przeniesienia filii przy ul. Ząbkowskiej, gdyż trwa realizacja nowej placówki przy ul. Wileńskiej. Rozważane jest przeniesienie istniejącej filii do innej lokalizacji w rejonie Starej Pragi, najlepiej w pobliżu Urzędu Dzielnicy, z uwagi na brak dostępności dla osób z niepełnosprawnościami w obecnym miejscu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13728,7 +13680,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "szyszko-karol-interpelacja-nr-4",
-"updated": "2026-12-20T09:55:50",
+"updated": "2027-01-02T10:23:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2831%29.pdf/e9c356e7-7507-c091-8228-f5a2f0f1cb25?t=1788766711699",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(31).pdf",
@@ -13746,42 +13698,20 @@
 "tresc_odpowiedzi": "Odpowiadając na interpelację dotyczącą modernizacji Ośrodka Namysłowska Stołeczne Centrum Sportu Aktywna Warszawa informuje, że w ramach realizowanej inwestycji nie przewidziano odtworzenia siłowni.\nGłówny zakres działalności nowego obiektu będzie koncentrował się na funkcjach pływackich i rekreacji wodnej.\nW nowym obiekcie zaplanowano:\nbaseny sportowe i rekreacyjne,\nzjeżdżalnie wodne,\ntrybuny dla widowni,\nstrefę saun z zewnętrznym ogrodem.\nWarto również podkreślić, że w ramach I etapu inwestycji Ośrodek Namysłowska zostanie wzbogacony o otwartą przestrzeń do uprawiania sportów miejskich, wyposażoną w urządzenia sportowe i rekreacyjne.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Praga"
+"ulica": "Namysłowska",
+"nazwa": "Ośrodek Namysłowska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bd39953d4256",
 "lokalizacje": [
 {
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
+"nazwa": "Ośrodek Namysłowska",
+"lat": 52.266717,
+"lon": 21.034108,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Praga",
-"lat": 52.277511,
-"lon": 21.022353,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13789,13 +13719,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
-"Wawer"
+"Praga-Północ"
 ],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta, czy w ramach modernizacji Ośrodka Namysłowska zaplanowano odtworzenie siłowni, która funkcjonowała przed zamknięciem obiektu, ze względu na zapotrzebowanie mieszkańców na działalność sportową.",
+"podsumowanie_odpowiedz": "Stołeczne Centrum Sportu Aktywna Warszawa odpowiada, że w ramach modernizacji Ośrodka Namysłowska nie przewidziano odtworzenia siłowni. Nowy obiekt będzie koncentrował się na funkcjach pływackich i rekreacji wodnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13807,7 +13738,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "szyszko-karol-interpelacja-nr-3",
-"updated": "2026-12-20T09:55:58",
+"updated": "2027-01-02T10:23:06+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2833%29.pdf/10960fdb-9779-1874-e024-8e22f247a5f0?t=1788766762576",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(33).pdf",
@@ -13825,56 +13756,26 @@
 "tresc_odpowiedzi": "Szanowny Panie, w odpowiedzi na interpelację z dnia 1 września 2026 r. w sprawie realizacji Gminnego Programu Rewitalizacji m.st. Warszawy do roku 2030 i planów ustanowienia Specjalnej Strefy Rewitalizacji, uprzejmie informuję:\nZgodnie z Rozdziałem 13 GPR    m.st. Warszawy do 2030 r. przyjętego uchwałą nr X/330/2024 Rady m.st. Warszawy z dnia 19 września 2024 r„ na obszarze rewitalizacji lub wybranych podobszarach rewitalizacji, w tym na podobszarach Stara Praga, Nowa Praga i Szmulowizna, przewidziano możliwość utworzenia Specjalnej Strefy Rewitalizacji w rozumieniu art. 252 ustawy z dnia 9 października 2015 r. o rewitalizacji.\nObecnie w Biurze Polityki Lokalowej trwają prace związane ze zgromadzeniem i opracowaniem materiału analitycznego niezbędnego do podjęcia decyzji w sprawie zasadności ustanowienia SSR w Warszawie.\nNa podstawie zgromadzonego materiału zostanie podjęta decyzja, czy zostanie SSR ustanowiona. Jeśli tak, czy powinna obejmować cały obszar rewitalizacji czy wybrane podobszary. Jaki zastosować dobór narzędzi SSR adekwatne do realnych barier rewitalizacji w poszczególnych podobszarach. Należy także ocenić skutki społeczne i przestrzenne zastosowania instrumentów, w szczególności w kontekście ryzyk wykluczenia i wypychania mieszkańców.\nW tym celu zostało zlecone wykonanie kompleksowego opracowania eksperckiego pn. „Świadczenie usługi doradztwa eksperckiego polegającego na wykonaniu kompleksowego opracowania analitycznego związanego z planowanym ustanowieniem SSR na obszarze rewitalizacji m.st Warszawy” z terminem realizacji do 31 marca 2027 r \nDysponowanie pełnym, porównywalnym materiałem analitycznym pozwoli w sposób racjonalny i odpowiedzialny ocenić, czy i w jakim zakresie w m.st. Warszawie zasadne jest ustanowienie SSR, dla których podobszarów i z jakim zestawem narzędzi, w tym w zakresie dotacji dla wspólnot i spółdzielni mieszkaniowych, o których Pan Radny wspomina w interpelacji.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Praga"
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c32104b6a6dd",
-"lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Praga",
-"lat": 52.277511,
-"lon": 21.022353,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Praga-Północ",
-"Wawer"
+"dzielnice_tekst": [
+"Praga-Północ"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta, czy w ramach realizacji Gminnego Programu Rewitalizacji planowane jest wprowadzenie Specjalnej Strefy Rewitalizacji na terenie Pragi-Północ oraz czy Prezydent planuje wystąpić do Rady Warszawy z wnioskiem o jej utworzenie. Zwraca uwagę na potrzebę wsparcia finansowego dla wspólnot i spółdzielni mieszkaniowych.",
+"podsumowanie_odpowiedz": "Urząd informuje, że zgodnie z Gminnym Programem Rewitalizacji istnieje możliwość utworzenia Specjalnej Strefy Rewitalizacji na obszarze rewitalizacji, w tym na podobszarach Stara Praga, Nowa Praga i Szmulowizna. Obecnie trwają prace analityczne, których wyniki pozwolą podjąć decyzję o zasadności ustanowienia SSR, zakresie jej objęcia oraz narzędziach wsparcia, w tym dotacjach dla wspólnot i spółdzielni mieszkaniowych. Termin zakończenia opracowania przewidziany jest na 31 marca 2027 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13886,7 +13787,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-16",
 "slug": "szyszko-karol-interpelacja-nr-2",
-"updated": "2026-12-20T09:56:07",
+"updated": "2027-01-02T10:23:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2835%29.pdf/7afb161c-ebca-e9c7-caee-b2b2e3d98dbe?t=1788766808680",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(35).pdf",
@@ -13904,56 +13805,26 @@
 "tresc_odpowiedzi": "w odpowiedzi na interpelację w sprawie zabezpieczenia niezbędnych środków finansowych oraz zaplanowanie otwartych konkursów ofert na realizację w 2027 roku zadania publicznego w zakresie wspierania i upowszechniania kultury fizycznej uprzejmie informuję iż, w kalendarium wydarzeń na 2027 rok, zaplanowane są środki na organizację w/w otwartych konkursów ofert pod nazwą: Praskie Imprezy Sportowo-Rekreacyjne oraz na organizacje współzawodnictwa sportowego dzieci i młodzieży pod nazwą: Warszawska Olimpiada Młodzieży na Pradze-Północ.\nJednocześnie informuje iż, Urząd Dzielnicy Praga-Północ m.st. Warszawy nie posiada środków finansowych na organizację Praskich Obozów Sportowo-Rekreacyjnych, ponieważ skupia się na wspieraniu sportu w dzielnicy poprzez inne formy aktywności, takich jak organizacja wydarzeń sportowych czy bezpośrednie wsparcie północno-praskich klubów sportowych, stowarzyszeń oraz fundacji poprzez obniżenie opłat w wysokości 50% od kwoty brutto za korzystanie z bazy sportowej w Dzielnicowym Ośrodku Sportu i Rekreacji Dzielnicy Praga-Północ m.st. Warszawy.\nNiezależnie od tego. Urząd Dzielnicy Praga-Północ sprawdza możliwości zabezpieczenia środków na te cele w ramach ewaluacji Gminnego Programu Rewitalizacji.\nPonadto Ministerstwo Sportu i Turystyki regularnie ogłasza programy wsparcia skierowane do klubów sportowych i organizacji pozarządowych, które organizują obozy sportowe dla dzieci i młodzieży. Przykładem jest program „Aktywne Wakacje\", który wspiera wyjazdowe obozy sportowe.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Praga"
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1de15a4a504f",
-"lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Praga",
-"lat": 52.277511,
-"lon": 21.022353,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Praga-Północ",
-"Wawer"
+"dzielnice_tekst": [
+"Praga-Północ"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ wnioskuje o zabezpieczenie środków finansowych i zaplanowanie otwartych konkursów ofert na realizację w 2027 roku zadania publicznego dotyczącego wspierania i upowszechniania kultury fizycznej, w tym organizacji „Praskich Obozów Sportowo-Rekreacyjnych” oraz szkolenia sportowego dzieci i młodzieży.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Praga-Północ informuje, że w kalendarium na 2027 rok zaplanowano środki na organizację konkursów ofert pod nazwą „Praskie Imprezy Sportowo-Rekreacyjne” oraz „Warszawska Olimpiada Młodzieży na Pradze-Północ”. Nie przewiduje się natomiast środków na „Praskie Obozy Sportowo-Rekreacyjne”, gdyż wsparcie sportu realizowane jest poprzez inne formy, w tym obniżenie opłat za korzystanie z bazy sportowej. Urząd sprawdza możliwości zabezpieczenia środków w ramach Gminnego Programu Rewitalizacji oraz wskazuje na dostępne programy Ministerstwa Sportu i Turystyki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13965,7 +13836,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "szyszko-karol-interpelacja-nr-1",
-"updated": "2026-12-20T09:56:21",
+"updated": "2027-01-02T10:23:23+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2828%29.pdf/9618a263-df43-8936-5105-ae877a15b3f4?t=1788765435520",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(28).pdf",
@@ -13988,7 +13859,7 @@
 "numer": "11"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a8e2349631c0",
 "lokalizacje": [
 {
@@ -13996,7 +13867,7 @@
 "lat": 52.260572,
 "lon": 21.039804,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14008,7 +13879,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o datę zwrotu nieruchomości przy ul. Środkowej 11 prywatnym właścicielom, podstawę prawną zwrotu, tożsamość beneficjentów oraz analizę sytuacji lokatorów przeprowadzoną przed zwrotem. Interpelacja dotyczy także liczby gospodarstw domowych w dniu zwrotu i obecnie, stanu umów najmu, przekazanej dokumentacji nowym właścicielom oraz działań podejmowanych przez Zarząd Dzielnicy w zakresie pomocy mieszkaniowej dla mieszkańców.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy przekazuje, że od zwrotu nieruchomości przy ul. Środkowej 11 złożono 25 wniosków o pomoc mieszkaniową, w tym 2 o lokal z zasobu TBS. Informacje dotyczące wniosków przedstawiono w załączonej tabeli. Dokumentacja dotycząca indywidualnych spraw mieszkańców nie może być udostępniona ze względu na ochronę danych osobowych. Każdorazowo uwzględniano specyficzną sytuację mieszkańców przy rozpatrywaniu wniosków. W 12 przypadkach trwa procedowanie wniosków o udzielenie pomocy mieszkaniowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

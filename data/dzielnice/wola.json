@@ -17494,7 +17494,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-22",
 "slug": "gawrys-konrad-andrzej-interpelacja-nr-865",
-"updated": "2026-12-20T10:01:53",
+"updated": "2027-01-02T10:23:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/Interpelacja_865.pdf/97765298-fd6b-0a7a-f5ba-f7cba141b0f9?t=1788179530570",
 "pdf_pismo_nazwa": "Interpelacja_865.pdf",
@@ -17516,9 +17516,22 @@
 {
 "rodzaj": "ulica",
 "ulica": "Elekcyjna"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Redutowa",
+"nazwa": "Cmentarz Prawosławny"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Skwer Karaimski"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Park Sowińskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ed93b0ea8af2",
 "lokalizacje": [
 {
@@ -17526,17 +17539,27 @@
 "lat": 52.230072,
 "lon": 20.942202,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Elekcyjna",
 "lat": 52.234016,
 "lon": 20.948138,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Cmentarz prawosławny",
+"lat": 52.230243,
+"lon": 20.944622,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Skwer Karaimski",
+"nieznany obiekt: Park Sowińskiego"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -17545,7 +17568,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o możliwość budowy drogi dla rowerów pomiędzy ulicami Redutową a Elekcyjną wzdłuż istniejącego chodnika, wskazując na zagrożenia wynikające z wspólnego korzystania przez pieszych i rowerzystów oraz sugerując wykorzystanie terenu zieleni w sąsiedztwie do wytyczenia odrębnej trasy.",
+"podsumowanie_odpowiedz": "Zarzad dzielnicy przekazał interpelację do Zarządu Dróg Miejskich, który jest właściwy do zajęcia stanowiska w sprawie. Odpowiedź zostanie udzielona po uzyskaniu stanowiska tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -17557,7 +17583,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "chrzanowska-edyta-interpelacja-nr-864",
-"updated": "2026-12-20T10:02:16",
+"updated": "2027-01-02T10:24:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/Interpelacja+864.pdf/80c1809a-2d8f-58f9-f353-2925075381e9?t=1788180847633",
 "pdf_pismo_nazwa": "Interpelacja+864.pdf",
@@ -17575,10 +17601,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Srebrna",
+"numer": "1",
 "nazwa": "Skwer gen. Jana Jura-Gorzechowskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ae3bb4f4f53d",
 "lokalizacje": [
 {
@@ -17586,7 +17614,7 @@
 "lat": 52.245491,
 "lon": 20.988019,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -17598,7 +17626,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o aktualne plany dotyczące dalszej rewitalizacji skweru gen. Jana Jura-Gorzechowskiego, w tym kolejne kroki, etap realizacji oraz harmonogram prac i termin rozpoczęcia działań.",
+"podsumowanie_odpowiedz": "Sprawa została przekazana do Zarządu Zieleni m.st. Warszawy, który prowadzi ją w trybie indywidualnym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -17610,7 +17641,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-16",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-863",
-"updated": "2026-12-20T10:00:54",
+"updated": "2027-01-02T10:23:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+863.pdf/3a80bdea-4811-5d7a-aba5-40c10d2c60f6?t=1788180477518",
 "pdf_pismo_nazwa": "interpelacja+863.pdf",
@@ -17629,18 +17660,18 @@
 {
 "rodzaj": "adres",
 "ulica": "Chłodna",
-"numer": "56"
+"numer": "56/60"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a8cb2f57b6aa",
 "lokalizacje": [
 {
-"nazwa": "Chłodna 56",
+"nazwa": "Chłodna 56/60",
 "lat": 52.236128,
 "lon": 20.983221,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -17652,7 +17683,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o pilne opróżnienie przepełnionego pojemnika na śmieci oraz zalegających obok odpadów przy ul. Chłodnej 56/60, wskazując na zagrożenie sanitarno-epidemiologiczne wynikające z obecności szczurów.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza przekazał sprawę do Zakładu Gospodarowania Nieruchomościami w Dzielnicy Wola, który przedstawił stanowisko w załączonym piśmie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -17664,7 +17698,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-25",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-862",
-"updated": "2026-12-20T10:01:02",
+"updated": "2027-01-02T10:23:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+862.pdf/343f85e8-1985-d954-3e5e-130fba943988?t=1788180246222",
 "pdf_pismo_nazwa": "interpelacja+862.pdf",
@@ -17691,7 +17725,7 @@
 "numer": "19"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e13d2b402bf4",
 "lokalizacje": [
 {
@@ -17699,14 +17733,14 @@
 "lat": 52.237482,
 "lon": 20.974971,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Leszno 19",
 "lat": 52.23723,
 "lon": 20.974435,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -17718,7 +17752,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o ułożenie chodnika na odcinku między budynkami przy ul. Leszno 17 i 19, wskazując na brak wykończonej nawierzchni i powstające w okresie deszczowym kałuże utrudniające przejście.",
+"podsumowanie_odpowiedz": "Urząd informuje, że nie jest w stanie spełnić wniosku ze względu na spór dotyczący budowy nowego ciągu pieszo-jezdnego przy budynku, co ma również rozstrzygnąć kwestię poruszoną w interpelacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
