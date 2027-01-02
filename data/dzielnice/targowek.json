@@ -6918,7 +6918,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "suchocki-rafal-interpelacja-nr-757-1",
-"updated": "2026-12-20T11:50:54",
+"updated": "2027-01-02T11:02:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_757_wersja_dost%C4%99pna.pdf/4cd094f1-d89a-9356-04f7-579f9a346edf?t=1787041711515",
 "pdf_pismo_nazwa": "inter_nr_757_wersja_dostępna.pdf",
@@ -6939,7 +6939,7 @@
 "nazwa": "Park Bródnowski"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "93987bd933fa",
 "lokalizacje": [
 {
@@ -6947,7 +6947,7 @@
 "lat": 52.29061,
 "lon": 21.036849,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6959,7 +6959,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o szczegółowy zakres planowanych prac modernizacyjnych w Parku Bródnowskim, w tym remont alei, fontann i okolicy pomnika Syrenki, oraz o zapisy dotyczące ochrony zieleni w umowie z wykonawcą.",
+"podsumowanie_odpowiedz": "Zakres prac obejmuje wymianę nawierzchni alei głównej i chodnika z podbudową. Wykonawca ma obowiązek przygotować ekspertyzę ochrony zieleni zgodnie ze standardami m.st. Warszawy. Planowany termin rozpoczęcia prac to pierwsza połowa sierpnia 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6971,7 +6974,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-19",
 "slug": "suchocki-rafal-interpelacja-nr-756-1",
-"updated": "2026-12-20T11:51:09",
+"updated": "2027-01-02T11:03:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_756_wersja_dost%C4%99pna.pdf/700d535b-4ae8-6182-fa21-3ebf8caa6c8c?t=1784619428819",
 "pdf_pismo_nazwa": "inter_nr_756_wersja_dostępna.pdf",
@@ -6988,70 +6991,52 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nja Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\n\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\nWarszawa, 13 sierpnia 2026 r.\r\nZnak sprawy: UD-X-WOK-OR.0003.168.2026.MDU\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 756.\r\nSzanowny Panie Radny,\r\n\r\nUrząd Dzielnicy Targówek m.st. Warszawy (dalej: Urząd Dzielnicy Targówek) nie prowadzi działań w\r\nsprawie przejęcia przez m.st. Warszawę ogólnodostępnych terenów rekreacyjnych realizowanych w\r\n\r\nramach kolejnych etapów inwestycji Osiedle Wilno.\r\n\r\nPark linearny, plac zabaw oraz boisko rekreacyjne na dz. ewid. nr 3/3 i 3/5 z obrębu 4-11-05 nie są\r\nujęte w zawartej umowie drogowej z Dom Development S.A. Tereny zieleni nie są zarządzane przez\r\n\r\nUrząd Dzielnicy Targówek.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wok©Q©um.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Ludwika Kondratowicza",
-"numer": "20"
+"rodzaj": "obszar",
+"nazwa": "Targówek"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Targowa"
+"ulica": "Swojska"
 },
 {
 "rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "14"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "adres",
-"ulica": "Pohulanka",
+"ulica": "Pohulanki",
 "numer": "9"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Rodzinne Ogródki Działkowe Gaj"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6c7417fae7bd",
 "lokalizacje": [
 {
-"nazwa": "Ludwika Kondratowicza 20",
-"lat": 52.291007,
-"lon": 21.04922,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Targowa",
-"lat": 52.251692,
-"lon": 21.038682,
+"nazwa": "Swojska",
+"lat": 52.272409,
+"lon": 21.084105,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Pohulanka 9",
 "lat": 52.27877,
 "lon": 21.087342,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rodzinne Ogródki Działkowe \"Pokój\"",
+"lat": 52.27944,
+"lon": 21.047525,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Targówek"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -7059,7 +7044,10 @@
 ],
 "obszary": [
 "Targówek"
-]
+],
+"podsumowanie_pismo": "Radny pyta o plany przejęcia przez m.st. Warszawę ogólnodostępnych terenów rekreacyjnych (park linearny, plac zabaw, boisko, tereny zieleni) realizowanych w ramach inwestycji Osiedle Wilno, w tym o stan rozmów, przeszkody formalne oraz zabezpieczenie środków na utrzymanie.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Targówek nie prowadzi działań w sprawie przejęcia tych terenów. Park linearny, plac zabaw oraz boisko nie są ujęte w umowie drogowej z inwestorem, a tereny zieleni nie są zarządzane przez urząd.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7071,7 +7059,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-19",
 "slug": "suchocki-rafal-interpelacja-nr-755-3",
-"updated": "2026-12-20T11:51:25",
+"updated": "2027-01-02T11:03:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_755_wersja_dost%C4%99pna.pdf/a0e85968-a6bf-c5de-e7b5-5d465c01a52c?t=1787146791398",
 "pdf_pismo_nazwa": "inter_nr_755_wersja_dostępna.pdf",
@@ -7088,15 +7076,16 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\n% Burmistrz Dzielnicy Targówek Miasta Stołecznego Warszawy\r\nul. L. Kondratowicza 20, 00-983 Warszawa, tel. 22 443 85 21, 22 443 87 27\r\ntargowek.sekretariatQum.warszawa.pl, um.warszawa.pl, targowek.um.warszawa.pl\r\n\r\nWarszawa, 18 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-X-WOK-OR.0003.167.2026.MDU\r\n\r\nPan\r\nRafał Suchocki\r\nRadny Dzielnicy Targówek m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 755.\r\nSzanowny Panie Radny,\r\n\r\nad 1. Sprawę montażu słupków przekazałem do Biura Zarządzania Ruchem Drogowym Urzędu m.st.\r\n\r\nWarszawy (dalej: BZRD). Odpowiedź przekażę niezwłocznie po otrzymaniu.\r\n\r\nAd 2. Projekt stałej organizacji ruchu jest zatwierdzony przez BZRD. Projektowane rozwiązania muszą\r\nbyć zgodne z obowiązującymi przepisami. Zarządca ruchu podejmuje decyzje o przyjętych\r\n\r\nrozwiązaniach.\r\nAd 3. Wprowadzono organizację ruchu nr ZR-OR.7221.1128.2025.\r\nAd 4. Zgłoszono do służb konieczność zwiększenia kontroli, w celu wyeliminowania nieprawidłowości.\r\n\r\nAd 5. Przejście dla pieszych nie służy do parkowania. Odnowienie oznakowania przyczyniło się do\r\njego lepszej widoczności. Za egzekwowanie przepisów ruchu drogowego odpowiedzialne są Policja i\r\n\r\nStraż Miejska m.st. Warszawy.\r\n\r\nAd 6. Jeżeli czynności służb nie przyniosą rezultatu, zostaną przeprowadzone analizy co do możliwości\r\nwprowadzenia dodatkowych elementów, które uniemożliwią parkowanie. Działania te będą\r\n\r\nsfinansowane z bieżących środków na utrzymanie dróg.\r\n\r\nSprawę prowadzi: Wydział Organizacji i Kadr dla Dzielnicy Targówek,\r\ntargowek.wokQum.warszawa.pl, telefon: 22 443 87 42.\r\n\r\nZ wyrazami szacunku\r\n\r\nBurmistrz\r\n\r\nDzielnicy Targówek m.st. Warszawy\r\n\r\nKrzysztof Miszewski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Wacława Tokarza"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Zasadowa"
+"rodzaj": "obiekt",
+"ulica": "Wacława Tokarza",
+"nazwa": "Żłobek nr 43"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1b896313db40",
 "lokalizacje": [
 {
@@ -7104,14 +7093,14 @@
 "lat": 52.297117,
 "lon": 21.048076,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Zasadowa",
-"lat": 52.178922,
-"lon": 21.173004,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Żłobek nr 43 \"Delfinek\"",
+"lat": 52.29663,
+"lon": 21.048226,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7119,13 +7108,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Targówek",
-"Wawer"
+"Targówek"
 ],
 "obszary": [
-"Targówek",
-"Wawer"
-]
+"Targówek"
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o zasadność odmowy zastosowania fizycznych zabezpieczeń (słupków blokujących) przy przejściu dla pieszych przy ul. Wacława Tokarza, pomimo licznych zgłoszeń mieszkańców dotyczących nieprawidłowego parkowania i zagrożenia dla dzieci korzystających z przejścia. Pyta o przesłanki Biura Zarządzania Ruchem Drogowym, spójność z projektem strefy Tempo 30 oraz stan realizacji tego projektu, w tym terminy montażu zabezpieczeń.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy przekazał sprawę montażu słupków do Biura Zarządzania Ruchem Drogowym i zobowiązał się do przekazania odpowiedzi po jej otrzymaniu. Projekt organizacji ruchu nr ZR-OR.7221.1128.2025 został wprowadzony. Zgłoszono konieczność zwiększenia kontroli służb w celu wyeliminowania nieprawidłowości. Jeśli działania te okażą się nieskuteczne, rozważane będą dodatkowe elementy uniemożliwiające parkowanie, finansowane z bieżących środków na utrzymanie dróg.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7137,7 +7127,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-27",
 "slug": "grupa-radnych-interpelacja-nr-754",
-"updated": "2026-12-20T11:59:06",
+"updated": "2027-01-02T11:04:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49415/87497891/inter_nr_754.pdf/cdd61a92-589a-8481-3732-3e76bd779b82?t=1783927861255",
 "pdf_pismo_nazwa": "inter_nr_754.pdf",
@@ -7159,18 +7149,14 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Aleja Księdza Józefa Stanka"
+"ulica": "Wierna"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Zamkowa"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Park kieszonkowy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "515112cc1ba6",
 "lokalizacje": [
 {
@@ -7178,28 +7164,21 @@
 "lat": 52.273793,
 "lon": 21.081901,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Aleja Księdza Józefa Stanka",
-"lat": 52.228485,
-"lon": 21.036216,
+"nazwa": "Wierna",
+"lat": 52.274868,
+"lon": 21.083668,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Zamkowa",
 "lat": 52.274619,
 "lon": 21.080417,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Park kieszonkowy",
-"lat": 52.225459,
-"lon": 21.092224,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7207,11 +7186,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Południe"
+"Targówek"
 ],
 "obszary": [
-"Praga-Południe"
-]
+"Targówek"
+],
+"podsumowanie_pismo": "Radni dzielnicy zwracają się z prośbą o przeprowadzenie przeglądu stanu realizacji projektu Budżetu Obywatelskiego „Parki Kieszonkowe oraz łąki kwietne na Targówku” przy ul. Ponarskiej i Wiernej oraz stanu łąk kwietnych przy ul. Zamkowej. Pytają o odbiór nasadzeń, zobowiązania wykonawcy dotyczące pielęgnacji, wykonane działania pielęgnacyjne oraz plany działań naprawczych i termin ich realizacji.",
+"podsumowanie_odpowiedz": "Zastępczyni Burmistrza informuje, że tereny łąk kwietnych przygotowano zgodnie z umową, a wysiana mieszanka roślin jest zgodna z dokumentacją. Obecność roślin ruderalnych uznaje się za naturalną w początkowej fazie wzrostu. Prace pielęgnacyjne (podlewanie, koszenie, oczyszczanie mechaniczne) zaplanowano niezwłocznie przy sprzyjających warunkach pogodowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

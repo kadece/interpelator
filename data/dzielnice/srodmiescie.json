@@ -7130,7 +7130,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "suchecki-krystian-interpelacja-nr-660",
-"updated": "2026-12-20T11:51:34",
+"updated": "2027-01-02T11:03:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/660_KSuchecki.pdf/cfc0fa61-6fbb-35cf-a6ed-f2b24f5a6648?t=1784109423826",
 "pdf_pismo_nazwa": "660_KSuchecki.pdf",
@@ -7146,15 +7146,12 @@
 "tresc_odpowiedzi": "Warszawa, 24 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.134.2026.IDA\nPan\nKrystian Dominik Suchecki\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: interpelacji nr 660 w sprawie zaległości z tytułu opłat za użytkowanie wieczyste, nieruchomość: ul. Marszałkowska 17, działki nr 44/1 i nr 44/2 (Skwer Oleandrów)\nW odpowiedzi na Pana interpelację nr z rej. 660 z dnia 13 lipca 2026 roku dotyczącą zaległości z tytułu opłat za użytkowanie wieczyste nieruchomości położonej przy ul. Marszałkowskiej 17 stanowiącej działki nr 44/1 i nr 44/2 z obrębu 5-05-10 informuję, że użytkownik posiada zaległości z tytułu opłat rocznych za użytkowanie wieczyste ww. nieruchomości, zadłużenie obejmuje również lata 2024-2026. Postępowania sądowe za lata 2007-2012 zostały prawomocnie zakończone. Na rzecz m.st Warszawy zostały zasądzone kwoty wskazane w pozwach. Postępowania egzekucyjne zostały jednak umorzone, egzekucje okazały się bezskuteczne. Mimo to wierzytelności zostały zabezpieczone hipoteką przymusową. Postępowanie za lata 2013-2015 również zostało zakończone wyrokiem Sądu Apelacyjnego w Warszawie. Sprawy za kolejne lata jak również postępowania egzekucyjne są w toku i są na bieżąco monitorowane. W postępowaniu egzekucyjnym Komornik Sądowy przy Sądzie Rejonowym dla Warszawy Śródmieścia w Warszawie dokonał zajęcia prawa użytkowania wieczystego nieruchomości położonej przy ul. Marszałkowskiej 17 w Warszawie ( egzekucja w toku).\nWszelkie dostępne działania celem zabezpieczenia interesów m.st. Warszawy min. poprzez ustanowienie hipoteki przymusowej zostały podjęte i będą podejmowane kolejne możliwe kroki.\nInformuję również, że Dzielnica Śródmieście podjęła czynności zmierzające do rozwiązania umowy ustanawiającej użytkowanie wieczyste.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Oleandrów"
-},
-{
 "rodzaj": "obiekt",
-"nazwa": "Skwer Oleandrów"
+"ulica": "Skwer Oleandrów",
+"numer": "44/2"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9ab1f6aece54",
 "lokalizacje": [
 {
@@ -7162,14 +7159,7 @@
 "lat": 52.216751,
 "lon": 21.018377,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Skwer Oleandrów",
-"lat": 52.215975,
-"lon": 21.018913,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -7181,7 +7171,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny stan postępowania dotyczącego zaległości z tytułu opłat za użytkowanie wieczyste działki nr 44/2 z obrębu 5-05-10 (Skwer Oleandrów), w tym o etap postępowania sądowego, ewentualne rozstrzygnięcia, przyczyny przedłużania się sprawy oraz podjęte działania egzekucyjne.",
+"podsumowanie_odpowiedz": "Użytkownik wieczysty posiada zaległości z tytułu opłat rocznych za lata 2024-2026. Postępowania sądowe za lata 2007-2015 zostały prawomocnie zakończone, a egzekucje umorzone z powodu bezskuteczności. Obecnie prowadzone są postępowania egzekucyjne, w tym zajęcie prawa użytkowania wieczystego. Dzielnica podjęła działania zmierzające do rozwiązania umowy ustanawiającej użytkowanie wieczyste.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -7193,7 +7186,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "suchecki-krystian-interpelacja-nr-659",
-"updated": "2026-12-20T11:51:45",
+"updated": "2027-01-02T11:03:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/659_KSuchecki.pdf/2d67e921-5df4-67d3-270b-6fbe28bd01c3?t=1784109416120",
 "pdf_pismo_nazwa": "659_KSuchecki.pdf",
@@ -7207,16 +7200,28 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.89,
 "tresc_odpowiedzi": "Warszawa, 28 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.133.2026.IDA\nPan\nKrystian Dominik Suchecki\nRadny Dzielnicy Śródmieście\nm.st. Warszawy\nDotyczy: odpowiedzi na interpelację nr 659\nodpowiadając na Pana interpelację w sprawie wprowadzenia dwujęzycznych komunikatów głosowych w pojazdach komunikacji miejskiej przypominających o obowiązku poszanowania komfortu współpasażerów informuję, że Pani Renata Wiśniewska, Dyrektor Pionu Administracyjno- Organizacyjnego Zarządu Transportu Miejskiego przekazała, że podstawową funkcją zapowiedzi głosowych w pojazdach komunikacji miejskiej jest przekazywanie informacji o kolejnych przystankach na trasie danej linii. Wprowadzanie dodatkowych komunikatów mogłoby powodować nadmiar przekazywanych treści (tzw. szum informacyjny), a w konsekwencji utrudniać pasażerom odbiór najważniejszych informacji związanych z podróżą. Ponadto, obecne rozwiązania techniczne stosowane w systemach nagłośnienia pojazdów nie pozwalają na wprowadzenie dodatkowych komunikatów w zakresie wskazanym w przedstawionej propozycji.\nPani Renata Wiśniewska podkreśliła, że na przełomie 2025 i 2026 roku ZTM zrealizował kampanię informacyjną pn. „Oswajamy Podróże\", której celem było zwrócenie uwagi na zasady wzajemnego szacunku oraz dobre praktyki podczas korzystania z transportu publicznego. Dyrektor Pionu Administracyjno-Organizacyjnego Zarządu Transportu Miejskiego zapewniła, że ZTM będzie miał na uwadze omawiane zagadnienie przygotowując kolejne działania informacyjne w przyszłości.\nPan Jerzy Lejk, Prezes Zarządu Metra Warszawskiego Sp. z o.o. poinformował, że zasadniczą funkcją Spółki jest świadczenie usług przewozowych w sposób spełniający oczekiwania i wymogi pasażerów w zakresie zapewnienia między innymi bezpieczeństwa. W warszawskim metrze komunikaty emitowane przez Dźwiękowy System Ostrzegawczy (DSO), przeznaczone są wyłącznie do przekazywania informacji słownych w sytuacji zagrożenia bezpieczeństwa lub innych sytuacjach wymagających szybkiej ewakuacji dużej liczby osób. Emitowane komunikaty są zaimplementowane w system DSO i wyzwalane w sposób automatyczny, w przypadku wykrycia zagrożenia, przez systemy nadzoru lub ręcznie przez dyżurnego stacji lub dyspozytora ruchu. Zakłócenie standardowych komunikatów nadawanych w pociągach może utrudnić odbiór informacji, szczególnie tym pasażerom dla których informacja stanowi ważny element podróży.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "dzielnica",
+"nazwa": "Śródmieście"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "1ca63743b80a",
 "lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Śródmieście"
+],
 "lokalizacja_status": "brak",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Śródmieście wnioskuje o wprowadzenie dwujęzycznych komunikatów głosowych w pojazdach komunikacji miejskiej przypominających o obowiązku poszanowania komfortu współpasażerów, emitowanych podczas wjazdu do dzielnicy.",
+"podsumowanie_odpowiedz": "Urząd odpowiada, że wprowadzenie dodatkowych komunikatów nie jest możliwe ze względu na ograniczenia techniczne systemów nagłośnienia oraz ryzyko nadmiaru informacji. ZTM prowadzi kampanie informacyjne dotyczące wzajemnego szacunku w transporcie publicznym.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

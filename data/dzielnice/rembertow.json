@@ -1211,7 +1211,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-138",
-"updated": "2026-12-20T12:00:20",
+"updated": "2027-01-02T11:04:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/138.M.Chmielewska+%28138-1%29_wcag.pdf/b86ab31e-298a-4e21-aaef-d031c682d258?t=1784104017340",
 "pdf_pismo_nazwa": "138.M.Chmielewska+(138-1)_wcag.pdf",
@@ -1228,30 +1228,19 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatQum.warszawa.pl, um.warszawa pl, rembertow um.warszawa pl\r\n\r\nWarszawa, 23 lipca 2026 r.\r\n\r\nZnak sprawy: WOR.0003.48.2026.NDR\r\n( BRZEUGRY EMOS\r\n\r\n| Pani Marta Chmielewska\r\nRadna Dzielnicy Rembertów\r\n| | 2026 -U/* 21 | m.st. Warszawy\r\n\r\nDotyczy: interpelacji w sprawie modernizacji placu zabaw przy ul. Dwóch Mieczy\r\n\r\nry\r\nAOLNR łfżumn, Lg ań\r\n\r\nw odpowiedzi na Interpelację z dnia 13 lipca 2026 r. w sprawie modernizacji placu zabaw przy\r\n\r\nul. Dwóch Mieczy uprzejmie informuję, że:\r\n\r\n1. Obecnie nie zostały zabezpieczone środki finansowe na realizację kompleksowej modernizacji\r\nplacu zabaw przy ul. Dwóch Mieczy ze środków budżetu Dzielnicy Rembertów ani ze środków\r\nm.st. Warszawy. Jednocześnie w 2026r. na terenie placu zabaw realizowane będzie zadanie\r\ninwestycyjne wybrane przez mieszkańców w ramach Budżetu Obywatelskiego pn.\r\n„Doposażenie terenów przy boiskach i placach zabaw”, obejmujące montaż 2 hamaków oraz\r\n\r\n1 betonowego stołu do gry w piłkarzyki.\r\n\r\n2. Nadzień udzielania odpowiedzi nie są prowadzone dziatania związane z ponownym\r\nubieganiem się o środki zewnętrzne na realizację kompleksowej modernizacji placu zabaw\r\nprzy ul. Dwóch Mieczy. W przypadku pojawienia się programów finansowania\r\nodpowiadających potrzebom Dzielnicy możliwość ubiegania się o takie środki będzie\r\nanalizowana.\r\n\r\n3. Zarząd Dzielnicy Rembertów podjął działania zmierzające do przygotowania procesu\r\nmodernizacji i doposażenia placów zabaw zlokalizowanych na terenie Dzielnicy. W pierwszej\r\nkolejności planowane jest opracowanie dokumentacji projektowo-kosztorysowej, która\r\numożliwi określenie zakresu niezbędnych prac, oszacowanie kosztów ich realizacji oraz\r\nprzygotowanie harmonogramu inwestycji. Ewentualna realizacja poszczególnych inwestycji\r\nbędzie uzależniona od zabezpieczenia odpowiednich środków finansowych oraz przyjętych\r\n\r\n> priorytetów inwestycyjnych.\r\n\r\nDziękuję za podnoszenie kwestii istotnych dla mieszkańców osiedla Nowy Rembertów. Plac zabaw\r\nprzy ul. Dwóch Mieczy jest ważnym miejscem integracji i aktywności najmłodszych mieszkańców,\r\ndlatego wszelkie potrzeby związane z jego funkcjonowaniem i rozwojem pozostają w obszarze\r\n\n\nzainteresowania Dzielnicy i są analizowane w kontekście przyszłych działań inwestycyjnych\r\noraz dostępnych możliwości finansowych.\r\n\r\nOsoba do kontaktu: Renata Domańska, r.domanskaQ_um.warszawa.pl, tel. 22 44 33 909, adres\r\ndo korespondencji: al. gen. A. Chruściela 28, 04 401 Warszawa; ePUAP: /UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nREN\r\n\r\n/\r\nw CA BURMISTRZA\r\n; YJIATOW M ST WARSZ\r\n\r\nAleksander Lesiński\r\n\r\nOtrzymują:\r\n\r\n1. adresat\r\n\r\n2. Pan Stanisław Kowalczuk — Przewodniczący Rady Dzielnicy Rembertów m.st. Warszawy\r\n3. a/a\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
-},
-{
-"rodzaj": "ulica",
+"rodzaj": "adres",
 "ulica": "Dwóch Mieczy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5b4c44f8d543",
 "lokalizacje": [
-{
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Dwóch Mieczy",
 "lat": 52.251647,
 "lon": 21.166813,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1259,13 +1248,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Rembertów",
-"Wawer"
+"Rembertów"
 ],
 "obszary": [
-"Rembertów",
-"Wawer"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o aktualny stan planów modernizacji placu zabaw przy ul. Dwóch Mieczy, w tym możliwości finansowania inwestycji ze środków dzielnicy lub m.st. Warszawy oraz ewentualnego ubiegania się o zewnętrzne dofinansowanie.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że w 2026 roku realizowane będzie zadanie z Budżetu Obywatelskiego obejmujące montaż hamaków i stołu do gry w piłkarzyki na placu. Obecnie nie są zabezpieczone środki na kompleksową modernizację, ale trwają prace nad przygotowaniem dokumentacji projektowo-kosztorysowej dla placów zabaw w dzielnicy. Realizacja inwestycji uzależniona będzie od dostępności środków finansowych i przyjętych priorytetów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1277,7 +1267,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-137",
-"updated": "2026-12-20T12:00:39",
+"updated": "2027-01-02T11:04:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/137.M.Chmielewska+%28137-1%29_wcag.pdf/a30fb350-7e24-dd3f-137f-2aee4e16f675?t=1784103855720",
 "pdf_pismo_nazwa": "137.M.Chmielewska+(137-1)_wcag.pdf",
@@ -1294,45 +1284,26 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatQum.warszawa.pl. um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 27 lipca 2026 r.\r\n\r\nZnak sprawy: WOR.0003.47.2026.NDR\r\n\r\n(3. ABE WESJ\r\n\r\ni\r\n\r\nLID-VIII WOR... Z\" a |\r\nDotyczy: interpelacji z dnia 13 lipca 2026 r. w sprawie pielęgnacji młodych drzew w okresach\r\n\r\nPani Marta Chmielewska\r\nRadna Dzielnicy Rembertów\r\nm.st. Warszawy\r\n\r\nwysokich temperatur i suszy\r\n\r\n==\r\na\r\n\r\ndziękuję za zainteresowanie tematyką pielęgnacji młodych drzew na terenie Dzielnicy Rembertów,\r\nktóra ma istotne znaczenie dla zachowania i rozwoju lokalnej zieleni.\r\n\r\nW odpowiedzi na interpelację uprzejmie informuję:\r\nAd. 1)\r\n\r\nZasady podlewania młodych drzew wynikają ze „Standardów pielęgnacji i cięcia drzew na terenie\r\nm.st. Warszawy”, wprowadzonych Zarządzeniem Prezydenta m.st. Warszawy nr 353/2024 z dnia\r\n15 lutego 2024 r., z których wynika:\r\n\r\n„Z uwagi na rozwój korzeni głębokich preferuje się metodę rzadszego podlewania dużą ilością wody.\r\nMniej korzystne jest częste podlewanie małą ilością wody, np. z zastosowaniem systemów\r\nrozsączających. Zwróć uwagę, aby przy podlewaniu nie moczyć pnia — zachowaj min. 10 cm odstępu\r\nod nasady pnia. Nawadnianie drzew powinno obejmować glebę na głębokości 7—30 cm\r\n\r\n(w tej warstwie rośnie najwięcej korzeni odpowiedzialnych za pobieranie wody). Pod koronę drzewa\r\nwlewaj około 30 | wody na m?, w godzinach od 20:00 do 8:00. Częstotliwość podlewania uzależnij\r\n\r\nod warunków glebowych i pogodowych oraz od wielkości drzewa i wymagań gatunkowych.”\r\n\r\nRealizacja podlewania odbywa się przez firmy zewnętrzne wykonujące prace związane z utrzymaniem\r\nterenów zieleni na terenie Dzielnicy oraz przez pracowników terenowych Wydziału Ochrony\r\nŚrodowiska, zgodnie z obowiązującymi standardami pielęgnacji zieleni.\r\n\r\nAd. 2)\r\n\r\nW okresach wysokich temperatur zwiększana jest częstotliwość podlewania. Ponadto nie wykonuje\r\nsię cięć żywych gałęzi, a w przypadku braku lub niewystarczającej warstwy kory po podlaniu\r\nuzupełnia się bądź zwiększa warstwę mulczu (ściółki), co pozwala ograniczyć parowanie wody\r\n\r\ni wysychanie gleby.\r\n\n\nAd. 3)\r\n\r\nUrząd Dzielnicy nie prowadzi ewidencji drzew, które obumarły wskutek suszy lub niewłaściwej\r\npielęgnacji. Z obserwacji prowadzonych przez pracowników Wydziału Ochrony Środowiska w ramach\r\nrealizacji bieżących obowiązków wynika, że są to przypadki sporadyczne.\r\n\r\nNależy jednocześnie zaznaczyć, że zgodnie z pkt 3.2 „Standardu przeglądów i analiz dendrologicznych\r\nm.st. Warszawy” stanowiącego załącznik do Zarządzenia nr 688/2025 Prezydenta m.st. Warszawy\r\n\r\nz dnia 25 kwietnia 2025 r. jego postanowień nie stosuje się do drzew, których obwód pnia\r\n\r\nna wysokości 130 cm nie przekracza 60 cm. Z tego względu młode drzewa nie są obejmowane\r\nprzeglądami wykonywanymi na podstawie ww. Standardu. Ich stan jest natomiast monitorowany\r\nprzez pracowników Wydziału Ochrony Środowiska w ramach bieżącego utrzymania terenów zieleni.\r\nWyjątek stanowią nasadzenia zastępcze wykonywane na podstawie decyzji administracyjnych,\r\nktórych stan i zachowanie żywotności podlegają okresowej weryfikacji przez właściwe organy.\r\n\r\nObumarcie młodych nasadzeń może mieć wiele przyczyn, m.in. akty wandalizmu, niewłaściwe\r\nprowadzenie drzew w szkółce ogrodniczej lub przez producenta, przymrozki wiosenne czy niskie\r\ntemperatury występujące w okresie zimowym.\r\n\r\nW przypadku konieczności wykonania ponownych nasadzeń koszty ich realizacji pokrywane są ze\r\nśrodków przeznaczonych na utrzymanie i rozwój terenów zieleni.\r\n\r\nOsoba do kontaktu: Katarzyna Wieczorek, k.wieczorekQ© um .warszawa.pl, tel. 22 44 33 813, adres\r\ndo korespondencji: al. gen. A. Chruściela 28, 04-401 Warszawa; ePUAP: /UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nPAŁTĘPCA Gy\r\n\r\n7 j >\r\nR\r\n\r\nksz '\r\nAleksarMeefosiński\"\r\n\r\nDo wiadomości:\r\n\r\nPan Stanisław Kowalczuk Przewodniczący Rady Dzielnicy Rembertów m. st. Warszawy\r\n\r\nOtrzymują:\r\n1. adresat\r\n2. a/a\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "obszar",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "67daae338a83",
-"lokalizacje": [
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o zasady podlewania młodych drzew na terenie dzielnicy oraz o dodatkowe działania ochronne w okresach wysokich temperatur i suszy. Interesuje się także ewidencją drzew obumarłych z powodu suszy lub niewystarczającej pielęgnacji oraz kosztami ponownych nasadzeń.",
+"podsumowanie_odpowiedz": "Zasady podlewania wynikają ze standardów miejskich, realizowanych przez firmy zewnętrzne i pracowników Wydziału Ochrony Środowiska. W okresach wysokich temperatur zwiększa się częstotliwość podlewania i uzupełnia warstwę mulczu. Urząd nie prowadzi ewidencji obumarłych drzew z powodu suszy, a koszty ponownych nasadzeń pokrywane są ze środków na utrzymanie zieleni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1344,7 +1315,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-136",
-"updated": "2026-12-20T12:01:02",
+"updated": "2027-01-02T11:04:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/136.M.Chmielewska+%28136-1%29_wcag.pdf/7d807fc7-375d-5b13-2204-86aac8ff6aec?t=1784103748409",
 "pdf_pismo_nazwa": "136.M.Chmielewska+(136-1)_wcag.pdf",
@@ -1361,58 +1332,26 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 37 77\r\nrembertow.sekretariatQOum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 27 lipca 2026 r.\r\n\r\nZnak sprawy: WOR.0003.46.2026.NDR\r\n\r\nZESPÓL OBSLU Gi ' DE Pani Marta Chmielewska\r\nMac Radna Dzielnicy Rembertów\r\n\r\n7, 4 7 m.st. Warszawy\r\n\r\nDotyczy: interpelacji z dnia 43 lipca 2026.r. w-sprawie przeglądu stanu drzew oraz działań\r\npodejmowanych w celu zapewnienia bezpieczeństwa mieszkańców Dzielnicy Rembertów\r\n\r\ndziękuję za interpelację dotyczącą działań podejmowanych w zakresie monitorowania stanu drzew\r\noraz zapewnienia bezpieczeństwa mieszkańców Dzielnicy Rembertów. Podzielam Pani troskę\r\n\r\no zachowanie równowagi pomiędzy ochroną cennej zieleni miejskiej a koniecznością zapewnienia\r\nbezpieczeństwa użytkownikom przestrzeni publicznej.\r\n\r\nW odpowiedzi na zadane pytania uprzejmie informuję:\r\n\r\nAd. 1)\r\n\r\nPo wystąpieniu niekorzystnych zjawisk atmosferycznych stan drzew jest na bieżąco monitorowany\r\nprzez pracowników Urzędu oraz podmioty realizujące prace związane z utrzymaniem zieleni na\r\nzlecenie urzędu. Przeglądy drzew prowadzone są zgodnie ze „Standardami przeglądów i analiz\r\ndendrologicznych”, wprowadzonymi Zarządzeniem nr 1959/2021 Prezydenta m.st. Warszawy\r\n\r\nz dnia 10 grudnia 2021 r. Oględziny wykonywane są przez cały rok, ze szczególnym uwzględnieniem\r\nokresów wiosennego i jesiennego oraz po wystąpieniu zdarzeń losowych lub gwattownych zjawisk\r\npogodowych, które mogły wpłynąć na stan drzew.\r\n\r\nAd. 2)\r\n\r\nOd początku 2026 roku do Urzędu Dzielnicy wpłynęło 11 zgłoszeń dotyczących drzew mogących\r\nstwarzać zagrożenie dla bezpieczeństwa. Zgłoszenia wpływały za pośrednictwem Systemu Warszawa\r\n19 115, poczty elektronicznej oraz w formie pisemnej. Należy zaznaczyć, że nie wszystkie zgłoszenia\r\ndotyczyły drzew znajdujących się na terenach pozostających w zarządzie Dzielnicy Rembertów.\r\nWszystkie zgłoszenia zostały zweryfikowane, a sprawy pozostające w kompetencjach Dzielnicy\r\nzostały zrealizowane lub są prowadzone zgodnie z obowiązującymi procedurami administracyjnymi.\r\n\n\nAd. 3)\r\n\r\nTak, dla drzew rosnących na terenach pozostających w zarządzie Dzielnicy obowiązuje harmonogram\r\nprzeglądów wynikający ze „Standardów przeglądów i analiz dendrologicznych” wprowadzonych\r\nZarządzeniem nr 1959/2021 Prezydenta m.st. Warszawy. Harmonogram opracowywany jest\r\n\r\nna początku każdego roku kalendarzowego i uwzględnia klasy ryzyka przypisane poszczególnym\r\ndrzewom. W przypadku większości drzew rosnących na terenie dzielnicy przeglądy wykonywane\r\n\r\nsą co najmniej raz w roku.\r\n\r\nAd. 4)\r\n\r\nDodatkowe przeglądy drzew wykonywane są zgodnie z obowiązującym harmonogramem przeglądów\r\noraz każdorazowo w sytuacji wystąpienia niekorzystnych warunków atmosferycznych, które mogą\r\nmieć wpływ na stan drzew i bezpieczeństwo użytkowników terenów publicznych.\r\n\r\nZakres i częstotliwość takich kontroli uzależnione są od skali oraz skutków zaistniałych zjawisk\r\npogodowych.\r\n\r\nAd. 5)\r\n\r\nMieszkańcy mogą zgłaszać drzewa stwarzające zagrożenie za pośrednictwem Systemu Warszawa\r\n\r\n19 115, telefonicznie, drogą elektroniczną lub pisemnie.\r\n\r\nCzas realizacji zgłoszenia uzależniony jest od rodzaju stwierdzonego zagrożenia oraz zakresu\r\nniezbędnych działań. W przypadku konieczności uzyskania zezwolenia na usunięcie drzewa procedura\r\ntrwa zazwyczaj od 30 do 60 dni, co wynika z konieczności przeprowadzenia postępowania\r\nadministracyjnego, a w przypadku drzew rosnących w pasie drogowym także uzyskania wymaganych\r\nuzgodnień.\r\n\r\nNatomiast w sytuacjach wymagających niezwłocznego usunięcia zagrożenia, zgodnie\r\n\r\nz obowiązującymi umowami utrzymaniowymi, czas reakcji wykonawcy na terenach skwerów wynosi\r\ndo 2 godzin od zgłoszenia. W przypadku pasów przyulicznych usunięcie drzewa z naruszoną karpą\r\nkorzeniową następuje w czasie do 3 godzin od momentu zgłoszenia przez Zamawiającego.\r\n\r\nDo wiadomości:\r\n\r\nPan Stanisław Kowalczuk Przewodniczący Rady Dzielnicy Rembertów m. st. Warszawy\r\n\r\n. ( (7e di. =\r\nOtrzymują: |\r\nJE. PCA | TRZĄ\r\n1. adresat POŁ VNEKYEACOW MS gs\r\n2. a/a / / Ż\r\n/ Alfsahdon lesński\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "dzielnica",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "a95dec3ba138",
-"lokalizacje": [
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o działania podejmowane w związku z ostatnimi zjawiskami atmosferycznymi w zakresie monitorowania stanu drzew oraz zapewnienia bezpieczeństwa mieszkańców. Interesuje ją, czy przeprowadzono przegląd drzew, liczba i realizacja zgłoszeń dotyczących zagrożenia, harmonogram przeglądów, plany dodatkowych kontroli w newralgicznych miejscach oraz sposób zgłaszania zagrożeń przez mieszkańców i średni czas reakcji.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że stan drzew jest monitorowany na bieżąco, a przeglądy prowadzone są zgodnie ze standardami obowiązującymi w Warszawie, z uwzględnieniem okresów wiosennego i jesiennego oraz po zdarzeniach pogodowych. Od początku 2026 roku wpłynęło 11 zgłoszeń, wszystkie zweryfikowane i realizowane lub prowadzone zgodnie z procedurami. Harmonogram przeglądów obowiązuje co najmniej raz w roku, a dodatkowe kontrole są wykonywane po niekorzystnych zjawiskach. Mieszkańcy mogą zgłaszać zagrożenia przez System Warszawa 19115, mail, telefon lub pisemnie. Czas reakcji wynosi do 2 godzin na skwerach i do 3 godzin w pasach przyulicznych w sytuacjach nagłych, natomiast w przypadku konieczności usunięcia drzewa procedura trwa od 30 do 60 dni.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1424,7 +1363,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-135",
-"updated": "2026-12-20T12:01:16",
+"updated": "2027-01-02T11:04:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/135.M.Chmielewska+%28135-1%29_wcag.pdf/b80c9582-ef94-59d8-121c-61d1817c3733?t=1784103664195",
 "pdf_pismo_nazwa": "135.M.Chmielewska+(135-1)_wcag.pdf",
@@ -1441,67 +1380,26 @@
 "tresc_odpowiedzi": "Aleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 443 3777\r\nrembertow.sekretarlatQum.warszawa.pl um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\n$ Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nWa rszawa, 44.07 AZ.\r\n\r\nZnak sprawy: UD-VIII-WOR.0003.45.2026.NDR\r\n[>|\r\n(2..AUH.UD-VIII-WIR)\r\n\r\ntEirząd Miasta Śtlolecznega\r\n\r\nBATSZAWY\r\n\r\nZRSPÓL OBSLUGI RADY DZIELNICY Pani\r\ndla Dzielnicy Rembertów Marta Chmielewska\r\n| 2026 -07- 23 Radna Dzielnicy Rembertów m.st. Warszawy\r\nw miejscu\r\nUD-VI-WOR.......... maż\r\n\r\nDotyczy: interpelacji RIZ — 135/2026\r\n— =\r\n\r\nw odpowiedzi na interpelację z dnia 13 lipca 2026 r., w sprawie poprawy bezpieczeństwa w rejonie\r\nplacówek oświatowych przed rozpoczęciem roku szkolnego 2026/2027 informuję, że Wydział\r\nInfrastruktury w sierpniu br przeprowadzi kontrolę ulic gminnych w rejonie placówek oświatowych.\r\nW przypadku stwierdzenia jakichkolwiek nieprawidłowości bądź braków, niezwłocznie podjęte\r\nzostaną działania naprawcze oraz konserwacyjne.\r\n\r\nWszystkie prace zostaną zaplanowane i wykonane w taki sposób, aby zakończyć je przed dniem 1\r\n\r\nwrześnia 2026 r.\r\n\r\nDo wiadomości:\r\n1. Pan Stanisław Kowalczuk - Przewodniczący Rady Dzielnicy Rembertów",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Świętego Stanisława"
-},
-{
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Przedszkole nr 10"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"rodzaj": "obszar",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9526c2da7241",
-"lokalizacje": [
-{
-"nazwa": "Świętego Stanisława",
-"lat": 52.246174,
-"lon": 20.964333,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Przedszkole nr 10",
-"lat": 52.245777,
-"lon": 20.992264,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna Dzielnicy Rembertów wnioskuje o przeprowadzenie przeglądu oznakowania pionowego i poziomego oraz odmalowanie przejść dla pieszych w rejonie placówek oświatowych przed rozpoczęciem roku szkolnego 2026/2027.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Rembertów informuje, że Wydział Infrastruktury przeprowadzi w sierpniu 2026 roku kontrolę ulic gminnych w rejonie placówek oświatowych. W przypadku stwierdzenia nieprawidłowości podjęte zostaną działania naprawcze, a wszystkie prace zakończone będą przed 1 września 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1513,7 +1411,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-134",
-"updated": "2026-12-20T12:01:34",
+"updated": "2027-01-02T11:04:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/134.M.Chmielewska+%28134-1%29_wcag.pdf/448dcfc4-5d00-f56e-883b-e4480f97a849?t=1784103566670",
 "pdf_pismo_nazwa": "134.M.Chmielewska+(134-1)_wcag.pdf",
@@ -1530,58 +1428,26 @@
 "tresc_odpowiedzi": "EZ\r\nZastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\n\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 3B 01, faks 22 443 37 77\r\ntembertow.sekretariatQum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 27 lipca 2026 r.\r\n\r\nZnak sprawy: WOR.0003.44.2026.NDR\r\n\r\nZESPÓL OBSLUGI DY ZAM LNICY\r\ndla Dzielniew S\r\n\r\nVy\r\n\r\nPani Marta Chmielewska\r\nRadna Dzielnicy Rembertów\r\nm.st. Warszawy\r\n\r\nUD-VII-WOR mó,\r\n\r\nDotyczy: interpelacji z dnia 13 lipca 2026 r. w sprawie realizacji nasadzeń zastępczych oraz pielęgnacji\r\n\r\nnowo posadzonych drzew na terenie Dzielnicy Rembertów\r\n/ Y) ?\r\nw. | ŁR\r\n, Ą 2 Ą , A\r\n\r\nw odpowiedzi na interpelację z dnia 13 lipca 2026 r. dotyczącą realizacji nasadzeń zastępczych oraz\r\npielęgnacji nowo posadzonych drzew na terenie Dzielnicy Rembertów uprzejmie przekazuję\r\n\r\nnastępujące informacje.\r\n\r\nAd. 1.)\r\nNa terenie Dzielnicy Rembertów w latach 2024-2026 posadzono:\r\n\r\ne w2024r.—214 drzew,\r\n\r\ne w2025r.— 39 drzew,\r\n\r\ne w2026r. — 10 drzew (stan na dzień udzielenia odpowiedzi).\r\nW tym samym okresie usunięto:\r\n\r\ne w2024r.— 7 drzew,\r\n\r\n* w 2025r. — 28 drzew,\r\n\r\n« w2026r. —7 drzew (stan na dzień udzielenia odpowiedzi).\r\n\r\nPrzedstawione dane wskazują, że liczba wykonywanych nasadzeń znacząco przewyższa liczbę\r\nusuwanych drzew, co przyczynia się do utrzymania i rozwoju zasobów zieleni na terenie dzielnicy.\r\nJednocześnie należy podkreślić, że usuwanie drzew odbywa się wyłącznie w uzasadnionych\r\nprzypadkach, przede wszystkim ze względów bezpieczeństwa, gdy ich stan zdrowotny stwarza\r\nzagrożenie dla życia i zdrowia mieszkańców lub mienia.\r\n\n\nAd. 2.)\r\n\r\nInformacje dotyczące wniosków oraz decyzji związanych z usuwaniem drzew są na bieżąco\r\nwprowadzane do serwisu mapowego „Wiem o wycince” zgodnie ze Standardem informowania\r\n\r\na wycinkach drzew w m.st. Warszawie, wprowadzonym Zarządzeniem Prezydenta m.st. Warszawy\r\nnr 1580/2021 z dnia 6 września 2021 r.\r\n\r\nAd. 3.)\r\n\r\nPrzed przystąpieniem do sadzenia materiał szkótkarski jest każdorazowo poddawany kontroli przez\r\nZamawiającego. Oględziny obejmują ocenę jakości i stanu zdrowotnego drzew przeznaczonych\r\ndo nasadzeń. Prace związane z sadzeniem drzew wykonywane są w dni robocze, w obecności\r\npracownika Wydziału Ochrony Środowiska, który nadzoruje prawidłowość realizacji nasadzeń.\r\nCzynności pielęgnacyjne, takie jak podlewanie, nawożenie czy aplikacja grzybni mikoryzowej, są\r\ndokumentowane fotograficznie. Zgodnie z umową Wykonawca gwarantuje należytą jakość\r\nnasadzonych drzew. Wykonane nasadzenia są protokolarnie odbierane komisyjnie.\r\n\r\nAd. 4.)\r\n\r\nW latach 2024-2026 obumarło lub wymagało wymiany 17 nowo posadzonych drzew.\r\n\r\nDziękuję za zainteresowanie sprawami dotyczącymi zieleni na terenie Dzielnicy Rembertów.\r\nOchrona i rozwój zasobów przyrodniczych naszej dzielnicy pozostają ważnym elementem działań\r\nsamorządu, a głos mieszkańców i radnych w tym zakresie stanowi istotne wsparcie w realizacji tych\r\nzadań.\r\n\r\nOsoba do kontaktu: Katarzyna Wieczorek, k.wieczorekQ um.warszawa.pl, tel. 22 44 33 813, adres\r\n\r\ndo korespondencji: al. gen. A. Chruściela 28, 04-401 Warszawa; ePUAP: /UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nDM\r\n\r\nDo wiadomości:\r\n\r\nPan Stanisław Kowalczuk Przewodniczący Rady Dzielnicy Rembertów m. st. Warszawy\r\n\r\nOtrzymują:\r\n1. adresat\r\n2. a/a\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "dzielnica",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "457d24b93dd0",
-"lokalizacje": [
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
+"dzielnice_tekst": [
+"Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
-"Rembertów",
-"Śródmieście",
-"Wawer"
-]
+"Rembertów"
+],
+"podsumowanie_pismo": "Radna dzielnicy pyta o liczbę drzew usuniętych i posadzonych w latach 2024–2026, wpisy w systemie „Wiem o wycince”, sposób kontroli i pielęgnacji nowo posadzonych drzew oraz liczbę obumarłych lub wymienionych drzew w tym okresie.",
+"podsumowanie_odpowiedz": "W latach 2024–2026 posadzono 263 drzewa (214 w 2024, 39 w 2025, 10 w 2026) i usunięto 42 drzewa (7 w 2024, 28 w 2025, 7 w 2026). Wszystkie wycięte drzewa zostały wpisane do systemu „Wiem o wycince”. Kontrola nowo posadzonych drzew prowadzona jest przez pracownika Wydziału Ochrony Środowiska, a pielęgnacja dokumentowana fotograficznie. W latach 2024–2026 obumarło lub wymagało wymiany 17 nowo posadzonych drzew.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -1593,7 +1459,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-29",
 "slug": "chmielewska-marta-interpelacja-nr-133",
-"updated": "2026-12-20T12:01:55",
+"updated": "2027-01-02T11:04:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49171/89452172/133.M.Chmielewska+%28133-1%29_wcag.pdf/df47cccc-7206-e6b8-1ddd-af4e16de1727?t=1784103478349",
 "pdf_pismo_nazwa": "133.M.Chmielewska+(133-1)_wcag.pdf",
@@ -1610,43 +1476,26 @@
 "tresc_odpowiedzi": "% Zastępca Burmistrza Dzielnicy Rembertów Miasta Stołecznego Warszawy\r\nAleja gen. Antoniego Chruściela „Montera” 28, 04-401 Warszawa, tel. 22 443 38 01, faks 22 4433777\r\nrembertow.sekretariatOum.warszawa.pl, um.warszawa.pl, rembertow.um.warszawa.pl\r\n\r\nWarszawa, 27 lipca 2026 r\r\n\r\nZnak sprawy: WOR.0003.43.2026.NDR\r\n\r\nlu\r\n\r\nPani Marta Chmielewska\r\n\r\ni | Radna Dzielnicy Rembertów\r\n2026 -07- 27 m.st. Warszawy\r\n\r\n| UD-YIWOR ze . . =\r\nDotyczy: interpelacji z dnia 13 lipca 2026 r. w sprawie zasad utrzymania terenów zielonych na terenie\r\n\r\nDzielnicy Rembertów\r\n\r\nw odpowiedzi na interpelację z dnia 13 lipca 2026 r. dotyczącą zasad utrzymania terenów zielonych\r\n\r\nna terenie Dzielnicy Rembertów, uprzejmie przekazuję następujące informacje.\r\nAd. 1)\r\n\r\nNa terenie Dzielnicy Rembertów wykonywane są prace związane z koszeniem terenów zielonych. W\r\nbieżącym roku harmonogram koszenia był dostosowywany do warunków pogodowych. W okresie\r\ndługotrwałej suszy, a następnie intensywnych opadów deszczu, część prac została czasowo\r\n\r\nograniczona.\r\n\r\nW pierwszej kolejności wykaszane były tereny przeznaczone do organizacji wydarzeń plenerowych\r\n\r\noraz miejsca o szczególnym znaczeniu rekreacyjnym i reprezentacyjnym, w tym:\r\ne teren rekreacyjny przy ul. Strażackiej i Kordiana,\r\ne teren rekreacyjny przy Mokrym Ługu,\r\ne _ pasy przyuliczne na terenie Kolonii Oficerskiej.\r\n\r\nJednocześnie, w celu wspierania bioróżnorodności i ochrony owadów zapyłających, na wybranych\r\nterenach pozostawiane są niewykoszone fragmenty pasów zieleni w okresie kwitnienia roślin.\r\n\r\nAd. 2)\r\n\r\nPrzy ustalaniu częstotliwości koszenia terenów zielonych uwzględniane są przede wszystkim:\r\ne warunki pogodowe i tempo wzrostu roślinności,\r\n» funkcja i sposób użytkowania danego terenu,\r\n\r\n* - względy bezpieczeństwa oraz zapewnienie odpowiedniej widoczności,\r\n\n\ne reprezentacyjny charakter przestrzeni publicznej,\r\n« potrzeby związane z ochroną przyrody i zachowaniem różnorodności biologicznej.\r\nAd. 3)\r\nDo terenów objętych ograniczonym koszeniem lub utrzymywanych w formie tąk kwietnych należą:\r\n» skwer przy ul. Sztandarów i Licealnej („Ptasi Raj”),\r\ne skwer u zbiegu ulic Kordiana i Strażackiej,\r\n\r\ne _ polana przy Alei Chwały wzdłuż ul. Traczy,\r\n\r\nteren przy ul. Zesłańców Polskich,\r\ne teren przy ul. Ziemskiego.\r\n\r\nObecnie tablica informacyjna dotycząca łąki kwietnej znajduje się na skwerze u zbiegu ulic Kordiana i\r\nStrażackiej. Dzielnica planuje sukcesywne wprowadzanie oznaczeń terenów objętych ograniczonym\r\nkoszeniem zgodnie ze standardem oznakowania stosowanym przez Zarząd Zieleni m.st. Warszawy, co\r\npozwoli mieszkańcom łatwiej identyfikować obszary utrzymywane w celu wspierania\r\nbioróżnorodności i ochrony owadów zapylających.\r\n\r\nAd. 4)\r\n\r\nKontrola jakości prac związanych z utrzymaniem terenów zielonych prowadzona jest na kilku\r\npoziomach. Wykonawca realizujący usługi w danym miesiącu jest każdorazowo wprowadzany na\r\nteren robót przez Zamawiającego. Następnie wykonane prace podlegają komisyjnemu odbiorowi pod\r\nkoniec każdego miesiąca.\r\n\r\nPonadto bieżący nadzór nad realizacją prac sprawują kierownik robót oraz pracownicy Wydziału\r\nOchrony Środowiska, którzy monitorują wykonywanie usług w trakcie ich realizacji.\r\n\r\nUwagi mieszkańców przyjmowane są za pośrednictwem Systemu Warszawa 19 115, telefonicznie\r\noraz drogą elektroniczną.\r\n\r\nW 2025 r. za pośrednictwem Systemu Warszawa 19 115 wpłynęło 11 zgłoszeń dotyczących potrzeby\r\nwykoszenia trawników. Nie odnotowano zgłoszeń odnoszących się do jakości wykonanych prac\r\nkoszenia.\r\n\r\nJednocześnie do Urzędu Dzielnicy wpływały również telefoniczne zapytania i uwagi mieszkańców\r\ndotyczące niekoszenia lub czasowego ograniczenia koszenia terenów zielonych w okresach wysokich\r\ntemperatur i suszy. Tego rodzaju sygnały wpisują się w szerszą dyskusję dotyczącą sposobów\r\nutrzymania zieleni miejskiej prowadzoną w catym m.st. Warszawie i nie dotyczyły jakości prac\r\nwykonywanych na zlecenie Dzielnicy Rembertów.\r\n\r\nNatomiast do połowy 2026 r. za pośrednictwem Systemu Warszawa 19 115 wpłynęły 2 zgłoszenia\r\ndotyczące braku koszenia oraz 1 zgłoszenie dotyczące sposobu realizacji zgłoszonej sprawy.\r\n\r\nDziękuję za zainteresowanie tematyką utrzymania terenów zielonych oraz za przekazywanie głosów\r\nmieszkańców w tej sprawie. Wspólna troska o estetykę, bezpieczeństwo i ochronę przyrody na\r\n\r\n2/3\r\n\r\n|\r\n\n\nterenie Dzielnicy Rembertów jest istotnym elementem działań podejmowanych na rzecz naszej\r\nlokalnej społeczności.\r\n\r\nOsoba do kontaktu: Katarzyna Wieczorek, k.wieczorekQ©um.warszawa.pl, tel. 22 44 33 813, adres\r\n\r\ndo korespondencji: al. gen. A. Chruściela 28, 04-401 Warszawa; ePUAP: /UMSTWarszawa/SkrytkaESP,\r\nADE: AE:PL-79408-50689-FDSVF-21\r\n\r\nZASTĘPCA pÓRMISTRZA\r\n\r\nLIMA, bi WAW WASSZAAW\r\nNiobu\r\n\r\ner Lesiński\r\n\r\nDo wiadomości:\r\n\r\nPan Stanisław Kowalczuk Przewodniczący Rady Dzielnicy Rembertów m. st. Warszawy\r\n\r\nOtrzymują:\r\n1. adresat\r\n2. a/a\r\n\r\n3/3",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Świętego Stanisława"
-},
-{
-"rodzaj": "adres",
-"ulica": "Aleja Generała Antoniego Chruściela „Montera”",
-"numer": "28"
+"rodzaj": "dzielnica",
+"nazwa": "Rembertów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ae08b4c5b581",
-"lokalizacje": [
-{
-"nazwa": "Świętego Stanisława",
-"lat": 52.246174,
-"lon": 20.964333,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
-"lat": 52.259001,
-"lon": 21.161876,
-"precyzja": "adres",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Rembertów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Rembertów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o zasady utrzymania terenów zielonych, w tym częstotliwość koszenia, kryteria wyboru terenów do ograniczonego koszenia lub pozostawienia jako łąki kwietne oraz sposób informowania mieszkańców o takich obszarach. Pyta również o sposób kontroli jakości prac i liczbę zgłoszeń dotyczących niewłaściwego koszenia w latach 2025 i pierwszym półroczu 2026.",
+"podsumowanie_odpowiedz": "Na terenie Dzielnicy Rembertów prowadzone są prace koszenia, dostosowywane do warunków pogodowych, z priorytetem dla terenów rekreacyjnych i reprezentacyjnych. Częstotliwość koszenia uwzględnia tempo wzrostu roślinności, funkcję terenu, bezpieczeństwo, estetykę i ochronę przyrody. Wyznaczone tereny do ograniczonego koszenia lub łąk kwietnych są sukcesywnie oznakowywane. Kontrola jakości prac obejmuje komisyjne odbioru i bieżący nadzór. W 2025 roku wpłynęło 11 zgłoszeń dotyczących potrzeby koszenia, a w pierwszym półroczu 2026 roku – 3 zgłoszenia dotyczące braku koszenia lub sposobu realizacji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

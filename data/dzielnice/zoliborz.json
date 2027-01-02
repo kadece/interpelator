@@ -4206,7 +4206,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-21",
 "slug": "smoczny-konrad-interpelacja-nr-462",
-"updated": "2026-12-20T11:54:58",
+"updated": "2027-01-02T11:03:43+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/Interpelacja+nr+462.2026.pdf/cfb2f3a8-8782-b1ab-231e-939f9b981fc2?t=1784018452262",
 "pdf_pismo_nazwa": "Interpelacja+nr+462.2026.pdf",
@@ -4224,27 +4224,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Adama Mickiewicza",
+"ulica": "Mickiewicza",
 "numer": "9"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Thomasa Woodrowa Wilsona"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Żoliborz"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Plac Wilsona"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "42454c439745",
 "lokalizacje": [
 {
@@ -4252,44 +4236,22 @@
 "lat": 52.261881,
 "lon": 20.992373,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Żoliborz",
-"lat": 52.270069,
-"lon": 20.9833,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Plac Wilsona",
-"lat": 52.269262,
-"lon": 20.984497,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [
-"ulica Thomasa Woodrowa Wilsona nie leży w Warszawie"
-],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
 "Żoliborz"
 ],
 "obszary": [
-"Śródmieście",
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radny pyta o wsparcie w zachowaniu lokalnej budki kwiatowo-warzywnej przy ul. Mickiewicza 9, prowadzonej od niemal 20 lat, której likwidacja mogłaby nastąpić w związku z planowaną budową drogi dla rowerów. Zwraca uwagę na znaczenie lokalnych punktów handlowych dla społeczności i charakteru dzielnicy.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich, który jest właściwy w sprawie planowanej inwestycji.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

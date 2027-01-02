@@ -6136,7 +6136,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "bartosik-michal-interpelacja-nr-567",
-"updated": "2026-12-20T11:54:10",
+"updated": "2027-01-02T11:02:51+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/667276/567_Interpelacja0001.pdf/7573e217-6bca-209f-de35-8af013593f73?t=1785488380251",
 "pdf_pismo_nazwa": "567_Interpelacja0001.pdf",
@@ -6158,7 +6158,7 @@
 "ulica2": "Otomańska"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "45c322d2762c",
 "lokalizacje": [
 {
@@ -6166,7 +6166,7 @@
 "lat": 52.154616,
 "lon": 20.994593,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6178,7 +6178,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o przeprowadzenie oględzin i ocenę roślinności na skrzyżowaniu ul. Osmańskiej i ul. Otomańskiej, która ogranicza widoczność kierowcom. Wnioskuje o przycięcie drzew i krzewów lub ich usunięcie, jeśli to konieczne, oraz o informację o zarządcy terenu i terminie działań.",
+"podsumowanie_odpowiedz": "Urzęd Dzielnicy przekazał sprawę do Zarządu Dróg Miejskich w Warszawie, który jest odpowiedzialny za administrowanie wskazanym terenem. Pismo skierowano do ZDM, a kontakt do prowadzącego sprawę przekazano radnemu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6190,7 +6193,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "nowocien-pawel-interpelacja-nr-566",
-"updated": "2026-12-20T11:57:10",
+"updated": "2027-01-02T11:03:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/566+Interpelacja0001.pdf/20bf122f-6d10-993c-9bb6-713bc0891b5e?t=1784032874776",
 "pdf_pismo_nazwa": "566+Interpelacja0001.pdf",
@@ -6209,9 +6212,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Kłobucka"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Przystanek kolejowy PKP Okęcie"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c2b6a6ef8160",
 "lokalizacje": [
 {
@@ -6219,10 +6226,12 @@
 "lat": 52.164298,
 "lon": 20.992257,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Przystanek kolejowy PKP Okęcie"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -6231,7 +6240,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta, czy organizacja zaplecza budowy przebudowy ul. Kłobuckiej na drodze dojazdowej do przystanku PKP Okęcie została uzgodniona z właściwymi jednostkami. Interesuje go także, czy wykonawca jest zobowiązany do naprawy zniszczonej nawierzchni i odtworzenia zieleni po zakończeniu prac, oraz kto sprawuje nadzór nad tymi działaniami.",
+"podsumowanie_odpowiedz": "Urzędnicy dokonali wizji w terenie i stwierdzili porzucone materiały budowlane na działce ewidencyjnej nr 16 z obrębu 1-08-14. Dzielnica nie zawierała umowy na udostępnienie gruntu. Zobligowano wykonawcę do uprzątnięcia terenu i doprowadzenia drogi do stanu pierwotnego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6243,7 +6255,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-01",
 "slug": "nowocien-pawel-interpelacja-nr-565",
-"updated": "2026-12-20T11:57:32",
+"updated": "2027-01-02T11:03:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/76_k%C5%82obucka_fajaerwerki.pdf/19bd751c-0b0f-770c-8856-af78df6c2ce1?t=1784032875640",
 "pdf_pismo_nazwa": "76_kłobucka_fajaerwerki.pdf",
@@ -6260,15 +6272,16 @@
 "tresc_odpowiedzi": "ZO©R\r\n\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01,faks 22 443 7291\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nfe Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 26 sierpnia 2026 r.\r\n\r\nZnak sprawy: UD-XII-ZOR.0003.105.2026.AKU\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY spo e s\r\nURZĄD DZIELNICY URSYNÓW Karolina Mioduszewska\r\nZESPÓŁ OBSŁUGI RADY +\r\nDLA DZIELNICY URSYNÓW Przewodnicząca Rady\r\nwpł. Dzielnicy Ursynów\r\ndnia - 2026 -[08- 2 7 -1/26- m.st. Warszawy\r\nw/m\r\n\r\nDotyczy: interpelacji radnego Pawła Nowocienia w sprawie odpalania fajerwerków w rejonie\r\nAresztu Śledczego Warszawa - Służewiec\r\n\r\nW załączeniu przekazuję pismo Stołecznego Centrum Bezpieczeństwa w sprawie działań\r\npodejmowanych na rzecz zapewnienia bezpieczeństwa mieszkańców w związku z odpalanymi\r\n\r\nfajerwerkami w rejonie Aresztu Śledczego w Warszawie-Służewcu.\r\n\r\nZałączniki:\r\n1. Pismo ze Stołecznego Centrum Bezpieczeństwa m.st. Warszawy z dnia 07.08.2026r.\r\nOtrzymują:\r\n\r\n2. Zespół Obsługi Rady.\r\n1. Wydział Organizacyjny.\r\n\n\nUrząd Miasta Stołecznego Warszawy |\r\n\r\n|\r\n\r\nte Stołeczne Centrum Bezpieczeństwa | wpl\r\n\r\nul. Młynarska 43/45, 01-170 Warszawa, tel. 22 443 11 20, faks 22 443 11 22 | dni ! , IE\r\nadres do korespondencji: Aleje Jerozolimskie 44, 00-024 Warszawa\r\n\r\n|\r\nSekretarlat.CB©um.warszawa.pl, um.warszawa.pl If j |\r\nWarszawa, dT sierpnia\r\nZnak sprawy: UD-X-WOK-OR.0003.105.2026.AKU U\r\n(r AKO.CB-WII-BP) d\r\n\r\nZĄD MIA, W Pan\r\n|- oai bać bert Kempa\r\n| Na g. 10 urmistrz Dzielnicy Ursynów\r\n| we: 200 TWO Miasta Stołecznego Warszawy\r\n\r\nDotyczy: interpelacji pana Pawła Nowocienia w sprawie fajerwerków odpalanych w okolicy Aresztu\r\nŚledczego w Warszawie-Służewcu przy ul. Kłobuckiej.\r\n\r\nCc aż 2 az Bumictun\r\n\r\nw odpowiedzi na interpelację dotyczącą odpalania fajerwerków w rejonie Aresztu Śledczego\r\n\r\nw Warszawie-Służewcu oraz działań podejmowanych na rzecz zapewnienia bezpieczeństwa\r\n\r\nmieszkańcom okolicznych budynków uprzejmie informuję, że przedmiotowa sprawa została\r\nprzekazana do właściwych służb i instytucji w celu zajęcia stanowiska.\r\n\r\nZ informacji przekazanych przez Zastępcę Komendanta Komisariatu Policji Warszawa Ursynów\r\nwynika, że w związku z przypadkami zakłócania ładu i porządku publicznego na terenie przylegtym do\r\nAresztu Śledczego przy ul. Kłobuckiej 5, w okresie ostatniego roku, ośmiokrotnie podejmowano\r\nczynności w sprawach o wykroczenia. Ponadto teren ten pozostaje w stałym zainteresowaniu\r\ndzielnicowego oraz jest objęty wzmożonym nadzorem służb patrolowo-interwencyjnych. Dodatkowo\r\nkażdorazowo po otrzymaniu informacji od Dyrekcji Aresztu Śledczego o wystąpieniu incydentów\r\npodejmowane są interwencje, a w przypadku zgłoszeń pisemnych prowadzone są czynności\r\nwyjaśniające w sprawach o wykroczenia.\r\n\r\nKomendant Straży Miejskiej m.st. Warszawy poinformował, że rejon ul. Kłobuckiej i ul. Nowy\r\nSłużewiec objęty jest bieżącymi działaniami patrolowymi. W okresie od 1 lipca 2025 r. do 23 lipca\r\n2026 r. wpłynęło jedno zgłoszenie mieszkańca dotyczące używania materiałów pirotechnicznych\r\n\r\nw okolicy aresztu, jednak skierowany na miejsce patrol nie potwierdził tego zdarzenia. Prowadzone\r\nw tym rejonie cykliczne kontrole nie ujawniły procederu odpalania fajerwerków. Wskazany obszar\r\nbędzie podlegał dalszym kontrolom, a w przypadku ujawnienia naruszeń podejmowane będą\r\ndziałania przewidziane prawem.\r\n\r\nDyrektor Aresztu Śledczego w Warszawie-Służewcu potwierdził, że posiada wiedzę o zdarzeniach\r\nzwiązanych z używaniem środków pirotechnicznych w pobliżu jednostki. Administracja aresztu\r\nreaguje na wszelkie sytuacje naruszające porządek i bezpieczeństwo zarówno na terenie jednostki,\r\n\r\n2026-08-07\r\nUrząd Miasta\r\nMINI ENIA TNTNETNTEANTETM\r\n\n\njak i w jej bezpośrednim sąsiedztwie. W przypadku wystąpienia takich incydentów informacje są\r\nniezwłocznie przekazywane właściwym służbom. Jednocześnie pracownicy aresztu prowadzą\r\ndziałania wewnętrzne zmierzające do ustalenia osób mogących mieć związek ze zdarzeniami,\r\nzabezpieczają zapis monitoringu wizyjnego oraz przekazują zgromadzone materiały organom ścigania\r\nna potrzeby prowadzonych postępowań. Dyrektor podkreślił również, że pozostaje w stałej\r\nwspółpracy z organami porządkowymi w celu zapewnienia bezpieczeństwa w rejonie jednostki\r\npenitencjarnej.\r\n\r\nInformacje przekazane przez Policję, Straż Miejską oraz Areszt Śledczy wskazują, że przedmiotowy\r\nrejon jest objęty bieżącym nadzorem patrolowym, a zgłoszenia dotyczące naruszeń porządku\r\npublicznego są każdorazowo analizowane i weryfikowane przez właściwe służby.\r\n\r\nOsoba do kontaktu: Agnieszka Kodym, akodym© um.warszawa.pl, telefon: 22 443 11 55, adres do\r\nkorespondencji: Al. Jerozolimskie 44, 00-024 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE:\r\nAE:PL-79408-50689-FDSVF-21.\r\n\r\n5 TOŁECZNFEGO CENTRUM PI ŃSTWA\r\n\r\nRafał Zaniewski\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Kłobucka"
+"rodzaj": "adres",
+"ulica": "Kłobucka",
+"numer": "67"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Służewiec"
+"rodzaj": "ulica",
+"ulica": "Nowy Służewiec"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ea1ae954df99",
 "lokalizacje": [
 {
@@ -6276,14 +6289,14 @@
 "lat": 52.164298,
 "lon": 20.992257,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Warszawa Służewiec",
-"lat": 52.180749,
-"lon": 20.987035,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Nowy Służewiec",
+"lat": 52.161714,
+"lon": 20.989212,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6291,11 +6304,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów"
+"Ursynów"
 ],
 "obszary": [
-"Mokotów"
-]
+"Ursynów"
+],
+"podsumowanie_pismo": "Radny pyta o podjęcie działań mających na celu ograniczenie odpalenia fajerwerków w okolicy Aresztu Śledczego przy ul. Kłobuckiej, które zakłócają spokój mieszkańców i stwarzają zagrożenie bezpieczeństwa. Prosi o wzmożenie patroli Policji i Straży Miejskiej oraz informację o współpracy z Aresztem Śledczym w tej sprawie.",
+"podsumowanie_odpowiedz": "Prezydent odpowiada, że sprawa została przekazana do Stołecznego Centrum Bezpieczeństwa, Policji, Straży Miejskiej i Aresztu Śledczego. Policja potwierdza osiem interwencji w ciągu ostatniego roku, Straż Miejska prowadzi bieżące patrole, a Areszt Śledczy współpracuje z organami porządkowymi i przekazuje materiały organom ścigania.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6307,7 +6323,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "nowocien-pawel-interpelacja-nr-564",
-"updated": "2026-12-20T11:57:44",
+"updated": "2027-01-02T11:04:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/77_k%C5%82obucka_MPZP_kontynuacja.pdf/ebfe72e8-b56e-991a-2674-7e430256e9c0?t=1784032876337",
 "pdf_pismo_nazwa": "77_kłobucka_MPZP_kontynuacja.pdf",
@@ -6324,12 +6340,15 @@
 "tresc_odpowiedzi": "al. Komisji Edukacji Narodowej 61, 02-777 Warszawa, tel. 22 443 71 01, faks 22 443 72 91\r\nursynow.sekretariatQum.warszawa.pl, um.warszawa.pl, ursynow.um.warszawa.pl\r\n\r\nfe Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\n\r\nZnak sprawy: UD-XII-WAB-U.0003.2.2026.MOL Warszawa, ..........1.7.L(P. 2026...\r\nDot. sprawy: UD-XII-ZOR-0003.104.2026.AKU\r\n\r\nURZĄD MIASTA STOŁECZNEGO WARSZAWY Pani lartocz Rozdłewaki\r\n\r\nZESPÓŁ OBSŁUGI Ray W p.o. Dyrektora Biura Architektury i Planowania Przestrzennego\r\nDLA DZIELNICY URSYNÓW -\r\nUrząd Miasta Stołecznego Warszawy\r\ndnia 2026-07-20 z ł\r\ndnia 26 -07- -1/26- | nl. Jerozolimskie 44, 00-024 Warszawa\r\n\r\nW związku z wystąpieniem — interpelacją nr 564 radnego Dzielnicy Ursynów pana Pawła Nowocienia\r\nw sprawie udzielenia informacji na temat postępu prac nad miejscowymi planami zagospodarowania\r\nprzestrzennego dla rejonu ul. Kłobuckiej złożoną w dniu 13 lipca 2026 r. - zwracam się z uprzejmą\r\nprośbą o udzielenie odpowiedzi na bieżący wniosek Pana Radnego zgodnie z posiadanymi\r\nkompetencjami. Pana odpowiedź w powyższym zakresie umożliwi przygotowanie pełnej i aktualnej\r\n\r\nodpowiedzi na wniosek zawarty w ww. interpelacji.\r\n\r\nW załączeniu:\r\n- interpelacja nr 564 z 13 lipca 2026 r.\r\n\r\nIST\r\n\r\npa\r\n\r\nOtrzymują:\r\n1. Adresat;\r\n\r\n2. Wydział Architektury i Budownictwa dla Dzielnicy Ursynów — aa.\r\nDo wiadomości:\r\n1. p. Paweł Nowocień, Radny Dzielnicy Ursynów, w miejscu;\r\nza pośrednictwem Zespołu Obsługi Rady Dzielnicy Ursynów, w miejscu;\r\n2. Wydział Organizacyjny dla Dzielnicy Ursynów, w miejscu;\r\n\r\n3. Zespół Obsługi Rady Dzielnicy Ursynów, w miejscu.\r\n\r\naa",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Kłobucka",
-"numer": "444"
+"rodzaj": "ulica",
+"ulica": "Kłobucka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Nowy Służewiec"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "74943107fd10",
 "lokalizacje": [
 {
@@ -6337,7 +6356,14 @@
 "lat": 52.164298,
 "lon": 20.992257,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Nowy Służewiec",
+"lat": 52.161714,
+"lon": 20.989212,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6349,7 +6375,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny stan prac planistycznych dla rejonu ul. Kłobuckiej, w tym zakończenie analizy wniosków, etap sporządzania projektu planu, przewidywany termin konsultacji społecznych oraz rozpoczęcie prac dla części wschodniej i rejonu ul. Nowy Służewiec. Pyta także o harmonogram prac i liczbę wydanych decyzji o warunkach zabudowy od momentu podjęcia uchwał.",
+"podsumowanie_odpowiedz": "Urzad przekazuje pismo do Biura Architektury i Planowania Przestrzennego celem przygotowania odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6361,7 +6390,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "nowocien-pawel-interpelacja-nr-563",
-"updated": "2026-12-20T11:57:58",
+"updated": "2027-01-02T11:04:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/78_k%C5%82obucka_pu%C5%82awska_lewoskre%CC%A8t.pdf/3eb193d1-ce06-0daf-bb75-ba62f7d82af0?t=1784032876918",
 "pdf_pismo_nazwa": "78_kłobucka_puławska_lewoskręt.pdf",
@@ -6383,11 +6412,12 @@
 "ulica2": "Poleczki"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Rotmistrza Witolda Pileckiego"
+"rodzaj": "skrzyzowanie",
+"ulica": "Puławska",
+"ulica2": "Pileckiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "21f6b18e459e",
 "lokalizacje": [
 {
@@ -6395,14 +6425,7 @@
 "lat": 52.152879,
 "lon": 21.017832,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rotmistrza Witolda Pileckiego",
-"lat": 52.14905,
-"lon": 21.033702,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6414,7 +6437,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o dane dotyczące zdarzeń drogowych na skrzyżowaniu ul. Puławskiej z ul. Poleczki i ul. Pileckiego oraz o analizę możliwości wprowadzenia wydzielonej fazy sygnalizacji świetlnej dla pojazdów skręcających w lewo z ul. Poleczki w ul. Puławską.",
+"podsumowanie_odpowiedz": "Urząd informuje, że w latach 2021–2025 na skrzyżowaniu odnotowano 8 wypadków, jednak żaden nie dotyczył relacji skrętu w lewo. Dodatkowo trwają prace projektowe nad przebudową skrzyżowania, a do czasu jej realizacji nie planuje się zmian w sterowaniu sygnalizacją.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6426,7 +6452,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-17",
 "slug": "nowocien-pawel-interpelacja-nr-562",
-"updated": "2026-12-20T11:58:16",
+"updated": "2027-01-02T11:04:12+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/79_ho%C5%82ubcowa_koczowisko.pdf/1a6aac46-595f-4cfa-53c0-587c4ea15e92?t=1784032877531",
 "pdf_pismo_nazwa": "79_hołubcowa_koczowisko.pdf",
@@ -6443,30 +6469,20 @@
 "tresc_odpowiedzi": "Sed\r\n\r\n2 Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\nAleja Komisji Edukacji Narodowej 61, 02-777 Warszawa. tel. 22 443 71 01, faks 22443 7291\r\nursynow.sekretariatQ©um.warszawa.pl, um.warszowa.pl. ursynow.um.warszawa.pl\r\n\r\nWarszawa, 16 lipca 2026 r.\r\n\r\nZnak sprawy: UD-XII-ZOR.0003.102.2026.AKU\r\n( 6 .GCZ.UD-XII-WSS)\r\n\r\nPan\r\nNEGO WARSZAWY\r\nOO SE REA EPA\r\nZESPÓŁ OBSŁUGI RADY\r\nDLA DZIELNICY URSYNÓW Dyrekt\r\nwpŁ 2026 -07- 17, 126 Ośrodka Pomocy Społecznej Dzielnicy\r\nćma | Ursynów m.st. Warszawy\r\nLo AZ. eee ul.Jana Cybisa 7\r\nał a podpis ŁA -784 Warszawa\r\nzał. .......... pOOPIS ...... tt -eweeen news >\r\n\r\nDotyczy: interpelacji nr 562 w sprawie koczowiska osób w kryzysie bezdomności.\r\n\r\nGame cw) wią Vipdlikowne\r\n\r\nW załączeniu przekazuję kopię interpelacji radnego Dzielnicy Ursynów, Pana Pawła Nowocienia,\r\ndotyczącej koczowiska osób w kryzysie bezdomności przy ul. Hołubcowej.\r\n\r\nMając na uwadze, że Ośrodek Pomocy Społecznej Dzielnicy Ursynów posiada już wiedzę w tej\r\nsprawie, zwracam się z uprzejmą prośbą o przygotowanie odpowiedzi na pytania zawarte\r\n\r\nw interpelacji, w zakresie kompetencji i zadań realizowanych przez Ośrodek.\r\n\r\nSprawę prowadzi: Grzegorz Czyżewski, gczyzewski© um.warszawa.pl, tel. wewn.: 37395\r\n\r\n2\r\n\r\nDo wiadomości:\r\n\r\nAdresat\r\n\r\nPan Paweł Nowocień — Radny Dzielnicy Ursynów\r\nZespół Obsługi Rady\r\n\r\nWydział Organizacyjny\r\n\r\na/a\r\n\r\nUAGNPR\r\n\n\n2 Burmistrz Dzielnicy Ursynów Miasta Stołecznego Warszawy\r\n\r\nAleja Komisji Edukacji Narodowej 61. 02-777 Warszawa. tel. 22 443 71 01.faks 224437291\r\nursynow.sekretariatQum.warszawa.pl. um.warszawa.pl. ursynow.um.warszawa.pl\r\n\r\nWarszawa, 16 lipca 2026 r.\r\n\r\nZnak sprawy: UD-XII-ZOR.0003.102.2026.AKU\r\n( 2 .GCZ.UD-XII-WSS)\r\n\r\nARSZAWY\r\nTOŁECZNEGO W\r\nURZĄD MIASTA $ NICY URSYNÓW\r\n\r\nURZĄD DZIELNICY Gi\r\n\r\nÓŁ OBSŁI\r\nGA DZIELNICY URSYNÓW\r\n\r\nDotyczy: interpelacji nr 562 w sprawie koczowiska osób w kryzysie bezdomności.\r\n\r\nSamea pasz iso ZW\r\n\r\nW załączeniu wieka Ga kopię interpelacji radnego Dzielnicy Ursynów, Pana Pawła Nowocienia,\r\ndotyczącej koczowiska osób w kryzysie bezdomności przy ul. Hołubcowej.\r\n\r\nMając na uwadze konieczność podjęcia działań o charakterze porządkowym i pomocowym, proszę\r\no podjęcie stosownych czynności zgodnie z Państwa kompetencjami. Uprzejmie proszę również\r\n\r\no udzielenie odpowiedzi na pytania radnego we współpracy z właściwymi służbami tj. Policją oraz\r\n\r\nStrażą Miejską m.st Warszawy.\r\n\r\nSprawę prowadzi: Grzegorz Czyżewski, gczyzewski© um.warszawa.pl, tel. wewn.: 37395\r\n\r\nzaa; (ów BAAENN\r\n\r\n5 TRZ\r\n\r\nDo wiadomości:\r\n\r\n1. Adresat\r\n\r\n2. Pan Paweł Nowocień — Radny Dzielnicy Ursynów\r\nQ Zespół Obsługi Rady\r\n\r\n4. Wydział Organizacyjny\r\n\r\n5. a/a",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Hołubcowa"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Jakuba Mortkowicza"
+"rodzaj": "skrzyzowanie",
+"ulica": "Hołubcowa",
+"ulica2": "Mortkowicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "bd6097a4cf0c",
 "lokalizacje": [
 {
-"nazwa": "Hołubcowa",
-"lat": 52.143173,
-"lon": 20.996274,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Jakuba Mortkowicza",
-"lat": 52.152659,
-"lon": 20.996173,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Hołubcowa / Jakuba Mortkowicza",
+"lat": 52.152649,
+"lon": 20.998463,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6478,7 +6494,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o działania w sprawie koczowiska osób w kryzysie bezdomności oraz zalegających odpadów w rejonie ul. Hołubcowej i ul. Mortkowicza, w tym o wcześniejsze zgłoszenia, kontakty z osobami przebywającymi w tym miejscu, wsparcie ze strony Ośrodka Pomocy Społecznej oraz plany porządkowe i usuwania odpadów.",
+"podsumowanie_odpowiedz": "Burmistrz przekazał pismo do Ośrodka Pomocy Społecznej Dzielnicy Ursynów w celu przygotowania odpowiedzi na pytania radnego, z uwzględnieniem współpracy z Policją i Strażą Miejską.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

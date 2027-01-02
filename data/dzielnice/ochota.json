@@ -3995,7 +3995,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-23",
 "slug": "urszula-kallaur-1",
-"updated": "2026-12-20T11:50:40",
+"updated": "2027-01-02T11:03:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/453.pdf/eb351973-37b4-c112-a382-4ae87bc96c41?t=1784022963602",
 "pdf_pismo_nazwa": "453.pdf",
@@ -4014,14 +4014,16 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "OSiR Ochota"
+"ulica": "Usypiskowa",
+"numer": "18",
+"nazwa": "kąpielisko otwarte OSiR Ochota"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Park Szczęśliwicki"
+"rodzaj": "obszar",
+"nazwa": "Szczęśliwice"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ac6122888482",
 "lokalizacje": [
 {
@@ -4029,14 +4031,7 @@
 "lat": 52.219656,
 "lon": 21.001629,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Park Szczęśliwicki",
-"lat": 52.205306,
-"lon": 20.959382,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4048,7 +4043,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z wnioskiem o poprawę funkcjonowania kąpieliska otwartego OSiR Ochota w Parku Szczęśliwickim. Prosi o wydłużenie godzin otwarcia basenu do godziny 21 w czerwcu oraz do godziny 20 w lipcu i sierpniu, wprowadzenie możliwości zakupu biletów na godziny zamiast całodziennych oraz umożliwienie opuszczania i powrotu na basen przy bilecie całodziennym.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza poinformował, że polecił Dyrekcji OSiR przygotowanie zmian na kolejny sezon: przesunięcie godzin otwarcia do godziny 20 (z otwarciem o 10) oraz wprowadzenie tańszego biletu na ostatnie dwie godziny otwarcia. Zapowiedział konsultacje w sprawie dalszych usprawnień.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
