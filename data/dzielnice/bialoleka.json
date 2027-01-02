@@ -21636,7 +21636,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "solarek-kinga-interpelacja-nr-1332",
-"updated": "2026-12-20T11:13:46",
+"updated": "2027-01-02T10:49:08+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1332-interpelacja-skan.pdf/5d158d5c-a13b-505f-983e-c76813687e4e?t=1785926254237",
 "pdf_pismo_nazwa": "1332-interpelacja-skan.pdf",
@@ -21652,19 +21652,20 @@
 "tresc_odpowiedzi": "Warszawa, 18 sierpnia 2026 r.\nDane osobowe podlegające ochronie\nZnak sprawy: UD-II-WOR.0003.405.2026.MKA\nZGN-II-RUZ.054.5.2026.WK/\nZGN-II.RUZ./3105/2026/PZ\nPani\nKinga Solarek\nRadna Dzielnicy Białołęka m. st. Warszawy\nDotyczy: interpelacji nr 1332.\nw odpowiedzi na interpelację nr 1332 uprzejmie informuję, że zgodnie z decyzją Marszałka Województwa Mazowieckiego nr 1366/2025/PE-ZD-II z dnia 23 września 2025 r. nasadzenia zastępcze w liczbie 12 drzew zostaną wykonane do końca roku, pod warunkiem wyłonienia wykonawcy oraz zabezpieczenia wystarczających środków finansowych na realizację tego zadania.\nJednocześnie informuję, że Zakład Gospodarowania Nieruchomościami w Dzielnicy Białołęka pismem nr ZGN-II.RUZ.4220.68.2026.WK/947 ZGN-II.RUZ./2783/2026/PZ z dnia 27 lipca 2026 r. ponownie wystąpił o udzielenie informacji dotyczących ewentualnych roszczeń oraz aktualnego stanu prawnego nieruchomości położonej przy ul. Modlińskiej [dane zanonimizowane]. Obecnie oczekujemy na odpowiedź.\nOdnosząc się do pytania dotyczącego działań podjętych w zakresie utrzymania przedmiotowego terenu oraz ich odzwierciedlenia w planach finansowych, informuję, że obecnie nie są przewidziane żadne działania inwestycyjne ani środki finansowe przeznaczone na tę nieruchomość.\nSprawę prowadzi: Weronika Kurek, tel. (22) 811 68 59 wew. 102, email: wkurek@zgnbialoleka.waw.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Modlińska"
+"rodzaj": "skrzyzowanie",
+"ulica": "Modlińska",
+"ulica2": "Kowalczyka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3dda94edaeb7",
 "lokalizacje": [
 {
-"nazwa": "Modlińska",
-"lat": 52.325977,
-"lon": 20.968986,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Modlińska / Jana Kowalczyka",
+"lat": 52.303612,
+"lon": 20.989288,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21676,7 +21677,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna pyta o termin realizacji nasadzeń na terenie przy ul. Modlińskiej róg Kowalczyka oraz o status roszczeń zwrotnych i odszkodowawczych dotyczących tej nieruchomości. Interesuje ją także, jakie działania utrzymaniowe zostały podjęte i czy są one uwzględnione w planach finansowych.",
+"podsumowanie_odpowiedz": "Zarząd informuje, że nasadzenia zastępcze 12 drzew zaplanowano do końca roku, pod warunkiem wyłonienia wykonawcy i zabezpieczenia środków finansowych. W sprawie roszczeń zwrotnych i stanu prawnego nieruchomości oczekuje się na odpowiedź organu nadrzędnego. Nie przewiduje się działań inwestycyjnych ani środków finansowych na utrzymanie terenu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21688,7 +21692,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "gut-sebastian-interpelacja-nr-1331",
-"updated": "2026-12-20T11:15:40",
+"updated": "2027-01-02T10:49:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1331-interpelacja-skan.pdf/3133cc7e-cb9d-e960-847c-54bdc7665780?t=1785926255367",
 "pdf_pismo_nazwa": "1331-interpelacja-skan.pdf",
@@ -21705,31 +21709,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "adres",
-"ulica": "Rondo Legii Warszawa",
-"numer": "3"
+"ulica": "Ostródzka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d5bb3497d047",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Rondo Legii Warszawa",
-"lat": 52.251758,
-"lon": 20.937894,
+"nazwa": "Ostródzka",
+"lat": 52.322706,
+"lon": 21.049272,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21741,7 +21732,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta, czy w projekcie budowanej pływalni przy ul. Ostródzkiej przewidziano montaż ogólnodostępnych poidełek z wodą pitną na hali basenowej i w strefie fitness. Zadaje także, czy istnieje możliwość uwzględnienia takich poidełek przed zakończeniem inwestycji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że w dokumentacji pływalni nie przewidziano poidełek na hali basenowej, natomiast zaprojektowano je w strefie wypoczynkowej saun. W strefie fitness nie zaplanowano poidełek. Urząd wystąpi do wykonawcy i autora projektu o ocenę możliwości wprowadzenia zmian, pod warunkiem braku negatywnego wpływu na harmonogram, koszty i przepisy sanitarne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -21753,7 +21747,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "gut-sebastian-interpelacja-nr-133",
-"updated": "2026-12-20T11:15:50",
+"updated": "2027-01-02T10:49:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1330-interpelacja.pdf/cbf83328-46c9-3bd9-f653-14ac27f5c3b7?t=1785927754632",
 "pdf_pismo_nazwa": "1330-interpelacja.pdf",
@@ -21777,7 +21771,7 @@
 "ulica": "Białołęcka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c22c5aef65f5",
 "lokalizacje": [
 {
@@ -21785,7 +21779,7 @@
 "lat": 52.327914,
 "lon": 21.031354,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -21797,7 +21791,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o postęp prac przy przebudowie ul. Białołęckiej oraz działania ograniczające utrudnienia dla mieszkańców, w tym zgodność z harmonogramem, przyczyny ewentualnych opóźnień, zaangażowanie kadrowe i sprzętowe wykonawcy, standard dojazdu do posesji oraz podejmowane działania w odpowiedzi na zgłoszenia mieszkańców.",
+"podsumowanie_odpowiedz": "Zarząd Rozbudowy Miasta informuje, że inwestycja realizowana jest do czerwca 2028 r. z uwzględnieniem zmian harmonogramu wynikających z koordynacji z zadaniami MPWiK. Wykonawca zobowiązany jest zapewniać dostęp do posesji, a zgłoszenia mieszkańców są weryfikowane. Mobilizacja kadrowa i sprzętowa dostosowana jest do etapu prac.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

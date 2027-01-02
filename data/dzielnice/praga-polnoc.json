@@ -14270,7 +14270,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "ciepienko-kamil-interpelacja-nr-201",
-"updated": "2026-12-20T11:10:20",
+"updated": "2027-01-02T10:47:28+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2819%29.pdf/332e747f-f130-847e-7edb-bba9497465e7?t=1786088773429",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(19).pdf",
@@ -14289,53 +14289,30 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
+"ulica": "Darwina",
 "numer": "15"
 },
 {
-"rodzaj": "adres",
-"ulica": "Karola Darwina",
-"numer": "15"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Praga"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Radość"
+"rodzaj": "ulica",
+"ulica": "Darwina"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "05ca4d50fbc6",
 "lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Karola Darwina 15",
 "lat": 52.26509,
 "lon": 21.028466,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Praga",
-"lat": 52.255154,
-"lon": 21.034191,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Radość",
-"lat": 52.181609,
-"lon": 21.191223,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Karola Darwina",
+"lat": 52.264199,
+"lon": 21.026528,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -14343,13 +14320,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Praga-Północ",
-"Wawer"
+"Praga-Północ"
 ],
 "obszary": [
-"Praga-Północ",
-"Wawer"
-]
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radny dzielnicy Praga-Północ pyta o planowane terminy i lokalizacje nowych nasadzeń roślin oraz rekultywacji terenu, w tym w sąsiedztwie ulic i miejsc parkingowych. Interesuje go także powód likwidacji miejsc postojowych przy nieczynnym obiekcie handlowym przy ul. Darwina 15 oraz brak ich zastąpienia nowymi miejscami parkingowymi.",
+"podsumowanie_odpowiedz": "Urząd informuje, że likwidacja miejsc parkingowych przy ul. Darwina 15 wynikała z projektu stałej organizacji ruchu, zatwierdzonego w 2024 roku na wniosek Komendy Stołecznej Policji i Biura Zarządzania Ruchem Drogowym. Miejsca postojowe są dostępne wzdłuż ul. Darwina oraz na wewnętrznym parkingu przy ul. Darwina 15A.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

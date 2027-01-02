@@ -33874,15 +33874,856 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "praga-polnoc",
+      "id": "ciepienko-kamil-interpelacja-nr-201",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Księdza Ignacego Kłopotowskiego 15",
+            "lat": 52.250919,
+            "lon": 21.03222,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Karola Darwina 15",
+            "lat": 52.26509,
+            "lon": 21.028466,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Praga",
+            "lat": 52.255154,
+            "lon": 21.034191,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Warszawa Radość",
+            "lat": 52.181609,
+            "lon": 21.191223,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Karola Darwina 15",
+            "lat": 52.26509,
+            "lon": 21.028466,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Karola Darwina",
+            "lat": 52.264199,
+            "lon": 21.026528,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "zoliborz",
+      "id": "jedrzejczyk-barbara-interpelacja-nr-469-1",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rafała Krajewskiego",
+            "lat": 52.259354,
+            "lon": 21.0013,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Juliusza Słowackiego 6",
+            "lat": 52.270069,
+            "lon": 20.9833,
+            "precyzja": "adres_przyblizony",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rondo Legii Warszawa",
+            "lat": 52.251758,
+            "lon": 20.937894,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rafała Krajewskiego 2a",
+            "lat": 52.259601,
+            "lon": 21.001067,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Rafała Krajewskiego 2a",
+            "lat": 52.259601,
+            "lon": 21.001067,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "ojrzanowski-mikolaj-interpelacja-nr-993",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Bemowo",
+            "lat": 52.238728,
+            "lon": 20.91406,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Chrzanów",
+            "lat": 52.224299,
+            "lon": 20.885635,
+            "precyzja": "obszar",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "ojrzanowski-mikolaj-interpelacja-nr-992",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Bemowo",
+            "lat": 52.238728,
+            "lon": 20.91406,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Chrzanów",
+            "lat": 52.224299,
+            "lon": 20.885635,
+            "precyzja": "obszar",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Jelonki",
+            "lat": 52.226599,
+            "lon": 20.910758,
+            "precyzja": "obszar",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "grupa-radnych-interpelacja-nr-994",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Warszawa Radość",
+            "lat": 52.181609,
+            "lon": 21.191223,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "ciszkowski-maksymilian-interpelacja-nr-995",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Powstańców Śląskich",
+            "lat": 52.244272,
+            "lon": 20.912267,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Pirenejska",
+            "lat": 52.25586,
+            "lon": 20.91449,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "nierozpoznane",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "sroczynski-radoslaw-interpelacja-nr-270",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Stefana Żeromskiego 29",
+            "lat": 52.276611,
+            "lon": 20.94835,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Bielany",
+            "lat": 52.276265,
+            "lon": 20.948018,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Wawrzyszew",
+            "lat": 52.286347,
+            "lon": 20.939515,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "sroczynski-radoslaw-interpelacja-nr-269",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Stefana Żeromskiego 29",
+            "lat": 52.276611,
+            "lon": 20.94835,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Aleja Władysława Reymonta",
+            "lat": 52.275768,
+            "lon": 20.938343,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Dzielnicy Bielany",
+            "lat": 52.276265,
+            "lon": 20.948018,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Wawrzyszew",
+            "lat": 52.2842,
+            "lon": 20.931778,
+            "precyzja": "obszar",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bielany",
+      "id": "sroczynski-radoslaw-interpelacja-nr-268",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Cienka",
+            "lat": 52.284245,
+            "lon": 20.926288,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Cienka",
+            "lat": 52.284245,
+            "lon": 20.926288,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "makowiecka-dorota-agata-interpelacja-nr-818",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Moczydło",
+            "lat": 52.23423,
+            "lon": 20.954842,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "zaleski-mateusz-interpelacja-nr-435",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rejonowa",
+            "lat": 52.209588,
+            "lon": 20.91778,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Rejonowa",
+            "lat": 52.209588,
+            "lon": 20.91778,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "zaleski-mateusz-interpelacja-nr-434",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Włochy",
+            "lat": 52.192292,
+            "lon": 20.959289,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Batalionu AK „Włochy” 1",
+            "lat": 52.200069,
+            "lon": 20.908572,
+            "precyzja": "adres_przyblizony",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "chmielewski-adam-interpelacja-nr-592",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Bolesława Krzywoustego",
+            "lat": 52.201982,
+            "lon": 20.8597,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mariana Krawczyka",
+            "lat": 52.189797,
+            "lon": 20.868951,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Kazimierza Jagiellończyka",
+            "lat": 52.203084,
+            "lon": 20.862817,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Bolesława Krzywoustego",
+            "lat": 52.201982,
+            "lon": 20.8597,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Kazimierza Jagiellończyka",
+            "lat": 52.203084,
+            "lon": 20.862817,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Królowej Bony",
+            "lat": 52.198905,
+            "lon": 20.859426,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Mariana Krawczyka",
+            "lat": 52.189797,
+            "lon": 20.868951,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Kazimierza Jagiellończyka / Bolesława Krzywoustego",
+            "lat": 52.202726,
+            "lon": 20.859847,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "rembertow",
+      "id": "skok-marta-interpelacja-nr-141",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Czerwonych Beretów",
+            "lat": 52.263013,
+            "lon": 21.176958,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Czerwonych Beretów",
+            "lat": 52.263013,
+            "lon": 21.176958,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "rembertow",
+      "id": "skok-marta-interpelacja-nr-140",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "nierozpoznane",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Aleja Generała Antoniego Chruściela „Montera” 28",
+            "lat": 52.259001,
+            "lon": 21.161876,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "rembertow",
+      "id": "skok-marta-interpelacja-nr-139",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rondo Stanisława Rembeka",
+            "lat": 52.199934,
+            "lon": 20.914313,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Aleja Generała Antoniego Chruściela „Montera”",
+            "lat": 52.263616,
+            "lon": 21.168291,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "solarek-kinga-interpelacja-nr-1332",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Modlińska",
+            "lat": 52.325977,
+            "lon": 20.968986,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Modlińska / Jana Kowalczyka",
+            "lat": 52.303612,
+            "lon": 20.989288,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "gut-sebastian-interpelacja-nr-1331",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Modlińska 197",
+            "lat": 52.321046,
+            "lon": 20.970499,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Rondo Legii Warszawa",
+            "lat": 52.251758,
+            "lon": 20.937894,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Ostródzka",
+            "lat": 52.322706,
+            "lon": 21.049272,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bialoleka",
+      "id": "gut-sebastian-interpelacja-nr-133",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Białołęcka",
+            "lat": 52.327914,
+            "lon": 21.031354,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Białołęcka",
+            "lat": 52.327914,
+            "lon": 21.031354,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "pruszczynska-agata-interpelacja-nr-817",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Cmentarz Powstańców Warszawy",
+            "lat": 52.120316,
+            "lon": 21.103171,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Cmentarz Powstańców Warszawy",
+            "lat": 52.120316,
+            "lon": 21.103171,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 1356,
-      "prompt_tokens": 2389290,
-      "completion_tokens": 159762,
-      "cached_tokens": 241020
+      "chat_requests": 1396,
+      "prompt_tokens": 2463928,
+      "completion_tokens": 164919,
+      "cached_tokens": 247572
     }
   }
 }

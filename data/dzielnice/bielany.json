@@ -9365,7 +9365,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "sroczynski-radoslaw-interpelacja-nr-270",
-"updated": "2026-12-20T11:12:37",
+"updated": "2027-01-02T10:48:07+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+270-2026.pdf/48a1b755-a220-d080-bdab-dc9aaa7d45af?t=1785925305259",
 "pdf_pismo_nazwa": "interpelacja+270-2026.pdf",
@@ -9383,35 +9383,29 @@
 "tresc_odpowiedzi": "Warszawa, 6 sierpnia 2026 r.\nZnak sprawy: UD-III-WOR.0003.270.2026.MKN\nPan Radosław Sroczyński,\nRadny Dzielnicy Bielany\nm. st. Warszawy\n\nDotyczy: interpelacji nr UD-III-WOR.0003.270.2026.MKN.\nOdpowiadając na Pana interpelację UD-III-WOR.0003.270.2026.MKN z 5 sierpnia 2026 r. w sprawie stanu prac nad miejscowym planem zagospodarowania przestrzennego obszaru Nowego Wawrzyszewa – część II, informuję, że wystąpiono do Biura Architektury i Planowania Przestrzennego o informacje w ww. sprawie.\nPo otrzymaniu informacji udzielę Panu szczegółowej odpowiedzi.\nZastępca Burmistrza\nDzielnicy Bielany m.st. Warszawy\n/-/ Włodzimierz Piątkowski\nOtrzymuje:\nAdresat\nWydział Architektury i Budownictwa dla Dzielnicy Bielany\n01-882 Warszawa, ul. S. Żeromskiego 29 – A/A\n\nSprawę prowadzi Agnieszka Słowik, tel: 22 44 34 682, a.slowik@um.warszawa.pl",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Stefana Żeromskiego",
-"numer": "29"
+"rodzaj": "obszar",
+"nazwa": "Nowe Wawrzyszew"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"rodzaj": "dzielnica",
+"nazwa": "Bielany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "8975c59677d0",
 "lokalizacje": [
 {
-"nazwa": "Stefana Żeromskiego 29",
-"lat": 52.276611,
-"lon": 20.94835,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
+"nazwa": "Wawrzyszew",
+"lat": 52.286347,
+"lon": 20.939515,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bielany"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -9419,7 +9413,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny etap prac nad miejscowym planem zagospodarowania przestrzennego obszaru Nowego Wawrzyszewa – część II, przyczyny opóźnień w jego opracowaniu oraz przewidywany termin ponownego wyłożenia projektu do publicznego wglądu i uchwalenia.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że wystąpiono do Biura Architektury i Planowania Przestrzennego o informacje dotyczące stanu prac nad planem. Po uzyskaniu odpowiedzi udzieli szczegółowej odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9431,7 +9428,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-07",
 "slug": "sroczynski-radoslaw-interpelacja-nr-269",
-"updated": "2026-12-20T11:12:48",
+"updated": "2027-01-02T10:48:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+269-2026.pdf/2bfc5b62-a88a-4352-69b3-742fce797162?t=1785925185960",
 "pdf_pismo_nazwa": "interpelacja+269-2026.pdf",
@@ -9449,42 +9446,19 @@
 "tresc_odpowiedzi": "Warszawa, 7 sierpnia 2026 r.\n Znak sprawy: UD-III-WOR.0003.269.2026.MKN\n(2.MST.UD-III-WMD)\nPan\nRadosław Sroczyński\nRadny Dzielnicy Bielany\nm.st. Warszawy\n\nW sprawie: interpelacji z 2 sierpnia 2026 r., znak: UD-III-WOR.0003.269.2026.MKN.\nnawiązując do Pana interpelacji z 2 sierpnia 2026 r., znak: UD-III-WOR.0003. 269.2026.MKN., dotyczącej przesłania aktualnego wykazu działek ewidencyjnych, w stosunku co do których prowadzone są postępowania zwrotowe wywłaszczonych gruntów z wniosków byłych właścicieli lub ich spadkobierców, położonych na terenie osiedla Wawrzyszew (teren pomiędzy Aleją Reymonta, ul. Jana Kasprowicza, ul. T. Nocznickiego, ul. Wólczyńską) uprzejmie informuję, że przygotowanie odpowiedzi, ze względu na znaczny obszar wymaga weryfikacji dużej ilości dokumentów.\nWobec powyższego odpowiedź zostanie udzielona w terminie późniejszym.\nOsoba do kontaktu: Magdalena Stokowska, mstokowska@um.warszawa.pl, telefon: 22-443-48-29, adres do korespondencji: ul. Żeromskiego 29, 01-882 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\nZastępca Burmistrza\nDzielnicy Bielany m.st. Warszawy\n/-/ Włodzimierz Piątkowski",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Stefana Żeromskiego",
-"numer": "29"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Aleja Władysława Reymonta"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"rodzaj": "obszar",
+"nazwa": "Wawrzyszew"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "62c54cb12c83",
 "lokalizacje": [
 {
-"nazwa": "Stefana Żeromskiego 29",
-"lat": 52.276611,
-"lon": 20.94835,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Aleja Władysława Reymonta",
-"lat": 52.275768,
-"lon": 20.938343,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Wawrzyszew",
+"lat": 52.2842,
+"lon": 20.931778,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -9496,7 +9470,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o przekazanie informacji dotyczących roszczeń oraz postępowań zwrotowych, reprywatyzacyjnych lub sądowych dotyczących własności nieruchomości na terenie Wawrzyszewa, w obszarze ograniczonym ulicami Wólczyńską, Nocznickiego, Kasprowicza oraz Aleją Reymonta. Pyta o aktualny wykaz działek objętych tymi postępowaniami, ich etapy oraz o zwroty nieruchomości w ciągu ostatnich dwóch lat.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy informuje, że przygotowanie odpowiedzi wymaga weryfikacji dużej ilości dokumentów i zostanie udzielone w późniejszym terminie. Osobą do kontaktu jest Magdalena Stokowska.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -9508,7 +9485,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-14",
 "slug": "sroczynski-radoslaw-interpelacja-nr-268",
-"updated": "2026-12-20T11:12:57",
+"updated": "2027-01-02T10:48:18+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+268-2026.pdf/11a2bc50-ad07-c2ab-6d0d-a231b1c3bf55?t=1785925048515",
 "pdf_pismo_nazwa": "interpelacja+268-2026.pdf",
@@ -9527,10 +9504,14 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Cienka"
+"ulica": "Cienkiej"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Bielany"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5efbc580cfb0",
 "lokalizacje": [
 {
@@ -9538,11 +9519,13 @@
 "lat": 52.284245,
 "lon": 20.926288,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bielany"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -9550,7 +9533,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bielany pyta o aktualny stan prawny działki ewidencyjnej nr 144 z obrębu 7-08-01 w rejonie ul. Cienkiej, w tym o ewentualne postępowania administracyjne, sądowe lub inne sprawy mogące wpłynąć na jej zagospodarowanie. W szczególności interesuje go, czy prowadzone jest postępowanie o wydanie decyzji o warunkach zabudowy dla tej działki, a jeśli tak, to prosi o podanie daty wpływu wniosku, rodzaju planowanej inwestycji oraz aktualnego etapu postępowania.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bielany informuje, że działka ewidencyjna nr 144 z obrębu 7-08-01 stanowi własność osoby prawnej. W dniu 13 października 2023 r. złożono wniosek o wydanie decyzji o warunkach zabudowy dla budowy budynku zamieszkania zbiorowego – domu dla osób starszych. Decyzja o odmowie ustalenia warunków zabudowy została wydana 2 lutego 2024 r. Samorządowe Kolegium Odwoławcze utrzymało ją w mocy 24 kwietnia 2024 r. Sprawa jest obecnie w postępowaniu przed Wojewódzkim Sądem Administracyjnym, który nie wydał jeszcze rozstrzygnięcia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -10541,7 +10541,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "chmielewski-adam-interpelacja-nr-592",
-"updated": "2026-12-20T11:15:57",
+"updated": "2027-01-02T10:48:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/87014530/2026-08-04_592.pdf/cd69be89-ebe7-9b7e-287b-5f9ef045da5e?t=1786958126759",
 "pdf_pismo_nazwa": "2026-08-04_592.pdf",
@@ -10564,14 +10564,23 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Mariana Krawczyka"
+"ulica": "Kazimierza Jagiellończyka"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Kazimierza Jagiellończyka"
+"ulica": "Królowej Bony"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Krawczyka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Kazimierza Jagiellończyka",
+"ulica2": "Bolesława Krzywoustego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "26d22fec37f9",
 "lokalizacje": [
 {
@@ -10579,21 +10588,35 @@
 "lat": 52.201982,
 "lon": 20.8597,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mariana Krawczyka",
-"lat": 52.189797,
-"lon": 20.868951,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Kazimierza Jagiellończyka",
 "lat": 52.203084,
 "lon": 20.862817,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Królowej Bony",
+"lat": 52.198905,
+"lon": 20.859426,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Mariana Krawczyka",
+"lat": 52.189797,
+"lon": 20.868951,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kazimierza Jagiellończyka / Bolesława Krzywoustego",
+"lat": 52.202726,
+"lon": 20.859847,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10605,7 +10628,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ursus pyta o wykonanie przeglądu i oczyszczenia rowów odwodnieniowych przy ulicach, które pełnią funkcję sieci kanalizacji deszczowej, w tym na Osiedlu Gołąbki i Osiedlu Czechowice. Wnioskuje o sprawdzenie stanu drożności rowów, zwłaszcza w miejscach ich zakończenia, oraz podjęcie prac naprawczych ze względu na częste opady deszczu.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Ursus informuje, że rowy i powierzchnie chłonne są objęte umową na utrzymanie pasów zieleni dróg gminnych. Wydział Ochrony Środowiska zleca co najmniej dwukrotne w roku oczyszczanie rowów (wiosną i jesienią), a także regularne kontrole i usuwanie odpadów. Planowane jest odmulanie rowów przy ul. Krawczyka i ul. Krzywoustego, a także remont pobocza przy ul. Krzywoustego.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

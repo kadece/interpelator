@@ -20416,7 +20416,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-11",
 "slug": "makowiecka-dorota-agata-interpelacja-nr-818",
-"updated": "2026-12-20T11:15:27",
+"updated": "2027-01-02T10:48:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+818.pdf/2c0bf1eb-60be-60bd-38b9-d06fa32d7fb5?t=1785851229782",
 "pdf_pismo_nazwa": "interpelacja+818.pdf",
@@ -20430,16 +20430,38 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.8,
 "tresc_odpowiedzi": "Warszawa,     7    sierpnia 2026 r.\nZnak sprawy: UD-XVII-ZORIL.0003.358.2026.FDO\nWpłynęło do ZORIL 11.08.2026\n                                                                                                                                 Pani\n                                                                                                                                 Dorota Makowiecka\n                                                                                                                                 Radna Dzielnicy Wola\n                                                                                                                                 m.st. Warszawy\n\nDotyczy: interpelacji nr 818/358/2026.\n\nW odpowiedzi na interpelację nr 818/358/2026 złożoną w dniu 04.08.2026 r., informuję,                               że Urząd Dzielnicy Wola m.st. Warszawy nie jest właściwy w zakresie udzielenia informacji                                objętych interpelacją.\nJednocześnie wskazuję, że jednostką będącą w posiadaniu przedmiotowych informacji jest                     Stołeczne Centrum Sportu AKTYWNA WARSZAWA z siedzibą przy ul. Rozbrat 26, 00-429 Warszawa,                                                               e-mail: biuro@aktywnawarszawa.waw.pl.\nBurmistrz\nDzielnicy Wola m.st. Warszawy\n\nKrzysztof Strzałkowski\n\nOsoba do kontaktu:\nŁucja Rawa, lrawa@um.warszawa.pl, telefon: 22 44 35612.",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Moczydło",
+"numer": "1",
+"nazwa": "Ośrodek Moczydło"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "48b8c5295ef1",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Moczydło",
+"lat": 52.23423,
+"lon": 20.954842,
+"precyzja": "ulica",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Wola"
+],
+"obszary": [
+"Wola"
+],
+"podsumowanie_pismo": "Radna pyta o zakres okresu funkcjonowania Ośrodka Moczydło jako kąpieliska i przestrzeni rekreacyjnej, w tym możliwości korzystania z niego we wrześniu. Interesuje ją, czy decyzja o zamknięciu ośrodka pod koniec sierpnia wynika z regulaminu basenu sportowego, a także czy urząd rozważa wydłużenie sezonu o wrzesień, przynajmniej w formule weekendowej i uzależnionej od pogody. Radna wnioskuje o przeprowadzenie sondażu wśród mieszkańców, przedstawienie szacunkowych kosztów utrzymania ośrodka w dodatkowym miesiącu oraz potencjalnych przychodów ze sprzedaży biletów.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Wola wskazuje, że właściwym podmiotem do udzielenia odpowiedzi jest Stołeczne Centrum Sportu AKTYWNA WARSZAWA, które posiada informacje dotyczące funkcjonowania Ośrodka Moczydło.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -20619,7 +20641,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "pruszczynska-agata-interpelacja-nr-817",
-"updated": "2026-12-20T11:16:14",
+"updated": "2027-01-02T10:49:24+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+817.pdf/fb50bd52-4b1f-825d-93a3-81a04c0864d4?t=1785761652749",
 "pdf_pismo_nazwa": "interpelacja+817.pdf",
@@ -20640,10 +20662,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Wolska",
+"numer": "174",
 "nazwa": "Cmentarz Powstańców Warszawy"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fc1be222ff5d",
 "lokalizacje": [
 {
@@ -20651,7 +20675,7 @@
 "lat": 52.120316,
 "lon": 21.103171,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -20663,7 +20687,10 @@
 ],
 "obszary": [
 "Wilanów"
-]
+],
+"podsumowanie_pismo": "Radni dzielnicy wnoszą o wyjaśnienie, kto podjął decyzję o rezygnacji z wyczytywania delegacji składających wieńce podczas obchodów 82. rocznicy Powstania Warszawskiego na Cmentarzu Powstańców Warszawskich oraz o przyczyny tej zmiany.",
+"podsumowanie_odpowiedz": "Urząd m.st. Warszawy poinformował, że decyzję o zmianie formuły podjęto ze względu na ekstremalnie wysokie temperatury i czerwony alert pogodowy, aby skrócić czas uroczystości i zwiększyć bezpieczeństwo uczestników, w tym Powstańców Warszawskich.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
