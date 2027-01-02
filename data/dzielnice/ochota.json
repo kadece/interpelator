@@ -3661,7 +3661,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-04",
 "slug": "zuk-malgorzata-interpelacja-nr-459",
-"updated": "2026-12-20T10:37:20",
+"updated": "2027-01-02T10:39:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/62543853/459..pdf/42b77f83-6cee-37b9-eaa5-f709bd956b3d?t=1787213962314",
 "pdf_pismo_nazwa": "459..pdf",
@@ -3679,11 +3679,12 @@
 "tresc_odpowiedzi": "Warszawa,3 września 2026 r.\nZnak sprawy: UD-V-WOR.0003.72.2026.KWO (459)\nPani\nMałgorzata Żuk\nRadna Dzielnicy Ochota\nm.st. Warszawy\nW sprawie: odpowiedzi na interpelację nr 459\nodpowiadając na Pani interpelację w sprawie chodnika na bazarze przy ul. Mołdawskiej informuję, że prace inwestycyjne na tym zadaniu zgodnie z umową nie zostały jeszcze zakończone. Trwają prace wykończeniowe i odbiorowe oraz zgłoszenie do MPWiK przyłączenia instalacji wod.-kan. do sieci w ul. Mołdawskiej.\nWskazane w interpelacji niedociągnięcia i usterki będą usunięte przez Wykonawcę robót przed końcowym odbiorem.\nBurmistrz\nDzielnicy Ochota m.st. Warszawy\n/-/\nPiotr Krasnodębski",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Mołdawska"
+"rodzaj": "obiekt",
+"ulica": "Mołdawska",
+"nazwa": "bazar przy ul. Mołdawskiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fb31dc734196",
 "lokalizacje": [
 {
@@ -3691,7 +3692,7 @@
 "lat": 52.197428,
 "lon": 20.977482,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3703,7 +3704,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o sprawdzenie jakości wykonanego chodnika na bazarze przy ul. Mołdawskiej, naprawienie nierzetelnie wykonanych fragmentów oraz uzupełnienie brakujących odcinków, uniemożliwiających korzystanie z wejść przez osoby z niepełnosprawnościami.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że prace inwestycyjne nie zostały jeszcze zakończone. Niedociągnięcia i usterki wskazane w interpelacji zostaną usunięte przez Wykonawcę przed końcowym odbiorem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

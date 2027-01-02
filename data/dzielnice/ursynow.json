@@ -4775,7 +4775,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-28",
 "slug": "bartosik-michal-interpelacja-nr-587",
-"updated": "2026-12-20T10:44:19",
+"updated": "2027-01-02T10:37:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49659/5751711/587+interpelacja.pdf/3eb51258-5331-1e7b-44bb-95e803d4503e?t=1787663188109",
 "pdf_pismo_nazwa": "587+interpelacja.pdf",
@@ -4798,9 +4798,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Ludwinowska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kujawiaka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4ca8590237ea",
 "lokalizacje": [
 {
@@ -4808,14 +4812,21 @@
 "lat": 52.135564,
 "lon": 21.000031,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Ludwinowska",
 "lat": 52.13409,
 "lon": 21.011592,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kujawiaka",
+"lat": 52.137843,
+"lon": 21.005819,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4827,7 +4838,10 @@
 ],
 "obszary": [
 "Ursynów"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualne plany budowy kanalizacji sanitarnej na odcinku ul. Sztajerka od ul. Kujawiaka oraz na ul. Ludwinowskiej od ul. Kujawiaka, w tym o termin realizacji, etap przygotowań i zakres prac.",
+"podsumowanie_odpowiedz": "Urzad przekazuje informacje do Miejskiego Przedsiębiorstwa Wodociągów i Kanalizacji w m.st. Warszawie w celu przygotowania odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

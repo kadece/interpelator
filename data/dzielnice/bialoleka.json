@@ -19435,7 +19435,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "gut-sebastian-interpelacja-nr-1370",
-"updated": "2026-12-20T10:35:36",
+"updated": "2027-01-02T10:37:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1370-interpelacja-skan.pdf/71f65d6b-425f-21d5-b67b-6b40dba2b321?t=1787821687276",
 "pdf_pismo_nazwa": "1370-interpelacja-skan.pdf",
@@ -19454,9 +19454,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Dudka"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "wydma Olesin"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "330a62bd29eb",
 "lokalizacje": [
 {
@@ -19464,10 +19468,12 @@
 "lat": 52.336648,
 "lon": 21.062025,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: wydma Olesin"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -19476,7 +19482,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy pyta o aktualny status postępowania dotyczącego oceny oddziaływania na środowisko planowanej inwestycji deweloperskiej przy ul. Dudka, w tym statusu odwołania inwestora od postanowienia Prezydenta z listopada 2025 roku oraz ewentualnego rozstrzygnięcia Samorządowego Kolegium Odwoławczego.",
+"podsumowanie_odpowiedz": "Samorządowe Kolegium Odwoławcze wydało postanowienie w sprawie odwołania inwestora, zobowiązujące do przeprowadzenia oceny oddziaływania na środowisko z określonym zakresem badań i warunkami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19488,7 +19497,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "gut-sebastian-interpelacja-nr-1369",
-"updated": "2026-12-20T10:35:46",
+"updated": "2027-01-02T10:37:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1369-interpelacja-skan-DANE.pdf/30d3c5a5-bc36-d8e8-c5f4-3acfbbbe9348?t=1787821686200",
 "pdf_pismo_nazwa": "1369-interpelacja-skan-DANE.pdf",
@@ -19505,23 +19514,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Białołęka"
+"ulica": "Okrągła"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "db8333e3e928",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Okrągła",
+"lat": 52.318956,
+"lon": 21.064103,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19533,7 +19537,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęki pyta o status wniosku o ustanowienie użytku ekologicznego na działce przy ul. Okrągłej, w tym o działania podjęte przez Zarząd Dzielnicy od września 2025 roku, stanowisko Zarządu oraz etapy procedury prowadzonej przez Biuro Ochrony Środowiska.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Białołęki informuje, że zakończono etap gromadzenia materiałów, w tym przeprowadzono oględziny nieruchomości, sporządzono dokumentację zdjęciową oraz pozyskano niezbędne opinie. Projekt uchwały dotyczącej wyrażenia opinii planowany jest do złożenia do końca października 2026 roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19669,7 +19676,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-23",
 "slug": "klimiuk-wiktor-interpelacja-nr-1366",
-"updated": "2026-12-20T10:33:06",
+"updated": "2027-01-02T10:37:19+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1366-interpelaacja-skan.pdf/2dd9d038-f097-bcf1-fe62-6e5bf1794cbd?t=1787821686769",
 "pdf_pismo_nazwa": "1366-interpelaacja-skan.pdf",
@@ -19693,7 +19700,7 @@
 "ulica": "Białołęcka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "74c2c7675291",
 "lokalizacje": [
 {
@@ -19701,7 +19708,7 @@
 "lat": 52.327914,
 "lon": 21.031354,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19713,7 +19720,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Białołęka wnioskuje o udostępnienie dokumentacji technicznej dotyczącej przebudowy ul. Białołęckiej, w tym analiz ruchu, wskaźników efektywności ekonomicznej, projektów budowlanego, technicznego i wykonawczego oraz kosztorysu ofertowego. Prosi także o przedstawienie chronologicznego procesu podejmowania decyzji dotyczącej wyboru wariantu przebudowy.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Białołęka przekazuje odpowiedź Stołecznego Zarządu Rozbudowy Miasta, informując, że prace projektowe nie obejmowały wyboru wariantu przebudowy, a zatwierdzone rozwiązania projektowe zostały określone decyzją Prezydenta m.st. Warszawy. Dokumentacja projektowa i kosztorys ofertowy zostały udostępnione pod wskazanym linkiem.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19815,7 +19825,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-03",
 "slug": "solarek-kinga-interpelacja-nr-1363",
-"updated": "2026-12-20T10:38:21",
+"updated": "2027-01-02T10:39:26+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1363-interpelacja+-skan.pdf/64ff643a-06e6-b0b9-e37b-dae5f12db6ae?t=1787582651734",
 "pdf_pismo_nazwa": "1363-interpelacja+-skan.pdf",
@@ -19832,11 +19842,11 @@
 "tresc_odpowiedzi": "+\r\n\r\n<>\r\n\r\nTe Zastępca Burmistrza Dzielnicy Białołęka Miasta Stołecznego Warszawy\r\n\r\nul. Modlińska 197, 03-122 Warszawa, tel. 22 443 83 05, faks 22 443 83 00\r\nbialoleka.sekretariatQum.warszawa.pl, um.warszawa.pl, bialoleka.um.warszawa.pl\r\n\r\nWarszawa, 3 września 2026\r\n\r\nUD-II-WOR.0003.436.2026.MKA\r\n\r\nPani\r\n\r\nKinga Solarek\r\n\r\nRadna Dzielnicy Białołęka m.st. Warszawy\r\nKlub Radnych Koalicji Obywatelskiej\r\n\r\nW sprawie: rozbudowy szkoły przy ul. Leśnej Polanki\r\nSzanowna Pani,\r\n\r\nodpowiadając na Pani interpelację nr 1363 dotyczącą rozbudowy szkoły przy ul. Leśnej Polanki\r\ninformuję, że w zapytaniu ofertowym został wybrany Wykonawca na: Wykonanie studium wykonalności\r\nrozbudowy Szkoły Podstawowej z Oddziałami Integracyjnymi nr 154 im. Pawła Edmunda Strzeleckiego\r\n\r\nw Warszawie. Wskazane wyżej opracowanie ma na celu analizę możliwości, zakresu i sposobu\r\nrozbudowy szkoły oraz analizę możliwości wykorzystania działek ew. 2/2 i 3 z obrębu 4-01-09 celem\r\nprzeniesienia tam boisk sportowych. Przedmiotowa dokumentacja zostanie opracowana do końca\r\nbieżącego roku.\r\n\r\nOsoba do kontaktu: Daniel Komuda, dkomudaQum.warszawa.pl, telefon: (22) 443-84-66, adres do\r\nkorespondencji: ul. Modlińska 197, 03-122 Warszawa, ePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-\r\n79408-50689-FDSVF-21.\r\n\r\nZ wyrazami szacunku\r\n\r\nMariusz Wajszczak\r\n\r\nZastępca Burmistrza Dzielnicy\r\nUrząd Dzielnicy Białołęka\r\n\r\n3 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Leśnej Polanki"
+"rodzaj": "adres",
+"ulica": "Leśna Polanki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "85fa71166d45",
 "lokalizacje": [
 {
@@ -19844,7 +19854,7 @@
 "lat": 52.334894,
 "lon": 20.949871,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -19856,7 +19866,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radna pyta, czy rozważana jest rozbudowa szkoły przy ul. Leśnej Polanki oraz czy zaplanowano już działania w tym zakresie.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że wybrany został wykonawca studium wykonalności rozbudowy szkoły, które ma zostać opracowane do końca roku.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -19972,7 +19985,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-16",
 "slug": "zaleska-danuta-interpelacja-nr-1360",
-"updated": "2026-12-20T10:37:44",
+"updated": "2027-01-02T10:39:22+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1360-interpelacja-skan_DANE.pdf/259bed86-6a76-8974-9cfb-d6d6a01acfa6?t=1787582650910",
 "pdf_pismo_nazwa": "1360-interpelacja-skan_DANE.pdf",
@@ -19988,32 +20001,53 @@
 "tresc_odpowiedzi": "Warszawa, 2 września 2026 r.\nDane osobowe podlegające ochronie\nZnak sprawy: UD-II-WOR.0003.433.2026.MKA\nPani\nDanuta Zaleska\nKlub Radnych Stowarzyszenie Razem dla Białołęki\nW sprawie: Interpelacja Nr 1360\nOdnosząc się do interpelacji nr 1360, złożonej 25 sierpnia 2026 r., w sprawie pozwolenia na budowę – decyzja Nr 312/BIA/PB/2026 dotycząca budowy budynku usługowego (szkoły) z infrastrukturą techniczną i zagospodarowaniem terenu, na działce nr [dane zanonimizowane] z obrębu 4-6-35 przy ulicy Piasta Kołodzieja informuję, że Wydział Architektury i Budownictwa dla Dzielnicy Białołęka nie dysponuje obecnie aktami sprawy objętych ww. decyzją.\nW związku z wniesieniem odwołania od tej decyzji do Wojewody Mazowieckiego, kompletna dokumentacja budowlana wraz z aktami sprawy została przekazana do organu odwoławczego,\nco powoduje, że tut. organ nie dysponuje materiałem źródłowym niezbędnym do zweryfikowania podniesionych zagadnień.\nBez wglądu w kluczowe dla sprawy dokumenty, nie ma możliwości udzielenia szczegółowej i rzetelnej odpowiedzi na pytania zawarte w przedmiotowej interpelacji z przyczyn niezależnych od organu,\nco stanowi barierę o charakterze obiektywnej niemożliwości świadczenia.\nJednocześnie informuję, że niezwłocznie po rozpatrzeniu odwołania przez organ II instancji\ni zwrocie akt sprawy, tut. organ dokona szczegółowej analizy pytań i udzieli pełnej odpowiedzi na interpelację.\nOtrzymują:\nAdresat\naa.",
 "lok_wzmianki": [
 {
+"rodzaj": "ulica",
+"ulica": "Nowo-Kowalskiego"
+},
+{
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"ulica": "Nowo-Kowalskiego",
+"numer": "7/4"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Białołęka"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ca5ed0ad9b53",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Aleksandra Kowalskiego",
+"lat": 52.297272,
+"lon": 21.050435,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Aleksandra Kowalskiego 7/4",
+"lat": 52.296107,
+"lon": 21.049585,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Białołęka"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka"
+"Targówek"
 ],
 "obszary": [
-"Białołęka"
-]
+"Białołęka",
+"Targówek"
+],
+"podsumowanie_pismo": "Radna dzielnicy zwraca się z prośbą o informacje dotyczące pozwolenia na budowę szkoły nr 312/BIA/PB/2026, w tym o analizę komunikacyjną, sposób obsługi placówki, koncepcję drogową ul. Nowo-Kowalskiego oraz wpływ inwestycji na układ drogowy i organizację ruchu.",
+"podsumowanie_odpowiedz": "Urząd informuje, że dokumentacja sprawy została przekazana do organu odwoławczego z powodu złożonego odwołania. Bez dostępu do akt nie można udzielić odpowiedzi na pytania. Po rozpatrzeniu odwołania i zwrocie dokumentów urząd zobowiązuje się do udzielenia pełnej odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -18352,7 +18352,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "jankowski-karol-interpelacja-nr-852",
-"updated": "2027-01-01T07:14:42",
+"updated": "2027-01-02T10:37:53+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+852.pdf/b739ebed-960b-17d7-9b46-09154b0511d9?t=1787232262714",
 "pdf_pismo_nazwa": "interpelacja+852.pdf",
@@ -18365,19 +18365,31 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Płocka",
-"numer": "7a"
+"ulica": "Syreny",
+"numer": "13B"
+},
+{
+"rodzaj": "adres",
+"ulica": "Rabsztyńska",
+"numer": "18"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "23778e47ef2f",
 "lokalizacje": [
 {
-"nazwa": "Płocka 7a",
-"lat": 52.230737,
-"lon": 20.966581,
+"nazwa": "Syreny 13B",
+"lat": 52.23577,
+"lon": 20.960668,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rabsztyńska 18",
+"lat": 52.236778,
+"lon": 20.961072,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18391,7 +18403,10 @@
 "Wola"
 ],
 "ocr_retry_after": "2027-01-02",
-"ocr_retries": 3
+"ocr_retries": 3,
+"podsumowanie_pismo": "Radny pyta o przypadki niewłaściwego koszenia terenów zielonych na Woli, podczas których zniszczono kwitnącą roślinność, w tym kwiaty i bluszcz, m.in. w rejonie ul. Syreny 13B i ul. Rabsztyńskiej 18. Wnioskuje o wyjaśnienie, kto wykonywał prace, na jakiej podstawie, jakie standardy obowiązują, czy operatorzy są szkoleni oraz o kontrole sposobu koszenia i konsekwencje naruszeń.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wola przekazał sprawę do Zespołu Zieleni Miejskiej (ZŻGN) w celu wyjaśnienia okoliczności, sprawdzenia standardów i ewentualnego podjęcia działań wobec wykonawcy. ZŻGN poinformował, że prowadzi kontrole i wprowadza zmiany w procedurach koszenia, aby chronić kwitnącą roślinność.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -18403,7 +18418,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "makowiecka-dorota-agata-interpelacja-nr-851",
-"updated": "2026-12-20T10:38:45",
+"updated": "2027-01-02T10:37:41+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/interpelacja+851.pdf/ddb4e6dd-944f-eae9-d113-fe68b6e343ab?t=1787232023796",
 "pdf_pismo_nazwa": "interpelacja+851.pdf",
@@ -18426,9 +18441,19 @@
 {
 "rodzaj": "ulica",
 "ulica": "Smocza"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Smocza",
+"ulica2": "Miła"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Smocza",
+"ulica2": "Anielewicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7c15764e8324",
 "lokalizacje": [
 {
@@ -18436,7 +18461,14 @@
 "lat": 52.246076,
 "lon": 20.985313,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Smocza / Miła",
+"lat": 52.248376,
+"lon": 20.983479,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -18448,7 +18480,10 @@
 ],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radna dzielnicy wnioskuje o przedstawienie konkretnego terminu montażu progu zwalniającego na ul. Smoczej, w tym miesiąca realizacji oraz informacji o ewentualnych przeszkodach formalnych, technicznych lub organizacyjnych.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że nie jest obecnie możliwe wskazanie konkretnego terminu realizacji z uwagi na trwającą procedurę przetargową i wniesione odwołania, co może opóźnić wykonanie prac nawet poza rok 2026.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -18460,7 +18495,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-14",
 "slug": "lewandowski-jaroslaw-zapytanie-nr-850",
-"updated": "2026-12-20T10:39:09",
+"updated": "2027-01-02T10:37:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50269/90650257/zapytanie+850.pdf/68ab916c-5810-9f2e-33d2-26295d57214a?t=1787231746926",
 "pdf_pismo_nazwa": "zapytanie+850.pdf",
@@ -18476,31 +18511,26 @@
 "tresc_odpowiedzi": "Warszawa, 01 września 2026 r.\nWpłynęło do ZORIL 11.09.2026\nPan\nJarosław LEWANDOWSKI\nRadny Dzielnicy Wola\nm.st. Warszawy\n\nDotyczy: Interpelacja z dnia 19.08.2026 r.\n\nW związku z interpelacją dotyczącą działań informacyjnych podjętych w zakresie zastrzegania numeru PESEL, informuję, że w dniach 18-20 sierpnia 2026 r. delegatura Biura Administracji i Spraw Obywatelskich miały wydłużone godziny pracy do godz. 18.00.\nW tych dniach w godzinach 16.00 – 18.00 obsługiwane były wyłącznie osoby zainteresowane zastrzeżeniem numeru PESEL.\n\nW zakresie działań informacyjnych:\ninformacja o wydłużonych godzinach pracy Wydziału Obsługi Mieszkańców została opublikowana na profilu @MiejskaWola w serwisie Facebook;\ninformacje dotyczące możliwości zastrzeżenia numeru PESEL zostały również zamieszczone\nw budynkach Urzędu Dzielnicy Wola m.st. Warszawy;\ninformacje te nie zostały opublikowane w „Kurierze Wolskim”, ponieważ w momencie pojawienia się potrzeby ich przekazania numer gazety był już na etapie druku, co uniemożliwiło ich uwzględnienie w wydaniu.\n\nPonadto działania informacyjne dotyczące możliwości zastrzeżenia numeru PESEL oraz wydłużonych godzin pracy wszystkich delegatur Biura Administracji i Spraw Obywatelskich były realizowane również za pośrednictwem mediów. Informacje w tym zakresie zostały przekazane m.in. na antenach RMF FM, RDC, TVP3 Warszawa oraz Polsat News. Komunikacja podkreślała również, że usługa zastrzeżenia numeru PESEL ma charakter odmiejscowiony, co oznacza możliwość skorzystania z niej w każdej delegaturze Biura Administracji i Spraw Obywatelskich m.st. Warszawy, niezależnie od miejsca zamieszkania, a także w urzędach na terenie całego kraju.\n\nBurmistrz\nDzielnicy Wola m.st. Warszawy\n\nKrzysztof Strzałkowski",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Wola"
+"rodzaj": "dzielnica",
+"nazwa": "Wola"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c63c5fae5537",
-"lokalizacje": [
-{
-"nazwa": "Urząd Dzielnicy Wola",
-"lat": 52.240395,
-"lon": 20.987356,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Wola"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Wola"
-]
+],
+"podsumowanie_pismo": "Radny pyta o działania Zarządu Dzielnicy Wola w zakresie ułatwienia zastrzegania numeru PESEL przez mieszkańców, w tym o wydłużenie godzin pracy Wydziału Obsługi Mieszkańców, kampanię informacyjną oraz umieszczenie informacji na stronie i tablicach urzędu.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Wola poinformował o wydłużeniu godzin pracy Wydziału Obsługi Mieszkańców do godz. 18.00 w dniach 18-20 sierpnia 2026 r., z dedykowanymi godzinami 16.00–18.00 dla osób chcących zastrzec numer PESEL. Informacje o możliwości zastrzeżenia numeru PESEL zostały opublikowane na profilu @MiejskaWola w serwisie Facebook, w budynkach Urzędu Dzielnicy oraz przekazane za pośrednictwem mediów, w tym RMF FM, RDC, TVP3 Warszawa i Polsat News. Informacje nie pojawiły się w „Kurierze Wolskim” ze względu na etap druku gazety.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

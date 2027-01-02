@@ -8449,7 +8449,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-22",
 "slug": "oborski-jaroslaw-interpelacja-nr-1001",
-"updated": "2026-12-20T10:30:26",
+"updated": "2027-01-02T10:37:35+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1001.pdf/1800069c-2909-a8d6-fb2b-cf53196f7a50?t=1790075055734",
 "pdf_pismo_nazwa": "Interpelacja+1001.pdf",
@@ -8471,7 +8471,7 @@
 "numer": "7"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5d6d420499e2",
 "lokalizacje": [
 {
@@ -8479,7 +8479,7 @@
 "lat": 52.223887,
 "lon": 20.919145,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8491,7 +8491,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny wnioskuje o instalację stojaków na rowery przy ul. Synów Pułku 7, wskazując na potrzebę ich umieszczenia na podstawie zdjęcia przedstawiającego brak możliwości przyczepienia rowerów do ogrodzenia.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że interpelacja została przekazana do Spółdzielni Mieszkaniowej „Jelonki” w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
