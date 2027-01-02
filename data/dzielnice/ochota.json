@@ -4221,7 +4221,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-20",
 "slug": "kallaur-urszula-interpelacja-nr-449",
-"updated": "2026-12-20T12:28:28",
+"updated": "2027-01-02T11:15:58+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/449.pdf/2c453194-a86f-56d0-8d14-473d267bb9bf?t=1782979893754",
 "pdf_pismo_nazwa": "449.pdf",
@@ -4238,11 +4238,21 @@
 "tresc_odpowiedzi": "ul. Grójecka 17A, 02-021 Warszawa, tel. 22 443 96 01, faks 223254700\r\nochota.sekretariatQum.warszawa.pl, um.warszawa.pl, ochota.um.warszawa.pl\r\n\r\nże Burmistrz Dzielnicy Ochota Miasta Stołecznego Warszawy\r\n\r\nWarszawa, O Osierpnia 2026 r.\r\n\r\nZnak sprawy: UD-V-WOR.0003.62.2026.ALA (449)\r\n\r\nPani\r\n\r\nUrszula Kałłaur\r\n\r\n2026 -08- 20 Radna Dzielnicy\r\nOchota m.st. Warszawy\r\n\r\nW sprawie: odpowiedzi na interpelację nr 449\r\n—c \"l PeLwzdluruąca_\r\n\r\nw załączeniu przekazuję odpowiedź na Pani interpelację w sprawie budowy naziemnego przejścia dla\r\npieszych przez Aleje Jerozolimskie obok Dworca Zachodniego, przygotowaną przez Zarząd Dróg Miejskich.\r\n\r\nBURMISTRZ\r\nDZIELNICY W CJ WARSZAWY\r\n\r\nPiotr Krasnodębski\r\n\r\nDo wiadomości:\r\nWydział Organizacyjny dla Dzielnicy Ochota m.st. Warszawy\r\n\n\n<S)\r\n\r\na Zarząd Dróg Miejskich\r\nul. Chmielna 120, 00-801 Warszawa, tel. 22 5589 000, faks 22620 06 08\r\nkancelario©zdm.waw.pl, zdm.waw.pl, facebook.pl/zdm.warszawa\r\n\r\nWarszawa, 30 lipca 2026 r.\r\n\r\nZnak sprawy: SKS.053.625.2026.MKW\r\n\r\nPan\r\n\r\nPiotr Krasnodębski\r\nBurmistrz Dzielnicy Ochota\r\nul. Grójecka 17a\r\n\r\n02-021 Warszawa\r\n\r\nW odpowiedzi na interpelację radnej Urszuli Kałłaur z 30 czerwca br. (przekazaną pismem o numerze\r\nUD-V-WOR.0003.62.2026.ALA z 8 lipca br. — data wpływu do ZDM 9 lipca br.) w sprawie budowy\r\nnaziemnego przejścia dla pieszych przez Al. Jerozolimskie obok Dworca Zachodniego, Zarząd Dróg\r\nMiejskich podtrzymuje stanowisko przedstawione w piśmie z 26 listopada 2025 r. o znaku\r\nSKS.053.1083.2025.MKW.\r\n\r\nWyznaczenie przejścia dla pieszych przez Al. Jerozolimskie pomiędzy Dworcem Zachodnim a\r\nprzystankiem autobusowym Dworzec Zachodni 01 wymaga budowy sygnalizacji świetlnej. W tym celu\r\nkonieczne jest opracowanie wielobranżowej dokumentacji projektowej. Przed rozpoczęciem prac nad\r\nprzygotowaniem takiej inwestycji, niezbędne jest utworzenie zadania inwestycyjnego w Wieloletniej\r\n\r\nPrognozie Finansowej i wpisanie do niej środków na ten cel przez Radę m.st. Warszawy.\r\n\r\nJednocześnie informujemy, że zaprojektowaliśmy nowe naziemne przejścia dla pieszych w okolicy\r\nDworca Zachodniego, na Rondzie Zesłańców Syberyjskich. Obecnie ruch pieszy w tym miejscu\r\npoprowadzony jest częściowo w tunelu podziemnym, dlatego zależy nam na jak najszybszym\r\n\r\nrozpoczęciu realizacji w terenie.\r\n\r\nLista potrzeb inwestycyjnych jest znacznie dłuższa niż możliwości finansowe i realizacyjne naszej\r\njednostki. W związku z tym zmuszeni jesteśmy nadawać priorytety, koncentrując się w pierwszej\r\n\r\nkolejności na zadaniach już powierzonych do realizacji ZDM.\r\n\r\nPodpisano elektronicznie\r\nŁukasz Puchalski\r\nDyrektor\r\nZarząd Dróg Miejskich\r\n\r\nDo wiadomości:\r\nSSG ZDM",
 "lok_wzmianki": [
 {
+"rodzaj": "obiekt",
+"ulica": "Aleje Jerozolimskie",
+"nazwa": "Dworzec Zachodni"
+},
+{
 "rodzaj": "ulica",
 "ulica": "Aleje Jerozolimskie"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Aleje Jerozolimskie",
+"nazwa": "Park Pięciu Sióstr"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c370a8b0f78e",
 "lokalizacje": [
 {
@@ -4250,7 +4260,14 @@
 "lat": 52.208129,
 "lon": 20.946597,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Park Pięciu Sióstr",
+"lat": 52.216794,
+"lon": 20.966177,
+"precyzja": "obiekt",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -4258,13 +4275,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Ochota",
-"Włochy"
+"Ochota"
 ],
 "obszary": [
-"Ochota",
-"Włochy"
-]
+"Ochota"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o status budowy naziemnego przejścia dla pieszych przez Aleje Jerozolimskie obok Dworca Zachodniego, wskazując na problemy z obecnym tunelem i konieczność zapewnienia dostępności dla osób z niepełnosprawnościami oraz pasażerów z bagażami. Wnioskuje o zabezpieczenie środków na inwestycję i rozpoczęcie procedury projektowej.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich podtrzymuje stanowisko, że realizacja inwestycji wymaga utworzenia zadania inwestycyjnego w Wieloletniej Prognozie Finansowej i zabezpieczenia środków przez Radę m.st. Warszawy. Jednocześnie informuje o zaprojektowaniu nowych naziemnych przejść dla pieszych na Rondzie Zesłańców Syberyjskich, które uznano za priorytetowe ze względu na ograniczone możliwości finansowe i realizacyjne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

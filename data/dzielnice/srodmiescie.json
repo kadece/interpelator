@@ -7957,7 +7957,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "klimkiewicz-julia-interpelacja-nr-644",
-"updated": "2026-12-20T12:28:04",
+"updated": "2027-01-02T11:15:52+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/644_JKlimkiewicz.pdf/b5cf875e-6098-551a-c5e5-b9933addab8b?t=1783327643895",
 "pdf_pismo_nazwa": "644_JKlimkiewicz.pdf",
@@ -7971,16 +7971,38 @@
 "ocr_odpowiedz_engine": "docx",
 "ocr_odpowiedz_quality": 0.84,
 "tresc_odpowiedzi": "Warszawa, 14 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.118.2026.IDA\nPani\nJulia Klimkiewicz\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: interpelacji nr 644\nodpowiadając na interpelację zarejestrowaną w rejestrze zapytań i interpelacji Radnych Dzielnicy Śródmieście m.st. Warszawy pod nr 644 w sprawie zamkniętego ujęcia wody oligoceńskiej na Rynku Soleckim informuję, że Zarząd Terenów Publicznych, jako administrator przedmiotowego obiektu przeprowadził inspekcję studni kamerą, a następnie przystąpił do wymiany pompy głębinowej, rur pompowych, przewodu zasilającego pompę armatury oraz zabezpieczenia układu elektrycznego. Po przeprowadzonym remoncie konieczne było wykonanie badań wody.\nW przypadku gdy przeprowadzone badania będą spełniać wszystkie wymogi określone w Rozporządzeniu Ministra Zdrowia z dnia 22 maja 2026 r. (Dz.U. 2026 poz. 748) w sprawie jakości wody przeznaczonej do spożycia przez ludzi, zdrój zostanie niezwłocznie udostępniony mieszkańcom.\nBurmistrz Dzielnicy\nAleksander Ferens",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Rynek",
+"numer": "Solecki",
+"nazwa": "studnia oligoceńska"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "119a67bc808d",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Studnia Oligoceńska",
+"lat": 52.261737,
+"lon": 21.040507,
+"precyzja": "obiekt",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Praga-Północ"
+],
+"obszary": [
+"Praga-Północ"
+],
+"podsumowanie_pismo": "Radna pyta o pilną naprawę uszkodzonego ujęcia wody oligoceńskiej na Rynku Soleckim, które jest ważnym punktem bezpłatnego poboru wody w dzielnicy.",
+"podsumowanie_odpowiedz": "Zarząd Terenów Publicznych przeprowadził inspekcję i remont studni, wymieniając pompę, rury, przewód zasilający oraz układ elektryczny. Po remoncie konieczne są badania wody. Jeśli spełnią wymogi prawne, zdrój zostanie udostępniony mieszkańcom.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -8078,7 +8100,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-16",
 "slug": "szulczewska-hanna-interpelacja-nr-640",
-"updated": "2026-12-20T12:26:44",
+"updated": "2027-01-02T11:15:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49293/83210706/640_HSzulczewska.pdf/016922d6-4d94-646c-0aab-a173ba493faa?t=1783327626134",
 "pdf_pismo_nazwa": "640_HSzulczewska.pdf",
@@ -8094,31 +8116,20 @@
 "tresc_odpowiedzi": "Warszawa, 13 lipca 2026 r.\nZnak sprawy: UD-IX-WOR-RD.0003.114.2026.IDA\nPani\nHanna Szulczewska\nRadna Dzielnicy Śródmieście\nm.st. Warszawy\nW sprawie: interpelacji nr 640\nodpowiadając na interpelację zarejestrowaną w rejestrze zapytań i interpelacji Radnych Dzielnicy Śródmieście m.st. Warszawy pod nr 640, na podstawie uzyskanej informacji od Zarządu Terenów Publicznych, informuję, że wykonanie nasadzeń zieleni w misie w rejonie skrzyżowania Al. Ujazdowskich i ul. Wilczej będzie realizowane w III kwartale 2026 roku.\nPróba nasadzenia roślin we wskazanej lokalizacji była podejmowana jesienią 2025 roku. Ze względu na wysokie zasolenie gleby oraz mechaniczne niszczenie roślinności poprzez rozjeżdżanie i rozdeptywanie jej a co za tym idzie - niesprzyjające warunki do prawidłowego wzrostu i rozwoju, rośliny nie przetrwały okresu zimowego.\nBurmistrz Dzielnicy\nAleksander Ferens",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Aleje Ujazdowskie"
-},
-{
-"rodzaj": "adres",
-"ulica": "Wilcza",
-"numer": "1"
+"rodzaj": "skrzyzowanie",
+"ulica": "Al. Ujazdowskie",
+"ulica2": "Wilcza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4103c298c260",
 "lokalizacje": [
 {
-"nazwa": "Aleje Ujazdowskie",
-"lat": 52.221479,
-"lon": 21.024691,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Wilcza 1",
-"lat": 52.226306,
-"lon": 21.022976,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Aleje Ujazdowskie / Wilcza",
+"lat": 52.226494,
+"lon": 21.023426,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -8130,7 +8141,10 @@
 ],
 "obszary": [
 "Śródmieście"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Śródmieście zwraca się z interpelacją dotyczącą nasadzenia roślinności w nowym klombie przy Al. Ujazdowskich i ul. Wilczej, na prośbę mieszkańców. Wnioskuje o przekazanie sprawy do Zarządu Terenów Zielonych w celu poprawy estetyki reprezentacyjnych ulic.",
+"podsumowanie_odpowiedz": "Urząd poinformował, że nasadzenia zieleni w rejonie skrzyżowania Al. Ujazdowskich i ul. Wilczej będą realizowane w III kwartale 2026 roku. Poprzednia próba nasadzeń nie powiodła się z powodu wysokiego zasolenia gleby i mechanicznego niszczenia roślinności.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",

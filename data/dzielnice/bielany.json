@@ -11931,7 +11931,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-10",
 "slug": "sroczynski-radoslaw-interpelacja-nr-232",
-"updated": "2026-12-20T12:29:46",
+"updated": "2027-01-02T11:16:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+232-2026.pdf/4f765735-fc2f-58f9-a079-9199fd68611d?t=1782910998093",
 "pdf_pismo_nazwa": "interpelacja+232-2026.pdf",
@@ -11949,19 +11949,19 @@
 "tresc_odpowiedzi": "Warszawa, 9 lipca 2026 r.\nZnak sprawy: UD-III-WOR.0003.232.2026.MKN\nPan\nRadosław Sroczyński\nRadny Dzielnicy Bielany m.st.  Warszawy\nW sprawie: interpelacji UD-III-WOR.0003.232.2026.MKN z 1 lipca 2026 r.\nW odpowiedzi na Pana interpelację UD-III-WOR.0003.232.2026.MKN z 1 lipca 2026 r., w sprawie terenu tzw. łączki wawrzyszewskiej, potwierdzam, że mając na względzie przeznaczenie działek ewidencyjnych nr: 117/4 i 157 z obrębu 7-08-05 w miejscowym planie zagospodarowania przestrzennego obszaru Nowego Wawrzyszewa – część I w rejonie Stawów Brustmana jako przestrzeń publiczną, teren zieleni urządzonej ogólnodostępnej – park (1ZP), podjęto rozmowy z właścicielami omawianego terenu w sprawie odpłatnej dzierżawy, z przeznaczeniem pod teren zielony.\nJednocześnie informuję, że sprawa ta była omawiana przez Zarząd Dzielnicy Bielany m.st. Warszawy na posiedzeniu w dniu 9 czerwca 2026 r. Zarekomendowano wówczas wykonanie operatu przyrodniczego, w celu określenia występujących gatunków fauny i flory oraz ich stanu na omawianym terenie, oraz po uzyskaniu niezbędnych informacji podjęcie działań zmierzających do zabezpieczenia środków finansowych i zawarcie umowy dzierżawy.\nWw. opracowanie przyrodnicze zostało wykonane i obecnie prowadzane są analizy możliwości zabezpieczenia środków finansowych oraz sposobu i warunków zawarcia stosownej umowy cywilno-prawnej.\nPonadto wyjaśniam, że możliwość wszczęcia procedury wykupu przedmiotowego gruntu jest ponownie analizowana z uwagi na toczące się postępowanie administracyjne o zwrot zwaloryzowanego odszkodowania za wywłaszczenie nieruchomości - dz. 117/4, a także postępowanie wznowieniowe odnośnie zwrotu dz. 157.\nZ poważaniem\nZastępca Burmistrza\nDzielnicy Bielany m.st. Warszawy\n/-/ Włodzimierz Piątkowski",
 "lok_wzmianki": [
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bielany"
+"rodzaj": "obszar",
+"nazwa": "Wawrzyszew"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3c86be3f91f1",
 "lokalizacje": [
 {
-"nazwa": "Urząd Dzielnicy Bielany",
-"lat": 52.276265,
-"lon": 20.948018,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Wawrzyszew",
+"lat": 52.2842,
+"lon": 20.931778,
+"precyzja": "obszar",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -11973,7 +11973,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualny etap działań dotyczących terenu tzw. Łączki Wawrzyszewskiej, w tym rozmów z właścicielami o ewentualnej dzierżawie, udostępnieniu mieszkańcom oraz możliwości wykupu.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że podjęto rozmowy z właścicielami o odpłatnej dzierżawie terenu na cele zieleni urządzonej. Zarząd zarekomendował wykonanie operatu przyrodniczego, który już został zrealizowany. Obecnie trwają analizy finansowe i przygotowania do zawarcia umowy dzierżawy. Możliwość wykupu jest ponownie analizowana ze względu na toczące się postępowania administracyjne.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -11985,7 +11988,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-15",
 "slug": "szwed-malgorzata-interpelacja-nr-231",
-"updated": "2026-12-20T12:29:18",
+"updated": "2027-01-02T11:16:31+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+231-2026.pdf/196edb3d-2b88-af47-1e21-af0127478968?t=1782910804457",
 "pdf_pismo_nazwa": "interpelacja+231-2026.pdf",
@@ -12004,10 +12007,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 53 im. Mariusza Zaruskiego"
+"ulica": "Rydygiera",
+"numer": "53",
+"nazwa": "Szkoła Podstawowa nr 53"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "76004c161ecd",
 "lokalizacje": [
 {
@@ -12015,7 +12020,7 @@
 "lat": 52.280668,
 "lon": 20.974061,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12027,7 +12032,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy wnioskuje o poprawę warunków termicznych w sali gimnastycznej Szkoły Podstawowej nr 53 poprzez montaż klimatyzacji lub inne rozwiązania regulujące temperaturę i wentylację, wskazując na trudne warunki w okresie wysokich temperatur.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Bielany informuje, że w 2025 roku przeprowadzono termomodernizację budynku szkoły, a obecnie trwa wymiana stolarki okiennej z przeszkleniami ograniczającymi nagrzewanie i nawiewnikami poprawiającymi wentylację. Przewiduje się poprawę warunków od września 2026 roku, a w przypadku niewystarczających efektów, zostanie przeprowadzona analiza dodatkowych rozwiązań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12039,7 +12047,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-15",
 "slug": "szwed-malgorzata-interpelacja-nr-230",
-"updated": "2026-12-20T12:29:26",
+"updated": "2027-01-02T11:16:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+230-2026.pdf/85217524-e76b-7c41-207f-055c42a0c970?t=1782907622546",
 "pdf_pismo_nazwa": "interpelacja+230-2026.pdf",
@@ -12058,10 +12066,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 133 im. Stefana Czarnieckiego"
+"ulica": "Kazimierza Deyny",
+"numer": "133",
+"nazwa": "Szkoła Podstawowa nr 133"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "14c991a37a42",
 "lokalizacje": [
 {
@@ -12069,7 +12079,7 @@
 "lat": 52.278376,
 "lon": 20.949348,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12081,7 +12091,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna pyta o możliwość poprawy warunków termicznych w sali gimnastycznej Szkoły Podstawowej nr 133 poprzez montaż klimatyzacji lub innych rozwiązań regulujących temperaturę i wentylację.",
+"podsumowanie_odpowiedz": "Urząd informuje, że w 2026 roku planowany jest montaż siedmiu jednostek klimatyzacyjnych w salach dydaktycznych szkoły. Realizacja inwestycji w sali gimnastycznej nie jest obecnie możliwa ze względu na maksymalne obciążenie instalacji elektroenergetycznej budynku. Konieczna byłaby modernizacja instalacji elektrycznej oraz zwiększenie mocy przyłączeniowej, co nie zostało ujęte w Wieloletniej Prognozie Finansowej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -12093,7 +12106,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-15",
 "slug": "szwed-malgorzata-interpelacja-nr-229",
-"updated": "2026-12-20T12:29:35",
+"updated": "2027-01-02T11:16:55+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+229-2026.pdf/9bbd5036-e352-bf37-8cb7-803d21dd5737?t=1782907530644",
 "pdf_pismo_nazwa": "interpelacja+229-2026.pdf",
@@ -12112,10 +12125,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 369 im. Antoniego Bolesława Dobrowolskiego"
+"ulica": "Księcia Janusza",
+"numer": "369",
+"nazwa": "Szkoła Podstawowa nr 369"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4dd3539e1113",
 "lokalizacje": [
 {
@@ -12123,7 +12138,7 @@
 "lat": 52.27624,
 "lon": 20.940514,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -12135,7 +12150,10 @@
 ],
 "obszary": [
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna pyta o możliwość poprawy warunków termicznych w sali gimnastycznej Szkoły Podstawowej nr 369 poprzez montaż klimatyzacji lub innych rozwiązań regulujących temperaturę i wentylację, wskazując na trudne warunki w okresie wysokich temperatur.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy informuje, że na lata 2026–2027 zaplanowano modernizację elewacji, tarasów i częściową wymianę stolarki okiennej, natomiast nie przewiduje się obecnie klimatyzacji ani modernizacji wentylacji sali gimnastycznej. Po zakończeniu prac zostanie przeanalizowana możliwość realizacji takich rozwiązań w kolejnych etapach.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

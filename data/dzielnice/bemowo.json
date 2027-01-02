@@ -10507,7 +10507,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-24",
 "slug": "oborski-jaroslaw-interpelacja-nr-971",
-"updated": "2026-12-20T12:27:37",
+"updated": "2027-01-02T11:16:02+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+971.pdf/2d7e476b-5e61-242a-b38e-994ea818e7d2?t=1783331293285",
 "pdf_pismo_nazwa": "Interpelacja+971.pdf",
@@ -10526,9 +10526,19 @@
 {
 "rodzaj": "ulica",
 "ulica": "Człuchowska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Człuchowska",
+"ulica2": "Łazurowej"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Człuchowska",
+"ulica2": "Powstańców Śląskich"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fab12b480bbf",
 "lokalizacje": [
 {
@@ -10536,7 +10546,21 @@
 "lat": 52.228423,
 "lon": 20.906568,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Człuchowska / Lazurowa",
+"lat": 52.227524,
+"lon": 20.897104,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Człuchowska / Powstańców Śląskich",
+"lat": 52.229136,
+"lon": 20.915447,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10548,7 +10572,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca się z prośbą o budowę ścieżki rowerowej wzdłuż ul. Człuchowskiej na odcinku od ul. Lazurowej do ul. Powstańców Śląskich po stronie południowej.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bemowo przekazał sprawę do Zarządu Dróg Miejskich w celu uzyskania informacji i niezwłocznego udzielenia odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10560,7 +10587,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-21",
 "slug": "ojrzanowski-mikolaj-interpelacja-nr-970",
-"updated": "2026-12-20T12:32:47",
+"updated": "2027-01-02T11:17:27+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+970.pdf/0ea03939-4ed1-fe7f-d4a7-30046a6ce30f?t=1783321593278",
 "pdf_pismo_nazwa": "Interpelacja+970.pdf",
@@ -10577,19 +10604,37 @@
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 53,faks 22 325 40 01\r\nbemowo.sekretariatQ©um.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nf Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nZnak sprawy: UD-I-WOR.0003.211.2026.MPE\r\n\r\n(5.KKA)\r\n\r\nRZĄD MIASTA STOŁECZNEGO WARSZAWY\r\nA i. DZIELNICY BEMO'gO\r\nWY! RADY\r\n\r\nWpłynęło\r\n\r\nZIAŁ OBSŁUGI\r\nDLA DZIELNICY BEMOWO,\r\n\r\n2026 -07- 15\r\n\r\n-2-\r\n\r\nDotyczy: interpelacji nr 970 2026 -07-\r\n\r\n|\r\n\r\nNATAWA 1026 -07- 15\r\n\r\nPan\r\n\r\nRadny Dzielnicy Bemowo\r\n\r\n pskoy Ojeawo LK Mikołaj Ojrzanowski\r\n\r\nm.st. Warszawy\r\n\r\nPRZEWODNICZĄCY RADY za pośrednictwem\r\nDZIELNICY(BEMOWO M.ST. WARSZAWY Przewodniczącego Rady\r\n\r\nJarosław Dąb\r\n\r\nDzielnicy Bemowo\r\nm.st. Warszawy\r\n\r\nw odpowiedzi na interpelację nr 970 w sprawie drogi pożarowej w rejonie ul. Szlifierskiej\r\ninformuję, że została ona przekazana do Spółdzielni Mieszkaniowej Wola oraz do Delegatury\r\n\r\nStołecznego Centrum Bezpieczeństwa dla Dzielnicy Bemowo w celu uzyskania informacji\r\n\r\nw przedmiotowej sprawie. Po otrzymaniu niezbędnych danych niezwłocznie udzielę Panu\r\n\r\nszczegółowej odpowiedzi.\r\n\r\nOsoba do kontaktu: Karolina Kaczyńska, e-mail: kkaczynskaQ©um.warszawa.pl, telefon: 22 44 37 653,\r\n\r\nadres do korespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa,\r\nePUAP: /UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\nDo wiadomości:\r\n1. Wydział Organizacyjny Urzędu i Funduszy Europejskich dla Dzielnicy Bemowo\r\n\r\nm.st. Warszawy.",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Szlifierska"
+"rodzaj": "adres",
+"ulica": "Szlifierska",
+"numer": "4a"
+},
+{
+"rodzaj": "adres",
+"ulica": "Szlifierska",
+"numer": "6"
+},
+{
+"rodzaj": "adres",
+"ulica": "Kluczborska",
+"numer": "5"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "3f18df2e22a6",
 "lokalizacje": [
 {
-"nazwa": "Szlifierska",
-"lat": 52.243261,
-"lon": 20.920983,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Szlifierska 4a",
+"lat": 52.2428,
+"lon": 20.921291,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kluczborska 5",
+"lat": 52.242748,
+"lon": 20.922149,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10601,7 +10646,10 @@
 ],
 "obszary": [
 "Bemowo"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo zwraca uwagę na problem zastawiania drogi pożarowej wzdłuż budynku przy ul. Szlifierskiej 4a, która stanowi dojazd dla służb ratunkowych do kilku adresów. Zwraca uwagę na zagrożenie pożarowe oraz brak reakcji Spółdzielni Mieszkaniowej Wola na wcześniejsze zgłoszenia. Pyta o wiedzę miasta na temat problemu, zgodność parkowania z przepisami oraz możliwe działania naprawcze.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy Bemowo przekazał interpelację do Spółdzielni Mieszkaniowej Wola oraz Delegatury Stołecznego Centrum Bezpieczeństwa dla Dzielnicy Bemowo w celu uzyskania informacji. Po otrzymaniu odpowiedzi udzielona zostanie szczegółowa informacja.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
