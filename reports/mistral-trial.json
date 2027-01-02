@@ -18135,15 +18135,797 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "wola",
+      "id": "jankowski-karol-zapytanie-nr-896",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Wola",
+            "lat": 52.240395,
+            "lon": 20.987356,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Batalionu AK „Parasol”",
+            "lat": 52.237602,
+            "lon": 20.945574,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "laszko-tomasz-interpelacja-nr-1036",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Bemowo",
+            "lat": 52.238728,
+            "lon": 20.91406,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Park Górczewska",
+            "lat": 52.233443,
+            "lon": 20.904176,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Amfiteatr",
+            "lat": 52.231713,
+            "lon": 20.94778,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "piekarniak-aleksandra-interpelacja-nr-892",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Działdowska",
+            "lat": 52.235432,
+            "lon": 20.967121,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Działdowska",
+            "lat": 52.235432,
+            "lon": 20.967121,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "lewandowski-jaroslaw-interpelacja-nr-893",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Skwer Kardynała Stefana Wyszyńskiego 2",
+            "lat": 52.239312,
+            "lon": 20.983329,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "lewandowski-jaroslaw-interpelacja-nr-891",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "puchalski-grzegorz-interpelacja-nr-607",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Mariana Keniga",
+            "lat": 52.194403,
+            "lon": 20.867753,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Mariana Keniga 7",
+            "lat": 52.194724,
+            "lon": 20.867151,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Mariana Keniga 9",
+            "lat": 52.194663,
+            "lon": 20.866289,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "mucha-marek-interpelacja-nr-606",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Zagłoby",
+            "lat": 52.193637,
+            "lon": 20.867045,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Zagłoby",
+            "lat": 52.193637,
+            "lon": 20.867045,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "kurzynska-magdalena-zapytanie-nr-199",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Ursus",
+            "lat": 52.200787,
+            "lon": 20.893542,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Urząd Dzielnicy Ursus",
+            "lat": 52.200787,
+            "lon": 20.893542,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "kurzynska-magdalena-zapytanie-nr-198",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Henryka I Brodatego",
+            "lat": 52.198709,
+            "lon": 20.856271,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Królowej Bony",
+            "lat": 52.198905,
+            "lon": 20.859426,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Henryka I Brodatego",
+            "lat": 52.198709,
+            "lon": 20.856271,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Królowej Bony",
+            "lat": 52.198905,
+            "lon": 20.859426,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "kurzynska-magdalena-zapytanie-nr-197",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Elżbiety Rakuszanki 11",
+            "lat": 52.199162,
+            "lon": 20.86967,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Elżbiety Rakuszanki 11",
+            "lat": 52.199162,
+            "lon": 20.86967,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "kurzynska-magdalena-interpelacja-nr-614",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa z Oddziałami Integracyjnymi nr 2 im. Jana Pawła II",
+            "lat": 52.200841,
+            "lon": 20.86897,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Urząd Miasta Stołecznego Warszawy",
+            "lat": 52.243149,
+            "lon": 21.000903,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Królowej Bony 02",
+            "lat": 52.19926,
+            "lon": 20.866383,
+            "precyzja": "adres_przyblizony",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Szkoła Podstawowa z Oddziałami Integracyjnymi nr 2 im. Jana Pawła II",
+            "lat": 52.200841,
+            "lon": 20.86897,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "kurzynska-magdalena-interpelacja-nr-613",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "nierozpoznane",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "nierozpoznane",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "kurzynska-magdalena-interpelacja-nr-612",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Orłów Piastowskich",
+            "lat": 52.20108,
+            "lon": 20.867981,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Konotopska",
+            "lat": 52.206902,
+            "lon": 20.867316,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Orłów Piastowskich",
+            "lat": 52.20108,
+            "lon": 20.867981,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Konotopska",
+            "lat": 52.206902,
+            "lon": 20.867316,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Orłów Piastowskich / Czerwona Droga",
+            "lat": 52.20202,
+            "lon": 20.868414,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "kurzynska-magdalena-interpelacja-nr-611",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Kazimierza Gierdziejewskiego",
+            "lat": 52.206273,
+            "lon": 20.869778,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Kazimierza Gierdziejewskiego",
+            "lat": 52.206273,
+            "lon": 20.869778,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "grupa-radnych-interpelacja-nr-610",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Zabawna",
+            "lat": 52.166236,
+            "lon": 21.212957,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Sasanki",
+            "lat": 52.18245,
+            "lon": 20.982624,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ursus",
+      "id": "grupa-radnych-interpelacja-nr-609",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Warszawska",
+            "lat": 52.19661,
+            "lon": 20.866366,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Władysława Jagiełły",
+            "lat": 52.197879,
+            "lon": 20.878127,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Warszawska",
+            "lat": 52.19661,
+            "lon": 20.866366,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Władysława Jagiełły",
+            "lat": 52.197879,
+            "lon": 20.878127,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "bemowo",
+      "id": "oborski-jaroslaw-interpelacja-nr-1035",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Chrzanowska 1",
+            "lat": 52.218029,
+            "lon": 20.897667,
+            "precyzja": "adres_przyblizony",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "lewandowski-jaroslaw-interpelacja-nr-889",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Zabawna",
+            "lat": 52.166236,
+            "lon": 21.212957,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Ogrodowa 11",
+            "lat": 52.238994,
+            "lon": 20.990287,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Ogrodowa 11",
+            "lat": 52.238994,
+            "lon": 20.990287,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Chłodna 2/18",
+            "lat": 52.237896,
+            "lon": 20.990726,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wola",
+      "id": "kulinski-mateusz-wojciech-interpelacja-nr-890",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Józefa Sowińskiego",
+            "lat": 52.226845,
+            "lon": 20.935637,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "wlochy",
+      "id": "zaleski-mateusz-interpelacja-nr-460",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Księdza Juliana Chrościckiego",
+            "lat": 52.208073,
+            "lon": 20.901731,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Księdza Juliana Chrościckiego",
+            "lat": 52.208073,
+            "lon": 20.901731,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 639,
-      "prompt_tokens": 1099942,
-      "completion_tokens": 73005,
-      "cached_tokens": 112048
+      "chat_requests": 679,
+      "prompt_tokens": 1179873,
+      "completion_tokens": 78325,
+      "cached_tokens": 122044
     }
   }
 }

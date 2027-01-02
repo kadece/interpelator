@@ -3253,7 +3253,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-07",
 "slug": "zaleski-mateusz-interpelacja-nr-460",
-"updated": "2026-12-20T09:23:50",
+"updated": "2027-01-02T10:12:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50147/675126/BIP+460.pdf/f3a81831-0034-d411-bd6e-e7671139328e?t=1789377384696",
 "pdf_pismo_nazwa": "BIP+460.pdf",
@@ -3271,10 +3271,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Księdza Juliana Chrościckiego"
+"ulica": "Chrościckiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d166651c56b2",
 "lokalizacje": [
 {
@@ -3282,7 +3282,7 @@
 "lat": 52.208073,
 "lon": 20.901731,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -3294,7 +3294,10 @@
 ],
 "obszary": [
 "Włochy"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Włochy zwraca się z prośbą o usunięcie wyschniętych i obumarłych drzew oraz wymianę ich na nowe nasadzenia wzdłuż ul. Chrościckiego. Wnioskuje także o wykonanie dodatkowych nasadzeń drzew, krzewów i traw ozdobnych w celu zwiększenia ilości zieleni i poprawy estetyki ulicy.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Włochy informuje, że wystosowano pismo do Zarządu Zieleni m.st. Warszawy, odpowiedzialnego za drzewa w tej lokalizacji. Uzyskana odpowiedź zostanie przekazana radnemu w odrębnym piśmie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

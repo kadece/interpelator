@@ -6549,7 +6549,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-13",
 "slug": "laszko-tomasz-interpelacja-nr-1036",
-"updated": "2026-12-20T09:17:21",
+"updated": "2027-01-02T10:10:49+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1036.pdf/a5cf4aa7-3b70-abc6-a19c-e537b2ec93f0?t=1790068047091",
 "pdf_pismo_nazwa": "Interpelacja+1036.pdf",
@@ -6567,54 +6567,41 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
-"nazwa": "Urząd Dzielnicy Bemowo"
+"ulica": "Górczewska",
+"nazwa": "Amfiteatr w Parku Górczewska"
 },
 {
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Park Górczewska"
+"rodzaj": "obszar",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4e4da005cfaf",
 "lokalizacje": [
 {
-"nazwa": "Urząd Dzielnicy Bemowo",
-"lat": 52.238728,
-"lon": 20.91406,
+"nazwa": "Amfiteatr",
+"lat": 52.231713,
+"lon": 20.94778,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Park Górczewska",
-"lat": 52.233443,
-"lon": 20.904176,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Bemowo"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bemowo",
-"Śródmieście"
+"Wola"
 ],
 "obszary": [
 "Bemowo",
-"Śródmieście"
-]
+"Wola"
+],
+"podsumowanie_pismo": "Radny Dzielnicy Bemowo pyta o zasady doboru wykonawców i agencji artystycznych przy organizacji wydarzeń kulturalnych finansowanych ze środków publicznych, w tym o procedury weryfikacji repertuaru i wizerunku artysty przed podpisaniem umowy. Pyta również o nazwy agencji, kwoty wynagrodzeń oraz szczegóły dotyczące weryfikacji wykonawcy występującego podczas wydarzenia „Back to School”.",
+"podsumowanie_odpowiedz": "Radny Dzielnicy Bemowo otrzymuje informację, że dobór artystów odbywa się na podstawie ofert agencji, które są analizowane pod kątem repertuaru, popularności i kontekstu wydarzenia. W umowach zawarte są zapisy dotyczące zakazu używania wulgaryzmów i treści nieodpowiednich, z możliwością nałożenia kar umownych. W przypadku „Back to School” wybór wykonawcy został poddany weryfikacji, a artysta został zobowiązany do nieużywania wulgaryzmów. Z powodu ich użycia nałożono kary umowne. Tabela z zestawieniem agencji, wydarzeń i kwot wynagrodzeń została przekazana radnemu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6626,7 +6613,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "oborski-jaroslaw-interpelacja-nr-1035",
-"updated": "2026-12-20T09:19:59",
+"updated": "2027-01-02T10:12:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48317/0/Interpelacja+1035.pdf/a794de12-5cdc-4d78-3476-006a28255738?t=1789390858174",
 "pdf_pismo_nazwa": "Interpelacja+1035.pdf",
@@ -6641,16 +6628,38 @@
 "ocr_odpowiedz_engine": "tesseract",
 "ocr_odpowiedz_quality": 0.76,
 "tresc_odpowiedzi": "ul. Powstańców Śląskich 70, 01-381 Warszawa, tel. 22 443 75 55, faks 22 325 40 01\r\nbemowo.sekretariatQum.warszawa.pl, um.warszawa.pl, bemowo.um.warszawa.pl\r\n\r\nżę Zastępca Burmistrza Dzielnicy Bemowo Miasta Stołecznego Warszawy\r\n\r\nworzawa LR września 2026 r.\r\n\r\nWEW/10168/2026/UD-WND-C\r\n\r\n— = Pan\r\nWY o Jarosław Oborski\r\nURZĄD MIASTASTOLECZNEGO WARSZA Owonaui ( O Lomyku\r\n\r\nURZAzIAŁ OBSŁUGI RADY Radny Dzielnicy Bemowo\r\n\r\nth DZIELNICY BEMOÓW.\r\n\r\nWpłynęło\r\n\r\nPRZEWODNICZĄCY RADY m.st. Warszawy\r\n\r\n2026 -09- 28 | -2- DŹIELNIYY BEMOWOMISST WARSZAWA pośrednictwem\r\n\r\nPrzewodniczącego\r\n\r\nRady Dzielnicy Bemowo m.st. Warszawy\r\n\r\nJarosław Dąbrowgki\r\n\r\nA 12\r\nDotyczy: interpelacji nr 1035 2026 | |\r\n\r\n\" nR U ul,\r\n\r\nw odpowiedzi na interpelację nr 1035 w sprawie Fortu Chrzanów, infor\r\n2024 r. do Biura Architektury i Planowania Przestrzennego Urzędu m. st! Warszawy wpłynął wniosek\r\nMAK DOM HOLDING S.A. o pozwolenie na przebudowę, rozbudowę i/zmianę sposobu użytkowania\r\nbudynku koszar na Hotel - „Centrum Konferencyjno-Rekreacyjne Fort Chrzanów”, złożony z dwóch\r\n\r\nję, że w dniu 26 czerwca\r\n\r\nczęści pobytowych, części rekreacyjnej, gastronomicznej, konferencyjnej i dydaktycznej, wraz z\r\ntowarzysząca infrastrukturą, którą stanowią: drogi dojazdowe, parkingi, garaż podziemny, ścieżka\r\ndydaktyczna, mała architektura, urządzenie terenu, podziemne instalacje sanitarne i elektryczne,\r\nusytuowany na terenie działki nr ewid. 9/9 z obrębu 6-13-10 w Dzielnicy Bemowo m.st. Warszawy\r\nprzy ul. Kopalnianej. Przedmiotowy wniosek został uzupełniony w dniu 7 lipca 2024 r.\r\n\r\nPostanowieniem nr 444/AM/BEM/PA/2024 z dnia 21 sierpnia 2024 r. Prezydent Miasta Stołecznego\r\nWarszawy nałożył na inwestora obowiązek usunięcia braków/nieprawidłowości w przedłożonym do\r\nzatwierdzenia projekcie budowlanym. W związku z obszernym zakresem wymaganych uzupełnień,\r\nPrezydent Miasta Stołecznego Warszawy postanowieniem Nr 533/AM/BEM/PA/2024 z dnia 14\r\npaździernika 2024 r. zawiesił przedmiotowe postępowania na wniosek inwestora z dnia 10 października\r\n2024 r. W dniu 4 sierpnia 2026 r. Inwestor złożył pismo o wycofanie procedowanego wniosku o\r\npozwolenie na budowę bez podania przyczyny swojej decyzji. W odpowiedzi na powyższe Prezydent\r\nMiasta Stołecznego Warszawy decyzją Nr 146/AM/BEM/PA/2026/U z dnia 11 sierpnia 2026 r.\r\numorzył ww. postępowania.\r\n\r\nJednocześnie wyjaśniam, że 22 lipca 2015 r. została wydana decyzja nr 716/0Ś/2015 znak: OŚ-IV-Ul-\r\nSPA-76242-167-10 o środowiskowych uwarunkowaniach dla przedsięwzięcia polegającego na\r\nbudowie zespołu zabudowy usługowej na terenie o powierzchni nie mniejszej niż 2 ha oraz parkingu dla\r\nnie mniej niż 300 samochodów osobowych w ramach inwestycji polegającej na budowie centrum\r\nkonferencyjno-rekreacyjnego Fort Chrzanów w Warszawie - Bemowo, zlokalizowanego na działce ew.\r\nnr 9/5 obręb 6-13-10, położonego przy ul. Kopalnianej w Dzielnicy Bemowo m.st. Warszawy.\r\n\n\nZgodnie z art. 72 ust. 4 ustawy ooś! złożenie wniosku o pozwolenie na budowę może nastąpić w\r\nterminie 10 lat od dnia, w którym decyzja o środowiskowych uwarunkowaniach stała się ostateczna, o\r\nile strona, która złożyła wniosek o wydanie decyzji o środowiskowych uwarunkowaniach otrzymała,\r\nprzed upływem terminu, o którym mowa w ust. 3 tj. przed upływem 6 lat od dnia, w którym decyzja o\r\nśrodowiskowych uwarunkowaniach stała się ostateczna, od organu, który wydał decyzję\r\n\r\no środowiskowych uwarunkowaniach w pierwszej instancji, stanowisko, że aktualne są warunki\r\nrealizacji przedsięwzięcia określone w decyzji o środowiskowych uwarunkowaniach lub postanowieniu,\r\no którym mowa w art. 90 ust. 1, jeżeli było wydane. Zajęcie stanowiska następuje na wniosek\r\nuwzględniający informacje na temat stanu środowiska i możliwości realizacji warunków wynikających z\r\ndecyzji o środowiskowych uwarunkowaniach lub postanowienia, o którym mowa w art. 90 ust. 1, jeżeli\r\nbyło wydane. Wniosek, o którym mowa w zdaniu drugim, składa się do organu nie wcześniej niż po\r\nupływie 5 lat od dnia, w którym decyzja o środowiskowych uwarunkowaniach stała się ostateczna.\r\n\r\nWw. decyzja stała się ostateczna 1 września 2015 r., a zatem termin na otrzymanie stanowiska, na\r\npodstawie przepisu art. 72 ust. 4 ustawy ooś, upłynął przed 1 września 2021 r. W tym terminie\r\ninwestor nie uzyskał postanowienia, że aktualne są warunki realizacji przedsięwzięcia określone w\r\ndecyzji.\r\n\r\nWobec powyższego, decyzja nie może już stanowić załącznika do wniosku o pozwolenie na budowę\r\nskładanego po 1 września 2021 r. W przypadku chęci realizacji przedsięwzięcia mogącego znacząco\r\noddziaływać na środowisko należy wystąpić z wnioskiem o wydanie dla niego nowej decyzji o\r\nśrodowiskowych uwarunkowaniach.\r\n\r\nPonadto informuję, że umowa o oddanie gruntu w użytkowanie wieczyste nie precyzuje, co należy\r\nrozumieć przez pojęcie „renowacji terenów fortecznych”.\r\n\r\nJednocześnie informuję, że w celu analizy podstaw o ewentualne ponowne wystąpienie o rozwiązanie\r\numowy użytkowania wieczystego, zostanie wystosowane pismo do użytkownika wieczystego w celu\r\nustalenia przyczyn zwłoki w uzyskaniu pozwolenia na budowę.\r\n\r\nOsoba do kontaktu: Magdalena Gajger, m.gajgerQum.warszawa.pl, telefon 22 443 77 65, adres do\r\nkorespondencji: ul. Powstańców Śląskich 70, 01-381 Warszawa, ePUAP:\r\n/UMSTWarszawa/SkrytkaESP, ADE: AE:PL-79408-50689-FDSVF-21.\r\n\r\n1 Ustawa z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale\r\nspołeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz.U. z 2026 r.,\r\npoz. 670, ze zm.)\r\n\r\n2/2",
-"lok_wzmianki": [],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki": [
+{
+"rodzaj": "obiekt",
+"ulica": "Chrzanowska",
+"numer": "1",
+"nazwa": "Fort Chrzanów"
+}
+],
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6bf14909efd1",
-"lokalizacje": [],
+"lokalizacje": [
+{
+"nazwa": "Chrzanowska 1",
+"lat": 52.218029,
+"lon": 20.897667,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
+}
+],
 "lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "brak",
+"lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
-"msi": [],
-"obszary": []
+"msi": [
+"Bemowo"
+],
+"obszary": [
+"Bemowo"
+],
+"podsumowanie_pismo": "Radny zwraca się do Zarządu Dzielnicy Bemowo z prośbą o ponowne przyjrzenie się sprawie Fortu Chrzanów i możliwości jego odzyskania przez m.st. Warszawa. Pyta, dlaczego inwestor wycofał wniosek o pozwolenie na budowę, czy wycofanie wniosku powoduje utratę możliwości wykorzystania decyzji środowiskowej z 2015 roku oraz czy konieczne będzie ponowne przeprowadzenie procedury środowiskowej. Interesuje go także, czy Miasto nadal monitoruje wykonywanie zobowiązań wynikających z umowy użytkowania wieczystego i jakie obowiązki dotyczące renowacji, zagospodarowania i udostępnienia Fortu wynikają obecnie z tej umowy.",
+"podsumowanie_odpowiedz": "Urząd wyjaśnia, że decyzja środowiskowa z 2015 roku utraciła ważność z uwagi na brak stanowiska o aktualności warunków realizacji przedsięwzięcia przed upływem terminu. W związku z tym konieczne będzie wystąpienie o nową decyzję środowiskową w przypadku chęci realizacji inwestycji. Urząd planuje wystąpić do użytkownika wieczystego z pismem w celu ustalenia przyczyn zwłoki w uzyskaniu pozwolenia na budowę.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -5977,7 +5977,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-04",
 "slug": "kurzynska-magdalena-interpelacja-nr-614",
-"updated": "2026-12-20T09:21:56",
+"updated": "2027-01-02T10:11:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-09-10_614.pdf/dc1bcbab-ca6f-01f5-f656-cfca87ea5374?t=1790165957474",
 "pdf_pismo_nazwa": "2026-09-10_614.pdf",
@@ -5995,50 +5995,47 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Plac Czerwca 1976 roku",
-"numer": "1"
+"ulica": "Królowej Bony",
+"numer": "02"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa z Oddziałami Integracyjnymi nr 2 im. Jana Pawła II"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Urząd Miasta Stołecznego Warszawy"
+"ulica": "Królowej Bony",
+"numer": "02",
+"nazwa": "Szkoła Podstawowa nr 2"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "43353844c91d",
 "lokalizacje": [
+{
+"nazwa": "Królowej Bony 02",
+"lat": 52.19926,
+"lon": 20.866383,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
+},
 {
 "nazwa": "Szkoła Podstawowa z Oddziałami Integracyjnymi nr 2 im. Jana Pawła II",
 "lat": 52.200841,
 "lon": 20.86897,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Urząd Miasta Stołecznego Warszawy",
-"lat": 52.243149,
-"lon": 21.000903,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [
-"pominięty adres (nagłówek/urząd): Plac Czerwca 1976 roku 1"
-],
+"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Śródmieście",
 "Ursus"
 ],
 "obszary": [
-"Śródmieście",
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o możliwość wymiany wiaty przystankowej na przystanku Królowej Bony 02, wskazując na zły stan techniczny i niski komfort użytkowania. Pyta, czy planowana jest wymiana, czy przeprowadzano kontrole techniczne oraz czy uwzględniono ją w planach inwestycyjnych.",
+"podsumowanie_odpowiedz": "Zarząd Transportu Miejskiego informuje, że kontrole stanu technicznego wiaty oraz jej naprawy są wykonywane na bieżąco. ZTM przeanalizuje możliwość wymiany, jednak nie może zadeklarować realizacji ani wskazać konkretnego terminu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6050,7 +6047,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-01",
 "slug": "kurzynska-magdalena-interpelacja-nr-613",
-"updated": "2026-12-20T09:22:13",
+"updated": "2027-01-02T10:11:40+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-09-10_613.pdf/918bb10e-61c2-6890-a6b6-340deb5341af?t=1790165959612",
 "pdf_pismo_nazwa": "2026-09-10_613.pdf",
@@ -6067,22 +6064,25 @@
 "tresc_odpowiedzi": "Płac Czerwca 1976 r. nr 1, 02-495 Warszawa, teł. 22 443 60 60, faks 22 4436011\r\nursus.sekretariatQum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nBurmistrz Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 12 listopada 2026 r.\r\nUD-XI-WOR.0003.64.2026\r\n\r\nPani\r\n\r\nMagdalena Kurzyńska\r\n\r\nRadna Dzielnicy Ursus\r\n\r\nmiasta stołecznego Warszawy\r\n\r\nA\r\n: ża pośrednictwem\r\nWZ ASX4A Pana\r\n46.0420 (-.1.) Dariusza Pastora\r\na Przewodniczącego Rady\r\n/ Dzielnicy Ursus\r\n\r\nmiasta stołecznego Warszawy\r\nW sprawie: dalszych planów dotyczących przebudowy przystanku kolejowego Warszawa Gołąbki.\r\n\r\nW załączeniu przekazuję odpowiedź PKP Polskie Linie kolejowe w sprawie interpelacji 613 z dnia 10\r\n\r\nwrześnia 2026 roku dotyczącej dalszych planów dotyczących przebudowy przystanku kolejowego\r\nWarszawa Gołąbki.\r\n\r\nOsoba do kontaktu: Marcin Grzęda tel. 22 443-61-96, e-mail: ext.mgrzedaQum.warszawa.pl, ADE: AE:\r\nPL- 46930-24837-AITDA-15, ePUAP: / UMSTWarszawa/SkrytkaESP, adres do korespondencji w\r\nformie papierowej: Plac Czerwca 1976 roku 1, 02-495 Warszawa.\r\n\r\nBUŃMISE+ ,\r\nDZIELNICY URGUS =p\r\n\r\nZałączniki:\r\n1. Pismo IES15.0292.86.2026.8\r\n\r\nDo wiadomości:\r\n1. Pani Magdalena Kurzyńska Radna Dzielnicy Ursus\r\n\n\nPKP Polskie Linie Kolejowe S.A. FU 4\r\n\r\nZakład Linii Kolejowych w Warszawie\r\nDział ds, Inwestycji PKP POLSKIE LINIE KOLEJOWE $.A.\r\n\r\nul. Chodakowska 50, 03-816 Warszawa\r\ntel. + 48 22 473 33 54\r\nmarek.pilaszekQplk-sa.pl\r\niz.warszawaQ)plk-sa.pl\r\n\r\nwww.plk-sa.pl\r\n\r\nWarszawa 29.06.2026 r.\r\nNr pisma IZ01IN.2161.11.2026.MP. UNP: i201-26-821235\r\n\r\nDotyczy: odstąpienie od realizacji inwestycji pn. :* Budowa peronów i przejścia pod torami z pochylniami na p.o. W-wa\r\nGałąbki na ik nr 3”.\r\n\r\nBurmistrz Dzieinicy Ursus\r\nMiasta Stołecznego Warszawy Inwestycji\r\nPlac Czerwca 1976 r., 02-495 Warszawa\r\n\r\nPKP Polskie Linie Kolejowe S.A. Zakład Linii Kolejowych w Warszawie w odpowiedzi na pismo\r\nnr UD-XI-WOR.0003.139.2026.MOC z dnia 03.06.2026 r. w sprawie udzielenia odpowiedzi na\r\ninterpelację nr 566 Radnego Dzielnicy Ursus m. st. Warszawy Pana Roberta Faliszewskiego\r\ndotyczącą odstąpienia od realizacji inwestycji: Budowa peronów i przejścia pod torami na p.o.\r\nWarszawa Gołąbki na Ik nr 3, informuje:\r\n\r\n- z informacji uzyskanych z PKP PLK Centrum Realizacji Inwestycji Region Centralny wynika że\r\nogłoszone postępowanie o udzielenie zamówienia publicznego w trybie przetargu\r\nnieograniczonego dotyczące przedmiotowego zadania, w związku ze złożeniem ofert\r\nprzekraczających kwotę jaką Zamawiający zamierzał przeznaczyć na sfinansowanie tego\r\nzamówienia oraz w związku z brakiem akceptacji przez MI Programu Inwestycyjnego, zostało\r\nunieważnione i według posiadanych informacji w dotychczas planowanym kształcie i terminach\r\nprzedmiotowa inwestycja nie będzie realizowana;\r\n\r\n- w kwestii opracowania nowego harmonogramu realizacji przedsięwzięcia przebudowy\r\nstacji/przystanku Warszawa Gołąbki, Biuro Strategii poinformowało, że obecnie nie zostały\r\nzabezpieczone niezbędne środki finansowe na przedmiotowe zadanie inwestycyjne, w związku\r\nz czym nie możemy wskazać harmonogramu oraz terminu realizacji przebudowy stacji Warszawa\r\nGołąbki;\r\n\r\n- w pytaniu dotyczącym dałszych planów realizacji inwestycji informujemy, że obecnie\r\nanalizowane są scenariusze inwestycyjne w zakresie przebudowy infrastruktury pasażerskiej na\r\nstacjj Warszawa Gołąbki. Nie możemy wykluczyć, że przebudowa będzie obejmować\r\nmodernizację kładki dla pieszych wraz z windami.\r\n\r\nZakład Linii Kolejowych w Warszawie w najbliższych planach na utrzymanie i modernizację\r\ninfrastruktury pasażerskiej na p.o. W-wa Gołąbki również nie ma zapewnionych środków\r\nfinansowania.\r\n\r\nPodpisane przez: Piotr Sawczuk\r\nZastępca Dyrektora\r\nData: 2026.06.29 10:16:18 CEST\r\n\r\nOpracował:\r\nMarek Pilaszek\r\ntel: 606 833 397\r\n\r\nSpółka wpisana do rejestru przedsiębiorców prowadzonego przez Sąd Rejonowy dła m.st. Warszawy w Warszawie\r\nXIV Wydział Gospodarczy Krajowego Rejestru Sądowego pod numerem KRS 0000037568, NIP: 113-23-16-427,\r\nREGON: 017319027. Wysokość kapitału zakładowego w całości wpłaconego: 38 481 109 000,00 zł",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Plac Czerwca 1976 roku",
-"numer": "1"
+"rodzaj": "obiekt",
+"ulica": "Gołąbki",
+"nazwa": "Warszawa Gołąbki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "ef73e9c859ff",
 "lokalizacje": [],
 "lokalizacja_problemy": [
-"pominięty adres (nagłówek/urząd): Plac Czerwca 1976 roku 1"
+"nieznany obiekt: Warszawa Gołąbki"
 ],
 "dzielnice_tekst": [],
 "lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
 "msi": [],
-"obszary": []
+"obszary": [],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o aktualne plany przebudowy przystanku kolejowego Warszawa Gołąbki, w tym harmonogram działań, możliwość ogłoszenia nowego postępowania przetargowego, zakres inwestycji oraz priorytetowe elementy modernizacji.",
+"podsumowanie_odpowiedz": "Urząd przekazuje odpowiedź PKP Polskie Linie Kolejowe S.A., która informuje, że unieważnione postępowanie nie będzie realizowane w dotychczasowym kształcie. Spółka nie posiada zabezpieczonych środków finansowych na inwestycję, dlatego nie określono nowego harmonogramu ani terminu. Analizowane są scenariusze modernizacji, w tym ewentualna modernizacja kładki z windami.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6094,7 +6094,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "kurzynska-magdalena-interpelacja-nr-612",
-"updated": "2026-12-20T09:22:26",
+"updated": "2027-01-02T10:11:45+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-09-10_612.pdf/82e10d98-4fad-b53f-304f-7dfee7114897?t=1790165959381",
 "pdf_pismo_nazwa": "2026-09-10_612.pdf",
@@ -6117,9 +6117,14 @@
 {
 "rodzaj": "ulica",
 "ulica": "Konotopska"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Orłów Piastowskich",
+"ulica2": "Czerwona Droga"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "55b1126b696a",
 "lokalizacje": [
 {
@@ -6127,14 +6132,21 @@
 "lat": 52.20108,
 "lon": 20.867981,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Konotopska",
 "lat": 52.206902,
 "lon": 20.867316,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Orłów Piastowskich / Czerwona Droga",
+"lat": 52.20202,
+"lon": 20.868414,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6146,7 +6158,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o uwzględnienie ulic Orłów Piastowskich i Konotopskiej w programie „Działamy w dzielnicach” ze względu na zły stan nawierzchni z płyt betonowych, generujący hałas i nierówności. Prosi o informację, czy ulice te zostały przeanalizowane pod kątem realizacji w programie, znajdują się na liście zadań priorytetowych oraz o przewidywany harmonogram i zakres ewentualnych prac.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że nie wpłynęły dotychczas wytyczne dotyczące zasad realizacji programu „Działamy w dzielnicach”. Wytypowanie ulic będzie możliwe po poznaniu jego założeń. Obecnie nie planuje się budowy ani przebudowy wskazanych ulic z uwagi na brak zabezpieczonych środków finansowych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6158,7 +6173,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "kurzynska-magdalena-interpelacja-nr-611",
-"updated": "2026-12-20T09:22:34",
+"updated": "2027-01-02T10:11:50+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-09-10_611.pdf/49876298-deed-d9dc-4e04-62bfcd45112e?t=1790165958953",
 "pdf_pismo_nazwa": "2026-09-10_611.pdf",
@@ -6171,10 +6186,23 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Kazimierza Gierdziejewskiego"
+"ulica": "Gierdziejewskiego"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Gierdziejewskiego",
+"ulica2": "ulica nieokreślona w piśmie"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Ursus"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Bemowo"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "cda03c067e64",
 "lokalizacje": [
 {
@@ -6182,11 +6210,14 @@
 "lat": 52.206273,
 "lon": 20.869778,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Ursus",
+"Bemowo"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -6196,7 +6227,10 @@
 "obszary": [
 "Bemowo",
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radna pyta o działania zmierzające do uregulowania własności i zarządzania wiaduktem drogowym w ciągu ul. Gierdziejewskiego, kluczowego połączenia między dzielnicami Ursus i Bemowo. Zauważa pogarszający się stan techniczny obiektu i brak jednoznacznego podmiotu odpowiedzialnego za utrzymanie, częściowo zlokalizowanego poza granicami m.st. Warszawy.",
+"podsumowanie_odpowiedz": "Urząd nie udzielił odpowiedzi na interpelację.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6208,7 +6242,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "grupa-radnych-interpelacja-nr-610",
-"updated": "2026-12-20T09:22:43",
+"updated": "2027-01-02T10:11:57+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-09-10_610.pdf/0d5930c9-a8b9-ce87-a171-f37aec270694?t=1790165958732",
 "pdf_pismo_nazwa": "2026-09-10_610.pdf",
@@ -6225,19 +6259,20 @@
 "tresc_odpowiedzi": "doc\r\ne Zastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\n\r\nPlac Czerwca 1976 r. nr 1, 02-495 Warszawa, tel. 22 443 60 60, faks 22 443 6011\r\nursus.sekretariatQum.warszawo.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nWarszawa, 24.09.2026 r.\r\nZnak sprawy: UD-XI-WOR.0003.60.2026\r\n\r\nPan\r\n\r\nAdam Chmielewski\r\nPan\r\n\r\nDariusz Kraśniewicz\r\nRadni Dzielnicy Ursus\r\n\r\n25 o CZE m.st. Warszawy\r\n\r\nds2/%6 (A za pośrednictwem\r\n© Pana\r\nDariusza Pastora\r\nPrzewodniczącego Rady\r\nDzielnicy Ursus miasta stołecznego Warszawy\r\n\r\nDotyczy: Interpelacji nr 610 w sprawie naprawy nawierzchni boiska piłkarskiego przy placu zabaw\r\nHasanka.\r\n\r\nŚRsuowu. Gw WŁ Kodu,\r\n\r\nW odpowiedzi na interpelację informuję, że w wyniku licznych zgłoszeń mieszkańców, Urząd Dzielnicy\r\nUrsus m.st. Warszawy od dłuższego czasu procedował sprawę remontu terenu Centrum Lokalnego\r\nNiedźwiadek. Z uwagi na stosunkowo niewielki zakres prac, przez dłuższy czas nie udawało się\r\npozyskać ofert na wysłane zapytania dotyczące napraw infrastruktury.\r\n\r\nNiemniej w dniu 22.09.2026r. podpisana została umowa na realizację prac naprawczych\r\ninfrastruktury sportowej mieszczącej się w Centrum Lokalnym Niedźwiadek przy ul. Orląt Lwowskich\r\n1 w Warszawie. Przewidywany termin zakończenia prac to 30.10.2026r.\r\n\r\nOsoba do kontaktu: Joanna Szewczuk, jszewczukQ©um.warszawa.pl, telefon: 22 443 61 76\r\n\r\nZ poj w OWĄ SZSCYW lu\r\n\r\nZASTĘPCĄ BURMI\r\nDZIELNICY URSUS MST, WARSZAWY\r\n\r\nAneta Wachnicka",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Zabawna"
+"rodzaj": "obiekt",
+"ulica": "Hasanki",
+"nazwa": "boisko piłkarskie przy placu zabaw Hasanki"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "9ea496f1581e",
 "lokalizacje": [
 {
-"nazwa": "Zabawna",
-"lat": 52.166236,
-"lon": 21.212957,
+"nazwa": "Sasanki",
+"lat": 52.18245,
+"lon": 20.982624,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6245,11 +6280,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Wawer"
+"Włochy"
 ],
 "obszary": [
-"Wawer"
-]
+"Włochy"
+],
+"podsumowanie_pismo": "Radni dzielnicy wnoszą o przeprowadzenie naprawy licznych ubytków nawierzchni boiska piłkarskiego przy placu zabaw Hasanka, w tym odklejających się i wypadających linii boiska, co zagraża bezpieczeństwu użytkowników.",
+"podsumowanie_odpowiedz": "Urząd dzielnicy informuje, że podpisano umowę na remont infrastruktury sportowej w Centrum Lokalnym Niedźwiadek, obejmujący również naprawę boiska. Prace mają zakończyć się do 30.10.2026 r.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6261,7 +6299,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-01",
 "slug": "grupa-radnych-interpelacja-nr-609",
-"updated": "2026-12-20T09:23:21",
+"updated": "2027-01-02T10:12:03+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-09-10_609.pdf/3bd0c721-1e19-9ca6-e086-f17bafc2e5e2?t=1790165958538",
 "pdf_pismo_nazwa": "2026-09-10_609.pdf",
@@ -6283,10 +6321,10 @@
 },
 {
 "rodzaj": "ulica",
-"ulica": "Władysława Jagiełły"
+"ulica": "Jagiełły"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "7ecffe4d1975",
 "lokalizacje": [
 {
@@ -6294,14 +6332,14 @@
 "lat": 52.19661,
 "lon": 20.866366,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Władysława Jagiełły",
 "lat": 52.197879,
 "lon": 20.878127,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6313,7 +6351,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radni Dzielnicy Ursus wnoszą o zapoznanie się z terminem oraz projektem przebudowy ulicy Warszawskiej i Jagiełły, a także z projektem zmiany organizacji ruchu na czas inwestycji. Wnioskują o przedstawienie dokumentów, których nie otrzymali pomimo wcześniejszych interpelacji z marca i kwietnia 2026 roku.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że trwają prace przygotowawcze do przebudowy, w tym opracowanie projektu budowlanego. Realizacja robót planowana jest na 2027 rok ze względu na konieczność przeprowadzenia postępowania przetargowego i uzależnienie prac od warunków atmosferycznych. Dołączono zatwierdzony projekt organizacji ruchu.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6351,7 +6392,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-24",
 "slug": "puchalski-grzegorz-interpelacja-nr-607",
-"updated": "2026-12-20T09:18:34",
+"updated": "2027-01-02T10:11:11+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-09-10_607.pdf/28e2d572-d120-fc9f-7b9a-72f572e1c503?t=1790165958109",
 "pdf_pismo_nazwa": "2026-09-10_607.pdf",
@@ -6368,19 +6409,32 @@
 "tresc_odpowiedzi": ".\r\n\r\nZastępca Burmistrza Dzielnicy Ursus Miasta Stołecznego Warszawy\r\nj Plac Czerwca 1976 r. nr 1, 02-495 Warszawa, tel. 22 443 60 60, faks 22 443 60 11\r\nursus.sekretariatQOum.warszawa.pl, um.warszawa.pl, ursus.um.warszawa.pl\r\n\r\nWarszawa,21 wrzesień 2026 r.\r\n\r\nZnak sprawy: UD-XI-WOR.0003.57.2026\r\n\r\nPan\r\n\r\nGrzegorz Puchalski\r\n\r\nRadny Dzielnicy Ursus\r\n\r\nmiasta stołecznego Warszawy\r\n\r\nza pośrednictwem\r\n\r\n7 | Pana\r\nDariusza Pastora\r\nPrzewodniczącego Rady\r\nDzielnicy Ursus miasta stołecznego\r\nWarszawy\r\n\r\nW sprawie: interpelacji nr 607 dotyczącej naprawy nawierzchni ul. Mariana Keniga\r\n\r\nSzanowny Panie Radny,\r\n\r\nW odpowiedzi na interpelację nr 607 z dnia 10 września 2026 r. dotyczącą naprawy nawierzchni\r\nasfaltowej ul. Mariana Keniga informuję, że 15 września 2026 r. Urząd Dzielnicy Ursus m.st. Warszawy\r\nzlecił uzupełnienie ubytków w ul. Keniga w ramach bieżącego utrzymania dróg gminnych i\r\nwewnętrznych.\r\n\r\nUbytki stwarzające zagrożenie dla bezpieczeństwa ruchu kołowego zostały usunięte tego samego dnia.\r\n\r\nOsoba do kontaktu: Sławomir Cesarek, scesarekQum.warszawa.pl, telefon: 22 443 61 68, ePUAP:\r\n/UMSTWarszawa/SkrytkaESP, ADE Urzędu m. st. Warszawy: AE:PL-79408-50689-FDSVF-21\r\nadres do korespondencji: Plac Czerwca 1976 r. nr 1, 02-495 Warszawa\r\n\r\nZASTĘPCA BUJMISTRZA\r\nDZIELNICY URSUS M | WARSZAWY\r\n\r\nwandpwska\r\n\r\nDo wiadomości:\r\n1. WOR",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Mariana Keniga"
+"rodzaj": "adres",
+"ulica": "Marian Keniga",
+"numer": "7"
+},
+{
+"rodzaj": "adres",
+"ulica": "Marian Keniga",
+"numer": "9"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "63a788f8b6e3",
 "lokalizacje": [
 {
-"nazwa": "Mariana Keniga",
-"lat": 52.194403,
-"lon": 20.867753,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Mariana Keniga 7",
+"lat": 52.194724,
+"lon": 20.867151,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Mariana Keniga 9",
+"lat": 52.194663,
+"lon": 20.866289,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6392,7 +6446,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy zwraca się z prośbą o pilne zlecenie naprawy nawierzchni asfaltowej na ul. Mariana Keniga w Warszawie, wskazując na uszkodzone odcinki przy przystanku autobusowym i dojazdu do żłobka, które stanowią zagrożenie dla ruchu i pojazdów.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy poinformował, że 15 września 2026 r. zlecono uzupełnienie ubytków w ramach utrzymania dróg gminnych, a zagrożenia dla bezpieczeństwa ruchu zostały usunięte tego samego dnia.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -6404,7 +6461,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "mucha-marek-interpelacja-nr-606",
-"updated": "2026-12-20T09:20:10",
+"updated": "2027-01-02T10:11:15+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/91432836/2026-09-10_606.pdf/35c51d39-a117-9aa6-1216-e4548c876115?t=1790165957930",
 "pdf_pismo_nazwa": "2026-09-10_606.pdf",
@@ -6423,9 +6480,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Zagłoby"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Ursus"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "83f87fbf5f5b",
 "lokalizacje": [
 {
@@ -6433,11 +6494,13 @@
 "lat": 52.193637,
 "lon": 20.867045,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Ursus"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -6445,7 +6508,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Ursus pyta o uporządkowanie, naprawę i trwałe zamocowanie stołu do tenisa stołowego na pasażu przy ul. Zagłoby, który uległ uszkodzeniu wskutek wielokrotnego przemieszczania i niewłaściwego użytkowania. Wnioskuje o przywrócenie go do stanu technicznego, wyznaczenie docelowego miejsca oraz trwałe przymocowanie do podłoża.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Ursus informuje, że przeprowadzona wizja lokalna wykazała brak możliwości naprawy stołu. Planowany jest zakup nowego stołu do tenisa stołowego po uzyskaniu dodatkowych środków w budżecie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -6561,7 +6627,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "kurzynska-magdalena-zapytanie-nr-199",
-"updated": "2026-12-20T09:21:14",
+"updated": "2027-01-02T10:11:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-10_199.pdf/f53ece12-89ec-fdcd-23b2-7f724cdfb133?t=1790166068639",
 "pdf_pismo_nazwa": "Z-2026-09-10_199.pdf",
@@ -6579,10 +6645,12 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Plac Czerwca 1976",
+"numer": "1",
 "nazwa": "Urząd Dzielnicy Ursus"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e097b49737eb",
 "lokalizacje": [
 {
@@ -6590,7 +6658,7 @@
 "lat": 52.200787,
 "lon": 20.893542,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6602,7 +6670,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o możliwość montażu ogólnodostępnych stacji ładowania pojazdów elektrycznych na parkingu przy Urzędzie Dzielnicy Ursus, uzasadniając to wzrostem liczby samochodów elektrycznych i potrzebą rozwoju infrastruktury wspierającej ekologiczny transport.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy informuje, że trwają prace nad kompleksową przebudową układu drogowego i parkingu przy Urzędzie Dzielnicy, co sprawia, że inwestowanie w stacje ładowania jest obecnie niecelowe. Dodatkowo w budżecie Dzielnicy nie przewidziano środków na ten cel.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -6614,7 +6685,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "kurzynska-magdalena-zapytanie-nr-198",
-"updated": "2026-12-20T09:21:31",
+"updated": "2027-01-02T10:11:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-10_198.pdf/21b3172b-b080-9fea-a945-c85813fed130?t=1790166068397",
 "pdf_pismo_nazwa": "Z-2026-09-10_198.pdf",
@@ -6632,14 +6703,18 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Henryka I Brodatego"
+"ulica": "Henryka Brodatego"
 },
 {
 "rodzaj": "ulica",
 "ulica": "Królowej Bony"
+},
+{
+"rodzaj": "obiekt",
+"nazwa": "Kanał Konotopa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "098e79d795b6",
 "lokalizacje": [
 {
@@ -6647,17 +6722,19 @@
 "lat": 52.198709,
 "lon": 20.856271,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Królowej Bony",
 "lat": 52.198905,
 "lon": 20.859426,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Kanał Konotopa"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -6666,7 +6743,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radna pyta o termin i zakres przebudowy ul. Henryka Brodatego na odcinku od Kanału Konotopa do ul. Królowej Bony, w tym podmiot odpowiedzialny za realizację, etap uzgodnień oraz przewidywany termin rozpoczęcia i zakończenia inwestycji.",
+"podsumowanie_odpowiedz": "Przebudowa przewidziana jest w trybie art. 16 ustawy o drogach publicznych w ramach inwestycji niedrogowych. Realizację powierzono dwóm inwestorom: Kalter Nieruchomości Projekt 17 Sp. z o.o. oraz Marvipol Development S.A. Odcinek od Kanału Konotopa do działki nr 8/10 z obrębu 2-09-04 został zrealizowany. Pozostały odcinek do ul. Królowej Bony ma zostać ukończony do 31.12.2030 r., z zakresem obejmującym jezdnię, chodniki, odwodnienie, oświetlenie i zieleń przyuliczną.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -6678,7 +6758,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-21",
 "slug": "kurzynska-magdalena-zapytanie-nr-197",
-"updated": "2026-12-20T09:21:41",
+"updated": "2027-01-02T10:11:29+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49537/90999411/Z-2026-09-10_197.pdf/61dce7ab-10bf-7042-f243-03d5019df6ef?t=1790166068206",
 "pdf_pismo_nazwa": "Z-2026-09-10_197.pdf",
@@ -6696,11 +6776,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Elżbiety Rakuszanki",
+"ulica": "Rakuszanki",
 "numer": "11"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "e139e28c1d60",
 "lokalizacje": [
 {
@@ -6708,7 +6788,7 @@
 "lat": 52.199162,
 "lon": 20.86967,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -6720,7 +6800,10 @@
 ],
 "obszary": [
 "Ursus"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o podjęcie działań w związku z przewróconym ogrodzeniem na działce przy ul. Rakuszanki 11, które częściowo zalega na chodniku i jezdni, utrudniając ruch pieszych i stwarzając zagrożenie dla bezpieczeństwa ruchu drogowego. Wnioskuje o ustalenie właściciela nieruchomości, zobowiązanie go do uprzątnięcia terenu oraz usunięcia elementów ogrodzenia z pasa drogowego.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy poinformował właściciela terenu o zaistniałej sytuacji i zobowiązał go do pilnego podjęcia działań naprawczych oraz uporządkowania ogrodzenia, aby zapewnić jego właściwy stan techniczny i bezpieczeństwo w sąsiedztwie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
