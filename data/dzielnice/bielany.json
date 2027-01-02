@@ -10803,7 +10803,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-22",
 "slug": "szwed-malgorzata-interpelacja-nr-249",
-"updated": "2026-12-20T12:06:45",
+"updated": "2027-01-02T11:07:14+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+249-2028.pdf/90ef925f-1472-9db9-cb07-f17c3c4c1ea4?t=1783600608307",
 "pdf_pismo_nazwa": "interpelacja+249-2028.pdf",
@@ -10825,11 +10825,25 @@
 "ulica": "Klaudyny"
 },
 {
+"rodzaj": "adres",
+"ulica": "Klaudyny",
+"numer": "32B"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Klaudyny",
+"ulica2": "Podleśna"
+},
+{
 "rodzaj": "ulica",
-"ulica": "Montażowa"
+"ulica": "Rajszewska"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Kiwerskiej"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "4df5f0906a12",
 "lokalizacje": [
 {
@@ -10837,14 +10851,35 @@
 "lat": 52.282204,
 "lon": 20.972377,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Montażowa",
-"lat": 52.19134,
-"lon": 21.179449,
+"nazwa": "Klaudyny 32B",
+"lat": 52.283543,
+"lon": 20.971926,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Klaudyny / Podleśna",
+"lat": 52.285316,
+"lon": 20.970596,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rajszewska",
+"lat": 52.283123,
+"lon": 20.973495,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Kiwerska",
+"lat": 52.283676,
+"lon": 20.969806,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10852,13 +10887,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Bielany",
-"Wawer"
+"Bielany"
 ],
 "obszary": [
-"Bielany",
-"Wawer"
-]
+"Bielany"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o przyczyny nieuwzględnienia decyzji z 2019 roku o likwidacji progu zwalniającego na ul. Klaudyny w planowanym remoncie nawierzchni oraz wnioskuje o odstąpienie od montażu nowego progu na wysokości ul. Klaudyny 32B, proponując utrzymanie stanu obecnego. Radna zwraca także uwagę na konieczność rozważenia w przyszłości montażu dużej wyspy rozdzielającej pasy ruchu jako bezpieczniejszego rozwiązania.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że Biuro Zarządzania Ruchem Drogowym (pełniące funkcję organu zarządzającego ruchem) podtrzymało decyzję o montażu progu zwalniającego w zatwierdzonym projekcie stałej organizacji ruchu z 29 stycznia 2026 roku, uznając to za uzasadnione ze względów bezpieczeństwa. Urząd zobowiązany jest wdrożyć zatwierdzony projekt, a budowa wyspy rozdzielającej wymagałaby poszerzenia jezdni, co jest nieuzasadnione ze względu na istniejące ograniczenia przestrzenne. Zapewnia natomiast bieżącą obserwację wprowadzonych rozwiązań.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -10870,7 +10906,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-12-11",
 "slug": "szwed-malgorzata-interpelacja-nr-248",
-"updated": "2026-12-20T12:06:53",
+"updated": "2027-01-02T11:07:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48561/83064458/interpelacja+248-2028.pdf/d98aaa18-38ae-1b7b-aedf-77dc0fff9d97?t=1783600552459",
 "pdf_pismo_nazwa": "interpelacja+248-2028.pdf",
@@ -10892,11 +10928,11 @@
 "ulica": "Farysa"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Ślepa"
+"rodzaj": "obszar",
+"nazwa": "Młociny"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "67941eef4448",
 "lokalizacje": [
 {
@@ -10904,14 +10940,7 @@
 "lat": 52.305684,
 "lon": 20.93939,
 "precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Ślepa",
-"lat": 52.358353,
-"lon": 20.991388,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -10919,13 +10948,14 @@
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Białołęka",
 "Bielany"
 ],
 "obszary": [
-"Białołęka",
 "Bielany"
-]
+],
+"podsumowanie_pismo": "Radna pyta o przyczyny formalne, techniczne lub prawne, dla których nie zrealizowano dotychczas postulatu mieszkańców dotyczącego zamknięcia ulicy Farysa dla ruchu tranzytowego i nadania jej statusu ulicy „ślepej”, oraz czy takie rozwiązanie jest planowane.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy przekazał interpelację do Zarządu Dróg Miejskich, gdyż skrzyżowanie ul. Pułkowej z ul. Farysa nie znajduje się w jego kompetencjach. Odpowiedź zostanie udzielona po otrzymaniu informacji od ZDM. W miejscowym planie zagospodarowania przestrzennego Młociny III przewidziano połączenie ul. Farysa z drogą publiczną klasy głównej ruchu przyspieszonego – ul. Pułkową.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

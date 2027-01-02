@@ -24149,7 +24149,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-13",
 "slug": "klimiuk-wiktor-interpelacja-nr-1288",
-"updated": "2026-12-20T11:58:28",
+"updated": "2027-01-02T11:06:20+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1288-interpelacja-skan.pdf/a085491c-a8f1-2437-29f8-d2476a470a69?t=1784638661907",
 "pdf_pismo_nazwa": "1288-interpelacja-skan.pdf",
@@ -24170,19 +24170,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
+"ulica": "Portu Żerańskiego",
+"numer": "5"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "61cb068e0f01",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Żerańska",
+"lat": 52.303045,
+"lon": 20.988289,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -24194,7 +24194,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o przewidziane rozwiązania obsługi komunikacyjnej, kołowej i pieszej dla planowanej inwestycji w Porcie Żerańskim oraz o podmiot ponoszący koszty tych rozwiązań.",
+"podsumowanie_odpowiedz": "Biuro Architektury i Planowania Przestrzennego informuje, że masterplan dla Portu Żerańskiego przewiduje m.in. modernizację ulicy Elektronowej, budowę łączników drogowych, ciągów pieszych i rowerowych oraz dwóch kładek. Koszty realizacji będą doprecyzowane na etapie inwestycji i zabezpieczone umowami przez zarządców dróg.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -24322,7 +24325,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-07-30",
 "slug": "klimiuk-wiktor-interpelacja-nr-1284",
-"updated": "2026-12-20T11:58:51",
+"updated": "2027-01-02T11:06:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48439/647969/1284-interpelacja-skan-DANE.pdf/771211ed-9fd1-4a3c-00ac-42da6fbe5662?t=1784638656954",
 "pdf_pismo_nazwa": "1284-interpelacja-skan-DANE.pdf",
@@ -24339,30 +24342,19 @@
 "lok_wzmianki": [
 {
 "rodzaj": "adres",
-"ulica": "Modlińska",
-"numer": "197"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Emilii Plater"
+"ulica": "Portu Żerańskiego",
+"numer": "1"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "58b906d39f60",
 "lokalizacje": [
 {
-"nazwa": "Modlińska 197",
-"lat": 52.321046,
-"lon": 20.970499,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Emilii Plater",
-"lat": 52.230107,
-"lon": 21.004725,
+"nazwa": "Żerańska",
+"lat": 52.303045,
+"lon": 20.988289,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -24374,7 +24366,10 @@
 ],
 "obszary": [
 "Białołęka"
-]
+],
+"podsumowanie_pismo": "Radny pyta o aktualność informacji o własności terenów w Porcie Żerańskim oraz ich zgodność z planami inwestycyjnymi, wskazując, że część terenu nie należy do Miasta Warszawa.",
+"podsumowanie_odpowiedz": "Zarząd Dzielnicy potwierdza aktualność informacji o własności terenów. Dla powierzchni powyżej 10 ha istnieją dwie decyzje Prezydenta m.st. Warszawy dotyczące realizacji Parku Port Żerański wraz z infrastrukturą towarzyszącą.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

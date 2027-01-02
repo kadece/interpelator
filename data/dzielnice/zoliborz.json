@@ -4263,7 +4263,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-08-18",
 "slug": "ziemianska-klaudia-interpelacja-nr-460",
-"updated": "2026-12-20T12:06:19",
+"updated": "2027-01-02T11:07:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/50391/681584/interpelacja+nr+460.2026.pdf/cee89715-0541-f5b1-d61a-acf82fa09273?t=1784020998056",
 "pdf_pismo_nazwa": "interpelacja+nr+460.2026.pdf",
@@ -4281,14 +4281,24 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Rafała Krajewskiego"
+"ulica": "Krajewskiego"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Harmonii"
+"ulica": "Zajączka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Krajewskiego",
+"ulica2": "Śmiała"
+},
+{
+"rodzaj": "adres",
+"ulica": "Krajewskiego",
+"numer": "2"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "82e95262f2d9",
 "lokalizacje": [
 {
@@ -4296,10 +4306,26 @@
 "lat": 52.259354,
 "lon": 21.0013,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Generała Józefa Zajączka",
+"lat": 52.261437,
+"lon": 20.989323,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Rafała Krajewskiego 2",
+"lat": 52.259744,
+"lon": 20.99951,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"brak skrzyżowania Rafała Krajewskiego / Śmiała"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -4308,7 +4334,10 @@
 ],
 "obszary": [
 "Żoliborz"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Żoliborz zwraca się z prośbą o przedstawienie szczegółowego zakresu remontu ul. Krajewskiego oraz harmonogramu prowadzonych prac, w tym informacji o objętych pracami elementach infrastruktury i planowanych odcinkach.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich przekazuje informacje o zakresie i harmonogramie remontu ul. Krajewskiego oraz fragmentu ul. Zajączka do Urzędu Dzielnicy Żoliborz w celu udostępnienia radnej.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
