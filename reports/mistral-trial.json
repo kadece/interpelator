@@ -15513,15 +15513,874 @@
         ],
         "review": false
       }
+    },
+    {
+      "district": "ochota",
+      "id": "domeradzka-magdalena-interpelacja-nr-471",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Adolfa Pawińskiego",
+            "lat": 52.206172,
+            "lon": 20.977436,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Adolfa Pawińskiego",
+            "lat": 52.206172,
+            "lon": 20.977436,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "ochota",
+      "id": "domeradzka-magdalena-interpelacja-nr-470",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Racławicka",
+            "lat": 52.196673,
+            "lon": 20.993722,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Racławicka",
+            "lat": 52.196673,
+            "lon": 20.993722,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "salach-piotr-interpelacja-nr-688",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "salach-piotr-interpelacja-nr-687",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "brak",
+        "location_source": "slownik",
+        "points": [],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "srodmiescie",
+      "id": "salach-piotr-interpelacja-nr-686",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Górnośląska",
+            "lat": 52.225169,
+            "lon": 21.036101,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Górnośląska",
+            "lat": 52.225169,
+            "lon": 21.036101,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "praga-polnoc",
+      "id": "szyszko-karol-interpelacja-nr-10",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Księdza Ignacego Kłopotowskiego 15",
+            "lat": 52.250919,
+            "lon": 21.03222,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Park Praski",
+            "lat": 52.253485,
+            "lon": 21.027409,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Park Praski",
+            "lat": 52.253485,
+            "lon": 21.027409,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "praga-polnoc",
+      "id": "grudzien-wanda-zapytanie-nr-15",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Księdza Ignacego Kłopotowskiego 15",
+            "lat": 52.250919,
+            "lon": 21.03222,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Plac generała Józefa Hallera",
+            "lat": 52.259944,
+            "lon": 21.02849,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Namysłowska",
+            "lat": 52.26402,
+            "lon": 21.03309,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Prosta",
+            "lat": 52.231286,
+            "lon": 20.988439,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Warszawa Praga",
+            "lat": 52.277511,
+            "lon": 21.022353,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Plac generała Józefa Hallera",
+            "lat": 52.259944,
+            "lon": 21.02849,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Namysłowska 15",
+            "lat": 52.264164,
+            "lon": 21.032549,
+            "precyzja": "adres_przyblizony",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "praga-polnoc",
+      "id": "grudzien-wanda-zapytanie-nr-14",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Księdza Ignacego Kłopotowskiego 15",
+            "lat": 52.250919,
+            "lon": 21.03222,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Warszawa Praga",
+            "lat": 52.277511,
+            "lon": 21.022353,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "nierozpoznane",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "praga-polnoc",
+      "id": "grudzien-wanda-interpelacja-nr-13-1",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Księdza Ignacego Kłopotowskiego 15",
+            "lat": 52.250919,
+            "lon": 21.03222,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "praga-polnoc",
+      "id": "grudzien-wanda-interpelacja-nr-11",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Szwedzka",
+            "lat": 52.26367,
+            "lon": 21.04325,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Szwedzka",
+            "lat": 52.26367,
+            "lon": 21.04325,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Szwedzka / Strzelecka",
+            "lat": 52.262922,
+            "lon": 21.044101,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Stalowa",
+            "lat": 52.260988,
+            "lon": 21.042924,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "wasilewski-witold-interpelacja-nr-463",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa nr 115 im. Wandy Turowskiej",
+            "lat": 52.18324,
+            "lon": 21.064275,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Szkoła Podstawowa nr 115 im. Wandy Turowskiej",
+            "lat": 52.18324,
+            "lon": 21.064275,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Santocka",
+            "lat": 52.188777,
+            "lon": 21.076203,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Goczałkowicka",
+            "lat": 52.185675,
+            "lon": 21.073194,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "wasilewski-witold-interpelacja-nr-462",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Rakowiecka",
+            "lat": 52.207902,
+            "lon": 21.010334,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Krakowskie Przedmieście",
+            "lat": 52.244664,
+            "lon": 21.014072,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Nowy Świat",
+            "lat": 52.23307,
+            "lon": 21.019576,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "sosnowski-radoslaw-artur-zapytanie-nr-100",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "brak",
+        "location_source": "llm",
+        "points": [],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "sosnowski-radoslaw-artur-interpelacja-nr-478",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Barcelońska 8",
+            "lat": 52.176081,
+            "lon": 21.055412,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Szkoła Podstawowa nr 307 im. Króla Jana III Sobieskiego",
+            "lat": 52.176471,
+            "lon": 21.055095,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Barcelońska 8",
+            "lat": 52.176081,
+            "lon": 21.055412,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Szkoła Podstawowa nr 307 im. Króla Jana III Sobieskiego",
+            "lat": 52.176471,
+            "lon": 21.055095,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "jaworowska-zofia-zapytanie-nr-99",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Gwiazda",
+            "lat": 52.15814,
+            "lon": 21.111696,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Skwer Gwiazda Polski",
+            "lat": 52.202054,
+            "lon": 21.028166,
+            "precyzja": "obiekt",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Skwer Gwiazda Polski",
+            "lat": 52.202054,
+            "lon": 21.028166,
+            "precyzja": "obiekt",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "jaworowska-zofia-interpelacja-nr-466",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Rakowiecka",
+            "lat": 52.207902,
+            "lon": 21.010334,
+            "precyzja": "ulica",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "jaworowska-zofia-interpelacja-nr-465",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Rakowiecka 25",
+            "lat": 52.208556,
+            "lon": 21.014586,
+            "precyzja": "adres",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mokotowska",
+            "lat": 52.222624,
+            "lon": 21.019839,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Puławska 46/48",
+            "lat": 52.202896,
+            "lon": 21.021802,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "jankowska-dominika-interpelacja-nr-472",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Aleja Niepodległości / Jana Pawła Woronicza",
+            "lat": 52.1891,
+            "lon": 21.017014,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Aleja Niepodległości / Jana Pawła Woronicza",
+            "lat": 52.1891,
+            "lon": 21.017014,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "jankowska-dominika-interpelacja-nr-471",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Puławska / Jana Pawła Woronicza",
+            "lat": 52.189941,
+            "lon": 21.024368,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Puławska / Jana Pawła Woronicza",
+            "lat": 52.189941,
+            "lon": 21.024368,
+            "precyzja": "skrzyzowanie",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
+    },
+    {
+      "district": "mokotow",
+      "id": "jankowska-dominika-interpelacja-nr-470",
+      "status": "complete",
+      "before": {
+        "summary": false,
+        "answer_summary": false,
+        "location_status": "ok",
+        "location_source": "slownik",
+        "points": [
+          {
+            "nazwa": "Fryderyka Joliot-Curie",
+            "lat": 52.191148,
+            "lon": 21.010492,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Antoniego Edwarda Odyńca",
+            "lat": 52.195868,
+            "lon": 21.012353,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          },
+          {
+            "nazwa": "Mahatmy Gandhiego",
+            "lat": 52.194205,
+            "lon": 21.010568,
+            "precyzja": "ulica",
+            "zrodlo": "slownik"
+          }
+        ],
+        "review": false
+      },
+      "after": {
+        "summary": true,
+        "answer_summary": true,
+        "location_status": "ok",
+        "location_source": "llm",
+        "points": [
+          {
+            "nazwa": "Fryderyka Joliot-Curie 19",
+            "lat": 52.194745,
+            "lon": 21.008972,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Fryderyka Joliot-Curie 19A",
+            "lat": 52.194451,
+            "lon": 21.008285,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Antoniego Edwarda Odyńca 63",
+            "lat": 52.195107,
+            "lon": 21.008397,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          },
+          {
+            "nazwa": "Mahatmy Gandhiego 14",
+            "lat": 52.194048,
+            "lon": 21.008699,
+            "precyzja": "adres",
+            "zrodlo": "llm"
+          }
+        ],
+        "review": false
+      }
     }
   ],
   "status": "in_progress",
   "api": {
     "mistral-small-latest": {
-      "chat_requests": 519,
-      "prompt_tokens": 892474,
-      "completion_tokens": 59110,
-      "cached_tokens": 92748
+      "chat_requests": 559,
+      "prompt_tokens": 962891,
+      "completion_tokens": 63605,
+      "cached_tokens": 98816
     }
   }
 }

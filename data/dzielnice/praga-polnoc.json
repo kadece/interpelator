@@ -13094,7 +13094,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "grudzien-wanda-zapytanie-nr-15",
-"updated": "2026-12-20T09:05:23",
+"updated": "2027-01-02T10:05:42+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie....+%2834%29.pdf/075febac-6768-1922-2a25-154e51100e6f?t=1789636656601",
 "pdf_pismo_nazwa": "zapytanie....+(34).pdf",
@@ -13112,64 +13112,31 @@
 "tresc_odpowiedzi": "Odpowiadając na interpelację radnej Wandy Grudzień z 7 września br. (przekazaną pismem o numerze UD-VII-WOR.0003.15.2026 z 18 września br.) w sprawie hałasu w związku z pracami remontowymi na Placu Hallera i ul. Namysłowskiej, Zarząd Dróg Miejskich zdaje sobie sprawę, że prowadzenie prac drogowych w godzinach nocnych może być uciążliwe dla mieszkańców. Pora realizacji prac wynika jednak z konieczności ograniczenia utrudnień w ruchu drogowym. Prowadzenie robót w godzinach nocnych, kiedy natężenie ruchu jest mniejsze, pozwala na ich sprawniejszą i bezpieczniejszą realizację, a także ogranicza wpływ prowadzonych robót na codzienne funkcjonowanie mieszkańców i kierowców.\nWykonawca jest zobowiązany do prowadzenia prac w sposób możliwie najmniej uciążliwy dla otoczenia, z uwzględnieniem obowiązujących wymogów dotyczących organizacji i bezpieczeństwa ruchu.\n3 lipca br. odnawiane było oznakowanie poziome na Placu Hallera, 25 sierpnia br. naprawiana nawierzchnia ul. Namysłowskiej. Remont cząstkowy nawierzchni został wykonany przez Zakład Remontów i Konserwacji Dróg w ramach bieżącego utrzymania. Przy tego typu robotach utrzymaniowych nie sporządza się ani nie publikuje harmonogramów planowanych prac, ponieważ są one realizowane doraźnie, niezwłocznie po stwierdzeniu uszkodzenia.\nOdnowienie oznakowania to prace szybko postępujące prowadzone z reguły w nocy, zawsze zapewniona jest przejezdność. Przy sprzyjających warunkach atmosferycznych wykonawca realizuje prace związane z malowaniem na powierzchni kilku tysięcy metrów kwadratowych w nocy, obejmując nimi kilkanaście ulic. Ustalony harmonogram prac może ulec zmianie z uwagi na niekorzystne warunki pogodowe, awarie lub inne czynniki, takie jak zabrudzenie nawierzchni jezdni, które przed przystąpieniem do odnowienia oznakowania wymaga usunięcia przez ZOM.",
 "lok_wzmianki": [
 {
+"rodzaj": "skrzyzowanie",
+"ulica": "Hallera"
+},
+{
 "rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
+"ulica": "Namysłowska",
 "numer": "15"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Plac generała Józefa Hallera"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Namysłowska"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Prosta"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Praga"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "6a64fe5b3dc9",
 "lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Plac generała Józefa Hallera",
 "lat": 52.259944,
 "lon": 21.02849,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
-"nazwa": "Namysłowska",
-"lat": 52.26402,
-"lon": 21.03309,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Prosta",
-"lat": 52.231286,
-"lon": 20.988439,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Praga",
-"lat": 52.277511,
-"lon": 21.022353,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
+"nazwa": "Namysłowska 15",
+"lat": 52.264164,
+"lon": 21.032549,
+"precyzja": "adres_przyblizony",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13181,7 +13148,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Praga-Północ pyta o możliwość wcześniejszego informowania mieszkańców o planowanych nocnych pracach remontowych, takich jak układanie asfaltu, które generują hałas. Prosi o sprawdzenie możliwości powiadamiania za pośrednictwem systemu Warszawa 19115.",
+"podsumowanie_odpowiedz": "Zarząd Dróg Miejskich informuje, że prace remontowe prowadzone są w nocy ze względu na mniejsze natężenie ruchu, co ułatwia ich realizację i ogranicza utrudnienia. Wykonawca zobowiązany jest do minimalizowania uciążliwości. Dla prac utrzymaniowych, takich jak naprawa nawierzchni, nie sporządza się harmonogramów, gdyż są one realizowane doraźnie. Informowanie o terminach nie jest standardowo prowadzone.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -13193,7 +13163,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-30",
 "slug": "grudzien-wanda-zapytanie-nr-14",
-"updated": "2026-12-20T09:05:30",
+"updated": "2027-01-02T10:05:48+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/zapytanie....+%2833%29.pdf/55b57244-4cba-8f9b-0d68-99a8ca31deca?t=1789636568982",
 "pdf_pismo_nazwa": "zapytanie....+(33).pdf",
@@ -13211,43 +13181,24 @@
 "tresc_odpowiedzi": "W odpowiedzi na zapytanie Pani Wandy Grudzień - Radnej Dzielnicy Praga - Północ m.st. Warszawy dotyczące przyszłości tzw. „bloków policyjnych\" na Golędzinowie i ich mieszkańców, zgodnie z § 18 Zarządzenia Nr 1431/2017 Prezydenta miasta stołecznego Warszawy z dnia 18 sierpnia 2017 r. w sprawie zasad i trybu postępowania z interpelacjami i zapytaniami radnych m.st. Warszawy i radnych dzielnic m.st. Warszawy, które wymagają pisemnej odpowiedzi, przekazuję poniższe informacje niezbędne do udzielenia odpowiedzi, którą zgodnie z § 3 ust. 2 podpisuje członek zarządu.\nGrunt, na którym znajdują się ww. bloki jest przedmiotem umowy z dnia 26 marca 2003 r. w sprawie oddania części nieruchomości będącej własnością m.st. Warszawy, położonej przy ul. Jagiellońskiej 49 w Warszawie, stanowiącej część działki ewid. nr 12/4 z obrębu 4-18-11, do nieodpłatnego używania na rzecz Komendy Stołecznej Policji, zawartej na okres 25 lat.\nW związku ze zbliżającym się końcem okresu obowiązywania ww. umowy oraz podjęciem przez Radę m.st. Warszawy uchwały nr XXIX/1067/2025 z dnia 20 listopada 2025 r. w sprawie miejscowego planu zagospodarowania przestrzennego rejonu Golędzinowa część I obejmującej teren, na którym położona jest ww. nieruchomość, Biuro Mienia Miasta i Skarbu Państwa w uzgodnieniu z Biurem Polityki Lokalowej i przy Państwa udziale, podjęło działania w celu uregulowania sposobu korzystania przez Komendę z ww. gruntu.\nAktualnie trwa analiza możliwości oraz podstaw prawnych dalszego zadysponowania nieruchomością w oparciu o obowiązujące przepisy, w tym m.in.:\n-\tww. miejscowy plan zagospodarowania przestrzennego,\n-\tuchwałę nr XXIII/669/2019 Rady m.st. Warszawy z 5 grudnia 2019 r. w sprawie zasad wynajmowania lokali wchodzących w skład mieszkaniowego zasobu m.st. Warszawy,\n- ustawę z dnia 21 sierpnia 1997 r. z o gospodarce nieruchomościami, \n- uchwałę nr XXVIII/534/2004 Rady Miasta Stołecznego Warszawy z dnia 15 kwietnia 2004 r. w sprawie zasad nabywania, zbywania i obciążania nieruchomości m.st. Warszawy oraz ich wydzierżawiania lub najmu na okres dłuższy niż trzy lata.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
-"rodzaj": "obiekt",
-"nazwa": "Warszawa Praga"
+"rodzaj": "obszar",
+"nazwa": "Golędzinów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "13c61c51e88f",
-"lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Warszawa Praga",
-"lat": 52.277511,
-"lon": 21.022353,
-"precyzja": "obiekt",
-"zrodlo": "slownik"
-}
+"lokalizacje": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Golędzinów"
 ],
-"lokalizacja_problemy": [],
 "dzielnice_tekst": [],
-"lokalizacja_status": "ok",
+"lokalizacja_status": "nierozpoznane",
 "lok_gazetteer": "2026-12-02",
-"msi": [
-"Praga-Północ"
-],
-"obszary": [
-"Praga-Północ"
-]
+"msi": [],
+"obszary": [],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o aktualny stan dialogu między miastem a policją dotyczącego przyszłości bloków policyjnych na Golędzinowie, ich mieszkańców oraz harmonogramu podejmowanych działań w związku z kończącą się umową użyczenia gruntu.",
+"podsumowanie_odpowiedz": "Zgodnie z obowiązującym miejscowym planem zagospodarowania przestrzennego i uchwałami Rady m.st. Warszawy trwa analiza możliwości dalszego korzystania z nieruchomości przez Komendę Stołeczną Policji. Aktualnie prowadzone są działania w celu uregulowania sposobu dysponowania gruntem po upływie umowy.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13259,7 +13210,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-01",
 "slug": "grudzien-wanda-interpelacja-nr-13-1",
-"updated": "2026-12-20T09:05:37",
+"updated": "2027-01-02T10:05:54+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2842%29.pdf/a4c45ac2-b31a-1982-9e3e-2b714dd36b6a?t=1789636833257",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(42).pdf",
@@ -13277,32 +13228,26 @@
 "tresc_odpowiedzi": "w odpowiedzi na Pani interpelację nr UD-VII-WOR.0003.13.2026 w sprawie zapewnienia dostępności sesji dla osób niesłyszących uprzejmie informuję, że do Urzędu Dzielnicy nie wpłynęło żadne zgłoszenie czy zapytanie od mieszkańców w kwestii zapewnienia tłumaczenia dla osób posługujących się językiem migowym.\nNależy zaznaczyć, że żadna dzielnica nie prowadzi transmisji z obrad sesji rady, zapewniając tłumaczenie PJM. Zasada dostępności do posiedzeń sesji Rad Dzielnic dla osób niesłyszących jest realizowana przez umieszczanie na stronach internetowych Urzędów nagrań z nałożonymi napisami.\nWychodząc naprzeciw Pani wnioskowi zleciłam Wydziałowi Obsługi Rady przeprowadzenie analizy kosztów i możliwości w zakresie dostępności dla osób niesłyszących w trakcie obrad sesji rady. Wyniki tej analizy zostaną przedstawione Zarządowi Dzielnicy w celu podjęcia dalszych decyzji w powyższej sprawie.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
+"rodzaj": "dzielnica",
+"nazwa": "Praga-Północ"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "250c39303bbe",
-"lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Praga-Północ"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Praga-Północ pyta o zapewnienie tłumaczenia na Polski Język Migowy (PJM) transmisji z obrad Rady Dzielnicy, powołując się na brak dostępności dla mieszkańca posługującego się PJM podczas sesji.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy informuje, że nie wpłynęło żadne zgłoszenie mieszkańców w tej sprawie. Obecnie transmisje sesji nie są tłumaczone na PJM, a dostępność dla osób niesłyszących realizowana jest poprzez nagrania z napisami na stronach internetowych. Zlecono analizę kosztów i możliwości wprowadzenia tłumaczenia PJM.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13314,7 +13259,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-06",
 "slug": "grudzien-wanda-interpelacja-nr-11",
-"updated": "2026-12-20T09:05:48",
+"updated": "2027-01-02T10:05:59+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2841%29.pdf/8f991e0d-04a1-837d-1975-5214c5f8b6f0?t=1789636796510",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(41).pdf",
@@ -13334,9 +13279,18 @@
 {
 "rodzaj": "ulica",
 "ulica": "Szwedzka"
+},
+{
+"rodzaj": "skrzyzowanie",
+"ulica": "Szwedzka",
+"ulica2": "Strzelecka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Stalowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "c59c5fa9dda0",
 "lokalizacje": [
 {
@@ -13344,7 +13298,21 @@
 "lat": 52.26367,
 "lon": 21.04325,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Szwedzka / Strzelecka",
+"lat": 52.262922,
+"lon": 21.044101,
+"precyzja": "skrzyzowanie",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Stalowa",
+"lat": 52.260988,
+"lon": 21.042924,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -13356,7 +13324,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Praga-Północ pyta o aktualny stan i harmonogram remontu ul. Szwedzkiej na odcinku od ul. Strzeleckiej do ul. Wileńskiej, w tym planowaną datę zakończenia prac, etap inwestycji, szacowany czas realizacji oraz ewentualne kary za opóźnienia. Prosi o przesłanie aneksu do umowy i aktualnego harmonogramu prac na adres mailowy. Pyta także o projekt stałej i czasowej organizacji ruchu.",
+"podsumowanie_odpowiedz": "ZDM przekazuje link do pobrania projektu stałej organizacji ruchu zatwierdzonego pod numerem ZR-OR.7221.1.799.2026. Pozostałe kwestie dotyczące harmonogramu, etapów prac i ewentualnych kar za opóźnienia nie zostały udzielone w odpowiedzi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -13368,7 +13339,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-02",
 "slug": "szyszko-karol-interpelacja-nr-10",
-"updated": "2026-12-20T08:58:54",
+"updated": "2027-01-02T10:05:37+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/49049/654550/interpelacja%2C%2C%2C%2C%2C%2C%2C%2C+%2837%29.pdf/63a75d0d-118f-d63a-3082-c1319990c430?t=1789636149181",
 "pdf_pismo_nazwa": "interpelacja,,,,,,,,+(37).pdf",
@@ -13386,35 +13357,29 @@
 "tresc_odpowiedzi": "odpowiadając na interpelację nr UD-VII-WOR.0003.10.2026, Pana Karola Szyszko - Radnego Dzielnicy Praga-Północ, w sprawie przyszłości terenu po dawnym wybiegu dla niedźwiedzi w Parku Praskim, informuję, że Stołeczny Zarząd Rozbudowy Miasta (SZRM) realizuje inwestycje ogólnomiejskie na podstawie uchwalanej przez Radę m.st. Warszawy Wieloletniej Prognozy Finansowej m.st. Warszawy (WPF), zawierającej wykaz zadań inwestycyjnych wraz z zabezpieczeniem finansowym na ich realizację.\nObecnie obowiązująca WPF w zakresie działań inwestycyjnych SZRM nie uwzględnia zadania polegającego na zagospodarowaniu terenu po dawnym wybiegu dla niedźwiedzi w Parku Praskim, wobec czego m. st. Warszawa - Stołeczny Zarząd Rozbudowy Miasta nie realizuje takiego zadania inwestycyjnego.",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Księdza Ignacego Kłopotowskiego",
-"numer": "15"
-},
-{
 "rodzaj": "obiekt",
 "nazwa": "Park Praski"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Praga-Północ"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "fddf0d0660d7",
 "lokalizacje": [
-{
-"nazwa": "Księdza Ignacego Kłopotowskiego 15",
-"lat": 52.250919,
-"lon": 21.03222,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Park Praski",
 "lat": 52.253485,
 "lon": 21.027409,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Praga-Północ"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
@@ -13422,7 +13387,10 @@
 ],
 "obszary": [
 "Praga-Północ"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Praga-Północ pyta o plany zagospodarowania terenu po dawnym wybiegu dla niedźwiedzi w Parku Praskim oraz o aktualność informacji o planowanym partnerstwie publiczno-prywatnym. Jednocześnie wnioskuje o objęcie terenu nadzorem służb mundurowych i podaje liczbę interwencji w ostatnim roku.",
+"podsumowanie_odpowiedz": "Zarząd Rozbudowy Miasta informuje, że obecnie obowiązująca Wieloletnia Prognoza Finansowa nie uwzględnia zagospodarowania terenu po dawnym wybiegu dla niedźwiedzi, wobec czego zadanie to nie jest realizowane.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

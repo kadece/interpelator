@@ -2916,7 +2916,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-10-28",
 "slug": "domeradzka-magdalena-interpelacja-nr-471",
-"updated": "2026-12-20T08:58:13",
+"updated": "2027-01-02T10:05:01+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+471.pdf/dc6deff9-efa7-5590-1963-cfc49213fd75?t=1790157999993",
 "pdf_pismo_nazwa": "Interpelacja+nr+471.pdf",
@@ -2929,10 +2929,10 @@
 "lok_wzmianki": [
 {
 "rodzaj": "ulica",
-"ulica": "Adolfa Pawińskiego"
+"ulica": "Pawińskiego"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "927d66af292b",
 "lokalizacje": [
 {
@@ -2940,7 +2940,7 @@
 "lat": 52.206172,
 "lon": 20.977436,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2952,7 +2952,10 @@
 ],
 "obszary": [
 "Ochota"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta o plany uzupełnienia brakującego chodnika po wschodniej stronie ul. Pawińskiego, który jest istotny dla bezpieczeństwa i komfortu pieszych, zwłaszcza w kontekście planowanej stacji metra Wiślicka.",
+"podsumowanie_odpowiedz": "",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2964,7 +2967,7 @@
 "status": "nie udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "domeradzka-magdalena-interpelacja-nr-470",
-"updated": "2026-12-20T08:58:25",
+"updated": "2027-01-02T10:05:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48805/0/Interpelacja+nr+470.pdf/02c3cb4f-ac05-8158-d0d5-c16516288f57?t=1790157935109",
 "pdf_pismo_nazwa": "Interpelacja+nr+470.pdf",
@@ -2978,9 +2981,13 @@
 {
 "rodzaj": "ulica",
 "ulica": "Racławicka"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Ochota"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "2a5a3d8f9690",
 "lokalizacje": [
 {
@@ -2988,19 +2995,25 @@
 "lat": 52.196673,
 "lon": 20.993722,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"dzielnice_tekst": [
+"Ochota"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
 "Mokotów"
 ],
 "obszary": [
-"Mokotów"
-]
+"Mokotów",
+"Ochota"
+],
+"podsumowanie_pismo": "Radna Dzielnicy pyta, czy jednostki miejskie są świadome stanu nawierzchni tymczasowych parkingów przy ul. Racławickiej, które charakteryzują się licznymi ubytkami i nierównościami utrudniającymi bezpieczne korzystanie. Pyta, czy możliwe jest przeprowadzenie prac porządkowych polegających na wyrównaniu i utwardzeniu powierzchni parkingów do czasu realizacji planowanej rozbudowy ulicy.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy informuje, że stan tymczasowych parkingów przy ul. Racławickiej został zgłoszony do odpowiednich jednostek miejskich. Planowane jest przeprowadzenie wizji lokalnej w celu oceny zakresu niezbędnych prac. Prace porządkowe, w tym wyrównanie terenu, zostaną podjęte w najbliższym możliwym terminie, z uwzględnieniem dostępnych środków i priorytetów inwestycyjnych.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",

@@ -1848,7 +1848,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-05",
 "slug": "sosnowski-radoslaw-artur-interpelacja-nr-478",
-"updated": "2026-12-20T08:59:37",
+"updated": "2027-01-02T10:06:17+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/91254563/478+2026-09-16.pdf/e2987afb-3cfe-17f8-22c4-022be7765cca?t=1789630319732",
 "pdf_pismo_nazwa": "478+2026-09-16.pdf",
@@ -1871,10 +1871,10 @@
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Szkoła Podstawowa nr 307 im. Króla Jana III Sobieskiego"
+"nazwa": "Szkoła Podstawowa nr 307"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "71e61a521cec",
 "lokalizacje": [
 {
@@ -1882,14 +1882,14 @@
 "lat": 52.176081,
 "lon": 21.055412,
 "precyzja": "adres",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 },
 {
 "nazwa": "Szkoła Podstawowa nr 307 im. Króla Jana III Sobieskiego",
 "lat": 52.176471,
 "lon": 21.055095,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -1901,7 +1901,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Mokotów pyta o działania dotyczące dzików pojawiających się w okolicy Szkoły Podstawowej nr 307 przy ul. Barcelońskiej 8.",
+"podsumowanie_odpowiedz": "Urząd Dzielnicy Mokotów przekazał interpelację do Lasów Miejskich - Warszawa w celu uzyskania informacji i wyjaśnień. Odpowiedź zostanie udzielona po otrzymaniu odpowiedzi z tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2258,7 +2261,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-25",
 "slug": "jankowska-dominika-interpelacja-nr-472",
-"updated": "2026-12-20T09:01:36",
+"updated": "2027-01-02T10:06:34+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84063252/472+2026-09-16.pdf/9337635d-41e9-6263-2ca4-f54be14f9642?t=1789628033189",
 "pdf_pismo_nazwa": "472+2026-09-16.pdf",
@@ -2276,11 +2279,11 @@
 "lok_wzmianki": [
 {
 "rodzaj": "skrzyzowanie",
-"ulica": "Aleja Niepodległości",
-"ulica2": "Jana Pawła Woronicza"
+"ulica": "Niepodległości",
+"ulica2": "Woronicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "92c2855fea9b",
 "lokalizacje": [
 {
@@ -2288,7 +2291,7 @@
 "lat": 52.1891,
 "lon": 21.017014,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2300,7 +2303,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o udzielenie informacji dotyczących postępu prac przy zmianie skrzyżowania Niepodległości z Woronicza, w tym planowanego utworzenia lewoskrętu.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów odpowiedź zostanie udzielona w późniejszym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2312,7 +2318,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-15",
 "slug": "jankowska-dominika-interpelacja-nr-471",
-"updated": "2026-12-20T09:01:47",
+"updated": "2027-01-02T10:06:38+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84063252/471+2026-09-16.pdf/d2aed759-a8d9-19ff-a8a3-5f11855f0533?t=1789627828561",
 "pdf_pismo_nazwa": "471+2026-09-16.pdf",
@@ -2329,12 +2335,12 @@
 "tresc_odpowiedzi": "ul. Rakowiecka 25/27, 02-517 Warszawa. tel. 22443 64 02,22 443 64 03\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszowa\r\nmokotow.sekretariatQum.warszawa.pl, um.warszawa.pl. mokotow.um.warszawa.pl\r\n\r\nte Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\na\r\n\r\nWarszawa, 29 września 2026\r\nWEW/9707/2026/UD-IV-WIR-A\r\n\r\nOOOO\r\n\r\nPani\r\n\r\nDominika Jankowska\r\nRadna Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 471\r\n\r\nW nawiązaniu do Pani interpelacji w sprawie jakości torów tramwajowych na skrzyżowaniu ul.\r\nPuławskiej i ul. Woronicza informuję, iż ze względu na konieczność uzyskania informacji od\r\nzewnętrznego podmiotu odpowiedź na ww. interpelację zostanie Pani udzielona w późniejszym\r\nterminie.\r\n\r\nOsoba do kontaktu: Monika Sułkowska, nr tel. 22 4436732, monika.sulkowskaQum.warszawa.pl\r\n\r\nRafał Miastowski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Mokotów\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "skrzyzowanie",
+"rodzaj": "skrzyżowanie",
 "ulica": "Puławska",
-"ulica2": "Jana Pawła Woronicza"
+"ulica2": "Woronicza"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "71ccc518a994",
 "lokalizacje": [
 {
@@ -2342,7 +2348,7 @@
 "lat": 52.189941,
 "lon": 21.024368,
 "precyzja": "skrzyzowanie",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2354,7 +2360,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o sprawdzenie stanu technicznego torów tramwajowych na skrzyżowaniu ul. Puławskiej i ul. Woronicza, wskazując na uciążliwy hałas podczas przejazdu tramwajów, i prosi o weryfikację konieczności szlifowania, konserwacji lub innych prac ograniczających hałas.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że ze względu na konieczność uzyskania informacji od zewnętrznego podmiotu odpowiedź zostanie udzielona w późniejszym terminie.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2366,7 +2375,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-01",
 "slug": "jankowska-dominika-interpelacja-nr-470",
-"updated": "2026-12-20T09:03:18",
+"updated": "2027-01-02T10:06:47+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/84063252/470+2026-09-16.pdf/b684b073-bfa5-a229-70ec-a9c5971cae7f?t=1789563397351",
 "pdf_pismo_nazwa": "470+2026-09-16.pdf",
@@ -2383,41 +2392,56 @@
 "tresc_odpowiedzi": "ul. Rakowiecka 25/27, 02-517 Warszawa, tel. 22 443 64 09\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatżQum.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nte Zastępca Burmistrza Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nWarszawa,J(/września 2026 r.\r\nZnak sprawy: UD=IV- NOR-C\"OOD3 19.2026\r\n\r\nPani\r\n\r\nDominika Jankowska\r\nRadna Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: jakości nasadzeń na podwórku w rejonie ul. F. Joliot-Curie, ul. A.E. Odyńca\r\ni ul. M. Gandhiego\r\n\r\nSzanowna Pani,\r\n\r\nodpowiadając na pytania zawarte w interpelacji nr 470 w sprawie jakości nasadzeń na podwórku\r\nw rejonie ul. F. Joliot-Curie, ul. A.E. Odyńca i ul. M. Gandhiego, informuję jak niżej:\r\n\r\n1. Kto odpowiadał za odbiór prac związanych z wykonaniem nasadzeń? Oraz jeśli to możliwe\r\nudostępnienie protokołu odbioru prac.\r\n\r\nPrzedmiotowe nasadzenia są częścią zadania inwestycyjnego pn. „Rozbetonowanie podwórka\r\nosiedlowego i zagospodarowanie terenu zielenią pomiędzy budynkami ul. F. Joliot-Curie 19,\r\n\r\nul. F. Joliot-Curie 19A, ul. A. E. Odyńca 63, ul. M. Gandhiego 14”. Zamawiającym byt Zakład\r\nGospodarowania Nieruchomościami w Dzielnicy Mokotów m.st. Warszawy (dalej: ZGN). Odbioru\r\nkońcowego robót dokonała komisja wyznaczona przez Zamawiającego w obecności Inspektora\r\nNadzoru oraz Wykonawcy. Protokół odbioru pozostaje do wglądu w siedzibie ZGN.\r\n\r\n2. Kto obecnie odpowiada za pielęgnację i utrzymanie posadzonych roślin? Jak często prowadzone\r\nsą prace pielęgnacyjne, jaki jest ich zakres oraz czy w ramach bieżącego utrzymania prowadzona jest\r\nkontrola stanu roślin i zgłaszanie ewentualnych nieprawidłowości wykonawcy?\r\n\r\nRośliny objęte są 24-miesięczną gwarancją, której realizację zapewnia Wykonawca. Zakres prac\r\nobejmuje podstawowe prace pielęgnacyjne przy roślinach, a w razie konieczności również wymianę\r\nuschniętych, uszkodzonych lub zniszczonych roślin na rośliny o tych samych parametrach. Prace\r\nwykonywane są w uzgodnieniu z Zamawiającym. ZGN jest obecnie w trakcie przeglądu stanu nasadzeń.\r\nW okresie jesiennym planowane są prace związane z uzupełnieniem roślin.\r\n\r\n3. Czy przed dokonaniem odbioru zweryfikowano zgodność wykonanych nasadzeń z dokumentacją\r\nprojektową i założeniami zamówienia? W szczególności chodzi o gatunki, liczbę, wielkość oraz jakość\r\nzakupionych i posadzonych roślin.\r\n\r\nZamawiający, zarówno w trakcie wykonywania prac, jak i podczas odbioru, dokonywał oceny\r\nrzeczywistego wykonania robót oraz dostarczonych materiałów. Etapowo kontrolowano również\r\n\r\n\n\nroboty zanikające, w tym sprawdzano ilość, jakość oraz wielkość roślin. Zamawiający dokonał kontroli\r\npod względem zgodności wykonania robót z dokumentacją projektową, weryfikując wykonane prace\r\nrównież poprzez ocenę wizualną w terenie. ZGN jest w posiadaniu petnej dokumentacji fotograficznej.\r\n\r\n4. Czy wykonane nasadzenia są objęte okresem gwarancyjnym lub rękojmia? Jeśli tak, proszę\r\no informację, jaki jest okres obowiązywania gwarancji oraz czy stwierdzone obecnie nieprawidłowości\r\nmogą i powinny zostać zgłoszone firmie AG COMPLEX sp. z 0.0. w ramach gwarancji.\r\n\r\nPrzedmiotowe nasadzenia są objęte gwarancją na okres 24 miesięcy, licząc od dnia odbioru,\r\n\r\ntj. do 23 grudnia 2027 r. ZGN jest w trakcie przeglądu nasadzeń. Stwierdzone ubytki zostaną zgłoszone\r\nWykonawcy do uzupełnienia w ramach udzielonej gwarancji. Z uwagi na okres letni, charakteryzujący\r\nsię anomaliami pogodowymi w postaci wysokich temperatur i okresów suszy, przegląd oraz\r\nuzupełnienie nasadzeń odbywa się w okresie jesiennym, co zwiększa szanse na przyjęcie się roślin.\r\n\r\n5. Czy ZGN lub Dzielnica posiada dokumentację potwierdzającą zakup roślin przez wykonawcę,\r\n\r\nw szczególności faktury, specyfikacje lub inne dokumenty pozwalające zweryfikować, jakie rośliny\r\nzostały zakupione i w jakiej ilości? Jeżeli tak to proszę o informację, czy dokumentacja to może zostać\r\nudostępniona.\r\n\r\nZgodnie z warunkami zamówienia, tj. Specyfikacją Warunków Zamówienia, Projektem oraz podpisaną\r\numową, Wykonawca zobowiązany był do dostarczenia roślin zgodnych z ww. dokumentacją. Odbiór\r\nprac polegał na ocenie rzeczywistego wykonania robót, w tym sprawdzeniu ich ilości i jakości,\r\nzgodności wykonania robót z dokumentacją projektową, a także sprawdzeniu wyników badań\r\n\r\ni pomiarów wraz z oceną wizualną. Zgodnie z powyższym Zamawiający dokonał oceny dostarczonego\r\nmateriału roślinnego, nie opierając się na dokumentach zakupu materiału. ZGN nie posiada takiej\r\ndokumentacji, natomiast posiada dokumentację dotyczącą pochodzenia roślin, tj. paszporty roślin,\r\n\r\njak również dokumentację fotograficzną.\r\n\r\nZ wyrazami szacunku\r\n\r\nZASTĘPCA BURMISTRZA\r\n\r\nrzysztof\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Fryderyka Joliot-Curie"
+"rodzaj": "adres",
+"ulica": "Joliot-Curie",
+"numer": "19"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Antoniego Edwarda Odyńca"
+"rodzaj": "adres",
+"ulica": "Joliot-Curie",
+"numer": "19A"
 },
 {
-"rodzaj": "ulica",
-"ulica": "Mahatmy Gandhiego"
+"rodzaj": "adres",
+"ulica": "Odyńca",
+"numer": "63"
+},
+{
+"rodzaj": "adres",
+"ulica": "Gandhiego",
+"numer": "14"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "64b4db21c3c2",
 "lokalizacje": [
 {
-"nazwa": "Fryderyka Joliot-Curie",
-"lat": 52.191148,
-"lon": 21.010492,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Fryderyka Joliot-Curie 19",
+"lat": 52.194745,
+"lon": 21.008972,
+"precyzja": "adres",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Antoniego Edwarda Odyńca",
-"lat": 52.195868,
-"lon": 21.012353,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Fryderyka Joliot-Curie 19A",
+"lat": 52.194451,
+"lon": 21.008285,
+"precyzja": "adres",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Mahatmy Gandhiego",
-"lat": 52.194205,
-"lon": 21.010568,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"nazwa": "Antoniego Edwarda Odyńca 63",
+"lat": 52.195107,
+"lon": 21.008397,
+"precyzja": "adres",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Mahatmy Gandhiego 14",
+"lat": 52.194048,
+"lon": 21.008699,
+"precyzja": "adres",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2429,7 +2453,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy zwraca się z prośbą o informacje dotyczące realizacji, odbioru oraz bieżącego utrzymania nasadzeń wykonanych na podwórku pomiędzy budynkami przy ul. F. Joliot-Curie 19, ul. F. Joliot-Curie 19A, ul. A. E. Odyńca 63 oraz ul. M. Gandhiego 14. Pyta o odpowiedzialność za odbiór prac, zakres i częstotliwość pielęgnacji roślin, weryfikację zgodności nasadzeń z dokumentacją oraz okres gwarancyjny i możliwość zgłaszania nieprawidłowości.",
+"podsumowanie_odpowiedz": "Odbiór prac związanych z nasadzeniami przeprowadziła komisja wyznaczona przez ZGN w obecności Inspektora Nadzoru i Wykonawcy. Dokumentacja odbioru dostępna jest w siedzibie ZGN. Obecnie pielęgnację i utrzymanie roślin zapewnia Wykonawca w ramach 24-miesięcznej gwarancji, obejmującej wymianę uschniętych lub uszkodzonych roślin. ZGN prowadzi przegląd stanu nasadzeń i planuje uzupełnienia w okresie jesiennym. Dokumentacja zakupu roślin nie jest przechowywana przez ZGN, ale dostępne są paszporty roślin i dokumentacja fotograficzna.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2642,7 +2669,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "jaworowska-zofia-interpelacja-nr-466",
-"updated": "2026-12-20T09:01:10",
+"updated": "2027-01-02T10:06:25+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83796939/466+2026-09-16.pdf/8b08a84e-3c71-a37c-5148-2247b42e5335?t=1789560236405",
 "pdf_pismo_nazwa": "466+2026-09-16.pdf",
@@ -2659,36 +2686,24 @@
 "tresc_odpowiedzi": "Tt Zastępca Burmistrza Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\npo ul.Rakowiecka 25/27,02-517 Warszawa, tel. 22 443 64 09\r\nh b o adresdokorespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\n\r\nwy mokotow.sekretariat2Q©um warszawa.pl. um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa, 29 września 2026\r\n$Numer z rejestru pism wew\r\n\r\nOOO OOOO\r\n\r\nPani\r\n\r\nZofia Jaworowska\r\n\r\nRadna Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 466\r\n\r\nSzanowna Pani,\r\nodpowiadając na interpelację z 16 września 2026 r. w sprawie zagospodarowania terenu przed Nową\r\nMiodową informuję, że:\r\n\r\n1. Dysponentem Sali Koncertowej Nowa Miodowa wraz ze studiem nagrań, terenem zielonym oraz\r\nścieżki biegnącej przed budynkiem jest Dyrektor Zespołu Państwowych Szkół Muzycznych Nr 1\r\nw Warszawie. Organem prowadzącym ZPŚM Nr 1 w Warszawie jest Centrum Edukacji Artystycznej\r\ni Ministerstwo Kultury i Dziedzictwa Narodowego. Decyzje dotyczące zagospodarowania tego\r\nterenu, w tym zmian będących przedmiotem interpelacji, podejmowane są przez dyrektora Zespołu\r\ni organu prowadzącego w ramach przysługujących im kompetencji.\r\n\r\nZ informacji przekazanych przez Wicedyrektora ZPŚM Nr 1 wynika, że obszar ten służy przede\r\nwszystkim uczniom, ich rodzicom oraz pracownikom szkoły i nie jest traktowany jako przestrzeń\r\nogólnodostępna. Obecny sposób zagospodarowania terenu oraz jego infrastruktura odpowiadają\r\npotrzebom społeczności szkolnej ZPSM Nr 1.\r\n\r\n2. Zgodnie z ww. informacją ZPSM Nr 1 nie płanuje zwiększenia dostępności tego terenu dla osób\r\nniezwiązanych z jego działalnością.\r\n\r\n3. Osobą odpowiedzialną za spełnienie standardów dostępności przez infrastrukturę Zespołu jest\r\nbezpośrednio jej dyrektor, jako kierownik podmiotu publicznego. Pochylnia przeznaczona dla osób\r\nz niepełnosprawnościami, o której mowa w interpelacji nr 466 stanowi element infrastruktury\r\nbudynku należącego do ZPSM Nr 1.\r\n\r\nZ wyrazami szacunku\r\n\r\nKrzysztof Skolimowski\r\nZastępca Burmistrza\r\nUrząd Dzielnicy Mokotów\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
 "rodzaj": "ulica",
-"ulica": "Mokotowska"
+"ulica": "Rakowiecka"
+},
+{
+"rodzaj": "obiekt",
+"ulica": "Rakowiecka",
+"nazwa": "Nowa Miodowa"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "d8092309a592",
 "lokalizacje": [
 {
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
+"nazwa": "Rakowiecka",
+"lat": 52.207902,
+"lon": 21.010334,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2700,7 +2715,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o możliwość umieszczenia ławek i koszy na śmieci na terenie zielonym przed Nową Miodową, zagospodarowania go dla mieszkańców oraz sprawdzenia, czy pochylnia spełnia standardy dostępności.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza informuje, że dysponentem terenu jest Dyrektor Zespołu Państwowych Szkół Muzycznych Nr 1, a decyzje dotyczące zagospodarowania należą do niego i organu prowadzącego. Obecny sposób użytkowania terenu odpowiada potrzebom społeczności szkolnej, a ZPSM Nr 1 nie planuje zwiększenia dostępności dla osób zewnętrznych. Pochylnia jest elementem infrastruktury szkoły i podlega jej dyrektorowi.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2712,7 +2730,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-14",
 "slug": "jaworowska-zofia-interpelacja-nr-465",
-"updated": "2026-12-20T09:01:26",
+"updated": "2027-01-02T10:06:30+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83796939/465+2026-09-16.pdf/73cbae39-df8a-ded1-bb46-560cbb49e635?t=1789559960447",
 "pdf_pismo_nazwa": "465+2026-09-16.pdf",
@@ -2729,36 +2747,21 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\n5 je ul. Rakowiecka 25/27,02-517 Warszawa. tel. 22443 64 05\r\nk 1 adres do korespondencji: ul. Marynarska 19A. 02-674 Warszawa\r\n/  mokotow.sekretariot5©um.warszawa.pl, um.warszawa,pl. mokotow.um.worszawa.pl\r\n\r\nWarszawa, 25 września 2026\r\nWEW/9858/2026/UD-IV-WOŚ-F\r\n\r\nOOOOOODOOWWOWCJCI\r\n\r\nPani\r\n\r\nZofia Jaworowska\r\n\r\nRadna Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: Interpelacja nr 465\r\nSzanowna Pani,\r\n\r\nnawiązując do Pani interpelacji z 16 września 2026 r. w sprawie pojemników na odzież przy Kinie\r\nIluzjon, wyjaśniam, że zgodnie z właściwością, przekazaliśmy ją, w celu pozyskania informacji, do\r\nZarządu Zieleni m.st. Warszawy.\r\n\r\nZ uwagi na fakt, że ww. jednostka nie przekazała jeszcze informacji zwrotnej, nie możemy udzielić\r\nodpowiedzi w ustalonym terminie.\r\n\r\nW związku z powyższym uprzejmie informuję, że odpowiedź na interpelację zostanie Pani udzielona\r\nniezwłocznie po otrzymaniu wyjaśnień Zarządu Zieleni m.st. Warszawy.\r\n\r\nZ wyrazami szacunku\r\n\r\nPiotr Sławiński\r\n\r\nZastępca Burmistrza\r\nUrząd Dzielnicy Mokotów\r\n25 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
+"rodzaj": "obiekt",
+"ulica": "Puławska",
+"numer": "46/48",
+"nazwa": "Kino Iluzjon"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "62ec26475a29",
 "lokalizacje": [
 {
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
+"nazwa": "Puławska 46/48",
+"lat": 52.202896,
+"lon": 21.021802,
 "precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2770,7 +2773,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna Dzielnicy Mokotów pyta o możliwość całkowitego usunięcia zdezelowanych, nieoznaczonych pojemników na odzież przy Kinie Iluzjon, ich oznaczenia, oczyszczenia oraz uporządkowania terenu wokół nich, jeśli istnieje podpisana umowa dzierżawy.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza Dzielnicy Mokotów przekazał interpelację do Zarządu Zieleni m.st. Warszawy w celu pozyskania informacji. Odpowiedź zostanie udzielona po otrzymaniu wyjaśnień z tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2852,7 +2858,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-05",
 "slug": "wasilewski-witold-interpelacja-nr-463",
-"updated": "2026-12-20T08:58:36",
+"updated": "2027-01-02T10:06:04+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83358843/463+2026-09-16.pdf/d2a44cf5-b7dc-914c-d266-b57f4575287d?t=1789559129902",
 "pdf_pismo_nazwa": "463+2026-09-16.pdf",
@@ -2870,10 +2876,24 @@
 "lok_wzmianki": [
 {
 "rodzaj": "obiekt",
+"ulica": "Okrężna",
+"numer": "80",
 "nazwa": "Szkoła Podstawowa nr 115 im. Wandy Turowskiej"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Santocka"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Goczałkowicka"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Sadyba"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "0c30aa66bf83",
 "lokalizacje": [
 {
@@ -2881,7 +2901,21 @@
 "lat": 52.18324,
 "lon": 21.064275,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Santocka",
+"lat": 52.188777,
+"lon": 21.076203,
+"precyzja": "ulica",
+"zrodlo": "llm"
+},
+{
+"nazwa": "Goczałkowicka",
+"lat": 52.185675,
+"lon": 21.073194,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
 "lokalizacja_problemy": [],
@@ -2893,7 +2927,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny dzielnicy zwraca uwagę na obecność dzików w rejonie Szkoły Podstawowej nr 115 na Sadybie, w tym loch z młodymi, co stwarza zagrożenie dla uczniów i mieszkańców. Prosi o pilną interwencję służb miejskich.",
+"podsumowanie_odpowiedz": "Zastępca Burmistrza przekazał interpelację do Lasów Miejskich – Warszawa w celu uzyskania informacji. Odpowiedź zostanie udzielona po otrzymaniu wyjaśnień z tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
@@ -2905,7 +2942,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-11-03",
 "slug": "wasilewski-witold-interpelacja-nr-462",
-"updated": "2026-12-20T08:58:47",
+"updated": "2027-01-02T10:06:10+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83358843/462+2026-09-16.pdf/6ff1d7a7-9ee6-60b6-f0ab-a89c06a3ac30?t=1789558616928",
 "pdf_pismo_nazwa": "462+2026-09-16.pdf",
@@ -2922,48 +2959,70 @@
 "tresc_odpowiedzi": "Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nul. Rakowiecka 25/27, 02-517 Warszawa. tel. 22 443 64 02, 22 443 64 03\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariatQ© um.warszawa.pl, um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa, 29 września 2026\r\nWEW/9704/2026/UD-IV-WIR-A\r\n\r\nDDWINKAKAOWWAWE JAWNA ANNA\r\n\r\nPan\r\n\r\nWitold Wasilewski\r\n\r\nRadny Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: interpelacji nr 462\r\n\r\nW nawiązaniu do Pana interpelacji w sprawie autobusów linii 107, 141 i 168 informuję, iż ze względu\r\nna konieczność uzyskania informacji od zewnętrznych podmiotów odpowiedź na ww. interpelację\r\nzostanie Panu udzielona w późniejszym terminie.\r\n\r\nRafał Miastowski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Mokotów\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n, rząd m. sk. Warszawy\r\n\r\nj URZĄD DZIELNICY MOKOTÓW\r\n| WYDZIAŁ OBSŁUGI RADY DZIELNICY MOKOTÓW\r\n\r\n|\r\nm | |\r\n|\r\n\r\n| | 2026 -09- 30\r\n\r\n| WPŁYNĘŁO DNIA",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
+"rodzaj": "ulica",
+"ulica": "Rakowiecka"
 },
 {
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
+"rodzaj": "obszar",
+"nazwa": "Dolny Mokotów"
+},
+{
+"rodzaj": "obszar",
+"nazwa": "Śródmieście"
 },
 {
 "rodzaj": "ulica",
-"ulica": "Mokotowska"
+"ulica": "Krakowskie Przedmieście"
+},
+{
+"rodzaj": "ulica",
+"ulica": "Nowy Świat"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "27d7fe242813",
 "lokalizacje": [
 {
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
+"nazwa": "Rakowiecka",
+"lat": 52.207902,
+"lon": 21.010334,
+"precyzja": "ulica",
+"zrodlo": "llm"
 },
 {
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
+"nazwa": "Krakowskie Przedmieście",
+"lat": 52.244664,
+"lon": 21.014072,
 "precyzja": "ulica",
-"zrodlo": "slownik"
+"zrodlo": "llm"
+},
+{
+"nazwa": "Nowy Świat",
+"lat": 52.23307,
+"lon": 21.019576,
+"precyzja": "ulica",
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
-"dzielnice_tekst": [],
+"lokalizacja_problemy": [
+"nieznany obszar: Dolny Mokotów"
+],
+"dzielnice_tekst": [
+"Śródmieście"
+],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
 "msi": [
-"Mokotów"
+"Mokotów",
+"Śródmieście"
 ],
 "obszary": [
-"Mokotów"
-]
+"Mokotów",
+"Śródmieście"
+],
+"podsumowanie_pismo": "Radny pyta o wprowadzenie w soboty i święta obsługi linii autobusowych 107, 141 i 168 pojazdami o większej pojemności ze względu na uciążliwy tłok, zwłaszcza dla pasażerów z niepełnosprawnościami, kibiców oraz osób korzystających z długich tras.",
+"podsumowanie_odpowiedz": "Burmistrz informuje, że odpowiedź na interpelację zostanie udzielona w późniejszym terminie ze względu na konieczność uzyskania informacji od zewnętrznych podmiotów.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -2975,7 +3034,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-09-30",
 "slug": "sosnowski-radoslaw-artur-zapytanie-nr-100",
-"updated": "2026-12-20T08:59:10",
+"updated": "2027-01-02T10:06:13+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/91254563/Z+100+2026-09-16.pdf/185146b2-c873-da1e-4799-5d3c4c8c0602?t=1789630987456",
 "pdf_pismo_nazwa": "Z+100+2026-09-16.pdf",
@@ -2992,48 +3051,26 @@
 "tresc_odpowiedzi": "ul. Rakowiecka 25/27, 02-517 Warszawa. tel. 22 443 64 02. 22 443 64 03\r\nadres do korespondencji: uł. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariotQ©um.warszawa.pl, um.warszawa.pl. mokotow.um.warszawa.pl\r\n\r\ne Burmistrz Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nWarszawa, 28 września 2026\r\n$Numer z rejestru pism wew\r\n\r\nOOO\r\n\r\nPan\r\n\r\n. ; B„ M Radosław Sosnowski\r\n\r\n| 2026 -68- 3U | Radny Dzielnicy Mokotów\r\n| | m.st. Warszawy\r\n\r\nWPŁYNĘŁO DNIA\r\n\r\nDotyczy: za ytania nr 100 o\r\n\r\nSzanowny Panie,\r\n\r\nw odpowiedzi na zapytanie z 15 września 2026 r. w sprawie diety planetarnej uprzejmie informuję,\r\n\r\nże wszystkie placówki oświatowe od 1 września 2026 r. zobowiązane są do stosowania rozporządzenia\r\nMinistra Zdrowia z dnia 16 lutego 2026 r. w sprawie grup środków spożywczych przeznaczonych do\r\nsprzedaży dzieciom i młodzieży w jednostkach systemu oświaty oraz wymagań, jakie muszą spełniać\r\nśrodki spożywcze stosowane w ramach żywienia zbiorowego dzieci i młodzieży w tych jednostkach\r\n(Dz.U. z 2026 r. poz. 197), którego ważnym punktem odniesienia są zasady diety planetarnej.\r\n\r\nDieta planetarna to sposób żywienia, który łączy zasady zdrowego odżywiania z troską o środowisko.\r\nJej podstawowym założeniem jest zwiększenie udziału produktów pochodzenia roślinnego\r\n\r\nw codziennym jadłospisie, przy jednoczesnym zachowaniu jego różnorodności i odpowiedniego\r\nzbilansowania. W praktyce oznacza to przede wszystkim częstsze wykorzystywanie warzyw, owoców,\r\nproduktów petnoziarnistych oraz nasion roślin strączkowych, takich jak fasola, soczewica czy\r\nciecierzyca. Dieta planetarna nie wprowadza całkowitej rezygnacji z mięsa, ryb czy produktów\r\nmlecznych, lecz zakłada zachowanie właściwych proporcji pomiędzy produktami roślinnymi\r\n\r\ni zwierzęcymi.\r\n\r\nWprowadzenie zasad diety planetarnej w placówkach oświatowych nie oznacza wprowadzenia\r\nodrębnej diety ani rezygnacji z tradycyjnych posiłków. Jest to przede wszystkim zmiana proporcji\r\nposzczególnych grup produktów i większe urozmaicenie jadłospisów, przy zachowaniu ich\r\nodpowiedniej wartości odżywczej oraz dostosowaniu do potrzeb dzieci i młodzieży. W jadłospisach\r\ntygodniowych przede wszystkim zwiększa się udział warzyw, produktów pełnoziarnistych i roślin\r\nstrączkowych, przy jednoczesnym ograniczeniu produktów wysoko przetworzonych, nadmiernej ilości\r\ncukru, soli oraz potraw smażonych. Jednocześnie przewidziane są posiłki zawierające mięso i ryby.\r\n\r\nZaletą takiego sposobu żywienia jest przede wszystkim większa różnorodność posiłków oraz\r\nkształtowanie u dzieci prawidłowych nawyków żywieniowych. Większy udział warzyw, produktów\r\n\n\nzbożowych z pełnego przemiału oraz roślin strączkowych pozwala urozmaicić jadłospis i dostarczać\r\nm.in. błonnika, witamin i składników mineralnych.\r\n\r\nZ wyrazami szacunku\r\n\r\nRafał Miastowski\r\nBurmistrz Dzielnicy\r\n\r\nUrząd Dzielnicy Mokotów\r\n28 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\n2/2",
 "lok_wzmianki": [
 {
-"rodzaj": "adres",
-"ulica": "Rakowiecka",
-"numer": "25"
-},
-{
-"rodzaj": "adres",
-"ulica": "Marynarska",
-"numer": "19a"
-},
-{
-"rodzaj": "ulica",
-"ulica": "Mokotowska"
+"rodzaj": "obszar",
+"nazwa": "Mokotów"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "5fe38a766679",
-"lokalizacje": [
-{
-"nazwa": "Rakowiecka 25",
-"lat": 52.208556,
-"lon": 21.014586,
-"precyzja": "adres",
-"zrodlo": "slownik"
-},
-{
-"nazwa": "Mokotowska",
-"lat": 52.222624,
-"lon": 21.019839,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-}
-],
+"lokalizacje": [],
 "lokalizacja_problemy": [],
-"dzielnice_tekst": [],
-"lokalizacja_status": "ok",
-"lok_gazetteer": "2026-12-02",
-"msi": [
+"dzielnice_tekst": [
 "Mokotów"
 ],
+"lokalizacja_status": "brak",
+"lok_gazetteer": "2026-12-02",
+"msi": [],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radny Dzielnicy Mokotów pyta o wprowadzenie diety planetarnej w mokotowskich szkołach i przedszkolach oraz jej realizację w praktyce.",
+"podsumowanie_odpowiedz": "Burmistrz Dzielnicy Mokotów informuje, że od 1 września 2026 r. wszystkie placówki oświatowe stosują rozporządzenie Ministra Zdrowia z 16 lutego 2026 r., którego ważnym elementem są zasady diety planetarnej. Oznacza to zwiększenie udziału produktów roślinnych w jadłospisach przy zachowaniu ich zbilansowania i różnorodności.",
+"podsumowanie_auto": true
 },
 {
 "typ": "zapytanie",
@@ -3045,7 +3082,7 @@
 "status": "udzielono",
 "data_udostepnienia": "2026-10-20",
 "slug": "jaworowska-zofia-zapytanie-nr-99",
-"updated": "2026-12-20T09:00:53",
+"updated": "2027-01-02T10:06:21+00:00",
 "kadencja": "2024-2029",
 "pdf_pismo_url": "https://bip.warszawa.pl/documents/48683/83796939/Z+99+2026-09-16.pdf/3e1fdb99-5f48-20a9-c7ea-13c65736cc88?t=1789560491598",
 "pdf_pismo_nazwa": "Z+99+2026-09-16.pdf",
@@ -3062,33 +3099,28 @@
 "tresc_odpowiedzi": "Zastępca Burmistrza Dzielnicy Mokotów Miasta Stołecznego Warszawy\r\n\r\nul. Rakowiecka 25/27, 02-517 Warszawa. tel. 22 443 64 05\r\nadres do korespondencji: ul. Marynarska 19A, 02-674 Warszawa\r\nmokotow.sekretariat5Qum.warszawo.pl. um.warszawa.pl, mokotow.um.warszawa.pl\r\n\r\nWarszawa, 29 września 2026\r\nWEW/9907/2026/UD-IV-WOŚ-F\r\n\r\nOOOO DWWWWYWUI\r\n\r\nPani\r\n\r\nZofia Jaworowska\r\n\r\nRadna Dzielnicy Mokotów\r\nm.st. Warszawy\r\n\r\nW sprawie: zapytania nr 99\r\nSzanowna Pani,\r\n\r\nnawiązując do Pani zapytania z 21 września 2026 r. w sprawie Skweru Gwiazda Polski, wyjaśniam, że\r\nzgodnie z właściwością, przekazaliśmy ją, w celu pozyskania informacji, do Zarządu Zieleni m.st.\r\nWarszawy.\r\n\r\nZ uwagi na fakt, że ww. jednostka nie przekazała jeszcze informacji zwrotnej, nie możemy udzielić\r\nodpowiedzi w ustalonym terminie.\r\n\r\nW związku z powyższym uprzejmie informuję, że odpowiedź na zapytanie zostanie Pani udzielona\r\nniezwłocznie po otrzymaniu wyjaśnień Zarządu Zieleni m.st. Warszawy.\r\n\r\nZ wyrazami szacunku\r\n\r\nPiotr Sławiński\r\n\r\nZastępca Burmistrza\r\nUrząd Dzielnicy Mokotów\r\n29 września 2026\r\n\r\n(dokument podpisany kwalifikowanym podpisem elektronicznym)\r\n\r\nz 'szawy\r\n*Y MOKOTÓW\r\nDZIELMICY MOKOTÓW |\r\n\r\nURZĄD 12\r\nWYDZIAŁ\r\nę\r\n\r\nWPŁYNĘŁO DNIA",
 "lok_wzmianki": [
 {
-"rodzaj": "ulica",
-"ulica": "Gwiazda"
+"rodzaj": "obiekt",
+"nazwa": "Skwer Gwiazda Polski"
 },
 {
 "rodzaj": "obiekt",
-"nazwa": "Skwer Gwiazda Polski"
+"nazwa": "Pszczelarium"
 }
 ],
-"lok_wzmianki_zrodlo": "slownik",
+"lok_wzmianki_zrodlo": "llm",
 "lok_hash": "21b88f492c8a",
 "lokalizacje": [
-{
-"nazwa": "Gwiazda",
-"lat": 52.15814,
-"lon": 21.111696,
-"precyzja": "ulica",
-"zrodlo": "slownik"
-},
 {
 "nazwa": "Skwer Gwiazda Polski",
 "lat": 52.202054,
 "lon": 21.028166,
 "precyzja": "obiekt",
-"zrodlo": "slownik"
+"zrodlo": "llm"
 }
 ],
-"lokalizacja_problemy": [],
+"lokalizacja_problemy": [
+"nieznany obiekt: Pszczelarium"
+],
 "dzielnice_tekst": [],
 "lokalizacja_status": "ok",
 "lok_gazetteer": "2026-12-02",
@@ -3097,7 +3129,10 @@
 ],
 "obszary": [
 "Mokotów"
-]
+],
+"podsumowanie_pismo": "Radna pyta o możliwość otwarcia terenu Skweru Gwiazda Polski poprzez stworzenie osobnego wejścia od strony parku lub remont istniejącego wejścia, w tym czytelne oznakowanie i uporządkowanie ogrodzenia oraz terenu wokół furtki.",
+"podsumowanie_odpowiedz": "Przekazano do Zarządu Zieleni m.st. Warszawy w celu pozyskania informacji. Odpowiedź zostanie udzielona po otrzymaniu wyjaśnień z tej jednostki.",
+"podsumowanie_auto": true
 },
 {
 "typ": "interpelacja",
